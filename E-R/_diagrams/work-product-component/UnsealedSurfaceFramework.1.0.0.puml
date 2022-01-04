@@ -146,19 +146,16 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "FaultInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "FaultInterpretationIDs[]"
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "GeobodyBoundaryInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "PersistedCollection" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "PersistedCollection" : "WellboreCollectionIDs[]"
@@ -250,6 +247,27 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    class "ProjectRole" <<reference-data>>
    "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
    "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   "Seismic3DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   class "ParameterKind" <<reference-data>>
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    class "SeismicBinGrid" <<work-product-component>>
    "Seismic3DInterpretationSet" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -263,6 +281,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "SeismicHorizon" --> "1" "Seismic2DInterpretationSet" : "Seismic2DInterpretationSetID"
    "Seismic2DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
    "Seismic2DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
    class "SeismicLineGeometry" <<work-product-component>>
    "Seismic2DInterpretationSet" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[].SeismicLineGeometryID"
    "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -302,16 +321,20 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "SeismicTraceData" --> "1" "SeismicAcquisitionSurvey" : "PrincipalAcquisitionProjectID"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"
    class "OperatingEnvironment" <<reference-data>>
    "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
    class "SeismicProcessingProject" <<master-data>>
    "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
    "SeismicProcessingProject" *-- "1" "AbstractMaster" : "allOf"
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
+   "SeismicProcessingProject" *-- "1" "AbstractProjectActivity" : "allOf"
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
+   class "SeismicTraceSortOrder" <<reference-data>>
+   "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
    "UnsealedSurfaceFramework" --> "1" "PersistedCollection" : "MarkerSetCollectionID"

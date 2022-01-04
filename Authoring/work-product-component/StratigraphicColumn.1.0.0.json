@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "RESQML"
   ],
@@ -26,7 +26,8 @@
           "title": "Stratigraphic Column Rank Interpretation Set",
           "description": "Array of StratigraphicColumnRankInterpretation[] the StratigraphicColumn is composed of",
           "items": {
-            "type": "object"
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicColumnRankInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "ValidationDate": {
@@ -39,12 +40,14 @@
         "ValueChainStatusType": {
           "type": "string",
           "title": "ValueChainStatus",
-          "description": "Member where the custom stratigraphic column has been produced: Exploration, FieldDevelopment, Production, LateLife"
+          "description": "Member where the custom stratigraphic column has been produced: Exploration, FieldDevelopment, Production, LateLife",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ValueChainStatusType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "StratigraphicColumnValidityAreaType": {
           "type": "string",
           "title": "StratigraphicColumnValidityArea",
-          "description": "Geographical area where a local stratigraphic column is valid: Basin, Region, Field, Segment"
+          "description": "Geographical area where a local stratigraphic column is valid: Basin, Region, Field, Segment",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicColumnValidityAreaType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

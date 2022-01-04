@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractGridRepresentation [Status: Pending]
+# AbstractGridRepresentation [Status: Accepted]
 The group of elements contained by all different kind of grids
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGridRepresentation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractGridRepresentation.1.0.0.xlsx)
@@ -23,7 +23,7 @@ The group of elements contained by all different kind of grids
 |TimeSeries.TimeSeriesID &rarr; [TimeSeries](../work-product-component/TimeSeries.1.0.0.md)|[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)|string|required|TimeSeriesID|Time series the representation is associated to|<code>^[\w\-\.]+:work-product-component\-\-TimeSeries:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TimeSeries](../work-product-component/TimeSeries.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:|
 |RealizationIndex|[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)|integer|optional|Realization Index|The index of the realization of this representation|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
 |_IndexableElementCount[]_|_[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)_|_object_|_optional_|_IndexableElementCount_|_Several optional indexable element counts Fragment Description: Defines the count of a particular indexable element in a representation_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|IndexableElementCount[].Count|[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)|integer|required|Count|The count os indexable element|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10000|
+|IndexableElementCount[].Count|[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)|integer|required|Count|The count of indexable element|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10000|
 |IndexableElementCount[].IndexableElementID &rarr; [IndexableElement](../reference-data/IndexableElement.1.0.0.md)|[AbstractRepresentation.1.0.0](AbstractRepresentation.1.0.0.md)|string|optional|IndexableElementID|Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point|<code>^[\w\-\.]+:reference-data\-\-IndexableElement:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IndexableElement](../reference-data/IndexableElement.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -90,5 +90,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -132,7 +132,6 @@ class "GeobodyBoundaryInterpretation" <<work-product-component>>
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

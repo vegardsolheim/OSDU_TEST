@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/HorizonInterpretation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "HorizonInterpretation",
@@ -44,48 +44,6 @@
           "description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)",
           "format": "uri-reference",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SequenceStratigraphySurfaceType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "ChronoTop": {
-          "type": "boolean",
-          "title": "ChronoTop",
-          "description": "TBD"
-        },
-        "ChronoBottom": {
-          "type": "boolean",
-          "title": "ChronoBottom",
-          "description": "TBD"
-        },
-        "OlderPossibleAge": {
-          "type": "integer",
-          "title": "OlderPossibleAge",
-          "description": "Represents the older possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
-          "example": 100000000,
-          "x-osdu-frame-of-reference": "UOM:geologic time"
-        },
-        "YoungerPossibleAge": {
-          "type": "integer",
-          "title": "YoungerPossibleAge",
-          "description": "Represents the younger possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
-          "example": 80000000,
-          "x-osdu-frame-of-reference": "UOM:geologic time"
-        },
-        "DomainTypeID": {
-          "type": "string",
-          "title": "DomainTypeID",
-          "description": "Describes the domain of the horizon interpretation: Depth, Time, Mixed",
-          "format": "uri-reference",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "FeatureID": {
-          "type": "string",
-          "title": "FeatureID",
-          "description": "Reference to the Feature the Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalBoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "FeatureName": {
-          "type": "string",
-          "title": "FeatureName",
-          "description": "Name of the feature the Interpretation refers to"
         }
       }
     }

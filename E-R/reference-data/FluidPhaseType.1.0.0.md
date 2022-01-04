@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# FluidPhaseType [Status: Pending]
+# FluidPhaseType [Status: Accepted]
 The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPhaseType:1.0.0`
 * Governance Authorities: OSDU, Energistics
@@ -70,6 +70,7 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,12 +100,12 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Aquifer|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|
-|GasCap|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|
-|OilColumn|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 82051e70.|
-|Seal|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Impermeable volume that provides the seal for a hydrostatic fluid column.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|
+|`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Aquifer|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
+|GasCap|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
+|OilColumn|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 82051e70.|2021-12-13T13:50:06+00:00|
+|Seal|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Impermeable volume that provides the seal for a hydrostatic fluid column.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
 
 
  
@@ -154,5 +155,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

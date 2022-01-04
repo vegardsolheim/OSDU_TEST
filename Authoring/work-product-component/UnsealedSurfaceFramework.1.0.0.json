@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "UnsealedSurfaceFramework",
-  "description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers. Most of the data types",
+  "description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
   "type": "object",
   "allOf": [
     {

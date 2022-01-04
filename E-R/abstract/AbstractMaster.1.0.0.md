@@ -73,7 +73,6 @@ Properties shared with all master-data schema instances.
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |  |
 | Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.0.0](../master-data/HoleSection.1.0.0.md) | allOf | one |  |
-| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |
 | Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |  |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | allOf | one |  |
@@ -98,7 +97,6 @@ Properties shared with all master-data schema instances.
 | Included by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | allOf | one |  |
-| Included by | [WellboreOpeningInterval.1.0.0](../master-data/WellboreOpeningInterval.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

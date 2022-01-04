@@ -7,7 +7,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/reference-data/PropertyTableLookupType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Property Table Lookup Type",
-  "description": "Description missing!",
+  "description": "Defines the different PropertyTableLookup types, like string or double tables",
   "type": "object",
   "allOf": [
     {

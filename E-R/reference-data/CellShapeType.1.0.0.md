@@ -70,6 +70,7 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,13 +100,13 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|hexahedral|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|polyhedral|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|prism|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|pyramidal|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|tetrahedral|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|hexahedral|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|2021-06-01T15:32:13+02:00|
+|polyhedral|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|2021-06-01T15:32:13+02:00|
+|prism|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|2021-06-01T15:32:13+02:00|
+|pyramidal|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|2021-06-01T15:32:13+02:00|
+|tetrahedral|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.|2021-06-01T15:32:13+02:00|
 
 
  
@@ -155,5 +156,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

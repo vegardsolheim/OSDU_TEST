@@ -192,8 +192,6 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "SequenceStratigraphySurfaceType" <<reference-data>>
    "HorizonInterpretation" --> "1" "SequenceStratigraphySurfaceType" : "SequenceStratigraphySurfaceTypeID"
    "SequenceStratigraphySurfaceType" *-- "1" "AbstractReferenceType" : "allOf"
-   "HorizonInterpretation" --> "1" "DomainType" : "DomainTypeID"
-   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "FaultInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "FaultInterpretationIDs[]"
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -205,8 +203,6 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "AzimuthReferenceType" <<reference-data>>
    "FaultInterpretation" --> "1" "AzimuthReferenceType" : "NorthKind"
    "AzimuthReferenceType" *-- "1" "AbstractReferenceType" : "allOf"
-   "FaultInterpretation" --> "1" "DomainType" : "DomainTypeID"
-   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "FeatureType" <<reference-data>>
    "FaultInterpretation" --> "1" "FeatureType" : "FeatureTypeID"
    "FeatureType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -218,8 +214,6 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "BoundaryRelationType" <<reference-data>>
    "GeobodyBoundaryInterpretation" --> "1" "BoundaryRelationType" : "BoundaryRelationTypeID"
    "BoundaryRelationType" *-- "1" "AbstractReferenceType" : "allOf"
-   "GeobodyBoundaryInterpretation" --> "1" "DomainType" : "DomainTypeID"
-   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "TectonicSettingType" <<reference-data>>
    "StructuralOrganizationInterpretation" --> "1" "TectonicSettingType" : "TectonicSettingTypeID"
    "TectonicSettingType" *-- "1" "AbstractReferenceType" : "allOf"

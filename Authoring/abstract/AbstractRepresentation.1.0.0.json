@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractRepresentation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractRepresentation",
@@ -66,7 +66,7 @@
           "Count": {
             "type": "integer",
             "title": "Count",
-            "description": "The count os indexable element",
+            "description": "The count of indexable element",
             "example": 10000
           },
           "IndexableElementID": {

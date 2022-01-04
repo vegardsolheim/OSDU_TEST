@@ -70,6 +70,7 @@ Member where the custom stratigraphic column has been produced.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,13 +100,13 @@ Member where the custom stratigraphic column has been produced.
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--StratigraphicColumnValidityAreaType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|basin|basin|basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a basin.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|
-|field-segment|field-segment|field-segment|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field-segment.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|
-|field|field|field|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|
-|global|global|global|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid globally, for example the international chronostratigraphic column.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|
-|sub-basin|sub-basin|sub-basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a sub-basin.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|
+|`id` with prefix `namespace:reference-data--StratigraphicColumnValidityAreaType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|basin|basin|basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a basin.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|2021-12-13T14:02:49+00:00|
+|field-segment|field-segment|field-segment|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field-segment.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|2021-12-13T14:02:49+00:00|
+|field|field|field|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|2021-12-13T14:02:49+00:00|
+|global|global|global|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid globally, for example the international chronostratigraphic column.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|2021-12-13T14:02:49+00:00|
+|sub-basin|sub-basin|sub-basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a sub-basin.|1|EQN|Workbook Authoring/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA a377f03f.|2021-12-13T14:02:49+00:00|
 
 
  
@@ -119,6 +120,7 @@ Member where the custom stratigraphic column has been produced.
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [StratigraphicColumn.1.0.0](../work-product-component/StratigraphicColumn.1.0.0.md) | StratigraphicColumnValidityAreaType | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -154,5 +156,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SubRepresentation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SubRepresentation",
@@ -20,7 +20,7 @@
       "properties": {
         "IndexableElementID": {
           "type": "string",
-          "title": "ID of Indexable element",
+          "title": "Indexable Element Type ID",
           "description": "The topological elements kind which are selected",
           "format": "uri-reference",
           "example": "namespace:reference-data--IndexableElement:cells:",
@@ -28,7 +28,7 @@
         },
         "NestedIndexableElementID": {
           "type": "string",
-          "title": "ID of Nested Indexable element",
+          "title": "Nested Indexable element Type ID",
           "description": "The topological element kind nested inside the first given indexable element kind  which are selected. For example, it allows to select all top front left corner of all cells of an IJK grid",
           "format": "uri-reference",
           "example": "namespace:reference-data--IndexableElement:nodes:",

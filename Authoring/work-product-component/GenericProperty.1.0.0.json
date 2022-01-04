@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/GenericProperty.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Generic Property",
@@ -53,7 +53,7 @@
         "MinValue": {
           "type": "number",
           "title": "MinValue",
-          "description": "Min value of the Property",
+          "description": "Minimum value of the Property",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
@@ -64,7 +64,7 @@
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
-        "UnitOfMeasureID": {
+        "PropertyUnitID": {
           "type": "string",
           "title": "PropertyUnit",
           "description": "Unit of Measure of the property",

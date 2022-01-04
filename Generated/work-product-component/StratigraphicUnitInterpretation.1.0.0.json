@@ -1,5 +1,5 @@
 {
-  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicUnitInterpretation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0",
@@ -111,7 +111,7 @@
             "FeatureID": {
               "type": "string",
               "title": "Local Rock Volume Feature ID",
-              "description": "The reference to a local rock volume feature, wto which this interpretation is associated.",
+              "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -124,6 +124,7 @@
               "type": "string",
               "title": "Deposition Geometry Type ID",
               "description": "The reference to the deposition geometry type (Energistics RESQML DepositionMode) of this StratigraphicUnitInterpretation. RESQML BUSINESS RULE: The deposition mode for a geological unit MUST be consistent with the boundary relations of a genetic boundary. If it is not, then the boundary relation declaration is retained.",
+              "example": "namespace:reference-data--DepositionGeometryType:ParallelToTop:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DepositionGeometryType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -136,6 +137,7 @@
               "type": "string",
               "title": "Stratigraphic Role Type ID",
               "description": "The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
+              "example": "namespace:reference-data--StratigraphicUnitType:Lithostratigraphic:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -148,12 +150,14 @@
               "type": "number",
               "title": "Minimum Thickness",
               "description": "The minimum thickness of the StratigraphicUnitInterpretation.",
+              "example": 2,
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "MaximumThickness": {
               "type": "number",
               "title": "MaximumThickness",
               "description": "The maximum thickness of the StratigraphicUnitInterpretation.",
+              "example": 100,
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "ColumnStratigraphicHorizonTopID": {
@@ -187,7 +191,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "RESQML"
   ],

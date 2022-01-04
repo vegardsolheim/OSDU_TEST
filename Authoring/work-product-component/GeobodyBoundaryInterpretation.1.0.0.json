@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "GeobodyBoundaryInterpretation",
@@ -24,33 +24,6 @@
           "description": "Describes the geobody boundary relation with surrounding stratigraphic units: unconformable, conformable",
           "format": "uri-reference",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BoundaryRelationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "OlderPossibleAge": {
-          "type": "integer",
-          "title": "OlderPossibleAge",
-          "description": "Possible older age for the Horizon Interpretation, expressed in Geological Time",
-          "example": 145000000,
-          "x-osdu-frame-of-reference": "UOM:geologic time"
-        },
-        "YoungerPossibleAge": {
-          "type": "integer",
-          "title": "YoungerPossibleAge",
-          "description": "Possible younger age for the Horizon Interpretation, expressed in Geological Time",
-          "example": 129400000,
-          "x-osdu-frame-of-reference": "UOM:geologic time"
-        },
-        "DomainTypeID": {
-          "type": "string",
-          "title": "DomainTypeID",
-          "description": "Describes the domain of the geobody boundary interpretation: Depth, Time, Mixed",
-          "format": "uri-reference",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "FeatureID": {
-          "type": "string",
-          "title": "FeatureID",
-          "description": "Reference to the Feature the Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalBoundaryFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

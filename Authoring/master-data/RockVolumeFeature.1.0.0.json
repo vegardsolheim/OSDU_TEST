@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/RockVolumeFeature.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "RockVolumeFeature",
-  "description": "Enter a meaningful description for RockVolumeFeature.",
+  "description": "A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model.",
   "type": "object",
   "allOf": [
     {

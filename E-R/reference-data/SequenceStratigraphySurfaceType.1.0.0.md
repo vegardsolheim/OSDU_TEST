@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SequenceStratigraphySurfaceType [Status: Pending]
+# SequenceStratigraphySurfaceType [Status: Accepted]
 Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`
 * Governance Authorities: OSDU
@@ -70,6 +70,7 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,17 +100,17 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
 * The table below shows all 9 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|Abandonment|Abandonment|Abandonment|a subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
-|Correlative%20Conformity|Correlative Conformity|Correlative Conformity|depositional surface that correlates to a subaerial unconformity|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
-|Flooding|Flooding|Flooding|separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
-|Maximum%20Regressive|Maximum Regressive|Maximum Regressive|marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or max transgression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
-|MaximumFlooding|MaximumFlooding|Maximum Flooding|marks the transition from a transgression to a regression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
-|Ravinement|Ravinement|Ravinement|diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
-|Regressive|Regressive |Regressive |Subaqueous surface of marine erosion formed during a relative sea-level fall|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
-|Sequence%20Boundary|Sequence Boundary|Sequence Boundary|erosional surface that separates cycles of deposition|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|
-|Transgressive|Transgressive|Transgressive|first major flooding surface following the lowstand systems tract|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|
+|`id` with prefix `namespace:reference-data--SequenceStratigraphySurfaceType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Abandonment|Abandonment|Abandonment|a subaqueous deep water surface representing a significant change in stacking patterns similar to a maximum flood surface, but not particularly influenced by sea level changes or shoreline position. We typically find abandonment surfaces in deep water where major avulsions updip redirect the deposition elsewhere because of a change in gradient, failures on the slope, mass transport deposits, or gravity driven compensational stacking.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|2021-11-08T17:28:04+00:00|
+|Correlative%20Conformity|Correlative Conformity|Correlative Conformity|depositional surface that correlates to a subaerial unconformity|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|2021-11-08T17:28:04+00:00|
+|Flooding|Flooding|Flooding|separates overlying younger strata with deep-water facies from underlying older strata with shallow-water facies.|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|2021-11-04T09:14:21+00:00|
+|Maximum%20Regressive|Maximum Regressive|Maximum Regressive|marks the transition from a transgression to a regression representing the maximum landward position of the shoreline or max transgression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|2021-11-08T17:28:04+00:00|
+|MaximumFlooding|MaximumFlooding|Maximum Flooding|marks the transition from a transgression to a regression|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|2021-11-04T09:14:21+00:00|
+|Ravinement|Ravinement|Ravinement|diachronous subaqueous erosional surface resulting from nearshore marine and shoreline erosion associated with a sea-level rise|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|2021-11-04T09:14:21+00:00|
+|Regressive|Regressive |Regressive |Subaqueous surface of marine erosion formed during a relative sea-level fall|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|2021-11-08T17:28:04+00:00|
+|Sequence%20Boundary|Sequence Boundary|Sequence Boundary|erosional surface that separates cycles of deposition|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 2c7ca80f.|2021-11-08T17:28:04+00:00|
+|Transgressive|Transgressive|Transgressive|first major flooding surface following the lowstand systems tract|Workbook Authoring/SequenceStratigraphySurfaceType.1.0.0.xlsx; commit SHA 3ee47569.|2021-11-04T09:14:21+00:00|
 
 
  
@@ -159,5 +160,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

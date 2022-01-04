@@ -132,7 +132,6 @@ class "FaultInterpretation" <<work-product-component>>
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

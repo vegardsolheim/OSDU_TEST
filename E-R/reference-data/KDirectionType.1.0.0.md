@@ -70,6 +70,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,11 +100,11 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|
+|`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|down|down|down|K direction downwards|Energistics|From RESQML 2.0.1 Data Exchange format|down|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|not%20monotonic|not monotonic|not monotonic|K direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|not%20monotonic|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
-|up|up|up|K direction upwards|Energistics|From RESQML 2.0.1 Data Exchange format|up|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.|
+|down|down|down|Grid K axis direction is downwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
+|not%20monotonic|not monotonic|not monotonic|K axis direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
+|up|up|up|Grid K axis direction is upwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
 
 
  
@@ -153,5 +154,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

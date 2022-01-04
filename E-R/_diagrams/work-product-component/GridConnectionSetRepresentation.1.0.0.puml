@@ -146,19 +146,16 @@ class "GridConnectionSetRepresentation" <<work-product-component>>
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "HorizonInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "FaultInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "FaultInterpretationIDs[]"
    "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "FaultInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "FaultInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    class "GeobodyBoundaryInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "GeobodyBoundaryInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "PersistedCollection" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "PersistedCollection" : "WellboreCollectionIDs[]"

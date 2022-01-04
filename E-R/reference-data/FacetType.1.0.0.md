@@ -70,6 +70,7 @@ Enumerations of the type of qualifier that applies to a property type to provide
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,14 +100,14 @@ Enumerations of the type of qualifier that applies to a property type to provide
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|conditions|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
-|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|
+|`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|conditions|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
 
 
  
@@ -156,5 +157,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

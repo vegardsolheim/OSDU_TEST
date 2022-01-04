@@ -276,7 +276,7 @@
     "MeanValue": 12345.6,
     "MinValue": 12345.6,
     "StdDeviation": 12345.6,
-    "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+    "PropertyUnitID": "namespace:reference-data--UnitOfMeasure:m:",
     "ClassificationTableID": "namespace:work-product-component--ColumnBasedTable:ColumnBasedTable-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "RealizationIndices": [
       12345.6

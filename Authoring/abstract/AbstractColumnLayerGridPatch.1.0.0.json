@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractColumnLayerGridPatch.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractColumnLayerGridPatch",
-  "description": "The group of elements which all colum layer grids (ijk or unstructured) contain",
+  "description": "The group of elements which all colum grid layers (ijk or unstructured) contain",
   "type": "object",
   "properties": {
     "Nk": {
@@ -15,7 +15,7 @@
     "KDirectionID": {
       "type": "string",
       "title": "K Direction ID",
-      "description": "Indicate in which direction goes the K direction of the grid : up, down or not monotonic",
+      "description": "Indicate the K direction of the grid : up, down or not monotonic",
       "format": "uri-reference",
       "example": "namespace:reference-data--KDirectionType:Down:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-KDirectionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -23,13 +23,13 @@
     "HasCollocatedNodeInKDirection": {
       "type": "boolean",
       "title": "Has Collocated Node In K Direction",
-      "description": "Indicate if at least two adjacent nodes in K Direction are collocated. Also known as pinched node.",
+      "description": "Indicate if at least two adjacent nodes in K Direction are collocated. Also known as pinched node. Usually occur in erosional context.",
       "example": "True"
     },
     "PillarShapeID": {
       "type": "string",
       "title": "Pillar Shape ID",
-      "description": "Indicate the most complex shape of a pillar which we can find in this grid : vertical, straight, curved",
+      "description": "Indicate the most complex pillar shape of a grid : vertical, straight, curved",
       "format": "uri-reference",
       "example": "namespace:reference-data--PillarShapeType:Straight:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PillarShapeType:[\\w\\-\\.\\:\\%]+:[0-9]*$"

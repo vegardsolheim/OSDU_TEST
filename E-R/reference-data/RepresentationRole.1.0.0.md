@@ -70,6 +70,7 @@ A specification of the role, which the representation in context plays. For exam
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -99,20 +100,20 @@ A specification of the role, which the representation in context plays. For exam
 * The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Description|AttributionAuthority|Source|Comment|
-|-----|-----|-----|-----|-----|-----|-----|
-|Contact|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|-|
-|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|-|
-|FaultCenterLine|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|FaultSticks|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|InnerRing|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|Map|Map|Map|Representation support for properties|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|OuterRing|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|Pick|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
-|StructuralClosure|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
-|TopOfStructure|TopOfStructure|Top of Structure|A point that represents the apex of the structure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|Repsol: for Basin Modeling purpose|
-|Trajectory|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|-|
+|`id` with prefix `namespace:reference-data--RepresentationRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|Comment|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Contact|Contact|Contact|Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|DepositionLine|DepositionLine|Deposition Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|2021-10-25T14:59:16+00:00|-|
+|ErosionLine|ErosionLine|Erosion Line|Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.|2021-10-25T14:59:16+00:00|-|
+|FaultCenterLine|FaultCenterLine|Fault Center Line|Represents fault lineaments on horizons.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|FaultSticks|FaultSticks|Fault Sticks|Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. |-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|InnerRing|InnerRing|Inner Ring|Closed polyline that delineates a hole in a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|Map|Map|Map|Representation support for properties|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|OuterRing|OuterRing|Outer Ring|Closed polyline that delineates the extension of a surface|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|Pick|Pick|Pick|Representation support for 3D points picked in 2D or 3D.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
+|StructuralClosure|StructuralClosure|Structural Closure|A polyline representing the isobath of the structure&#x27;s spill point|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|Repsol: for Basin Modeling purpose|
+|TopOfStructure|TopOfStructure|Top of Structure|A point that represents the apex of the structure|-|Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|Repsol: for Basin Modeling purpose|
+|Trajectory|Trajectory|Trajectory|Polyline that is used to represent a well trajectory representation.|Energistics |Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.|2021-07-01T17:41:36+02:00|-|
 
 
  
@@ -162,5 +163,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._
