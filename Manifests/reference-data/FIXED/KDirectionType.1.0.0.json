@@ -22,13 +22,12 @@
       },
       "data": {
         "Name": "up",
-        "Description": "K direction upwards",
+        "Description": "Grid K axis direction is upwards",
         "Code": "up",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "up",
-        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.",
+        "CommitDate": "2021-12-22T12:17:25+00:00"
       }
     },
     {
@@ -52,13 +51,12 @@
       },
       "data": {
         "Name": "down",
-        "Description": "K direction downwards",
+        "Description": "Grid K axis direction is downwards",
         "Code": "down",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "down",
-        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.",
+        "CommitDate": "2021-12-22T12:17:25+00:00"
       }
     },
     {
@@ -82,13 +80,12 @@
       },
       "data": {
         "Name": "not monotonic",
-        "Description": "K direction goes sometimes upwards and sometimes downwards in a grid context",
+        "Description": "K axis direction goes sometimes upwards and sometimes downwards in a grid context",
         "Code": "not monotonic",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "ID": "not%20monotonic",
-        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.",
+        "CommitDate": "2021-12-22T12:17:25+00:00"
       }
     }
   ]
