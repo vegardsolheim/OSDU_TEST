@@ -144,6 +144,12 @@ class "StratigraphicColumn" <<work-product-component>>
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   class "HorizonInterpretation" <<work-product-component>>
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
+   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

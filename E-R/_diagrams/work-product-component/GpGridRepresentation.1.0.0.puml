@@ -205,6 +205,8 @@ class "GpGridRepresentation" <<work-product-component>>
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
    class "TimeSeries" <<work-product-component>>

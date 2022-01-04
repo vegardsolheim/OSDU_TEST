@@ -281,6 +281,8 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "StratigraphicUnitType" <<reference-data>>
    "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
    "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
    class "TimeSeries" <<work-product-component>>
