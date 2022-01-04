@@ -10900,6 +10900,20 @@
         "targetEntity": "StratigraphicUnitType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnStratigraphicHorizonTopID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ColumnStratigraphicHorizonBaseID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },

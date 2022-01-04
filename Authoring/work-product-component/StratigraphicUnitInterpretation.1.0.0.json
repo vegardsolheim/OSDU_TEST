@@ -64,12 +64,14 @@
         "ColumnStratigraphicHorizonTopID": {
           "type": "object",
           "title": "ColumnStratigraphicHorizonTopID",
-          "description": "Top Stratigraphic Horizon bounding the stratigraphic unit in a context of a reference stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
+          "description": "Top Stratigraphic Horizon bounding the stratigraphic unit in a context of a reference stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-HorizonInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ColumnStratigraphicHorizonBaseID": {
           "type": "object",
           "title": "ColumnStratigraphicHorizonBaseID",
-          "description": "Base Stratigraphic Horizon bounding the stratigraphic unit  in a context of a stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon."
+          "description": "Base Stratigraphic Horizon bounding the stratigraphic unit  in a context of a stratigraphic column (Denormalized information) and not in an context of a model which can have several interpretations. Expecting one single horizon.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-HorizonInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }
