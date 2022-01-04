@@ -306,3 +306,9 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
          2. [`osdu:wks:reference-data--SeismicGatherType:1.0.0`](./reference-data/SeismicGatherType.1.0.0.md)
          3. [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](./reference-data/SeismicReceiverType.1.0.0.md)
          4. [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](./reference-data/SeismicTraceSortOrder.1.0.0.md)
+9. **'Live' Schema Usage Guide**
+   * The PDF version of
+     the [Schema Usage Guide](https://gitlab.opengroup.org/osdu/subcommittees/data-def/docs/-/blob/master/OSDU_Schema_Usage_Guide_V1.0.pdf)
+     has been updated to describe the current schema status. Coverage is not complete but more complete than the
+     original PDF version, which was written long before the March 24th 2021 R3 release materialised. The link to
+     the [Table of Contents of the Schema Usage Guide can be found here](../Guides/README.md).

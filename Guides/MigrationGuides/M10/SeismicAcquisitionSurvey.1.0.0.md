@@ -22,7 +22,7 @@ now includes `AbstractProjectActivity`.
 
 |Cumulative Name|Value Type|Description|Migration Instructions|
 |-----|-----|-----|-----|
-|data.ActivityTemplateID &rarr; [ActivityTemplate](ActivityTemplate.1.0.0.md)|string|The relation to the ActivityTemplate carrying expected parameter definitions and default values.| |
+|data.ActivityTemplateID &rarr; [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md)|string|The relation to the ActivityTemplate carrying expected parameter definitions and default values.| |
 |data.ParentProjectID|string|The relationship to a parent project acting as a parent activity.| |
 |_data.Parameters[]_|_object_|_General parameter value used in one instance of activity.  Includes reference to data objects which are inputs and outputs of the activity. Fragment Description: General parameter value used in one instance of activity. [Without inheritance, combined specializations.]_| |
 |data.Parameters[].Title|string|Name of the parameter, used to identify it in the activity. It must have an equivalent in the ActivityTemplate parameters.| |
