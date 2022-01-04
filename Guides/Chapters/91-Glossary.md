@@ -1,8 +1,6 @@
-<a name="TOC"></a> Previous Chapter: [10 Proposals](10-Proposals.md)
+<a name="TOC"></a> Previous Chapter: [Appendix A References](90-References.md)
 
-[[_TOC_]]
-
-# 98 Glossary of Terms
+# Appendix B Glossary of Terms
 
 
 Quick access:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w)
@@ -658,5 +656,5 @@ Quick access:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [99 References](99-References.md)
+2. [Schema Usage Guide Table of Contents](../README.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

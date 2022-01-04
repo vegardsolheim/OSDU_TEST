@@ -94,10 +94,10 @@ a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. 
 - They are immutable; the underlying binary file is not updated or replaced, and only new dataset objects are created
 - There are two entities defined in this group type, which is meant to cover all kinds of files, and 
   specialized schemas for specific file types will be developed. For example:
-    - File.GeoJSON: a dataset schema for a circular shape position on earth.
-    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format (
-      see [99.1 External Document References](99-References.md#991-external-document-references)) will be useful to include the
-      specialized properties needed for reading non-standard variants.
+  - File.GeoJSON: a dataset schema for a circular shape position on earth.
+  - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
+    (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
+    will be useful to include the specialized properties needed for reading non-standard variants.
 
 ## 2.4 Work Product Component
 
