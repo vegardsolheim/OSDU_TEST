@@ -331,7 +331,9 @@ class Glossary(object):
         self.__create_glossary()
 
     def __create_glossary(self):
-        lines = ['# Glossary of Terms', '']
+        lines = ['# Glossary of Terms', '', '']
+        toc_line_idx = len(lines)
+        toc_line = 'Quick access: '
         terms = {}
         for glossary_item in self.glossary_items:
             if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
@@ -351,6 +353,7 @@ class Glossary(object):
         for term in sorted(terms, key=str.casefold):
             if term.upper()[0] != letter:
                 letter = term.upper()[0]
+                toc_line += ' ' + UsageGuide.MD_LINK.format(letter, '#' + letter.lower())
                 lines.extend(['', '## {}'.format(letter), ''])
             indent = '  ' if len(terms[term]) > 1 else ''
             target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
@@ -363,6 +366,7 @@ class Glossary(object):
                 item = terms[term][0]
                 lines.extend(self.__add_a_single_item(term, item, indent))
         path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
+        lines.insert(toc_line_idx, toc_line)
         Utility.save_md(lines, path)
 
     @staticmethod
