@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractGeologicUnitInterpretation [Status: Pending]
+# AbstractGeologicUnitInterpretation [Status: Accepted]
 Common properties for entities describing an opinion of a volume-based geologic feature or unit.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractGeologicUnitInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractGeologicUnitInterpretation.1.0.0.xlsx)
@@ -16,9 +16,9 @@ Common properties for entities describing an opinion of a volume-based geologic 
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LithologyTypeID &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|IsIntrusive| |boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|GeologicUnitShapeTypeID &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)| |string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|LithologyTypeID &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)| |string|optional|Lithology Type ID|The relationship to a LithologyType, corresponding to Energistics GeologicUnitComposition.|<code>^[\w\-\.]+:reference-data\-\-LithologyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LithologyType](../reference-data/LithologyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--LithologyType:sand:|
+|IsIntrusive| |boolean|optional|Is Intrusive Flag|Corresponding to Energistics GeologicUnitMaterialEmplacement 'intrusive' and 'non-intrusive'.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|No|
+|GeologicUnitShapeTypeID &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)| |string|optional|Geologic Unit Shape Type ID|The relationship to a GeologicUnitShapeType like sheet, dyke, dome, mushroom, channel and more.|<code>^[\w\-\.]+:reference-data\-\-GeologicUnitShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeologicUnitShapeType](../reference-data/GeologicUnitShapeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--GeologicUnitShapeType:Delta:|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

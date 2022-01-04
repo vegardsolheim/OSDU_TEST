@@ -267,9 +267,9 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "LithologyTypeID": "namespace:reference-data--LithologyType:AFR:",
-    "IsIntrusive": true,
-    "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Sheet:",
+    "LithologyTypeID": "namespace:reference-data--LithologyType:sand:",
+    "IsIntrusive": false,
+    "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Delta:",
     "OlderPossibleAge": 100000000,
     "YoungerPossibleAge": 80000000,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",

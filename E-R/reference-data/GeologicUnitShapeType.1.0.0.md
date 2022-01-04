@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# GeologicUnitShapeType [Status: Pending]
+# GeologicUnitShapeType [Status: Accepted]
 GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`
 * Governance Authorities: OSDU, Energistics

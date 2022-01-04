@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ValueChainStatusType [Status: Pending]
+# ValueChainStatusType [Status: Accepted]
 Phase of the value chain where the custom stratigraphic column has been produced.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ValueChainStatusType:1.0.0`
 * Governance Authorities: OSDU

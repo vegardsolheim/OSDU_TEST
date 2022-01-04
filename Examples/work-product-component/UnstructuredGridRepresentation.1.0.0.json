@@ -294,8 +294,8 @@
     ],
     "HasFiniteElementSubnodes": true,
     "HasNoGeometry": true,
-    "FaceCount": 2,
-    "NodeCount": 2,
+    "FaceCount": 2000,
+    "NodeCount": 6500,
     "CellShapeID": "namespace:reference-data--CellShapeType:Polyhedral:",
     "ExtensionProperties": {}
   }

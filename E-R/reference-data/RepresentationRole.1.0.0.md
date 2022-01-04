@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RepresentationRole [Status: Pending]
+# RepresentationRole [Status: Accepted]
 A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RepresentationRole:1.0.0`
 * Governance Authorities: OSDU

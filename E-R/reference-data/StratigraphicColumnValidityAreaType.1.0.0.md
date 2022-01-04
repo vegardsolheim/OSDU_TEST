@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# StratigraphicColumnValidityAreaType [Status: Pending]
+# StratigraphicColumnValidityAreaType [Status: Accepted]
 Member where the custom stratigraphic column has been produced.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0`
 * Governance Authorities: OSDU
