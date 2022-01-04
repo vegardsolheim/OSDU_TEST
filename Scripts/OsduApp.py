@@ -100,32 +100,32 @@ class OsduApp(wx.Frame):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Compose Schemas')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
-        bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         self.composer_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_schemas(gauge)
-        bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
         return btn.GetSize()
 
     def __example_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=size)
-        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         self.example_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_examples(gauge)
-        bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __documentation_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=size)
-        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         self.documentation_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_documentation(gauge)
-        bs.Add(gauge, 1, wx.EXPAND | wx.ALL, 5)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
     def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
@@ -135,20 +135,20 @@ class OsduApp(wx.Frame):
         return cb
 
     def __log_window(self):
-        bs = wx.BoxSizer(wx.HORIZONTAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
         btn = wx.Button(self.panel, label='Save...')
         btn.Bind(wx.EVT_BUTTON, self.__on_save)
-        bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        hbs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         vbs = wx.BoxSizer(wx.VERTICAL)
         label = wx.StaticText(self.panel, label="Error and Warning Messages:", style=wx.ALIGN_LEFT)
-        vbs.Add(label, 0, wx.ALL, 1)
+        vbs.Add(label, 1, wx.EXPAND | wx.ALL, 5)
         self.logs = wx.TextCtrl(self.panel, id=-1, value='', pos=wx.DefaultPosition,
-                                size=(800, 800),
+                                size=(2000, 800),
                                 style=wx.TE_MULTILINE | wx.SUNKEN_BORDER | wx.HSCROLL | wx.TE_READONLY)
         Logger.WIDGET = self.logs
-        vbs.Add(self.logs, 1, wx.EXPAND | wx.ALL, 5)
-        bs.Add(vbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP | wx.BOTTOM, border=5)
-        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP | wx.BOTTOM, border=5)
+        vbs.Add(self.logs, 3, wx.EXPAND | wx.ALL, 5)
+        hbs.Add(vbs, 1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP | wx.BOTTOM, border=5)
+        self.v_sizer.Add(hbs, flag=wx.EXPAND | wx.ALL, border=5)
 
     def __set_up_menubar(self):
         menu_bar = wx.MenuBar()
@@ -190,26 +190,26 @@ class OsduApp(wx.Frame):
 
     def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
         branches = [str(branch) for branch in repo.repo.heads]
-        bs.Add(label, 0, wx.EXPAND | wx.ALL, 10)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         style = 0 if self.__on_windows() else wx.CB_READONLY
         combo = wx.ComboBox(self.panel, choices=branches, style=style)
         combo.ChangeValue(repo.branch_name)
-        bs.Add(combo, 1, wx.EXPAND | wx.ALL, 5)
-        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+        bs.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
         combo.Bind(wx.EVT_COMBOBOX, self.__on_schema_repo_branch_select)
         return combo
 
     def __options(self) -> Tuple[wx.CheckBox, wx.CheckBox]:
-        bv = wx.BoxSizer(wx.VERTICAL)
-        bs = wx.BoxSizer(wx.HORIZONTAL)
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
         force = wx.CheckBox(self.panel, label='Re-parse Proposal Workbooks')
-        bs.Add(force, 0, wx.EXPAND | wx.ALL, 1)
-        bv.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=0)
-        bs = wx.BoxSizer(wx.HORIZONTAL)
+        hbs.Add(force, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
         speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
-        bs.Add(speculative, 0, wx.EXPAND | wx.ALL, 1)
-        bv.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=0)
-        self.v_sizer.Add(bv, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=10)
+        hbs.Add(speculative, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        self.v_sizer.Add(vbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=15)
         return force, speculative
 
     def __on_schema_repo_branch_select(self, event):
