@@ -28,7 +28,7 @@
         "AgeBegin": {
           "type": "number",
           "title": "Age Begin",
-          "description": "The age in million years ad the beginning of the geochronologic interval.",
+          "description": "The age in million years at the beginning of the geochronologic interval.",
           "x-osdu-attribution-authority": "https://stratigraphy.org",
           "x-osdu-attribution-publication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/blob/master/src/assets/time_interval_data.json",
           "x-osdu-attribution-revision": 2020
@@ -36,7 +36,7 @@
         "AgeEnd": {
           "type": "number",
           "title": "Age End",
-          "description": "The age in million years ad the end of the geochronologic interval.",
+          "description": "The age in million years at the end of the geochronologic interval.",
           "x-osdu-attribution-authority": "https://stratigraphy.org",
           "x-osdu-attribution-publication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/blob/master/src/assets/time_interval_data.json",
           "x-osdu-attribution-revision": 2020
