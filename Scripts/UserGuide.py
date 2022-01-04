@@ -35,9 +35,13 @@ class Header(object):
     @staticmethod
     def strip_number(anchor: str) -> str:
         parts = anchor.split('-')
-        if parts[0].isnumeric():
-            parts[0] = ''
-        return '-'.join(parts)
+        if parts[0].lower() == 'appendix':
+            parts[2] = ''
+            return '-'.join(parts[2:])
+        else:
+            if parts[0].isnumeric():
+                parts[0] = ''
+            return '-'.join(parts)
 
 
 class UsageGuide(object):
@@ -101,7 +105,10 @@ class UsageGuide(object):
         chg, idx = self.__add_footer_line(new_lines, idx, '3. Browse to the {}'.format(link_to_guide_toc))
         changed = changed or chg
         if not header_found:
-            new_lines = [new_toc_anchor, '', '[[_TOC_]]', ''] + new_lines
+            if 'Glossary' in md_path:
+                new_lines = [new_toc_anchor, ''] + new_lines
+            else:
+                new_lines = [new_toc_anchor, '', '[[_TOC_]]', ''] + new_lines
             changed = True
         return changed, new_lines
 
@@ -210,23 +217,23 @@ class UsageGuide(object):
         for line in lines:
             if isinstance(line, str) and line.startswith('#'):
                 level = line.count('#')
-                skip_sub_chapter_no = skip_sub_chapter_no or (level == 1 and c_no == 98)
+                skip_sub_chapter_no = skip_sub_chapter_no or (level == 1 and c_no == 91)
                 title_ps = line.replace('#', '').split()
                 if title_ps[0][0].isnumeric() or (title_ps[0][0] == '*' and title_ps[0][1].isnumeric()):
                     title = ' '.join(title_ps[1:])
+                elif title_ps[0] == 'Appendix':
+                    title = ' '.join(title_ps[2:])
                 else:
                     title = ' '.join(title_ps)
                 if title == '' or line.startswith(UsageGuide.LINKS):
                     continue
                 title = UsageGuide.__clean_decorators(title)
-                if skip_sub_chapter_no and level > 1:
-                    ch_count = ''
-                else:
-                    ch_count = UsageGuide.__increment(level, level_count)
+                ch_count = UsageGuide.__increment(level, level_count, skip_sub_chapter_no)
                 anchor = ValidateInternalLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
-                    anchor = '{}-{}'.format(ch_count.replace('.', ''), '-'.join(parts))
+                    ch_count_anchor = '-'.join([t.lower() for t in ch_count.split()])
+                    anchor = '{}-{}'.format(ch_count_anchor.replace('.', ''), '-'.join(parts))
                     header = '{} {}'.format(ch_count, title)
                 else:
                     anchor = '-'.join(parts)
@@ -242,7 +249,9 @@ class UsageGuide(object):
         return title
 
     @staticmethod
-    def __increment(level: int, level_count: list) -> str:
+    def __increment(level: int, level_count: list, skip_sub_chapter_no: bool) -> str:
+        if skip_sub_chapter_no and level > 1:
+            return ''
         while level > len(level_count):
             level_count.append(0)
         for lvl in range(level, len(level_count)):
@@ -250,8 +259,10 @@ class UsageGuide(object):
         if level > 1:
             level_count[level - 1] += 1
         parts = []
-        for c in level_count:
-            if c > 0:
+        for i, c in enumerate(level_count):
+            if i == 0 and c >= 90:
+                parts.append('Appendix {}'.format(chr(65+c-90)))
+            elif i == 0 or c > 0:
                 parts.append(str(c))
             else:
                 break
@@ -322,7 +333,7 @@ class GlossaryItem(object):
 class Glossary(object):
     GLOSSARY_XLSX = ['_doc', 'GlossaryAndIndexResources', 'Glossary.xlsx']
     MAPPING_CSV = ['_doc', 'GlossaryAndIndexResources', 'EntitySynonymMapping.csv']
-    GLOSSARY_DOC = ['Guides', 'Chapters', '98-Glossary.md']
+    GLOSSARY_DOC = ['Guides', 'Chapters', '91-Glossary.md']
     SHEET_NAME = 'Glossary'
 
     def __init__(self):
