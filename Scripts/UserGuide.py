@@ -7,6 +7,7 @@ import csv
 from typing import Tuple, Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
 class Header(object):
@@ -261,7 +262,7 @@ class UsageGuide(object):
         parts = []
         for i, c in enumerate(level_count):
             if i == 0 and c >= 90:
-                parts.append('Appendix {}'.format(chr(65+c-90)))
+                parts.append('Appendix {}'.format(chr(65 + c - 90)))
             elif i == 0 or c > 0:
                 parts.append(str(c))
             else:
@@ -321,10 +322,21 @@ class GlossaryItem(object):
             return None
 
     def get_link(self) -> Union[str, None]:
-        if self.see_also() is None:
-            return None
-        target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
-        return '&rarr; _See also_ ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.'
+        references = []
+        if self.see_also() is not None:
+            target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
+            references.append('&rarr; _See also_ ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.')
+        if self.related_objects() is not None:
+            md_links = []
+            for item in self.related_objects().split():
+                entity = item.split(Constants.SEPARATOR_UNESCAPED)[-1]  # get the entity name, drop group-type
+                md = Glossary.MD_KIND_LOOKUP.entity_md.get(entity)
+                if md is not None:
+                    rel_path = Utility.get_relative_path(md, os.path.dirname(Glossary.GLOSSARY_PATH))
+                    md_links.append(UsageGuide.MD_LINK.format(item, pathlib.Path(rel_path).as_posix()))
+            if md_links:
+                references.append('&rarr; _OSDU types/schemas:_ {}'.format(', '.join(md_links)))
+        return None if not references else '   <br>\n{}'.join(references)
 
     def __str__(self):
         return '{} -> {}'.format(str(self.term()), str(self.explanation()))
@@ -335,16 +347,20 @@ class Glossary(object):
     MAPPING_CSV = ['_doc', 'GlossaryAndIndexResources', 'EntitySynonymMapping.csv']
     GLOSSARY_DOC = ['Guides', 'Chapters', '91-Glossary.md']
     SHEET_NAME = 'Glossary'
+    MD_KIND_LOOKUP = None
+    GLOSSARY_PATH = None
+    LINK_TO_INDEX = '<LINK TO INDEX>'
 
     def __init__(self):
+        Glossary.MD_KIND_LOOKUP = EntityTypeToMarkdown()
+        Glossary.GLOSSARY_PATH = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
         self.glossary_items = self.__read_glossary_xlsx()
         self.glossary_items.extend(self.__read_glossary_csv())
         self.__create_glossary()
 
     def __create_glossary(self):
-        lines = ['# Glossary of Terms', '', '']
-        toc_line_idx = len(lines)
-        toc_line = 'Quick access: '
+        lines = ['# Glossary of Terms', '']
+        toc_line = 'Quick Navigation: '
         terms = {}
         for glossary_item in self.glossary_items:
             if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
@@ -365,7 +381,7 @@ class Glossary(object):
             if term.upper()[0] != letter:
                 letter = term.upper()[0]
                 toc_line += ' ' + UsageGuide.MD_LINK.format(letter, '#' + letter.lower())
-                lines.extend(['', '## {}'.format(letter), ''])
+                lines.extend(['', self.LINK_TO_INDEX, '', '## {}'.format(letter), ''])
             indent = '  ' if len(terms[term]) > 1 else ''
             target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
             lines.append('<a name="{}"></a>'.format(target))
@@ -376,9 +392,10 @@ class Glossary(object):
             elif len(terms[term]) == 1:
                 item = terms[term][0]
                 lines.extend(self.__add_a_single_item(term, item, indent))
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
-        lines.insert(toc_line_idx, toc_line)
-        Utility.save_md(lines, path)
+        toc_line += ' - [Top of Page](#TOC)'
+        for i, line in enumerate(lines):
+            lines[i] = lines[i].replace(self.LINK_TO_INDEX, toc_line)
+        Utility.save_md(lines, self.GLOSSARY_PATH)
 
     @staticmethod
     def __add_a_single_item(term: str, explanation: str, indent: str) -> list:
