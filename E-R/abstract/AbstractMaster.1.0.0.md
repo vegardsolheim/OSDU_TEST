@@ -64,7 +64,6 @@ Properties shared with all master-data schema instances.
 | Included by | [ActivityTemplateArc.1.0.0](../master-data/ActivityTemplateArc.1.0.0.md) | allOf | one |  |
 | Included by | [Agreement.1.0.0](../master-data/Agreement.1.0.0.md) | allOf | one |  |
 | Included by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | allOf | one |  |
-| Included by | [BHARun.1.1.0](../master-data/BHARun.1.1.0.md) | allOf | one |  |
 | Included by | [Basin.1.0.0](../master-data/Basin.1.0.0.md) | allOf | one |  |
 | Included by | [CasingDesign.1.0.0](../master-data/CasingDesign.1.0.0.md) | allOf | one |  |
 | Included by | [EvaluationPlan.1.0.0](../master-data/EvaluationPlan.1.0.0.md) | allOf | one |  |
