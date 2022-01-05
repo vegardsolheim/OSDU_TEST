@@ -154,6 +154,10 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 <a name="Data-Domain"></a>
 * **Data Domain**<br>
   One of a small number of business subject areas that partition data (classified by the 'type' in `kind`) for data object handling. Example: seismic related data (surveys, trace data, faults, etc.), wellbore related data (well log, trajectory, etc.).
+<a name="Data-Platform"></a>
+* **Data Platform**<br>
+  (OSDU) OSDU Platform<br>
+    &rarr; _See also_ [OSDU Platform](#OSDU-Platform).
 <a name="DDMS"></a>
 * **DDMS**<br>
   Domain data Management Service - A service that internally persists data of a specific domain. All data is exposed through service APIs. It is governed by Data Ecosystem but not necessary owned by it. It uses Data Ecosystem services to enforce contracts on data entry and use.
@@ -188,6 +192,14 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 <a name="Document-Store"></a>
 * **Document Store**<br>
   A Document Store is a document-oriented database is designed for storing, retrieving, and managing semi-structured data.
+<a name="Domain"></a>
+* **Domain**<br>
+  * (Geophysics) The set of values an independent variable can take. For example, the independent variable of the time domain is time; and for the frequency domain, it is frequency.
+  * (Reservoir Characterization) 
+    * A region of magnetic polarity within a ferromagnetic body. Domains collectively determine the magnetic properties of the body by their arrangement.
+    * A region characterized by a specific feature.
+  * (OSDU) Data domain
+    &rarr; _See also_ [Data Domain](#Data-Domain).
 <a name="Domain-Service"></a>
 * **Domain Service**<br>
   A service that models a specific domain and implements its business logic. Usually leverages one or more domain data management services. The main difference to domain data management service is that it focuses on rich and elaborate consumption patterns as opposed to domain specific storage.<br>
@@ -487,6 +499,11 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 * **Pinnacle Reef**<br>
   (ProspectType) Isolated carbonate reef in marine shale. Pinnacle Reef is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.0.0.md)
+<a name="Platform"></a>
+* **Platform**<br>
+  * (Geology) A relatively flat, nearly level area of sedimentary rocks in a continent that overlies or abuts the basement rocks of a craton.
+  * OSDU Platform
+    &rarr; _See also_ [OSDU Platform](#OSDU-Platform).
 <a name="Position-Order"></a>
 * **Position (Order)**<br>
   (PPDM) Position indicates the rank, sequence or order of an entity relative to other entities. 
@@ -776,12 +793,15 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
-  A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. <br>
-    &rarr; _See also_ [Well-known Schema](#Well-known-Schema).
+  A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. 
 <a name="WKE"></a>
 * **WKE**<br>
   An entity which **best** represents that entity type. E.g., A Wellbore that is created by merging the most correct information from various sources available for that Wellbore. A log that is tagged as the best log by a SME. WKE has the same schema as the WKS for that domain data type.<br>
   
+<a name="WKS"></a>
+* **WKS**<br>
+  Acronym<br>
+    &rarr; _See also_ [Well-known Schema](#Well-known-Schema).
 <a name="work-product"></a>
 * **work-product**<br>
   An OSDU group-type. <br>
