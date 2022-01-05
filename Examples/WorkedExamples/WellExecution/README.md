@@ -5,15 +5,17 @@
 
 # Typical Usage
 An Operations report may be used as a daily report for drilling or well maintenance activities. 
-In the case of a drilling report, the approriate section for the day's activities would be populated.
+In the case of a drilling report, the appropriate section for the day's activities would be populated.
 ![img.png](Typical Usage.png)
 
 # Fluids Report
 A Fluids Report record is created for each fluid check performed during the period that the operations report covers.
+This record contains information about the properties of the fluid including information on where and when and under 
+what conditions the sample was taken.
 
 # Worked Examples
-For examples of how these objects are represented within OSDU here are some worked examples
+For examples of how these objects are represented within OSDU here are some populated examples
 
-Operations Report       - (URL)
+Operations Report       - (URL goes here)
 
-Fluids Report)          - (URL)
+Fluids Report           - (URL goes here)
