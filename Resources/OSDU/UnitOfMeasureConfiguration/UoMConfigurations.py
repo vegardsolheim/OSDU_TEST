@@ -266,7 +266,7 @@ class ExxonMobilConfiguration(object):
               '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
         print('\nThe following {} unit units did not resolve to an energistics unit:'
               '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
-        unit_issues.insert(0, '"ExxonMobil Unit Symbol","Energistics Symbol","Problem Description"')
+        unit_issues.insert(0, '"ExxonMobil Unit Symbol","Problem Description"')
         path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobilUnitIssues.csv')
         with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(unit_issues))
