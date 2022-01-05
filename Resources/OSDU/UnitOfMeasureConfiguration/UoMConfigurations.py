@@ -112,6 +112,7 @@ class UoM(object):
     def validate_unit(self, code: str,
                       a: Union[int, float], b: Union[int, float],
                       c: Union[int, float], d: Union[int, float]) -> Tuple[Union[str, None], str]:
+        o_code = code
         if code not in self.unit_of_measure:
             # search in aliases
             n_code = None
@@ -127,26 +128,28 @@ class UoM(object):
                 return n_code, 'Unit symbol not found'
         uom = self.unit_of_measure[code]
         msg = []
+        if o_code not in self.unit_of_measure:
+            msg.append("'{}' mapped to Energistics '{}'".format(o_code, code))
         ea = Utility.almost_equal(float(uom['CoefficientA']), float(a))
         if not ea:
-            msg.append('a-coefficient {}|{}'.format(uom['CoefficientA'], a))
+            msg.append('a-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientA'], a))
         eb = Utility.almost_equal(float(uom['CoefficientB']), float(b))
         if not eb:
-            msg.append('b-coefficient mismatch')
-            msg.append('b-coefficient {}|{}'.format(uom['CoefficientB'], b))
+            msg.append('b-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientB'], b))
         ec = Utility.almost_equal(float(uom['CoefficientC']), float(c))
         if not ec:
-            msg.append('c-coefficient {}|{}'.format(uom['CoefficientC'], c))
+            msg.append('c-coefficient Energistics:{} XOM:{}'.format(uom['CoefficientC'], c))
         ed = float(uom['CoefficientD']) == float(d)
         if not eb and not ec and c != 0:
             # try ratio
-            e_ratio = float(uom['CoefficientB'])/float(uom['CoefficientC'])
-            c_ratio = float(b)/float(c)
+            e_ratio = float(uom['CoefficientB']) / float(uom['CoefficientC'])
+            c_ratio = float(b) / float(c)
             if Utility.almost_equal(e_ratio, c_ratio):
                 eb = True
                 ec = True
         if ea and eb and ec and ed:
-            return code, ''
+            msg_r = msg[0] if msg else ''
+            return code, msg_r
         return None, 'Coefficient issues:' + '; '.join(msg)
 
 
@@ -167,6 +170,8 @@ class ExxonMobilConfiguration(object):
     D_C = QT_C_NAMES[7]
     QTY_ID = 'QuantityID'
     UNIT_ID = 'UnitID'
+    MATCH_STATUS = 'MatchStatus'
+    MATCHED_SYM = 'MatchedSymbol'
     SYS_ID = 'id'
     DATA_SOURCE = 'Source'
     DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
@@ -195,7 +200,7 @@ class ExxonMobilConfiguration(object):
             "kind": "osdu:wks:Manifest:1.0.0",
             "ReferenceData": records
         }
-        Utility.save_json(path.replace('.xlsx', '.json'), manifest, sort_keys=True)
+        Utility.save_json(path.replace('.xlsx', '.json'), manifest, sort_keys=False)
 
     def __make_unit_system(self, tbl: list) -> dict:
         result = {}
@@ -222,7 +227,7 @@ class ExxonMobilConfiguration(object):
             uom_cfg = UnitOfMeasureConfigurationData(attribution_authority='ExxonMobil',
                                                      attribution_publication=self.publication,
                                                      attribution_revision='1.0',
-                                                     configurations=configurations,
+                                                     configurations=cfg_s,
                                                      name=us
                                                      )
             identity = 'ExxonMobil-{}'.format(us)
@@ -235,30 +240,41 @@ class ExxonMobilConfiguration(object):
                 name = cfg.name
                 unit_sym = uqs.get(name)
                 if unit_sym is not None:
-                    unit_id, qty_id = self.__find_unit(unit_sym)
+                    unit_id, qty_id, msg = self.__find_unit(unit_sym)
                     if unit_id is not None:
                         cfg.default_unit_id = unit_id + ':'
 
     def __report_skipped(self):
         skipped_uc = []
         skipped_un = []
+        unit_issues = []
         for uc in self.unit_collection:
             name = uc[self.UC_NAME]
-            uni_id, uqt_id = self.__find_unit(uc[self.UC_SYM])
+            uni_id, uqt_id, msg = self.__find_unit(uc[self.UC_SYM])
             if name not in self.configurations and name not in skipped_uc:
                 skipped_uc.append(name)
-            uc_us = '"{}" "{}"'.format(name, uc[self.UC_SYM])
+            uc_us = '"{}" "{}"'.format(name, uc[self.UC_SYM]) \
+                if msg == '' else '"{}" "{}" Reason: {}'.format(name, uc[self.UC_SYM], msg)
+            uni_msg = '"{}","{}"'.format(uc[self.UC_SYM], msg)
             if uni_id is None and uc_us not in skipped_un:
                 skipped_un.append(uc_us)
-        print('The following {} unit collections did not match an energistics code:'
+            if uni_id is None and uni_msg not in unit_issues:
+                unit_issues.append(uni_msg)
+            elif uni_id is not None and msg != '' and uc_us not in unit_issues:
+                unit_issues.append(uc_us)
+        print('\nThe following {} unit collections did not match an energistics code:'
               '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
-        print('The following {} unit units did not resolve to an energistics unit:'
+        print('\nThe following {} unit units did not resolve to an energistics unit:'
               '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
+        unit_issues.insert(0, '"ExxonMobil Unit Symbol","Energistics Symbol","Problem Description"')
+        path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobilUnitIssues.csv')
+        with open(path, "w", encoding='utf-8') as text_file:
+            text_file.writelines('\n'.join(unit_issues))
 
     def __augment_configuration(self, unit_collection: dict):
         name = unit_collection[self.UC_NAME]
         qty_id = self.__find_qty(name)
-        uni_id, uqt_id = self.__find_unit(unit_collection[self.UC_SYM])
+        uni_id, uqt_id, msg = self.__find_unit(unit_collection[self.UC_SYM])
         if qty_id and uni_id:
             self.__configuration(name, qty_id, uni_id)
         elif uni_id:
@@ -289,22 +305,28 @@ class ExxonMobilConfiguration(object):
                 return item[self.QTY_ID][self.SYS_ID]
         return None
 
-    def __find_unit(self, sym: str) -> Tuple[Union[str, None], Union[str, None]]:
+    def __find_unit(self, sym: str) -> Tuple[Union[str, None], Union[str, None], str]:
+        msg = 'Unit symbol not found'
         for item in self.qty_and_unit:
-            if item[self.USY] == sym and item.get(self.UNIT_ID, '') != '':
-                uq_id = item[self.UNIT_ID]['UnitQuantityID'][:-1]
-                for uq in self.uom.unit_quantity.values():
-                    if sym in uq.get('MemberUnits', []):
-                        uq_id = uq[self.SYS_ID]
-                        break
-                return item[self.UNIT_ID][self.SYS_ID], uq_id
-        return None, None
+            if item[self.USY] == sym:
+                if item.get(self.UNIT_ID, '') != '':
+                    uq_id = item[self.UNIT_ID]['UnitQuantityID'][:-1]
+                    for uq in self.uom.unit_quantity.values():
+                        if sym in uq.get('MemberUnits', []):
+                            uq_id = uq[self.SYS_ID]
+                            break
+                    return item[self.UNIT_ID][self.SYS_ID], uq_id, item[self.MATCH_STATUS]
+                else:
+                    msg = item[self.MATCH_STATUS]
+        return None, None, msg
 
     def __link_to_energistics_uom(self):
         for item in self.qty_and_unit:
             qty_ok = item[self.QTY] in self.uom.unit_quantity
             actual_code, msg = self.uom.validate_unit(item[self.USY], item[self.A_C], item[self.B_C],
                                                       item[self.C_C], item[self.D_C])
+            item[self.MATCHED_SYM] = actual_code
+            item[self.MATCH_STATUS] = msg
             if qty_ok:
                 item[self.QTY_ID] = self.uom.unit_quantity[item[self.QTY]]
             if actual_code is not None:

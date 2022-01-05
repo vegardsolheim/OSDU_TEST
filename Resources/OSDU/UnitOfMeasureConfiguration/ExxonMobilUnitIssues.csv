@@ -1,22 +1,44 @@
-"ExxonMobil Unit Symbol", "Problem Description"
+"ExxonMobil Unit Symbol","Energistics Symbol","Problem Description"
+"acoustic impedance" "kg/m2.s" Reason: 'kg/m2.s' mapped to Energistics 'kg/(m2.s)'
 "lbmole","Unit symbol not found"
 "unitless","Unit symbol not found"
 "fraction","Unit symbol not found"
+"angular velocity" "dega/min" Reason: b-coefficient Energistics:3.141592653589793 XOM:0.01745329
+"area" "acre" Reason: b-coefficient Energistics:62726400000 XOM:4046.873
 "miUS2","Unit symbol not found"
 "section","Coefficient issues:b-coefficient Energistics:40144896000000 XOM:2589998; c-coefficient Energistics:15499969 XOM:1"
+"area earth surface" "acre" Reason: b-coefficient Energistics:62726400000 XOM:4046.873
+"area per mass" "ft2/lbm" Reason: b-coefficient Energistics:0.09290304 XOM:0.204816144
+"area per volume" "ft2/in3" Reason: b-coefficient Energistics:0.09290304 XOM:5669.291
+"bending moment per length" "lbf.ft/in" Reason: b-coefficient Energistics:53.378659383126 XOM:1.355818
 "tonfUS.mi/ft","Unit symbol not found"
 "Btu/ft3","Unit symbol not found"
 "Btu/galUK","Unit symbol not found"
+"calorific value gas volume" "kcal/m3" Reason: 'kcal/m3' mapped to Energistics 'kcal[th]/m3'
 "cal/ml","Unit symbol not found"
+"calorific value mass basis" "Btu/lbm" Reason: 'Btu/lbm' mapped to Energistics 'Btu[IT]/lbm'
+"calorific value mass basis" "cal/g" Reason: 'cal/g' mapped to Energistics 'cal[th]/g'
+"calorific value mass basis" "cal/kg" Reason: 'cal/kg' mapped to Energistics 'cal[th]/kg'
 "cal/lbm","Unit symbol not found"
+"calorific value mass basis" "kcal/g" Reason: 'kcal/g' mapped to Energistics 'kcal[th]/g'
+"calorific value mass basis" "kcal/kg" Reason: 'kcal/kg' mapped to Energistics 'kcal[th]/kg'
+"calorific value mole basis" "kcal/mol" Reason: 'kcal/mol' mapped to Energistics 'kcal[th]/mol'
+"calorific value mole basis" "Btu/lbmole" Reason: 'Btu/lbmole' mapped to Energistics 'Btu[IT]/lbmol'
 "Btu/galUS","Unit symbol not found"
 "ft.lbf/galUS","Unit symbol not found"
+"calorific value solid liquid vol" "kcal/m3" Reason: 'kcal/m3' mapped to Energistics 'kcal[th]/m3'
+"calorific value solid liquid vol" "kW.h/dm3" Reason: b-coefficient Energistics:3600000000 XOM:3600000
+"charge density" "C/mm3" Reason: b-coefficient Energistics:1000000000 XOM:1
 "64ths","Unit symbol not found"
+"compressibility" "1/psi" Reason: b-coefficient Energistics:0.00064516 XOM:1
+"compressibility" "1/bar" Reason: b-coefficient Energistics:1e-05 XOM:1
 "g/galUK","Unit symbol not found"
 "g/galUS","Unit symbol not found"
+"concentration mass per large volume" "grain/ft3" Reason: b-coefficient Energistics:6.479891e-05 XOM:0.002288352
 "grain/galUS","Unit symbol not found"
 "grain/hft3","Unit symbol not found"
 "kg/k-m3","Unit symbol not found"
+"concentration mass per large volume" "lbm/bbl" Reason: b-coefficient Energistics:0.45359237 XOM:2.85301
 "lbm/ft3","Coefficient issues:b-coefficient Energistics:0.45359237 XOM:16.01846; c-coefficient Energistics:0.028316846592 XOM:1"
 "lbm/galUK","Unit symbol not found"
 "lbm/galUS","Unit symbol not found"
@@ -25,7 +47,12 @@
 "lbm/kgalUK","Unit symbol not found"
 "lbm/kgalUS","Unit symbol not found"
 "ng/m3","Unit symbol not found"
+"concentration mass per mass" "wtpercent" Reason: 'wtpercent' mapped to Energistics '%[mass]'
+"concentration mass per mass" "wtppm" Reason: 'wtppm' mapped to Energistics 'ppm[mass]'
+"concentration mass per mass" "kg/t" Reason: b-coefficient Energistics:0.001 XOM:1
+"concentration mass per volume" "lbm/bbl" Reason: b-coefficient Energistics:0.45359237 XOM:2.85301
 "mg/galUS","Unit symbol not found"
+"concentration mass per volume" "kg/L" Reason: b-coefficient Energistics:1000 XOM:1
 "ppg","Unit symbol not found"
 "lbmole/galUS","Unit symbol not found"
 "lbmole/galUK","Unit symbol not found"
@@ -35,12 +62,22 @@
 "volppm/lbm/ft3","Unit symbol not found"
 "volppm/lbm/bbl","Unit symbol not found"
 "cm3/mol","Unit symbol not found"
+"concentration volume per mole" "dm3/kmol" Reason: b-coefficient Energistics:1e-06 XOM:0.001
 "ft3/lbmole","Unit symbol not found"
+"concentration volume per mole" "L/mol" Reason: b-coefficient Energistics:0.001 XOM:1
+"concentration volume per mole" "L/kmol" Reason: b-coefficient Energistics:1e-06 XOM:0.001
+"concentration volume per mole" "m3/kmol" Reason: b-coefficient Energistics:0.001 XOM:1
 "galUK/ft3","Unit symbol not found"
 "galUS/ft3","Unit symbol not found"
+"concentration volume per volume" "m3/ha.m" Reason: 'm3/ha.m' mapped to Energistics 'm3/(ha.m)'
 "Mbbl/acre.ft","Unit symbol not found"
 "ptUK/kbbl","Unit symbol not found"
+"concentration volume per volume" "volpercent" Reason: 'volpercent' mapped to Energistics '%[vol]'
+"concentration volume per volume" "volppm" Reason: 'volppm' mapped to Energistics 'ppm[vol]'
 "bbl/acre.ft","Unit symbol not found"
+"conductance" "mho" Reason: 'mho' mapped to Energistics 'S'
+"conductivity" "mho/m" Reason: 'mho/m' mapped to Energistics 'S/m'
+"conductivity" "mmho/m" Reason: 'mmho/m' mapped to Energistics 'mS/m'
 "Btu/bhp.hr","Unit symbol not found"
 "m/a","Unit symbol not found"
 "in/a","Coefficient issues:c-coefficient Energistics:31557600 XOM:31558150"
@@ -48,54 +85,81 @@
 "mm/a","Coefficient issues:c-coefficient Energistics:31557600 XOM:31558150"
 "1/a","Coefficient issues:c-coefficient Energistics:31557600 XOM:31558150"
 "gamma","Unit symbol not found"
+"current density linear" "Oe" Reason: b-coefficient Energistics:1000 XOM:79.57747
+"curvature" "dega/ft" Reason: b-coefficient Energistics:3.141592653589793 XOM:0.01745329
 "dega/hft","Unit symbol not found"
+"curvature" "dega/m" Reason: b-coefficient Energistics:3.141592653589793 XOM:0.01745329
 "dega/30m","Unit symbol not found"
 "psi2.d/cp.ft3","Unit symbol not found"
 "psi2.d2/cp.ft6","Unit symbol not found"
 "psi/foot","Unit symbol not found"
+"density gas large volume" "grain/ft3" Reason: b-coefficient Energistics:6.479891e-05 XOM:0.002288352
 "lbm/ft4","Coefficient issues:b-coefficient Energistics:0.45359237 XOM:16.01846; c-coefficient Energistics:0.0086309748412416 XOM:0.3048"
 "lbm/galUK.ft","Unit symbol not found"
 "lbm/galUS.ft","Unit symbol not found"
 "dAPI","Coefficient issues:a-coefficient Energistics:0 XOM:141500; b-coefficient Energistics:1 XOM:0; c-coefficient Energistics:1 XOM:131.5"
+"density liquid large volume" "lbm/bbl" Reason: b-coefficient Energistics:0.45359237 XOM:2.85301
+"diameter" "mGer" Reason: 'mGer' mapped to Energistics 'm[Ger]'
 "bbl/d.ft","Unit symbol not found"
+"displacement" "C/cm2" Reason: b-coefficient Energistics:10000 XOM:1
+"displacement" "C/mm2" Reason: b-coefficient Energistics:1000000 XOM:1
 "mmHg(0C)","Unit symbol not found"
 "torr","Coefficient issues:b-coefficient Energistics:101325 XOM:133.3224; c-coefficient Energistics:760 XOM:1"
 "umHg(0C)","Unit symbol not found"
-"inHg(32F)","Coefficient issues:b-coefficient Energistics:3386.38 XOM:3386.388667"
+"draft" "cmH2O(4degC)" Reason: 'cmH2O(4degC)' mapped to Energistics 'cmH2O[4degC]'
+"draft" "inH2O(39.2F)" Reason: 'inH2O(39.2F)' mapped to Energistics 'inH2O[39degF]'
+"draft" "inH2O(60F)" Reason: 'inH2O(60F)' mapped to Energistics 'inH2O[60degF]'
+"inHg(32F)","Coefficient issues:'inHg(32F)' mapped to Energistics 'inHg[32degF]'; b-coefficient Energistics:3386.38 XOM:3386.388667"
+"draft" "inHg(60F)" Reason: 'inHg(60F)' mapped to Energistics 'inHg[60degF]'
 "psia","Unit symbol not found"
 "a","Coefficient issues:b-coefficient Energistics:31557600 XOM:31558150"
 "Ga","Unit symbol not found"
 "MY","Unit symbol not found"
 "yr(100k)","Unit symbol not found"
 "lbf/in2","Unit symbol not found"
-"cal","Coefficient issues:b-coefficient Energistics:4.1868 XOM:4.184"
+"electric polarization" "C/cm2" Reason: b-coefficient Energistics:10000 XOM:1
+"electric polarization" "C/mm2" Reason: b-coefficient Energistics:1000000 XOM:1
+"energy" "Btu" Reason: 'Btu' mapped to Energistics 'Btu[IT]'
+"cal","Coefficient issues:'cal' mapped to Energistics 'cal[IT]'; b-coefficient Energistics:4.1868 XOM:4.184"
 "ch.h","Unit symbol not found"
 "Chu","Unit symbol not found"
 "CV.h","Unit symbol not found"
 "ft.lbf","Unit symbol not found"
 "hp.hr","Unit symbol not found"
+"energy" "kcal" Reason: 'kcal' mapped to Energistics 'kcal[th]'
 "quad","Coefficient issues:b-coefficient Energistics:1.05505585262e+18 XOM:1.055056e+18"
 "tonfUS.ft","Unit symbol not found"
 "tonfUS.mi","Unit symbol not found"
 "thermIT","Unit symbol not found"
+"energy per mass" "Btu/lbm" Reason: 'Btu/lbm' mapped to Energistics 'Btu[IT]/lbm'
+"energy per mass" "cal/g" Reason: 'cal/g' mapped to Energistics 'cal[th]/g'
+"energy per mass" "kcal/kg" Reason: 'kcal/kg' mapped to Energistics 'kcal[th]/kg'
+"energy per volume" "kcal/m3" Reason: 'kcal/m3' mapped to Energistics 'kcal[th]/m3'
 "ft.lbf/bbl","Unit symbol not found"
 "thermIT/galUK","Unit symbol not found"
+"flow rate mass basis" "lbm/min" Reason: b-coefficient Energistics:0.45359237 XOM:0.007559873
 "Mlbm/yr","Unit symbol not found"
 "t/a","Coefficient issues:c-coefficient Energistics:31557600 XOM:31558150"
 "lbmole/s","Unit symbol not found"
 "lbmole/h","Unit symbol not found"
 "mol/day","Unit symbol not found"
 "lbmole/d","Unit symbol not found"
+"flow rate per area mass basis" "kg/m2.s" Reason: 'kg/m2.s' mapped to Energistics 'kg/(m2.s)'
 "lbm/h.ft2","Unit symbol not found"
 "lbm/s.ft2","Unit symbol not found"
 "lbmole/s.ft2","Unit symbol not found"
 "lbmole/h.ft2","Unit symbol not found"
+"flow rate per area mole basis" "mol/m2.s" Reason: 'mol/m2.s' mapped to Energistics 'mol/(s.m2)'
+"flow rate per area volume basis" "ft3/min.ft2" Reason: 'ft3/min.ft2' mapped to Energistics 'ft3/(min.ft2)'
+"flow rate per area volume basis" "ft3/s.ft2" Reason: 'ft3/s.ft2' mapped to Energistics 'ft3/(s.ft2)'
 "galUK/hr.ft2","Unit symbol not found"
 "galUK/hr.in2","Unit symbol not found"
 "galUK/min.ft2","Unit symbol not found"
 "galUS/hr.ft2","Unit symbol not found"
 "galUS/hr.in2","Unit symbol not found"
 "galUS/min.ft2","Unit symbol not found"
+"flow rate per area volume basis" "m3/s.m2" Reason: 'm3/s.m2' mapped to Energistics 'm3/(s.m2)'
+"flow rate per length mass basis" "kg/m.s" Reason: 'kg/m.s' mapped to Energistics 'kg/(m.s)'
 "galUK/min.ft","Unit symbol not found"
 "galUS/hr.ft","Unit symbol not found"
 "galUS/hr.in","Unit symbol not found"
@@ -111,13 +175,17 @@
 "kbbl/d","Unit symbol not found"
 "galUS/d","Unit symbol not found"
 "k-m3/d","Unit symbol not found"
+"fluid stress" "kgf/mm2" Reason: b-coefficient Energistics:9806650 XOM:9.80665
 "psf","Unit symbol not found"
+"fluid stress" "psi" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
 "hlbf","Unit symbol not found"
 "tonfUK","Unit symbol not found"
 "tonfUS","Unit symbol not found"
 "MT","Unit symbol not found"
 "tonfUK.ft2","Unit symbol not found"
 "tonfUS.ft2","Unit symbol not found"
+"force large" "klbf" Reason: b-coefficient Energistics:4448.2216152605 XOM:4.4482216152605
+"force per length" "kgf/cm" Reason: b-coefficient Energistics:980.665 XOM:9.80665
 "tonfUK/ft","Unit symbol not found"
 "tonfUS/ft","Unit symbol not found"
 "c/s","Unit symbol not found"
@@ -134,6 +202,12 @@
 "gGas","Unit symbol not found"
 "galUK/kbbl","Unit symbol not found"
 "galUS/kbbl","Unit symbol not found"
+"gas unit" "m3/ha.m" Reason: 'm3/ha.m' mapped to Energistics 'm3/(ha.m)'
+"gas unit" "permil" Reason: 'permil' mapped to Energistics 'ppk'
+"gas unit" "volpercent" Reason: 'volpercent' mapped to Energistics '%[vol]'
+"gas unit" "volppm" Reason: 'volppm' mapped to Energistics 'ppm[vol]'
+"gas unit" "wtpercent" Reason: 'wtpercent' mapped to Energistics '%[mass]'
+"gas unit" "wtppm" Reason: 'wtppm' mapped to Energistics 'ppm[mass]'
 "mseca","Unit symbol not found"
 "grad","Unit symbol not found"
 "BTU/ft^3-degR","Unit symbol not found"
@@ -141,33 +215,87 @@
 "Btu/hr.ft2","Unit symbol not found"
 "Btu/s.ft2","Unit symbol not found"
 "cal/h.cm2","Unit symbol not found"
+"heat flow unit" "ucal/s.cm2" Reason: 'ucal/s.cm2' mapped to Energistics 'ucal[th]/(s.cm2)'
 "cal/h.cm3","Unit symbol not found"
+"heat generation unit" "cal/s.cm3" Reason: 'cal/s.cm3' mapped to Energistics 'cal[th]/(s.cm3)'
 "Btu/hr.ft3","Unit symbol not found"
 "Btu/s.ft3","Unit symbol not found"
+"heat release rate" "cal/s.cm3" Reason: 'cal/s.cm3' mapped to Energistics 'cal[th]/(s.cm3)'
 "Btu/hr.ft2.degF","Unit symbol not found"
 "Btu/hr.ft2.degR","Unit symbol not found"
 "Btu/hr.m2.degC","Unit symbol not found"
 "Btu/s.ft2.degF","Unit symbol not found"
 "cal/h.cm2.degC","Unit symbol not found"
+"heat transfer coefficient" "cal/s.cm2.degC" Reason: 'cal/s.cm2.degC' mapped to Energistics 'cal[th]/(s.cm2.deltaC)'
+"heat transfer coefficient" "kJ/h.m2.K" Reason: 'kJ/h.m2.K' mapped to Energistics 'kJ/(h.m2.deltaK)'
+"heat transfer coefficient" "kW/m2.K" Reason: 'kW/m2.K' mapped to Energistics 'kW/(m2.deltaK)'
+"heat transfer coefficient" "W/m2.K" Reason: 'W/m2.K' mapped to Energistics 'W/(m2.deltaK)'
+"illuminance" "footcandle" Reason: b-coefficient Energistics:1 XOM:10.76391
+"illumination" "footcandle" Reason: b-coefficient Energistics:1 XOM:10.76391
+"inflow performance ratio" "psi.d/bbl" Reason: b-coefficient Energistics:384326.3475585072 XOM:3746884494.13744
+"latent heat" "Btu/lbm" Reason: 'Btu/lbm' mapped to Energistics 'Btu[IT]/lbm'
+"latent heat" "cal/g" Reason: 'cal/g' mapped to Energistics 'cal[th]/g'
+"latent heat" "cal/kg" Reason: 'cal/kg' mapped to Energistics 'cal[th]/kg'
+"length" "chSe" Reason: 'chSe' mapped to Energistics 'chain[Se]'
 "ftCla","Unit symbol not found"
 "ftMA","Unit symbol not found"
+"length" "ftUS" Reason: 'ftUS' mapped to Energistics 'ft[US]'
 "lkCla","Unit symbol not found"
+"length" "lkSe" Reason: 'lkSe' mapped to Energistics 'link[Se]'
+"length" "mGer" Reason: 'mGer' mapped to Energistics 'm[Ger]'
+"length" "miUS" Reason: 'miUS' mapped to Energistics 'mi[US]'
+"length" "nautmi" Reason: 'nautmi' mapped to Energistics 'mi[naut]'
 "ydIm","Unit symbol not found"
+"length" "ydInd" Reason: 'ydInd' mapped to Energistics 'yd[Ind]'
+"length" "ydSe" Reason: 'ydSe' mapped to Energistics 'yd[Se]'
+"length chSe only" "chSe" Reason: 'chSe' mapped to Energistics 'chain[Se]'
+"length earth surface" "chSe" Reason: 'chSe' mapped to Energistics 'chain[Se]'
+"length earth surface" "ftUS" Reason: 'ftUS' mapped to Energistics 'ft[US]'
+"length earth surface" "lkSe" Reason: 'lkSe' mapped to Energistics 'link[Se]'
+"length earth surface" "mGer" Reason: 'mGer' mapped to Energistics 'm[Ger]'
+"length earth surface" "miUS" Reason: 'miUS' mapped to Energistics 'mi[US]'
+"length earth surface" "nautmi" Reason: 'nautmi' mapped to Energistics 'mi[naut]'
+"length earth surface" "ydInd" Reason: 'ydInd' mapped to Energistics 'yd[Ind]'
+"length earth surface" "ydSe" Reason: 'ydSe' mapped to Energistics 'yd[Se]'
+"length ftUS only" "ftUS" Reason: 'ftUS' mapped to Energistics 'ft[US]'
 "ga","Unit symbol not found"
+"length mGer only" "mGer" Reason: 'mGer' mapped to Energistics 'm[Ger]'
+"length midrange" "chSe" Reason: 'chSe' mapped to Energistics 'chain[Se]'
+"length midrange" "ftUS" Reason: 'ftUS' mapped to Energistics 'ft[US]'
+"length midrange" "lkSe" Reason: 'lkSe' mapped to Energistics 'link[Se]'
+"length midrange" "mGer" Reason: 'mGer' mapped to Energistics 'm[Ger]'
+"length midrange" "ydInd" Reason: 'ydInd' mapped to Energistics 'yd[Ind]'
+"length midrange" "ydSe" Reason: 'ydSe' mapped to Energistics 'yd[Se]'
+"length per temperature" "ft/degF" Reason: 'ft/degF' mapped to Energistics 'ft/deltaF'
+"length per temperature" "m/K" Reason: 'm/K' mapped to Energistics 'm/deltaK'
 "ft/bbl","Coefficient issues:b-coefficient Energistics:0.3048 XOM:1.917134; c-coefficient Energistics:0.158987294928 XOM:1"
+"length per volume" "ft/ft3" Reason: b-coefficient Energistics:1 XOM:10.76391
 "ft/galUS","Unit symbol not found"
 "32nds","Unit symbol not found"
+"length ydInd only" "ydInd" Reason: 'ydInd' mapped to Energistics 'yd[Ind]'
+"length ydSe only" "ydSe" Reason: 'ydSe' mapped to Energistics 'yd[Se]'
+"light exposure" "footcandle.s" Reason: b-coefficient Energistics:1 XOM:10.76391
+"linear thermal expansion" "1/K" Reason: '1/K' mapped to Energistics '1/deltaK'
+"linear thermal expansion" "in/in.degF" Reason: 'in/in.degF' mapped to Energistics 'in/(in.deltaF)'
+"linear thermal expansion" "m/m.K" Reason: 'm/m.K' mapped to Energistics 'm/(m.deltaK)'
+"linear thermal expansion" "mm/mm.K" Reason: 'mm/mm.K' mapped to Energistics 'mm/(mm.deltaK)'
 "gLiquid","Unit symbol not found"
+"magnetic field strength" "Oe" Reason: b-coefficient Energistics:1000 XOM:79.57747
 "cwtUK","Unit symbol not found"
 "cwtUS","Unit symbol not found"
 "oz(av)","Unit symbol not found"
 "oz(troy)","Unit symbol not found"
 "sack94","Unit symbol not found"
+"mass per area" "lbm/ft2" Reason: b-coefficient Energistics:0.45359237 XOM:4.882428
+"mass per length" "lbm/ft" Reason: b-coefficient Energistics:0.45359237 XOM:1.488164
 "kg/m3.d","Unit symbol not found"
 "kg/m3.s","Unit symbol not found"
 "g/cm3.d","Unit symbol not found"
 "lbm/ft3.d","Unit symbol not found"
 "ft3/d.ft.psi","Unit symbol not found"
+"mobility" "m2/d.kPa" Reason: 'm2/d.kPa' mapped to Energistics 'm2/(kPa.d)'
+"mobility" "m2/Pa.s" Reason: 'm2/Pa.s' mapped to Energistics 'm2/(Pa.s)'
+"mobility" "mD/cP" Reason: b-coefficient Energistics:1e-12 XOM:9.86923266716013
 "mD/Pa.s","Unit symbol not found"
 "psi/Mscf","Unit symbol not found"
 "psi/kscf","Unit symbol not found"
@@ -175,6 +303,10 @@
 "(dyne/cm)4/gcm3","Unit symbol not found"
 "(N/m)4/kg.m3","Unit symbol not found"
 "N4/kg.m7","Unit symbol not found"
+"per area" "1/km2" Reason: b-coefficient Energistics:1e-06 XOM:1
+"per mass" "1/lbm" Reason: b-coefficient Energistics:1 XOM:2.20462247603796
+"permeability" "D" Reason: b-coefficient Energistics:1e-12 XOM:9.86923266716013
+"permeability" "mD" Reason: b-coefficient Energistics:1e-15 XOM:9.86923266716013
 "D.ft","Coefficient issues:c-coefficient Energistics:1.01325 XOM:1"
 "D.m","Coefficient issues:c-coefficient Energistics:1.01325 XOM:1"
 "mD.ft","Coefficient issues:c-coefficient Energistics:1.01325 XOM:1"
@@ -191,25 +323,49 @@
 "Btu/s","Unit symbol not found"
 "ch","Unit symbol not found"
 "CV","Unit symbol not found"
+"power" "ehp" Reason: 'ehp' mapped to Energistics 'hp[elec]'
 "EJ/a","Coefficient issues:b-coefficient Energistics:1e+18 XOM:31687540000; c-coefficient Energistics:31557600 XOM:1"
 "erg/a","Coefficient issues:c-coefficient Energistics:31557600 XOM:31558150"
 "ft.lbf/min","Unit symbol not found"
 "ft.lbf/s","Unit symbol not found"
+"power" "hhp" Reason: 'hhp' mapped to Energistics 'hp[hyd]'
 "kcal/h","Unit symbol not found"
+"power per area" "hp/in2" Reason: b-coefficient Energistics:745.6998715822702 XOM:1155837.11
+"power per area" "ucal/s.cm2" Reason: 'ucal/s.cm2' mapped to Energistics 'ucal[th]/(s.cm2)'
 "kW/mm2","Unit symbol not found"
 "atm(g)","Unit symbol not found"
 "bar(g)","Unit symbol not found"
 "kPa(g)","Unit symbol not found"
+"pressure" "cmH2O(4degC)" Reason: 'cmH2O(4degC)' mapped to Energistics 'cmH2O[4degC]'
+"pressure" "inH2O(39.2F)" Reason: 'inH2O(39.2F)' mapped to Energistics 'inH2O[39degF]'
+"pressure" "inH2O(60F)" Reason: 'inH2O(60F)' mapped to Energistics 'inH2O[60degF]'
+"pressure" "inHg(60F)" Reason: 'inHg(60F)' mapped to Energistics 'inHg[60degF]'
 "Pa(g)","Unit symbol not found"
+"pressure" "psi" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
 "psig","Unit symbol not found"
+"pressure atmospheric" "cmH2O(4degC)" Reason: 'cmH2O(4degC)' mapped to Energistics 'cmH2O[4degC]'
+"pressure atmospheric" "inH2O(39.2F)" Reason: 'inH2O(39.2F)' mapped to Energistics 'inH2O[39degF]'
+"pressure atmospheric" "inH2O(60F)" Reason: 'inH2O(60F)' mapped to Energistics 'inH2O[60degF]'
+"pressure atmospheric" "inHg(60F)" Reason: 'inHg(60F)' mapped to Energistics 'inHg[60degF]'
+"pressure change" "psi" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
+"pressure gradient" "psi/m" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
+"pressure gradient" "psi/ft" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
 "psi/hft","Unit symbol not found"
+"pressure gradient change" "psi/ft" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
 "bar/min","Unit symbol not found"
 "kPa/s","Unit symbol not found"
+"pressure per time" "psi2/cP" Reason: b-coefficient Energistics:19.78667553847073 XOM:47537678088.0081
 "psi/hour","Unit symbol not found"
 "bbl/d.psi","Unit symbol not found"
+"productivity index" "m3/d.kPa" Reason: 'm3/d.kPa' mapped to Energistics 'm3/(kPa.d)'
 "m3/kPa.s","Unit symbol not found"
+"productivity index" "m3/Pa.s" Reason: 'm3/Pa.s' mapped to Energistics 'm3/(Pa.s)'
+"pseudopressure" "psi2/cP" Reason: b-coefficient Energistics:19.78667553847073 XOM:47537678088.0081
 "ccps","Unit symbol not found"
 "Mcf/d","Unit symbol not found"
+"pump rate midrange" "L/min" Reason: b-coefficient Energistics:0.001 XOM:1
+"radiance" "W/m2.sr" Reason: 'W/m2.sr' mapped to Energistics 'W/(m2.sr)'
+"radioactivity" "curie" Reason: 'curie' mapped to Energistics 'Ci'
 "min/ft","Coefficient issues:a-coefficient Energistics:0 XOM:1; b-coefficient Energistics:60 XOM:0; c-coefficient Energistics:0.3048 XOM:196.850393700787"
 "min/m","Coefficient issues:a-coefficient Energistics:0 XOM:1; b-coefficient Energistics:60 XOM:0; c-coefficient Energistics:1 XOM:0"
 "spm","Unit symbol not found"
@@ -217,19 +373,50 @@
 "1/Poise","Unit symbol not found"
 "1/mPa-s","Unit symbol not found"
 "1/Pa-s","Unit symbol not found"
+"slowness" "ms/in" Reason: b-coefficient Energistics:0.001 XOM:1
+"specific entropy" "Btu/lbm.degF" Reason: 'Btu/lbm.degF' mapped to Energistics 'Btu[IT]/(lbm.deltaF)'
+"specific entropy" "Btu/lbm.degR" Reason: 'Btu/lbm.degR' mapped to Energistics 'Btu[IT]/(lbm.deltaR)'
+"specific entropy" "cal/g.K" Reason: 'cal/g.K' mapped to Energistics 'cal[th]/(g.deltaK)'
+"specific entropy" "J/g.K" Reason: 'J/g.K' mapped to Energistics 'J/(g.deltaK)'
+"specific entropy" "J/kg.K" Reason: 'J/kg.K' mapped to Energistics 'J/(kg.deltaK)'
+"specific entropy" "kcal/kg.degC" Reason: 'kcal/kg.degC' mapped to Energistics 'kcal[th]/(kg.deltaC)'
+"specific entropy" "kJ/kg.K" Reason: 'kJ/kg.K' mapped to Energistics 'kJ/(kg.deltaK)'
+"specific entropy" "kW.h/kg.degC" Reason: 'kW.h/kg.degC' mapped to Energistics 'kW.h/(kg.deltaC)'
+"specific fuel consumption mass" "kg/kW.h" Reason: 'kg/kW.h' mapped to Energistics 'kg/(kW.h)'
 "lbm/hp.h","Unit symbol not found"
 "dm3/kW.h","Unit symbol not found"
 "galUS/hp.h","Unit symbol not found"
+"specific fuel consumption volume" "m3/kW.h" Reason: 'm3/kW.h' mapped to Energistics 'm3/(kW.h)'
 "ptUK/hp.hr","Unit symbol not found"
+"specific heat capacity" "Btu/lbm.degF" Reason: 'Btu/lbm.degF' mapped to Energistics 'Btu[IT]/(lbm.deltaF)'
+"specific heat capacity" "Btu/lbm.degR" Reason: 'Btu/lbm.degR' mapped to Energistics 'Btu[IT]/(lbm.deltaR)'
+"specific heat capacity" "cal/g.K" Reason: 'cal/g.K' mapped to Energistics 'cal[th]/(g.deltaK)'
+"specific heat capacity" "J/g.K" Reason: 'J/g.K' mapped to Energistics 'J/(g.deltaK)'
+"specific heat capacity" "J/kg.K" Reason: 'J/kg.K' mapped to Energistics 'J/(kg.deltaK)'
+"specific heat capacity" "kcal/kg.degC" Reason: 'kcal/kg.degC' mapped to Energistics 'kcal[th]/(kg.deltaC)'
+"specific heat capacity" "kJ/kg.K" Reason: 'kJ/kg.K' mapped to Energistics 'kJ/(kg.deltaK)'
+"specific heat capacity" "kW.h/kg.degC" Reason: 'kW.h/kg.degC' mapped to Energistics 'kW.h/(kg.deltaC)'
+"specific heat capacity mass" "J/kg.K" Reason: 'J/kg.K' mapped to Energistics 'J/(kg.deltaK)'
+"specific heat capacity mass" "kJ/kg.K" Reason: 'kJ/kg.K' mapped to Energistics 'kJ/(kg.deltaK)'
+"specific heat capacity mass" "Btu/lbm.degF" Reason: 'Btu/lbm.degF' mapped to Energistics 'Btu[IT]/(lbm.deltaF)'
+"specific heat capacity mole" "cal/mol.degC" Reason: 'cal/mol.degC' mapped to Energistics 'cal[th]/(mol.deltaC)'
+"specific heat capacity mole" "Btu/lbmole.F" Reason: 'Btu/lbmole.F' mapped to Energistics 'Btu[IT]/(lbmol.deltaF)'
+"specific heat capacity mole" "kJ/kmol.K" Reason: 'kJ/kmol.K' mapped to Energistics 'kJ/(kmol.deltaK)'
+"specific heat capacity mole" "J/mol.K" Reason: 'J/mol.K' mapped to Energistics 'J/(mol.deltaK)'
 "J/m3.K","Unit symbol not found"
 "Btu/ft3.degF","Unit symbol not found"
 "kJ/m3.K","Unit symbol not found"
+"specific impact energy" "lbf.ft/in2" Reason: b-coefficient Energistics:1.3558179483314 XOM:2101.522
 "bbl/cP.d.psi","Unit symbol not found"
 "m3/cP.d.kPa","Unit symbol not found"
 "m3/cP.Pa.s","Unit symbol not found"
 "m3/Pa2.s2","Unit symbol not found"
+"specific volume mass gas" "ft3/lbm" Reason: b-coefficient Energistics:0.028316846592 XOM:0.06242796
+"specific volume mass liquid" "ft3/lbm" Reason: b-coefficient Energistics:0.028316846592 XOM:0.06242796
 "galUK/lbm","Unit symbol not found"
 "galUS/lbm","Unit symbol not found"
+"specific volume mole" "L/mol" Reason: b-coefficient Energistics:0.001 XOM:1
+"specific volume mole" "m3/kmol" Reason: b-coefficient Energistics:0.001 XOM:1
 "bbl/lbmole","Unit symbol not found"
 "kscf","Unit symbol not found"
 "Mscf","Unit symbol not found"
@@ -286,48 +473,79 @@
 "stb/acre","Unit symbol not found"
 "Mstb/acre.ft","Unit symbol not found"
 "scf/bbl","Unit symbol not found"
+"stress" "kgf/mm2" Reason: b-coefficient Energistics:9806650 XOM:9.80665
+"stress" "lbf/ft2" Reason: b-coefficient Energistics:4.4482216152605 XOM:47.88026
+"stress" "psi" Reason: b-coefficient Energistics:4.4482216152605 XOM:6894.75729316836
 "tonfUS/ft2","Unit symbol not found"
 "tonfUS/in2","Unit symbol not found"
 "lbf/hft2","Unit symbol not found"
+"temperature change" "ddegC" Reason: 'ddegC' mapped to Energistics 'deltaC'
+"temperature change" "ddegF" Reason: 'ddegF' mapped to Energistics 'deltaF'
+"temperature change" "ddegK" Reason: 'ddegK' mapped to Energistics 'deltaK'
+"temperature change" "ddegR" Reason: 'ddegR' mapped to Energistics 'deltaR'
 "degC/hm","Unit symbol not found"
+"temperature gradient" "degC/km" Reason: 'degC/km' mapped to Energistics 'deltaC/km'
+"temperature gradient" "degC/m" Reason: 'degC/m' mapped to Energistics 'deltaC/m'
 "degF/ft","Unit symbol not found"
 "degF/hft","Unit symbol not found"
+"temperature gradient" "K/m" Reason: 'K/m' mapped to Energistics 'deltaK/m'
+"temperature gradient" "mK/m" Reason: 'mK/m' mapped to Energistics 'deltaK/km'
+"temperature per length" "degC/km" Reason: 'degC/km' mapped to Energistics 'deltaC/km'
+"temperature per length" "degC/m" Reason: 'degC/m' mapped to Energistics 'deltaC/m'
+"temperature per length" "K/m" Reason: 'K/m' mapped to Energistics 'deltaK/m'
+"temperature per length" "mK/m" Reason: 'mK/m' mapped to Energistics 'deltaK/km'
 "Btu.in/hr.ft2.F","Unit symbol not found"
 "Btu/hr.ft.degF","Unit symbol not found"
 "cal/h.cm.degC","Unit symbol not found"
+"thermal conductivity" "cal/s.cm.degC" Reason: 'cal/s.cm.degC' mapped to Energistics 'cal[th]/(s.cm.deltaC)'
 "kcal/h.m.degC","Unit symbol not found"
+"thermal conductivity" "W/m.K" Reason: 'W/m.K' mapped to Energistics 'W/(m.deltaK)'
 "J/s.m.K","Unit symbol not found"
 "kJ/d.m.K","Unit symbol not found"
 "degC.m2.h/kcal","Unit symbol not found"
 "degF.ft2.h/Btu","Unit symbol not found"
+"thermal resistance" "K.m2/kW" Reason: 'K.m2/kW' mapped to Energistics 'deltaK.m2/kW'
+"thermal resistance" "K.m2/W" Reason: 'K.m2/W' mapped to Energistics 'deltaK.m2/W'
+"time scale" "ms/in" Reason: b-coefficient Energistics:0.001 XOM:1
 "klbf.in","Unit symbol not found"
 "bbl.cP/d.psi","Unit symbol not found"
 "bbl/d.ft.psi","Unit symbol not found"
+"unit productivity index" "m2/d.kPa" Reason: 'm2/d.kPa' mapped to Energistics 'm2/(kPa.d)'
+"unit productivity index" "m2/Pa.s" Reason: 'm2/Pa.s' mapped to Energistics 'm2/(Pa.s)'
+"unit productivity index" "mD/cP" Reason: b-coefficient Energistics:1e-12 XOM:9.86923266716013
 "$","Unit symbol not found"
 "k$","Unit symbol not found"
 "M$","Unit symbol not found"
 "B$","Unit symbol not found"
 "T$","Unit symbol not found"
+"viscosity funnel" "s/L" Reason: b-coefficient Energistics:1000 XOM:1
 "s/qtUS","Unit symbol not found"
 "acre.ft","Coefficient issues:b-coefficient Energistics:19119006720 XOM:1233.489; c-coefficient Energistics:15499969 XOM:1"
-"bcf","Coefficient issues:b-coefficient Energistics:28316846.592 XOM:28316850"
+"bcf","Coefficient issues:'bcf' mapped to Energistics '1E9 ft3'; b-coefficient Energistics:28316846.592 XOM:28316850"
 "fl ozUK","Unit symbol not found"
 "fl ozUS","Unit symbol not found"
+"volume" "galUK" Reason: 'galUK' mapped to Energistics 'gal[UK]'
+"volume" "galUS" Reason: 'galUS' mapped to Energistics 'gal[US]'
 "kbbl","Unit symbol not found"
 "kcf","Unit symbol not found"
 "Mbbl","Unit symbol not found"
-"Mcf","Coefficient issues:b-coefficient Energistics:28.316846592 XOM:28316.85"
+"Mcf","Coefficient issues:'Mcf' mapped to Energistics '1000 ft3'; b-coefficient Energistics:28.316846592 XOM:28316.85"
 "ptUS","Unit symbol not found"
 "qtUK","Unit symbol not found"
 "qtUS","Unit symbol not found"
-"tcf","Coefficient issues:b-coefficient Energistics:28316846592 XOM:28316850000"
+"tcf","Coefficient issues:'tcf' mapped to Energistics '1E12 ft3'; b-coefficient Energistics:28316846592 XOM:28316850000"
 "k-m3","Unit symbol not found"
+"volume density of charge" "C/mm3" Reason: b-coefficient Energistics:1000000000 XOM:1
+"volume flow rate per unit time" "bbl/d2" Reason: b-coefficient Energistics:0.158987294928 XOM:2.12978e-11
 "bbl/hr2","Unit symbol not found"
 "galUK/hr2","Unit symbol not found"
 "galUK/min2","Unit symbol not found"
 "galUS/hr2","Unit symbol not found"
 "galUS/min2","Unit symbol not found"
 "m3/h2","Unit symbol not found"
+"volume liquid" "galUK" Reason: 'galUK' mapped to Energistics 'gal[UK]'
+"volume liquid" "galUS" Reason: 'galUS' mapped to Energistics 'gal[US]'
+"volume liquid large" "galUS" Reason: 'galUS' mapped to Energistics 'gal[US]'
 "gal/sack94","Unit symbol not found"
 "m3/sack94","Unit symbol not found"
 "ml","Unit symbol not found"
@@ -335,6 +553,7 @@
 "m3/scm","Unit symbol not found"
 "bbl/h-rpm","Unit symbol not found"
 "m3/h-rpm","Unit symbol not found"
+"volume per mass" "ft3/lbm" Reason: b-coefficient Energistics:0.028316846592 XOM:0.06242796
 "galUS/tonUK","Unit symbol not found"
 "galUS/tonUS","Unit symbol not found"
 "ft3/sack94","Unit symbol not found"
@@ -346,6 +565,23 @@
 "bbl/kscf","Unit symbol not found"
 "ft3/stb","Unit symbol not found"
 "ml/scm","Unit symbol not found"
+"volume per volume" "m3/ha.m" Reason: 'm3/ha.m' mapped to Energistics 'm3/(ha.m)'
+"volume per volume" "volpercent" Reason: 'volpercent' mapped to Energistics '%[vol]'
+"volume per volume" "volppm" Reason: 'volppm' mapped to Energistics 'ppm[vol]'
+"volume ratio gas" "volpercent" Reason: 'volpercent' mapped to Energistics '%[vol]'
+"volume ratio gas" "volppm" Reason: 'volppm' mapped to Energistics 'ppm[vol]'
 "ml/galUS","Unit symbol not found"
+"volume ratio liquid" "volpercent" Reason: 'volpercent' mapped to Energistics '%[vol]'
+"volume ratio liquid" "volppm" Reason: 'volppm' mapped to Energistics 'ppm[vol]'
+"volume ratio liquid" "m3/ha.m" Reason: 'm3/ha.m' mapped to Energistics 'm3/(ha.m)'
+"volume sample" "galUK" Reason: 'galUK' mapped to Energistics 'gal[UK]'
+"volume sample" "galUS" Reason: 'galUS' mapped to Energistics 'gal[US]'
 "Btu/hr.ft3.degF","Unit symbol not found"
 "Btu/s.ft3.degF","Unit symbol not found"
+"volumetric heat transfer coefficient" "kW/m3.K" Reason: 'kW/m3.K' mapped to Energistics 'kW/(m3.deltaK)'
+"volumetric heat transfer coefficient" "W/m3.K" Reason: 'W/m3.K' mapped to Energistics 'W/(m3.deltaK)'
+"volumetric thermal expansion" "1/degC" Reason: '1/degC' mapped to Energistics '1/deltaC'
+"volumetric thermal expansion" "1/degF" Reason: '1/degF' mapped to Energistics '1/deltaF'
+"volumetric thermal expansion" "1/degR" Reason: '1/degR' mapped to Energistics '1/deltaR'
+"volumetric thermal expansion" "1/K" Reason: '1/K' mapped to Energistics '1/deltaK'
+"work per length" "lbf.ft/in" Reason: b-coefficient Energistics:53.378659383126 XOM:1.355818
