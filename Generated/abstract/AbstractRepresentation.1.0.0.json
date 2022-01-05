@@ -135,6 +135,19 @@
           "Count"
         ]
       }
+    },
+    "LocalModelCompoundCrsID": {
+      "type": "string",
+      "title": "ID of the compound CRS where this representation is given",
+      "description": "Allow to link a local CRS with this representation",
+      "format": "uri-reference",
+      "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelCompoundCrs:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "LocalModelCompoundCrs"
+        }
+      ]
     }
   },
   "x-osdu-inheriting-from-kind": []

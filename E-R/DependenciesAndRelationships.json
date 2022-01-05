@@ -1422,6 +1422,13 @@
         "targetEntity": "IndexableElement",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LocalModelCompoundCrsID",
+        "targetEntity": "LocalModelCompoundCrs",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },
@@ -6530,6 +6537,37 @@
         "targetEntity": "BoundaryFeature",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ]
+  },
+  "LocalModelCompoundCrs.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0"
+    ],
+    "entity_name": "LocalModelCompoundCrs",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
