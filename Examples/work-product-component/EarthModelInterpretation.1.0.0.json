@@ -270,7 +270,7 @@
     "OlderPossibleAge": 100000000,
     "YoungerPossibleAge": 80000000,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
-    "FeatureID": "\"namespace:work-product-component--LocalModelFeature:01038741-3433-406B-9189-22B298C3E2A2:\"",
+    "FeatureID": "namespace:work-product-component--LocalModelFeature:01038741-3433-406B-9189-22B298C3E2A2:",
     "FeatureName": "Example FeatureName",
     "StructuralOrganizationInterpretationIDs": [
       "namespace:work-product-component--StructuralOrganizationInterpretation:71008741-3433-406B-9189-22B298C3E2D2:",
@@ -279,7 +279,7 @@
     "WellboreCollectionIDs": [
       "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
-    "StratigraphicColumnID": "\"namespace:work-product-component--StratigraphicColumn:85348741-3433-406B-9189-22B298C3E2D6:\"",
+    "StratigraphicColumnID": "namespace:work-product-component--StratigraphicColumn:85348741-3433-406B-9189-22B298C3E2D6:",
     "GeologicUnitOccurrenceInterpretationIDs": [
       "namespace:work-product-component--GeologicUnitOccurrenceInterpretation:90008741-3433-406B-9189-22B298C3E2D2:",
       "namespace:work-product-component--GeologicUnitOccurrenceInterpretation:11008888-3433-406B-9189-33B298F3E2D4:"

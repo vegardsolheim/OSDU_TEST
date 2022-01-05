@@ -5803,8 +5803,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractInterpretation.1.0.0",
-      "AbstractGeologicUnitInterpretation.1.0.0"
+      "AbstractInterpretation.1.0.0"
     ],
     "entity_name": "GeologicUnitOccurrenceInterpretation",
     "group": "work-product-component",
@@ -5854,9 +5853,16 @@
       {
         "cardinality": "*",
         "name": "GeologicUnitInterpretationIDs[]",
-        "targetEntity": "AbstractGeologicUnitInterpretation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
+        "targetEntity": "RockFluidUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeologicUnitInterpretationIDs[]",
+        "targetEntity": "StratigraphicUnitInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },

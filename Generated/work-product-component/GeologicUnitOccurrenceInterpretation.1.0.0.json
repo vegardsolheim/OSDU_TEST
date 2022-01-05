@@ -134,13 +134,25 @@
             },
             "GeologicUnitInterpretationIDs": {
               "type": "array",
+              "title": "Geologic Unit Interpretation IDs",
               "description": "Lists the units observed",
               "example": [
                 "namespace:work-product-component--StratigraphicUnitInterpretation:90008741-3433-406B-9189-22B298C3E2D2:",
                 "namespace:work-product-component--StratigraphicUnitInterpretation:11008888-3433-406B-9189-33B298F3E2D4:"
               ],
               "items": {
-                "$ref": "../abstract/AbstractGeologicUnitInterpretation.1.0.0.json"
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-RockFluidUnitInterpretation|work-product-component\\-\\-StratigraphicUnitInterpretation):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "RockFluidUnitInterpretation"
+                  },
+                  {
+                    "GroupType": "work-product-component",
+                    "EntityType": "StratigraphicUnitInterpretation"
+                  }
+                ]
               }
             }
           },
