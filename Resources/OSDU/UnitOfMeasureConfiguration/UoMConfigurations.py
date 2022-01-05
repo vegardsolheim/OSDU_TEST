@@ -258,10 +258,9 @@ class ExxonMobilConfiguration(object):
             uni_msg = '"{}","{}"'.format(uc[self.UC_SYM], msg)
             if uni_id is None and uc_us not in skipped_un:
                 skipped_un.append(uc_us)
-            if uni_id is None and uni_msg not in unit_issues:
+            if (uni_id is None and uni_msg not in unit_issues) or \
+                    (uni_id is not None and msg != '' and uni_msg not in unit_issues):
                 unit_issues.append(uni_msg)
-            elif uni_id is not None and msg != '' and uc_us not in unit_issues:
-                unit_issues.append(uc_us)
         print('\nThe following {} unit collections did not match an energistics code:'
               '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
         print('\nThe following {} unit units did not resolve to an energistics unit:'
