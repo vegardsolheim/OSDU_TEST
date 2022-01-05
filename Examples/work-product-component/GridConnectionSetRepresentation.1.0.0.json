@@ -269,6 +269,7 @@
         "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
       }
     ],
+    "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ConnectionCount": 10000,
     "GridRepresentationIDs": [
       "namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:"

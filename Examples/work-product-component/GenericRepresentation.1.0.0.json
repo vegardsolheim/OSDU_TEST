@@ -269,6 +269,7 @@
         "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
       }
     ],
+    "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "Role": "namespace:reference-data--RepresentationRole:FaultSticks:",
     "Type": "namespace:reference-data--RepresentationType:PolylineSet:",
     "ExtensionProperties": {}

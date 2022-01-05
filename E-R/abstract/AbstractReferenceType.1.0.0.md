@@ -86,7 +86,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [FacilityType.1.0.0](../reference-data/FacilityType.1.0.0.md) | allOf | one |  |
 | Included by | [FaultThrowType.1.0.0](../reference-data/FaultThrowType.1.0.0.md) | allOf | one |  |
 | Included by | [FeatureType.1.0.0](../reference-data/FeatureType.1.0.0.md) | allOf | one |  |
-| Included by | [FluidContactType.1.0.0](../reference-data/FluidContactType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPhaseType.1.0.0](../reference-data/FluidPhaseType.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPropertyFacetName.1.0.0](../reference-data/FluidPropertyFacetName.1.0.0.md) | allOf | one |  |
 | Included by | [FluidPropertyName.1.0.0](../reference-data/FluidPropertyName.1.0.0.md) | allOf | one |  |
@@ -102,7 +101,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [HorizonStratigraphicRoleType.1.0.0](../reference-data/HorizonStratigraphicRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
-| Included by | [InterpretationType.1.0.0](../reference-data/InterpretationType.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |  |
@@ -125,6 +123,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
 | Included by | [ObligationType.1.0.0](../reference-data/ObligationType.1.0.0.md) | allOf | one |  |
 | Included by | [OperatingEnvironment.1.0.0](../reference-data/OperatingEnvironment.1.0.0.md) | allOf | one |  |
+| Included by | [OrderingCriteriaType.1.0.0](../reference-data/OrderingCriteriaType.1.0.0.md) | allOf | one |  |
 | Included by | [OrganisationType.1.0.0](../reference-data/OrganisationType.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGContextType.1.0.0](../reference-data/PPFGContextType.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGCurveFamily.1.0.0](../reference-data/PPFGCurveFamily.1.0.0.md) | allOf | one |  |
@@ -146,7 +145,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |  |
 | Included by | [PropertyFieldRepresentationType.1.0.0](../reference-data/PropertyFieldRepresentationType.1.0.0.md) | allOf | one |  |
 | Included by | [PropertyNameType.1.0.0](../reference-data/PropertyNameType.1.0.0.md) | allOf | one |  |
-| Included by | [PropertyTableLookupType.1.0.0](../reference-data/PropertyTableLookupType.1.0.0.md) | allOf | one |  |
 | Included by | [PropertyType.1.0.0](../reference-data/PropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [ProspectType.1.0.0](../reference-data/ProspectType.1.0.0.md) | allOf | one |  |
 | Included by | [QualitativeSpatialAccuracyType.1.0.0](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md) | allOf | one |  |

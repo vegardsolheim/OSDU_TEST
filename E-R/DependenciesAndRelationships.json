@@ -3677,6 +3677,20 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeologicUnitOccurrenceInterpretationIDs[]",
+        "targetEntity": "GeologicUnitOccurrenceInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
         "cardinality": "*",
         "name": "RockFluidOrganizationInterpretationIDs[]",
         "targetEntity": "RockFluidOrganizationInterpretation",
@@ -4706,29 +4720,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFileCollection.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "FluidContactType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "FluidContactType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -5808,6 +5799,67 @@
       }
     ]
   },
+  "GeologicUnitOccurrenceInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractInterpretation.1.0.0",
+      "AbstractGeologicUnitInterpretation.1.0.0"
+    ],
+    "entity_name": "GeologicUnitOccurrenceInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankInterpretationID",
+        "targetEntity": "StratigraphicColumnRankInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrderingCriteriaTypeID",
+        "targetEntity": "OrderingCriteriaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "GeologicUnitInterpretationIDs[]",
+        "targetEntity": "AbstractGeologicUnitInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "GeologicUnitShapeType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -6308,29 +6360,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--InterpolationMethod:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "InterpretationType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "InterpretationType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--InterpretationType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -7130,6 +7159,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "OrderingCriteriaType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "OrderingCriteriaType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--OrderingCriteriaType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -8080,29 +8132,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--PropertyNameType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "PropertyTableLookupType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "PropertyTableLookupType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--PropertyTableLookupType:1.0.0",
     "relations": [
       {
         "cardinality": "1",

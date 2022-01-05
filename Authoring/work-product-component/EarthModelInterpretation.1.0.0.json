@@ -22,12 +22,17 @@
           "type": "string",
           "title": "Feature ID",
           "description": "Reference to the local model feature the interpretation refers to.",
+          "example": "\"namespace:work-product-component--LocalModelFeature:01038741-3433-406B-9189-22B298C3E2A2:\"",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "StructuralOrganizationInterpretationIDs": {
           "type": "array",
-          "title": "Structural Organization Interpretation Ids",
+          "title": "Structural Organization Interpretation IDs",
           "description": "The references to  StructuralOrganizationInterpretationIDs belonging to this model.",
+          "example": [
+            "namespace:work-product-component--StructuralOrganizationInterpretation:71008741-3433-406B-9189-22B298C3E2D2:",
+            "namespace:work-product-component--StructuralOrganizationInterpretation:16508888-3433-406B-9189-33B298F3E2D4:"
+          ],
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StructuralOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
@@ -35,7 +40,7 @@
         },
         "WellboreCollectionIDs": {
           "type": "array",
-          "title": "Wellbore Collection Ids",
+          "title": "Wellbore Collection IDs",
           "description": "References to PersistableCollections containing Wellbores belonging to this model.",
           "items": {
             "type": "string",
@@ -45,20 +50,31 @@
         "StratigraphicColumnID": {
           "type": "string",
           "title": "Stratigraphic Column ID",
-          "description": "The reference to the model's StratigraphicColumn."
+          "description": "The reference to the model's StratigraphicColumn.",
+          "example": "\"namespace:work-product-component--StratigraphicColumn:85348741-3433-406B-9189-22B298C3E2D6:\"",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicColumn:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "GeologicUnitOccurrenceInterpretationIDs": {
           "type": "array",
           "title": "Geologic Unit Occurrence Interpretation IDs",
           "description": "References to Geologic Unit Occurrence Interpretations belonging to this model.",
+          "example": [
+            "namespace:work-product-component--GeologicUnitOccurrenceInterpretation:90008741-3433-406B-9189-22B298C3E2D2:",
+            "namespace:work-product-component--GeologicUnitOccurrenceInterpretation:11008888-3433-406B-9189-33B298F3E2D4:"
+          ],
           "items": {
-            "type": "string"
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-GeologicUnitOccurrenceInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "RockFluidOrganizationInterpretationIDs": {
           "type": "array",
           "title": "Rock Fluid Organization Interpretation IDs",
           "description": "References to Rock Fluid Organization Interpretation belonging to this model.",
+          "example": [
+            "namespace:work-product-component--RockFluidOrganizationInterpretation:33008741-3433-406B-9189-22B298C3E2F2:",
+            "namespace:work-product-component--RockFluidOrganizationInterpretation:22008888-3433-406B-9189-33B298F3E2H4:"
+          ],
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-RockFluidOrganizationInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"

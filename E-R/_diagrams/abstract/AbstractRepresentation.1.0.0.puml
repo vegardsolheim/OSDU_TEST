@@ -233,6 +233,62 @@ abstract class "AbstractRepresentation" <<abstract>>
    "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
    "CollectionPurpose" *-- "1" "AbstractReferenceType" : "allOf"
    "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
+   class "StratigraphicColumn" <<work-product-component>>
+   "EarthModelInterpretation" --> "1" "StratigraphicColumn" : "StratigraphicColumnID"
+   "StratigraphicColumn" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicColumn" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "StratigraphicColumnRankInterpretation" <<work-product-component>>
+   "StratigraphicColumn" --> "*" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationSet[]"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "StratigraphicRoleType" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "1" "StratigraphicRoleType" : "StratigraphicRoleType"
+   "StratigraphicRoleType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StratigraphicColumnRankUnitType" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "1" "StratigraphicColumnRankUnitType" : "StratigraphicColumnRankUnitType"
+   "StratigraphicColumnRankUnitType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StratigraphicUnitInterpretation" <<work-product-component>>
+   "StratigraphicColumnRankInterpretation" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicUnitInterpretationSet[]"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   class "LithologyType" <<reference-data>>
+   "AbstractGeologicUnitInterpretation" --> "1" "LithologyType" : "LithologyTypeID"
+   "LithologyType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "GeologicUnitShapeType" <<reference-data>>
+   "AbstractGeologicUnitInterpretation" --> "1" "GeologicUnitShapeType" : "GeologicUnitShapeTypeID"
+   "GeologicUnitShapeType" *-- "1" "AbstractReferenceType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   class "DepositionGeometryType" <<reference-data>>
+   "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
+   "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StratigraphicUnitType" <<reference-data>>
+   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
+   "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
+   class "SequenceStratigraphicSchemaType" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "1" "SequenceStratigraphicSchemaType" : "SequenceStratigraphicSchemaType"
+   "SequenceStratigraphicSchemaType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "ValueChainStatusType" <<reference-data>>
+   "StratigraphicColumn" --> "1" "ValueChainStatusType" : "ValueChainStatusType"
+   "ValueChainStatusType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StratigraphicColumnValidityAreaType" <<reference-data>>
+   "StratigraphicColumn" --> "1" "StratigraphicColumnValidityAreaType" : "StratigraphicColumnValidityAreaType"
+   "StratigraphicColumnValidityAreaType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "GeologicUnitOccurrenceInterpretation" : "GeologicUnitOccurrenceInterpretationIDs[]"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" --> "1" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationID"
+   class "OrderingCriteriaType" <<reference-data>>
+   "GeologicUnitOccurrenceInterpretation" --> "1" "OrderingCriteriaType" : "OrderingCriteriaTypeID"
+   "OrderingCriteriaType" *-- "1" "AbstractReferenceType" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" *-- "*" "AbstractGeologicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
    class "RockFluidOrganizationInterpretation" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDs[]"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -242,14 +298,7 @@ abstract class "AbstractRepresentation" <<abstract>>
    "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
    "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
-   class "LithologyType" <<reference-data>>
-   "AbstractGeologicUnitInterpretation" --> "1" "LithologyType" : "LithologyTypeID"
-   "LithologyType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "GeologicUnitShapeType" <<reference-data>>
-   "AbstractGeologicUnitInterpretation" --> "1" "GeologicUnitShapeType" : "GeologicUnitShapeTypeID"
-   "GeologicUnitShapeType" *-- "1" "AbstractReferenceType" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "FluidPhaseType" <<reference-data>>
@@ -267,21 +316,7 @@ abstract class "AbstractRepresentation" <<abstract>>
    "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
-   class "StratigraphicUnitInterpretation" <<work-product-component>>
    "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
-   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
-   class "DepositionGeometryType" <<reference-data>>
-   "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
-   "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "StratigraphicUnitType" <<reference-data>>
-   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
-   "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
-   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
-   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
    class "TimeSeries" <<work-product-component>>
@@ -291,6 +326,10 @@ abstract class "AbstractRepresentation" <<abstract>>
    class "IndexableElement" <<reference-data>>
    "AbstractRepresentation" --> "*" "IndexableElement" : "IndexableElementCount[].IndexableElementID"
    "IndexableElement" *-- "1" "AbstractReferenceType" : "allOf"
+   class "LocalModelCompoundCrs" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "LocalModelCompoundCrs" : "LocalModelCompoundCrsID"
+   "LocalModelCompoundCrs" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelCompoundCrs" *-- "1" "AbstractWorkProductComponent" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
