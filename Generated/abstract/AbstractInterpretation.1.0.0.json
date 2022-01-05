@@ -9,18 +9,16 @@
   "type": "object",
   "properties": {
     "OlderPossibleAge": {
-      "type": "integer",
+      "type": "number",
       "title": "OlderPossibleAge",
-      "description": "Represents the older possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
-      "example": 100000000,
-      "x-osdu-frame-of-reference": "UOM:geologic time"
+      "description": "Represents the older possible age for the horizon deposition. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
+      "example": 100
     },
     "YoungerPossibleAge": {
-      "type": "integer",
+      "type": "number",
       "title": "YoungerPossibleAge",
-      "description": "Represents the younger possible age for the horizon deposition. Expressed in Geological time, and value muse be positive.",
-      "example": 80000000,
-      "x-osdu-frame-of-reference": "UOM:geologic time"
+      "description": "Represents the younger possible age for the horizon deposition. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
+      "example": 80
     },
     "DomainTypeID": {
       "type": "string",

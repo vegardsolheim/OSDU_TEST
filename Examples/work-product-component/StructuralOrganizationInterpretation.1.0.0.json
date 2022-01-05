@@ -29,18 +29,7 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
-      "propertyNames": [
-        "OlderPossibleAge",
-        "YoungerPossibleAge"
-      ]
-    }
-  ],
+  "meta": [],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -267,8 +256,8 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "OlderPossibleAge": 100000000,
-    "YoungerPossibleAge": 80000000,
+    "OlderPossibleAge": 100.0,
+    "YoungerPossibleAge": 80.0,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:work-product-component--LocalModelFeature:LocalModelFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureName": "Example FeatureName",

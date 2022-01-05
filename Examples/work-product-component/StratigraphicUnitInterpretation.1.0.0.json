@@ -32,16 +32,6 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
-      "propertyNames": [
-        "OlderPossibleAge",
-        "YoungerPossibleAge"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
@@ -280,8 +270,8 @@
     "LithologyTypeID": "namespace:reference-data--LithologyType:sand:",
     "IsIntrusive": false,
     "GeologicUnitShapeTypeID": "namespace:reference-data--GeologicUnitShapeType:Delta:",
-    "OlderPossibleAge": 100000000,
-    "YoungerPossibleAge": 80000000,
+    "OlderPossibleAge": 100.0,
+    "YoungerPossibleAge": 80.0,
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureName": "Example FeatureName",
