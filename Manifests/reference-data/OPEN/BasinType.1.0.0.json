@@ -27,11 +27,12 @@
             "AliasName": "Arc-related Wrench (Ocean - Continent)"
           }
         ],
-        "Description": "Pullapart (strike slip) basin developed on margin of continental crust that is obliqely overriding subducting oceanic plate.",
+        "Description": "Pullapart (strike slip) basin developed on margin of continental crust that is obliquely overriding subducting oceanic plate.",
         "Code": "ArcWrenchOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Code": "ArcWrenchOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Code": "ForearcOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Code": "ForearcOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -163,7 +167,8 @@
         "Code": "ForearcPiggybackOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -196,7 +201,8 @@
         "Code": "ForearcPiggybackOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -225,10 +231,11 @@
             "AliasName": "Foreland Basin"
           }
         ],
-        "Description": "Basin developed immediately in front of advancing thrust or transpressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (eg thrust sheets).",
+        "Description": "Basin developed immediately in front of advancing thrust or transpressional strike slip belt by loading/depression of (continental) crust by overriding crustal material (e.g. thrust sheets).",
         "Code": "ForelandBasin",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -257,11 +264,12 @@
             "AliasName": "Intracratonic Post-wrench Sag"
           }
         ],
-        "Description": "A depression entirely within continental crust caused by thermal subsidence following strike-slip pullapart within the continental crust.",
+        "Description": "A depression entirely within continental crust caused by thermal subsidence following strike-slip pull apart within the continental crust.",
         "Code": "IntracratonicPostwrenchSag",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -294,7 +302,8 @@
         "Code": "IntracratonicSag",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -327,7 +336,8 @@
         "Code": "IntracratonicWrench",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -356,11 +366,12 @@
             "AliasName": "Intramontane Wrench (Continent - Continent)"
           }
         ],
-        "Description": "Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliqely colliding with another continental plate.",
+        "Description": "Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate.",
         "Code": "IntramontaneWrenchContinentContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -393,7 +404,8 @@
         "Code": "LatePostorogenicExtensionContinentContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -426,7 +438,8 @@
         "Code": "PassiveMargin",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -459,7 +472,8 @@
         "Code": "MassiveMarginInversion",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -492,7 +506,8 @@
         "Code": "PeripheralForelandContinentContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -524,7 +539,8 @@
         "Description": "Local topographic basin typically developed on top of active thrust and fold belt.",
         "Code": "Piggyback",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -557,7 +573,8 @@
         "Code": "PostriftSag",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -590,7 +607,8 @@
         "Code": "PostriftSagInversion",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -619,11 +637,12 @@
             "AliasName": "Retro-arc Extensional (Ocean - Continent)"
           }
         ],
-        "Description": "Extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Description": "Extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
         "Code": "RetroarcExtensionalOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -652,11 +671,12 @@
             "AliasName": "Retro-arc Extensional (Ocean - Continent) with Inversion"
           }
         ],
-        "Description": "Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Description": "Redeposition of retro-arc sediments adjacent to uplift caused by reverse motion on extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
         "Code": "RetroarcExtensionalOceanContinentInversion",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -685,11 +705,12 @@
             "AliasName": "Retro-arc Extensional (Ocean - Ocean)"
           }
         ],
-        "Description": "Extensional basin occuring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
+        "Description": "Extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
         "Code": "RetroarcExtensionalOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -722,7 +743,8 @@
         "Code": "RetroarcForelandOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -755,7 +777,8 @@
         "Code": "RetroarcForelandOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -784,11 +807,12 @@
             "AliasName": "Retro-arc Post-extensional Sag (Ocean - Continent)"
           }
         ],
-        "Description": "Later thermal subsidence of extensional basin occuring behind arc developed on continental margin above subducting oceanic slab.",
+        "Description": "Later thermal subsidence of extensional basin occurring behind arc developed on continental margin above subducting oceanic slab.",
         "Code": "RetroarcPostextensionalSagOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -821,7 +845,8 @@
         "Code": "RetroarcPostextensionalSagOceanContinentInversion",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -844,17 +869,18 @@
         ]
       },
       "data": {
-        "Name": "RetroarcPostextensional Sag Ocean-Ocean",
+        "Name": "Retroarc Postextensional Sag Ocean-Ocean",
         "NameAlias": [
           {
             "AliasName": "Retro-arc Post-extensional Sag (Ocean - Ocean)"
           }
         ],
-        "Description": "Later thermal subsidence of extensional basin occuring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
+        "Description": "Later thermal subsidence of extensional basin occurring behind volcanic arc developed on overriding oceanic crust above subducting oceanic slab.",
         "Code": "RetroarcPostextensionalSagOceanOcean",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA 6d56d60b.",
+        "CommitDate": "2022-01-03T15:16:25+01:00"
       }
     },
     {
@@ -887,7 +913,8 @@
         "Code": "Rift",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -920,7 +947,8 @@
         "Code": "SynorogenicExtensionalContinentContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -953,7 +981,8 @@
         "Code": "TrappedOceanicCrustalSagContinentContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -986,7 +1015,8 @@
         "Code": "WrenchOceanContinent",
         "AttributionAuthority": "CGGRobertson",
         "AttributionPublication": "http://www.datapages.com/gis-map-publishing-program/gis-open-files/global-framework/files/Tellus_Sedimentary_Basins.pdf",
-        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/BasinType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

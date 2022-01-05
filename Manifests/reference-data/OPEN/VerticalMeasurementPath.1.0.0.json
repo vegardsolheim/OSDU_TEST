@@ -24,7 +24,8 @@
         "Name": "Measured Depth",
         "Description": "Measurement follows the route taken by the channel being measured and therefore represents the distance travelled",
         "Code": "MD",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "True Vertical Depth",
         "Description": "Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.",
         "Code": "TVD",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Elevation",
         "Description": "Measurement is in the positive vertical direction and therefore represents an elevation",
         "Code": "ELEV",
-        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

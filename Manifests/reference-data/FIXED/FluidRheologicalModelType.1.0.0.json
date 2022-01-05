@@ -26,7 +26,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Newtonian",
         "Code": "Newtonian",
-        "Source": "Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55."
+        "Source": "Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Bingham",
         "Code": "Bingham",
-        "Source": "Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55."
+        "Source": "Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Power%20Law",
         "Code": "Power Law",
-        "Source": "Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55."
+        "Source": "Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Herschel%20Buckley",
         "Code": "Herschel Buckley",
-        "Source": "Workbook Authoring/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 3ec4be55."
+        "Source": "Workbook Published/FluidRheologicalModelType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

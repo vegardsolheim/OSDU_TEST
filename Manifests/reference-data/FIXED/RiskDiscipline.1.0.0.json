@@ -25,7 +25,8 @@
         "Description": "discipline with specific expertise in the fluids used during wellbore construction and interventions",
         "Code": "FLUID",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "discipline with specific expertise in wellbore cement and cementing operations",
         "Code": "CEM",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "discipline with specific expertise in placement of the wellbore in 3d space and formation measurement/logging while drilling",
         "Code": "DIRLWD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "discipline with specific expertise in surface data logging and rock cuttings sample analysis",
         "Code": "MLOG",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "discipline with specific expertise in wellbore stability and geomechanics",
         "Code": "GEOMECH",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "discipline with specific expertise in formation pressures and their management",
         "Code": "PP",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "discipline with specific expertise in wellbore geology",
         "Code": "GEOL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -214,7 +221,8 @@
         "Description": "Discipline with specific expertise in downhole formation measurement, sampling and evaluation",
         "Code": "EVAL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -241,7 +249,8 @@
         "Description": "discipline with specific expertise in geomatics",
         "Code": "GEOMAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -268,7 +277,8 @@
         "Description": "discipline with specific expertise in supply chain",
         "Code": "SCHAIN",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -295,7 +305,8 @@
         "Description": "discipline with specific expertise in logistics",
         "Code": "LOGIST",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -322,7 +333,8 @@
         "Description": "discipline with specific expertise in legal matters",
         "Code": "LEGAL",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/RiskDiscipline.1.0.0.xlsx; commit SHA 96f35ff4."
+        "Source": "Workbook Published/RiskDiscipline.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

@@ -26,7 +26,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Geological",
         "Code": "Geological",
-        "Source": "Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2."
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Drillers",
         "Code": "Drillers",
-        "Source": "Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2."
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Seismic",
         "Code": "Seismic",
-        "Source": "Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2."
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Other",
         "Code": "Other",
-        "Source": "Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2."
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "AttributionAuthority": "OSDU",
         "ID": "Unknown",
         "Code": "Unknown",
-        "Source": "Workbook Authoring/TargetType.1.0.0.xlsx; commit SHA 405c52d2."
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

@@ -26,7 +26,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Accelerator",
         "Code": "Accelerator",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Anti%20Foam",
         "Code": "Anti Foam",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Anti%20Gelation",
         "Code": "Anti Gelation",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Anti%20Settling",
         "Code": "Anti Settling",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Anti%20Static",
         "Code": "Anti Static",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Antifoam",
         "Code": "Antifoam ",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -194,7 +200,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Bactericide",
         "Code": "Bactericide",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -222,7 +229,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Bond%20Accelerator",
         "Code": "Bond Accelerator",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -250,7 +258,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Bonding%20Agent",
         "Code": "Bonding Agent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -278,7 +287,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Cement",
         "Code": "Cement",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -306,7 +316,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Corrosion%20Inhibitor",
         "Code": "Corrosion Inhibitor",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -334,7 +345,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Defoamer",
         "Code": "Defoamer",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -362,7 +374,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Dispenser",
         "Code": "Dispenser",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -390,7 +403,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Dispersant",
         "Code": "Dispersant",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -418,7 +432,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Dye",
         "Code": "Dye",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -446,7 +461,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Emulsifier",
         "Code": "Emulsifier",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -474,7 +490,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Expansion",
         "Code": "Expansion",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -502,7 +519,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Extender",
         "Code": "Extender",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -530,7 +548,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Fe%20sequestering",
         "Code": "Fe sequestering",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -558,7 +577,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Fiber",
         "Code": "Fiber",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -586,7 +606,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Flow%20Enhancer",
         "Code": "Flow Enhancer",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -614,7 +635,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Fluid%20Loss",
         "Code": "Fluid Loss",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -642,7 +664,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Foaming%20Agent",
         "Code": "Foaming Agent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -670,7 +693,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Formation%20Sealer",
         "Code": "Formation Sealer",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -698,7 +722,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Free%20Water",
         "Code": "Free Water",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -726,7 +751,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Free%20Water%20Ctrl",
         "Code": "Free Water Ctrl",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -754,7 +780,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Friction%20Reducing",
         "Code": "Friction Reducing\u00a0",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -782,7 +809,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Gas%20Migration",
         "Code": "Gas Migration",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -810,7 +838,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Gelling%20Agent",
         "Code": "Gelling Agent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -838,7 +867,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Light%20Weight",
         "Code": "Light Weight",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -866,7 +896,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Liquid%20Extender",
         "Code": "Liquid Extender",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -894,7 +925,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Lost%20circulation",
         "Code": "Lost circulation",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -922,7 +954,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Mixing%20Fluid",
         "Code": "Mixing Fluid",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -950,7 +983,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Mutual%20Solvent",
         "Code": "Mutual Solvent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -978,7 +1012,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Preflush",
         "Code": "Preflush",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1006,7 +1041,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Retarder",
         "Code": "Retarder",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1034,7 +1070,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Retarder%20Acc",
         "Code": "Retarder Acc",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1062,7 +1099,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Scale%20Inhibitor",
         "Code": "Scale Inhibitor",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1090,7 +1128,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Solvent",
         "Code": "Solvent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1118,7 +1157,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Spacer",
         "Code": "Spacer",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1146,7 +1186,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Stabilizer",
         "Code": "Stabilizer",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1174,7 +1215,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Strength",
         "Code": "Strength",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1202,7 +1244,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Surfactant",
         "Code": "Surfactant",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1230,7 +1273,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Suspending%20Agent",
         "Code": "Suspending Agent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1258,7 +1302,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Thixotropic",
         "Code": "Thixotropic",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1286,7 +1331,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Viscosifier",
         "Code": "Viscosifier",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1314,7 +1360,8 @@
         "AttributionAuthority": "Shell",
         "ID": "Water%20sensitive",
         "Code": "Water sensitive",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     },
     {
@@ -1342,7 +1389,8 @@
         "AttributionAuthority": "SLB",
         "ID": "Weighting%20agent",
         "Code": "Weighting agent",
-        "Source": "Workbook Authoring/AdditiveType.1.0.0.xlsx; commit SHA ef043ee9."
+        "Source": "Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
       }
     }
   ]

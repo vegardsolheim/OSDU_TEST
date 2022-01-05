@@ -23,7 +23,8 @@
       "data": {
         "Name": "Capillary String",
         "Code": "CapillaryString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -53,7 +54,8 @@
           }
         ],
         "Code": "CasingPatch",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -78,7 +80,8 @@
       "data": {
         "Name": "Cemented Monobore",
         "Code": "CementedMonobore",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -108,7 +111,8 @@
           }
         ],
         "Code": "CementingString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -138,7 +142,8 @@
           }
         ],
         "Code": "CleanoutString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -163,7 +168,8 @@
       "data": {
         "Name": "Coal Protective Casing",
         "Code": "CoalProtectiveCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -188,7 +194,8 @@
       "data": {
         "Name": "Coiled Tubing",
         "Code": "CoiledTubing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -213,7 +220,8 @@
       "data": {
         "Name": "Coiled Tubing with Tractor",
         "Code": "CoiledTubingWithTractor",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -243,7 +251,8 @@
           }
         ],
         "Code": "CompletionStringLong",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -273,7 +282,8 @@
           }
         ],
         "Code": "CompletionStringShort",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -303,7 +313,8 @@
           }
         ],
         "Code": "CompletionStringSingle",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -328,7 +339,8 @@
       "data": {
         "Name": "Composite Casing",
         "Code": "CompositeCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -353,7 +365,8 @@
       "data": {
         "Name": "Condition Mud",
         "Code": "ConditionMud",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -383,7 +396,8 @@
           }
         ],
         "Code": "ConductorDriven",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -408,7 +422,8 @@
       "data": {
         "Name": "Conductor - jet",
         "Code": "ConductorJet",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -433,7 +448,8 @@
       "data": {
         "Name": "Conductor - run",
         "Code": "ConductorRun",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -458,7 +474,8 @@
       "data": {
         "Name": "Coring",
         "Code": "Coring",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -488,7 +505,8 @@
           }
         ],
         "Code": "Drillstring",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -518,7 +536,8 @@
           }
         ],
         "Code": "DirectionalDrillstring",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -543,7 +562,8 @@
       "data": {
         "Name": "Dual Concentric",
         "Code": "DualConcentric",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -568,7 +588,8 @@
       "data": {
         "Name": "Dual Packer with Tail",
         "Code": "DualPackerWithTail",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -593,7 +614,8 @@
       "data": {
         "Name": "Expandable Casing",
         "Code": "ExpandableCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -618,7 +640,8 @@
       "data": {
         "Name": "Expandable Zonal Inflow Profiler Liner",
         "Code": "ExpandableZonalInflowProfilerLiner",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -643,7 +666,8 @@
       "data": {
         "Name": "Fish",
         "Code": "Fish",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -673,7 +697,8 @@
           }
         ],
         "Code": "FishingString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -703,7 +728,8 @@
           }
         ],
         "Code": "HoleOpening",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -728,7 +754,8 @@
       "data": {
         "Name": "Hot Water Circulating String",
         "Code": "HotWaterCirculatingString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -753,7 +780,8 @@
       "data": {
         "Name": "Instrument String",
         "Code": "InstrumentString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -778,7 +806,8 @@
       "data": {
         "Name": "Intermediate Casing",
         "Code": "IntermediateCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -803,7 +832,8 @@
       "data": {
         "Name": "Intermediate Liner",
         "Code": "IntermediateLiner",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -828,7 +858,8 @@
       "data": {
         "Name": "Jetting",
         "Code": "Jetting",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -853,7 +884,8 @@
       "data": {
         "Name": "Kill String",
         "Code": "KillString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -878,7 +910,8 @@
       "data": {
         "Name": "Lockdown Assembly",
         "Code": "LockdownAssembly",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -903,7 +936,8 @@
       "data": {
         "Name": "Mechanical Item",
         "Code": "MechanicalItem",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -928,7 +962,8 @@
       "data": {
         "Name": "Mill String",
         "Code": "MillString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -958,7 +993,8 @@
           }
         ],
         "Code": "MillingString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -983,7 +1019,8 @@
       "data": {
         "Name": "Packer with Tail",
         "Code": "PackerWithTail",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1008,7 +1045,8 @@
       "data": {
         "Name": "Packerless - Liner top PBR",
         "Code": "PackerlessLinerTopPBR",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1033,7 +1071,8 @@
       "data": {
         "Name": "Production Casing",
         "Code": "ProductionCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1058,7 +1097,8 @@
       "data": {
         "Name": "Production Liner",
         "Code": "ProductionLiner",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1083,7 +1123,8 @@
       "data": {
         "Name": "Production Packer Assembly",
         "Code": "ProductionPackerAssembly",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1108,7 +1149,8 @@
       "data": {
         "Name": "Riser",
         "Code": "Riser",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1133,7 +1175,8 @@
       "data": {
         "Name": "Sand Screens",
         "Code": "SandScreens",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1158,7 +1201,8 @@
       "data": {
         "Name": "Scab Liner",
         "Code": "ScabLiner",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1183,7 +1227,8 @@
       "data": {
         "Name": "Shared Conductor - Driven",
         "Code": "SharedConductorDriven",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1208,7 +1253,8 @@
       "data": {
         "Name": "Shared Conductor - Run",
         "Code": "SharedConductorRun",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1233,7 +1279,8 @@
       "data": {
         "Name": "Slotted Liner",
         "Code": "SlottedLiner",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1258,7 +1305,8 @@
       "data": {
         "Name": "Stove Pipe",
         "Code": "StovePipe",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1283,7 +1331,8 @@
       "data": {
         "Name": "Sucker Rods",
         "Code": "SuckerRods",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1308,7 +1357,8 @@
       "data": {
         "Name": "Surface Casing",
         "Code": "SurfaceCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1333,7 +1383,8 @@
       "data": {
         "Name": "Swaged Casing",
         "Code": "SwagedCasing",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1358,7 +1409,8 @@
       "data": {
         "Name": "Tapered String",
         "Code": "TaperedString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1383,7 +1435,8 @@
       "data": {
         "Name": "TCP String",
         "Code": "TCPString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1408,7 +1461,8 @@
       "data": {
         "Name": "Tieback String",
         "Code": "TiebackString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1433,7 +1487,8 @@
       "data": {
         "Name": "Velocity String",
         "Code": "VelocityString",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1458,7 +1513,8 @@
       "data": {
         "Name": "Whipstock",
         "Code": "Whipstock",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1488,7 +1544,8 @@
           }
         ],
         "Code": "Wiper",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -1513,7 +1570,8 @@
       "data": {
         "Name": "Wireline Item",
         "Code": "WirelineItem",
-        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

@@ -870,6 +870,7 @@ autogain
 autotracked
 autotracking
 auu
+auxetic
 auxf
 auxg
 auxl
@@ -1226,6 +1227,7 @@ bicubic
 bidimensional
 bif
 bimodal
+binning
 binset
 biochronozone
 biostratigraphic
@@ -1489,6 +1491,7 @@ c
 caaa
 cablehead
 cacl
+caco
 caep
 cagr
 caicos
@@ -2291,6 +2294,7 @@ constructandlinereservepits
 constructcellar
 constructenvironmentalberms
 contbi
+contractional
 controlmode
 conul
 convolve
@@ -4196,6 +4200,7 @@ eqmw
 eqn
 equalising
 equilibration
+equinor
 equivalentmeasurement
 erathem
 erathems
@@ -6521,6 +6526,7 @@ inclinometry
 inco
 incoherence
 incompliant
+incompressibility
 incp
 inct
 incx
@@ -7063,6 +7069,7 @@ lagtime
 lak
 laminations
 lamode
+lamé
 landcasinginwellhead
 landtubinghanger
 landtubinginwellhead
@@ -8719,6 +8726,7 @@ normalizer
 norpentane
 northgrippian
 northing
+notionally
 novates
 novation
 nover
@@ -8888,12 +8896,12 @@ oai
 oal
 oazi
 obav
+obc
 obdt
 obg
 obga
 obl
 oblast
-obliqely
 obm
 obmf
 obmi
@@ -8911,7 +8919,6 @@ obtainstationmeasurementatdepth
 obtainstationmeasurementatdepthinsidedrillstring
 obtm
 ocal
-occuring
 ocff
 ocfg
 ocli
@@ -9138,6 +9145,7 @@ ovpr
 ovrb
 ovrl
 ovrs
+ovt
 owsg
 oxf
 oxfordian
@@ -14070,6 +14078,7 @@ totsettim
 totvolpmpbsmp
 toug
 tournaisian
+towable
 towr
 tp
 tpcc
@@ -15561,6 +15570,7 @@ xsfl
 xsh
 xsl
 xslow
+xspread
 xsq
 xsr
 xstq

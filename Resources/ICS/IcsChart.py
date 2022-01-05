@@ -74,7 +74,7 @@ class IcsChart(object):
                     'Code': flattened_name,
                     'Authority': 'ICS https://stratigraphy.org',
                     'Publication': 'https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets',
-                    'Revision': '',
+                    'Revision': 'ICS 2017/02',
                     'AgeBegin': begin,
                     'AgeEnd': end,
                     'ChildCodes[]': json.dumps(children, separators=(',', ':')),
