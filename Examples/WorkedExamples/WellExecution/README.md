@@ -16,6 +16,6 @@ what conditions the sample was taken.
 # Worked Examples
 For examples of how these objects are represented within OSDU here are some populated examples
 
-Operations Report       - (URL goes here)
+Drilling Report       - [here](./master-data/OperationsReport.1.0.0.json)
 
-Fluids Report           - (URL goes here)
+Fluids Report           - [here](./master-data/BHARun.1.1.0.json)
