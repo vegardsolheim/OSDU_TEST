@@ -59,6 +59,7 @@ class MainExampleGenerator(object):
             arguments = in_app
         else:
             arguments = ExampleGeneratorArguments()
+        AllSchemaProperties.reset()
         ReferenceValueExamples.INITIALIZED = False
         ReferenceValueExamples.initialize()
         all_entities = []
