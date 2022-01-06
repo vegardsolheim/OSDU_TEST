@@ -284,19 +284,18 @@
     "FaultThrowDescriptions": [
       {
         "FaultThrowTypeID": "namespace:reference-data--FaultThrowType:Reverse:",
-        "MinimumAge": 2,
-        "MaximumAge": 2
+        "MinimumAge": 10.0,
+        "MaximumAge": 50.0
       }
     ],
     "IsListric": true,
-    "MaximumFaultThrowValue": 12345.6,
+    "MaximumFaultThrowValue": 50.0,
     "RepresentativeDipDirection": {
-      "Value": 12345.6,
-      "NorthKind": "namespace:reference-data--AzimuthReferenceType:TrueNorth:"
+      "Value": 30.0,
+      "NorthKind": "namespace:reference-data--AzimuthReferenceType:MagneticNorth:"
     },
-    "RepresentativeDipAngle": 12345.6,
-    "FeatureTypeID": "namespace:reference-data--FeatureType:Base:",
-    "IsSealed": true,
+    "RepresentativeDipAngle": 15.0,
+    "IsSealed": false,
     "ExtensionProperties": {}
   }
 }

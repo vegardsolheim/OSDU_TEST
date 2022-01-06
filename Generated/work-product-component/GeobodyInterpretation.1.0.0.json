@@ -100,8 +100,27 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractGeologicUnitInterpretation.1.0.0.json"
+        },
+        {
+          "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+        },
+        {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "FeatureID": {
+              "type": "string",
+              "title": "Local Rock Volume Feature ID",
+              "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "LocalRockVolumeFeature"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {

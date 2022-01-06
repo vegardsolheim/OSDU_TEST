@@ -100,8 +100,40 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+        },
+        {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "Role": {
+              "type": "string",
+              "title": "Representation Role",
+              "description": "Role assigned to the object geometry",
+              "format": "uri-reference",
+              "example": "namespace:reference-data--RepresentationRole:FaultSticks:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "RepresentationRole"
+                }
+              ]
+            },
+            "Type": {
+              "type": "string",
+              "title": "Representation Type",
+              "description": "GenericRepresentation 1D or 2D types",
+              "format": "uri-reference",
+              "example": "namespace:reference-data--RepresentationType:PolylineSet:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "RepresentationType"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {

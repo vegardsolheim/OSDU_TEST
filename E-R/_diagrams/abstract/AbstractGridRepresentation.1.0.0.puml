@@ -203,9 +203,6 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "AzimuthReferenceType" <<reference-data>>
    "FaultInterpretation" --> "1" "AzimuthReferenceType" : "NorthKind"
    "AzimuthReferenceType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "FeatureType" <<reference-data>>
-   "FaultInterpretation" --> "1" "FeatureType" : "FeatureTypeID"
-   "FeatureType" *-- "1" "AbstractReferenceType" : "allOf"
    class "GeobodyBoundaryInterpretation" <<work-product-component>>
    "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"

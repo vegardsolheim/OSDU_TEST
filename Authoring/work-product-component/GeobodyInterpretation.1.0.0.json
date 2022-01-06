@@ -30,7 +30,7 @@
         "FeatureID": {
           "type": "string",
           "title": "Local Rock Volume Feature ID",
-          "description": "The reference to a local rock volume feature, wto which this interpretation is associated.",
+          "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }

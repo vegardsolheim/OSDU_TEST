@@ -31,6 +31,7 @@
           "type": "string",
           "title": "IndexableElementID",
           "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
+          "example": "namespace:reference-data--IndexableElement:Node:",
           "x-osdu-attribution-authority": "Energistics",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "RESQML",
@@ -40,6 +41,7 @@
           "type": "number",
           "title": "MaxValue",
           "description": "Maximum value of the Property",
+          "example": 50,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
@@ -47,6 +49,7 @@
           "type": "number",
           "title": "MeanValue",
           "description": "Mean value of the Property",
+          "example": 25,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
@@ -54,6 +57,7 @@
           "type": "number",
           "title": "MinValue",
           "description": "Minimum value of the Property",
+          "example": 0,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
@@ -61,6 +65,7 @@
           "type": "number",
           "title": "StdDeviation",
           "description": "Standard deviation value of the Property",
+          "example": 10,
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform"
         },
@@ -68,6 +73,7 @@
           "type": "string",
           "title": "PropertyUnit",
           "description": "Unit of Measure of the property",
+          "example": "namespace:reference-data--UnitOfMeasure:Mpsi:",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-existing-standard": "FrameOfReference",

@@ -3936,13 +3936,6 @@
         "targetEntity": "AzimuthReferenceType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "FeatureTypeID",
-        "targetEntity": "FeatureType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },

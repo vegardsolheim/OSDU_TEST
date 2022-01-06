@@ -100,8 +100,36 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractGridRepresentation.1.0.0.json"
+        },
+        {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "IjkGridPatches": {
+              "type": "array",
+              "title": "Ijk Grid Patches",
+              "description": "Collection of IJK grid patches contained by the GP grid",
+              "items": {
+                "$ref": "../abstract/AbstractIjkGridPatch.1.0.0.json"
+              }
+            },
+            "UnstructuredColumnLayerGridPatches": {
+              "type": "array",
+              "title": "Unstructured Column Layer Grid Patches",
+              "description": "Collection of Unstructured Column Layer grid patches contained by the GP grid",
+              "items": {
+                "$ref": "../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.json"
+              }
+            },
+            "UnstructuredGridPatches": {
+              "type": "array",
+              "title": "Unstructured Grid Patches",
+              "description": "Collection of Unstructured grid patches contained by the GP grid",
+              "items": {
+                "$ref": "../abstract/AbstractUnstructuredGridPatch.1.0.0.json"
+              }
+            }
+          },
           "title": "IndividualProperties"
         },
         {

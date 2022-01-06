@@ -100,8 +100,25 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractInterpretation.1.0.0.json"
+        },
+        {
           "type": "object",
-          "properties": {},
+          "properties": {
+            "BoundaryRelationTypeID": {
+              "type": "string",
+              "title": "BoundaryRelationTypeID",
+              "description": "Describes the geobody boundary relation with surrounding stratigraphic units: unconformable, conformable",
+              "format": "uri-reference",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-BoundaryRelationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "BoundaryRelationType"
+                }
+              ]
+            }
+          },
           "title": "IndividualProperties"
         },
         {
