@@ -7,7 +7,7 @@ from typing import Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Report import Report
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.IndexerHintsReport import IndexerHintsReport
@@ -160,7 +160,8 @@ class ErAnalyzer(object):
         if Constants.skip_this(entity) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
             return
         if entity not in self.entity_dependencies:
-            exit('Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
+            raise FatalOsduComposerException(
+                'Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
         self.main_entity = entity
         self.group_type = self.entity_dependencies[entity]['group']
         skip_filter = self.skip_filter
@@ -305,7 +306,7 @@ class ErAnalyzer(object):
                     entity_def = value
                     entity_version = key
             if entity_def is None:
-                exit('Error: entity {} not found as target definition.'.format(entity))
+                raise FatalOsduComposerException('Error: entity {} not found as target definition.'.format(entity))
         else:
             entity_def = self.entity_dependencies[entity]
             entity_version = entity

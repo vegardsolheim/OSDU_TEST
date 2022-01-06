@@ -6,7 +6,11 @@ from Scripts.Constants import Constants
 
 class FatalOsduComposerException(Exception):
     def __init__(self, message):
+        if Logger.WIDGET is None:
+            print(' ', flush=True)  # this is to get the context of the exception printed before the exception
         super().__init__(message)
+        if Logger.WIDGET is None:
+            exit(message)  # we are not in an APP context, which catches the exception
 
 
 class Logger(object):
@@ -64,6 +68,7 @@ class Logger(object):
 
     @staticmethod
     def error_abort(error_message: str):
+        Logger.ERRORS.append(error_message)
         Logger.report(False)
         if Logger.WIDGET is not None:
             Logger.WIDGET.AppendText('\nProcess aborted! Fatal errors and warnings (summary):\n')

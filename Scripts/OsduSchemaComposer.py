@@ -10,7 +10,7 @@ import functools
 from typing import Union, Any
 
 from Scripts.Constants import Constants
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityInfo import EntityInfo
 from Scripts.Utility import Utility
 from Scripts.ChangeReport import ChangeReport
