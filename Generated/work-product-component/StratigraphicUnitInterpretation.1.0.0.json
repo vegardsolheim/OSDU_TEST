@@ -112,6 +112,7 @@
               "type": "string",
               "title": "Local Rock Volume Feature ID",
               "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
+              "example": "namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -136,13 +137,13 @@
             "StratigraphicRoleTypeID": {
               "type": "string",
               "title": "Stratigraphic Role Type ID",
-              "description": "The reference to the stratigraphic unit type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
-              "example": "namespace:reference-data--StratigraphicUnitType:Lithostratigraphic:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicUnitType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "description": "The reference to the stratigraphic role type (Energistics RESQML StratigraphicUnitKind) for this StratigraphicUnitInterpretation.",
+              "example": "namespace:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "StratigraphicUnitType"
+                  "EntityType": "StratigraphicRoleType"
                 }
               ]
             },

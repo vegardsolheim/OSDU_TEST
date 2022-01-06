@@ -115,27 +115,26 @@
               "title": "isConformableBelow",
               "description": "Defines whether the stratigraphic unit below the horizon is conformable"
             },
-            "HorizonStratigraphicRoleTypeID": {
-              "type": "array",
-              "title": "HorizonStratigraphicRoleTypeID",
+            "StratigraphicRoleTypeID": {
+              "type": "string",
+              "title": "StratigraphicRoleTypeID",
               "description": "Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphic, biostratigraphic)",
               "format": "uri-reference",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-HorizonStratigraphicRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "HorizonStratigraphicRoleType"
-                  }
-                ]
-              }
+              "example": "namespace:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-StratigraphicRoleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "StratigraphicRoleType"
+                }
+              ]
             },
             "SequenceStratigraphySurfaceTypeID": {
               "type": "string",
               "title": "SequenceStratigraphySurfaceTypeID",
               "description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)",
               "format": "uri-reference",
+              "example": "namespace:reference-data--SequenceStratigraphySurfaceType:MaximumFlooding:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SequenceStratigraphySurfaceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

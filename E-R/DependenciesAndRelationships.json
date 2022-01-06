@@ -1432,24 +1432,6 @@
       }
     ]
   },
-  "AbstractSingleValueProperty.1.0.0": {
-    "dependencies": [
-      "AbstractPropertyType.1.0.0"
-    ],
-    "entity_name": "AbstractSingleValueProperty",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractSingleValueProperty:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "PropertyType",
-        "targetEntity": "AbstractPropertyType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -6245,9 +6227,9 @@
         "type": "composition"
       },
       {
-        "cardinality": "*",
-        "name": "HorizonStratigraphicRoleTypeID[]",
-        "targetEntity": "HorizonStratigraphicRoleType",
+        "cardinality": "1",
+        "name": "StratigraphicRoleTypeID",
+        "targetEntity": "StratigraphicRoleType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -6257,29 +6239,6 @@
         "targetEntity": "SequenceStratigraphySurfaceType",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "HorizonStratigraphicRoleType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "HorizonStratigraphicRoleType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -10970,7 +10929,7 @@
       {
         "cardinality": "1",
         "name": "StratigraphicRoleTypeID",
-        "targetEntity": "StratigraphicUnitType",
+        "targetEntity": "StratigraphicRoleType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -10987,29 +10946,6 @@
         "targetEntity": "HorizonInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
-      }
-    ]
-  },
-  "StratigraphicUnitType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "StratigraphicUnitType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },

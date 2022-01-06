@@ -186,9 +186,9 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   class "HorizonStratigraphicRoleType" <<reference-data>>
-   "HorizonInterpretation" --> "*" "HorizonStratigraphicRoleType" : "HorizonStratigraphicRoleTypeID[]"
-   "HorizonStratigraphicRoleType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StratigraphicRoleType" <<reference-data>>
+   "HorizonInterpretation" --> "1" "StratigraphicRoleType" : "StratigraphicRoleTypeID"
+   "StratigraphicRoleType" *-- "1" "AbstractReferenceType" : "allOf"
    class "SequenceStratigraphySurfaceType" <<reference-data>>
    "HorizonInterpretation" --> "1" "SequenceStratigraphySurfaceType" : "SequenceStratigraphySurfaceTypeID"
    "SequenceStratigraphySurfaceType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -243,9 +243,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "StratigraphicColumnRankInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
-   class "StratigraphicRoleType" <<reference-data>>
    "StratigraphicColumnRankInterpretation" --> "1" "StratigraphicRoleType" : "StratigraphicRoleType"
-   "StratigraphicRoleType" *-- "1" "AbstractReferenceType" : "allOf"
    class "StratigraphicColumnRankUnitType" <<reference-data>>
    "StratigraphicColumnRankInterpretation" --> "1" "StratigraphicColumnRankUnitType" : "StratigraphicColumnRankUnitType"
    "StratigraphicColumnRankUnitType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -266,9 +264,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "DepositionGeometryType" <<reference-data>>
    "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
    "DepositionGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "StratigraphicUnitType" <<reference-data>>
-   "StratigraphicUnitInterpretation" --> "1" "StratigraphicUnitType" : "StratigraphicRoleTypeID"
-   "StratigraphicUnitType" *-- "1" "AbstractReferenceType" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "StratigraphicRoleType" : "StratigraphicRoleTypeID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
    class "SequenceStratigraphicSchemaType" <<reference-data>>
