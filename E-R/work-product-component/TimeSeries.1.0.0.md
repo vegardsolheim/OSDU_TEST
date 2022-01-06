@@ -148,7 +148,6 @@ Stores an ordered list of times, for example used for time-dependent properties 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractGridRepresentation.1.0.0](../abstract/AbstractGridRepresentation.1.0.0.md) | StratigraphicColumnRankInterpretationID | one | Untyped relationship |
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | TimeSeriesID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

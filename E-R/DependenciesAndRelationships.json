@@ -900,7 +900,7 @@
       {
         "cardinality": "1",
         "name": "StratigraphicColumnRankInterpretationID",
-        "targetEntity": "AnyObject",
+        "targetEntity": "StratigraphicColumnRankInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },

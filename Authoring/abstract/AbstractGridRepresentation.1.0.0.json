@@ -70,11 +70,11 @@
             },
             "StratigraphicColumnRankInterpretationID": {
               "type": "string",
-              "title": "StratigraphicOrganizationInterpretationID",
+              "title": "Stratigraphic Column Rank Interpretation ID",
               "description": "Reference to the stratigraphic column rank interpretation which this grid is derived from.",
               "format": "uri-reference",
               "example": "namespace:work-product-component--StratigraphicColumnRankInterpretation:85348741-3433-406B-9189-22B298C3E2D2:",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-StratigraphicColumnRankInterpretation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             }
           },
           "required": [

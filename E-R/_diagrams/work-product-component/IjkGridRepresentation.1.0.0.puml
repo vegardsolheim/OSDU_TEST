@@ -259,7 +259,7 @@ class "IjkGridRepresentation" <<work-product-component>>
    "UnstructuredGridRepresentation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "UnstructuredGridRepresentation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "UnstructuredGridRepresentation" *-- "1" "AbstractGridRepresentation" : "allOf"
-   "AbstractGridRepresentation" --> "1" "work-product-component/AnyObject" : "StratigraphicColumnRankInterpretationID"
+   "AbstractGridRepresentation" --> "1" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationID"
    "AbstractGridRepresentation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDS[]"
    abstract class "AbstractUnstructuredGridPatch" <<abstract>>
    "UnstructuredGridRepresentation" *-- "1" "AbstractUnstructuredGridPatch" : "allOf"
