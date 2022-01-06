@@ -3020,10 +3020,46 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
+                  "MaximumPumpPressure": {
+                    "type": "number",
+                    "title": "Maximum Pump Pressure",
+                    "description": "The maximum pump pressure used during the run",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "AveragePumpPressure": {
+                    "type": "number",
+                    "title": "Average Pump Pressure",
+                    "description": "The average pump pressure used during the run",
+                    "x-osdu-frame-of-reference": "UOM:pressure",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
                   "MinimumBitFlowrate": {
                     "type": "number",
                     "title": "Minimum Bit Flowrate",
                     "description": "The minimum flowrate at the bit during the run",
+                    "x-osdu-frame-of-reference": "UOM:volume per time",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "MaximumBitFlowrate": {
+                    "type": "number",
+                    "title": "Maximum Bit Flowrate",
+                    "description": "The maximum flowrate at the bit during the run",
+                    "x-osdu-frame-of-reference": "UOM:volume per time",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "AverageBitFlowrate": {
+                    "type": "number",
+                    "title": "Average Bit Flowrate",
+                    "description": "The average flowrate at the bit during the run",
                     "x-osdu-frame-of-reference": "UOM:volume per time",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
