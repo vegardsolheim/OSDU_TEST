@@ -56,6 +56,7 @@
                 "type": "number",
                 "title": "Bit Diameter",
                 "description": "Diameter of drilled hole.",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -64,6 +65,7 @@
                 "type": "number",
                 "title": "Authority",
                 "description": "Minimum hole or tubing which bit will pass through (for bi-center bits).",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -72,6 +74,7 @@
                 "type": "number",
                 "title": "Pilot Diameter",
                 "description": "Diameter of pilot bit (for bi-center bits).",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -764,7 +767,7 @@
                 "type": "number",
                 "title": "Report End MD",
                 "description": "Wellbore measured depth at the end of the report period.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -773,7 +776,7 @@
                 "type": "number",
                 "title": "Report End TVD",
                 "description": "Wellbore true vertical depth at the end of the report.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -782,7 +785,7 @@
                 "type": "number",
                 "title": "Plug Top MD",
                 "description": "The measured plug back depth.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -791,7 +794,7 @@
                 "type": "number",
                 "title": "Hole Diameter",
                 "description": "Hole nominal inside diameter.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -800,7 +803,7 @@
                 "type": "number",
                 "title": "Diameter Hole Start MD",
                 "description": "Measured depth to the start of the current hole diameter.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -809,7 +812,7 @@
                 "type": "number",
                 "title": "Pilot Diameter",
                 "description": "Pilot hole nominal inside diameter.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -818,7 +821,7 @@
                 "type": "number",
                 "title": "Pilot Diameter Plan MD",
                 "description": "The planned measured depth of the pilot hole.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -827,7 +830,7 @@
                 "type": "number",
                 "title": "Pilot Diameter Plan TVD",
                 "description": "The planned true vertical depth of the pilot hole.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -844,7 +847,7 @@
                 "type": "number",
                 "title": "Kickoff MD",
                 "description": "Measured depth to the kickoff point of the wellbore.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -853,7 +856,7 @@
                 "type": "number",
                 "title": "Kickoff TVD",
                 "description": "True vertical depth to the kickoff point of the wellbore.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -862,7 +865,7 @@
                 "type": "number",
                 "title": "Formation Strength",
                 "description": "The measured formation strength. This should be the final measurement before the end of the report period.",
-                "x-osdu-frame-of-reference": "massPerVolume",
+                "x-osdu-frame-of-reference": "UOM:mass per volume",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -871,7 +874,7 @@
                 "type": "number",
                 "title": "Formation Strength MD",
                 "description": "The measured depth of the formation strength measurement.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -880,7 +883,7 @@
                 "type": "number",
                 "title": "Formation Strength TVD",
                 "description": "The true vertical depth of the formation strength measurement.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -889,7 +892,7 @@
                 "type": "number",
                 "title": "Last Casing Diameter",
                 "description": "Diameter of the last casing joint.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -898,7 +901,7 @@
                 "type": "number",
                 "title": "Last Casing MD",
                 "description": "Measured depth of the last casing joint.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -907,7 +910,7 @@
                 "type": "number",
                 "title": "Last Casing TVD",
                 "description": "True vertical depth of last casing joint.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -924,7 +927,7 @@
                 "type": "number",
                 "title": "Planned MD",
                 "description": "The measured depth planned to be reached.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -933,7 +936,7 @@
                 "type": "number",
                 "title": "Drilled Distance",
                 "description": "Distance drilled.  This should be measured along the centerline of the wellbore.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -958,7 +961,7 @@
                 "type": "number",
                 "title": "Current ROP",
                 "description": "Rate of penetration at the end of the reporting period.",
-                "x-osdu-frame-of-reference": "lengthPerTime",
+                "x-osdu-frame-of-reference": "UOM:length per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -975,7 +978,7 @@
                 "type": "number",
                 "title": "Elapsed Start Time",
                 "description": "Time from the start of operations (commonly in days).",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -984,7 +987,7 @@
                 "type": "number",
                 "title": "Elapsed Spud Time",
                 "description": "Time since the bit broke ground (commonly in days).",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -993,7 +996,7 @@
                 "type": "number",
                 "title": "Elapsed Time Location",
                 "description": "Time the rig has been on location (commonly in days).",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1002,7 +1005,7 @@
                 "type": "number",
                 "title": "Elapsed Drilling Time",
                 "description": "Drilling time.",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1011,7 +1014,7 @@
                 "type": "number",
                 "title": "Average ROP",
                 "description": "Average rate of penetration.",
-                "x-osdu-frame-of-reference": "lengthPerTime",
+                "x-osdu-frame-of-reference": "UOM:length per time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1044,7 +1047,7 @@
                 "type": "number",
                 "title": "Elapsed Time Rotary Drilling",
                 "description": "Time spent rotary drilling.",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1053,7 +1056,7 @@
                 "type": "number",
                 "title": "Elapsed Time Sliding Drilling",
                 "description": "Time spent slide drilling from the start of the bit run.",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1062,7 +1065,7 @@
                 "type": "number",
                 "title": "Elapsed Time Circulating",
                 "description": "Time spent circulating from the start of the bit run.",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1071,7 +1074,7 @@
                 "type": "number",
                 "title": "Elapsed Time Reaming",
                 "description": "Time spent reaming from the start of the bit run.",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1080,7 +1083,7 @@
                 "type": "number",
                 "title": "Relapsed Time Holding",
                 "description": "Time spent with no directional drilling work (commonly in hours).",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1089,7 +1092,7 @@
                 "type": "number",
                 "title": "Elapsed Time Steering",
                 "description": "Time spent steering the bottomhole assembly (commonly in hours).",
-                "x-osdu-frame-of-reference": "time",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1098,7 +1101,7 @@
                 "type": "number",
                 "title": "Drilled Distance Rotating",
                 "description": "Distance drilled: rotating.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1107,7 +1110,7 @@
                 "type": "number",
                 "title": "Drilled Distance Sliding",
                 "description": "Distance drilled: sliding.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1116,7 +1119,7 @@
                 "type": "number",
                 "title": "Drilled Distance Reaming",
                 "description": "Distance reamed.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1125,7 +1128,7 @@
                 "type": "number",
                 "title": "Drilled Distance Holding Angle",
                 "description": "Distance covered while holding angle with a steerable drilling assembly.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1134,7 +1137,7 @@
                 "type": "number",
                 "title": "Drilled Distance Steering",
                 "description": "Distance covered while actively steering with a steerable drilling assembly.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1191,7 +1194,7 @@
                 "type": "number",
                 "title": "LOT TVD",
                 "description": "True vertical depth of a leak off test point.",
-                "x-osdu-frame-of-reference": "length",
+                "x-osdu-frame-of-reference": "UOM:length",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1200,7 +1203,7 @@
                 "type": "number",
                 "title": "Pressure LOT EMW",
                 "description": "Leak off test equivalent mud weight.",
-                "x-osdu-frame-of-reference": "massPerVolume",
+                "x-osdu-frame-of-reference": "UOM:mass per volume",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1209,7 +1212,7 @@
                 "type": "number",
                 "title": "Kick Tolerance Pressure",
                 "description": "Kick tolerance pressure.",
-                "x-osdu-frame-of-reference": "pressure",
+                "x-osdu-frame-of-reference": "UOM:pressure",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1218,7 +1221,7 @@
                 "type": "number",
                 "title": "Kick Tolerance Volume",
                 "description": "Kick tolerance volume.",
-                "x-osdu-frame-of-reference": "volume",
+                "x-osdu-frame-of-reference": "UOM:volume",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1227,7 +1230,7 @@
                 "type": "number",
                 "title": "MAASP",
                 "description": "Maximum allowable shut-in casing pressure.",
-                "x-osdu-frame-of-reference": "pressure",
+                "x-osdu-frame-of-reference": "UOM:pressure",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -1244,7 +1247,6 @@
                 "type": "number",
                 "title": "Daily Mud Cost",
                 "description": "The cost per day of the mud used",
-                "x-osdu-frame-of-reference": "cost",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
