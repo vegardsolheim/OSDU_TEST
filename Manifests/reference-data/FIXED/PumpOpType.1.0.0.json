@@ -25,7 +25,8 @@
         "Description": "Pumping during drilling operations",
         "Code": "drilling",
         "AttributionAuthority": "Halliburton",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Pumping during reaming operations",
         "Code": "reaming",
         "AttributionAuthority": "Halliburton",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Pumping during normal circulation operations",
         "Code": "circulating",
         "AttributionAuthority": "Halliburton",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Pumping during Slow Circulating Rate (SCR) operations",
         "Code": "slow_pump",
         "AttributionAuthority": "Halliburton",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Unknown condition for pump operations",
         "Code": "unknown",
         "AttributionAuthority": "Halliburton",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Riser boost pumping operations",
         "Code": "riser",
         "AttributionAuthority": "Shell",
-        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a."
+        "Source": "Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.",
+        "CommitDate": "2021-11-01T15:54:50+00:00"
       }
     }
   ]

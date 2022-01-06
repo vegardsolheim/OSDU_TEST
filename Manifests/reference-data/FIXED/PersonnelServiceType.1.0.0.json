@@ -25,7 +25,8 @@
         "Description": "Drill Bit service company personnel",
         "Code": "bit",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Casing service company personnel",
         "Code": "casing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Cementing service company personnel",
         "Code": "cementing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Directional service company personnel",
         "Code": "directional",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Fishing or milling service company personnel",
         "Code": "fishing_milling",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Fracturing service company personnel",
         "Code": "fracturing",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "Wireline Logging service company personnel",
         "Code": "logging",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -214,7 +221,8 @@
         "Description": "Maintenance service company personnel",
         "Code": "maintenance",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -241,7 +249,8 @@
         "Description": "Drilling fluids / mud service company personnel",
         "Code": "mud",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -268,7 +277,8 @@
         "Description": "MWD service company personnel",
         "Code": "mwd",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -295,7 +305,8 @@
         "Description": "Perforation tool service company personnel",
         "Code": "perforating",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -322,7 +333,8 @@
         "Description": "Mud Logging service personnel",
         "Code": "mudlogging",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     },
     {
@@ -349,7 +361,8 @@
         "Description": "Coring service personnel",
         "Code": "coring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3."
+        "Source": "Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.",
+        "CommitDate": "2021-11-01T15:54:33+00:00"
       }
     }
   ]

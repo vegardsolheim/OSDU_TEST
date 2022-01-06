@@ -25,7 +25,8 @@
         "Description": "Personnel working for the operating company that the well is being drilled for",
         "Code": "operator",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9."
+        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.",
+        "CommitDate": "2021-12-09T11:28:02+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Personnel working for the rig contractor executing the work on behalf of the operator",
         "Code": "rig_contractor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9."
+        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.",
+        "CommitDate": "2021-12-09T11:28:02+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Service contractor personnel",
         "Code": "service_company",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9."
+        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.",
+        "CommitDate": "2021-12-09T11:28:02+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Personnel from a government/regulatory authority",
         "Code": "regulatory",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9."
+        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.",
+        "CommitDate": "2021-12-09T11:28:02+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Security contractor personnel",
         "Code": "security",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9."
+        "Source": "Workbook Authoring/PersonnelOrganisationRole.1.0.0.xlsx; commit SHA 2fbb4dd9.",
+        "CommitDate": "2021-12-09T11:28:02+01:00"
       }
     }
   ]

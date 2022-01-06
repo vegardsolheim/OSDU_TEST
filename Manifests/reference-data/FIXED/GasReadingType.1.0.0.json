@@ -25,7 +25,8 @@
         "Description": "Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on",
         "Code": "circulating",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Gas liberated from the pores of the rock volume destroyed by the bit",
         "Code": "background_gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom",
         "Code": "connection_gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "A peak above background gas levels typically associated with a change in lithology and/or rock organic content.",
         "Code": "drilling_gas_peak",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column",
         "Code": "flow_check_gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "No readings or unknown",
         "Code": "no_readings",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "Gas that enters the wellbore when the mud pumps are turned off",
         "Code": "shut_down_gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     },
     {
@@ -214,7 +221,8 @@
         "Description": "Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)",
         "Code": "trip_gas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303."
+        "Source": "Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.",
+        "CommitDate": "2021-11-01T15:54:09+00:00"
       }
     }
   ]

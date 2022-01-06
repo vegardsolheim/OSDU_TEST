@@ -25,7 +25,8 @@
         "Description": "The operation completed successfully",
         "Code": "OK",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84."
+        "Source": "Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.",
+        "CommitDate": "2021-12-14T17:39:01-06:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "The operation failed",
         "Code": "fail",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84."
+        "Source": "Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.",
+        "CommitDate": "2021-12-14T17:39:01-06:00"
       }
     }
   ]
