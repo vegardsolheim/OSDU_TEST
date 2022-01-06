@@ -1255,8 +1255,7 @@
   },
   "AbstractReferencePropertyType.1.0.0": {
     "dependencies": [
-      "AbstractPropertyType.1.0.0",
-      "AbstractFacet.1.0.0"
+      "AbstractPropertyType.1.0.0"
     ],
     "entity_name": "AbstractReferencePropertyType",
     "group": "abstract",
@@ -1274,13 +1273,6 @@
         "cardinality": "1",
         "name": "PropertyType",
         "targetEntity": "AbstractPropertyType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "FacetIDs[]",
-        "targetEntity": "AbstractFacet.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2969,7 +2961,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
-      "AbstractReferencePropertyType.1.0.0"
+      "AbstractReferencePropertyType.1.1.0"
     ],
     "entity_name": "ColumnBasedTable",
     "group": "work-product-component",
@@ -2998,14 +2990,14 @@
       {
         "cardinality": "*",
         "name": "KeyColumns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Columns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -3021,7 +3013,7 @@
   "ColumnBasedTableType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0",
-      "AbstractReferencePropertyType.1.0.0"
+      "AbstractReferencePropertyType.1.1.0"
     ],
     "entity_name": "ColumnBasedTableType",
     "group": "reference-data",
@@ -3043,14 +3035,14 @@
       {
         "cardinality": "*",
         "name": "KeyColumns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "*",
         "name": "Columns[]",
-        "targetEntity": "AbstractReferencePropertyType.1.0.0",
+        "targetEntity": "AbstractReferencePropertyType.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

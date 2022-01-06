@@ -95,19 +95,19 @@ Enumerations of the type of qualifier that applies to a property type to provide
 
 # Reference Values for FacetType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--FacetType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|conditions|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
-|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
-|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
-|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
-|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
-|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/FacetType.1.0.0.xlsx; commit SHA ae720efd.|2020-12-04T18:59:54+01:00|
+|conditions|conditions|conditions|Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|direction|direction|direction|Indicates that the property is directional. Common values are X, Y, or Z for vectors; I, J, or K for properties on a grid; or tensorial coordinates, e.g., XX or IJ. For example, vertical permeability vs. horizontal permeability.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|netgross|netgross|netgross|Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|qualifier|qualifier|qualifier|Used to capture any other context not covered by the other facet types listed here.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|statistics|statistics|statistics|Indicates values such as minimum, maximum, average, etc.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|what|what|what|Indicates the element that is measured, for example, the concentration of a mineral.|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

@@ -263,10 +263,8 @@
     "FeatureName": "Example FeatureName",
     "isConformableAbove": true,
     "isConformableBelow": true,
-    "HorizonStratigraphicRoleTypeID": [
-      "namespace:reference-data--HorizonStratigraphicRoleType:Chronostratigraphic:"
-    ],
-    "SequenceStratigraphySurfaceTypeID": "namespace:reference-data--SequenceStratigraphySurfaceType:Flooding:",
+    "StratigraphicRoleTypeID": "namespace:reference-data--StratigraphicRoleType:Lithostratigraphic:",
+    "SequenceStratigraphySurfaceTypeID": "namespace:reference-data--SequenceStratigraphySurfaceType:MaximumFlooding:",
     "ExtensionProperties": {}
   }
 }

@@ -46,7 +46,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractProject:1.0.0](abstract/AbstractProject.1.0.0.md)|ProjectStates[]|flattened|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractProjectActivity:1.0.0](abstract/AbstractProjectActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
-|&rarr; [osdu:wks:AbstractReferencePropertyType:1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
@@ -450,7 +449,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--LogCurveType:1.1.0](reference-data/LogCurveType.1.1.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--LogType:1.0.0](reference-data/LogType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--MarkerPropertyType:1.0.0](reference-data/MarkerPropertyType.1.0.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--MarkerPropertyType:1.0.0](reference-data/MarkerPropertyType.1.0.0.md)|data.FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -538,7 +536,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--TestSubType:1.0.0](reference-data/TestSubType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TestType:1.0.0](reference-data/TestType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)|data.FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyStatusType:1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularAssemblyType:1.0.0](reference-data/TubularAssemblyType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentConnectionType:1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md)|data.NameAlias[]|nested|-|

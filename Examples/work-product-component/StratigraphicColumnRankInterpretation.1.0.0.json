@@ -261,12 +261,13 @@
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureName": "Example FeatureName",
-    "StratigraphicRoleType": "namespace:reference-data--StratigraphicRoleType:Chronostratigraphic:",
-    "StratigraphicColumnRankUnitType": "namespace:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
+    "StratigraphicRoleType": "namespace:reference-data--StratigraphicRoleType:Lithostratigraphy:",
+    "StratigraphicColumnRankUnitType": "namespace:reference-data--StratigraphicColumnRankUnitType:Erathem:",
     "StratigraphicUnitInterpretationSet": [
-      "namespace:work-product-component--StratigraphicUnitInterpretation:StratigraphicUnitInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+      "namespace:work-product-component--StratigraphicUnitInterpretation:90008741-3433-406B-9189-22B298C3E2D2:",
+      "namespace:work-product-component--StratigraphicUnitInterpretation:11008888-3433-406B-9189-33B298F3E2D4:"
     ],
-    "SequenceStratigraphicSchemaType": "namespace:reference-data--SequenceStratigraphicSchemaType:GeneticSequence:",
+    "SequenceStratigraphicSchemaType": "namespace:reference-data--SequenceStratigraphicSchemaType:DepositionalSequence2:",
     "ExtensionProperties": {}
   }
 }

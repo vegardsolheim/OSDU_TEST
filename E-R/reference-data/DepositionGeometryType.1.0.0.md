@@ -95,17 +95,17 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 
 # Reference Values for DepositionGeometryType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--DepositionGeometryType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ParallelToAnotherBoundary|ParallelToAnotherBoundary|Parallel to another Boundary|parallel to another boundary|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to a boundary which is not the top nor the bottom of the unit|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA cfedb32d.|2021-11-05T15:48:47+01:00|
-|ParallelToBottom|ParallelToBottom|Parallel to Bottom|parallel to bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the bottom of the unit|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA ce420d60.|2021-10-25T14:14:56+00:00|
-|ParallelToTop|ParallelToTop|Parallel to Top|parallel to top|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the top of the unit|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA ce420d60.|2021-10-25T14:14:56+00:00|
-|ProportionalBetweenTopAndBottom|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|proportional between top and bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is proportional between the top and the bottom of the unit|Energistics|RESQML|2|Workbook Authoring/DepositionGeometryType.1.0.0.xlsx; commit SHA ce420d60.|2021-10-25T14:14:56+00:00|
+|ParallelToAnotherBoundary|ParallelToAnotherBoundary|Parallel to another Boundary|parallel to another boundary|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to a boundary which is not the top nor the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ParallelToBottom|ParallelToBottom|Parallel to Bottom|parallel to bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ParallelToTop|ParallelToTop|Parallel to Top|parallel to top|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is parallel to the top of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ProportionalBetweenTopAndBottom|ProportionalBetweenTopAndBottom|Proportional between Top and Bottom|proportional between top and bottom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that the layering of the unit is proportional between the top and the bottom of the unit|Energistics|RESQML|2|Workbook Published/DepositionGeometryType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

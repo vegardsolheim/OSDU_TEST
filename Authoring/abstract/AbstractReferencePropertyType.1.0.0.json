@@ -45,17 +45,6 @@
       "description": "Only populated if ValueType==\"string\" and the values are expected to represent record ids, e.g. to a reference-data type, then this value holds the kind (optionally without the semantic version number).",
       "example": "osdu:wks:reference-data--UnitOfMeasure:",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$"
-    },
-    "FacetIDs": {
-      "type": "array",
-      "title": "Facet Ids",
-      "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
-      "x-osdu-attribution-authority": "Energistics",
-      "x-osdu-attribution-publication": "The OSDU Data Platform",
-      "x-osdu-existing-standard": "RESQML",
-      "items": {
-        "$ref": "../abstract/AbstractFacet.1.0.0.json"
-      }
     }
   }
 }

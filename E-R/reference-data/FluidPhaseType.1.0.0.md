@@ -95,17 +95,17 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
 
 # Reference Values for FluidPhaseType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--FluidPhaseType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Aquifer|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
-|GasCap|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
-|OilColumn|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 82051e70.|2021-12-13T13:50:06+00:00|
-|Seal|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Impermeable volume that provides the seal for a hydrostatic fluid column.|Energistics|RESQML|2|Workbook Authoring/FluidPhaseType.1.0.0.xlsx; commit SHA 111b4daf.|2021-10-25T14:37:30+00:00|
+|Aquifer|Aquifer|Aquifer|aquifer|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the aqueous phase is mobile. Typically below the Pc(hydrocarbon-water)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|GasCap|GasCap|Gas Cap|gas cap|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the gaseous phase is mobile. Typically above the Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|OilColumn|OilColumn|Oil Column|oil column|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Volume of the hydrostatic column for which only the oil and aqueous phases may be mobile. Typically below Pc(gas-oil)=0 free fluid surface.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Seal|Seal|Seal|seal|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Impermeable volume that provides the seal for a hydrostatic fluid column.|Energistics|RESQML|2|Workbook Published/FluidPhaseType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

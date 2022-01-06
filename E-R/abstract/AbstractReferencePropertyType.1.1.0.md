@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractReferencePropertyType [Status: Pending]
+# AbstractReferencePropertyType [Status: Accepted]
 The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.1.0`
 * Link to &rarr; [Proposal workbook AbstractReferencePropertyType.1.1.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.1.0.xlsx)
@@ -34,6 +34,10 @@ The purpose of this schema is best understood in the context of a columnar datas
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
+| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

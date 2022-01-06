@@ -95,16 +95,16 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 
 # Reference Values for KDirectionType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--KDirectionType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|down|down|down|Grid K axis direction is downwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
-|not%20monotonic|not monotonic|not monotonic|K axis direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
-|up|up|up|Grid K axis direction is upwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Authoring/KDirectionType.1.0.0.xlsx; commit SHA a35ab70d.|2021-12-22T12:17:25+00:00|
+|down|down|down|Grid K axis direction is downwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|not%20monotonic|not monotonic|not monotonic|K axis direction goes sometimes upwards and sometimes downwards in a grid context|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|up|up|up|Grid K axis direction is upwards|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/KDirectionType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

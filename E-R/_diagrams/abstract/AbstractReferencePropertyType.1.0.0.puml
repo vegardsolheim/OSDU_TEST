@@ -21,21 +21,13 @@ package "AbstractReferencePropertyType.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractReferencePropertyType" <<abstract>>
    note top of "AbstractReferencePropertyType" : Class evaluated\nin this E-R diagram
    abstract class "AbstractPropertyType" <<abstract>>
-   abstract class "AbstractFacet" <<abstract>>
-   class "FacetType" <<reference-data>>
-   "AbstractFacet" --> "1" "FacetType" : "FacetTypeID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "FacetType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "FacetRole" <<reference-data>>
-   "AbstractFacet" --> "1" "FacetRole" : "FacetRoleID"
-   "FacetRole" *-- "1" "AbstractReferenceType" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    class "UnitQuantity" <<reference-data>>
    "AbstractReferencePropertyType" --> "1" "UnitQuantity" : "UnitQuantityID"
+   abstract class "AbstractReferenceType" <<abstract>>
    "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
    "AbstractReferencePropertyType" *-- "1" "AbstractPropertyType" : "PropertyType"
-   "AbstractReferencePropertyType" *-- "*" "AbstractFacet" : "FacetIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
