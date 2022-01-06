@@ -25,8 +25,8 @@
         "Description": "1D representation composed of a set of  points",
         "Code": "PointSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "2D representation: continuous line composed of one or more line segments ",
         "Code": "Polyline",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "2D representation: Set of polylines (used to define the same geological object)",
         "Code": "PolylineSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "2D representation composed of a set of triangles",
         "Code": "TriangulatedSurface",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.",
         "Code": "Regular2DGrid",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -170,8 +170,8 @@
         "Description": "2D grid representation where the I axis and J axis are not cartesian ones.",
         "Code": "Irregular2DGrid",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -198,8 +198,8 @@
         "Description": "2D plane, horizontal or tilted, used to represent fluid contacts",
         "Code": "PlaneSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -226,8 +226,8 @@
         "Description": "A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.",
         "Code": "Graph2D",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -254,8 +254,8 @@
         "Description": "An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent)",
         "Code": "NonSealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA eb53c0f5.",
-        "CommitDate": "2021-10-25T14:52:12+00:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -282,8 +282,8 @@
         "Description": "An organization of surfacic representations which all together correspond to a  sealed representation of a structural model",
         "Code": "SealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA eb53c0f5.",
-        "CommitDate": "2021-10-25T14:52:12+00:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -310,8 +310,8 @@
         "Description": "A boundary representation (BREP) which represents the volume region of a structural model",
         "Code": "SealedVolumeFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationType.1.0.0.xlsx; commit SHA f7482dda.",
-        "CommitDate": "2021-07-01T17:24:22+02:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     }
   ]

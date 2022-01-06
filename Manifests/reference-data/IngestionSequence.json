@@ -87,7 +87,7 @@
     "kind": "reference-data--BoundaryRelationType:1.0.0",
     "Key": "BoundaryRelationType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json",
-    "LastCommitDate": "2021-10-25T12:40:15+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--CalculationMethodType:1.0.0",
@@ -99,7 +99,7 @@
     "kind": "reference-data--CellShapeType:1.0.0",
     "Key": "CellShapeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/CellShapeType.1.0.0.json",
-    "LastCommitDate": "2021-06-01T15:32:13+02:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--CementJobType:1.0.0",
@@ -135,13 +135,13 @@
     "kind": "reference-data--FacetRole:1.0.0",
     "Key": "FacetRole.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/FacetRole.1.0.0.json",
-    "LastCommitDate": "2021-12-13T14:19:01+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--FacetType:1.0.0",
     "Key": "FacetType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/FacetType.1.0.0.json",
-    "LastCommitDate": "2020-12-04T18:59:54+01:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--UnitQuantity:1.0.0",
@@ -159,13 +159,13 @@
     "kind": "reference-data--ColumnBasedTableType:1.0.0",
     "Key": "ColumnBasedTableType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ColumnBasedTableType.1.0.0.json",
-    "LastCommitDate": "2021-10-20T12:56:09+02:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--ColumnShapeType:1.0.0",
     "Key": "ColumnShapeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ColumnShapeType.1.0.0.json",
-    "LastCommitDate": "2021-06-01T15:32:13+02:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--CompressionMethodType:1.0.0",
@@ -219,7 +219,7 @@
     "kind": "reference-data--DepositionGeometryType:1.0.0",
     "Key": "DepositionGeometryType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DepositionGeometryType.1.0.0.json",
-    "LastCommitDate": "2021-11-05T15:48:47+01:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--DimensionType:1.0.0",
@@ -243,7 +243,7 @@
     "kind": "reference-data--DomainType:1.0.0",
     "Key": "DomainType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/DomainType.1.0.0.json",
-    "LastCommitDate": "2021-10-25T12:43:37+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--DrillingReasonType:1.0.0",
@@ -285,7 +285,7 @@
     "kind": "reference-data--FaultThrowType:1.0.0",
     "Key": "FaultThrowType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/FaultThrowType.1.0.0.json",
-    "LastCommitDate": "2021-03-23T17:48:41+01:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--FeatureType:1.0.0",
@@ -297,7 +297,7 @@
     "kind": "reference-data--FluidPhaseType:1.0.0",
     "Key": "FluidPhaseType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/FluidPhaseType.1.0.0.json",
-    "LastCommitDate": "2021-12-13T13:50:06+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--FluidPropertyFacetName:1.0.0",
@@ -351,7 +351,7 @@
     "kind": "reference-data--GeologicUnitShapeType:1.0.0",
     "Key": "GeologicUnitShapeType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GeologicUnitShapeType.1.0.0.json",
-    "LastCommitDate": "2021-11-15T15:13:56+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--GeologicalFormation:1.0.0",
@@ -366,16 +366,10 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
-    "kind": "reference-data--HorizonStratigraphicRoleType:1.0.0",
-    "Key": "HorizonStratigraphicRoleType.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/HorizonStratigraphicRoleType.1.0.0.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
-  },
-  {
     "kind": "reference-data--IndexableElement:1.0.0",
     "Key": "IndexableElement.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/IndexableElement.1.0.0.json",
-    "LastCommitDate": "2020-12-04T18:59:54+01:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--InterpolationMethod:1.0.0",
@@ -387,7 +381,7 @@
     "kind": "reference-data--KDirectionType:1.0.0",
     "Key": "KDirectionType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/KDirectionType.1.0.0.json",
-    "LastCommitDate": "2021-12-22T12:17:25+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--LegalStatus:1.0.0",
@@ -504,6 +498,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--OrderingCriteriaType:1.0.0",
+    "Key": "OrderingCriteriaType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/OrderingCriteriaType.1.0.0.json",
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
     "kind": "reference-data--PPFGContextType:1.0.0",
     "Key": "PPFGContextType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/PPFGContextType.1.0.0.json",
@@ -579,7 +579,7 @@
     "kind": "reference-data--PillarShapeType:1.0.0",
     "Key": "PillarShapeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/PillarShapeType.1.0.0.json",
-    "LastCommitDate": "2021-06-01T15:32:13+02:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--PlayType:1.0.0",
@@ -657,13 +657,13 @@
     "kind": "reference-data--RepresentationRole:1.0.0",
     "Key": "RepresentationRole.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RepresentationRole.1.0.0.json",
-    "LastCommitDate": "2021-10-25T14:59:16+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--RepresentationType:1.0.0",
     "Key": "RepresentationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RepresentationType.1.0.0.json",
-    "LastCommitDate": "2021-10-25T14:52:12+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -861,13 +861,13 @@
     "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",
     "Key": "SequenceStratigraphicSchemaType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/SequenceStratigraphicSchemaType.1.0.0.json",
-    "LastCommitDate": "2021-12-13T14:08:33+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--SequenceStratigraphySurfaceType:1.0.0",
     "Key": "SequenceStratigraphySurfaceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json",
-    "LastCommitDate": "2021-11-08T17:28:04+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
@@ -885,13 +885,7 @@
     "kind": "reference-data--StratigraphicColumnValidityAreaType:1.0.0",
     "Key": "StratigraphicColumnValidityAreaType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/StratigraphicColumnValidityAreaType.1.0.0.json",
-    "LastCommitDate": "2021-12-13T14:02:49+00:00"
-  },
-  {
-    "kind": "reference-data--StratigraphicUnitType:1.0.0",
-    "Key": "StratigraphicUnitType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/StratigraphicUnitType.1.0.0.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--StringClass:1.0.0",
@@ -999,7 +993,7 @@
     "kind": "reference-data--ValueChainStatusType:1.0.0",
     "Key": "ValueChainStatusType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ValueChainStatusType.1.0.0.json",
-    "LastCommitDate": "2021-12-13T14:06:01+00:00"
+    "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
     "kind": "reference-data--VelocityAnalysisMethod:1.0.0",

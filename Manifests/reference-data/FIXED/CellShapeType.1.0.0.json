@@ -27,8 +27,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
         "ID": "tetrahedral",
-        "Source": "Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -57,8 +57,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
         "ID": "pyramidal",
-        "Source": "Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -87,8 +87,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
         "ID": "prism",
-        "Source": "Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -117,8 +117,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
         "ID": "hexahedral",
-        "Source": "Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -147,8 +147,8 @@
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
         "ID": "polyhedral",
-        "Source": "Workbook Authoring/CellShapeType.1.0.0.xlsx; commit SHA 47ee7d84.",
-        "CommitDate": "2021-06-01T15:32:13+02:00"
+        "Source": "Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     }
   ]

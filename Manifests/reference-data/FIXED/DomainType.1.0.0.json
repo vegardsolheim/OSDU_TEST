@@ -26,8 +26,8 @@
         "Code": "Time",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.",
-        "CommitDate": "2021-10-25T12:43:37+00:00"
+        "Source": "Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Code": "Depth",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.",
-        "CommitDate": "2021-10-25T12:43:37+00:00"
+        "Source": "Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Code": "Mixed",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Authoring/DomainType.1.0.0.xlsx; commit SHA aed3f50c.",
-        "CommitDate": "2021-10-25T12:43:37+00:00"
+        "Source": "Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     }
   ]

@@ -25,8 +25,8 @@
         "Description": "Representation support for properties",
         "Code": "Map",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Representation support for 3D points picked in 2D or 3D.",
         "Code": "Pick",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -80,8 +80,8 @@
         "Name": "Fault Sticks",
         "Description": "Used to represent a set of fault polylines, typically picked on vertical sections, ideally oriented perpendicular to the fault. ",
         "Code": "FaultSticks",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -108,8 +108,8 @@
         "Description": "Represents fault lineaments on horizons.",
         "Code": "FaultCenterLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -136,8 +136,8 @@
         "Description": "Closed polyline that delineates a hole in a surface",
         "Code": "InnerRing",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -164,8 +164,8 @@
         "Description": "Closed polyline that delineates the extension of a surface",
         "Code": "OuterRing",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -192,8 +192,8 @@
         "Description": "Polyline that is used to represent a well trajectory representation.",
         "Code": "Trajectory",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -220,8 +220,8 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/fault intersection.",
         "Code": "Contact",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -248,8 +248,8 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where a deposition stops",
         "Code": "DepositionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.",
-        "CommitDate": "2021-10-25T14:59:16+00:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -276,8 +276,8 @@
         "Description": "Used to represent non-sealed contact interpretation parts defined by a horizon/horizon intersection where an erosion stops",
         "Code": "ErosionLine",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA 85ae43d8.",
-        "CommitDate": "2021-10-25T14:59:16+00:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -304,8 +304,8 @@
         "Description": "A point that represents the apex of the structure",
         "Code": "TopOfStructure",
         "Comment": "Repsol: for Basin Modeling purpose",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     },
     {
@@ -332,8 +332,8 @@
         "Description": "A polyline representing the isobath of the structure's spill point",
         "Code": "StructuralClosure",
         "Comment": "Repsol: for Basin Modeling purpose",
-        "Source": "Workbook Authoring/RepresentationRole.1.0.0.xlsx; commit SHA a8f1adee.",
-        "CommitDate": "2021-07-01T17:41:36+02:00"
+        "Source": "Workbook Published/RepresentationRole.1.0.0.xlsx; commit SHA 285303df.",
+        "CommitDate": "2022-01-06T09:31:36+01:00"
       }
     }
   ]

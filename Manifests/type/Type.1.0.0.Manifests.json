@@ -4000,43 +4000,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:HorizonStratigraphicRoleType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "HorizonStratigraphicRoleType",
-        "Description": "Describes the horizon stratigraphic role (chronostratigraphic, lithostratigraphic, biostratigraphic).",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/HorizonStratigraphicRoleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--HorizonStratigraphicRoleType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "FIXED"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:IndexableElement",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -7471,44 +7434,6 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:StratigraphicUnitType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "StratigraphicUnitType",
-        "Description": "Classification values for stratigraphic units, e.g. chronostratigraphic, lithostratigraphic, biostratigraphic.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicUnitType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU",
-          "Energistics"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
       }
     },
     {
