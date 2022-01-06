@@ -5704,35 +5704,35 @@
       },
       {
         "cardinality": "*",
-        "name": "BitRecord[].typeBit",
+        "name": "BitRecord[].TypeBit",
         "targetEntity": "BitType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "BitRecord[].initialConditionDull",
+        "name": "BitRecord[].InitialConditionDull",
         "targetEntity": "BitDullCode",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "BitRecord[].initialConditionReason",
+        "name": "BitRecord[].InitialConditionReason",
         "targetEntity": "BitReasonPulled",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "BitRecord[].finalConditionDull",
+        "name": "BitRecord[].FinalConditionDull",
         "targetEntity": "BitDullCode",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "BitRecord[].finalConditionReason",
+        "name": "BitRecord[].FinalConditionReason",
         "targetEntity": "BitReasonPulled",
         "targetGroup": "reference-data",
         "type": "relation"

@@ -3006,14 +3006,15 @@
                     "type": "number",
                     "title": "Maximum Mud Temperature Downhole",
                     "description": "Maximum mud temperature downhole during run.",
+                    "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
                   "MinimumPumpPressure": {
                     "type": "number",
-                    "title": "Average Pump Pressure",
-                    "description": "The average pump pressure used during the run",
+                    "title": "Minimum Pump Pressure",
+                    "description": "The minimum pump pressure used during the run",
                     "x-osdu-frame-of-reference": "UOM:pressure",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
