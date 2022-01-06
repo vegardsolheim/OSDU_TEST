@@ -100,15 +100,15 @@ The IADC list of Bit Types
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|PDC%20core|PDC core|PDC Core|polycrystalline diamond compact core bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|PDC|PDC|PDC|polycrystalline diamond compact fixed cutter bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|diamond%20core|diamond core|Diamond Core|Diamond core bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|diamond|diamond|Diamond|Diamond bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|insert%20roller%20cone|insert roller cone|Insert Roller Cone|Insert roller cone bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|roller%20cone|roller cone|Roller Cone|Milled tooth roller cone bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|
+|`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|PDC%20core|PDC core|PDC Core|polycrystalline diamond compact core bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|PDC|PDC|PDC|polycrystalline diamond compact fixed cutter bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|diamond%20core|diamond core|Diamond Core|Diamond core bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|diamond|diamond|Diamond|Diamond bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|insert%20roller%20cone|insert roller cone|Insert Roller Cone|Insert roller cone bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|roller%20cone|roller cone|Roller Cone|Milled tooth roller cone bit|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
 
 
  
@@ -121,7 +121,7 @@ The IADC list of Bit Types
 |-----|-----|-----|-----|-----|
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].typeBit | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].TypeBit | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

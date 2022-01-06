@@ -138,7 +138,9 @@
         "DrillingParams[].AverageFlowratePump",
         "DrillingParams[].MaximumFlowratePump",
         "DrillingParams[].MinimumFlowratePump",
-        "DrillingParams[].MinimumBitFlowrate"
+        "DrillingParams[].MinimumBitFlowrate",
+        "DrillingParams[].MaximumBitFlowrate",
+        "DrillingParams[].AverageBitFlowrate"
       ]
     },
     {
@@ -166,7 +168,9 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
         "DrillingParams[].PressureDropBit",
-        "DrillingParams[].MinimumPumpPressure"
+        "DrillingParams[].MinimumPumpPressure",
+        "DrillingParams[].MaximumPumpPressure",
+        "DrillingParams[].AveragePumpPressure"
       ]
     },
     {
@@ -210,6 +214,15 @@
         "DrillingParams[].MaximumInclination",
         "DrillingParams[].MinimumInclination",
         "DrillingParams[].InclinationStop"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "propertyNames": [
+        "DrillingParams[].MaximumMudTemperatureDownhole"
       ]
     }
   ],
@@ -762,7 +775,11 @@
         "InclinationStop": 12345.6,
         "MaximumMudTemperatureDownhole": 12345.6,
         "MinimumPumpPressure": 12345.6,
+        "MaximumPumpPressure": 12345.6,
+        "AveragePumpPressure": 12345.6,
         "MinimumBitFlowrate": 12345.6,
+        "MaximumBitFlowrate": 12345.6,
+        "AverageBitFlowrate": 12345.6,
         "MudClass": "namespace:reference-data--MudClass:SomeUniqueMudClassID:",
         "Comments": "Example Comments"
       }

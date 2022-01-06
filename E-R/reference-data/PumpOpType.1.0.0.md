@@ -100,14 +100,14 @@ Type of pump operations performed in the operations report
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|circulating|circulating|Circulating|Pumping during normal circulation operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
-|drilling|drilling|Drilling|Pumping during drilling operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
-|reaming|reaming|Reaming|Pumping during reaming operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
-|riser|riser|Riser|Riser boost pumping operations|Shell|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
-|slow_pump|slow_pump|Slow pump|Pumping during Slow Circulating Rate (SCR) operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
-|unknown|unknown|Unknown|Unknown condition for pump operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|
+|`id` with prefix `namespace:reference-data--PumpOpType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|circulating|circulating|Circulating|Pumping during normal circulation operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
+|drilling|drilling|Drilling|Pumping during drilling operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
+|reaming|reaming|Reaming|Pumping during reaming operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
+|riser|riser|Riser|Riser boost pumping operations|Shell|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
+|slow_pump|slow_pump|Slow pump|Pumping during Slow Circulating Rate (SCR) operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
+|unknown|unknown|Unknown|Unknown condition for pump operations|Halliburton|Workbook Authoring/PumpOpType.1.0.0.xlsx; commit SHA b121309a.|2021-11-01T15:54:50+00:00|
 
 
  

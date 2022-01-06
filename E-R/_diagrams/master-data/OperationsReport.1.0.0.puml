@@ -102,11 +102,11 @@ class "OperationsReport" <<master-data>>
    "AbstractContact" --> "1" "Organisation" : "OrganisationID"
    "OperationsReport" *-- "1" "AbstractMaster" : "allOf"
    class "BitDullCode" <<reference-data>>
-   "OperationsReport" --> "*" "BitDullCode" : "BitRecord[].initialConditionDull"
+   "OperationsReport" --> "*" "BitDullCode" : "BitRecord[].InitialConditionDull"
    class "BitReasonPulled" <<reference-data>>
-   "OperationsReport" --> "*" "BitReasonPulled" : "BitRecord[].initialConditionReason"
-   "OperationsReport" --> "*" "BitDullCode" : "BitRecord[].finalConditionDull"
-   "OperationsReport" --> "*" "BitReasonPulled" : "BitRecord[].finalConditionReason"
+   "OperationsReport" --> "*" "BitReasonPulled" : "BitRecord[].InitialConditionReason"
+   "OperationsReport" --> "*" "BitDullCode" : "BitRecord[].FinalConditionDull"
+   "OperationsReport" --> "*" "BitReasonPulled" : "BitRecord[].FinalConditionReason"
    class "ActivityCode" <<reference-data>>
    "OperationsReport" --> "*" "ActivityCode" : "DrillActivity[].ActivityCodeID"
    class "ActivityLevel" <<reference-data>>

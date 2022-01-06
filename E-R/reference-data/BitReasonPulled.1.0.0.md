@@ -100,27 +100,27 @@ The IADC list of reasons why a bit might have been pulled
 * The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|BHA|BHA|BHA|Change Bottom Hole Assembly|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|CM|CM|CM|Condition Mud|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|CP|CP|CP|Core Point|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|DMF|DMF|DMF|Downhole Motor Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|DP|DP|DP|Drill Plug|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|DST|DST|DST|Drill Stem Test|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|DTF|DTF|DTF|Downhole Tool Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|FM|FM|FM|Formation Change|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|HP|HP|HP|Hole Problems|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|HR|HR|HR|Hours on Bit|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|LOG|LOG|LOG|Run Logs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|PP|PP|PP|Pump Pressure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|PR|PR|PR|Penetration Rate|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|RIG|RIG|RIG|Rig Repairs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|TQ|TQ|TQ|Torque|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|TW|TW|TW|Twist Off|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|WC|WC|WC|Weather Conditions|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|
+|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|BHA|BHA|BHA|Change Bottom Hole Assembly|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|CM|CM|CM|Condition Mud|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|CP|CP|CP|Core Point|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|DMF|DMF|DMF|Downhole Motor Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|DP|DP|DP|Drill Plug|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|DST|DST|DST|Drill Stem Test|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|DTF|DTF|DTF|Downhole Tool Failure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|FM|FM|FM|Formation Change|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|HP|HP|HP|Hole Problems|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|HR|HR|HR|Hours on Bit|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|LOG|LOG|LOG|Run Logs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|PP|PP|PP|Pump Pressure|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|PR|PR|PR|Penetration Rate|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|RIG|RIG|RIG|Rig Repairs|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|TQ|TQ|TQ|Torque|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|TW|TW|TW|Twist Off|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|WC|WC|WC|Weather Conditions|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitReasonPulled.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
 
 
  
@@ -133,8 +133,8 @@ The IADC list of reasons why a bit might have been pulled
 |-----|-----|-----|-----|-----|
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].initialConditionReason | many (as array) |  |
-| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].finalConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].InitialConditionReason | many (as array) |  |
+| Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | BitRecord[].FinalConditionReason | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

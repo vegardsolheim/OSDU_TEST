@@ -100,10 +100,10 @@ Possible outcomes from a drilling activity
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|OK|OK|OK|The operation completed successfully|OSDU|Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.|
-|fail|fail|Fail|The operation failed|OSDU|Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.|
+|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|OK|OK|OK|The operation completed successfully|OSDU|Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|fail|fail|Fail|The operation failed|OSDU|Workbook Authoring/ActivityOutcome.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
 
 
  

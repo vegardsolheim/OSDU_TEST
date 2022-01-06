@@ -100,16 +100,16 @@ Type of gas readings associated with an operations report
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|background_gas|background_gas|Background Gas|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|circulating|circulating|Circulating|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|connection_gas|connection_gas|Connection Gas|Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|drilling_gas_peak|drilling_gas_peak|Drilling Gas Peak|A peak above background gas levels typically associated with a change in lithology and/or rock organic content.|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|flow_check_gas|flow_check_gas|Flow Check Gas|Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|no_readings|no_readings|No Readings / Unknown|No readings or unknown|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|shut_down_gas|shut_down_gas|Shut Down Gas|Gas that enters the wellbore when the mud pumps are turned off|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
-|trip_gas|trip_gas|Trip Gas|Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|
+|`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|background_gas|background_gas|Background Gas|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|circulating|circulating|Circulating|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|connection_gas|connection_gas|Connection Gas|Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|drilling_gas_peak|drilling_gas_peak|Drilling Gas Peak|A peak above background gas levels typically associated with a change in lithology and/or rock organic content.|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|flow_check_gas|flow_check_gas|Flow Check Gas|Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|no_readings|no_readings|No Readings / Unknown|No readings or unknown|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|shut_down_gas|shut_down_gas|Shut Down Gas|Gas that enters the wellbore when the mud pumps are turned off|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
+|trip_gas|trip_gas|Trip Gas|Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)|OSDU|Workbook Authoring/GasReadingType.1.0.0.xlsx; commit SHA 803a8303.|2021-11-01T15:54:09+00:00|
 
 
  

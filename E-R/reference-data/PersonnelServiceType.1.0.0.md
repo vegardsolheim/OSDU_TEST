@@ -100,21 +100,21 @@ Type of drilling service that a person can perform
 * The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|bit|bit|Bit|Drill Bit service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|casing|casing|Casing|Casing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|cementing|cementing|Cementing|Cementing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|coring|coring|Coring|Coring service personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|directional|directional|Directional|Directional service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|fishing_milling|fishing_milling|Fishing/Milling|Fishing or milling service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|fracturing|fracturing|Fracturing|Fracturing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|logging|logging|Logging|Wireline Logging service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|maintenance|maintenance|Maintenance|Maintenance service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|mudlogging|mudlogging|MudLogging|Mud Logging service personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|mud|mud|Mud|Drilling fluids / mud service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|mwd|mwd|MWD|MWD service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
-|perforating|perforating|Perforating|Perforation tool service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|
+|`id` with prefix `namespace:reference-data--PersonnelServiceType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|bit|bit|Bit|Drill Bit service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|casing|casing|Casing|Casing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|cementing|cementing|Cementing|Cementing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|coring|coring|Coring|Coring service personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|directional|directional|Directional|Directional service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|fishing_milling|fishing_milling|Fishing/Milling|Fishing or milling service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|fracturing|fracturing|Fracturing|Fracturing service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|logging|logging|Logging|Wireline Logging service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|maintenance|maintenance|Maintenance|Maintenance service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|mudlogging|mudlogging|MudLogging|Mud Logging service personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|mud|mud|Mud|Drilling fluids / mud service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|mwd|mwd|MWD|MWD service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
+|perforating|perforating|Perforating|Perforation tool service company personnel|OSDU|Workbook Authoring/PersonnelServiceType.1.0.0.xlsx; commit SHA f2e654d3.|2021-11-01T15:54:33+00:00|
 
 
  
