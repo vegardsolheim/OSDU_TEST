@@ -129,7 +129,6 @@ class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
    class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
    "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
@@ -142,6 +141,7 @@ class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
    "StratigraphicColumnRankInterpretation" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicUnitInterpretationSet[]"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
@@ -151,7 +151,14 @@ class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
-   "GeologicUnitOccurrenceInterpretation" *-- "*" "AbstractGeologicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+   class "RockFluidUnitInterpretation" <<work-product-component>>
+   "GeologicUnitOccurrenceInterpretation" --> "*" "RockFluidUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "GeologicUnitOccurrenceInterpretation" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

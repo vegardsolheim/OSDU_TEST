@@ -289,14 +289,8 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "OrderingCriteriaType" <<reference-data>>
    "GeologicUnitOccurrenceInterpretation" --> "1" "OrderingCriteriaType" : "OrderingCriteriaTypeID"
    "OrderingCriteriaType" *-- "1" "AbstractReferenceType" : "allOf"
-   "GeologicUnitOccurrenceInterpretation" *-- "*" "AbstractGeologicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
-   class "RockFluidOrganizationInterpretation" <<work-product-component>>
-   "EarthModelInterpretation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDs[]"
-   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    class "RockFluidUnitInterpretation" <<work-product-component>>
-   "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
+   "GeologicUnitOccurrenceInterpretation" --> "*" "RockFluidUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
    "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
@@ -305,6 +299,13 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "FluidPhaseType" <<reference-data>>
    "RockFluidUnitInterpretation" --> "1" "FluidPhaseType" : "FluidPhaseTypeID"
    "FluidPhaseType" *-- "1" "AbstractReferenceType" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+   class "RockFluidOrganizationInterpretation" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDs[]"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
    "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
    class "GeobodyInterpretation" <<work-product-component>>

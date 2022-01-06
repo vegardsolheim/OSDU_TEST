@@ -180,6 +180,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockFluidOrganizationInterpretation.1.0.0](RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs[] | many (as array) |  |
