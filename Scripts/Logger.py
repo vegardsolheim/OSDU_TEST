@@ -4,10 +4,20 @@ import wx
 from Scripts.Constants import Constants
 
 
+class FatalOsduComposerException(Exception):
+    def __init__(self, message):
+        super().__init__(message)
+
+
 class Logger(object):
     SPELLING = []
     ERRORS = []
     WIDGET = None
+
+    @staticmethod
+    def reset():
+        Logger.SPELLING = []
+        Logger.ERRORS = []
 
     def __init__(self):
         """Static class, no init required"""
@@ -54,6 +64,13 @@ class Logger(object):
 
     @staticmethod
     def error_abort(error_message: str):
-        Logger.log_error_or_warning(error_message)
         Logger.report(False)
-        exit(-1)
+        if Logger.WIDGET is not None:
+            Logger.WIDGET.AppendText('\nProcess aborted! Fatal errors and warnings (summary):\n')
+            Logger.log_error_or_warning(error_message)
+            Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
+            raise FatalOsduComposerException(error_message)
+        else:
+            Logger.log_error_or_warning(error_message)
+            exit(-1)
+

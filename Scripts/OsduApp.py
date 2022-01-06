@@ -11,7 +11,7 @@ from Scripts.OsduSchemaComposer import OsduSchemaComposer
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Utility import Utility
 
 
@@ -317,20 +317,25 @@ class OsduApp(wx.Frame):
 
     def __on_start(self, event):
         Progress.reset()
+        Logger.reset()
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
             Logger.WIDGET.AppendText('Started {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
         args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
         args.speculative = self.speculative.GetValue()
         args.force = self.force.GetValue()
-        if self.composer_to_run.GetValue():
-            OsduSchemaComposer(arguments=args)
-        if self.example_to_run.GetValue():
-            example_args = ExampleGeneratorArguments()
-            MainExampleGenerator(example_args)
-        if self.documentation_to_run.GetValue():
-            er_arguments = ErAnalyzerArguments()
-            ErAnalyzer(er_arguments)
+        try:
+            if self.composer_to_run.GetValue():
+                OsduSchemaComposer(arguments=args)
+            if self.example_to_run.GetValue():
+                example_args = ExampleGeneratorArguments()
+                MainExampleGenerator(example_args)
+            if self.documentation_to_run.GetValue():
+                er_arguments = ErAnalyzerArguments()
+                ErAnalyzer(er_arguments)
+        except FatalOsduComposerException as err:
+            with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+                message.ShowModal()
         Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
 
     @staticmethod
