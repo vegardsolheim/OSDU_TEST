@@ -6,6 +6,10 @@ from Scripts.Logger import Logger
 class AllSchemaProperties(object):
     ALL_REPORTS = {}
 
+    @staticmethod
+    def reset():
+        AllSchemaProperties.ALL_REPORTS = {}
+
     def __init__(self, schema: dict):
         self.definitions = schema.get('definitions', {})
         self.all_properties = []

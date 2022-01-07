@@ -9,7 +9,11 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 class IndexerHintsReport(object):
     __FMT = '|{}|'
-    HINTS = dict()
+    HINTS = {}
+
+    @staticmethod
+    def reset():
+        IndexerHintsReport.HINTS = {}
 
     def __init__(self):
         pass  # all static
