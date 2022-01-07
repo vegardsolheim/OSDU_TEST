@@ -735,7 +735,19 @@ class ManifestGenerator(object):
         fn = os.path.basename(path)
         src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
         trg = os.path.join(Constants.ROOT, path)
-        copy2(src, trg)
+        self.__copy_and_update_crs_manifests(src, trg)
+        # copy2(src, trg)
+
+    def __copy_and_update_crs_manifests(self, src: str, trg: str):
+        all_records = []
+        src_sha, src_ctd = GitScanner.last_commit(src)
+        look_up, previous_records = self.__read_previous_manifest_records(trg)
+        src_m = Constants.load_json(src)
+        for item in src_m.get(Constants.REFERENCE_DATA):
+            record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, True)
+            all_records.append(record)
+        manifest = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: all_records}
+        Constants.save_json(trg, manifest)
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -1079,8 +1091,9 @@ class ManifestGenerator(object):
         return name
 
     @staticmethod
-    def __get_relative_path(path: str) -> str:
-        base_path = os.path.abspath(Constants.MANIFESTS)
+    def __get_relative_path(path: str, root=None) -> str:
+        root = Constants.MANIFESTS if root is None else root
+        base_path = os.path.abspath(root)
         rel_path = os.path.relpath(path, base_path)
         return pathlib.Path(rel_path).as_posix()
 
@@ -1120,7 +1133,7 @@ class ManifestGenerator(object):
                 d = v
                 folder = k
                 break
-        return exceptional, d,  folder
+        return exceptional, d, folder
 
     def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
         path = d.get(Constants.PATH, '')
@@ -1149,7 +1162,8 @@ class ManifestGenerator(object):
                 serialized = serialized.replace(tag, swap)
         return json.loads(serialized)
 
-    def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str, sha: str) \
+    def __check_record_for_change(self, look_up: dict, previous_records: list,
+                                  new_record: dict, path: str, sha: str, always_set_source=False) \
             -> dict:
         result = new_record
         rid = new_record.get('id')
@@ -1158,18 +1172,26 @@ class ManifestGenerator(object):
             same = ManifestGenerator.__compare_records(new_record, record)
             if same:
                 result = record
-        self.__patch_commit_date(result, path, sha)
+                always_set_source = False
+        self.__patch_commit_date(result, path, sha, always_set_source)
         return result
 
-    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str):
+    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str, always_set_source: bool):
         src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
+        if src.startswith(GitScanner.NO_SHA):
+            always_set_source = True
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
-        if not src[:-1].endswith(GitScanner.NO_SHA):
+        if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
             if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
                 sha = workbook_sha  # take workbook sha, update 'Source'
                 record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(current_path,
                                                                                                      workbook_sha)
+            elif always_set_source:
+                rel_path = self.__get_relative_path(current_path, Constants.ROOT)
+                record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(rel_path,
+                                                                                                     workbook_sha)
+                sha = workbook_sha
             else:
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
@@ -1351,6 +1373,17 @@ class GitScanner(object):
             folder = os.path.dirname(rel_path)
             workbook = os.path.basename(rel_path)
         return folder, workbook
+
+    @staticmethod
+    def last_commit(path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
+        try:
+            repo = Repo()
+            commits = repo.iter_commits(paths=path)
+            for commit in commits:
+                return repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        except ValueError:
+            pass
+        return None, None
 
 
 if __name__ == '__main__':
