@@ -301,6 +301,8 @@ class "WellActivityProgram" <<master-data>>
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ValueUnitID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID"
+   class "MudClass" <<reference-data>>
+   "BHARun" --> "*" "MudClass" : "DrillingParams[].MudClass"
    class "PlannedLithology" <<work-product-component>>
    "WellActivityProgram" --> "*" "PlannedLithology" : "Phases[].PlannedLithologyIDs[]"
    "PlannedLithology" *-- "1" "AbstractWPCGroupType" : "allOf"
