@@ -25,7 +25,8 @@
         "Description": "The resource instance has been created, but ingestion has not yet started.",
         "Code": "CREATED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "The curation process is in progress. E.g. A Document ingestion is going through the process of extracting artefact, collecting metadata needed, etc.",
         "Code": "CURATING",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "The curation process has completed.\u00a0 ",
         "Code": "CURATED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceCurationStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

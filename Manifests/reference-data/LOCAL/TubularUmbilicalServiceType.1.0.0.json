@@ -23,7 +23,8 @@
       "data": {
         "Name": "E1",
         "Code": "E1",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -48,7 +49,8 @@
       "data": {
         "Name": "E2",
         "Code": "E2",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -73,7 +75,8 @@
       "data": {
         "Name": "E3",
         "Code": "E3",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -98,7 +101,8 @@
       "data": {
         "Name": "E4",
         "Code": "E4",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -123,7 +127,8 @@
       "data": {
         "Name": "E5",
         "Code": "E5",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -148,7 +153,8 @@
       "data": {
         "Name": "Standard Service",
         "Code": "StandardService",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -173,7 +179,8 @@
       "data": {
         "Name": "H2S Sour Service",
         "Code": "H2SSourService",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -198,7 +205,8 @@
       "data": {
         "Name": "CO2 Service",
         "Code": "CO2Service",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -223,7 +231,8 @@
       "data": {
         "Name": "Special Service",
         "Code": "SpecialService",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     },
     {
@@ -248,7 +257,8 @@
       "data": {
         "Name": "H2S Sour",
         "Code": "H2SSour",
-        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7."
+        "Source": "Workbook Published/TubularUmbilicalServiceType.1.0.0.xlsx; commit SHA 633c18d7.",
+        "CommitDate": "2021-04-12T20:33:02+02:00"
       }
     }
   ]

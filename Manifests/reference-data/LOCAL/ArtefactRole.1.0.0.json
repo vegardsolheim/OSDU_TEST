@@ -25,7 +25,8 @@
         "Description": "A different presentation of the original content, e.g. OVDS or OpenZGY for SEG Y data",
         "Code": "ConvertedContent",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Original analog record converted to a digital record, e.g. well log",
         "Code": "DigitizedContent",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "A description added to a document to explain some content, e.g. chart or photograph.",
         "Code": "EmbeddedCaption",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "A portion of the original content, e.g. trace header from a large SEG Y file",
         "Code": "ExtractedContent",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Original content modified for a new purpose.",
         "Code": "AdaptedContent",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Original content reduced to its essentials.",
         "Code": "ContentSummary",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "Information about the content, e.g. format, date, storage location.",
         "Code": "ContentMetadata",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -219,7 +226,8 @@
         "Description": "Used for preview of a map, core photograph, satellite image, etc.",
         "Code": "ContentOverview",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -246,7 +254,8 @@
         "Description": "A full representation of the orginal content",
         "Code": "AlternateFormat",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -273,7 +282,8 @@
         "Description": "Original map content displayed in a different projection.",
         "Code": "ProjectedMap",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -300,7 +310,8 @@
         "Description": "Original map content displayed at a different scale.",
         "Code": "ScaledMap",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -327,7 +338,8 @@
         "Description": "Original image displayed in a different projection.",
         "Code": "ProjectedImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -354,7 +366,8 @@
         "Description": "Original image displayed at a different scale.",
         "Code": "ScaledImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -381,7 +394,8 @@
         "Description": "Index created for or extracted from a document",
         "Code": "FullIndex",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -408,7 +422,8 @@
         "Description": "Image from another source placed in a document",
         "Code": "EmbeddedImage",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -435,7 +450,8 @@
         "Description": "Text content from another source placed in a document",
         "Code": "EmbeddedText",
         "AttributionAuthority": "OSDU Data Definitions subcommittee",
-        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

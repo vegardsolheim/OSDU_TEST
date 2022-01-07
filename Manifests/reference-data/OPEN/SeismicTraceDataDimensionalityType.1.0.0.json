@@ -24,7 +24,8 @@
         "Name": "1D",
         "Description": "Trace dataset represents a single depth point (e.g. seismogram)",
         "Code": "1D",
-        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+        "CommitDate": "2020-12-09T08:37:52-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "2D",
         "Description": "Trace dataset represents depth points along a line (e.g. section)",
         "Code": "2D",
-        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+        "CommitDate": "2020-12-09T08:37:52-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "3D",
         "Description": "Trace dataset represents  depth points across a plane (e.g. volume)",
         "Code": "3D",
-        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+        "CommitDate": "2020-12-09T08:37:52-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "4D",
         "Description": "Trace dataset represents depth points with time lapse",
         "Code": "4D",
-        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c."
+        "Source": "Workbook Published/SeismicTraceDataDimensionalityType.1.0.0.xlsx; commit SHA 8c7c5f5c.",
+        "CommitDate": "2020-12-09T08:37:52-05:00"
       }
     }
   ]

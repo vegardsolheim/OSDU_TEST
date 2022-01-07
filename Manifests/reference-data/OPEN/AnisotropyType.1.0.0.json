@@ -24,7 +24,8 @@
         "Name": "Isotropic",
         "Description": "Media does not exhibit anisotropy.",
         "Code": "Isotropic",
-        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.",
+        "CommitDate": "2021-02-08T21:37:48-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "VTI",
         "Description": "Vertical transverse isotropy.",
         "Code": "VTI",
-        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.",
+        "CommitDate": "2021-02-08T21:37:48-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "HTI",
         "Description": "Horizontal transverse isotropy.",
         "Code": "HTI",
-        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.",
+        "CommitDate": "2021-02-08T21:37:48-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "TTI",
         "Description": "Tilted transverse isotropy.",
         "Code": "TTI",
-        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.",
+        "CommitDate": "2021-02-08T21:37:48-05:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Orthorhombic",
         "Description": "Three orthogonal planes of symmetry.",
         "Code": "Orthorhombic",
-        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5."
+        "Source": "Workbook Published/AnisotropyType.1.0.0.xlsx; commit SHA 592f48a5.",
+        "CommitDate": "2021-02-08T21:37:48-05:00"
       }
     }
   ]

@@ -26,7 +26,8 @@
         "Code": "MinimumCurvature ",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "Tangential",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -87,7 +89,8 @@
         "Code": "BalancedTangential",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -115,7 +118,8 @@
         "Code": "Mercury",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://www.drillingmanual.com/2017/10/directional-drilling-survey-calculations-excel-spreadsheet.html",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -143,7 +147,8 @@
         "Code": "AverageAngle",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -171,7 +176,8 @@
         "Code": "CurvatureRadius",
         "AttributionAuthority": "SPE",
         "AttributionPublication": "https://petrowiki.spe.org/Calculation_methods_for_directional_survey",
-        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/CalculationMethodType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]
