@@ -18,6 +18,18 @@
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
   },
   {
+    "kind": "reference-data--ActivityOutcome:1.0.0",
+    "Key": "ActivityOutcome.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityOutcome.1.0.0.json",
+    "LastCommitDate": "2021-12-14T17:39:01-06:00"
+  },
+  {
+    "kind": "reference-data--ActivityOutcomeDetail:1.0.0",
+    "Key": "ActivityOutcomeDetail.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityOutcomeDetail.1.0.0.json",
+    "LastCommitDate": "2021-12-14T17:39:01-06:00"
+  },
+  {
     "kind": "reference-data--ActivityType:1.0.0",
     "Key": "ActivityType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ActivityType.1.0.0.json",
@@ -82,6 +94,24 @@
     "Key": "BinGridDefinitionMethodType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json",
     "LastCommitDate": "2021-02-08T21:36:40-05:00"
+  },
+  {
+    "kind": "reference-data--BitDullCode:1.0.0",
+    "Key": "BitDullCode.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitDullCode.1.0.0.json",
+    "LastCommitDate": "2021-12-14T17:39:01-06:00"
+  },
+  {
+    "kind": "reference-data--BitReasonPulled:1.0.0",
+    "Key": "BitReasonPulled.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitReasonPulled.1.0.0.json",
+    "LastCommitDate": "2021-12-14T17:39:01-06:00"
+  },
+  {
+    "kind": "reference-data--BitType:1.0.0",
+    "Key": "BitType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.0.json",
+    "LastCommitDate": "2021-12-14T17:39:01-06:00"
   },
   {
     "kind": "reference-data--BoundaryRelationType:1.0.0",
@@ -336,6 +366,12 @@
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
   },
   {
+    "kind": "reference-data--GasReadingType:1.0.0",
+    "Key": "GasReadingType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/GasReadingType.1.0.0.json",
+    "LastCommitDate": "2021-11-01T15:54:09+00:00"
+  },
+  {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
     "Key": "GeoPoliticalEntityType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GeoPoliticalEntityType.1.0.0.json",
@@ -570,6 +606,18 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
+    "Key": "PersonnelOrganisationRole.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json",
+    "LastCommitDate": "2021-12-09T11:28:02+01:00"
+  },
+  {
+    "kind": "reference-data--PersonnelServiceType:1.0.0",
+    "Key": "PersonnelServiceType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelServiceType.1.0.0.json",
+    "LastCommitDate": "2021-11-01T15:54:33+00:00"
+  },
+  {
     "kind": "reference-data--PetroleumSystemElementType:1.0.0",
     "Key": "PetroleumSystemElementType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json",
@@ -600,6 +648,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--ProductType:1.0.0",
+    "Key": "ProductType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ProductType.1.0.0.json",
+    "LastCommitDate": "2021-12-06T15:21:57+00:00"
+  },
+  {
     "kind": "reference-data--ProjectRole:1.0.0",
     "Key": "ProjectRole.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProjectRole.1.0.0.json",
@@ -628,6 +682,12 @@
     "Key": "ProspectType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ProspectType.1.0.0.json",
     "LastCommitDate": "2021-06-17T11:11:56+00:00"
+  },
+  {
+    "kind": "reference-data--PumpOpType:1.0.0",
+    "Key": "PumpOpType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PumpOpType.1.0.0.json",
+    "LastCommitDate": "2021-11-01T15:54:50+00:00"
   },
   {
     "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
@@ -1030,6 +1090,12 @@
     "Key": "VerticalMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.0.json",
     "LastCommitDate": "2021-06-17T10:27:22+00:00"
+  },
+  {
+    "kind": "reference-data--WeatherType:1.0.0",
+    "Key": "WeatherType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/WeatherType.1.0.0.json",
+    "LastCommitDate": "2021-11-01T15:40:54+00:00"
   },
   {
     "kind": "reference-data--WellActivityPhaseType:1.0.0",
