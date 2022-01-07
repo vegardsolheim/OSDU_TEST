@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # AbstractColumnLayerGridPatch [Status: Accepted]
-The group of elements which all colum grid layers (ijk or unstructured) contain
+The group of elements which all column grid layers (ijk or unstructured) contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnLayerGridPatch:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnLayerGridPatch.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractColumnLayerGridPatch.1.0.0.json](../../Authoring/abstract/AbstractColumnLayerGridPatch.1.0.0.json)
