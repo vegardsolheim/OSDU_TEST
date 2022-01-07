@@ -105,7 +105,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -212,7 +214,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -319,7 +323,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -426,7 +432,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -533,7 +541,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -640,7 +650,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -747,7 +759,9 @@
             }
           }
         ],
-        "Variant": 11
+        "Variant": 11,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -854,7 +868,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -961,7 +977,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1068,7 +1086,9 @@
             }
           }
         ],
-        "Variant": 15
+        "Variant": 15,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1175,7 +1195,9 @@
             }
           }
         ],
-        "Variant": 16
+        "Variant": 16,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1282,7 +1304,9 @@
             }
           }
         ],
-        "Variant": 17
+        "Variant": 17,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1389,7 +1413,9 @@
             }
           }
         ],
-        "Variant": 18
+        "Variant": 18,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1496,7 +1522,9 @@
             }
           }
         ],
-        "Variant": 21
+        "Variant": 21,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1603,7 +1631,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1710,7 +1740,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1817,7 +1849,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -1924,7 +1958,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2031,7 +2067,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2138,7 +2176,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2245,7 +2285,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2352,7 +2394,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2459,7 +2503,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2565,7 +2611,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2672,7 +2720,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2779,7 +2829,9 @@
             }
           }
         ],
-        "Variant": 18
+        "Variant": 18,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -2897,7 +2949,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3004,7 +3058,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3111,7 +3167,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3218,7 +3276,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3325,7 +3385,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3432,7 +3494,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3539,7 +3603,9 @@
             }
           }
         ],
-        "Variant": 11
+        "Variant": 11,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3646,7 +3712,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3753,7 +3821,9 @@
             }
           }
         ],
-        "Variant": 17
+        "Variant": 17,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3860,7 +3930,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -3967,7 +4039,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4074,7 +4148,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4181,7 +4257,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4288,7 +4366,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4395,7 +4475,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4502,7 +4584,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4609,7 +4693,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4716,7 +4802,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4823,7 +4911,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -4930,7 +5020,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5037,7 +5129,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5144,7 +5238,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5251,7 +5347,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5358,7 +5456,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5465,7 +5565,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5572,7 +5674,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5679,7 +5783,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5786,7 +5892,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -5893,7 +6001,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6000,7 +6110,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6107,7 +6219,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6214,7 +6328,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6321,7 +6437,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6428,7 +6546,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6535,7 +6655,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6642,7 +6764,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6749,7 +6873,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6856,7 +6982,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -6963,7 +7091,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7070,7 +7200,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7177,7 +7309,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7284,7 +7418,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7391,7 +7527,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7509,7 +7647,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7616,7 +7756,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7723,7 +7865,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7830,7 +7974,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -7937,7 +8083,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8044,7 +8192,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8151,7 +8301,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8258,7 +8410,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8365,7 +8519,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8472,7 +8628,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8579,7 +8737,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8686,7 +8846,9 @@
             }
           }
         ],
-        "Variant": 14
+        "Variant": 14,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8793,7 +8955,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -8900,7 +9064,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9007,7 +9173,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9114,7 +9282,9 @@
             }
           }
         ],
-        "Variant": 13
+        "Variant": 13,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9220,7 +9390,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9327,7 +9499,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9445,7 +9619,9 @@
             }
           }
         ],
-        "Variant": 14
+        "Variant": 14,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9552,7 +9728,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9670,7 +9848,9 @@
             }
           }
         ],
-        "Variant": 15
+        "Variant": 15,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9777,7 +9957,9 @@
             }
           }
         ],
-        "Variant": 17
+        "Variant": 17,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9884,7 +10066,9 @@
             }
           }
         ],
-        "Variant": 19
+        "Variant": 19,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -9991,7 +10175,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10098,7 +10284,9 @@
             }
           }
         ],
-        "Variant": 23
+        "Variant": 23,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10205,7 +10393,9 @@
             }
           }
         ],
-        "Variant": 24
+        "Variant": 24,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10312,7 +10502,9 @@
             }
           }
         ],
-        "Variant": 25
+        "Variant": 25,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10419,7 +10611,9 @@
             }
           }
         ],
-        "Variant": 26
+        "Variant": 26,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10526,7 +10720,9 @@
             }
           }
         ],
-        "Variant": 27
+        "Variant": 27,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10633,7 +10829,9 @@
             }
           }
         ],
-        "Variant": 28
+        "Variant": 28,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10740,7 +10938,9 @@
             }
           }
         ],
-        "Variant": 29
+        "Variant": 29,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10847,7 +11047,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -10954,7 +11156,9 @@
             }
           }
         ],
-        "Variant": 30
+        "Variant": 30,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11061,7 +11265,9 @@
             }
           }
         ],
-        "Variant": 31
+        "Variant": 31,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11168,7 +11374,9 @@
             }
           }
         ],
-        "Variant": 37
+        "Variant": 37,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11275,7 +11483,9 @@
             }
           }
         ],
-        "Variant": 38
+        "Variant": 38,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11382,7 +11592,9 @@
             }
           }
         ],
-        "Variant": 39
+        "Variant": 39,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11489,7 +11701,9 @@
             }
           }
         ],
-        "Variant": 42
+        "Variant": 42,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11596,7 +11810,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11703,7 +11919,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11810,7 +12028,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -11917,7 +12137,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12024,7 +12246,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12131,7 +12355,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12238,7 +12464,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12345,7 +12573,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12463,7 +12693,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12570,7 +12802,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12677,7 +12911,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12784,7 +13020,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12891,7 +13129,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -12998,7 +13238,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13105,7 +13347,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13212,7 +13456,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13319,7 +13565,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13426,7 +13674,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13533,7 +13783,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13640,7 +13892,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13747,7 +14001,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13854,7 +14110,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -13961,7 +14219,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14068,7 +14328,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14175,7 +14437,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14282,7 +14546,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14389,7 +14655,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14496,7 +14764,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14603,7 +14873,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14710,7 +14982,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14817,7 +15091,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -14924,7 +15200,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15031,7 +15309,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15138,7 +15418,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15245,7 +15527,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15352,7 +15636,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15459,7 +15745,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15566,7 +15854,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15673,7 +15963,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15780,7 +16072,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15887,7 +16181,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -15994,7 +16290,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16101,7 +16399,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16208,7 +16508,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16315,7 +16617,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16433,7 +16737,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16540,7 +16846,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16647,7 +16955,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16754,7 +17064,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16861,7 +17173,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -16968,7 +17282,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17075,7 +17391,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17182,7 +17500,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17289,7 +17609,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17396,7 +17718,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17503,7 +17827,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17610,7 +17936,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17717,7 +18045,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17824,7 +18154,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -17931,7 +18263,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18038,7 +18372,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18145,7 +18481,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18252,7 +18590,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18359,7 +18699,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18466,7 +18808,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18573,7 +18917,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18680,7 +19026,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18787,7 +19135,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -18894,7 +19244,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19012,7 +19364,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19119,7 +19473,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19226,7 +19582,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19333,7 +19691,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19440,7 +19800,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19547,7 +19909,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19654,7 +20018,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19761,7 +20127,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19868,7 +20236,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -19975,7 +20345,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20082,7 +20454,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20189,7 +20563,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20296,7 +20672,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20403,7 +20781,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20510,7 +20890,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20617,7 +20999,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20724,7 +21108,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20831,7 +21217,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -20938,7 +21326,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21045,7 +21435,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21152,7 +21544,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21259,7 +21653,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21366,7 +21762,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21473,7 +21871,9 @@
             }
           }
         ],
-        "Variant": 11
+        "Variant": 11,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21580,7 +21980,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21687,7 +22089,9 @@
             }
           }
         ],
-        "Variant": 13
+        "Variant": 13,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21794,7 +22198,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -21901,7 +22307,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22008,7 +22416,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22115,7 +22525,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22222,7 +22634,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22329,7 +22743,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22436,7 +22852,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22543,7 +22961,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22650,7 +23070,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22757,7 +23179,9 @@
             }
           }
         ],
-        "Variant": 11
+        "Variant": 11,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22864,7 +23288,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -22971,7 +23397,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23078,7 +23506,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23185,7 +23615,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23292,7 +23724,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23399,7 +23833,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23506,7 +23942,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23613,7 +24051,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23720,7 +24160,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23827,7 +24269,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -23934,7 +24378,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24041,7 +24487,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24148,7 +24596,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24255,7 +24705,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24362,7 +24814,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24469,7 +24923,9 @@
             }
           }
         ],
-        "Variant": 16
+        "Variant": 16,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24576,7 +25032,9 @@
             }
           }
         ],
-        "Variant": 18
+        "Variant": 18,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24683,7 +25141,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24790,7 +25250,9 @@
             }
           }
         ],
-        "Variant": 21
+        "Variant": 21,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -24897,7 +25359,9 @@
             }
           }
         ],
-        "Variant": 22
+        "Variant": 22,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25004,7 +25468,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25111,7 +25577,9 @@
             }
           }
         ],
-        "Variant": 30
+        "Variant": 30,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25218,7 +25686,9 @@
             }
           }
         ],
-        "Variant": 33
+        "Variant": 33,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25325,7 +25795,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25432,7 +25904,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25539,7 +26013,9 @@
             }
           }
         ],
-        "Variant": 79
+        "Variant": 79,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25646,7 +26122,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25753,7 +26231,9 @@
             }
           }
         ],
-        "Variant": 81
+        "Variant": 81,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25860,7 +26340,9 @@
             }
           }
         ],
-        "Variant": 84
+        "Variant": 84,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -25967,7 +26449,9 @@
             }
           }
         ],
-        "Variant": 85
+        "Variant": 85,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26074,7 +26558,9 @@
             }
           }
         ],
-        "Variant": 87
+        "Variant": 87,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26181,7 +26667,9 @@
             }
           }
         ],
-        "Variant": 89
+        "Variant": 89,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26288,7 +26776,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26394,7 +26884,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26501,7 +26993,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26608,7 +27102,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26715,7 +27211,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26822,7 +27320,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -26929,7 +27429,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27036,7 +27538,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27143,7 +27647,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27250,7 +27756,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27357,7 +27865,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27464,7 +27974,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27571,7 +28083,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27678,7 +28192,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27785,7 +28301,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -27892,7 +28410,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28010,7 +28530,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28117,7 +28639,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28224,7 +28748,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28331,7 +28857,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28438,7 +28966,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28545,7 +29075,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28652,7 +29184,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28759,7 +29293,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28866,7 +29402,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -28973,7 +29511,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29091,7 +29631,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29198,7 +29740,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29305,7 +29849,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29412,7 +29958,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29519,7 +30067,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29626,7 +30176,9 @@
             }
           }
         ],
-        "Variant": 6
+        "Variant": 6,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29733,7 +30285,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29840,7 +30394,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -29947,7 +30503,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30054,7 +30612,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30161,7 +30721,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30279,7 +30841,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30386,7 +30950,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30493,7 +31059,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30600,7 +31168,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30707,7 +31277,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30814,7 +31386,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -30921,7 +31495,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31028,7 +31604,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31135,7 +31713,9 @@
             }
           }
         ],
-        "Variant": 11
+        "Variant": 11,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31242,7 +31822,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31349,7 +31931,9 @@
             }
           }
         ],
-        "Variant": 13
+        "Variant": 13,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31456,7 +32040,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31563,7 +32149,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31670,7 +32258,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31777,7 +32367,9 @@
             }
           }
         ],
-        "Variant": 8
+        "Variant": 8,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31884,7 +32476,9 @@
             }
           }
         ],
-        "Variant": 9
+        "Variant": 9,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -31991,7 +32585,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32098,7 +32694,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32205,7 +32803,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32312,7 +32912,9 @@
             }
           }
         ],
-        "Variant": 10
+        "Variant": 10,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32419,7 +33021,9 @@
             }
           }
         ],
-        "Variant": 12
+        "Variant": 12,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32526,7 +33130,9 @@
             }
           }
         ],
-        "Variant": 13
+        "Variant": 13,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32633,7 +33239,9 @@
             }
           }
         ],
-        "Variant": 14
+        "Variant": 14,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32740,7 +33348,9 @@
             }
           }
         ],
-        "Variant": 15
+        "Variant": 15,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32847,7 +33457,9 @@
             }
           }
         ],
-        "Variant": 16
+        "Variant": 16,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -32954,7 +33566,9 @@
             }
           }
         ],
-        "Variant": 20
+        "Variant": 20,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33061,7 +33675,9 @@
             }
           }
         ],
-        "Variant": 7
+        "Variant": 7,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33168,7 +33784,9 @@
             }
           }
         ],
-        "Variant": 19
+        "Variant": 19,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33275,7 +33893,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33382,7 +34002,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33489,7 +34111,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33596,7 +34220,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33703,7 +34329,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33810,7 +34438,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -33917,7 +34547,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34024,7 +34656,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34131,7 +34765,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34238,7 +34874,9 @@
             }
           }
         ],
-        "Variant": 14
+        "Variant": 14,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34345,7 +34983,9 @@
             }
           }
         ],
-        "Variant": 16
+        "Variant": 16,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34452,7 +35092,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34559,7 +35201,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34666,7 +35310,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34773,7 +35419,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34880,7 +35528,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -34987,7 +35637,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35094,7 +35746,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35201,7 +35855,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35308,7 +35964,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35415,7 +36073,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35522,7 +36182,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35629,7 +36291,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35736,7 +36400,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35843,7 +36509,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -35950,7 +36618,9 @@
             }
           }
         ],
-        "Variant": 3
+        "Variant": 3,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36057,7 +36727,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36164,7 +36836,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36271,7 +36945,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36378,7 +37054,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36485,7 +37163,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36592,7 +37272,9 @@
             }
           }
         ],
-        "Variant": 4
+        "Variant": 4,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36699,7 +37381,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36806,7 +37490,9 @@
             }
           }
         ],
-        "Variant": 108
+        "Variant": 108,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -36913,7 +37599,9 @@
             }
           }
         ],
-        "Variant": 5
+        "Variant": 5,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37020,7 +37708,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37127,7 +37817,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37234,7 +37926,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37341,7 +38035,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37448,7 +38144,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37554,7 +38252,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37661,7 +38361,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37768,7 +38470,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37875,7 +38579,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -37982,7 +38688,9 @@
             }
           }
         ],
-        "Variant": 2
+        "Variant": 2,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     },
     {
@@ -38089,7 +38797,9 @@
             }
           }
         ],
-        "Variant": 1
+        "Variant": 1,
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
+        "CommitDate": "2021-12-13T13:08:21+01:00"
       }
     }
   ]
