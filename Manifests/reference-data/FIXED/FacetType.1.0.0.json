@@ -22,12 +22,12 @@
       },
       "data": {
         "Name": "conditions",
-        "Description": "Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
+        "Description": "Indicates condition of how the property was acquired (surface or reservoir conditions)",
         "Code": "conditions",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.0.1 Data Exchange format",
-        "Source": "Workbook Published/FacetType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/FacetType.1.0.0.xlsx; commit SHA a4c25dd2.",
+        "CommitDate": "2022-01-07T07:56:27+00:00"
       }
     },
     {

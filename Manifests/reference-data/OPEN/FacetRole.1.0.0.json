@@ -486,12 +486,12 @@
       },
       "data": {
         "Name": "Y-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing Y values)",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along Y direction for vectorial properties (along decreasing Y values)",
         "Code": "Y-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
+        "CommitDate": "2022-01-07T07:57:11+00:00"
       }
     },
     {
@@ -515,12 +515,12 @@
       },
       "data": {
         "Name": "Z-",
-        "Description": "Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing Z values)",
+        "Description": "Linked to FacetType direction: Indicates that the property is directional along Z direction for vectorial properties (along decreasing Z values)",
         "Code": "Z-",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
+        "CommitDate": "2022-01-07T07:57:11+00:00"
       }
     },
     {
@@ -834,12 +834,12 @@
       },
       "data": {
         "Name": "surface condition",
-        "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., distinguishing surface condition of a fluid compared to reservoir conditions.",
+        "Description": "Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., surface conditions",
         "Code": "surface condition",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.",
+        "CommitDate": "2022-01-07T07:57:11+00:00"
       }
     },
     {

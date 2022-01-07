@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-01-06T08:31:36+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-07T08:21:42+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -24,7 +24,7 @@ There are some interdependencies between different reference value types, which 
 |BasinType:1.0.0|OPEN|Published|30|`6d56d60b`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Published/BasinType.1.0.0.xlsx)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [11]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
 |BhaStatus:1.0.0|OPEN|Published|2|`951f2a10`|Committed|&rarr; [BhaStatus.1.0.0.xlsx](../Published/BhaStatus.1.0.0.xlsx)|&rarr; [BhaStatus.1.0.0.json](reference-data/OPEN/BhaStatus.1.0.0.json) [12]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [13]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|
-|BoundaryRelationType:1.0.0|FIXED|Published|2|`285303df`|Committed|&rarr; [BoundaryRelationType.1.0.0.xlsx](../Published/BoundaryRelationType.1.0.0.xlsx)|&rarr; [BoundaryRelationType.1.0.0.json](reference-data/FIXED/BoundaryRelationType.1.0.0.json) [14]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
+|BoundaryRelationType:1.0.0|FIXED|Published|2|`b751e829`|Committed|&rarr; [BoundaryRelationType.1.0.0.xlsx](../Published/BoundaryRelationType.1.0.0.xlsx)|&rarr; [BoundaryRelationType.1.0.0.json](reference-data/FIXED/BoundaryRelationType.1.0.0.json) [14]|<tt>2022&#8209;01&#8209;07T08:21:42</tt>|
 |CalculationMethodType:1.0.0|OPEN|Published|6|`c1d72417`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [15]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |CellShapeType:1.0.0|FIXED|Published|5|`285303df`|Committed|&rarr; [CellShapeType.1.0.0.xlsx](../Published/CellShapeType.1.0.0.xlsx)|&rarr; [CellShapeType.1.0.0.json](reference-data/FIXED/CellShapeType.1.0.0.json) [16]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |CementJobType:1.0.0|OPEN|Published|4|`951f2a10`|Committed|&rarr; [CementJobType.1.0.0.xlsx](../Published/CementJobType.1.0.0.xlsx)|&rarr; [CementJobType.1.0.0.json](reference-data/OPEN/CementJobType.1.0.0.json) [17]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
@@ -48,8 +48,8 @@ There are some interdependencies between different reference value types, which 
 |DrillingReasonType:1.0.0|OPEN|Published|8|`38615b34`|Committed|&rarr; [DrillingReasonType.1.0.0.xlsx](../Published/DrillingReasonType.1.0.0.xlsx)|&rarr; [DrillingReasonType.1.0.0.json](reference-data/OPEN/DrillingReasonType.1.0.0.json) [42]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |EncodingFormatType:1.0.0|OPEN|Published|10|`2a4694e4`|Committed|&rarr; [EncodingFormatType.1.0.0.xlsx](../Published/EncodingFormatType.1.0.0.xlsx)|&rarr; [EncodingFormatType.1.0.0.json](reference-data/OPEN/EncodingFormatType.1.0.0.json) [43]|<tt>2021&#8209;08&#8209;16T05:46:09</tt>|
 |ExistenceKind:1.0.0|OPEN|Published|8|`c1d72417`|Committed|&rarr; [ExistenceKind.1.0.0.xlsx](../Published/ExistenceKind.1.0.0.xlsx)|&rarr; [ExistenceKind.1.0.0.json](reference-data/OPEN/ExistenceKind.1.0.0.json) [44]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|FacetRole:1.0.0|OPEN|Published|34|`285303df`|Committed|&rarr; [FacetRole.1.0.0.xlsx](../Published/FacetRole.1.0.0.xlsx)|&rarr; [FacetRole.1.0.0.json](reference-data/OPEN/FacetRole.1.0.0.json) [22]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
-|FacetType:1.0.0|FIXED|Published|6|`285303df`|Committed|&rarr; [FacetType.1.0.0.xlsx](../Published/FacetType.1.0.0.xlsx)|&rarr; [FacetType.1.0.0.json](reference-data/FIXED/FacetType.1.0.0.json) [23]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
+|FacetRole:1.0.0|OPEN|Published|34|`397fb3c4`|Committed|&rarr; [FacetRole.1.0.0.xlsx](../Published/FacetRole.1.0.0.xlsx)|&rarr; [FacetRole.1.0.0.json](reference-data/OPEN/FacetRole.1.0.0.json) [22]|<tt>2022&#8209;01&#8209;07T07:57:11</tt>|
+|FacetType:1.0.0|FIXED|Published|6|`a4c25dd2`|Committed|&rarr; [FacetType.1.0.0.xlsx](../Published/FacetType.1.0.0.xlsx)|&rarr; [FacetType.1.0.0.json](reference-data/FIXED/FacetType.1.0.0.json) [23]|<tt>2022&#8209;01&#8209;07T07:56:27</tt>|
 |FacilityEventType:1.0.0|OPEN|Published|27|`38615b34`|Committed|&rarr; [FacilityEventType.1.0.0.xlsx](../Published/FacilityEventType.1.0.0.xlsx)|&rarr; [FacilityEventType.1.0.0.json](reference-data/OPEN/FacilityEventType.1.0.0.json) [45]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |FacilityStateType:1.0.0|LOCAL|Published|5|`c1d72417`|Committed|&rarr; [FacilityStateType.1.0.0.xlsx](../Published/FacilityStateType.1.0.0.xlsx)|&rarr; [FacilityStateType.1.0.0.json](reference-data/LOCAL/FacilityStateType.1.0.0.json) [46]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |FacilityType:1.0.0|OPEN|Published|4|`0ff6c0dd`|Committed|&rarr; [FacilityType.1.0.0.xlsx](../Published/FacilityType.1.0.0.xlsx)|&rarr; [FacilityType.1.0.0.json](reference-data/OPEN/FacilityType.1.0.0.json) [47]|<tt>2021&#8209;09&#8209;17T07:32:38</tt>|

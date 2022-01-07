@@ -7168,7 +7168,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAutOSDUhority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
