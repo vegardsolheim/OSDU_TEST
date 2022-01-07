@@ -47,7 +47,7 @@ now includes `AbstractProjectActivity`.
 |data.SourceConfigurations[].EnergySourceTypeID &rarr; [SeismicEnergySourceType](../../../E-R/reference-data/SeismicEnergySourceType.1.0.0.md)|string|Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun.|In case `data.EnergySourceTypeID` is populated in the 1.0.0 version, copy the relationship to `data.SourceConfigurations[].EnergySourceTypeID` |
 |data.SourceConfigurations[].SourceArrayCount|integer|Number of energy sources.|In case `data.SourceArrayCount` is populated in the 1.0.0 version, copy the count to `data.SourceConfigurations[].SourceArrayCount`|
 |data.SourceConfigurations[].SourceArraySpacing|number|Distance between energy sources.|In case `data.SourceArraySeparationDistance` is populated in the 1.0.0 version, copy the value to `data.SourceConfigurations[].SourceArraySpacing`. Update the `meta[]` item such that the new property is subject to normalization.  |
-|data.SourceConfigurations[].SourceArrayDepth|number|Depth of the energy source.| |
+|data.SourceConfigurations[].SourceArrayDepth|number|Depth of the energy source.| If `data.SourceArraySeparationDistance` is populated in the 1.0.0 version, copy the value to `data.SourceConfigurations[].SourceArrayDepth`. Update the `meta[]` item such that the new property is subject to normalization.  |
 |data.SourceConfigurations[].SourceArrayVolume|number|Volume of the energy source.| |
 |data.SourceConfigurations[].SourceArraySweepFreqMin|number|Minimum frequency of the vibroseis source.| |
 |data.SourceConfigurations[].SourceArraySweepFreqMax|number|Maximum frequency of the vibroseis source.| |
