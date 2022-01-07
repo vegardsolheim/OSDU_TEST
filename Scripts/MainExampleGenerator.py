@@ -12,7 +12,7 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.ExampleGenerator import ExampleGenerator
 from Scripts.ExampleValidator import ExampleValidator
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.AllSchemaProperties import AllSchemaProperties
 from Scripts.Progress import Progress
 
@@ -59,6 +59,7 @@ class MainExampleGenerator(object):
             arguments = in_app
         else:
             arguments = ExampleGeneratorArguments()
+        AllSchemaProperties.reset()
         ReferenceValueExamples.INITIALIZED = False
         ReferenceValueExamples.initialize()
         all_entities = []
@@ -149,8 +150,7 @@ class MainExampleGenerator(object):
     @staticmethod
     def __extract_records(arguments: argparse.Namespace) -> list:
         if not os.path.isfile(arguments.v):
-            Logger.log_error_or_warning('Error: invalid record path.')
-            exit(-1)
+            Logger.error_abort('Error: invalid record path: {}'.format(str(arguments.v)))
         record = Utility.load_json(arguments.v)
         MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
         return record if isinstance(record, list) else [record]

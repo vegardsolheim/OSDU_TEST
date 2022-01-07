@@ -2,9 +2,12 @@ import copy
 import os
 import re
 import pathlib
-from typing import Tuple
+import openpyxl
+import csv
+from typing import Tuple, Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
 class Header(object):
@@ -20,14 +23,26 @@ class Header(object):
         return '{} (Level:{})'.format(self.heading, str(self.level))
 
     def match_anchor(self, anchor: str):
-        return self.anchor.endswith(anchor)
+        return self.__strip_leading_digits(self.anchor) == self.__strip_leading_digits(anchor)
+
+    @staticmethod
+    def __strip_leading_digits(anchor: str) -> str:
+        if anchor == '':
+            return anchor
+        while (anchor[0].isnumeric() and len(anchor) > 1):
+            anchor = anchor[1:]
+        return anchor
 
     @staticmethod
     def strip_number(anchor: str) -> str:
         parts = anchor.split('-')
-        if parts[0].isnumeric():
-            parts[0] = ''
-        return '-'.join(parts)
+        if parts[0].lower() == 'appendix':
+            parts[2] = ''
+            return '-'.join(parts[2:])
+        else:
+            if parts[0].isnumeric():
+                parts[0] = ''
+            return '-'.join(parts)
 
 
 class UsageGuide(object):
@@ -37,6 +52,7 @@ class UsageGuide(object):
     TOC_ANCHOR = '<a name="TOC"></a>'
     GUIDE_TOC_TITLE = 'Schema Usage Guide Table of Contents'
     MD_LINK = '[{}]({})'
+    LINKS = '## Links'
 
     def __init__(self):
         files = Utility.find_files([], self.USAGE_GUIDE, '*.md')
@@ -77,11 +93,11 @@ class UsageGuide(object):
                 break
         idx = -1
         for i in range(len(lines) - 1, 0, -1):
-            if lines[i].startswith('## Links'):
+            if lines[i].startswith(self.LINKS):
                 idx = i + 2
                 break
         if idx == -1:
-            new_lines.extend(['', '---', '', '## Links', ''])
+            new_lines.extend(['', '---', '', self.LINKS, ''])
             idx = len(new_lines)
         chg, idx = self.__add_footer_line(new_lines, idx, '1. Return to the [Beginning of the Chapter](#TOC)')
         changed = changed or chg
@@ -90,7 +106,10 @@ class UsageGuide(object):
         chg, idx = self.__add_footer_line(new_lines, idx, '3. Browse to the {}'.format(link_to_guide_toc))
         changed = changed or chg
         if not header_found:
-            new_lines = [new_toc_anchor, '', '[[_TOC_]]', ''] + new_lines
+            if 'Glossary' in md_path:
+                new_lines = [new_toc_anchor, ''] + new_lines
+            else:
+                new_lines = [new_toc_anchor, '', '[[_TOC_]]', ''] + new_lines
             changed = True
         return changed, new_lines
 
@@ -100,9 +119,9 @@ class UsageGuide(object):
             lines.append(line_to_add_or_update)
             changed = True
         else:
-            changed =  line_to_add_or_update != lines[idx]
+            changed = line_to_add_or_update != lines[idx]
             lines[idx] = line_to_add_or_update
-        return changed, idx+1
+        return changed, idx + 1
 
     def __determine_previous_next_chapter_links(self, md_path: str, headers: list) -> Tuple[str, str, str]:
         base_name = os.path.basename(md_path)
@@ -165,9 +184,6 @@ class UsageGuide(object):
         to_swap = []
         for key, value in links.items():
             if '#' in value and value != '#TOC':
-                fn = value.split('#')[0]
-                if fn.endswith('.md'):
-                    fn = os.path.basename(fn)
                 anchor = value.split('#')[-1]
                 anchor_wo = Header.strip_number(anchor)
                 for header in headers:
@@ -196,24 +212,29 @@ class UsageGuide(object):
 
     @staticmethod
     def __extract_headers(lines: list, file: str, c_no: int) -> list:
+        skip_sub_chapter_no = False
         headers = []
         level_count = [c_no]
         for line in lines:
             if isinstance(line, str) and line.startswith('#'):
                 level = line.count('#')
+                skip_sub_chapter_no = skip_sub_chapter_no or (level == 1 and c_no == 91)
                 title_ps = line.replace('#', '').split()
                 if title_ps[0][0].isnumeric() or (title_ps[0][0] == '*' and title_ps[0][1].isnumeric()):
                     title = ' '.join(title_ps[1:])
+                elif title_ps[0] == 'Appendix':
+                    title = ' '.join(title_ps[2:])
                 else:
                     title = ' '.join(title_ps)
-                if title == '' or line.startswith('## Links'):
+                if title == '' or line.startswith(UsageGuide.LINKS):
                     continue
                 title = UsageGuide.__clean_decorators(title)
-                ch_count = UsageGuide.__increment(level, level_count)
+                ch_count = UsageGuide.__increment(level, level_count, skip_sub_chapter_no)
                 anchor = ValidateInternalLinks.clean_anchor(title)
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
-                    anchor = '{}-{}'.format(ch_count.replace('.', ''), '-'.join(parts))
+                    ch_count_anchor = '-'.join([t.lower() for t in ch_count.split()])
+                    anchor = '{}-{}'.format(ch_count_anchor.replace('.', ''), '-'.join(parts))
                     header = '{} {}'.format(ch_count, title)
                 else:
                     anchor = '-'.join(parts)
@@ -229,20 +250,206 @@ class UsageGuide(object):
         return title
 
     @staticmethod
-    def __increment(level: int, level_count: list) -> str:
+    def __increment(level: int, level_count: list, skip_sub_chapter_no: bool) -> str:
+        if skip_sub_chapter_no and level > 1:
+            return ''
         while level > len(level_count):
             level_count.append(0)
-        for l in range(level, len(level_count)):
-            level_count[l] = 0
+        for lvl in range(level, len(level_count)):
+            level_count[lvl] = 0
         if level > 1:
             level_count[level - 1] += 1
         parts = []
-        for c in level_count:
-            if c > 0:
+        for i, c in enumerate(level_count):
+            if i == 0 and c >= 90:
+                parts.append('Appendix {}'.format(chr(65 + c - 90)))
+            elif i == 0 or c > 0:
                 parts.append(str(c))
             else:
                 break
         return '.'.join(parts)
+
+
+class GlossaryItem(object):
+    SYNONYM_KIND = 'Synonym'
+    MAPPING_KIND_CODE = 'Mapping'
+    PRP = {'Term': '__term',
+           'MappingKind': '__mapping_kind',
+           'OSDU-Entities': '__osdu_entities',
+           'Explanation': '__explanation',
+           'SeeAlso': '__see_also',
+           'RelatedObjects': '__related_objects'}
+
+    def __init__(self, properties: dict):
+        for k, v in properties.items():
+            if k in self.PRP:
+                self.__setattr__(self.PRP[k], v)
+
+    def term(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['Term'])
+        except AttributeError:
+            return None
+
+    def mapping_kind(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['MappingKind'])
+        except AttributeError:
+            return 'Synonym'
+
+    def osdu_entities(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['OSDU-Entities'])
+        except AttributeError:
+            return None
+
+    def explanation(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['Explanation'])
+        except AttributeError:
+            return None
+
+    def see_also(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['SeeAlso'])
+        except AttributeError:
+            return None
+
+    def related_objects(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['RelatedObjects'])
+        except AttributeError:
+            return None
+
+    def get_link(self) -> Union[str, None]:
+        references = []
+        if self.see_also() is not None:
+            target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
+            references.append('&rarr; _See also_ ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.')
+        if self.related_objects() is not None:
+            md_links = []
+            for item in self.related_objects().split():
+                entity = item.split(Constants.SEPARATOR_UNESCAPED)[-1]  # get the entity name, drop group-type
+                md = Glossary.MD_KIND_LOOKUP.entity_md.get(entity)
+                if md is not None:
+                    rel_path = Utility.get_relative_path(md, os.path.dirname(Glossary.GLOSSARY_PATH))
+                    md_links.append(UsageGuide.MD_LINK.format(item, pathlib.Path(rel_path).as_posix()))
+            if md_links:
+                references.append('&rarr; _OSDU types/schemas:_ {}'.format(', '.join(md_links)))
+        return None if not references else '   <br>\n{}'.join(references)
+
+    def __str__(self):
+        return '{} -> {}'.format(str(self.term()), str(self.explanation()))
+
+
+class Glossary(object):
+    GLOSSARY_XLSX = ['_doc', 'GlossaryAndIndexResources', 'Glossary.xlsx']
+    MAPPING_CSV = ['_doc', 'GlossaryAndIndexResources', 'EntitySynonymMapping.csv']
+    GLOSSARY_DOC = ['Guides', 'Chapters', '91-Glossary.md']
+    SHEET_NAME = 'Glossary'
+    MD_KIND_LOOKUP = None
+    GLOSSARY_PATH = None
+    LINK_TO_INDEX = '<LINK TO INDEX>'
+
+    def __init__(self):
+        Glossary.MD_KIND_LOOKUP = EntityTypeToMarkdown()
+        Glossary.GLOSSARY_PATH = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
+        self.glossary_items = self.__read_glossary_xlsx()
+        self.glossary_items.extend(self.__read_glossary_csv())
+        self.__create_glossary()
+
+    def __create_glossary(self):
+        lines = ['# Glossary of Terms', '']
+        toc_line = 'Quick Navigation: '
+        terms = {}
+        for glossary_item in self.glossary_items:
+            if glossary_item.mapping_kind() == GlossaryItem.SYNONYM_KIND and \
+                    glossary_item.explanation() is not None:
+                items = terms.get(glossary_item.term(), [])
+                parts = []
+                if glossary_item.osdu_entities() is not None:
+                    parts.append('({})'.format(glossary_item.osdu_entities()))
+                parts.append(glossary_item.explanation())
+                see_also = glossary_item.get_link()
+                explanation = ' '.join(parts)
+                if see_also is not None:
+                    explanation = '\n  '.join([explanation, see_also])
+                items.append(explanation)
+                terms[glossary_item.term()] = items
+        letter = ''
+        for term in sorted(terms, key=str.casefold):
+            if term.upper()[0] != letter:
+                letter = term.upper()[0]
+                toc_line += ' ' + UsageGuide.MD_LINK.format(letter, '#' + letter.lower())
+                lines.extend(['', self.LINK_TO_INDEX, '', '## {}'.format(letter), ''])
+            indent = '  ' if len(terms[term]) > 1 else ''
+            target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
+            lines.append('<a name="{}"></a>'.format(target))
+            if len(terms[term]) > 1:
+                lines.append('* **{}**'.format(term))
+                for item in terms[term]:
+                    lines.extend(self.__add_a_single_item(term, item, indent))
+            elif len(terms[term]) == 1:
+                item = terms[term][0]
+                lines.extend(self.__add_a_single_item(term, item, indent))
+        toc_line += ' - [Top of Page](#TOC)'
+        for i, line in enumerate(lines):
+            lines[i] = lines[i].replace(self.LINK_TO_INDEX, toc_line)
+        Utility.save_md(lines, self.GLOSSARY_PATH)
+
+    @staticmethod
+    def __add_a_single_item(term: str, explanation: str, indent: str) -> list:
+        e_parts = explanation.split('\n')
+        lines = []
+        formatted = any(
+            len(part.strip()) > 0
+            and (part.strip()[0] == '*'
+                 or part.strip()[0].isnumeric())
+            for part in e_parts
+        )
+        if formatted:
+            lines.append('* **{}**<br>'.format(term))
+            for part in e_parts:
+                lines.append('{}  {}'.format(indent, part))
+        else:
+            e_parts.insert(0, '{}* **{}**'.format(indent, term))
+            prefix = '<br>\n  ' + indent
+            lines.append(prefix.join(e_parts))
+        return lines
+
+    def __read_glossary_csv(self) -> list:
+        items = []
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.MAPPING_CSV)
+        with open(path, newline='') as csvfile:
+            csv_reader = csv.reader(csvfile)
+            header = []
+            for row in csv_reader:
+                if not header:
+                    header = row
+                else:
+                    record = {header[i]: v for i, v in enumerate(row)}
+                    items.append(GlossaryItem(record))
+        return items
+
+    def __read_glossary_xlsx(self) -> list:
+        items = []
+        path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_XLSX)
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
+        if self.SHEET_NAME in wb.sheetnames:
+            header = {}
+            ws = wb[self.SHEET_NAME]
+            for row in ws.iter_rows():
+                record = {}
+                fill_header = not header
+                for cell in row:
+                    if fill_header:
+                        header[cell.column] = cell.value
+                        header[cell.value] = cell.column
+                    elif cell.value is not None:
+                        record[header[cell.column]] = cell.value
+                if record:
+                    items.append(GlossaryItem(record))
+        return items
 
 
 class ValidateInternalLinks(object):
@@ -273,7 +480,7 @@ class ValidateInternalLinks(object):
                 parts = [t.lower() for t in anchor_str.split()]
                 anchor_str = '-'.join(parts)
             elif '<a name="' in line:  # hand-crafted anchors
-                anchor_str = line[line.index('<a name=')+9:].split('"')[0]
+                anchor_str = line[line.index('<a name=') + 9:].split('"')[0]
             if anchor_str is not None:
                 anchors = self.anchors.get(md_path, [])
                 anchors.append(anchor_str)
@@ -327,6 +534,7 @@ class ValidateInternalLinks(object):
 
 
 if __name__ == '__main__':
+    gi = Glossary()
     UsageGuide()
     vvv = ValidateInternalLinks()
     vvv.validate()

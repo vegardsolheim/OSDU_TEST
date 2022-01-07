@@ -189,6 +189,7 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | BinGridID | one |  |
+| Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
