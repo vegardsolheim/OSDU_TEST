@@ -1,8 +1,8 @@
 <a name="TOC"></a> Previous Chapter: [10 Proposals](10-Proposals.md)
 
-# 99 References
+# Appendix A References
 
-## 99.1 External Document References
+## Appendix A.1 External Document References
 
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
@@ -17,5 +17,5 @@ The following documents are referenced in this Guide.
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. [Schema Usage Guide Table of Contents](../README.md)
+2. Next Chapter: [Appendix B Glossary of Terms](91-Glossary.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
