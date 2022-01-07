@@ -1,0 +1,113 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Chronostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chronostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "chronostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Description": "Bodies of rocks, layered or unlayered, that were formed during a specified interval of geologic time",
+        "Code": "Chronostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": "2",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA c652cfba."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Lithostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Lithostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "lithostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Description": "Bodies of rocks, bedded or unbedded, that are defined and characterized on the basis of their lithologic properties and their stratigraphic relations",
+        "Code": "Lithostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": "2",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA c652cfba."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--StratigraphicUnitType:Biostratigraphic",
+      "kind": "osdu:wks:reference-data--StratigraphicUnitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Biostratigraphic",
+        "NameAlias": [
+          {
+            "AliasName": "biostratigraphic",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:"
+          }
+        ],
+        "Description": "Bodies of rock strata that are defined or characterized on the basis of their contained fossils",
+        "Code": "Biostratigraphic",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "RESQML",
+        "AttributionRevision": "2",
+        "Source": "Workbook Authoring/StratigraphicUnitType.1.0.0.xlsx; commit SHA c652cfba."
+      }
+    }
+  ]
+}
