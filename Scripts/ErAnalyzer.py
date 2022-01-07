@@ -100,6 +100,7 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
+        IndexerHintsReport.reset()
         Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
         for entity in entities:

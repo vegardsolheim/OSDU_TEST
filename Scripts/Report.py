@@ -61,7 +61,6 @@ class Report(object):
         self.definitions = None
         self.is_deprecated = False
         self.is_deprecated_prefix = 'None'
-        IndexerHintsReport.reset()
         self.description_in_context = []
         all_properties = []
         path = Utility.get_generated_path(entity)
