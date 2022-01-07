@@ -1,0 +1,153 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+package "RockFluidUnitInterpretation.1.0.0 Entity" <<rectangle>>
+{
+abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
+"Abstraction of WorkProductComponent" <|-- "RockFluidUnitInterpretation"
+class "RockFluidUnitInterpretation" <<work-product-component>>
+   note top of "RockFluidUnitInterpretation" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   abstract class "AbstractMaster" <<abstract>>
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "1" "AbstractMaster" : "allOf"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "1" "AbstractMaster" : "allOf"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "1" "AbstractMaster" : "allOf"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   abstract class "AbstractInterpretation" <<abstract>>
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalModelFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

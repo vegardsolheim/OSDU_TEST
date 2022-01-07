@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [Preface](00-Preface.md)
+<a name="TOC"></a> Previous Chapter: [0 Preface](00-Preface.md)
 
 ![TitleImage.png](Illustrations/01/TitleImage.png)
 

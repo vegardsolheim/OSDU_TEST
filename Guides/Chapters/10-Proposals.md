@@ -1060,5 +1060,5 @@ at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfi
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [99 References](99-References.md)
+2. Next Chapter: [Appendix A References](90-References.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
