@@ -140,6 +140,62 @@
         "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.",
         "CommitDate": "2021-03-16T11:23:02+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:Inversion",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inversion",
+        "Description": "Dataset computed within a inversion tectonic context",
+        "Code": "Inversion",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
+        "CommitDate": "2021-07-30T08:33:57+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TectonicSettingType:SaltTectonics",
+      "kind": "osdu:wks:reference-data--TectonicSettingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Salt Tectonics",
+        "Description": "Dataset computed within a salt-tectonic context",
+        "Code": "SaltTectonics",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.",
+        "CommitDate": "2021-07-30T08:33:57+02:00"
+      }
     }
   ]
 }

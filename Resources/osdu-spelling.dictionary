@@ -1263,6 +1263,7 @@ bkz
 bladeface
 blds
 bldt
+blick
 blk
 blka
 blkc
@@ -1368,6 +1369,7 @@ brcrf
 brd
 breakover
 breccia
+brep
 brf
 brh
 brho
@@ -2264,6 +2266,7 @@ comnbase
 comorian
 comoros
 compenent
+compensational
 compg
 compresibility
 compressibilities
@@ -2647,6 +2650,7 @@ cumm
 cumminv
 cumminw
 cummulative
+cumulated
 cumulatively
 cumv
 cumvol
@@ -3192,6 +3196,8 @@ dhtn
 dhtnlo
 dhtnup
 dhtp
+diabase
+diachronous
 diag
 diagenetic
 diagnstic
@@ -5274,6 +5280,7 @@ gacl
 gafa
 gafu
 gagdt
+galloway
 gambia
 gaod
 gapi
@@ -5349,6 +5356,7 @@ gelasian
 gelation
 genv
 geobiology
+geobody
 geochronologic
 geochronological
 geodesy
@@ -5431,6 +5439,7 @@ github
 gitlab
 givetian
 gj
+gjelberg
 gkgl
 gl
 glaso
@@ -5738,6 +5747,7 @@ halc
 halite
 hals
 hangoffconductor
+haq
 hardeq
 hardhx
 harseq
@@ -5834,6 +5844,7 @@ hectolitre
 hectometre
 hectonewton
 hectosecond
+helland
 hend
 henrys
 heptane
@@ -5842,6 +5853,7 @@ herzegovina
 heterogeneity
 hettangian
 hevi
+hexahedral
 hexar
 hexarbsmp
 hexdip
@@ -6351,6 +6363,7 @@ iddr
 idds
 iddv
 ideb
+identifing
 ider
 idfr
 idma
@@ -6530,6 +6543,7 @@ inct
 incx
 incy
 indb
+indexable
 indexadas
 indexer
 indic
@@ -6711,6 +6725,7 @@ isfq
 isk
 islt
 ismpsumlist
+isobath
 isobutane
 isochores
 isohexane
@@ -6842,6 +6857,7 @@ jncr
 jnv
 jnvo
 joa
+johannessen
 joti
 jpa
 jpb
@@ -7070,6 +7086,7 @@ laminations
 lamode
 lamé
 landcasinginwellhead
+landform
 landtubinghanger
 landtubinginwellhead
 landuppercompletionintolowercompletion
@@ -7373,6 +7390,7 @@ lottmap
 lowbound
 lowd
 lowfrq
+lowstand
 lowt
 loève
 lp
@@ -8558,6 +8576,7 @@ ndsp
 ndsu
 ndvpre
 neargaindata
+nearshore
 nech
 necn
 necs
@@ -8576,6 +8595,7 @@ neru
 nesg
 netc
 netdna
+netgross
 neumn
 neumx
 neut
@@ -9809,6 +9829,7 @@ porzdl
 porzls
 porzss
 posa
+posamentier
 posc
 poserr
 posi
@@ -10765,6 +10786,7 @@ qtsc
 qtss
 qttfit
 quadrature
+quadrilaterals
 quadrupole
 quaf
 qualaity
@@ -10872,6 +10894,7 @@ ratos
 ratrot
 ratsd
 raux
+ravinement
 rawdevi
 rawgtf
 rawhazi
@@ -11189,6 +11212,7 @@ repf
 replenisher
 replinisher
 repn
+repsol
 rept
 reri
 resampling
@@ -13433,6 +13457,7 @@ stqfct
 str
 strai
 stratigraphic
+stratigraphically
 stratigraphy
 strc
 stren
@@ -13457,6 +13482,8 @@ sttim
 stwave
 stwd
 stx
+subaerial
+subaqueous
 subarray
 subband
 subchf
@@ -13470,6 +13497,7 @@ subframes
 subgenus
 submodel
 subn
+subnodes
 subns
 subsalt
 subsea
@@ -13488,6 +13516,7 @@ supertype
 supv
 surelock
 surfaceflowbacksystemotheractivities
+surfacic
 surfback
 surinam
 suriname
@@ -13762,6 +13791,7 @@ tensioned
 tensionmeter
 tensity
 tenslower
+tensorial
 tenst
 tensupper
 tenw
@@ -14058,6 +14088,7 @@ topd
 topdep
 topdrive
 toplap
+topographically
 toptvd
 torcr
 torcx
@@ -14612,6 +14643,7 @@ unclamped
 unco
 uncompensated
 unconfined
+unconformable
 unconformity
 unconsolidated
 uncor
@@ -15119,6 +15151,7 @@ wacke
 wackestone
 wagm
 wagn
+wagoner
 waitingoncementtodevelopstrength
 wakstone
 walb

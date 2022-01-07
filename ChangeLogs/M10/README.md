@@ -45,6 +45,10 @@ associated with ratios, which - by name - would better be associated to UnitQuan
 decided to stay true to the [Energistics PWLS definitions](../../Resources/Energistics/PWLS%20v3.0%20Properties.xlsx)
 _Primary QuantityClass_, which assigns those properties indeed to a non-dimensional quantity.
 
+## StandardsOrganisation
+
+Added a value for ICS for "International Commission on Stratigraphy" https://stratigraphy.org.
+
 [Back to TOC](#TOC)
 
 ## LogCurveType:1.1.0

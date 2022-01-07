@@ -1,0 +1,150 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:FreeWaterContact",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Free Water Contact",
+        "Description": "Indicates that the fluid boundary contact is a free water contact.",
+        "Code": "FreeWaterContact",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "Source": "Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:GasOilContact",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Oil Contact",
+        "Description": "Indicates that the fluid boundary contact is a gas oil contact.",
+        "Code": "GasOilContact",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "Source": "Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:GasWaterContact",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Water Contact",
+        "Description": "Indicates that the fluid boundary contact is a gas water contact.",
+        "Code": "GasWaterContact",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "Source": "Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:OilWaterContact",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Water Contact",
+        "Description": "Indicates that the fluid boundary contact is a oil water contact.",
+        "Code": "OilWaterContact",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "Source": "Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--FluidContactType:Seal",
+      "kind": "osdu:wks:reference-data--FluidContactType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seal",
+        "Description": "Indicates that the fluid boundary contact is a reservoir seal.",
+        "Code": "Seal",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML 2.2 Data Exchange format",
+        "Source": "Workbook Authoring/FluidContactType.1.0.0.xlsx; commit SHA 9cf9548e.",
+        "CommitDate": "2021-03-23T17:48:41+01:00"
+      }
+    }
+  ]
+}
