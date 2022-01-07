@@ -26,7 +26,7 @@
         "Columns": {
           "type": "array",
           "title": "Common columns",
-          "description": "A common colum storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+          "description": "A common column storing values of a particular property kind. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
           "items": {
             "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
           }

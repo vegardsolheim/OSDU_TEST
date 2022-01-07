@@ -137,7 +137,7 @@
                   "MaximumAge": {
                     "type": "number",
                     "title": "MaximumAge",
-                    "description": "Time interval Maximal age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age",
+                    "description": "Time interval Maximum age the fault throw was active - if the link to horizon is defined, we can derive the link to horizons through geologic age",
                     "example": 50
                   }
                 }

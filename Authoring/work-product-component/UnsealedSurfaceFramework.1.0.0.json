@@ -36,7 +36,7 @@
         "SeismicHorizonIDs": {
           "type": "array",
           "title": "Seismic Horizon IDs",
-          "description": "List of SeismicHorizons part of structural model inputs .",
+          "description": "List of SeismicHorizons part of structural model inputs.",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicHorizon:[\\w\\-\\.\\:\\%]+:[0-9]*$"

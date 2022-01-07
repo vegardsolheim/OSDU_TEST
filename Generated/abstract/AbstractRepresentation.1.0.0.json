@@ -118,7 +118,8 @@
           "IndexableElementID": {
             "type": "string",
             "title": "IndexableElementID",
-            "description": "Indexable elements are used to link property values and geometry to a representation - for instance a property could be attached to a flow grid's cell or face, or to a Triangulated surface's point",
+            "description": "The indexable element which is counted",
+            "format": "uri-reference",
             "x-osdu-attribution-authority": "Energistics",
             "x-osdu-attribution-publication": "The OSDU Data Platform",
             "x-osdu-existing-standard": "RESQML",

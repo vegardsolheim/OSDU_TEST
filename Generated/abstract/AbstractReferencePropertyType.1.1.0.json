@@ -56,7 +56,7 @@
     },
     "FacetIDs": {
       "type": "array",
-      "title": "Facet Ids",
+      "title": "Facet IDs",
       "description": "Ordered array with: FacetType, FacetRole, both calling specific references\n\nFacetType: Enumerations of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). \n\nFacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as \"maximum\", \"minimum\" which apply to a lot of different property types.",
       "x-osdu-attribution-authority": "Energistics",
       "x-osdu-attribution-publication": "The OSDU Data Platform",

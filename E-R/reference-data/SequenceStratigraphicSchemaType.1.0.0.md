@@ -6,7 +6,7 @@
 # SequenceStratigraphicSchemaType [Status: Accepted]
 Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`
-* Governance Authorities: SomeAutOSDUhority
+* Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook SequenceStratigraphicSchemaType.1.0.0.xlsx](../../Proposals/reference-data/SequenceStratigraphicSchemaType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SequenceStratigraphicSchemaType.1.0.0.json](../../Authoring/reference-data/SequenceStratigraphicSchemaType.1.0.0.json)

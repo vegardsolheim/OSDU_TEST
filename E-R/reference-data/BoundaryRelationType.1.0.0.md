@@ -102,8 +102,8 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 
 |`id` with prefix `namespace:reference-data--BoundaryRelationType:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|Conformable|Conformable|Conformable|Unbroken deposition, no break or hiatus . The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Unconformable|Unconformable|Unconformable|period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Conformable|Conformable|Conformable|Unbroken deposition, no break or hiatus. The surface strata resulting is called a conformity.|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
+|Unconformable|Unconformable|Unconformable|Period of erosion/non-deposition. The surface stratum resulting is called an unconformity|Workbook Published/BoundaryRelationType.1.0.0.xlsx; commit SHA b751e829.|2022-01-07T08:21:42+00:00|
 
 
  

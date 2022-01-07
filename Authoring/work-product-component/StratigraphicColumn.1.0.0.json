@@ -34,6 +34,7 @@
           "type": "string",
           "title": "ValidationDate",
           "description": "Date of validation of a custom stratigraphic column, start of validity",
+          "format": "date-time",
           "example": "2011-03-01T11:46:20.163Z",
           "x-osdu-frame-of-reference": "DateTime"
         },
