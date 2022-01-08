@@ -17335,15 +17335,15 @@
           "Extent": {
             "AuthorityCode": {
               "Authority": "EPSG",
-              "Code": 1129
+              "Code": 4163
             },
             "BoundingBoxEastBoundLongitude": 157.65,
             "BoundingBoxNorthBoundLatitude": 46.05,
             "BoundingBoxSouthBoundLatitude": 17.09,
             "BoundingBoxWestBoundLongitude": 122.38,
-            "Name": "Japan"
+            "Name": "Japan excluding northern main province"
           },
-          "Name": "Japan",
+          "Name": "Japan excluding northern main province",
           "Scope": {
             "AuthorityCode": {
               "Authority": "EPSG",
@@ -17352,7 +17352,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2021-12-30T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -17378,15 +17378,15 @@
             "Extent": {
               "AuthorityCode": {
                 "Authority": "EPSG",
-                "Code": 1129
+                "Code": 4163
               },
               "BoundingBoxEastBoundLongitude": 157.65,
               "BoundingBoxNorthBoundLatitude": 46.05,
               "BoundingBoxSouthBoundLatitude": 17.09,
               "BoundingBoxWestBoundLongitude": 122.38,
-              "Name": "Japan"
+              "Name": "Japan excluding northern main province"
             },
-            "Name": "Japan",
+            "Name": "Japan excluding northern main province",
             "Scope": {
               "AuthorityCode": {
                 "Authority": "EPSG",
@@ -19797,7 +19797,7 @@
           },
           "Name": "Position Vector transformation (geog2D domain)"
         },
-        "Name": "Luxembourg 1930 to WGS 84 (1)",
+        "Name": "LUREF to WGS 84 (1)",
         "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1643\"},\"name\":\"Luxembourg_1930_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Luxembourg_1930_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_Luxembourg_1930\\\",DATUM[\\\"D_Luxembourg_1930\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-192.986],PARAMETER[\\\"Y_Axis_Translation\\\",13.673],PARAMETER[\\\"Z_Axis_Translation\\\",-39.309],PARAMETER[\\\"X_Axis_Rotation\\\",-0.4099],PARAMETER[\\\"Y_Axis_Rotation\\\",-2.9332],PARAMETER[\\\"Z_Axis_Rotation\\\",2.6881],PARAMETER[\\\"Scale_Difference\\\",0.43],OPERATIONACCURACY[1.01],AUTHORITY[\\\"EPSG\\\",1643]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
@@ -19824,13 +19824,13 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2022-01-03T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
             "Code": 4181
           },
-          "Name": "Luxembourg 1930",
+          "Name": "LUREF",
           "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4181:"
         },
         "TargetCRS": {
