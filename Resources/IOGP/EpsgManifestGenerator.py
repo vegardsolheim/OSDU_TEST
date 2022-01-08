@@ -329,7 +329,7 @@ class GeoRepository(object):
         return (
             GeoRepository.GEO_REPOSITORY_URL.format(
                 geo_repository_type,
-                '?keywords={}&page=0&pageSize=1'
+                '?keywords={}&page=0&pageSize=20'
                 '&includeDeprecated=true&includeWorld=true'.format(code),
             )
             if geo_repository_type in GeoRepository.GENERIC
@@ -337,7 +337,38 @@ class GeoRepository(object):
         )
 
     @staticmethod
-    def get_item(geo_repository_type: str, code: str) -> Union[dict, None]:
+    def get_last_change() -> dict:
+        record = GeoRepository.__get_last_change_record()
+        if not record:
+            return {'Change Code': 'No Change Code',
+                    'Change Name': 'No Change Name',
+                    'Change Date': 'No Date',
+                    'Change URL: ': 'No Change URL'}
+        url = record.get('Links', [{'href': ''}])[0].get('href', '')
+        code = record.get('Code')
+        code = str(code) if code is not None else ''
+        name = record.get('Name', '')
+        date = record.get('RevisionDate', '')
+        return {'Change Code': code,
+                'Change Name': name,
+                'Change Date': date,
+                'Change URL ': url}
+
+    @staticmethod
+    def __get_last_change_record() -> dict:
+        # get first one to get the number of pages, pagesize=1
+        # https://apps.epsg.org/api/v1/Change/?page=0&pageSize=1
+        url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page=0&pageSize=1')
+        # get last one https://apps.epsg.org/api/swagger/ui/index#!/CoordRefSystem/CoordRefSystem_Search
+        guess = GeoRepository.__make_request(url, None)
+        last_page = guess.get('TotalResults', 1) - 1  # first page is 0
+        url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page={}&pageSize=1'.format(last_page))
+        last_change = GeoRepository.__make_request(url, None)
+        records = last_change.get('Results', [])
+        return records[0] if records else {}
+
+    @staticmethod
+    def get_item(geo_repository_type: str, code: str) -> Union[dict, list, None]:
         path = GeoRepository.create_path(geo_repository_type, code)
         if os.path.isfile(path):
             try:
@@ -348,19 +379,23 @@ class GeoRepository(object):
                 Logger.error_abort('Error loading JSON {}: {}.'.format(path, str(err)))
         else:
             url = GeoRepository.create_url(geo_repository_type, code)
-            try:
-                response = requests.request("GET", url, headers=GeoRepository.HEADERS)
-                if response.status_code in range(200, 300):
-                    return GeoRepository.__extract_one_item(path, response)
-                else:
-                    Logger.log_error_or_warning('Error on request {}: {}.'.format(url, str(response.text)))
-            except requests.exceptions.RequestException as err:
-                Logger.error_abort('Error on request {}: {}.'.format(url, str(err)))
-            except json.decoder.JSONDecodeError as err:
-                Logger.error_abort('Error decoding JSON {}: {}.'.format(url, str(err)))
+            return GeoRepository.__make_request(url, path)
 
     @staticmethod
-    def __extract_one_item(path: str, response: requests.Response):
+    def __make_request(url: str, cache_path: Union[str, None]) -> Union[dict, list, None]:
+        try:
+            response = requests.request("GET", url, headers=GeoRepository.HEADERS)
+            if response.status_code in range(200, 300):
+                return GeoRepository.__extract_one_item(cache_path, response)
+            Logger.log_error_or_warning('Error on request {}: {}.'.format(url, str(response.text)))
+            return None
+        except requests.exceptions.RequestException as err:
+            Logger.error_abort('Error on request {}: {}.'.format(url, str(err)))
+        except json.decoder.JSONDecodeError as err:
+            Logger.error_abort('Error decoding JSON {}: {}.'.format(url, str(err)))
+
+    @staticmethod
+    def __extract_one_item(path: Union[str, None], response: requests.Response) -> Union[dict, list]:
         j_obj = json.loads(response.text)
         if len(j_obj) > 0:
             if (
@@ -375,6 +410,8 @@ class GeoRepository(object):
 
     @staticmethod
     def __save_json(path: str, j_obj: dict):
+        if path is None:
+            return
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
             json.dump(j_obj, text_file, indent=2)
@@ -384,10 +421,11 @@ class GeoRepository(object):
         generic = GeoRepository.get_item(GeoRepository.CRS, code)
         results = generic.get("Results", [])
         if len(results) > 0 and isinstance(results[0], dict):
-            t = results[0].get('Type', None)
-            if t in GeoRepository.TYPE_LOOKUP:
-                t = GeoRepository.TYPE_LOOKUP[t]
-                return GeoRepository.get_item(t, code)
+            for result in results:  # there can be many results not matching the code we look for
+                t = result.get('Type', None)
+                if t in GeoRepository.TYPE_LOOKUP and result.get('Code', -1) == int(code):
+                    t = GeoRepository.TYPE_LOOKUP[t]
+                    return GeoRepository.get_item(t, code)
         return dict()
 
     @staticmethod
@@ -478,8 +516,15 @@ class EpsgManifestGenerator(object):
                             action='store_true', default=False)
         parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
                             action='store_true', default=False)
+        parser.add_argument('-start_from', help='Skip this number of rows '
+                                                '(the count combines CRS, CT, BoundCRS sheet rows).',
+                            type=int, default=0)
+        parser.add_argument('-save_after', help='Records get merged; save after N created records.',
+                            type=int, default=25)
         self.total = 0
         self.count = 0
+        self.processed_rows = 0
+        self.chunk_count = 0
         arguments = parser.parse_args()
         self.esri = EsriWkt.EsriWkt()
         self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
@@ -488,6 +533,8 @@ class EpsgManifestGenerator(object):
         self.non_std_code_space = arguments.code_space
         self.crs_catalog = self.__load_crs_manifest()
         self.trf_catalog = self.__load_trf_manifest()
+        self.save_after = arguments.save_after
+        self.start_from = arguments.start_from
         if arguments.crs is None and arguments.trf is None:
             if arguments.check:
                 self.__check_against_desired_catalog()
@@ -506,6 +553,7 @@ class EpsgManifestGenerator(object):
         if arguments.workbook:
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
+        self.__report_last_change()
 
     def __process_desired_catalog(self):
         self.total = self.desired_catalog.total_count
@@ -513,10 +561,14 @@ class EpsgManifestGenerator(object):
         self.__create_desired_crs_s()
         self.__create_desired_trf_s()
         self.__create_desired_eb_crs_s()
+        self.__save_crs_manifest()  # save any cached changes
+        self.__save_trf_manifest()  # save any cached changes
 
     def __create_desired_crs_s(self, kind=''):
         self.trf = None
         for item in self.desired_catalog.crs_s:
+            if self.__skip_this():
+                continue
             if item.kind() is not None and item.code() is not None:
                 self.crs = None
                 if item.kind() == kind or item.kind() != kind and kind == '':
@@ -526,6 +578,8 @@ class EpsgManifestGenerator(object):
     def __create_desired_trf_s(self):
         self.crs = None
         for item in self.desired_catalog.trf_s:
+            if self.__skip_this():
+                continue
             if item.code() is not None:
                 self.trf = item.code()
                 self.__process_one_crs_or_ct()
@@ -533,6 +587,8 @@ class EpsgManifestGenerator(object):
     def __create_desired_eb_crs_s(self):
         self.crs = None
         for item in self.desired_catalog.ebc_s:
+            if self.__skip_this():
+                continue
             if item.eb_crs_code() is not None and item.eb_trf_code() is not None:
                 self.crs = item.eb_crs_code()
                 self.trf = item.eb_trf_code()
@@ -543,6 +599,10 @@ class EpsgManifestGenerator(object):
         if crs:
             return crs.base_crs is not None and crs.base_crs.authority_code.code == 4326
         return False
+
+    def __skip_this(self) -> bool:
+        self.processed_rows += 1
+        return self.processed_rows <= self.start_from
 
     def __process_one_crs_or_ct(self):
         lb_crs = ''
@@ -559,8 +619,11 @@ class EpsgManifestGenerator(object):
             eb = self.__create_bound_crs()
             print('Created BoundCRS {} of {}: "{}'.format(self.count, self.total, self.__get_catalog_item_name(eb)))
         if self.crs is not None or self.trf is not None:
-            self.__save_crs_manifest()
-            self.__save_trf_manifest()
+            self.chunk_count += 1
+            if self.chunk_count >= self.save_after:
+                self.chunk_count = 0
+                self.__save_crs_manifest()
+                self.__save_trf_manifest()
 
     def __transfer_to_crs_workbook(self):
         path = os.path.join(*self.CRS_WB)
@@ -1272,6 +1335,13 @@ class EpsgManifestGenerator(object):
                     'No matching BoundCRS found: {} - name: {}'.format(str(crs_spc), crs_spc.name()))
             elif crs.persistable_reference is None:
                 Logger.log_error_or_warning(no_pr_fmt.format(str(crs_spc), crs_spc.name()))
+
+    @staticmethod
+    def __report_last_change():
+        change = GeoRepository.get_last_change()
+        print('\nIOGP Revision status as per last Change record:')
+        for key, value in change.items():
+            print('  {}: {}'.format(key, value))
 
     @staticmethod
     def __compare_ids(expected: str, actual: str) -> bool:
