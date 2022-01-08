@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-01-03T14:16:25+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-08T12:10:52+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -32,7 +32,7 @@ There are some interdependencies between different reference value types, which 
 |CompressionMethodType:1.0.0|LOCAL|Published|29|`c1d72417`|Committed|&rarr; [CompressionMethodType.1.0.0.xlsx](../Published/CompressionMethodType.1.0.0.xlsx)|&rarr; [CompressionMethodType.1.0.0.json](reference-data/LOCAL/CompressionMethodType.1.0.0.json) [20]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ContactRoleType:1.0.0|OPEN|Published|7|`951f2a10`|Committed|&rarr; [ContactRoleType.1.0.0.xlsx](../Published/ContactRoleType.1.0.0.xlsx)|&rarr; [ContactRoleType.1.0.0.json](reference-data/OPEN/ContactRoleType.1.0.0.json) [21]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |ContractorType:1.0.0|LOCAL|Published|4|`08187e7d`|Committed|&rarr; [ContractorType.1.0.0.xlsx](../Published/ContractorType.1.0.0.xlsx)|&rarr; [ContractorType.1.0.0.json](reference-data/LOCAL/ContractorType.1.0.0.json) [22]|<tt>2021&#8209;02&#8209;16T13:20:13</tt>|
-|CoordinateReferenceSystem:1.0.0|LOCAL|Resources/IOGP/OSDU|2562|`3d4ba2f3`|Committed|&rarr; [CoordinateReferenceSystem.1.0.0.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|&rarr; [CoordinateReferenceSystem.1.0.0.json](reference-data/LOCAL/CoordinateReferenceSystem.1.0.0.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [27]|<tt>2021&#8209;12&#8209;11T19:54:45</tt>|
+|CoordinateReferenceSystem:1.0.0|LOCAL|Resources/IOGP/OSDU|2564|`3d4ba2f3`|Committed|&rarr; [CoordinateReferenceSystem.1.0.0.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|&rarr; [CoordinateReferenceSystem.1.0.0.json](reference-data/LOCAL/CoordinateReferenceSystem.1.0.0.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [27]|<tt>2021&#8209;12&#8209;11T19:54:45</tt>|
 |CoordinateTransformation:1.0.0|LOCAL|Resources/IOGP/OSDU|355|`3d4ba2f3`|Committed|&rarr; [CoordinateTransformation.1.0.0.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|&rarr; [CoordinateTransformation.1.0.0.json](reference-data/LOCAL/CoordinateTransformation.1.0.0.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [27]|<tt>2021&#8209;12&#8209;11T19:54:45</tt>|
 |Currency:1.0.0|OPEN|Published|179|`c1d72417`|Committed|&rarr; [Currency.1.0.0.xlsx](../Published/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](reference-data/OPEN/Currency.1.0.0.json) [28]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |CurveIndexDimensionType:1.0.0|LOCAL|Published|3|`c1d72417`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Published/CurveIndexDimensionType.1.0.0.xlsx)|&rarr; [CurveIndexDimensionType.1.0.0.json](reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json) [29]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
