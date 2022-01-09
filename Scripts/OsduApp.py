@@ -12,6 +12,7 @@ from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorA
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.UserGuide import ValidateInternalLinks
 from Scripts.Utility import Utility
 
 
@@ -156,6 +157,12 @@ class OsduApp(wx.Frame):
         exit_menu = file_menu.Append(wx.ID_ANY, 'Exit', 'Exit the application')
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
+        validate_menu = wx.Menu()
+        validate_links_menu = validate_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
+                                                  'Look for broken hyperlinks in the repository')
+        self.Bind(wx.EVT_MENU, self.__on_validate_links, validate_links_menu)
+        menu_bar.Append(validate_menu, "&Validate")
+
         self.SetMenuBar(menu_bar)
 
     def __schema_repo(self):
@@ -290,6 +297,12 @@ class OsduApp(wx.Frame):
     def __on_exit(self, event):
         self.Close()
 
+    def __on_validate_links(self, event):
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message='Validate internal Hyperlinks: ')
+        ValidateInternalLinks().validate()
+        self.__start_and_finish_logging(start=False)
+
     def __on_community_select(self, event):
         with wx.DirDialog(self, "Select Path to Community Mirror Repository") as fileDialog:
             if fileDialog.ShowModal() == wx.ID_CANCEL:
@@ -318,6 +331,7 @@ class OsduApp(wx.Frame):
     def __on_start(self, event):
         Progress.reset()
         Logger.reset()
+        self.__start_and_finish_logging(start=True)
         if isinstance(Logger.WIDGET, wx.TextCtrl):
             Logger.WIDGET.Clear()
             Logger.WIDGET.AppendText('Started {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
@@ -336,7 +350,18 @@ class OsduApp(wx.Frame):
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
                 message.ShowModal()
-        Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+        self.__start_and_finish_logging(start=False)
+
+    @staticmethod
+    def __start_and_finish_logging(start: bool, message=''):
+        if not isinstance(Logger.WIDGET, wx.TextCtrl):
+            return
+        if start:
+            Logger.WIDGET.Clear()
+            Logger.WIDGET.AppendText('{}Started {}\n'.format(message,
+                                                             datetime.datetime.now(tz=get_localzone()).isoformat()))
+        else:
+            Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
 
     @staticmethod
     def launch_app(arguments=None):
