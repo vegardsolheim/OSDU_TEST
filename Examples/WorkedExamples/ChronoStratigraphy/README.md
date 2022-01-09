@@ -43,6 +43,52 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Moscovian Record](./records/Moscovian.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian.Moscovian",
+  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "Moscovian",
+    "NameAlias": [
+      {
+        "AliasName": "Moscovian",
+        "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:UniqueIdentifier:",
+        "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ICS:"
+      }
+    ],
+    "Description": "The Moscovian Age [315.2-307.0]",
+    "Code": "Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian.Moscovian",
+    "AttributionAuthority": "ICS https://stratigraphy.org",
+    "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
+    "AgeBegin": 315.2,
+    "AgeEnd": 307,
+    "ChildCodes": [],
+    "Colour": "#AFD3CC",
+    "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Stage:",
+    "ParentIDs": [
+      "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian:"
+    ],
+    "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA 4aad0c73."
+  }
+}
+
+```
 </details>
 
 
@@ -62,6 +108,54 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian",
+  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "Middle Pennsylvanian",
+    "NameAlias": [
+      {
+        "AliasName": "MiddlePennsylvanian",
+        "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:UniqueIdentifier:",
+        "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ICS:"
+      }
+    ],
+    "Description": "The Middle Pennsylvanian Epoch Sub-Epoch [315.2-307.0]",
+    "Code": "Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian",
+    "AttributionAuthority": "ICS https://stratigraphy.org",
+    "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
+    "AgeBegin": 315.2,
+    "AgeEnd": 307,
+    "ChildCodes": [
+      "Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian.Moscovian"
+    ],
+    "Colour": "#A1CFCC",
+    "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Series:",
+    "ParentIDs": [
+      "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian:"
+    ],
+    "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA 4aad0c73."
+  }
+}
+
+```
 </details>
 
 #### Pennsylvanian
@@ -81,6 +175,42 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Pennsylvanian Record](./records/C.3.Series.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Series",
+  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "Series",
+    "NameAlias": [
+      {
+        "AliasName": "Epoch"
+      }
+    ],
+    "Description": "Series are subdivisions of rock layers based on the age of the rock and formally defined by international conventions of the geological timescale. A series is therefore a sequence of strata defining a chronostratigraphic unit. Series are subdivisions of systems and are themselves divided into stages.",
+    "Code": "Chronostratigraphic.Series",
+    "AttributionPublication": "https://en.wikipedia.org/wiki/Series_(stratigraphy)",
+    "Rank": 3,
+    "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+    "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+  }
+}
+```
 </details>
 
 ### Carboniferous
@@ -98,6 +228,42 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Carboniferous Record](./records/C.2.System.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System",
+  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "System",
+    "NameAlias": [
+      {
+        "AliasName": "Period"
+      }
+    ],
+    "Description": "A system in stratigraphy is a unit of rock layers that were laid down together within the same corresponding geological period. The associated period is a chronological time unit, a part of the geological time scale, while the system is a unit of chronostratigraphy. Systems are unrelated to lithostratigraphy, which subdivides rock layers on their lithology. Systems are subdivisions of erathems and are themselves divided into series and stages.",
+    "Code": "Chronostratigraphic.System",
+    "AttributionPublication": "https://en.wikipedia.org/wiki/System_(stratigraphy)",
+    "Rank": 2,
+    "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+    "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+  }
+}
+```
 </details>
 
 ## Paleozoic
@@ -115,6 +281,42 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Paleozoic Record](./records/C.1.Erathem.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem",
+  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "Erathem",
+    "NameAlias": [
+      {
+        "AliasName": "Era"
+      }
+    ],
+    "Description": "In stratigraphy, paleontology, geology, and geobiology an erathem is the total stratigraphic unit deposited during a certain corresponding span of time during an era in the geologic timescale.",
+    "Code": "Chronostratigraphic.Erathem",
+    "AttributionPublication": "https://en.wikipedia.org/wiki/Erathem",
+    "Rank": 1,
+    "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+    "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+  }
+}
+```
 </details>
 
 # Phanerozoic
@@ -132,6 +334,42 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <OsduImportSchemaFragment>[Phanerozoic Record](./records/C.0.Eonothem.json)</OsduImportSchemaFragment>
 
+```json
+{
+  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem",
+  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "Eonothem",
+    "NameAlias": [
+      {
+        "AliasName": "Eon"
+      }
+    ],
+    "Description": "In stratigraphy and geology, an eonothem is the totality of rock strata laid down in the stratigraphic record deposited during a certain eon of the continuous geologic timescale.",
+    "Code": "Chronostratigraphic.Eonothem",
+    "AttributionPublication": "https://en.wikipedia.org/wiki/Eonothem",
+    "Rank": 0,
+    "StratigraphicRoleTypeID": "{{NAMESPACE}}:reference-data--StratigraphicRoleType:Chronostratigraphic:",
+    "Source": "Workbook Authoring/StratigraphicColumnRankUnitType.1.0.0.xlsx; commit SHA 71749e18."
+  }
+}
+```
 </details>
 
 [Back to TOC](#TOC)

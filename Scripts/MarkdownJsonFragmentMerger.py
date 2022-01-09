@@ -23,7 +23,7 @@ class MarkdownJsonFragmentMerger(object):
             fragments = MarkdownJsonFragmentMerger.__extract_fragment_references(content)
             if fragments:
                 new_content = MarkdownJsonFragmentMerger.__process(md_path, content, fragments)
-                with open(md_path + '.md', "w", encoding=Constants.UTF8) as f:
+                with open(md_path, "w", encoding=Constants.UTF8) as f:
                     f.write(new_content)
 
     @staticmethod
@@ -61,7 +61,7 @@ class MarkdownJsonFragmentMerger(object):
                 blocks = inside.split(MarkdownJsonFragmentMerger.MD_CODE)
                 if len(blocks) != 3:
                     return content  # unchanged
-                blocks[1] = 'json\n' + json_content
+                blocks[1] = 'json\n{}\n'.format(json_content)
                 inside = MarkdownJsonFragmentMerger.MD_CODE.join(blocks)
             else:
                 inside = '\n\n{}json\n{}\n{}\n'.format(MarkdownJsonFragmentMerger.MD_CODE, json_content,
