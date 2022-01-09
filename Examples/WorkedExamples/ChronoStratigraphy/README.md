@@ -37,6 +37,15 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ChildCodes` is empty since this is a leaf in the tree. Note that this property is not defined as relationship - to
   avoid cyclic dependencies in the relationships.
 
+<details>
+
+<summary markdown="span">Moscovian Record</summary>
+
+<OsduImportSchemaFragment>[Moscovian Record](./records/Moscovian.json)</OsduImportSchemaFragment>
+
+</details>
+
+
 ##### Middle Pennsylvanian
 
 * The  [record](records/MiddlePennsylvanian.json) is associated to the
@@ -46,6 +55,14 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ParentIDs` has one member, relating to Pennsylvanian.
 * `ChildCodes` has one member, the full cumulative code for Moscovian. Note that this property is not defined as
   relationship - to avoid cyclic dependencies in the relationships.
+
+<details>
+
+<summary markdown="span">Middle Pennsylvanian Record</summary>
+
+<OsduImportSchemaFragment>[Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json)</OsduImportSchemaFragment>
+
+</details>
 
 #### Pennsylvanian
 
@@ -58,6 +75,14 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ChildCodes` has four members, all a full cumulative codes for the siblings of MiddlePennsylvanian. Note that this
   property is not defined as relationship - to avoid cyclic dependencies in the relationships.
 
+<details>
+
+<summary markdown="span">Pennsylvanian Record</summary>
+
+<OsduImportSchemaFragment>[Pennsylvanian Record](./records/C.3.Series.json)</OsduImportSchemaFragment>
+
+</details>
+
 ### Carboniferous
 
 * The [record](records/Carboniferous.json) is associated to the
@@ -66,6 +91,14 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ParentIDs` has one member, relating to Paleozoic.
 * `ChildCodes` has two members, full cumulative codes for Mississippian and Pennsylvanian. Note that this
   property is not defined as relationship - to avoid cyclic dependencies in the relationships.
+
+<details>
+
+<summary markdown="span">Carboniferous Record</summary>
+
+<OsduImportSchemaFragment>[Carboniferous Record](./records/C.2.System.json)</OsduImportSchemaFragment>
+
+</details>
 
 ## Paleozoic
 
@@ -76,6 +109,14 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ChildCodes` has six members, full cumulative codes from Permian to Cambrian. Note that this
   property is not defined as relationship - to avoid cyclic dependencies in the relationships.
 
+<details>
+
+<summary markdown="span">Paleozoic Record</summary>
+
+<OsduImportSchemaFragment>[Paleozoic Record](./records/C.1.Erathem.json)</OsduImportSchemaFragment>
+
+</details>
+
 # Phanerozoic
 
 * The [record](records/Phanerozoic.json) is associated to the
@@ -84,6 +125,14 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 * `ParentIDs` is an empty array meaning the root level of the hierarchy is found.
 * `ChildCodes` has three members, full cumulative codes from Cenozoic to Paleozoic. Note that this
   property is not defined as relationship - to avoid cyclic dependencies in the relationships.
+
+<details>
+
+<summary markdown="span">Phanerozoic Record</summary>
+
+<OsduImportSchemaFragment>[Phanerozoic Record](./records/C.0.Eonothem.json)</OsduImportSchemaFragment>
+
+</details>
 
 [Back to TOC](#TOC)
 
