@@ -95,7 +95,6 @@
 * [ActivityTemplateArc.1.0.0](master-data/ActivityTemplateArc.1.0.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate input and output parameters._
 * [Agreement.1.0.0](master-data/Agreement.1.0.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
-* [BHARun.1.1.0](master-data/BHARun.1.1.0.md)
 * [Basin.1.0.0](master-data/Basin.1.0.0.md) &mdash; _A natural geographic area covering a single depositional system._
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
@@ -338,8 +337,7 @@
 * [Type.1.0.0](type/Type.1.0.0.md) &mdash; _The generic type entity._
 ## "work-product-component" Schemas
 * [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_
-* [ClassificationTable.1.0.0](work-product-component/ClassificationTable.1.0.0.md)
-* [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A columns based table allows to exchange table where the values are arranged against columns which are defined by Property Kind, uom and Facet. Examples are KrPc table and Facies tables among others._
+* [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [Document.1.0.0](work-product-component/Document.1.0.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
 * [EarthModelInterpretation.1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) &mdash; _A single, consistent interpretation of an entire earth model._

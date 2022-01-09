@@ -18,4 +18,4 @@ For examples of how these objects are represented within OSDU here are some popu
 
 Drilling Report       - [here](./master-data/OperationsReport.1.0.0.json)
 
-Fluids Report           - [here](./master-data/BHARun.1.1.0.json)
+Fluids Report           - [here](./master-data/BHARun.1.0.0.json)
