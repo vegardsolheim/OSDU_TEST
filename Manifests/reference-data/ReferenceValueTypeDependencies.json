@@ -166,7 +166,6 @@
     "PlayType.1.0.0",
     "PlugType.1.0.0",
     "ProcessingParameterType.1.0.0",
-    "ProductType.1.0.0",
     "ProjectRole.1.0.0",
     "ProjectStateType.1.0.0",
     "PropertyFieldRepresentationType.1.0.0",
@@ -245,6 +244,7 @@
     "WellActivityProgramType.1.0.0",
     "WellInterestType.1.0.0",
     "WellLogSamplingDomainType.1.0.0",
+    "WellSiteProductType.1.0.0",
     "WellboreTrajectoryType.1.0.0",
     "WordFormatType.1.0.0"
   ],

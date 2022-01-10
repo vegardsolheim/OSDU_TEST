@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:cement",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:cement",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,13 @@
         "Description": "A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.",
         "Code": "cement",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.",
-        "CommitDate": "2021-11-18T14:31:16+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:mud",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:mud",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,13 +53,13 @@
         "Description": "A specially compounded liquid circulated through the wellbore during rotary drilling operations.",
         "Code": "mud",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.",
-        "CommitDate": "2021-11-18T14:31:16+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:bha_lwd_not_in_standard_bha",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:bha_lwd_not_in_standard_bha",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,13 +81,13 @@
         "Description": "The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (\"jars\"), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.",
         "Code": "bha_lwd_not_in_standard_bha",
         "AttributionAuthority": "oilgasglossary.com",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.",
-        "CommitDate": "2021-11-18T14:31:16+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:core",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:core",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,13 +109,13 @@
         "Description": "A cylindrical sample of\u00a0geologic\u00a0formation, usually\u00a0reservoir\u00a0rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the\u00a0drill bit) taken at the time of drilling the zone, or\u00a0sidewall\u00a0cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.",
         "Code": "core",
         "AttributionAuthority": "glossary.oilfield.slb.com",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.",
-        "CommitDate": "2021-11-18T14:31:16+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:call_out",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:call_out",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,13 +137,13 @@
         "Description": "Call out resources to inspect, repair, maintain the well",
         "Code": "call_out",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.",
-        "CommitDate": "2021-11-18T14:31:16+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ProductType:logistics",
-      "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellSiteProductType:logistics",
+      "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +165,8 @@
         "Description": "Anything that requires transport to a well location.",
         "Code": "logistics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA eadefa26.",
-        "CommitDate": "2021-12-06T15:21:57+00:00"
+        "Source": "Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.",
+        "CommitDate": "2022-01-10T17:09:15+01:00"
       }
     }
   ]

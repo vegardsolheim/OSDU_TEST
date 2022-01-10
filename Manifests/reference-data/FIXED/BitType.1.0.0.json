@@ -25,8 +25,8 @@
         "Description": "Diamond bit",
         "Code": "diamond",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "Diamond core bit",
         "Code": "diamond core",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -81,8 +81,8 @@
         "Description": "Insert roller cone bit",
         "Code": "insert roller cone",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -109,8 +109,8 @@
         "Description": "polycrystalline diamond compact fixed cutter bit",
         "Code": "PDC",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -137,8 +137,8 @@
         "Description": "polycrystalline diamond compact core bit",
         "Code": "PDC core",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -165,8 +165,8 @@
         "Description": "Milled tooth roller cone bit",
         "Code": "roller cone",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     },
     {
@@ -193,8 +193,8 @@
         "Description": "The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate\n               value. Use of this value may result in rejection in some situations.",
         "Code": "unknown",
         "AttributionAuthority": "IADC",
-        "Source": "Workbook Authoring/BitType.1.0.0.xlsx; commit SHA 9da5da84.",
-        "CommitDate": "2021-12-14T17:39:01-06:00"
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
       }
     }
   ]
