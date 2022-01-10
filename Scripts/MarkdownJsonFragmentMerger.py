@@ -1,7 +1,6 @@
 import re
 import os
 from Scripts.Constants import Constants
-from Scripts.UserGuide import Utility
 
 
 class MarkdownJsonFragmentMerger(object):

@@ -12,6 +12,7 @@ from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorA
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.UserGuide import ValidateInternalLinks
 from Scripts.Utility import Utility
 
@@ -157,11 +158,15 @@ class OsduApp(wx.Frame):
         exit_menu = file_menu.Append(wx.ID_ANY, 'Exit', 'Exit the application')
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
-        validate_menu = wx.Menu()
-        validate_links_menu = validate_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
-                                                  'Look for broken hyperlinks in the repository')
+        functions_menu = wx.Menu()
+        report_orphans_menu = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
+                                                    'Report types, which are not referred to by any other type.'
+                                                    'Unused reference-data types are considered real orphans.')
+        self.Bind(wx.EVT_MENU, self.__on_report_orphans, report_orphans_menu)
+        validate_links_menu = functions_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
+                                                    'Look for broken hyperlinks in the repository')
         self.Bind(wx.EVT_MENU, self.__on_validate_links, validate_links_menu)
-        menu_bar.Append(validate_menu, "&Validate")
+        menu_bar.Append(functions_menu, "&Functions")
 
         self.SetMenuBar(menu_bar)
 
@@ -301,6 +306,12 @@ class OsduApp(wx.Frame):
         Logger.reset()
         self.__start_and_finish_logging(start=True, message='Validate internal Hyperlinks: ')
         ValidateInternalLinks().validate()
+        self.__start_and_finish_logging(start=False)
+
+    def __on_report_orphans(self, event):
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message='Entity Types, which are not referred to by other types: ')
+        EntityDependencies.report_orphans()
         self.__start_and_finish_logging(start=False)
 
     def __on_community_select(self, event):

@@ -501,7 +501,7 @@ class ValidateInternalLinks(object):
                     self.__validate_markdown_link(md_path, text, link)
                 else:
                     self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
-        Logger.report()
+        Logger.report(report_spelling=False)
 
     def __validate_internal_link(self, md_path, text, link) -> bool:
         if link not in self.anchors.get(md_path, []):
