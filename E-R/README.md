@@ -243,7 +243,6 @@
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
-* [ProductType.1.0.0](reference-data/ProductType.1.0.0.md) &mdash; _Type of product produced_
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._
 * [ProjectStateType.1.0.0](reference-data/ProjectStateType.1.0.0.md) &mdash; _The Project life cycle state from planning to completion._
 * [PropertyFieldRepresentationType.1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md) &mdash; _The type of topology used to represent the discrete velocity observations, such as Grid or Mesh._
@@ -330,6 +329,7 @@
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Used to describe the type of well interests._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
+* [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _The general path of a wellbore from surface to target or total depth in the vertical plane._
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
 ## "type" Schemas

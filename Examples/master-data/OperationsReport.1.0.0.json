@@ -697,7 +697,7 @@
         "TotalQuantityItemsUsed": 2,
         "ActivityPhaseID": "namespace:reference-data--WellActivityPhaseType:LCOMP:",
         "InUse": true,
-        "ProductType": "namespace:reference-data--ProductType:cement:"
+        "ProductType": "namespace:reference-data--WellSiteProductType:cement:"
       }
     ],
     "HSE": [

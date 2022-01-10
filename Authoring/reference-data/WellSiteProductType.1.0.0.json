@@ -1,13 +1,13 @@
 {
   "x-osdu-review-status": "Accepted",
-  "x-osdu-governance-model": "FIXED",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
     "osdu"
   ],
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ProductType.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteProductType.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "ProductType",
-  "description": "Type of product produced",
+  "title": "WellSiteProductType",
+  "description": "Type of product produced in context of the well site.",
   "type": "object",
   "allOf": [
     {

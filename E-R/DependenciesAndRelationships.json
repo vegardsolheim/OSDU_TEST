@@ -7551,7 +7551,7 @@
       {
         "cardinality": "*",
         "name": "Cost[].ProductType",
-        "targetEntity": "ProductType",
+        "targetEntity": "WellSiteProductType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -8495,29 +8495,6 @@
       }
     ],
     "kind": "osdu:wks:reference-data--ProcessingParameterType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "ProductType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "ProductType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--ProductType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -13654,6 +13631,29 @@
       {
         "EntityType": "Wellbore",
         "GroupType": "master-data"
+      }
+    ]
+  },
+  "WellSiteProductType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellSiteProductType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

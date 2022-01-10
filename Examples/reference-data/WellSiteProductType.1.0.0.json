@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--ProductType:b82a45c6-c709-5c2e-bfc9-f8aba98addc5",
-  "kind": "osdu:wks:reference-data--ProductType:1.0.0",
+  "id": "namespace:reference-data--WellSiteProductType:a375ba75-47bc-5ff2-af97-adbc36ed7773",
+  "kind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
