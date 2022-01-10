@@ -47,8 +47,9 @@ class Header(object):
 
 
 class UsageGuide(object):
-    USAGE_GUIDE = os.path.join(Constants.SCHEMA_ROOT, 'Guides', 'Chapters')
-    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, 'Guides', 'README.md')
+    GUIDE_CHAPTERS = ['Guides', 'Chapters']
+    USAGE_GUIDE = os.path.join(Constants.SCHEMA_ROOT, *GUIDE_CHAPTERS)
+    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, GUIDE_CHAPTERS[0], 'README.md')
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
     TOC_ANCHOR = '<a name="TOC"></a>'
     GUIDE_TOC_TITLE = 'Schema Usage Guide Table of Contents'

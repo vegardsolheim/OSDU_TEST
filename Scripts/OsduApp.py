@@ -15,6 +15,7 @@ from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.UserGuide import ValidateInternalLinks
 from Scripts.Utility import Utility
+from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 
 
 class PairedRepos(object):
@@ -92,6 +93,7 @@ class OsduApp(wx.Frame):
         size = self.__compose_btn()
         self.__example_gauge(size)
         self.__documentation_gauge(size)
+        self.__guide_examples_gauge(size)
         self.__log_window()
 
     @staticmethod
@@ -127,6 +129,17 @@ class OsduApp(wx.Frame):
         self.documentation_to_run = self.__create_check_box(bs)
         gauge = wx.Gauge(self.panel)
         Progress.set_gauge_documentation(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __guide_examples_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Guides/Examples:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.guides_to_run = self.__create_check_box(bs)
+        self.guides_to_run.SetValue(False)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_guides_examples(gauge)
         bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
 
@@ -358,6 +371,10 @@ class OsduApp(wx.Frame):
             if self.documentation_to_run.GetValue():
                 er_arguments = ErAnalyzerArguments()
                 ErAnalyzer(er_arguments)
+            if self.guides_to_run.GetValue():
+                for md in MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging():
+                    MarkdownJsonFragmentMerger.merge_json_fragments(md)
+                    Progress.increment_guides_examples()
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
                 message.ShowModal()

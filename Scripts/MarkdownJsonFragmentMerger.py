@@ -1,7 +1,8 @@
 import re
 import os
 from Scripts.Constants import Constants
-
+from Scripts.Utility import Utility
+from Scripts.UserGuide import UsageGuide
 
 class MarkdownJsonFragmentMerger(object):
     FRAGMENT_RE = re.compile('\\<OsduImportJSON\\>([\\S\\s]+)\\<\\/OsduImportJSON\\>')
@@ -13,6 +14,12 @@ class MarkdownJsonFragmentMerger(object):
 
     def __init__(self):
         pass  # all static
+
+    @staticmethod
+    def all_markdowns_to_check_for_merging() -> list:
+        markdowns = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, '*.md')
+        markdowns.extend(Utility.find_files(UsageGuide.GUIDE_CHAPTERS, Constants.SCHEMA_ROOT, '*.md'))
+        return markdowns
 
     @staticmethod
     def merge_json_fragments(md_path: str):
@@ -72,6 +79,7 @@ class MarkdownJsonFragmentMerger(object):
 
 
 if __name__ == '__main__':
+    print('\n'.join(MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()))
     MarkdownJsonFragmentMerger().merge_json_fragments(
         '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/ChronoStratigraphy/README.md')
     MarkdownJsonFragmentMerger().merge_json_fragments(
