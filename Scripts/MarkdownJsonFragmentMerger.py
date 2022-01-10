@@ -5,10 +5,10 @@ from Scripts.UserGuide import Utility
 
 
 class MarkdownJsonFragmentMerger(object):
-    FRAGMENT_RE = re.compile('\\<OsduImportSchemaFragment\\>([\\S\\s]+)\\<\\/OsduImportSchemaFragment\\>')
+    FRAGMENT_RE = re.compile('\\<OsduImportJSON\\>([\\S\\s]+)\\<\\/OsduImportJSON\\>')
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
-    TAG_BGN = '<OsduImportSchemaFragment>'
-    TAG_END = '</OsduImportSchemaFragment>'
+    TAG_BGN = '<OsduImportJSON>'
+    TAG_END = '</OsduImportJSON>'
     DETAILS_END = '</details>'
     MD_CODE = '```'
 

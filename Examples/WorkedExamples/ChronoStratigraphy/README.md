@@ -41,7 +41,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Moscovian Record</summary>
 
-<OsduImportSchemaFragment>[Moscovian Record](./records/Moscovian.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Moscovian Record](./records/Moscovian.json)</OsduImportJSON>
 
 ```json
 {
@@ -106,7 +106,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Middle Pennsylvanian Record</summary>
 
-<OsduImportSchemaFragment>[Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json)</OsduImportJSON>
 
 ```json
 {
@@ -173,7 +173,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Pennsylvanian Record</summary>
 
-<OsduImportSchemaFragment>[Pennsylvanian Record](./records/C.3.Series.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Pennsylvanian Record](./records/C.3.Series.json)</OsduImportJSON>
 
 ```json
 {
@@ -226,7 +226,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Carboniferous Record</summary>
 
-<OsduImportSchemaFragment>[Carboniferous Record](./records/C.2.System.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Carboniferous Record](./records/C.2.System.json)</OsduImportJSON>
 
 ```json
 {
@@ -279,7 +279,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Paleozoic Record</summary>
 
-<OsduImportSchemaFragment>[Paleozoic Record](./records/C.1.Erathem.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Paleozoic Record](./records/C.1.Erathem.json)</OsduImportJSON>
 
 ```json
 {
@@ -332,7 +332,7 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <summary markdown="span">Phanerozoic Record</summary>
 
-<OsduImportSchemaFragment>[Phanerozoic Record](./records/C.0.Eonothem.json)</OsduImportSchemaFragment>
+<OsduImportJSON>[Phanerozoic Record](./records/C.0.Eonothem.json)</OsduImportJSON>
 
 ```json
 {
