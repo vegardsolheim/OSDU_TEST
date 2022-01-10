@@ -263,7 +263,6 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.0.0](reference-data/TubularComponentType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalType:1.0.0](reference-data/TubularUmbilicalType.1.0.0.md) |  - | data.Name | No location defined in schema|
-|&rarr; [osdu:wks:reference-data--TypeActivityClass:1.0.0](reference-data/TypeActivityClass.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--UnitOfMeasure:1.0.0](reference-data/UnitOfMeasure.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--UnitQuantity:1.0.0](reference-data/UnitQuantity.1.0.0.md) |  - | data.Name | No location defined in schema|

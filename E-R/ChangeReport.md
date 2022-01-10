@@ -261,10 +261,9 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
       42. [`osdu:wks:reference-data--TargetType:1.0.0`](./reference-data/TargetType.1.0.0.md)
       43. [`osdu:wks:reference-data--TestSubType:1.0.0`](./reference-data/TestSubType.1.0.0.md)
       44. [`osdu:wks:reference-data--TestType:1.0.0`](./reference-data/TestType.1.0.0.md)
-      45. [`osdu:wks:reference-data--TypeActivityClass:1.0.0`](./reference-data/TypeActivityClass.1.0.0.md) (Execution)
-      46. [`osdu:wks:reference-data--WeatherType:1.0.0`](./reference-data/WeatherType.1.0.0.md) (Execution)
-      47. [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](./reference-data/WellActivityPhaseType.1.0.0.md)
-      48. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
+      45. [`osdu:wks:reference-data--WeatherType:1.0.0`](./reference-data/WeatherType.1.0.0.md) (Execution)
+      46. [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](./reference-data/WellActivityPhaseType.1.0.0.md)
+      47. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
    4. `work-product-component`
       1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md) 
 6. **Technical Assurance**
