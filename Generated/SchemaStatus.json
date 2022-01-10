@@ -314,6 +314,7 @@
   "osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WellSiteProductType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--WellsiteProductType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WordFormatType:1.0.0": "DEVELOPMENT",
   "osdu:wks:type--Type:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product--GenericWorkProduct:1.0.0": "DEVELOPMENT",
