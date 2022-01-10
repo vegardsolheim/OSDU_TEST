@@ -1,8 +1,8 @@
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--SeismicProcessingProject:1.1.0`
+# Migration to `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`
 
-[`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../../../E-R/master-data/SeismicProcessingProject.1.1.0.md) 
+[`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../../../E-R/master-data/SeismicAcquisitionSurvey.1.1.0.md) 
 now includes `AbstractProjectActivity`.
 
 ## Deprecated Properties, Migration
