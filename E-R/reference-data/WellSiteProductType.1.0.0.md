@@ -12,7 +12,6 @@ Type of product produced in context of the well site.
 * Link to &rarr; [Authoring Schema WellSiteProductType.1.0.0.json](../../Authoring/reference-data/WellSiteProductType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellSiteProductType.1.0.0.json](../../Generated/reference-data/WellSiteProductType.1.0.0.json)
 * Link to &rarr; [Example Record WellSiteProductType.1.0.0.json](../../Examples/reference-data/WellSiteProductType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
