@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 230-reservoir</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 320-hot-fix-m10</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2021-11-09 07:39:13+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|c55a92531aa596783265e790114c01cf3b2c096a|_To be updated manually when publishing to the community repository._|
@@ -124,10 +124,12 @@
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](../master-data/FluidsProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](../master-data/PlannedCementJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](../master-data/Play.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
@@ -160,6 +162,8 @@
 |----|----|----|----|
 |&rarr; [`osdu:wks:reference-data--ActivityCode:1.0.0`](../reference-data/ActivityCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityLevel:1.0.0`](../reference-data/ActivityLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityOutcome:1.0.0`](../reference-data/ActivityOutcome.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0`](../reference-data/ActivityOutcomeDetail.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityType:1.0.0`](../reference-data/ActivityType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](../reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](../reference-data/AdditiveType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -173,6 +177,9 @@
 |&rarr; [`osdu:wks:reference-data--BasinType:1.0.0`](../reference-data/BasinType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](../reference-data/BhaStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`](../reference-data/BinGridDefinitionMethodType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--BitDullCode:1.0.0`](../reference-data/BitDullCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](../reference-data/BitReasonPulled.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BitType:1.0.0`](../reference-data/BitType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../reference-data/BoundaryRelationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -194,6 +201,7 @@
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](../reference-data/DiscretisationSchemeType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DocumentType:1.0.0`](../reference-data/DocumentType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](../reference-data/DomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](../reference-data/DrillingReasonType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](../reference-data/EncodingFormatType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ExistenceKind:1.0.0`](../reference-data/ExistenceKind.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
@@ -211,6 +219,7 @@
 |&rarr; [`osdu:wks:reference-data--FluidRole:1.0.0`](../reference-data/FluidRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidType:1.0.0`](../reference-data/FluidType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](../reference-data/FormationPressureTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GasReadingType:1.0.0`](../reference-data/GasReadingType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeoPoliticalEntityType:1.0.0`](../reference-data/GeoPoliticalEntityType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../reference-data/GeoReferencedImageType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](../reference-data/GeologicUnitShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -235,6 +244,7 @@
 |&rarr; [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../reference-data/MarkerPropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](../reference-data/MarkerType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](../reference-data/OSDURegion.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](../reference-data/ObjectiveType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
@@ -253,6 +263,8 @@
 |&rarr; [`osdu:wks:reference-data--ParameterKind:1.0.0`](../reference-data/ParameterKind.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ParameterRole:1.0.0`](../reference-data/ParameterRole.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ParameterType:1.0.0`](../reference-data/ParameterType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0`](../reference-data/PersonnelOrganisationRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PersonnelServiceType:1.0.0`](../reference-data/PersonnelServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PetroleumSystemElementType:1.0.0`](../reference-data/PetroleumSystemElementType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--PillarShapeType:1.0.0`](../reference-data/PillarShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PlayType:1.0.0`](../reference-data/PlayType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
@@ -264,6 +276,7 @@
 |&rarr; [`osdu:wks:reference-data--PropertyNameType:1.0.0`](../reference-data/PropertyNameType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--PropertyType:1.0.0`](../reference-data/PropertyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ProspectType:1.0.0`](../reference-data/ProspectType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--PumpOpType:1.0.0`](../reference-data/PumpOpType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.0.0`](../reference-data/QualityDataRule.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](../reference-data/QualityDataRuleSet.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
@@ -338,10 +351,12 @@
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](../reference-data/VerticalMeasurementPath.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementSource:1.0.0`](../reference-data/VerticalMeasurementSource.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WeatherType:1.0.0`](../reference-data/WeatherType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](../reference-data/WellActivityPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](../reference-data/WellActivityProgramType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for description; <br />Different values for ancestry.description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description|DEVELOPMENT|DEVELOPMENT|
 
@@ -642,7 +657,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|Changes: Differences: Different values for x-osdu-license; <br />Different values for ancestry.description; <br />Different values for LineageAssertions.description|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 137**
+**Number of new Schemas: 152**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -669,9 +684,11 @@
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](../master-data/FluidsProgram.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](../master-data/PlannedCementJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--ReferenceLevel:1.0.0`](../master-data/ReferenceLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Rig:1.0.0`](../master-data/Rig.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -690,8 +707,13 @@
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](../master-data/WellboreArchitecture.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityCode:1.0.0`](../reference-data/ActivityCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ActivityLevel:1.0.0`](../reference-data/ActivityLevel.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityOutcome:1.0.0`](../reference-data/ActivityOutcome.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0`](../reference-data/ActivityOutcomeDetail.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AdditiveType:1.0.0`](../reference-data/AdditiveType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BhaStatus:1.0.0`](../reference-data/BhaStatus.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BitDullCode:1.0.0`](../reference-data/BitDullCode.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](../reference-data/BitReasonPulled.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--BitType:1.0.0`](../reference-data/BitType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../reference-data/BoundaryRelationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CementJobType:1.0.0`](../reference-data/CementJobType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -701,6 +723,7 @@
 |&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](../reference-data/ContactRoleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DomainType:1.0.0`](../reference-data/DomainType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetRole:1.0.0`](../reference-data/FacetRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FacetType:1.0.0`](../reference-data/FacetType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](../reference-data/FaultThrowType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -711,6 +734,7 @@
 |&rarr; [`osdu:wks:reference-data--FluidRole:1.0.0`](../reference-data/FluidRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FluidType:1.0.0`](../reference-data/FluidType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](../reference-data/FormationPressureTestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GasReadingType:1.0.0`](../reference-data/GasReadingType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](../reference-data/GeoReferencedImageType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](../reference-data/GeologicUnitShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--IndexableElement:1.0.0`](../reference-data/IndexableElement.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -719,9 +743,13 @@
 |&rarr; [`osdu:wks:reference-data--LithologyType:1.0.0`](../reference-data/LithologyType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LogCurveFamily:1.1.0`](../reference-data/LogCurveFamily.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--LogCurveType:1.1.0`](../reference-data/LogCurveType.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](../reference-data/OrderingCriteriaType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0`](../reference-data/PersonnelOrganisationRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PersonnelServiceType:1.0.0`](../reference-data/PersonnelServiceType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PillarShapeType:1.0.0`](../reference-data/PillarShapeType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PlugType:1.0.0`](../reference-data/PlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--PumpOpType:1.0.0`](../reference-data/PumpOpType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](../reference-data/ReasonTripType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--RepresentationRole:1.0.0`](../reference-data/RepresentationRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--RepresentationType:1.0.0`](../reference-data/RepresentationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -749,8 +777,10 @@
 |&rarr; [`osdu:wks:reference-data--TestSubType:1.0.0`](../reference-data/TestSubType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--TestType:1.0.0`](../reference-data/TestType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ValueChainStatusType:1.0.0`](../reference-data/ValueChainStatusType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WeatherType:1.0.0`](../reference-data/WeatherType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](../reference-data/WellActivityPhaseType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](../reference-data/WellActivityProgramType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`](../work-product-component/EarthModelInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.0.0`](../work-product-component/FaultInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|

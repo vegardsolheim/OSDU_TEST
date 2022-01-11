@@ -225,7 +225,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -242,7 +242,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -338,7 +338,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -355,7 +355,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -465,7 +465,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -482,7 +482,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -578,7 +578,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -595,7 +595,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -691,7 +691,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -708,7 +708,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -801,7 +801,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -818,7 +818,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -911,7 +911,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -928,7 +928,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1021,7 +1021,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1038,7 +1038,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1144,7 +1144,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1161,7 +1161,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1257,7 +1257,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1274,7 +1274,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1370,7 +1370,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1387,7 +1387,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1497,7 +1497,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1514,7 +1514,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1610,7 +1610,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1627,7 +1627,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1723,7 +1723,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1740,7 +1740,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1850,7 +1850,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1867,7 +1867,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -1963,7 +1963,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -1980,7 +1980,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2076,7 +2076,7 @@
                               "properties": {
                                 "ObservationMeasuredDepth": {
                                   "type": "number",
-                                  "title": "MD",
+                                  "title": "M D",
                                   "description": "The measured depth at which the measurement was observed. Depth relative to Planned wellbore ZDP. Navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
                                   "x-osdu-frame-of-reference": "UOM:length",
                                   "x-osdu-attribution-authority": "The Open Group",
@@ -2093,7 +2093,7 @@
                                 },
                                 "ValueUnitID": {
                                   "type": "string",
-                                  "title": "Value Unit I D",
+                                  "title": "Value Unit ID",
                                   "description": "Unit of measure of the Value value",
                                   "x-osdu-attribution-authority": "The Open Group",
                                   "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -2220,6 +2220,549 @@
           "title": "Weight Below Jar",
           "description": "Desired weight to be placed blow the Jar - to optimize its efficiency",
           "x-osdu-frame-of-reference": "UOM:mass"
+        },
+        "DrillingParams": {
+          "type": "array",
+          "title": "Drilling Parameters",
+          "description": "The parameters that were used during the BHA run",
+          "items": {
+            "type": "object",
+            "title": "Drilling Parameters",
+            "description": "The bottomhole assembly drilling parameters schema, which contains statistical and calculated operations data for the run, related to depths, activities, temperature, pressure, flow rates, torque, etc.",
+            "properties": {
+              "BitRunTIme": {
+                "type": "string",
+                "title": "Operating Time Bit",
+                "description": "Operating time spent by bit for run.\n\nBUSINESS RULE: When reporting an actual as opposed to design, this is required.",
+                "format": "date-time",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RunStartHoleMeasuredDepth": {
+                "type": "number",
+                "title": "Measured Depth Hole Start",
+                "description": "Measured depth at start of the run.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RunEndHoleMeasuredDepth": {
+                "type": "number",
+                "title": "Measured Depth Hole Stop",
+                "description": "Measured depth at the end of the run.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "RotatingHookload": {
+                "type": "number",
+                "title": "Rotating Hookload",
+                "description": "Hookload rotating.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "OverPull": {
+                "type": "number",
+                "title": "Over Pull",
+                "description": "Overpull = HookloadUp - HookloadRotating",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "SlackOff": {
+                "type": "number",
+                "title": "Slack Off",
+                "description": "Slackoff = HookloadRotating  - HookloadDown.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "HookloadUp": {
+                "type": "number",
+                "title": "Hookload Up",
+                "description": "Hookload when the string is moving up.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "HookloadDown": {
+                "type": "number",
+                "title": "Hookload Down",
+                "description": "Hookload when the string is moving down.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueOnBottom": {
+                "type": "number",
+                "title": "Average Torque On Bottom",
+                "description": "Average Torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumTorqueOnBottom": {
+                "type": "number",
+                "title": "Maximum Torque On Bottom",
+                "description": "Maximum torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumTorqueOnBottom": {
+                "type": "number",
+                "title": "Minimum Torque On Bottom",
+                "description": "Minimum torque: on bottom.",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueOffBottom": {
+                "type": "number",
+                "title": "Average Torque Off Bottom",
+                "description": "Average torque: off bottom.",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageTorqueDownhole": {
+                "type": "number",
+                "title": "Average Torque Downhole",
+                "description": "Average torque: downhole.",
+                "x-osdu-frame-of-reference": "UOM:moment of force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightAboveJar": {
+                "type": "number",
+                "title": "Weight Above Jar",
+                "description": "Weight of the string above the jars.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightBelowJar": {
+                "type": "number",
+                "title": "Weight Below Jar",
+                "description": "Weight  of the string below the jars.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "WeightMud": {
+                "type": "number",
+                "title": "Weight Mud",
+                "description": "Drilling fluid density.",
+                "x-osdu-frame-of-reference": "UOM:mass per volume",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageFlowratePump": {
+                "type": "number",
+                "title": "Average Flowrate Pump",
+                "description": "Average mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumFlowratePump": {
+                "type": "number",
+                "title": "Maximum Flowrate Pump",
+                "description": "Maximum mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumFlowratePump": {
+                "type": "number",
+                "title": "Minimum Flowrate Pump",
+                "description": "Minimum mud pump flow rate.",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageVelocityBitNozzle": {
+                "type": "number",
+                "title": "Average Velocity Nozzle",
+                "description": "Bit nozzle average velocity.",
+                "x-osdu-frame-of-reference": "UOM:length per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "PowerBit": {
+                "type": "number",
+                "title": "Power Bit",
+                "description": "Bit hydraulic.",
+                "x-osdu-frame-of-reference": "UOM:power",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "PressureDropBit": {
+                "type": "number",
+                "title": "Pressure Drop Bit",
+                "description": "Pressure drop in bit.",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeHolding": {
+                "type": "number",
+                "title": "Cumulative Time Hold",
+                "description": "Time spent on hold from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeSteering": {
+                "type": "number",
+                "title": "Cumulative Time Steering",
+                "description": "Time spent steering from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeDrillingRotating": {
+                "type": "number",
+                "title": "Cumulative Time Drill Rotating",
+                "description": "Time spent rotary drilling from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeDrillingSliding": {
+                "type": "number",
+                "title": "Cumulative Time Drill Sliding",
+                "description": "Time spent slide drilling from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeCirculating": {
+                "type": "number",
+                "title": "Cumulative Time Circulating",
+                "description": "Time spent circulating from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "TimeReaming": {
+                "type": "number",
+                "title": "Cumulative Time Reaming",
+                "description": "Time spent reaming from start of bit run.",
+                "x-osdu-frame-of-reference": "UOM:time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceDrilledRotating": {
+                "type": "number",
+                "title": "Distance Drill Rotating",
+                "description": "Distance drilled - rotating.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceDrilledSliding": {
+                "type": "number",
+                "title": "Distance Drill Sliding",
+                "description": "Distance drilled - sliding",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceReamed": {
+                "type": "number",
+                "title": "Distance Reaming",
+                "description": "Distance reamed.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceHolding": {
+                "type": "number",
+                "title": "Distance Holding",
+                "description": "Distance covered while holding angle with a steerable drilling assembly.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "DistanceSteering": {
+                "type": "number",
+                "title": "Distance Steering",
+                "description": "Distance covered while actively steering with a steerable drilling assembly.",
+                "x-osdu-frame-of-reference": "UOM:length",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageRpm": {
+                "type": "number",
+                "title": "Rpm Average",
+                "description": "Average surface turn rate (commonly in rpm) through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumRpm": {
+                "type": "number",
+                "title": "Rpm Max",
+                "description": "Maximum turn rate (commonly in rpm).",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumRpm": {
+                "type": "number",
+                "title": "Rpm Min",
+                "description": "Minimum turn rate (commonly in rpm).",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageRpmDownhole": {
+                "type": "number",
+                "title": "Rpm Average Downhole",
+                "description": "Average turn rate (commonly in rpm) downhole.",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageROP": {
+                "type": "number",
+                "title": "Rop Average",
+                "description": "Average rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumROP": {
+                "type": "number",
+                "title": "Rop Max",
+                "description": "Maximum rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumROP": {
+                "type": "number",
+                "title": "Rop Min",
+                "description": "Minimum rate of penetration through Interval.",
+                "x-osdu-frame-of-reference": "UOM:angular velocity",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageWOB": {
+                "type": "number",
+                "title": "Wob Average",
+                "description": "Surface weight on bit - average through interval.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumWOB": {
+                "type": "number",
+                "title": "Wob Max",
+                "description": "Weight on bit - maximum.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumWOB": {
+                "type": "number",
+                "title": "Wob Min",
+                "description": "Weight on bit - minimum.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageWOBDownhole": {
+                "type": "number",
+                "title": "Average Downhole WOB",
+                "description": "Weight on bit - average downhole.",
+                "x-osdu-frame-of-reference": "UOM:force",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AzimuthTop": {
+                "type": "number",
+                "title": "Azimuth Top",
+                "description": "Azimuth at start measured depth.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AzimuthBottom": {
+                "type": "number",
+                "title": "Azimuth Bottom",
+                "description": "Azimuth at stop measured depth.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "InclinationStart": {
+                "type": "number",
+                "title": "Inclination Start",
+                "description": "Inclination at start measured depth.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumInclination": {
+                "type": "number",
+                "title": "Inclination Max",
+                "description": "Maximum inclination.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumInclination": {
+                "type": "number",
+                "title": "Inclination Min",
+                "description": "Minimum inclination.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "InclinationStop": {
+                "type": "number",
+                "title": "Inclination Stop",
+                "description": "Inclination at stop measured depth.",
+                "x-osdu-frame-of-reference": "UOM:plane angle",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumMudTemperatureDownhole": {
+                "type": "number",
+                "title": "Maximum Mud Temperature Downhole",
+                "description": "Maximum mud temperature downhole during run.",
+                "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumPumpPressure": {
+                "type": "number",
+                "title": "Minimum Pump Pressure",
+                "description": "The minimum pump pressure used during the run",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumPumpPressure": {
+                "type": "number",
+                "title": "Maximum Pump Pressure",
+                "description": "The maximum pump pressure used during the run",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AveragePumpPressure": {
+                "type": "number",
+                "title": "Average Pump Pressure",
+                "description": "The average pump pressure used during the run",
+                "x-osdu-frame-of-reference": "UOM:pressure",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MinimumBitFlowrate": {
+                "type": "number",
+                "title": "Minimum Bit Flowrate",
+                "description": "The minimum flowrate at the bit during the run",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MaximumBitFlowrate": {
+                "type": "number",
+                "title": "Maximum Bit Flowrate",
+                "description": "The maximum flowrate at the bit during the run",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "AverageBitFlowrate": {
+                "type": "number",
+                "title": "Average Bit Flowrate",
+                "description": "The average flowrate at the bit during the run",
+                "x-osdu-frame-of-reference": "UOM:volume per time",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "MudClass": {
+                "type": "string",
+                "title": "Mud Class",
+                "description": "The class of the drilling fluid.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MudClass:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              },
+              "Comments": {
+                "type": "string",
+                "title": "Comments",
+                "description": "Comments and remarks.",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              }
+            }
+          }
         }
       },
       "required": [

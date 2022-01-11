@@ -1,8 +1,8 @@
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--SeismicProcessingProject:1.1.0`
+# Migration to `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`
 
-[`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../../../E-R/master-data/SeismicProcessingProject.1.1.0.md) 
+[`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../../../E-R/master-data/SeismicAcquisitionSurvey.1.1.0.md) 
 now includes `AbstractProjectActivity`.
 
 ## Deprecated Properties, Migration
@@ -47,17 +47,17 @@ now includes `AbstractProjectActivity`.
 |data.SourceConfigurations[].EnergySourceTypeID &rarr; [SeismicEnergySourceType](../../../E-R/reference-data/SeismicEnergySourceType.1.0.0.md)|string|Seismic Source type. E.g.: Airgun, Vibroseis, Dynamite,Watergun.|In case `data.EnergySourceTypeID` is populated in the 1.0.0 version, copy the relationship to `data.SourceConfigurations[].EnergySourceTypeID` |
 |data.SourceConfigurations[].SourceArrayCount|integer|Number of energy sources.|In case `data.SourceArrayCount` is populated in the 1.0.0 version, copy the count to `data.SourceConfigurations[].SourceArrayCount`|
 |data.SourceConfigurations[].SourceArraySpacing|number|Distance between energy sources.|In case `data.SourceArraySeparationDistance` is populated in the 1.0.0 version, copy the value to `data.SourceConfigurations[].SourceArraySpacing`. Update the `meta[]` item such that the new property is subject to normalization.  |
-|data.SourceConfigurations[].SourceArrayDepth|number|Depth of the energy source.| If `data.SourceArraySeparationDistance` is populated in the 1.0.0 version, copy the value to `data.SourceConfigurations[].SourceArrayDepth`. Update the `meta[]` item such that the new property is subject to normalization.  |
+|data.SourceConfigurations[].SourceArrayDepth|number|Depth of the energy source.| If `data.SourceArraySeparationDepth` is populated in the 1.0.0 version, copy the value to `data.SourceConfigurations[].SourceArrayDepth`. Update the `meta[]` item such that the new property is subject to normalization.  |
 |data.SourceConfigurations[].SourceArrayVolume|number|Volume of the energy source.| |
 |data.SourceConfigurations[].SourceArraySweepFreqMin|number|Minimum frequency of the vibroseis source.| |
 |data.SourceConfigurations[].SourceArraySweepFreqMax|number|Maximum frequency of the vibroseis source.| |
 |data.SourceConfigurations[].SourceArraySweepLength|number|Length of the vibroseis source sweep.| |
 |data.SourceConfigurations[].Remarks|string|Text remarks regarding the Seismic source configuration.| |
 |_data.ReceiverConfigurations[]_|_object_|_The seismic receiver configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic receiver configuration._| |
-|data.ReceiverConfigurations[].VesselName|string|Name of the receiver vessel (may be the same as the source).| |
-|data.ReceiverConfigurations[].CableCount|integer|Number of receiver arrays (lines).| |
-|data.ReceiverConfigurations[].CableLength|number|Total length of receiver array.| |
-|data.ReceiverConfigurations[].CableSpacing|number|Horizontal distance between receiver arrays.| |
+|data.ReceiverConfigurations[].VesselName|string|Name of the receiver vessel (may be the same as the source).| If data.VesselName is populated in the 1.0.0 version, copy the name to data.ReceiverConfigurations.VesselName |
+|data.ReceiverConfigurations[].CableCount|integer|Number of receiver arrays (lines).|In case `data.CableCount` is populated in the 1.0.0 version, copy the count to `data.ReceiverConfigurations[].CableCount` |
+|data.ReceiverConfigurations[].CableLength|number|Total length of receiver array.| In case `data.CableLength` is populated in the 1.0.0 version, copy the value to `data.ReceiverConfigurations[].CableLength`. Update the `meta[]` item such that the new property is subject to normalization. |
+|data.ReceiverConfigurations[].CableSpacing|number|Horizontal distance between receiver arrays.|In case `data.CableSpacingDistance` is populated in the 1.0.0 version, copy the value to `data.ReceiverConfigurations[].CableSpacing`. Update the `meta[]` item such that the new property is subject to normalization.|
 |data.ReceiverConfigurations[].CableDepth|number|Marine seismic cable towing depth below sea surface  (Positive Down).| |
 |data.ReceiverConfigurations[].ReceiverTypeID &rarr; [SeismicReceiverType](../../../E-R/reference-data/SeismicReceiverType.1.0.0.md)|string|The type of receivers, e.g. geophones, hydrophones, ocean bottom seismometers.| |
 |data.ReceiverConfigurations[].ReceiverCount|integer|Number of receivers on a cable.| |

@@ -58,7 +58,14 @@
         "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ObservationMeasuredDepth",
         "MeasuredDepthRunStart",
         "MeasuredDepthRunStop",
-        "HoleDiameter"
+        "HoleDiameter",
+        "DrillingParams[].RunStartHoleMeasuredDepth",
+        "DrillingParams[].RunEndHoleMeasuredDepth",
+        "DrillingParams[].DistanceDrilledRotating",
+        "DrillingParams[].DistanceDrilledSliding",
+        "DrillingParams[].DistanceReamed",
+        "DrillingParams[].DistanceHolding",
+        "DrillingParams[].DistanceSteering"
       ]
     },
     {
@@ -79,6 +86,143 @@
       "propertyNames": [
         "WtAboveJar",
         "WtBelowJar"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "N",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N\",\"baseMeasurement\":{\"ancestry\":\"LM/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N:",
+      "propertyNames": [
+        "DrillingParams[].RotatingHookload",
+        "DrillingParams[].OverPull",
+        "DrillingParams[].SlackOff",
+        "DrillingParams[].HookloadUp",
+        "DrillingParams[].HookloadDown",
+        "DrillingParams[].WeightAboveJar",
+        "DrillingParams[].WeightBelowJar",
+        "DrillingParams[].AverageWOB",
+        "DrillingParams[].MaximumWOB",
+        "DrillingParams[].MinimumWOB",
+        "DrillingParams[].AverageWOBDownhole"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "N.m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"N.m\",\"baseMeasurement\":{\"ancestry\":\"L2M/T2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:N.m:",
+      "propertyNames": [
+        "DrillingParams[].AverageTorqueOnBottom",
+        "DrillingParams[].MaximumTorqueOnBottom",
+        "DrillingParams[].MinimumTorqueOnBottom",
+        "DrillingParams[].AverageTorqueOffBottom",
+        "DrillingParams[].AverageTorqueDownhole"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "propertyNames": [
+        "DrillingParams[].WeightMud"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "propertyNames": [
+        "DrillingParams[].AverageFlowratePump",
+        "DrillingParams[].MaximumFlowratePump",
+        "DrillingParams[].MinimumFlowratePump",
+        "DrillingParams[].MinimumBitFlowrate",
+        "DrillingParams[].MaximumBitFlowrate",
+        "DrillingParams[].AverageBitFlowrate"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+      "propertyNames": [
+        "DrillingParams[].AverageVelocityBitNozzle"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "W",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"W\",\"baseMeasurement\":{\"ancestry\":\"L2M/T3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:W:",
+      "propertyNames": [
+        "DrillingParams[].PowerBit"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
+        "DrillingParams[].PressureDropBit",
+        "DrillingParams[].MinimumPumpPressure",
+        "DrillingParams[].MaximumPumpPressure",
+        "DrillingParams[].AveragePumpPressure"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
+      "propertyNames": [
+        "DrillingParams[].TimeHolding",
+        "DrillingParams[].TimeSteering",
+        "DrillingParams[].TimeDrillingRotating",
+        "DrillingParams[].TimeDrillingSliding",
+        "DrillingParams[].TimeCirculating",
+        "DrillingParams[].TimeReaming"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+      "propertyNames": [
+        "DrillingParams[].AverageRpm",
+        "DrillingParams[].MaximumRpm",
+        "DrillingParams[].MinimumRpm",
+        "DrillingParams[].AverageRpmDownhole",
+        "DrillingParams[].AverageROP",
+        "DrillingParams[].MaximumROP",
+        "DrillingParams[].MinimumROP"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "propertyNames": [
+        "DrillingParams[].AzimuthTop",
+        "DrillingParams[].AzimuthBottom",
+        "DrillingParams[].InclinationStart",
+        "DrillingParams[].MaximumInclination",
+        "DrillingParams[].MinimumInclination",
+        "DrillingParams[].InclinationStop"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "propertyNames": [
+        "DrillingParams[].MaximumMudTemperatureDownhole"
       ]
     }
   ],
@@ -577,6 +721,69 @@
     "HoleDiameter": 12345.6,
     "WtAboveJar": 12345.6,
     "WtBelowJar": 12345.6,
+    "DrillingParams": [
+      {
+        "BitRunTIme": "2020-02-13T09:13:15.55Z",
+        "RunStartHoleMeasuredDepth": 12345.6,
+        "RunEndHoleMeasuredDepth": 12345.6,
+        "RotatingHookload": 12345.6,
+        "OverPull": 12345.6,
+        "SlackOff": 12345.6,
+        "HookloadUp": 12345.6,
+        "HookloadDown": 12345.6,
+        "AverageTorqueOnBottom": 12345.6,
+        "MaximumTorqueOnBottom": 12345.6,
+        "MinimumTorqueOnBottom": 12345.6,
+        "AverageTorqueOffBottom": 12345.6,
+        "AverageTorqueDownhole": 12345.6,
+        "WeightAboveJar": 12345.6,
+        "WeightBelowJar": 12345.6,
+        "WeightMud": 12345.6,
+        "AverageFlowratePump": 12345.6,
+        "MaximumFlowratePump": 12345.6,
+        "MinimumFlowratePump": 12345.6,
+        "AverageVelocityBitNozzle": 12345.6,
+        "PowerBit": 12345.6,
+        "PressureDropBit": 12345.6,
+        "TimeHolding": 12345.6,
+        "TimeSteering": 12345.6,
+        "TimeDrillingRotating": 12345.6,
+        "TimeDrillingSliding": 12345.6,
+        "TimeCirculating": 12345.6,
+        "TimeReaming": 12345.6,
+        "DistanceDrilledRotating": 12345.6,
+        "DistanceDrilledSliding": 12345.6,
+        "DistanceReamed": 12345.6,
+        "DistanceHolding": 12345.6,
+        "DistanceSteering": 12345.6,
+        "AverageRpm": 12345.6,
+        "MaximumRpm": 12345.6,
+        "MinimumRpm": 12345.6,
+        "AverageRpmDownhole": 12345.6,
+        "AverageROP": 12345.6,
+        "MaximumROP": 12345.6,
+        "MinimumROP": 12345.6,
+        "AverageWOB": 12345.6,
+        "MaximumWOB": 12345.6,
+        "MinimumWOB": 12345.6,
+        "AverageWOBDownhole": 12345.6,
+        "AzimuthTop": 12345.6,
+        "AzimuthBottom": 12345.6,
+        "InclinationStart": 12345.6,
+        "MaximumInclination": 12345.6,
+        "MinimumInclination": 12345.6,
+        "InclinationStop": 12345.6,
+        "MaximumMudTemperatureDownhole": 12345.6,
+        "MinimumPumpPressure": 12345.6,
+        "MaximumPumpPressure": 12345.6,
+        "AveragePumpPressure": 12345.6,
+        "MinimumBitFlowrate": 12345.6,
+        "MaximumBitFlowrate": 12345.6,
+        "AverageBitFlowrate": 12345.6,
+        "MudClass": "namespace:reference-data--MudClass:SomeUniqueMudClassID:",
+        "Comments": "Example Comments"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }

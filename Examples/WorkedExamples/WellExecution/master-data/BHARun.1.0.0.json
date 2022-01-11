@@ -1,0 +1,35 @@
+{
+
+  "id": "osdu:master-data--BHARun:dc718ede-76e5-41df-9ddd-2d396819c6d4",
+  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "version": 1641486899513,
+  "legal": {
+    "legaltags": [
+      "default-dev-sis-internal-hq-testing-default-legal"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@default-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ],
+    "owners": [
+      "data.default.viewers@default-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:actual:",
+    "WellboreID": "namespace:master-data--Wellbore:571839ae-4a9e-4207-a58e-9e58f0fc5917:1641486889765",
+    "Name": "",
+    "TubularID": "namespace:work-product-component--TubularAssembly:a42429c7-6ace-4610-b09a-00409d3d79f5:1641486891030",
+    "ActivityStartDateTime": "2019-08-21T15:03:03.7298062-05:00",
+    "ActivityStopDateTime": "2019-08-23T05:18:42.8164688-05:00",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:Final:",
+    "StringRunNumber": 1.0,
+    "TripReasonID": "namespace:reference-data--ReasonTripType:none:",
+    "ObjectiveBha": ""
+  }
+
+}

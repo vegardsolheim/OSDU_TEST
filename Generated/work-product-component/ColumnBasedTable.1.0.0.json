@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
   "title": "ColumnBasedTable",
-  "description": "A columns based table allows to exchange table where the values are arranged against columns which are defined by Property Kind, uom and Facet. Examples are KrPc table and Facies tables among others.",
+  "description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
   "type": "object",
   "properties": {
     "id": {
@@ -105,7 +105,7 @@
             "KeyColumns": {
               "type": "array",
               "title": "Key columns",
-              "description": "A columns whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
+              "description": "A column whose values are considered as keys/indices. Do not use this attribute if you want to follow a given ColumnBasedTableType.",
               "items": {
                 "$ref": "../abstract/AbstractReferencePropertyType.1.1.0.json"
               }
