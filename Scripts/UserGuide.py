@@ -7,6 +7,7 @@ import csv
 from typing import Tuple, Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 
 
@@ -500,10 +501,11 @@ class ValidateInternalLinks(object):
                     self.__validate_markdown_link(md_path, text, link)
                 else:
                     self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
+        Logger.report()
 
     def __validate_internal_link(self, md_path, text, link) -> bool:
         if link not in self.anchors.get(md_path, []):
-            print('Internal {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning('Internal anchor missing {} Text: "{}" Link:"{}"'.format(md_path, text, link))
             return False
         return True
 
@@ -511,11 +513,11 @@ class ValidateInternalLinks(object):
         base_path = os.path.dirname(md_path)
         path = os.path.join(base_path, link.split('#')[0])
         if not os.path.exists(path):
-            print('MD file reference {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning('MD file does not exist  {} Text: "{}" Link:"{}"'.format(md_path, text, link))
             return False
         anchor = link.split('#')[-1]
         if anchor not in self.anchors.get(os.path.normpath(path), []):
-            print('MD file anchor    {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning('MD file anchor missing  {} Text: "{}" Link:"{}"'.format(md_path, text, link))
             return False
         return True
 
@@ -524,7 +526,7 @@ class ValidateInternalLinks(object):
         base_path = os.path.dirname(md_path)
         path = os.path.join(base_path, link.split('#')[0])
         if not os.path.exists(path):
-            print('File ref {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning('File does not exist      {} Text: "{}" Link:"{}"'.format(md_path, text, link))
             return False
         return True
 
@@ -534,7 +536,6 @@ class ValidateInternalLinks(object):
 
 
 if __name__ == '__main__':
-    gi = Glossary()
+    Glossary()
     UsageGuide()
-    vvv = ValidateInternalLinks()
-    vvv.validate()
+    ValidateInternalLinks().validate()

@@ -3,24 +3,25 @@
 
 [[_TOC_]]
 
-# ProductType [Status: Accepted]
-Type of product produced
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProductType:1.0.0`
+# WellSiteProductType [Status: Accepted]
+Type of product produced in context of the well site.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellSiteProductType:1.0.0`
 * Governance Authorities: osdu
-* Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook ProductType.1.0.0.xlsx](../../Proposals/reference-data/ProductType.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema ProductType.1.0.0.json](../../Authoring/reference-data/ProductType.1.0.0.json)
-* Link to &rarr; [Generated Schema ProductType.1.0.0.json](../../Generated/reference-data/ProductType.1.0.0.json)
-* Link to &rarr; [Example Record ProductType.1.0.0.json](../../Examples/reference-data/ProductType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook WellSiteProductType.1.0.0.xlsx](../../Proposals/reference-data/WellSiteProductType.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema WellSiteProductType.1.0.0.json](../../Authoring/reference-data/WellSiteProductType.1.0.0.json)
+* Link to &rarr; [Generated Schema WellSiteProductType.1.0.0.json](../../Generated/reference-data/WellSiteProductType.1.0.0.json)
+* Link to &rarr; [Example Record WellSiteProductType.1.0.0.json](../../Examples/reference-data/WellSiteProductType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of ProductType System Properties (Version 1.0.0)
+## 1. Table of WellSiteProductType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-ProductType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ProductType:b82a45c6-c709-5c2e-bfc9-f8aba98addc5|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--ProductType:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-WellSiteProductType:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellSiteProductType:a375ba75-47bc-5ff2-af97-adbc36ed7773|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--WellSiteProductType:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -42,7 +43,7 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of ProductType Data Properties, Section AbstractCommonResources
+## 2. Table of WellSiteProductType Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -51,7 +52,7 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of ProductType Data Properties, Section AbstractReferenceType
+## 3. Table of WellSiteProductType Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -75,7 +76,7 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of ProductType Data Properties, Section IndividualProperties
+## 4. Table of WellSiteProductType Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -84,7 +85,7 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of ProductType Data Properties, Section ExtensionProperties
+## 5. Table of WellSiteProductType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,28 +94,28 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ProductType.1.0.0
+# Reference Values for WellSiteProductType.1.0.0
 
-* Status: Authoring
-* Governance: FIXED
+* Status: Published
+* Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ProductType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellSiteProductType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|bha_lwd_not_in_standard_bha|bha_lwd_not_in_standard_bha|BHA: LWD not in standard BHA|The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (&quot;jars&quot;), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.|oilgasglossary.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|2021-11-18T14:31:16+00:00|
-|call_out|call_out|Call out|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|2021-11-18T14:31:16+00:00|
-|cement|cement|Cement |A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.|oilgasglossary.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|2021-11-18T14:31:16+00:00|
-|core|core|Core|A cylindrical sample of geologic formation, usually reservoir rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the drill bit) taken at the time of drilling the zone, or sidewall cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.|glossary.oilfield.slb.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|2021-11-18T14:31:16+00:00|
-|logistics|logistics|Logistics|Anything that requires transport to a well location.|OSDU|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA eadefa26.|2021-12-06T15:21:57+00:00|
-|mud|mud|Mud/Fluids|A specially compounded liquid circulated through the wellbore during rotary drilling operations.|oilgasglossary.com|Workbook Authoring/ProductType.1.0.0.xlsx; commit SHA dd555947.|2021-11-18T14:31:16+00:00|
+|bha_lwd_not_in_standard_bha|bha_lwd_not_in_standard_bha|BHA: LWD not in standard BHA|The lower portion of the drillstring, consisting of (from the bottom up in a vertical well) the bit, bit sub, a mud motor (in certain cases), stabilizers, drill collar, heavy-weight drillpipe, jarring devices (&quot;jars&quot;), and crossovers for various threadforms. The bottomhole assembly must provide force for the bit to break the rock (weight on bit), survive a hostile mechanical environment, and provide the driller with directional control of the well. Oftentimes the assembly includes a mud motor, directional drilling and measuring equipment, measurements-while-drilling tools, logging-while-drilling tools and other specialized devices.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|call_out|call_out|Call out|Call out resources to inspect, repair, maintain the well|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|cement|cement|Cement |A powder, consisting of alumina, silica, lime, and other substances that hardens when mixed with water.  Extensively used in the oil industry to bond casing to the walls of the wellbore.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|core|core|Core|A cylindrical sample of geologic formation, usually reservoir rock, taken during or after drilling a well. Cores can be full-diameter cores (that is, they are nearly as large in diameter as the drill bit) taken at the time of drilling the zone, or sidewall cores (generally less than 1 in. [2.5 cm] in diameter) taken after a hole has been drilled.|glossary.oilfield.slb.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|logistics|logistics|Logistics|Anything that requires transport to a well location.|OSDU|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
+|mud|mud|Mud/Fluids|A specially compounded liquid circulated through the wellbore during rotary drilling operations.|oilgasglossary.com|Workbook Published/WellSiteProductType.1.0.0.xlsx; commit SHA 817fb433.|2022-01-10T17:09:15+01:00|
 
 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# ProductType.1.0.0 Usage
+# WellSiteProductType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
@@ -126,9 +127,9 @@ Type of product produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram ProductType
+# E-R Diagram WellSiteProductType
  
-![ProductType.1.0.0](../_diagrams/reference-data/ProductType.1.0.0.png)
+![WellSiteProductType.1.0.0](../_diagrams/reference-data/WellSiteProductType.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
