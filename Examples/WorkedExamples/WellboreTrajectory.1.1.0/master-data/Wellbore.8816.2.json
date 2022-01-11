@@ -141,7 +141,7 @@
           }
         ]
       },
-      "OperationsApplied": [
+      "AppliedOperations": [
         "conversion from ED_1950_TM_5_NE to GCS_European_1950; 1 points converted",
         "conversion from GCS_European_1950 to ED_1950_UTM_Zone_31N; 1 points converted",
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",

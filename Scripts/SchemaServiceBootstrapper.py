@@ -32,9 +32,7 @@ class SchemaServiceBootstrapper(object):
         self.custom_wks = arguments.a + ':wks:'
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *self.TARGET_FOLDERS,
                                           'load_sequence.{}.json'.format(arguments.l))
-        SchemaInfo.STATUS = 'DEVELOPMENT'
-        if arguments.p:
-            SchemaInfo.STATUS = 'PUBLISHED'
+        SchemaInfo.STATUS = 'PUBLISHED' if arguments.p else 'DEVELOPMENT'
         dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         self.dependencies = Utility.load_json(dp)
 
@@ -149,7 +147,7 @@ class SchemaServiceBootstrapper(object):
             for i, key in enumerate(done):
                 dep_info = self.dependencies.get(key)
                 for dep in dep_info["dependencies"]:
-                    if dep not in done[0:i]:
+                    if dep not in done[:i]:
                         n_done.append(dep)
                         swap = True
                 if key not in n_done:

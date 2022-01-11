@@ -4,7 +4,7 @@
 
 # Time-Depth  Curve Definitions
 
-- **TZ curve**  : A simple time to depth relationship used for conversions of well data (depth) to seismic domain.
+- **TZ curve**  : A simple time to depth relationship used for conversions of well data (depth) to time  (seismic) domain.  They also form inputs to velocity models time to depth conversions by providing well calibration points.
 - **Creation**:   TZ-curves can be generated from a range of data types such as check shot or VSP by picking first break
   times at various receivers, or derived from borehole data such as sonic logs.
 - **Units**: Time can be measured in milliseconds, seconds, or microseconds and can represent one-way or two-way times.
@@ -38,7 +38,7 @@
 
 # TZ Curve Properties
 
-- TZ curves are derived from check shot or VSP data or sonic logs
+- TZ curves are derived from check shot or VSP data,  or from integrated sonic logs
 - Check shot data generally has a very sparse and irregular vertical sampling
 - VSP can have very fine sampling but generally regular
 - Either case needs some processing before use.
@@ -58,11 +58,11 @@
 
 The original and smoothed/resampled curve are compared:
 
-![original_smoothed.png](Illustrations/original_and_smoothed.PNG)
+![original_smoothed.png](Illustrations/orig_and_smoothed.PNG)
 
 The smoothed curve is constrained to a misfit of 4 ms.
 
-# Checkshot Manifests
+# Time-Depth curve  Manifests
 
 - The original manifest contains the checkshot times in curve "OWT" (one-way time). The IsRegular flag is false.
   - [load_log.1.1.0_NPD-2105.json](manifests/load_log.1.1.0_NPD-2105.json) .

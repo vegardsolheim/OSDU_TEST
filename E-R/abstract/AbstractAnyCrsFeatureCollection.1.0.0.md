@@ -116,7 +116,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[0]_|_object_|_required_|_AnyCrsGeoJSON Point_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[0]_|_object_|_required_|_AnyCrsGeoJSON Point_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[0]|enum string|required|Type|(No description)|<code>AnyCrsPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPoint|
 |features[].geometry.geometries[].coordinates[]|oneOf[7] oneOf[0]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[0]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -128,7 +128,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[1]_|_object_|_required_|_AnyCrsGeoJSON LineString_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[1]_|_object_|_required_|_AnyCrsGeoJSON LineString_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[1]|enum string|required|Type|(No description)|<code>AnyCrsLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsLineString|
 |features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[1]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[1]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -140,7 +140,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[2]_|_object_|_required_|_AnyCrsGeoJSON Polygon_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[2]_|_object_|_required_|_AnyCrsGeoJSON Polygon_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[2]|enum string|required|Type|(No description)|<code>AnyCrsPolygon</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsPolygon|
 |features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[2]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[2]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -152,7 +152,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[3]_|_object_|_required_|_AnyCrsGeoJSON MultiPoint_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[3]_|_object_|_required_|_AnyCrsGeoJSON MultiPoint_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[3]|enum string|required|Type|(No description)|<code>AnyCrsMultiPoint</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiPoint|
 |features[].geometry.geometries[].coordinates[][]|oneOf[7] oneOf[3]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[3]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -164,7 +164,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[4]_|_object_|_required_|_AnyCrsGeoJSON MultiLineString_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[4]_|_object_|_required_|_AnyCrsGeoJSON MultiLineString_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[4]|enum string|required|Type|(No description)|<code>AnyCrsMultiLineString</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiLineString|
 |features[].geometry.geometries[].coordinates[][][]|oneOf[7] oneOf[4]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[4]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -176,7 +176,7 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_features[].geometry.geometries[]_|_oneOf[7] oneOf[5]_|_object_|_required_|_AnyCrsGeoJSON MultiPolygon_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_features[].geometry.geometries[]_|_oneOf[7] oneOf[5]_|_object_|_required_|_AnyCrsGeoJSON MultiPolygon_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |features[].geometry.geometries[].type|oneOf[7] oneOf[5]|enum string|required|Type|(No description)|<code>AnyCrsMultiPolygon</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AnyCrsMultiPolygon|
 |features[].geometry.geometries[].coordinates[][][][]|oneOf[7] oneOf[5]|number|required|Coordinates|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |features[].geometry.geometries[].bbox[]|oneOf[7] oneOf[5]|number|optional|Bbox|-|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -189,9 +189,9 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 
 # AbstractAnyCrsFeatureCollection.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | AsIngestedCoordinates | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractSpatialLocation.1.0.0](AbstractSpatialLocation.1.0.0.md) | AsIngestedCoordinates | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -227,5 +227,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

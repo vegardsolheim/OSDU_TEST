@@ -39,17 +39,17 @@ reference value 'tables'. The following picture illustrates this:
 [schema](../../Generated/type/Type.1.0.0.json) and 
 [markdown](../../E-R/type/Type.1.0.0.md).
 
-R2|R3|Comment|Addressing<br>Goal No.
----|---|---|---
-Description|Description|Unchanged.
-Schema|Schema|Type stays `string`. Carries now the expected JSON schema version. Previous meaning unclear.
-RequireKey|NaturalKeys|Changed from `boolean`to `string` array. The strings identify the nested property/properties, which act as natural key(s). The sequence is significant.|3.
--|SchemaID|The schema id for the OSDU version, the `$id`. |1.
--|Name|The name of the type, e.g. `Wellbore`| 1.
--|SchemaKind|The latest schema kind as registered with the schema service. The evaluation is based on the semantic version number of the schema.|4.
--|IsReferenceValueType|The flag indicating that this type is a reference value type.|5.
--|GovernanceAuthorities|The Authorities (`array`of `string`) governing the contents.|2.
--|GovernanceModel|The style of governance (only relevant for IsReferenceValueType==true) - it can be FIXED (content must not be augmented), OPEN (additions and changes allowed) or LOCAL (content is exclusively governed by operator).|5.
+| R2          | R3                    | Comment                                                                                                                                                                                                                | Addressing<br>Goal No. |
+|-------------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|
+| Description | Description           | Unchanged.                                                                                                                                                                                                             |                        |
+| Schema      | Schema                | Type stays `string`. Carries now the expected JSON schema version. Previous meaning unclear.                                                                                                                           |                        |
+| RequireKey  | NaturalKeys           | Changed from `boolean`to `string` array. The strings identify the nested property/properties, which act as natural key(s). The sequence is significant.                                                                | 3.                     |
+| -           | SchemaID              | The schema id for the OSDU version, the `$id`.                                                                                                                                                                         | 1.                     |
+| -           | Name                  | The name of the type, e.g. `Wellbore`                                                                                                                                                                                  | 1.                     |
+| -           | SchemaKind            | The latest schema kind as registered with the schema service. The evaluation is based on the semantic version number of the schema.                                                                                    | 4.                     |
+| -           | IsReferenceValueType  | The flag indicating that this type is a reference value type.                                                                                                                                                          | 5.                     |
+| -           | GovernanceAuthorities | The Authorities (`array`of `string`) governing the contents.                                                                                                                                                           | 2.                     |
+| -           | GovernanceModel       | The style of governance (only relevant for IsReferenceValueType==true) - it can be FIXED (content must not be augmented), OPEN (additions and changes allowed) or LOCAL (content is exclusively governed by operator). | 5.                     |
 
 ## Tagging in Schemas
 Goals 2. (Governance Authorities), 3. (Natural Keys) and 5. (Governance Model)
@@ -113,8 +113,8 @@ There are two examples:
 
 ### Type Catalog
 As mentioned above, the loading manifests are stored in
-[Type.2.0.0.Manifests.json](../../ReferenceTypeManifests/Type.2.0.0.Manifests.json) 
-in the [ReferenceTypeManifests](../../ReferenceTypeManifests) folder.
+[Type.1.0.0.Manifests.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/ReferenceValues/Manifests/type/Type.1.0.0.Manifests.json) 
+published eventually in the [ReferenceTypeManifests Community Mirror](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/ReferenceValues/Manifests/type) folder.
 
 The user-friendly presentation is associated with the `Type` documentation,
 see [markdown](../../E-R/type/Type.1.0.0.md).

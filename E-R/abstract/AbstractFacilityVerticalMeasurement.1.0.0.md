@@ -34,18 +34,19 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 
 # AbstractFacilityVerticalMeasurement.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |
-| Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements[].allOf | one |
-| Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |
-| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |
-| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |
-| Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements[].allOf | one |
-| Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |
-| Included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | VerticalMeasurement | one |
-| Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |
-| Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
+| Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
+| Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -81,5 +82,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

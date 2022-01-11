@@ -1,0 +1,379 @@
+import wx
+import os
+import git
+import datetime
+from tzlocal import get_localzone
+from git import GitCommandError
+from typing import Tuple, Union
+from Scripts.Constants import Constants
+from Scripts.LocalRepo import LocalRepo
+from Scripts.OsduSchemaComposer import OsduSchemaComposer
+from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
+from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
+from Scripts.Progress import Progress
+from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.UserGuide import ValidateInternalLinks
+from Scripts.Utility import Utility
+
+
+class PairedRepos(object):
+    PR_SETUP = '.PairedRepositories.json'
+    PATH = None
+    RV_REPO = 'ReferenceValueRepo'
+    BRANCH_PAIRS = 'BranchPairs'
+    COMMUNITY = 'CommunityMirror'
+
+    def __init__(self):
+        self.PATH = os.path.join(Constants.SCHEMA_ROOT, self.PR_SETUP)
+        if os.path.exists(self.PATH):
+            self.setup = Utility.load_json(self.PATH)
+            Constants.REFERENCE_VALUES_REPO = self.setup.get(self.RV_REPO)
+        else:
+            self.setup = {self.RV_REPO: None, self.BRANCH_PAIRS: {}}
+
+    def set_reference_value_repo(self, path: str):
+        self.setup[self.RV_REPO] = path
+        self.save()
+
+    def set_branch_pair(self, schema_branch: Union[str, None], reference_value_branch: Union[str, None]):
+        if schema_branch is not None and reference_value_branch is not None:
+            self.setup[self.BRANCH_PAIRS][schema_branch] = reference_value_branch
+            self.save()
+
+    def get_reference_value_branch(self, schema_branch: str) -> Union[str, None]:
+        if schema_branch is not None:
+            return self.setup[self.BRANCH_PAIRS].get(schema_branch)
+        return None
+
+    def get_community_mirror(self) -> Union[str, None]:
+        return self.setup.get(self.COMMUNITY)
+
+    def set_community_mirror(self, community: Union[str, None]):
+        if community is not None:
+            self.setup[self.COMMUNITY] = community
+            self.save()
+
+    def save(self):
+        Utility.save_json(self.setup, self.PATH, True)
+
+
+class OsduApp(wx.Frame):
+    ARGUMENTS = None
+
+    def __init__(self):
+        self.reference_value_repo_branch = None
+        self.schema_repo_branch = None
+        self.schema_branch_combo = None
+        self.ref_value_branch_combo = None
+        self.community = None
+        self.paired_repos = PairedRepos()
+        community_repo = self.paired_repos.get_community_mirror()
+        if community_repo is not None:
+            os.environ['COMMUNITY_SCHEMA_REPO'] = community_repo
+        if self.__on_windows():
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation")
+        else:
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(700, 500))
+        self.SetMinSize(wx.Size(750, 500))
+        self._schema_repo_sid = None
+        self._ref_values_repo_sid = None
+        self.panel = wx.Panel(self)
+        self.v_sizer = wx.BoxSizer(wx.VERTICAL)
+        self.panel.SetSizer(self.v_sizer)
+        self.__set_up_menubar()
+        self.__schema_repo()
+        try_again = Constants.REFERENCE_VALUES_REPO is None
+        while try_again:
+            try_again = not self.__ensure_ref_values_repo_defined()
+        self.__ref_values_repo()
+        self.__community_repo()
+        self.force, self.speculative = self.__options()
+        size = self.__compose_btn()
+        self.__example_gauge(size)
+        self.__documentation_gauge(size)
+        self.__log_window()
+
+    @staticmethod
+    def __on_windows() -> bool:
+        return os.name == 'nt'
+
+    def __compose_btn(self) -> wx.Size:
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        btn = wx.Button(self.panel, label='Compose Schemas')
+        btn.Bind(wx.EVT_BUTTON, self.__on_start)
+        bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
+        self.composer_to_run = self.__create_check_box(bs)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_schemas(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+        return btn.GetSize()
+
+    def __example_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Examples:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.example_to_run = self.__create_check_box(bs)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_examples(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __documentation_gauge(self, size: wx.Size):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Documentation:", style=wx.ALIGN_RIGHT, size=size)
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        self.documentation_to_run = self.__create_check_box(bs)
+        gauge = wx.Gauge(self.panel)
+        Progress.set_gauge_documentation(gauge)
+        bs.Add(gauge, 3, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __create_check_box(self, bs: wx.BoxSizer) -> wx.CheckBox:
+        cb = wx.CheckBox(self.panel)
+        cb.SetValue(True)
+        bs.Add(cb, 0, wx.EXPAND | wx.ALL, 1)
+        return cb
+
+    def __log_window(self):
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        btn = wx.Button(self.panel, label='Save...')
+        btn.Bind(wx.EVT_BUTTON, self.__on_save)
+        hbs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        label = wx.StaticText(self.panel, label="Error and Warning Messages:", style=wx.ALIGN_LEFT)
+        vbs.Add(label, 1, wx.EXPAND | wx.ALL, 5)
+        self.logs = wx.TextCtrl(self.panel, id=-1, value='', pos=wx.DefaultPosition,
+                                size=(2000, 800),
+                                style=wx.TE_MULTILINE | wx.SUNKEN_BORDER | wx.HSCROLL | wx.TE_READONLY)
+        Logger.WIDGET = self.logs
+        vbs.Add(self.logs, 3, wx.EXPAND | wx.ALL, 5)
+        hbs.Add(vbs, 1, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP | wx.BOTTOM, border=5)
+        self.v_sizer.Add(hbs, flag=wx.EXPAND | wx.ALL, border=5)
+
+    def __set_up_menubar(self):
+        menu_bar = wx.MenuBar()
+        file_menu = wx.Menu()
+        exit_menu = file_menu.Append(wx.ID_ANY, 'Exit', 'Exit the application')
+        self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
+        menu_bar.Append(file_menu, "&File")
+        validate_menu = wx.Menu()
+        validate_links_menu = validate_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
+                                                  'Look for broken hyperlinks in the repository')
+        self.Bind(wx.EVT_MENU, self.__on_validate_links, validate_links_menu)
+        menu_bar.Append(validate_menu, "&Validate")
+
+        self.SetMenuBar(menu_bar)
+
+    def __schema_repo(self):
+        repo = LocalRepo()
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Schema Repo Branch:", style=wx.ALIGN_RIGHT)
+        combo = self.__create_combo(bs, label, repo)
+        self.schema_branch_combo = combo
+        self._schema_repo_sid = combo.GetId()
+        self.schema_repo_branch = repo.branch_name
+        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(repo.branch_name)
+
+    def __ref_values_repo(self):
+        repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
+        combo = self.__create_combo(bs, label, repo)
+        self.ref_value_branch_combo = combo
+        self._ref_values_repo_sid = combo.GetId()
+        if self.reference_value_repo_branch is not None:
+            self.__set_branch(self._ref_values_repo_sid, self.reference_value_repo_branch)
+
+    def __community_repo(self):
+        bs = wx.BoxSizer(wx.HORIZONTAL)
+        btn = wx.Button(self.panel, label='Local OSDU Community Mirror Repository...')
+        btn.Bind(wx.EVT_BUTTON, self.__on_community_select)
+        bs.Add(btn, 0, wx.EXPAND | wx.ALL, 10)
+        self.community = wx.TextCtrl(self.panel, value=str(self.paired_repos.get_community_mirror()),
+                                     style=wx.SUNKEN_BORDER | wx.TE_READONLY | wx.TE_NO_VSCROLL)
+        bs.Add(self.community, 1, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT | wx.TOP, border=5)
+
+    def __create_combo(self, bs: wx.BoxSizer, label: wx.StaticText, repo: LocalRepo) -> wx.ComboBox:
+        branches = [str(branch) for branch in repo.repo.heads]
+        bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
+        style = 0 if self.__on_windows() else wx.CB_READONLY
+        combo = wx.ComboBox(self.panel, choices=branches, style=style)
+        combo.ChangeValue(repo.branch_name)
+        bs.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
+        self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
+        combo.Bind(wx.EVT_COMBOBOX, self.__on_schema_repo_branch_select)
+        return combo
+
+    def __options(self) -> Tuple[wx.CheckBox, wx.CheckBox]:
+        vbs = wx.BoxSizer(wx.VERTICAL)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        force = wx.CheckBox(self.panel, label='Re-parse Proposal Workbooks')
+        hbs.Add(force, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        hbs = wx.BoxSizer(wx.HORIZONTAL)
+        speculative = wx.CheckBox(self.panel, label='Proposal parsing is speculative')
+        hbs.Add(speculative, 1, wx.EXPAND | wx.ALL, 1)
+        vbs.Add(hbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=0)
+        self.v_sizer.Add(vbs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=15)
+        return force, speculative
+
+    def __on_schema_repo_branch_select(self, event):
+        cid = event.EventObject.GetId()
+        branch = event.EventObject.GetValue()
+        self.__set_branch(cid, branch)
+
+    def __set_branch(self, cid: int, branch: str):
+        if cid == self._ref_values_repo_sid:
+            if self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, branch):
+                self.reference_value_repo_branch = branch
+        elif cid == self._schema_repo_sid:
+            if self.__try_set_branch(None, branch):
+                self.schema_repo_branch = branch
+                rvb = self.paired_repos.get_reference_value_branch(branch)
+                if rvb is not None and self.__try_set_branch(Constants.REFERENCE_VALUES_REPO, rvb):
+                    self.reference_value_repo_branch = rvb
+        else:
+            return
+        self.__update_branches(self.schema_repo_branch, self.reference_value_repo_branch)
+
+    def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
+        repo = LocalRepo(repo_path)
+        try:
+            br = repo.repo.heads[branch]
+            br.checkout()
+        except GitCommandError as err:
+            with wx.GenericMessageDialog(self, 'GitLab Error\n{}'.format(str(err)), style=wx.OK) as message:
+                message.ShowModal()
+            return False
+        return True
+
+    def __update_branches(self, schema_branch, reference_branch):
+        if self.ref_value_branch_combo is not None and reference_branch is not None:
+            self.ref_value_branch_combo.ChangeValue(reference_branch)
+        if self.schema_branch_combo is not None and schema_branch is not None:
+            self.schema_branch_combo.ChangeValue(schema_branch)
+        self.paired_repos.set_branch_pair(schema_branch, reference_branch)
+
+    def __on_save(self, event):
+        with wx.FileDialog(self, "Save the log", wildcard="XYZ files (*.log)|*.txt",
+                           style=wx.FD_SAVE) as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return  # the user changed their mind
+            pathname = fileDialog.GetPath()
+            try:
+                lines = self.logs.GetValue().split('\n')
+                with open(pathname, 'w') as file:
+                    file.writelines('\n'.join(lines))
+            except IOError:
+                wx.LogError("Cannot open file '{}'.".format(pathname))
+
+    def __ensure_ref_values_repo_defined(self) -> bool:
+        with wx.DirDialog(self, "Select Path to Reference-Values Repository") as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                self.Close()  # the user changed their mind
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    repo = LocalRepo(path=pathname)
+                    os.environ['REFERENCE_VALUES_REPO'] = pathname
+                    Constants.REFERENCE_VALUES_REPO = pathname
+                    readme = os.path.join('Manifests', 'README.md')
+                    sha, time = repo.last_commit(readme)
+                    if sha is not None:
+                        self.paired_repos.set_reference_value_repo(pathname)
+                        return True
+                    msg = 'Error: The path is not a git repository or ' \
+                          'not the reference-value repository\npath: {}'.format(pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = 'Error: The path is not a git repository\n{}'.format(str(err))
+            else:
+                msg = 'Error: Invalid path'
+            with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                message.ShowModal()
+            return False
+
+    def __on_exit(self, event):
+        self.Close()
+
+    def __on_validate_links(self, event):
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message='Validate internal Hyperlinks: ')
+        ValidateInternalLinks().validate()
+        self.__start_and_finish_logging(start=False)
+
+    def __on_community_select(self, event):
+        with wx.DirDialog(self, "Select Path to Community Mirror Repository") as fileDialog:
+            if fileDialog.ShowModal() == wx.ID_CANCEL:
+                return
+            msg = None
+            # Proceed loading the file chosen by the user
+            pathname = fileDialog.GetPath()
+            if os.path.exists(pathname):
+                try:
+                    repo = LocalRepo(path=pathname)
+                    os.environ['COMMUNITY_SCHEMA_REPO'] = pathname
+                    readme = os.path.join('E-R', 'README.md')
+                    sha, time = repo.last_commit(readme)
+                    if sha is None:
+                        msg = "The repository doesn't seem to be correct."
+                    else:
+                        self.community.Clear()
+                        self.community.AppendText(pathname)
+                        self.paired_repos.set_community_mirror(pathname)
+                except git.InvalidGitRepositoryError as err:
+                    msg = 'GitLab error:\n{}'.format(str(err))
+            if msg is not None:
+                with wx.GenericMessageDialog(self, msg, style=wx.OK) as message:
+                    message.ShowModal()
+
+    def __on_start(self, event):
+        Progress.reset()
+        Logger.reset()
+        self.__start_and_finish_logging(start=True)
+        if isinstance(Logger.WIDGET, wx.TextCtrl):
+            Logger.WIDGET.Clear()
+            Logger.WIDGET.AppendText('Started {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+        args = OsduSchemaComposer.arguments() if self.ARGUMENTS is None else self.ARGUMENTS
+        args.speculative = self.speculative.GetValue()
+        args.force = self.force.GetValue()
+        try:
+            if self.composer_to_run.GetValue():
+                OsduSchemaComposer(arguments=args)
+            if self.example_to_run.GetValue():
+                example_args = ExampleGeneratorArguments()
+                MainExampleGenerator(example_args)
+            if self.documentation_to_run.GetValue():
+                er_arguments = ErAnalyzerArguments()
+                ErAnalyzer(er_arguments)
+        except FatalOsduComposerException as err:
+            with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+                message.ShowModal()
+        self.__start_and_finish_logging(start=False)
+
+    @staticmethod
+    def __start_and_finish_logging(start: bool, message=''):
+        if not isinstance(Logger.WIDGET, wx.TextCtrl):
+            return
+        if start:
+            Logger.WIDGET.Clear()
+            Logger.WIDGET.AppendText('{}Started {}\n'.format(message,
+                                                             datetime.datetime.now(tz=get_localzone()).isoformat()))
+        else:
+            Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+
+    @staticmethod
+    def launch_app(arguments=None):
+        OsduApp.ARGUMENTS = arguments
+        app = wx.App(False)
+        frame = OsduApp()
+        app.SetTopWindow(frame)
+        frame.Show()
+        frame.Update()
+        frame.Refresh()
+        app.MainLoop()
+
+
+if __name__ == '__main__':
+    OsduApp.launch_app()

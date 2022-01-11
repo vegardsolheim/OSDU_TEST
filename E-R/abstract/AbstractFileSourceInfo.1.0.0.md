@@ -33,10 +33,10 @@ A schema fragment to describe file source information.
 
 # AbstractFileSourceInfo.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | FileSourceInfo | one |
-| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | FileSourceInfos[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | FileSourceInfo | one |  |
+| Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | FileSourceInfos[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -72,5 +72,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

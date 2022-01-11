@@ -13,7 +13,7 @@ from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
 class ChangeReport(object):
-    COMMUNITY = ''
+    COMMUNITY = None
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
@@ -39,13 +39,14 @@ class ChangeReport(object):
         self.last_upd = ''
         self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
+        print('ChangeReport.COMMUNITY: {}'.format(str(self.COMMUNITY)))
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date())
         self.__count = 0
         self.__parent_key = ''
-        self.baseline_schemas = dict()
+        self.baseline_schemas = {}
         self.schema_status = self.__load_schema_status()
-        self.local_schemas = dict()
+        self.local_schemas = {}
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
             print('\nPreparing Change Report...')
@@ -72,8 +73,8 @@ class ChangeReport(object):
         e_to_md = EntityTypeToMarkdown()
         last_gty = ''
         older = ''
-        summary_new = list()
-        summary_chg = list()
+        summary_new = []
+        summary_chg = []
         for file in sorted(all_files):
             if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
                 continue
@@ -108,13 +109,13 @@ class ChangeReport(object):
         self.__add_summary_changed_and_new(summary_new, summary_chg)
 
     def __add_summary_changed_and_new(self, summary_new: list, summary_chg: list):
-        if len(summary_chg) > 0:
+        if summary_chg:
             self.lines.extend([' ',
                                '# Summary of Changed Schemas',
                                '**Number of changed Schemas: {}**'.format(len(summary_chg)), ' ',
                                self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
             self.lines.extend(summary_chg)
-        if len(summary_new) > 0:
+        if summary_new:
             self.lines.extend([' ',
                                '# Summary of New Schemas',
                                '**Number of new Schemas: {}**'.format(len(summary_new)), ' ',
@@ -196,17 +197,17 @@ class ChangeReport(object):
         b_schema = json.loads(b_as_str).get('schema')
         b_as_str = json.dumps(b_schema)
         str_equal = a_as_str == b_as_str
-        report = list()
+        report = []
         self.__count = 0
         self.__recursively_compare(schema, b_schema, report)
-        if len(report) > 0 or not str_equal:
-            prefix = 'Changes: '
-            if not str_equal:
-                prefix += 'Differences: '
-            result = prefix + '; <br />'.join(report)
-        else:
-            result = 'No Changes'
-        return result
+        if not report and str_equal:
+            return 'No Changes'
+        prefix = 'Changes: '
+        if not report:
+            return prefix + ' in `x-osdu` extensions tags'
+        if not str_equal:
+            prefix += 'Differences: '
+        return prefix + '; <br />'.join(report)
 
     def __swap_file_with_kind_reference(self, schema):
         if isinstance(schema, dict):
@@ -215,7 +216,7 @@ class ChangeReport(object):
                     dep = self.dependencies.get(val.split('/')[-1].replace(Constants.JSON_EXTENSION, ''))
                     if dep is not None:
                         schema[key] = dep[Constants.SYS_KIND]
-                elif isinstance(val, list) or isinstance(val, dict):
+                elif isinstance(val, (list, dict)):
                     self.__swap_file_with_kind_reference(val)
         elif isinstance(schema, list):
             for item in schema:
@@ -241,7 +242,7 @@ class ChangeReport(object):
                 else:
                     c = c_schema[key]
                     b = b_schema[key]
-                    if isinstance(b, dict) or isinstance(b, list):
+                    if isinstance(b, (dict, list)):
                         self.__parent_key = key
                         self.__recursively_compare(c, b, report)
                         self.__parent_key = ''  # reset
@@ -255,10 +256,10 @@ class ChangeReport(object):
             l_c = len(c_schema)
             if l_c != l_b:
                 report.append('Different array length; current schema {}, baseline {}'.format(l_c, l_b))
-            for i in range(0, min(l_c, l_b)):
+            for i in range(min(l_c, l_b)):
                 c = c_schema[i]
                 b = b_schema[i]
-                if isinstance(c, dict) or isinstance(c, list):
+                if isinstance(c, (dict, list)):
                     self.__recursively_compare(c, b, report)
                 elif c != b:
                     report.append('Different values for index {}: current "{}" versus baseline "{}"'.format(i, c, b))
@@ -267,8 +268,8 @@ class ChangeReport(object):
 
     @staticmethod
     def __key_in_context(parent_key: str, key: str) -> str:
-        parts = list()
-        if len(parent_key) > 0:
+        parts = []
+        if parent_key != '':
             parts.append(parent_key)
         parts.append(key)
         return '.'.join(parts)
@@ -276,7 +277,7 @@ class ChangeReport(object):
     @staticmethod
     def __merge_keys(c_schema: dict, b_schema: dict) -> list:
         keys = list(c_schema.keys())
-        for key in b_schema.keys():
+        for key in b_schema:
             if key not in keys:
                 keys.append(key)
         return keys

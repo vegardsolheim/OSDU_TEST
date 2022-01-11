@@ -124,6 +124,27 @@ class "SeismicProcessingProject" <<master-data>>
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   class "ParameterKind" <<reference-data>>
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    class "OperatingEnvironment" <<reference-data>>
    "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
 }

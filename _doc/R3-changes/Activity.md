@@ -32,10 +32,10 @@ Further properties:
 1. `Parameters` an array of [abstract/AbstractActivityParameter.1.0.0.xlsx](../../Proposals/abstract/AbstractActivityParameter.1.0.0.xlsx)
 
 Changed entity types 'deriving' from Project:
-* [`SeismicAcquisitionProject`](../../Authoring/master-data/SeismicAcquisitionProject.1.0.0.json)
-* [`SeismicProcessingProject`](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
-* [`Seismic2DInterpretationSurvey`](../../Authoring/master-data/Seismic2DInterpretationSurvey.1.0.0.json)
-* [`Seismic3DInterpretationSurvey`](../../Authoring/master-data/Seismic3DInterpretationSurvey.1.0.0.json)
+* [`SeismicAcquisitionSurvey`](../../Authoring/master-data/SeismicAcquisitionSurvey.1.1.0.json)
+* [`SeismicProcessingProject`](../../Authoring/master-data/SeismicProcessingProject.1.1.0.json)
+* [`Seismic2DInterpretationSet`](../../Authoring/master-data/Seismic2DInterpretationSet.1.1.0.json)
+* [`Seismic3DInterpretationSet`](../../Authoring/master-data/Seismic3DInterpretationSet.1.1.0.json)
 
 All of the above include [`AbstractProjectActivity`](../../Authoring/abstract/AbstractProjectActivity.1.0.0.json),
 

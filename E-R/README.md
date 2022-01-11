@@ -1,247 +1,403 @@
+<a name="TOC"></a>
 ### Table of Contents
  
 [[_TOC_]]
  
 # List of Documented Entities
  
+* Link to entity type documentation &mdash; _Schema description_
+ 
 ## "abstract" Schemas
-* [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md)
-* [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md)
-* [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md)
-* [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)
-* [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md)
-* [AbstractBusinessRule.1.0.0](abstract/AbstractBusinessRule.1.0.0.md)
-* [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md)
-* [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md)
-* [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md)
-* [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md)
-* [AbstractFacility.1.0.0](abstract/AbstractFacility.1.0.0.md)
-* [AbstractFacilityEvent.1.0.0](abstract/AbstractFacilityEvent.1.0.0.md)
-* [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md)
-* [AbstractFacilitySpecification.1.0.0](abstract/AbstractFacilitySpecification.1.0.0.md)
-* [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md)
-* [AbstractFacilityVerticalMeasurement.1.0.0](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* [AbstractFeatureCollection.1.0.0](abstract/AbstractFeatureCollection.1.0.0.md)
-* [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md)
-* [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md)
-* [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md)
-* [AbstractGeoBasinContext.1.0.0](abstract/AbstractGeoBasinContext.1.0.0.md)
-* [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md)
-* [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md)
-* [AbstractGeoPlayContext.1.0.0](abstract/AbstractGeoPlayContext.1.0.0.md)
-* [AbstractGeoPoliticalContext.1.0.0](abstract/AbstractGeoPoliticalContext.1.0.0.md)
-* [AbstractGeoProspectContext.1.0.0](abstract/AbstractGeoProspectContext.1.0.0.md)
-* [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md)
-* [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md)
-* [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md)
-* [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md)
-* [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md)
-* [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md)
-* [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md)
-* [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md)
-* [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md)
-* [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md)
-* [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md)
-* [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md)
-* [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md)
-* [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md)
-* [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)
-* [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md)
-* [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md)
-* [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md)
-* [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md)
+* [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
+* [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
+* [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md) &mdash; _A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._
+* [AbstractAnyCrsFeatureCollection.1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
+* [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
+* [AbstractBusinessRule.1.0.0](abstract/AbstractBusinessRule.1.0.0.md) &mdash; _The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status._
+* [AbstractColumnLayerGridPatch.1.0.0](abstract/AbstractColumnLayerGridPatch.1.0.0.md) &mdash; _The group of elements which all column grid layers (ijk or unstructured) contain_
+* [AbstractCommonResources.1.0.0](abstract/AbstractCommonResources.1.0.0.md) &mdash; _Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script._
+* [AbstractCompressionInfo.1.0.0](abstract/AbstractCompressionInfo.1.0.0.md) &mdash; _A schema fragment containing information about the compression applied. This is typically included for types supporting compression in the dataset group-type._
+* [AbstractContact.1.0.0](abstract/AbstractContact.1.0.0.md) &mdash; _An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios._
+* [AbstractCoordinates.1.0.0](abstract/AbstractCoordinates.1.0.0.md) &mdash; _A geographic position on the surface of the earth._
+* [AbstractDataset.1.0.0](abstract/AbstractDataset.1.0.0.md) &mdash; _Schema fragment holding properties common for all datasets._
+* [AbstractFacet.1.0.0](abstract/AbstractFacet.1.0.0.md) &mdash; _A tuple FacetType, FacetRole, both calling specific referencesFacetType: Enumeration of the type of additional context about the nature of a property type (it may include conditions, direction, qualifiers, or statistics). FacetRole: Additional context about the nature of a property type. The purpose of such attribute is to minimize the need to create specialized property types by mutualizing some well known qualifiers such as "maximum", "minimum" which apply to a lot of different property types._
+* [AbstractFacility.1.0.0](abstract/AbstractFacility.1.0.0.md) &mdash; _The schema fragment included by facilities. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once these types are included in to the OSDU._
+* [AbstractFacilityEvent.1.0.0](abstract/AbstractFacilityEvent.1.0.0.md) &mdash; _A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._
+* [AbstractFacilityOperator.1.0.0](abstract/AbstractFacilityOperator.1.0.0.md) &mdash; _The organisation that was responsible for a facility at some point in time._
+* [AbstractFacilitySpecification.1.0.0](abstract/AbstractFacilitySpecification.1.0.0.md) &mdash; _A property, characteristic, or attribute about a facility that is not described explicitly elsewhere._
+* [AbstractFacilityState.1.0.0](abstract/AbstractFacilityState.1.0.0.md) &mdash; _The life cycle status of a facility at some point in time._
+* [AbstractFacilityVerticalMeasurement.1.0.0](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) &mdash; _A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._
+* [AbstractFeatureCollection.1.0.0](abstract/AbstractFeatureCollection.1.0.0.md) &mdash; _GeoJSON feature collection as originally published in https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude first, followed by Latitude, optionally height above MSL (EPSG:5714) as third coordinate._
+* [AbstractFile.1.0.0](abstract/AbstractFile.1.0.0.md) &mdash; _The schema fragment representing single files_
+* [AbstractFileCollection.1.0.0](abstract/AbstractFileCollection.1.0.0.md) &mdash; _The schema fragment representing file collections._
+* [AbstractFileSourceInfo.1.0.0](abstract/AbstractFileSourceInfo.1.0.0.md) &mdash; _A schema fragment to describe file source information._
+* [AbstractGeoBasinContext.1.0.0](abstract/AbstractGeoBasinContext.1.0.0.md) &mdash; _A single, typed basin entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
+* [AbstractGeoContext.1.0.0](abstract/AbstractGeoContext.1.0.0.md) &mdash; _A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect._
+* [AbstractGeoFieldContext.1.0.0](abstract/AbstractGeoFieldContext.1.0.0.md) &mdash; _A single, typed field entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
+* [AbstractGeoPlayContext.1.0.0](abstract/AbstractGeoPlayContext.1.0.0.md) &mdash; _A single, typed Play entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
+* [AbstractGeoPoliticalContext.1.0.0](abstract/AbstractGeoPoliticalContext.1.0.0.md) &mdash; _A single, typed geo-political entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
+* [AbstractGeoProspectContext.1.0.0](abstract/AbstractGeoProspectContext.1.0.0.md) &mdash; _A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties._
+* [AbstractGeologicUnitInterpretation.1.0.0](abstract/AbstractGeologicUnitInterpretation.1.0.0.md) &mdash; _Common properties for entities describing an opinion of a volume-based geologic feature or unit._
+* [AbstractGridRepresentation.1.0.0](abstract/AbstractGridRepresentation.1.0.0.md) &mdash; _The group of elements contained by all different kind of grids_
+* [AbstractIjkGridPatch.1.0.0](abstract/AbstractIjkGridPatch.1.0.0.md) &mdash; _Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K. Only an abstract group type in order to be reused in GPGrid._
+* [AbstractInterpretation.1.0.0](abstract/AbstractInterpretation.1.0.0.md) &mdash; _The group of properties shared by different kinds of interpretations_
+* [AbstractLegalParentList.1.0.0](abstract/AbstractLegalParentList.1.0.0.md) &mdash; _A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._
+* [AbstractLegalTags.1.0.0](abstract/AbstractLegalTags.1.0.0.md) &mdash; _Legal meta data like legal tags, relevant other countries, legal status. This structure is included by the SystemProperties "legal", which is part of all OSDU records. Not extensible._
+* [AbstractMaster.1.0.0](abstract/AbstractMaster.1.0.0.md) &mdash; _Properties shared with all master-data schema instances._
+* [AbstractMetaItem.1.0.0](abstract/AbstractMetaItem.1.0.0.md) &mdash; _A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._
+* [AbstractPersistableReference.1.0.0](abstract/AbstractPersistableReference.1.0.0.md) &mdash; _So-called persistable reference strings carry a serialized JSON structure simply for convenience of transport; the carrier does not need to understand the internal details. This schema declares the structure of this self-contained reference value payload. PersistableReferences come in various specializations. All variants contain a property "type", which can be used to parse into a specific class. The JSON string-serialized structures are used e.g. in abstract/AbstractMetaItem and in some reference-data entities._
+* [AbstractProject.1.0.0](abstract/AbstractProject.1.0.0.md) &mdash; _A Project is a business activity that consumes financial and human resources and produces (digital) work products._
+* [AbstractProjectActivity.1.0.0](abstract/AbstractProjectActivity.1.0.0.md) &mdash; _The activity abstraction for projects and surveys (master-data)._
+* [AbstractPropertyType.1.0.0](abstract/AbstractPropertyType.1.0.0.md) &mdash; _A nested object holding the relationship to a PropertyType by id (uuid) and a derived, human-readable name._
+* [AbstractQualityMetric.1.0.0](abstract/AbstractQualityMetric.1.0.0.md) &mdash; _Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects._
+* [AbstractReferenceLevel.1.0.0](abstract/AbstractReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface definition, which can be used embedded in other schemas._
+* [AbstractReferencePropertyType.1.0.0](abstract/AbstractReferencePropertyType.1.0.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
+* [AbstractReferencePropertyType.1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md) &mdash; _The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type._
+* [AbstractReferenceType.1.0.0](abstract/AbstractReferenceType.1.0.0.md) &mdash; _Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_
+* [AbstractRepresentation.1.0.0](abstract/AbstractRepresentation.1.0.0.md) &mdash; _The group of properties shared by all different kinds of representations._
+* [AbstractSpatialLocation.1.0.0](abstract/AbstractSpatialLocation.1.0.0.md) &mdash; _A geographic object which can be described by a set of points._
+* [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md) &mdash; _A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._
+* [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md) &mdash; _System properties to be injected at root level by the OsduSchemaComposer script._
+* [AbstractUnstructuredColumnLayerGridPatch.1.0.0](abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._
+* [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
+* [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
+* [AbstractWPCActivity.1.0.0](abstract/AbstractWPCActivity.1.0.0.md) &mdash; _The activity abstraction included by projects (master-data) and work-product-component group-type specialisations._
+* [AbstractWPCGroupType.1.0.0](abstract/AbstractWPCGroupType.1.0.0.md) &mdash; _Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
+* [AbstractWellboreDrillingReason.1.0.0](abstract/AbstractWellboreDrillingReason.1.0.0.md) &mdash; _Purpose for drilling a wellbore, which often is an indication of the level of risk._
+* [AbstractWorkProductComponent.1.0.0](abstract/AbstractWorkProductComponent.1.0.0.md) &mdash; _Generic reference object containing the universal properties of a Work Product Component for inclusion in data type specific Work Product Component objects_
 ## "data-collection" Schemas
-* [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md)
+* [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md) &mdash; _Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted._
 ## "dataset" Schemas
-* [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md)
-* [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md)
-* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md)
-* [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md)
-* [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
-* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md)
-* [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md)
-* [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md)
-* [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
+* [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) &mdash; _A File type carrying compression and vector header mapping information._
+* [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md) &mdash; _The Generic File template._
+* [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md) &mdash; _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._
+* [File.Image.JPEG.1.0.0](dataset/File.Image.JPEG.1.0.0.md) &mdash; _An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG._
+* [File.Image.PNG.1.0.0](dataset/File.Image.PNG.1.0.0.md) &mdash; _An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics._
+* [File.Image.TIFF.1.0.0](dataset/File.Image.TIFF.1.0.0.md) &mdash; _An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF._
+* [File.Image.WorldFile.1.0.0](dataset/File.Image.WorldFile.1.0.0.md) &mdash; _An file accompanying an File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context._
+* [File.OGC.GeoTIFF.1.0.0](dataset/File.OGC.GeoTIFF.1.0.0.md) &mdash; _File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file._
+* [File.WITSML.1.0.0](dataset/File.WITSML.1.0.0.md) &mdash; _Schema describing a WITSML file resource._
+* [FileCollection.Bluware.OpenVDS.1.0.0](dataset/FileCollection.Bluware.OpenVDS.1.0.0.md) &mdash; _The dataset representation for optimized seismic access using the OpenVDS (Open Volume Data Store) framework._
+* [FileCollection.Esri.Shape.1.0.0](dataset/FileCollection.Esri.Shape.1.0.0.md) &mdash; _A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._
+* [FileCollection.Generic.1.0.0](dataset/FileCollection.Generic.1.0.0.md) &mdash; _The generic file collection template._
+* [FileCollection.SEGY.1.0.0](dataset/FileCollection.SEGY.1.0.0.md) &mdash; _A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels._
+* [FileCollection.Slb.OpenZGY.1.0.0](dataset/FileCollection.Slb.OpenZGY.1.0.0.md) &mdash; _The dataset representation for optimized seismic access to the OpenZGY framework developed by Schlumberger, storing seismic 3D data for seismic interpretation._
 ## "manifest" Schemas
-* [GenericDataset.1.0.0](manifest/GenericDataset.1.0.0.md)
-* [GenericMasterData.1.0.0](manifest/GenericMasterData.1.0.0.md)
-* [GenericReferenceData.1.0.0](manifest/GenericReferenceData.1.0.0.md)
-* [GenericWorkProduct.1.0.0](manifest/GenericWorkProduct.1.0.0.md)
-* [GenericWorkProductComponent.1.0.0](manifest/GenericWorkProductComponent.1.0.0.md)
-* [Manifest.1.0.0](manifest/Manifest.1.0.0.md)
+* [GenericDataset.1.0.0](manifest/GenericDataset.1.0.0.md) &mdash; _An auto-generated placeholder schema representing dataset group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
+* [GenericMasterData.1.0.0](manifest/GenericMasterData.1.0.0.md) &mdash; _An auto-generated placeholder schema representing master-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
+* [GenericReferenceData.1.0.0](manifest/GenericReferenceData.1.0.0.md) &mdash; _An auto-generated placeholder schema representing reference-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
+* [GenericWorkProduct.1.0.0](manifest/GenericWorkProduct.1.0.0.md) &mdash; _An auto-generated placeholder schema representing work-product group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
+* [GenericWorkProductComponent.1.0.0](manifest/GenericWorkProductComponent.1.0.0.md) &mdash; _An auto-generated placeholder schema representing work-product-component group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records._
+* [Manifest.1.0.0](manifest/Manifest.1.0.0.md) &mdash; _Load manifest applicable for all types defined as 'kind', i.e. registered as schemas with the Schema Service. It supports loading of individual 'records' of any group-type or combinations. The load sequence follows a well-defined sequence. The 'ReferenceData' array is processed first (if populated). The 'MasterData' array is processed second (if populated) second. The 'Data' structure is processed last (if populated). Inside the 'Data' property the 'Datasets' array is processed first, followed by the 'WorkProductComponents' array, the 'WorkProduct' is processed last. Any arrays are ordered. should there be interdependencies, the dependent items must be placed behind their relationship targets, e.g. a master-data Well record must placed in the 'MasterData' array before its Wellbores._
 ## "master-data" Schemas
-* [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md)
-* [ActivityTemplateArc.1.0.0](master-data/ActivityTemplateArc.1.0.0.md)
-* [Agreement.1.0.0](master-data/Agreement.1.0.0.md)
-* [Basin.1.0.0](master-data/Basin.1.0.0.md)
-* [Field.1.0.0](master-data/Field.1.0.0.md)
-* [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md)
-* [Organisation.1.0.0](master-data/Organisation.1.0.0.md)
-* [Play.1.0.0](master-data/Play.1.0.0.md)
-* [Prospect.1.0.0](master-data/Prospect.1.0.0.md)
-* [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)
-* [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md)
-* [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md)
-* [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md)
-* [Well.1.0.0](master-data/Well.1.0.0.md)
-* [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md)
+* [ActivityPlan.1.0.0](master-data/ActivityPlan.1.0.0.md) &mdash; _Information about a series of planned activities._
+* [ActivityTemplate.1.0.0](master-data/ActivityTemplate.1.0.0.md) &mdash; _Description of one type of activity, e.g., a work-step in a workflow._
+* [ActivityTemplateArc.1.0.0](master-data/ActivityTemplateArc.1.0.0.md) &mdash; _An 'arc' establishing a link between ActivityTemplate input and output parameters._
+* [Agreement.1.0.0](master-data/Agreement.1.0.0.md) &mdash; _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._
+* [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
+* [Basin.1.0.0](master-data/Basin.1.0.0.md) &mdash; _A natural geographic area covering a single depositional system._
+* [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
+* [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
+* [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md) &mdash; _A planned evaluation on a drilling operation_
+* [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
+* [FluidsProgram.1.0.0](master-data/FluidsProgram.1.0.0.md) &mdash; _Description of the fluids program design_
+* [FluidsReport.1.0.0](master-data/FluidsReport.1.0.0.md) &mdash; _Used to capture an analysis of the drilling mud._
+* [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
+* [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
+* [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md) &mdash; _A section of a wellbore of a constant diameter_
+* [ModelFeature.1.0.0](master-data/ModelFeature.1.0.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
+* [OperationsReport.1.0.0](master-data/OperationsReport.1.0.0.md) &mdash; _Information about a series of drilling activities._
+* [Organisation.1.0.0](master-data/Organisation.1.0.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
+* [PlannedCementJob.1.0.0](master-data/PlannedCementJob.1.0.0.md) &mdash; _A single cement job description for the purpose of planning._
+* [Play.1.0.0](master-data/Play.1.0.0.md) &mdash; _A named area that likely contains a combination of certain geological factors making it prospective for mineral exploration. It is often considered to be a set of prospects with a common set of characteristics._
+* [Prospect.1.0.0](master-data/Prospect.1.0.0.md) &mdash; _A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location.._
+* [ReferenceLevel.1.0.0](master-data/ReferenceLevel.1.0.0.md) &mdash; _A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore._
+* [Rig.1.0.0](master-data/Rig.1.0.0.md) &mdash; _Definition of a drilling rig._
+* [RigUtilization.1.0.0](master-data/RigUtilization.1.0.0.md) &mdash; _The utilization of a rig during the drilling phase of a section_
+* [Risk.1.0.0](master-data/Risk.1.0.0.md) &mdash; _Possible risk potentially encountered during the run of a drilling program or a single string run._
+* [RockVolumeFeature.1.0.0](master-data/RockVolumeFeature.1.0.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model._
+* [Seismic2DInterpretationSet.1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
+* [Seismic2DInterpretationSet.1.1.0](master-data/Seismic2DInterpretationSet.1.1.0.md) &mdash; _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
+* [Seismic3DInterpretationSet.1.0.0](master-data/Seismic3DInterpretationSet.1.0.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
+* [Seismic3DInterpretationSet.1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.md) &mdash; _A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._
+* [SeismicAcquisitionSurvey.1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
+* [SeismicAcquisitionSurvey.1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
+* [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
+* [SeismicProcessingProject.1.1.0](master-data/SeismicProcessingProject.1.1.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
+* [SurveyProgram.1.0.0](master-data/SurveyProgram.1.0.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
+* [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
+* [WellActivityProgram.1.0.0](master-data/WellActivityProgram.1.0.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
+* [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
+* [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
+* [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
 ## "reference-data" Schemas
-* [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md)
-* [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md)
-* [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md)
-* [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md)
-* [AliasNameTypeClass.1.0.0](reference-data/AliasNameTypeClass.1.0.0.md)
-* [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md)
-* [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md)
-* [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md)
-* [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md)
-* [BasinType.1.0.0](reference-data/BasinType.1.0.0.md)
-* [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md)
-* [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md)
-* [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md)
-* [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md)
-* [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md)
-* [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md)
-* [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)
-* [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md)
-* [Currency.1.0.0](reference-data/Currency.1.0.0.md)
-* [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)
-* [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md)
-* [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md)
-* [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md)
-* [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md)
-* [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md)
-* [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md)
-* [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md)
-* [ExternalCatalogNamespace.1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md)
-* [ExternalUnitOfMeasure.1.0.0](reference-data/ExternalUnitOfMeasure.1.0.0.md)
-* [ExternalUnitQuantity.1.0.0](reference-data/ExternalUnitQuantity.1.0.0.md)
-* [FacilityEventType.1.0.0](reference-data/FacilityEventType.1.0.0.md)
-* [FacilityStateType.1.0.0](reference-data/FacilityStateType.1.0.0.md)
-* [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md)
-* [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md)
-* [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md)
-* [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md)
-* [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md)
-* [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md)
-* [LegalStatus.1.0.0](reference-data/LegalStatus.1.0.0.md)
-* [LicenseState.1.0.0](reference-data/LicenseState.1.0.0.md)
-* [LineageRelationshipType.1.0.0](reference-data/LineageRelationshipType.1.0.0.md)
-* [LinerType.1.0.0](reference-data/LinerType.1.0.0.md)
-* [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md)
-* [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md)
-* [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md)
-* [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md)
-* [LogType.1.0.0](reference-data/LogType.1.0.0.md)
-* [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md)
-* [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md)
-* [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md)
-* [OSDUJsonExtensions.1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md)
-* [OSDURegion.1.0.0](reference-data/OSDURegion.1.0.0.md)
-* [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md)
-* [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md)
-* [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md)
-* [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md)
-* [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md)
-* [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md)
-* [PPFGCurveLithoType.1.0.0](reference-data/PPFGCurveLithoType.1.0.0.md)
-* [PPFGCurveMainFamily.1.0.0](reference-data/PPFGCurveMainFamily.1.0.0.md)
-* [PPFGCurveMnemonic.1.0.0](reference-data/PPFGCurveMnemonic.1.0.0.md)
-* [PPFGCurveProbability.1.0.0](reference-data/PPFGCurveProbability.1.0.0.md)
-* [PPFGCurveProcessingType.1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md)
-* [PPFGCurveTransformModelType.1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md)
-* [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md)
-* [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md)
-* [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md)
-* [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md)
-* [PlayType.1.0.0](reference-data/PlayType.1.0.0.md)
-* [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md)
-* [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md)
-* [ProjectStateType.1.0.0](reference-data/ProjectStateType.1.0.0.md)
-* [PropertyFieldRepresentationType.1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md)
-* [PropertyNameType.1.0.0](reference-data/PropertyNameType.1.0.0.md)
-* [PropertyType.1.0.0](reference-data/PropertyType.1.0.0.md)
-* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md)
-* [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)
-* [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md)
-* [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)
-* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)
-* [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md)
-* [ResourceLifecycleStatus.1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md)
-* [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md)
-* [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md)
-* [SectionType.1.0.0](reference-data/SectionType.1.0.0.md)
-* [SeismicAttributeType.1.0.0](reference-data/SeismicAttributeType.1.0.0.md)
-* [SeismicBinGridType.1.0.0](reference-data/SeismicBinGridType.1.0.0.md)
-* [SeismicDomainType.1.0.0](reference-data/SeismicDomainType.1.0.0.md)
-* [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md)
-* [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md)
-* [SeismicFilteringType.1.0.0](reference-data/SeismicFilteringType.1.0.0.md)
-* [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md)
-* [SeismicHorizonType.1.0.0](reference-data/SeismicHorizonType.1.0.0.md)
-* [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md)
-* [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md)
-* [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md)
-* [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md)
-* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)
-* [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md)
-* [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md)
-* [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md)
-* [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md)
-* [StringClass.1.0.0](reference-data/StringClass.1.0.0.md)
-* [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md)
-* [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md)
-* [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md)
-* [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md)
-* [TubularAssemblyType.1.0.0](reference-data/TubularAssemblyType.1.0.0.md)
-* [TubularComponentConnectionType.1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md)
-* [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md)
-* [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md)
-* [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md)
-* [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md)
-* [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md)
-* [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md)
-* [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md)
-* [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md)
-* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md)
-* [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md)
-* [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md)
-* [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md)
-* [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md)
-* [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md)
-* [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md)
-* [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md)
-* [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)
-* [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md)
+* [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
+* [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
+* [ActivityOutcome.1.0.0](reference-data/ActivityOutcome.1.0.0.md) &mdash; _Possible outcomes from a drilling activity_
+* [ActivityOutcomeDetail.1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md) &mdash; _Detailed outcomes from a drilling activity_
+* [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
+* [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md) &mdash; _Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status._
+* [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_
+* [AgreementType.1.0.0](reference-data/AgreementType.1.0.0.md) &mdash; _A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties._
+* [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md) &mdash; _Used to describe the type of name aliases._
+* [AliasNameTypeClass.1.0.0](reference-data/AliasNameTypeClass.1.0.0.md) &mdash; _Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc._
+* [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
+* [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
+* [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
+* [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _Used to describe the type of azimuth reference, e.g. 'True North', 'Grid North', 'Magnetic North'._
+* [BasinType.1.0.0](reference-data/BasinType.1.0.0.md) &mdash; _A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust._
+* [BhaStatus.1.0.0](reference-data/BhaStatus.1.0.0.md) &mdash; _The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown_
+* [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md) &mdash; _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._
+* [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
+* [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
+* [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
+* [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
+* [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The algorithm to determine the positional coordinates along a wellbore path._
+* [CellShapeType.1.0.0](reference-data/CellShapeType.1.0.0.md) &mdash; _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._
+* [CementJobType.1.0.0](reference-data/CementJobType.1.0.0.md) &mdash; _A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown_
+* [ChronoStratigraphy.1.0.0](reference-data/ChronoStratigraphy.1.0.0.md) &mdash; _The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent._
+* [CollectionPurpose.1.0.0](reference-data/CollectionPurpose.1.0.0.md) &mdash; _A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar._
+* [ColumnBasedTableType.1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) &mdash; _ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types._
+* [ColumnShapeType.1.0.0](reference-data/ColumnShapeType.1.0.0.md) &mdash; _An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal._
+* [CompressionMethodType.1.0.0](reference-data/CompressionMethodType.1.0.0.md) &mdash; _A scheme for packing data into a smaller digital space._
+* [ContactRoleType.1.0.0](reference-data/ContactRoleType.1.0.0.md) &mdash; _Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer._
+* [ContractorType.1.0.0](reference-data/ContractorType.1.0.0.md) &mdash; _The role of a contractor providing services, such as Recording, Line Clearing, Positioning, Data Processing._
+* [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
+* [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
+* [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
+* [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,..._
+* [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
+* [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
+* [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
+* [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
+* [DocumentType.1.0.0](reference-data/DocumentType.1.0.0.md) &mdash; _A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record._
+* [DomainType.1.0.0](reference-data/DomainType.1.0.0.md) &mdash; _The vertical domain type of models, interpretations and representations._
+* [DrillingActivityClassType.1.0.0](reference-data/DrillingActivityClassType.1.0.0.md) &mdash; _The type of drilling activity classes_
+* [DrillingReasonType.1.0.0](reference-data/DrillingReasonType.1.0.0.md) &mdash; _Used to describe the type of drilling reasons._
+* [EncodingFormatType.1.0.0](reference-data/EncodingFormatType.1.0.0.md) &mdash; _Used to describe the type of encoding formats._
+* [ExistenceKind.1.0.0](reference-data/ExistenceKind.1.0.0.md) &mdash; _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._
+* [FacetRole.1.0.0](reference-data/FacetRole.1.0.0.md) &mdash; _The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate._
+* [FacetType.1.0.0](reference-data/FacetType.1.0.0.md) &mdash; _Enumerations of the type of qualifier that applies to a property type to provide additional context about the nature of the property. For example, may include conditions, direction, qualifiers, or statistics. Facets are used in RESQML to provide qualifiers to existing property types, which minimizes the need to create specialized property types._
+* [FacilityEventType.1.0.0](reference-data/FacilityEventType.1.0.0.md) &mdash; _Used to describe the type of facility events._
+* [FacilityStateType.1.0.0](reference-data/FacilityStateType.1.0.0.md) &mdash; _A general classification of the functional capability of a constructed object at a point in time._
+* [FacilityType.1.0.0](reference-data/FacilityType.1.0.0.md) &mdash; _Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one._
+* [FaultThrowType.1.0.0](reference-data/FaultThrowType.1.0.0.md) &mdash; _Classification of the fault throw type, e.g. reverse, normal etc._
+* [FeatureType.1.0.0](reference-data/FeatureType.1.0.0.md) &mdash; _Used to describe the type of features._
+* [FluidPhaseType.1.0.0](reference-data/FluidPhaseType.1.0.0.md) &mdash; _The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc._
+* [FluidPropertyFacetName.1.0.0](reference-data/FluidPropertyFacetName.1.0.0.md) &mdash; _Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average_
+* [FluidPropertyName.1.0.0](reference-data/FluidPropertyName.1.0.0.md) &mdash; _Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio_
+* [FluidRheologicalModelType.1.0.0](reference-data/FluidRheologicalModelType.1.0.0.md) &mdash; _Mathematical model used in cement calculations_
+* [FluidRole.1.0.0](reference-data/FluidRole.1.0.0.md) &mdash; _Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid_
+* [FluidType.1.0.0](reference-data/FluidType.1.0.0.md) &mdash; _Type of drilling or completions fluid_
+* [FormationPressureTestType.1.0.0](reference-data/FormationPressureTestType.1.0.0.md) &mdash; _FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test_
+* [GasReadingType.1.0.0](reference-data/GasReadingType.1.0.0.md) &mdash; _Type of gas readings associated with an operations report_
+* [GeoPoliticalEntityType.1.0.0](reference-data/GeoPoliticalEntityType.1.0.0.md) &mdash; _Used to describe the type of geopolitical entities._
+* [GeoReferencedImageType.1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) &mdash; _The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain._
+* [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
+* [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
+* [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
+* [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
+* [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md) &mdash; _Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways._
+* [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
+* [LegalStatus.1.0.0](reference-data/LegalStatus.1.0.0.md) &mdash; _The status of a legal status evaluation. Typical values are "compliant" and "incompliant"._
+* [LicenseState.1.0.0](reference-data/LicenseState.1.0.0.md) &mdash; _The record's license state. Typical values are: "Proprietary", "Licensed", "Unlicensed"._
+* [LineageRelationshipType.1.0.0](reference-data/LineageRelationshipType.1.0.0.md) &mdash; _Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting Work Product or Work Product Component.  LineageAssertion does not encompass a full provenance, process history, or activity model._
+* [LinerType.1.0.0](reference-data/LinerType.1.0.0.md) &mdash; _This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc._
+* [LithoStratigraphy.1.0.0](reference-data/LithoStratigraphy.1.0.0.md) &mdash; _Name of lithostratigraphy, regionally dependent_
+* [LithologyType.1.0.0](reference-data/LithologyType.1.0.0.md) &mdash; _Geological description for the type of lithology_
+* [LogCurveBusinessValue.1.0.0](reference-data/LogCurveBusinessValue.1.0.0.md) &mdash; _Used to describe the log curve business values._
+* [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
+* [LogCurveFamily.1.1.0](reference-data/LogCurveFamily.1.1.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity._
+* [LogCurveMainFamily.1.0.0](reference-data/LogCurveMainFamily.1.0.0.md) &mdash; _LogCurveMainFamily is the Geological Physical Quantity Measured - such as porosity _
+* [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
+* [LogCurveType.1.1.0](reference-data/LogCurveType.1.1.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list._
+* [LogType.1.0.0](reference-data/LogType.1.0.0.md) &mdash; _Used to describe the type of logs._
+* [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
+* [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
+* [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _Used to describe the type of materials._
+* [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
+* [OSDUJsonExtensions.1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md) &mdash; _These records build the catalog of OSDU JSON extensions tags, which are known to the system._
+* [OSDURegion.1.0.0](reference-data/OSDURegion.1.0.0.md) &mdash; _Used to describe the OSDU regions._
+* [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
+* [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
+* [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _Used to describe the operating environments, e.g. for well facilities or seismic acquisition._
+* [OrderingCriteriaType.1.0.0](reference-data/OrderingCriteriaType.1.0.0.md) &mdash; _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_
+* [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _Used to describe the type of organisations._
+* [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md) &mdash; _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_
+* [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md) &mdash; _The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measured - such Pore Pressure in Shale_
+* [PPFGCurveLithoType.1.0.0](reference-data/PPFGCurveLithoType.1.0.0.md) &mdash; _Reflects the lithological unit a PPFG curve is representing_
+* [PPFGCurveMainFamily.1.0.0](reference-data/PPFGCurveMainFamily.1.0.0.md) &mdash; _Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'..._
+* [PPFGCurveMnemonic.1.0.0](reference-data/PPFGCurveMnemonic.1.0.0.md) &mdash; _The mnemonic of the PPFG Curve is the value as received either from Raw Providers or from Internal Processing team._
+* [PPFGCurveProbability.1.0.0](reference-data/PPFGCurveProbability.1.0.0.md) &mdash; _The PPFG Curve Family reflects the level of probability associated to the Curve - defined by any company - could be 'Most Likely', 'Min Case',..._
+* [PPFGCurveProcessingType.1.0.0](reference-data/PPFGCurveProcessingType.1.0.0.md) &mdash; _Describes the level of processing each PPFG curve went through_
+* [PPFGCurveTransformModelType.1.0.0](reference-data/PPFGCurveTransformModelType.1.0.0.md) &mdash; _Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... _
+* [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
+* [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
+* [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
+* [PersonnelOrganisationRole.1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md) &mdash; _Type of Organisational Role that a person can perform_
+* [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
+* [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
+* [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
+* [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
+* [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
+* [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
+* [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._
+* [ProjectStateType.1.0.0](reference-data/ProjectStateType.1.0.0.md) &mdash; _The Project life cycle state from planning to completion._
+* [PropertyFieldRepresentationType.1.0.0](reference-data/PropertyFieldRepresentationType.1.0.0.md) &mdash; _The type of topology used to represent the discrete velocity observations, such as Grid or Mesh._
+* [PropertyNameType.1.0.0](reference-data/PropertyNameType.1.0.0.md) &mdash; _Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta._
+* [PropertyType.1.0.0](reference-data/PropertyType.1.0.0.md) &mdash; _PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure._
+* [ProspectType.1.0.0](reference-data/ProspectType.1.0.0.md) &mdash; _A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum._
+* [PumpOpType.1.0.0](reference-data/PumpOpType.1.0.0.md) &mdash; _Type of pump operations performed in the operations report_
+* [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
+* [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
+* [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
+* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value. (Adapted from ISO)_
+* [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
+* [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
+* [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
+* [ResourceCurationStatus.1.0.0](reference-data/ResourceCurationStatus.1.0.0.md) &mdash; _Used to describe the resource curation statuses._
+* [ResourceLifecycleStatus.1.0.0](reference-data/ResourceLifecycleStatus.1.0.0.md) &mdash; _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._
+* [ResourceSecurityClassification.1.0.0](reference-data/ResourceSecurityClassification.1.0.0.md) &mdash; _Used to describe the resource security classifications._
+* [RigType.1.0.0](reference-data/RigType.1.0.0.md) &mdash; _Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown_
+* [RiskCategory.1.0.0](reference-data/RiskCategory.1.0.0.md) &mdash; _Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown_
+* [RiskConsequenceCategory.1.0.0](reference-data/RiskConsequenceCategory.1.0.0.md) &mdash; _Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…_
+* [RiskConsequenceSubCategory.1.0.0](reference-data/RiskConsequenceSubCategory.1.0.0.md) &mdash; _References the consequence sub-category of the risk. Possible effects arising were a risk event to occur._
+* [RiskDiscipline.1.0.0](reference-data/RiskDiscipline.1.0.0.md) &mdash; _Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders_
+* [RiskHierarchyLevel.1.0.0](reference-data/RiskHierarchyLevel.1.0.0.md) &mdash; _Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level_
+* [RiskResponseStatus.1.0.0](reference-data/RiskResponseStatus.1.0.0.md) &mdash; _Describes the status of the action such as In progress, done, cancelled…_
+* [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
+* [RiskType.1.0.0](reference-data/RiskType.1.0.0.md) &mdash; _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_
+* [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
+* [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
+* [SeismicAcquisitionType.1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) &mdash; _The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc._
+* [SeismicAttributeType.1.0.0](reference-data/SeismicAttributeType.1.0.0.md) &mdash; _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._
+* [SeismicBinGridType.1.0.0](reference-data/SeismicBinGridType.1.0.0.md) &mdash; _Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing._
+* [SeismicDomainType.1.0.0](reference-data/SeismicDomainType.1.0.0.md) &mdash; _Nature of the vertical axis in the trace data set, usually Depth or Time.  Indicates which pair of start/end values in trace data is the reliable, precise pair._
+* [SeismicEnergySourceType.1.0.0](reference-data/SeismicEnergySourceType.1.0.0.md) &mdash; _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._
+* [SeismicFaultType.1.0.0](reference-data/SeismicFaultType.1.0.0.md) &mdash; _Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(norm), Strike-slip._
+* [SeismicFilteringType.1.0.0](reference-data/SeismicFilteringType.1.0.0.md) &mdash; _Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination._
+* [SeismicGatherType.1.0.0](reference-data/SeismicGatherType.1.0.0.md) &mdash; _The type of gathers represented in seismic pre-stack datasets._
+* [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
+* [SeismicHorizonType.1.0.0](reference-data/SeismicHorizonType.1.0.0.md) &mdash; _Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env)._
+* [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
+* [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
+* [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
+* [SeismicReceiverType.1.0.0](reference-data/SeismicReceiverType.1.0.0.md) &mdash; _A catalog member defining a receiver type in seismic data acquisition._
+* [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md) &mdash; _Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far._
+* [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
+* [SeismicTraceSortOrder.1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md) &mdash; _The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset._
+* [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
+* [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
+* [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
+* [SpatialGeometryType.1.0.0](reference-data/SpatialGeometryType.1.0.0.md) &mdash; _Used to describe the type of spatial geometries._
+* [SpatialParameterType.1.0.0](reference-data/SpatialParameterType.1.0.0.md) &mdash; _Used to describe the type of spatial parameters._
+* [StandardsOrganisation.1.0.0](reference-data/StandardsOrganisation.1.0.0.md) &mdash; _The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energistics, etc. The main purpose is to define organisations, which provide alias names to reference-data._
+* [StratigraphicColumnRankUnitType.1.0.0](reference-data/StratigraphicColumnRankUnitType.1.0.0.md) &mdash; _The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right)._
+* [StratigraphicColumnValidityAreaType.1.0.0](reference-data/StratigraphicColumnValidityAreaType.1.0.0.md) &mdash; _Member where the custom stratigraphic column has been produced._
+* [StratigraphicRoleType.1.0.0](reference-data/StratigraphicRoleType.1.0.0.md) &mdash; _The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc._
+* [StringClass.1.0.0](reference-data/StringClass.1.0.0.md) &mdash; _Used to describe the string classes._
+* [SurveyToolType.1.0.0](reference-data/SurveyToolType.1.0.0.md) &mdash; _Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes._
+* [TargetShape.1.0.0](reference-data/TargetShape.1.0.0.md) &mdash; _Target shape such as point, rectangular etc._
+* [TargetType.1.0.0](reference-data/TargetType.1.0.0.md) &mdash; _Target Category such as geological target or driller target_
+* [TechnicalAssuranceType.1.0.0](reference-data/TechnicalAssuranceType.1.0.0.md) &mdash; _The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records._
+* [TectonicSettingType.1.0.0](reference-data/TectonicSettingType.1.0.0.md) &mdash; _Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'_
+* [TestSubType.1.0.0](reference-data/TestSubType.1.0.0.md) &mdash; _Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test_
+* [TestType.1.0.0](reference-data/TestType.1.0.0.md) &mdash; _Well Barrier Element test types_
+* [TrajectoryStationPropertyType.1.0.0](reference-data/TrajectoryStationPropertyType.1.0.0.md) &mdash; _The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
+* [TubularAssemblyStatusType.1.0.0](reference-data/TubularAssemblyStatusType.1.0.0.md) &mdash; _Used to describe the status of the Tubular Assembly, such as Pulled, Installed,....._
+* [TubularAssemblyType.1.0.0](reference-data/TubularAssemblyType.1.0.0.md) &mdash; _Used to describe the type of tubular assemblies._
+* [TubularComponentConnectionType.1.0.0](reference-data/TubularComponentConnectionType.1.0.0.md) &mdash; _Used to describe the type of tubular component connections._
+* [TubularComponentGrade.1.0.0](reference-data/TubularComponentGrade.1.0.0.md) &mdash; _Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing._
+* [TubularComponentPinBoxType.1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md) &mdash; _The type of collar used to couple the tubular with another tubing string._
+* [TubularComponentType.1.0.0](reference-data/TubularComponentType.1.0.0.md) &mdash; _Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular)._
+* [TubularUmbilicalServiceType.1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md) &mdash; _Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...)._
+* [TubularUmbilicalType.1.0.0](reference-data/TubularUmbilicalType.1.0.0.md) &mdash; _Used to describe the type of tubular umbilical._
+* [UnitOfMeasure.1.0.0](reference-data/UnitOfMeasure.1.0.0.md) &mdash; _Used to describe the unit of measures._
+* [UnitOfMeasureConfiguration.1.0.0](reference-data/UnitOfMeasureConfiguration.1.0.0.md) &mdash; _A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements._
+* [UnitQuantity.1.0.0](reference-data/UnitQuantity.1.0.0.md) &mdash; _A single unit quantity class representing a superclass of mutually comparable quantity kinds. The class may or may not represent a recognized quantity kind (i.e., it may logically be abstract).  Quantities of the same class will have the same quantity dimension.  However, quantities of the same dimension are not necessarily of the same class. The term "unit quantity class" is intended to have the same general  meaning as the term "kind of quantity" as defined by the  "International vocabulary of meteorology - Basic and general concepts and associated terms (VIM)" (JCGM 200:2008) https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf._
+* [ValueChainStatusType.1.0.0](reference-data/ValueChainStatusType.1.0.0.md) &mdash; _Phase of the value chain where the custom stratigraphic column has been produced._
+* [VelocityAnalysisMethod.1.0.0](reference-data/VelocityAnalysisMethod.1.0.0.md) &mdash; _Type of algorithm used to derive velocities such as Stacking NMO, Tomography._
+* [VelocityDirectionType.1.0.0](reference-data/VelocityDirectionType.1.0.0.md) &mdash; _Direction or orientation associated with the velocity model such as vertical, dip-azimuth._
+* [VelocityType.1.0.0](reference-data/VelocityType.1.0.0.md) &mdash; _Name describing the statistic represented by the velocity model such as RMS, Average, Interval, Instantaneous._
+* [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _Used to describe the vertical measurement paths._
+* [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
+* [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _Used to describe the type of vertical measurements._
+* [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
+* [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
+* [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
+* [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Used to describe the type of well interests._
+* [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
+* [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._
+* [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _The general path of a wellbore from surface to target or total depth in the vertical plane._
+* [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
 ## "type" Schemas
-* [Type.1.0.0](type/Type.1.0.0.md)
+* [Type.1.0.0](type/Type.1.0.0.md) &mdash; _The generic type entity._
 ## "work-product-component" Schemas
-* [Activity.1.0.0](work-product-component/Activity.1.0.0.md)
-* [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md)
-* [Document.1.0.0](work-product-component/Document.1.0.0.md)
-* [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md)
-* [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md)
-* [PPFGDataset.1.0.0](work-product-component/PPFGDataset.1.0.0.md)
-* [PersistedCollection.1.0.0](work-product-component/PersistedCollection.1.0.0.md)
-* [SeismicBinGrid.1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)
-* [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md)
-* [SeismicLineGeometry.1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md)
-* [SeismicTraceData.1.0.0](work-product-component/SeismicTraceData.1.0.0.md)
-* [TubularAssembly.1.0.0](work-product-component/TubularAssembly.1.0.0.md)
-* [TubularComponent.1.0.0](work-product-component/TubularComponent.1.0.0.md)
-* [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md)
-* [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md)
-* [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md)
-* [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md)
-* [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md)
-* [WellboreMarkerSet.1.1.0](work-product-component/WellboreMarkerSet.1.1.0.md)
-* [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md)
-* [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md)
+* [Activity.1.0.0](work-product-component/Activity.1.0.0.md) &mdash; _Instance of a given activity_
+* [ColumnBasedTable.1.0.0](work-product-component/ColumnBasedTable.1.0.0.md) &mdash; _A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+* [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
+* [Document.1.0.0](work-product-component/Document.1.0.0.md) &mdash; _A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports._
+* [EarthModelInterpretation.1.0.0](work-product-component/EarthModelInterpretation.1.0.0.md) &mdash; _A single, consistent interpretation of an entire earth model._
+* [FaultInterpretation.1.0.0](work-product-component/FaultInterpretation.1.0.0.md) &mdash; _Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)_
+* [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md) &mdash; _A set of picked faults._
+* [GenericImage.1.0.0](work-product-component/GenericImage.1.0.0.md) &mdash; _A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types._
+* [GenericProperty.1.0.0](work-product-component/GenericProperty.1.0.0.md) &mdash; _The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement)._
+* [GenericRepresentation.1.0.0](work-product-component/GenericRepresentation.1.0.0.md) &mdash; _1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc._
+* [GeoReferencedImage.1.0.0](work-product-component/GeoReferencedImage.1.0.0.md) &mdash; _An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file._
+* [GeobodyBoundaryInterpretation.1.0.0](work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) &mdash; _Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)_
+* [GeobodyInterpretation.1.0.0](work-product-component/GeobodyInterpretation.1.0.0.md) &mdash; _One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
+* [GeologicUnitOccurrenceInterpretation.1.0.0](work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md) &mdash; _Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be •	1D such as a well or an arbitrary line•	2D like a cross section•	3D like a entire model or a group of fault blocksIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).An ordering criteria indicates the reason for the order (age, apparent depth or measured depth)._
+* [GpGridRepresentation.1.0.0](work-product-component/GpGridRepresentation.1.0.0.md) &mdash; _General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one without having to use grid refinement._
+* [GridConnectionSetRepresentation.1.0.0](work-product-component/GridConnectionSetRepresentation.1.0.0.md) &mdash; _A list of cell (and optionally local face) connections in a grid._
+* [HorizonInterpretation.1.0.0](work-product-component/HorizonInterpretation.1.0.0.md) &mdash; _Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)_
+* [IjkGridRepresentation.1.0.0](work-product-component/IjkGridRepresentation.1.0.0.md) &mdash; _Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K._
+* [LocalBoundaryFeature.1.0.0](work-product-component/LocalBoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance._
+* [LocalModelCompoundCrs.1.0.0](work-product-component/LocalModelCompoundCrs.1.0.0.md) &mdash; _This WPC intends to be a placeholder for storing metadata about the CRS in a Reservoir study. No attribute is present yet but could be added in next releases. The main intent is for now to be able to reference the same CRS (whatever how it is defined) from several representations._
+* [LocalModelFeature.1.0.0](work-product-component/LocalModelFeature.1.0.0.md) &mdash; _A LocalModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
+* [LocalRockVolumeFeature.1.0.0](work-product-component/LocalRockVolumeFeature.1.0.0.md) &mdash; _A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model, can be associated with a master-data--RockVolumeFeature for regional correlations._
+* [NotionalSeismicLine.1.0.0](work-product-component/NotionalSeismicLine.1.0.0.md) &mdash; _The set of geometries comprising a full seismic transect (referenced through parent-child relationships).  This entity encompasses the concept of a logical processed line.  The parts comprising it cover things like extensions and boundary crossings.  It is largely a data management object to help collect all the geometries pertaining to a transect.  It is not needed for interpretation.  The universal WPC Name property is essential for describing the principal, preferred line name for the full transect._
+* [PPFGDataset.1.0.0](work-product-component/PPFGDataset.1.0.0.md) &mdash; _Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams._
+* [PersistedCollection.1.0.0](work-product-component/PersistedCollection.1.0.0.md) &mdash; _A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s)._
+* [PlannedLithology.1.0.0](work-product-component/PlannedLithology.1.0.0.md) &mdash; _Describes the sequence of expected lithologic intervals for the Wellbore_
+* [RockFluidOrganizationInterpretation.1.0.0](work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
+* [RockFluidUnitInterpretation.1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._
+* [SealedSurfaceFramework.1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md) &mdash; _Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [SeismicBinGrid.1.0.0](work-product-component/SeismicBinGrid.1.0.0.md) &mdash; _A representation of the surface positions for each subsurface node in a set of processed trace data work product components with common positions.  Different sampling (spacing) and extents (ranges) in the trace data may be handled by the same bin grid._
+* [SeismicHorizon.1.0.0](work-product-component/SeismicHorizon.1.0.0.md) &mdash; _A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project._
+* [SeismicLineGeometry.1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md) &mdash; _The 2D processing geometry of a 2D seismic line.  This is not the navigation (acquisition surface geometry). The fully sampled geometry is contained in the work product component's file.  This shows the relationship between CMP, X, Y, and station label. The ends and bends version for mapping purposes is in the work product component's spatial area.  The Name universal property is essential for describing the Line Name._
+* [SeismicTraceData.1.0.0](work-product-component/SeismicTraceData.1.0.0.md) &mdash; _A single logical dataset containing seismic samples._
+* [SeismicTraceData.1.1.0](work-product-component/SeismicTraceData.1.1.0.md) &mdash; _A single logical dataset containing seismic samples._
+* [StratigraphicColumn.1.0.0](work-product-component/StratigraphicColumn.1.0.0.md) &mdash; _Representation describing the vertical location of rock units in a particular area_
+* [StratigraphicColumnRankInterpretation.1.0.0](work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) &mdash; _A global hierarchy containing an ordered list of stratigraphic unit interpretations_
+* [StratigraphicUnitInterpretation.1.0.0](work-product-component/StratigraphicUnitInterpretation.1.0.0.md) &mdash; _One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members._
+* [StructuralOrganizationInterpretation.1.0.0](work-product-component/StructuralOrganizationInterpretation.1.0.0.md) &mdash; _Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [SubRepresentation.1.0.0](work-product-component/SubRepresentation.1.0.0.md) &mdash; _An ordered list of indexable elements and/or indexable element pairs of existing representations_
+* [TimeSeries.1.0.0](work-product-component/TimeSeries.1.0.0.md) &mdash; _Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time)._
+* [TubularAssembly.1.0.0](work-product-component/TubularAssembly.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularComponent.1.0.0](work-product-component/TubularComponent.1.0.0.md) &mdash; _Well Tubular data contains information on the tubular assemblies and their components for the well, wellbore, or wellbore completion (as appropriate). The tubulars can be tubing, casing or liners or other related equipment which is installed into the well. Tubulars can also be equipment which is lowered into the well in the context of drilling, which is then pulled back out._
+* [TubularUmbilical.1.0.0](work-product-component/TubularUmbilical.1.0.0.md) &mdash; _An umbilical is any control, power or sensor cable or tube run through an outlet on the wellhead down to a particular receptacle on a downhole component (power or hydraulic line) or simply to a specific depth (sensors). Examples include Gas lift injection tube, Subsea valve control line, ESP power cable, iWire for external gauges, external Fiber Optic Sensor cable. Umbilicals are run outside of the casing or completion assembly and are typically attached by clamps. Umbilicals are run in hole same time as the host assembly. Casing Umbilicals may be cemented in place e.g. Fiber Optic._
+* [UnsealedSurfaceFramework.1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md) &mdash; _Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers._
+* [UnstructuredColumnLayerGridRepresentation.1.0.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column._
+* [UnstructuredGridRepresentation.1.0.0](work-product-component/UnstructuredGridRepresentation.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension._
+* [VelocityModeling.1.0.0](work-product-component/VelocityModeling.1.0.0.md) &mdash; _An earth model describing seismic velocities._
+* [WellLog.1.0.0](work-product-component/WellLog.1.0.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellLog.1.1.0](work-product-component/WellLog.1.1.0.md) &mdash; _A well log is a data type that correlates a particular measurement or multiple measurements in a wellbore against depth and/or time within that wellbore. When plotted visually, well logs are typically long line graphs (called "curves") but may sometimes be discrete points or intervals. This schema object is intended for digital well logs, not raster log files or raster calibration files, but may be used for the latter in the absence of a defined OSDU schema for these use cases._
+* [WellboreMarkerSet.1.0.0](work-product-component/WellboreMarkerSet.1.0.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
+* [WellboreMarkerSet.1.1.0](work-product-component/WellboreMarkerSet.1.1.0.md) &mdash; _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._
+* [WellboreTrajectory.1.0.0](work-product-component/WellboreTrajectory.1.0.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
+* [WellboreTrajectory.1.1.0](work-product-component/WellboreTrajectory.1.1.0.md) &mdash; _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._
 ## "work-product" Schemas
-* [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md)
-## Supported File Formats
+* [WorkProduct.1.0.0](work-product/WorkProduct.1.0.0.md) &mdash; _A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading._
+# Other Reports
+### Supported File Formats
 * [Table of `work-product-component` types with supported bulk file formats](work-product-component/README.md)
-## Indexer Hints Summary
-* [Table of schemas with arrays of objects and hints for the indexer](IndexerHintsReport.md)
-## Changes compared to Community Mirror Site
+### Indexer Hints Summary
+* [Table of schemas with arrays of objects and hints for the indexer.](IndexerHintsReport.md)
+### Summary of Virtual Properties
+* [Table of schemas and their selected default map location priority and default name.](VirtualPropertiesReport.md)
+### Changes compared to Community Mirror Site
 * [Table of changes/additions of objects](ChangeReport.md)
+
+[Back to TOC](#TOC)

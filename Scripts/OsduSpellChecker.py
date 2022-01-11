@@ -32,9 +32,10 @@ class OsduSpellChecker(object):
         if isinstance(text, str):
             text = self.__remove_symbols(text)
             words = text.split()
-            split_words = list()
+            split_words = []
             for word in words:
-                split_words.extend(OsduSpellChecker.__camel_case_split(word))
+                if len(word) > 1:  # ignore single letters
+                    split_words.extend(OsduSpellChecker.__camel_case_split(word))
             errors = self.spell.unknown(split_words)
             self.word_list.update(errors)
         return errors
@@ -43,10 +44,10 @@ class OsduSpellChecker(object):
         return re.sub(self.rx, ' ', text)
 
     def export(self):
-        new_words = set()
-        for word in self.word_list:
-            if word not in self.curated_word_list:
-                new_words.add(word)
+        new_words = {
+            word for word in self.word_list if word not in self.curated_word_list
+        }
+
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
         with open(new_path, "w", encoding=Constants.UTF8) as text_file:

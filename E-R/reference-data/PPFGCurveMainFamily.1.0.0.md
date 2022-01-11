@@ -34,8 +34,8 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |createUser| |string|optional|Resource Object Creation User Reference|The user reference, which created the first version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |modifyTime| |string|optional|Resource Object Version Creation DateTime|Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
-|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -56,7 +56,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -69,6 +69,7 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,29 +90,29 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 * The table below shows all 21 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|CompactionTrendline|CompactionTrendline|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|EffectiveStressGradient|EffectiveStressGradient|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|EffectiveStress|EffectiveStress|Effective Stress|Curve describing an Effective Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FormationPressureGradient|FormationPressureGradient|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FormationPressure|FormationPressure|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FracturePressureGradient|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|FracturePressure|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Geomechnanics|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|MPD|MPD|MPD |Curve displaying the Managed Pressure Drilling|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Margin|Margin|Margin|Curve describing the margin used for the PPFG Study|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|OverpressureGradient|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Overpressure|Overpressure|Overpressure|Curve from an Overpressure analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|PorePressureGradient|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|PorePressure|PorePressure|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Reference|Reference|Reference |Reference curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|SedimentationRate|SedimentationRate|Sedimentation Rate|Curve describing the sedimentation rate|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|StressGradient|StressGradient|Stress Gradient|Curve describing a Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Stress|Stress|Stress|Curve describing a Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Temperature|Temperature|Temperature|Temperature values curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|TransformModelParameter|TransformModelParameter|Transform Model Parameter|Curve describing the Transform Model applied to the data|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
-|Window|Window|Window|Curve describing the Window of PPFG calculation|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--PPFGCurveMainFamily:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CompactionTrendline|CompactionTrendline|Compaction Trendline|Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal |OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|EffectiveStressGradient|EffectiveStressGradient|Effective Stress Gradient|Curve describing an Effective Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|EffectiveStress|EffectiveStress|Effective Stress|Curve describing an Effective Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FormationPressureGradient|FormationPressureGradient|Formation Pressure Gradient|Curve describing the values from a Formation Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FormationPressure|FormationPressure|Formation Pressure|Curve describing the values from a Formation Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FracturePressureGradient|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FracturePressure|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Geomechnanics|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MPD|MPD|MPD |Curve displaying the Managed Pressure Drilling|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Margin|Margin|Margin|Curve describing the margin used for the PPFG Study|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|OverpressureGradient|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Overpressure|Overpressure|Overpressure|Curve from an Overpressure analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PorePressureGradient|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|PorePressure|PorePressure|Pore Pressure|Curve describing the values from a Pore Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Reference|Reference|Reference |Reference curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|SedimentationRate|SedimentationRate|Sedimentation Rate|Curve describing the sedimentation rate|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|StressGradient|StressGradient|Stress Gradient|Curve describing a Stress test Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Stress|Stress|Stress|Curve describing a Stress test|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Temperature|Temperature|Temperature|Temperature values curve|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|TransformModelParameter|TransformModelParameter|Transform Model Parameter|Curve describing the Transform Model applied to the data|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Window|Window|Window|Curve describing the Window of PPFG calculation|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -120,10 +121,12 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 
 # PPFGCurveMainFamily.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveMainFamilyID | many (as array) |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveMainFamilyID | many (as array) |  |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -159,5 +162,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

@@ -34,8 +34,8 @@ Used to describe the type of geopolitical entities.
 |createUser| |string|optional|Resource Object Creation User Reference|The user reference, which created the first version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |modifyTime| |string|optional|Resource Object Version Creation DateTime|Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
-|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -56,7 +56,7 @@ Used to describe the type of geopolitical entities.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)_|_object_|_optional_|_AbstractReferenceType_|_Generic reference object containing the universal properties of reference data, especially the ones commonly thought of as Types_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Name|The name of the entity instance.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|1|(No example)|
-|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.NameAlias[]_|_[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)_|_object_|_optional_|_AbstractAliasNames_|_Alternative names, including historical, by which this entity instance is/has been known. Fragment Description: A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.NameAlias[].AliasName|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name|Alternative Name value of defined name type for an object.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].AliasNameTypeID &rarr; [AliasNameType](AliasNameType.1.0.0.md)|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Alias Name Type Id|A classification of alias names such as by role played or type of source, such as regulatory name, regulatory code, company code, international standard name, etc.|<code>^[\w\-\.]+:reference-data\-\-AliasNameType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [AliasNameType](AliasNameType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NameAlias[].DefinitionOrganisationID|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md) [AbstractAliasNames.1.0.0](../abstract/AbstractAliasNames.1.0.0.md)|string|optional|Definition Organisation Id|The StandardsOrganisation (reference-data) or Organisation (master-data) that provided the name (the source).|<code>^[\w\-\.]+:(reference-data\-\-StandardsOrganisation&#124;master-data\-\-Organisation):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -69,6 +69,7 @@ Used to describe the type of geopolitical entities.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,58 +90,58 @@ Used to describe the type of geopolitical entities.
 * The table below shows all 50 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Area|Area|Area|Generic Geopolitical Entity type|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|AssociatedState|AssociatedState|Associated State|Area governed by a Associated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|AutonomousCommunity|AutonomousCommunity|Autonomous Community|Area governed by a Autonomous Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Barony|Barony|Barony|Area governed by a Barony-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Canton|Canton|Canton|Area governed by a Canton-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|CapitalCity|CapitalCity|Capital City|Area governed by a Capital City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|City|City|City|Area governed by a City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Community|Community|Community|Area governed by a Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|ConfederatedState|ConfederatedState|Confederated State|Area governed by a Confederated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Constituency|Constituency|Constituency|Area governed by a Constituency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Country|Country|Country|Area governed by a Country-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|County|County|County|Area governed by a County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|CrownDependency|CrownDependency|Crown Dependency|Area governed by a Crown Dependency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Department|Department|Department|Area governed by a Department-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|District|District|District|Area governed by a District-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Division|Division|Division|Area governed by a Division-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Duchy|Duchy|Duchy|Area governed by a Duchy-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Empire|Empire|Empire|Area governed by a Empire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Entity|Entity|Entity|Area governed by a Entity-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|FederatedState|FederatedState|Federated state|Area governed by a Federated state-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Governorate|Governorate|Governorate|Area governed by a Governorate-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Hundred|Hundred|Hundred|Area governed by a Hundred-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|IndianReservation|IndianReservation|Indian Reservation|Area governed by a Indian Reservation-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|InsularArea|InsularArea|Insular Area|Area governed by a Insular Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Kingdom|Kingdom|Kingdom|Area governed by a Kingdom-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LicenseBlock|LicenseBlock|License Block|Area governed by the Licence/Block related terms definition|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LocalCouncil|LocalCouncil|Local Council|Area governed by a Local Council-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|LocalGovernmentArea|LocalGovernmentArea|Local Government Area|Area governed by a Local Government Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|MetropolitanArea|MetropolitanArea|Metropolitan Area|Area governed by a Metropolitan Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Municipality|Municipality|Municipality|Area governed by a Municipality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|NationalRecreationArea|NationalRecreationArea|National Recreation Area|Area governed by a National Recreation Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Oblast|Oblast|Oblast|Area governed by a Oblast-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Parish|Parish|Parish|Area governed by a Parish-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Prefecture|Prefecture|Prefecture|Area governed by a Prefecture-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Principality|Principality|Principality|Area governed by a Principality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Province|Province|Province|Area governed by a Province-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Rancheria|Rancheria|Rancheria|Area governed by a Rancheria-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|RegionalCounty|RegionalCounty|Regional County|Area governed by a Regional County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Region|Region|Region|Area governed by a Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Rural|Rural|Rural|Area governed by a Rural-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Shire|Shire|Shire|Area governed by a Shire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|SovereignState|SovereignState|Sovereign State|Area governed by a Sovereign State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|SpecialAdministrativeRegion|SpecialAdministrativeRegion|Special Administrative Region|Area governed by a Special Administrative Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|State|State|State|Area governed by a State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Territory|Territory|Territory|Area governed by a Territory-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Township|Township|Township|Area governed by a Township-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Town|Town|Town|Area governed by a Town-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|UrbanArea|UrbanArea|Urban area|Area governed by a Urban area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Village|Village|Village|Area governed by a Village-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
-|Voivodeship|Voivodeship|Voivodeship|Area governed by a Voivodeship-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|
+|`id` with prefix `namespace:reference-data--GeoPoliticalEntityType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Area|Area|Area|Generic Geopolitical Entity type|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|AssociatedState|AssociatedState|Associated State|Area governed by a Associated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|AutonomousCommunity|AutonomousCommunity|Autonomous Community|Area governed by a Autonomous Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Barony|Barony|Barony|Area governed by a Barony-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Canton|Canton|Canton|Area governed by a Canton-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CapitalCity|CapitalCity|Capital City|Area governed by a Capital City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|City|City|City|Area governed by a City-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Community|Community|Community|Area governed by a Community-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|ConfederatedState|ConfederatedState|Confederated State|Area governed by a Confederated State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Constituency|Constituency|Constituency|Area governed by a Constituency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Country|Country|Country|Area governed by a Country-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|County|County|County|Area governed by a County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|CrownDependency|CrownDependency|Crown Dependency|Area governed by a Crown Dependency-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Department|Department|Department|Area governed by a Department-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|District|District|District|Area governed by a District-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Division|Division|Division|Area governed by a Division-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Duchy|Duchy|Duchy|Area governed by a Duchy-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Empire|Empire|Empire|Area governed by a Empire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Entity|Entity|Entity|Area governed by a Entity-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|FederatedState|FederatedState|Federated state|Area governed by a Federated state-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Governorate|Governorate|Governorate|Area governed by a Governorate-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Hundred|Hundred|Hundred|Area governed by a Hundred-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|IndianReservation|IndianReservation|Indian Reservation|Area governed by a Indian Reservation-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|InsularArea|InsularArea|Insular Area|Area governed by a Insular Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Kingdom|Kingdom|Kingdom|Area governed by a Kingdom-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|LicenseBlock|LicenseBlock|License Block|Area governed by the Licence/Block related terms definition|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|LocalCouncil|LocalCouncil|Local Council|Area governed by a Local Council-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|LocalGovernmentArea|LocalGovernmentArea|Local Government Area|Area governed by a Local Government Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MetropolitanArea|MetropolitanArea|Metropolitan Area|Area governed by a Metropolitan Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Municipality|Municipality|Municipality|Area governed by a Municipality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|NationalRecreationArea|NationalRecreationArea|National Recreation Area|Area governed by a National Recreation Area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Oblast|Oblast|Oblast|Area governed by a Oblast-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Parish|Parish|Parish|Area governed by a Parish-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Prefecture|Prefecture|Prefecture|Area governed by a Prefecture-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Principality|Principality|Principality|Area governed by a Principality-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Province|Province|Province|Area governed by a Province-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Rancheria|Rancheria|Rancheria|Area governed by a Rancheria-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|RegionalCounty|RegionalCounty|Regional County|Area governed by a Regional County-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Region|Region|Region|Area governed by a Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Rural|Rural|Rural|Area governed by a Rural-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Shire|Shire|Shire|Area governed by a Shire-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|SovereignState|SovereignState|Sovereign State|Area governed by a Sovereign State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|SpecialAdministrativeRegion|SpecialAdministrativeRegion|Special Administrative Region|Area governed by a Special Administrative Region-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|State|State|State|Area governed by a State-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Territory|Territory|Territory|Area governed by a Territory-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Township|Township|Township|Area governed by a Township-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Town|Town|Town|Area governed by a Town-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|UrbanArea|UrbanArea|Urban area|Area governed by a Urban area-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Village|Village|Village|Area governed by a Village-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Voivodeship|Voivodeship|Voivodeship|Area governed by a Voivodeship-like related system|OSDU|Workbook Published/GeoPoliticalEntityType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 
 
  
@@ -149,11 +150,13 @@ Used to describe the type of geopolitical entities.
 
 # GeoPoliticalEntityType.1.0.0 Usage
 
-|Usage Kind|Target Entity|Target Property|Cardinality|
-|-----|-----|-----|-----|
-| Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoTypeID | one |
-| Referred to by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityTypeID | one |
-| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) |
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Referred to by | [AbstractGeoPoliticalContext.1.0.0](../abstract/AbstractGeoPoliticalContext.1.0.0.md) | GeoTypeID | one |  |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | GeoPoliticalEntityTypeID | one |  |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -189,5 +192,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

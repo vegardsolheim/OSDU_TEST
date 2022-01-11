@@ -39,6 +39,9 @@ abstract class "AbstractCommonResources" <<abstract>>
    class "ExistenceKind" <<reference-data>>
    "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
    "ExistenceKind" *-- "1" "AbstractReferenceType" : "allOf"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractCommonResources" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

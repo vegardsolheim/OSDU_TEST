@@ -11,13 +11,20 @@ class EntityTypeToMarkdown(object):
     LT = 'lt'
 
     def __init__(self):
-        self.entity_md = dict()
-        for md_file in Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md'):
-            name = os.path.basename(md_file).split('.')[0]
-            entity_version = os.path.basename(os.path.splitext(md_file)[0])
-            self.entity_md[entity_version] = md_file
-            if self.__is_md_version_higher_or_equal(md_file, self.entity_md.get(name, md_file)):
-                self.entity_md[name] = md_file
+        self.entity_md = {}
+        self.entity_json = {}
+        self.__build_dictionaries(self.entity_md, '*.md')
+        self.__build_dictionaries(self.entity_json, '*.json')
+
+    @staticmethod
+    def __build_dictionaries(target_dict: dict, mode: str):
+        folder = Constants.ER_FOLDER if mode == '*.md' else Constants.GENERATED_FOLDER
+        for file in Utility.find_files(folder, Constants.SCHEMA_ROOT, mode):
+            name = os.path.basename(file).split('.')[0]
+            entity_version = os.path.basename(os.path.splitext(file)[0])
+            target_dict[entity_version] = file
+            if EntityTypeToMarkdown.__is_md_version_higher_or_equal(file, target_dict.get(name, file)):
+                target_dict[name] = file
 
     @staticmethod
     def __is_md_version_higher_or_equal(this_version: str, reference_version: str):
@@ -63,3 +70,6 @@ class EntityTypeToMarkdown(object):
             entity_version = entity_version.split(Constants.SEPARATOR_UNESCAPED)[-1]
             return self.entity_md.get(entity_version)
         return None
+
+    def find_generated_for_entity(self, entity: str) -> Union[str, None]:
+        return self.entity_json.get(entity)

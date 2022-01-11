@@ -36,4 +36,6 @@ Proposals/*/ProposalTest.xlsx
 # Schema Service bootstrap loading files not to be uploaded
 /SchemaServiceBootstrap/
 
+.PairedRepositories.json
+
 .DS_Store

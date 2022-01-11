@@ -9,9 +9,21 @@ from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.SelfContainedSchema import SelfContainedSchema
 from Scripts.WorkedExamples import WorkedExamples
+from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.ExampleGenerator import ExampleGenerator
 from Scripts.ExampleValidator import ExampleValidator
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.AllSchemaProperties import AllSchemaProperties
+from Scripts.Progress import Progress
+
+
+class ExampleGeneratorArguments(object):
+    def __init__(self):
+        self.e = None
+        self.v = None
+        self.q = True
+        self.s = True
+        self.file = False
 
 
 class MainExampleGenerator(object):
@@ -21,32 +33,51 @@ class MainExampleGenerator(object):
                                         Constants.DATASET_DATA_GROUP_TYPE, Constants.SEPARATOR_UNESCAPED),
         '{}:{}:{}{}FileCollection.Generic'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
                                                   Constants.DATASET_DATA_GROUP_TYPE, Constants.SEPARATOR_UNESCAPED)]
+    RECORD_IN_CONTEXT = ''
 
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Given the generated schemas, create example records, or validate records. "
-                        "If neither -v nor -e is specified all worked example records are validated as well.")
-        parser.add_argument('-e', type=str,
-                            help='The entity name to analyze (must match a file name with the same name); '
-                                 'no argument: create examples for all concrete entities in the Generated folder.',
-                            default=None)
-        parser.add_argument('-v', type=str,
-                            help='Validate the given record. The record kind is used to determine the '
-                                 'schema to validate against unless -e defines a schema.',
-                            default=None)
-        parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
-                            default=False)
-        parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
-                            default=False)
-        arguments = parser.parse_args()
-        self.fragments = dict()
+    def __init__(self, in_app=None):
+        if in_app is None:
+            parser = argparse.ArgumentParser(
+                description="Given the generated schemas, create example records, or validate records. "
+                            "If neither -v nor -e is specified all worked example records are validated as well.")
+            parser.add_argument('-e', type=str,
+                                help='The entity name to analyze (must match a file name with the same name); '
+                                     'no argument: create examples for all concrete entities in the Generated folder.',
+                                default=None)
+            parser.add_argument('-v', type=str,
+                                help='Validate the given record. The record kind is used to determine the '
+                                     'schema to validate against unless -e defines a schema.',
+                                default=None)
+            parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
+                                default=False)
+            parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
+                                default=False)
+            parser.add_argument('-file', action='store_true', help='print file name prior to validation (default false)',
+                                default=False)
+            arguments = parser.parse_args()
+        elif isinstance(in_app, ExampleGeneratorArguments):
+            arguments = in_app
+        else:
+            arguments = ExampleGeneratorArguments()
+        AllSchemaProperties.reset()
+        ReferenceValueExamples.INITIALIZED = False
+        ReferenceValueExamples.initialize()
+        all_entities = []
+        self.fragments = {}
         if arguments.v is None and arguments.e is None:
             we = WorkedExamples()
-            for file in we.get_jsons_to_validate():
+            all_jsons = we.get_jsons_to_validate()
+            all_entities = self.__all_entities()
+            Progress.EXAMPLES_RANGE = len(all_entities) + len(all_jsons)
+            for file in all_jsons:
+                if arguments.file:
+                    print('...validating file File {}'.format(file))
                 record = Utility.load_json(file)
+                MainExampleGenerator.RECORD_IN_CONTEXT = file
                 self.__validate_one_json_record(record)
+                Progress.increment_examples()
         if arguments.e is None:
-            entities = self.__all_entities()
+            entities = all_entities
         else:
             entities = self.__selected_entities(arguments.e)
         if arguments.v is not None:
@@ -61,10 +92,12 @@ class MainExampleGenerator(object):
                 p = entity.replace('Generated', 'SelfContainedSchemas')
                 if arguments.s:
                     Utility.save_json(schema, p)
+                app = AllSchemaProperties(schema)
                 generator = ExampleGenerator(schema, entity)
                 example = generator.generate()
                 p = entity.replace('Generated', 'Examples')
                 Utility.save_json(example, p)
+                app.scan_record(example, p)
                 validator = ExampleValidator(schema, example)
                 is_ok = validator.validate()
                 if not is_ok:
@@ -72,6 +105,8 @@ class MainExampleGenerator(object):
                     Logger.log_error_or_warning(msg)
                 self.__validate_reference_manifests(entity, schema, arguments)
                 self.__validate_spatial_catalogs(entity, schema, arguments)
+                Progress.increment_examples()
+        AllSchemaProperties.report()
         Logger.report(report_spelling=False)
 
     @staticmethod
@@ -115,20 +150,17 @@ class MainExampleGenerator(object):
     @staticmethod
     def __extract_records(arguments: argparse.Namespace) -> list:
         if not os.path.isfile(arguments.v):
-            Logger.log_error_or_warning('Error: invalid record path.')
-            exit(-1)
+            Logger.error_abort('Error: invalid record path: {}'.format(str(arguments.v)))
         record = Utility.load_json(arguments.v)
-        if isinstance(record, list):
-            records = record
-        else:
-            records = [record]
-        return records
+        MainExampleGenerator.RECORD_IN_CONTEXT = arguments.v
+        return record if isinstance(record, list) else [record]
 
     @staticmethod
-    def __validate_one(path, record):
+    def __validate_one(path: str, record):
         scs = SelfContainedSchema(Utility.load_json(path), dict())
         schema = scs.create()
         record = MainExampleGenerator.__replace_curly_variables(record)
+        MainExampleGenerator.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record)
         is_ok = validator.validate()
         if is_ok:
@@ -136,6 +168,8 @@ class MainExampleGenerator(object):
                 print('Manifest schema validation passed, analysing manifest components.')
                 MainExampleGenerator.__validate_manifest(record)
             else:
+                app = AllSchemaProperties(schema)
+                app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
                 print('The record {} was successfully validated against schema {}.'.format(
                     os.path.basename(record.get(Constants.SYS_ID, 'no id')),
                     os.path.basename(path)
@@ -143,6 +177,14 @@ class MainExampleGenerator(object):
         else:
             msg = 'Error in {}; record id: {}'.format(path, record.get(Constants.SYS_ID, 'No id found'))
             Logger.log_error_or_warning(msg)
+
+    @staticmethod
+    def __match_generic_kind(schema: dict, record: dict):
+        record_kind = record.get(Constants.SYS_KIND, '')
+        schema_kind = Constants.get_kind(schema)
+        if record_kind != schema_kind:
+            parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
+            schema[Constants.PROPERTIES][Constants.SYS_ID][Constants.PATTERN] = ':'.join(parts) + '$'
 
     @staticmethod
     def __validate_manifest(manifest: dict):
@@ -176,26 +218,36 @@ class MainExampleGenerator(object):
 
     @staticmethod
     def __get_schema_path(kind: str) -> Union[str, None]:
-        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + kind.split(':')[-1]
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
         if len(paths) > 0:
             return paths[0]
+        group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        if group == Constants.DATASET_DATA_GROUP_TYPE and entity.startswith(
+            'FileCollection'
+        ):
+            entity = 'FileCollection.Generic*.*'
+        elif (
+            group == Constants.DATASET_DATA_GROUP_TYPE
+            and not entity.startswith('FileCollection')
+            and entity.startswith('File')
+        ):
+            entity = 'File.Generic*.*'
         else:
-            group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
             entity = Constants.get_generic_entity_name_for_group_type(group) + '*.*'
-            paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
-            if len(paths) > 0:
-                return paths[0]
-            Logger.log_error_or_warning('Warning: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
+        paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity)
+        if len(paths) > 0:
+            return paths[0]
+        Logger.log_error_or_warning('Warning: kind {} did not resolve into an OSDU canonical kind.'.format(kind))
         return None
 
     @staticmethod
     def __extract_entity_name(arguments, kind):
-        if arguments.e is not None:
-            entity = arguments.e.split('.')[0]
-        else:
-            entity = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        return entity
+        return (
+            arguments.e.split('.')[0]
+            if arguments.e is not None
+            else kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        )
 
     def __validate_reference_manifests(self, entity, schema, arguments: argparse.Namespace):
         if arguments.q:
@@ -285,7 +337,7 @@ class MainExampleGenerator(object):
     @staticmethod
     def __all_entities():
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT)  # all .json
-        entities = list()
+        entities = []
         for path in paths:
             schema = Utility.load_json(path)
             if isinstance(schema, dict):
@@ -300,12 +352,10 @@ class MainExampleGenerator(object):
     @staticmethod
     def __selected_entities(csv: str) -> list:
         es = csv.split(',')
-        result = list()
+        result = []
         for entity in es:
             paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
-            if len(paths) > 0:
-                result.extend(paths)
-            else:
+            if len(paths) <= 0:
                 paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '*')
-                result.extend(paths)
+            result.extend(paths)
         return result

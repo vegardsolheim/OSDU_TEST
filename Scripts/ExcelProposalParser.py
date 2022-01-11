@@ -12,7 +12,8 @@ from Scripts.ProposalSheet import ProposalSheet
 from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
-
+from Scripts.VirtualProperties import VirtualProperties
+from Scripts.Progress import Progress
 
 class ExcelProposalParser(object):
 
@@ -21,12 +22,13 @@ class ExcelProposalParser(object):
         self.parse_all = parse_all
         self.current_workbook = ''
         self.current_xlsx = ''
-        self.schema = dict()
+        self.schema = {}
         self.array_prp = None
-        self.rework = dict()
+        self.rework = {}
         self.is_side_car = False
         self.context = ''
         self.properties = None
+        self.virtual_properties = None
         self.pps = None  # proposed property sheet, parsed
         if self.parse_all:
             all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
@@ -34,16 +36,20 @@ class ExcelProposalParser(object):
         else:
             repo = LocalRepo()
             all_files = repo.find_files_to_update('.xlsx')
+        Progress.SCHEMA_RANGE += len(all_files)
         for file in all_files:
             if self.__parse_this_workbook(file):
                 self.__parse_one_proposal_file(file)
+            Progress.increment_schemas()
         self.__fix_un_versioned_references()
         self.spell.export()
 
     @staticmethod
     def __parse_this_workbook(file: str) -> bool:
-        parse_it = not os.path.basename(file).startswith('~') and ProposalConstants.PROPOSAL_TEMPLATE not in file
-        return parse_it
+        return (
+                not os.path.basename(file).startswith('~')
+                and ProposalConstants.PROPOSAL_TEMPLATE not in file
+        )
 
     def __parse_one_proposal_file(self, file: str):
         if not os.path.isfile(file):  # moved file
@@ -54,8 +60,8 @@ class ExcelProposalParser(object):
         print('Working with {}'.format(self.current_workbook))
         self.group_type = os.path.basename(os.path.dirname(file))
         wb = openpyxl.load_workbook(filename=file, data_only=True)
-        main_entities = list()
-        self.named_objects = dict()
+        main_entities = []
+        self.named_objects = {}
         sheets = self.__get_sheets_to_process(wb)
         for sheet in sheets:
             pps = ProposalSheet(wb[sheet], sheet, self.group_type)
@@ -79,11 +85,17 @@ class ExcelProposalParser(object):
             Logger.log_error_or_warning(
                 'Warning: the workbook {} does not contain the (hidden) {} '
                 'sheet.'.format(self.current_workbook, ProposalConstants.VALIDATION_SHEET))
+        if ProposalConstants.VIRTUAL_PROPERTIES_SHEET in sheets:
+            self.virtual_properties = ProposalSheet.read_entity_properties(
+                wb[ProposalConstants.VIRTUAL_PROPERTIES_SHEET])
+            sheets.remove(ProposalConstants.VIRTUAL_PROPERTIES_SHEET)
+        else:
+            self.virtual_properties = None
         return sheets
 
     def __create_main_entity(self):
-        self.properties = list()
-        self.array_prp = list()
+        self.properties = []
+        self.array_prp = []
         versions = self.pps.sem_version.split('.')
         self.sem_version = self.pps.sem_version
         self.major = versions[0]
@@ -110,11 +122,11 @@ class ExcelProposalParser(object):
                                         ' .'.format(g_xls, e_xls, g_jsn, e_jsn))
 
     def __fix_un_versioned_references(self):
-        latest_version = dict()
+        latest_version = {}
         for file in Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT):
             entity_version = os.path.basename(file)
             entity = entity_version.split('.')[0]
-            other = latest_version.get(entity, None)
+            other = latest_version.get(entity)
             if other is None:
                 other = entity_version
             if entity_version >= other:
@@ -149,20 +161,20 @@ class ExcelProposalParser(object):
         self.__create_entity_schema_header()
         sheet_group_type = self.pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                                           'None')
-        if isinstance(sheet_group_type, str):
-            container = self.__find_one_of()
-            if container is not None:
-                self.schema[Constants.ONE_OF] = container
-                return True
-            container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
-            required = self.__add_properties(obj_prp)
-            if len(required) > 0:
-                container[Constants.REQUIRED] = required
-            self.__check_side_car()
-            ok = True
-        else:
-            ok = False
-        return ok
+        if self.virtual_properties:
+            self.schema[Constants.OSDU_VIRTUAL_PROPERTIES] = self.virtual_properties.get_virtual_property_as_json()
+        if not isinstance(sheet_group_type, str):
+            return False
+        container = self.__find_one_of()
+        if container is not None:
+            self.schema[Constants.ONE_OF] = container
+            return True
+        container, obj_prp = self.__create_group_type_common_schema(sheet_group_type)
+        required = self.__add_properties(obj_prp)
+        if len(required) > 0:
+            container[Constants.REQUIRED] = required
+        self.__check_side_car()
+        return True
 
     def __check_side_car(self):
         sc = None
@@ -180,15 +192,14 @@ class ExcelProposalParser(object):
     @staticmethod
     def __side_car_from_gty_rfo(group_type: str, entity_type: str) -> Union[list, None]:
         pattern = Constants.create_pattern(group_type, entity_type)
-        result = Constants.create_relationship_decoration(pattern)
-        return result
+        return Constants.create_relationship_decoration(pattern)
 
     def __add_properties(self, prp):
-        required = list()
+        required = []
         for p in self.pps.properties:
             proposal = ProposalRecord(p, self.__validate_inclusion, self.spell, self.context)
             if proposal.is_valid() and p.get('State', 'n/a') != ProposalSheet.REJECTED:
-                schema = dict()
+                schema = {}
                 required.extend(proposal.set_record(self, schema))
                 prp[proposal.name] = schema
         return required
@@ -218,8 +229,10 @@ class ExcelProposalParser(object):
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
+        if prp_dict.get(Constants.TITLE):
+            d[Constants.TITLE] = prp_dict.get(Constants.TITLE)
         if Constants.ALL_OF not in prp_dict:
-            prp_dict[Constants.ALL_OF] = list()
+            prp_dict[Constants.ALL_OF] = []
         prp_dict[Constants.ALL_OF].append(d)
         for p in pps.properties:
             all_of = False
@@ -242,7 +255,7 @@ class ExcelProposalParser(object):
     def __create_nested_member(self, properties: dict, proposal, prp_dict: dict):
         prp_dict[Constants.PROPERTIES] = properties
         required = prp_dict.get(Constants.REQUIRED, list())
-        prp_dict[Constants.PROPERTIES][proposal.name] = dict()
+        prp_dict[Constants.PROPERTIES][proposal.name] = {}
         required.extend(proposal.set_record(self, prp_dict[Constants.PROPERTIES][proposal.name]))
         if len(required) > 0:
             prp_dict[Constants.REQUIRED] = required
@@ -325,7 +338,7 @@ class ExcelProposalParser(object):
                 all_of.append(extra)
         # append the main property container
         if len(all_of) == 0:  # skip the 'allOf'
-            self.schema[Constants.PROPERTIES] = dict()
+            self.schema[Constants.PROPERTIES] = {}
             return self.schema, self.schema[Constants.PROPERTIES]
         else:
             obj = {
@@ -342,7 +355,7 @@ class ExcelProposalParser(object):
         group_type = sheet_group_type.split('/')[0]
         sub_type = sheet_group_type.split('/')[-1]
         self.is_side_car = sub_type == Constants.SIDE_CAR
-        all_of = list()
+        all_of = []
         if group_type == 'master-data':
             if self.__must_add_abstract_master(self.current_workbook, sub_type):
                 all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
@@ -370,15 +383,14 @@ class ExcelProposalParser(object):
     def __must_add_abstract_master(entity_name: str, sub_type: str) -> bool:
         if sub_type == Constants.SIDE_CAR:
             return False
-        for slim in Constants.SLIM_MASTER_TYPES:
-            if entity_name.startswith(slim):
-                return False
-        return True
+        return not any(
+            entity_name.startswith(slim) for slim in Constants.SLIM_MASTER_TYPES
+        )
 
     def __find_all_of(self) -> list:
-        all_of = list()
-        to_delete = list()
-        for idx, value in enumerate(self.pps.properties):
+        all_of = []
+        to_delete = []
+        for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
@@ -389,7 +401,7 @@ class ExcelProposalParser(object):
                 to_delete.append(value)
             elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ALL_OF) \
                     and g_type == Constants.NESTED:
-                one = dict()
+                one = {}
                 self.import_from_sheet(one, target, False)
                 all_of.append(one)
                 to_delete.append(value)
@@ -398,26 +410,25 @@ class ExcelProposalParser(object):
         return all_of
 
     def __find_one_of(self) -> Union[list, None]:
-        one_of = list()
-        to_delete = list()
-        for idx, value in enumerate(self.pps.properties):
+        one_of = []
+        to_delete = []
+        for value in self.pps.properties:
             target = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_RFO], None)
             g_type = value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP], None)
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
-            if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
-                    and target == Constants.ABSTRACT and version:
-                one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
-                one_of.append(one)
-                to_delete.append(value)
-            elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF) \
-                    and g_type == Constants.NESTED:
-                one = dict()
-                self.import_from_sheet(one, target, False)
-                one_of.append(one)
-                to_delete.append(value)
+            if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF):
+                if target == Constants.ABSTRACT and version:
+                    one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                    one_of.append(one)
+                    to_delete.append(value)
+                elif g_type == Constants.NESTED:
+                    one = {}
+                    self.import_from_sheet(one, target, False)
+                    one_of.append(one)
+                    to_delete.append(value)
         for record in to_delete:
             self.pps.properties.remove(record)
-        if len(one_of) == 0:
+        if not one_of:
             return None
         if len(self.pps.properties) != 0:
             Logger.log_error_or_warning(
@@ -428,8 +439,10 @@ class ExcelProposalParser(object):
 
 class ProposalRecord(object):
     def __init__(self, prp: dict, inclusion_validator, spell: OsduSpellChecker, context: str):
+        self.context = context
         self.spell = spell
         self.default = None
+        self.natural_key = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
         self.title = self.__set_string(ProposalConstants.HDR_PRP_TIT)
@@ -453,6 +466,7 @@ class ProposalRecord(object):
         self.referenced_obj_version = self.__set_version_number(ProposalConstants.HDR_PRP_ROV)
         self.referenced_obj_group_type = self.__set_string(ProposalConstants.HDR_PRP_GRP)
         self.constant = self.__set_string(ProposalConstants.HDR_PRP_CON)
+        self.__decode_constant()
         self.is_derived = self.__set_string(ProposalConstants.HDR_PRP_DRV)
         self.format = self.__set_string(ProposalConstants.HDR_PRP_FMT)
         self.indexer_hint = self.__set_string(ProposalConstants.HDR_PRP_IDX, Constants.INDEXER_DEFAULT_HINT)
@@ -472,20 +486,29 @@ class ProposalRecord(object):
         return self.name != end and self.description != end and self.type != end
 
     def __decode_example(self):
-        if self.example is not None and isinstance(self.example, str):
+        if self.example is None or not isinstance(self.example, str):
+            return
+        try:
+            js = json.loads(self.example)
+            if isinstance(js, dict):
+                self.pattern = js.get(Constants.PATTERN)
+                self.default = js.get(Constants.DEFAULT)
+                if self.pattern is not None or self.default is not None:  # only then change example
+                    self.example = js.get(Constants.EXAMPLE)
+                elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
+                    self.example = js
+        except json.JSONDecodeError:
+            pass
+
+    def __decode_constant(self):
+        if self.constant is not None and isinstance(self.constant, str):
             try:
-                js = json.loads(self.example)
+                js = json.loads(self.constant)
                 if isinstance(js, dict):
-                    self.pattern = js.get(Constants.PATTERN)
-                    self.default = js.get(Constants.DEFAULT)
-                    if self.pattern is not None or self.default is not None:  # only then change example
-                        self.example = js.get(Constants.EXAMPLE)
-                    elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
-                        self.example = js
+                    self.natural_key = js.get(Constants.X_NATURAL_KEY)
+                    self.constant = js.get(Constants.CONST)
             except json.JSONDecodeError:
-                pass
-            except Exception:
-                pass
+                pass  # it was not a json, leave it
 
     def __check_spelling(self):
         errors = self.spell.check_text(self.name)
@@ -522,11 +545,10 @@ class ProposalRecord(object):
                 self.__add_nested_structure(ctx, prp_dict)
             elif self.referenced_obj_group_type == Constants.NESTED_ALL_OF:
                 self.__add_nested_structure(ctx, prp_dict, True)
+            elif self.type == Constants.ARRAY:
+                self.__add_array_items(prp_dict)
             else:
-                if self.type == Constants.ARRAY:
-                    self.__add_array_items(prp_dict)
-                else:
-                    self.create_pattern_or_dollar_ref(schema=prp_dict)
+                self.create_pattern_or_dollar_ref(schema=prp_dict)
             return self.required
 
     def __add_array_items(self, prp_dict: dict):
@@ -535,7 +557,7 @@ class ProposalRecord(object):
         else:
             prp_dict[Constants.ITEMS] = {}
             self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
-            if len(prp_dict[Constants.ITEMS]) == 0:
+            if not prp_dict[Constants.ITEMS]:
                 typ, item = self.__item_type_and_item_from_format(self.format)
                 if item is not None:
                     prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
@@ -547,13 +569,17 @@ class ProposalRecord(object):
                                      'No Property Name')))
 
     @staticmethod
-    def __item_type_and_item_from_format(format_str: str) -> Tuple[Union[str, None], Union[dict, None]]:
+    def __item_type_and_item_from_format(format_str: Union[str, None]) -> Tuple[Union[str, None], Union[dict, None]]:
         # This supports nested array(array(type)) which is not supported by the Proposal workbooks yet.
-        if format_str in ProposalConstants.PRIMITIVES:
+        if (
+                format_str in ProposalConstants.PRIMITIVES
+                or format_str is not None
+                and not format_str.startswith(Constants.ARRAY)
+        ):
             return format_str, None
         elif format_str is None:  # this is a hopeless situation
             return None, None
-        elif format_str.startswith(Constants.ARRAY):
+        else:
             typ = Constants.ARRAY
             item_typ = format_str[format_str.find("(") + 1:format_str.rfind(")")]
             item_typ, item_schema = ProposalRecord.__item_type_and_item_from_format(item_typ)
@@ -565,8 +591,6 @@ class ProposalRecord(object):
                 typ = None
                 item = None
             return typ, item
-        else:
-            return format_str, None
 
     def __add_nested_structure(self, excel_proposal_parser: ExcelProposalParser, prp_dict: dict, is_all_of=False):
         target = prp_dict
@@ -622,6 +646,8 @@ class ProposalRecord(object):
                 pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
+        if self.natural_key is not None:
+            prp_dict[Constants.X_NATURAL_KEY] = self.natural_key
         if self.attribution_authority:
             prp_dict[Constants.OSDU_ATTRIBUTION_AUTHORITY] = self.attribution_authority
         if self.attribution_publication:
@@ -671,6 +697,10 @@ class ProposalRecord(object):
             else:
                 self.__set_item_type_if_unset(schema)
                 schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
+        elif is_rfo_set or is_gty_set:  # something is incomplete - wildcards are acceptable but not empty cells
+            Logger.log_error_or_warning('Warning for {}: Incomplete relationship, only one of '
+                                        '"Related Object" and "RO Group Type" is populated for '
+                                        '{}'.format(self.context, self.name))
         if prp is not None:
             prp[self.name] = schema
 

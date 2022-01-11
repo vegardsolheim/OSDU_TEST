@@ -40,6 +40,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Example Name",
     "NameAlias": [
       {
@@ -57,9 +58,10 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "CommitDate": "2021-02-08T21:36:40-05:00",
     "CodeSpace": "Example CRS CodeSpace",
     "InformationSource": "Example CRS InformationSource",
-    "RevisionDate": "Example CRS Revision Date",
+    "RevisionDate": "2020-02-13T09:13:15.55Z",
     "Kind": "Example CRS Kind",
     "CodeAsNumber": 2,
     "CoordinateReferenceSystemType": "BoundCRS",
