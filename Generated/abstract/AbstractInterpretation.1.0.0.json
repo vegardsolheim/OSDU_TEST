@@ -11,19 +11,19 @@
     "OlderPossibleAge": {
       "type": "number",
       "title": "OlderPossibleAge",
-      "description": "Represents the older possible age for the horizon deposition. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
+      "description": "Represents the older possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
       "example": 100
     },
     "YoungerPossibleAge": {
       "type": "number",
       "title": "YoungerPossibleAge",
-      "description": "Represents the younger possible age for the horizon deposition. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
+      "description": "Represents the younger possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.",
       "example": 80
     },
     "DomainTypeID": {
       "type": "string",
       "title": "DomainTypeID",
-      "description": "Describes the domain of the horizon interpretation: Depth, Time, Mixed",
+      "description": "Describes the domain of the interpretation: Depth, Time, Mixed",
       "format": "uri-reference",
       "example": "namespace:reference-data--DomainType:Time:",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DomainType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
