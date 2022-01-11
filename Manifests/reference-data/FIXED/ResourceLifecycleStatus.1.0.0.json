@@ -25,7 +25,8 @@
         "Description": "When the ingestion process received a request to create a resource.",
         "Code": "LOADING",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "After RECEIVED, the resource records are created and the content file is placed into storage. ",
         "Code": "RECIEVED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "When the ingestion process has completed successfully.",
         "Code": "ACCEPTED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "When a resource is logically deleted from the data platform.\u00a0 This means that the data, metadata, and content file(s) should not be used. ",
         "Code": "RESCINDED",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/ResourceLifecycleStatus.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

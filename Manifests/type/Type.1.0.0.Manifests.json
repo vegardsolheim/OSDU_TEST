@@ -312,6 +312,166 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:File.Image.JPEG",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.Image.JPEG",
+        "Description": "An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.JPEG.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.JPEG:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.Image.PNG",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.Image.PNG",
+        "Description": "An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.PNG.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.PNG:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.Image.TIFF",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.Image.TIFF",
+        "Description": "An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/TIFF.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.TIFF.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.TIFF:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.Image.WorldFile",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.Image.WorldFile",
+        "Description": "An file accompanying an File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:File.OGC.GeoTIFF",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "File.OGC.GeoTIFF",
+        "Description": "File.OGC.GeoTIFF represents a standard, tagged image file format defined by the Open Geospatial Consortium. The geospatial metadata are included or 'inlined' in the file. The geospatial information includes map projection, coordinate systems, ellipsoids, datums, and everything else necessary to establish the exact spatial reference for the file.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.OGC.GeoTIFF.1.0.0.json",
+        "SchemaKind": "osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0",
+        "GroupType": "dataset",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:File.WITSML",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -396,7 +556,7 @@
       },
       "data": {
         "Name": "FileCollection.Esri.Shape",
-        "Description": "A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc._x000D__x000D_",
+        "Description": "A dataset representing a shapefile format, i.e. a collection of files with specific extensions. A shapefile is a geospatial vector data format for geographic information system (GIS) software. It is developed and regulated by Esri as a mostly open specification for data interoperability among Esri and other GIS software products. The shapefile format can spatially describe vector features: points, lines, and polygons, representing, for example, water wells, rivers, and lakes. Each item usually has attributes that describe it, such as name or properties. The role of the files in the collection is identified by the standard file extension, e.g. '.dbf', '.shp', '.shx', etc.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/FileCollection.Esri.Shape.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
@@ -504,6 +664,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ActivityPlan",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityPlan",
+        "Description": "Information about a series of planned activities.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ActivityPlan.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ActivityPlan:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ActivityTemplate",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -600,6 +795,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BHARun",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BHARun",
+        "Description": "A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BHARun.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BHARun:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Basin",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -632,6 +862,105 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BoundaryFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BoundaryFeature",
+        "Description": "An interface between two geological objects, such as horizons and faults. It is a surface object.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/BoundaryFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--BoundaryFeature:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CasingDesign",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CasingDesign",
+        "Description": "The design of the Casing in a wellbore",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/CasingDesign.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--CasingDesign:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:EvaluationPlan",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EvaluationPlan",
+        "Description": "A planned evaluation on a drilling operation",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/EvaluationPlan.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--EvaluationPlan:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Field",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -656,6 +985,70 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Field.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Field:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidsProgram",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidsProgram",
+        "Description": "Description of the fluids program design",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsProgram.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--FluidsProgram:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidsReport",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidsReport",
+        "Description": "Used to capture an analysis of the drilling mud.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/FluidsReport.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--FluidsReport:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -696,6 +1089,134 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:GeometricTargetSet",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeometricTargetSet",
+        "Description": "Targets (in the geometrical point of view) for a drilling plan",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/GeometricTargetSet.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--GeometricTargetSet:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:HoleSection",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HoleSection",
+        "Description": "A section of a wellbore of a constant diameter",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--HoleSection:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ModelFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ModelFeature",
+        "Description": "A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ModelFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ModelFeature:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:OperationsReport",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OperationsReport",
+        "Description": "Information about a series of drilling activities.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--OperationsReport:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Organisation",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -720,6 +1241,38 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Organisation.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Organisation:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PlannedCementJob",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PlannedCementJob",
+        "Description": "A single cement job description for the purpose of planning.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--PlannedCementJob:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -792,6 +1345,169 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ReferenceLevel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReferenceLevel",
+        "Description": "A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ReferenceLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--ReferenceLevel:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:Rig",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rig",
+        "Description": "Definition of a drilling rig.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Rig.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Rig:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RigUtilization",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RigUtilization",
+        "Description": "The utilization of a rig during the drilling phase of a section",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RigUtilization.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--RigUtilization:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:Risk",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Risk",
+        "Description": "Possible risk potentially encountered during the run of a drilling program or a single string run.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Risk.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--Risk:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RockVolumeFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockVolumeFeature",
+        "Description": "A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockVolumeFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--RockVolumeFeature:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Seismic2DInterpretationSet",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -814,8 +1530,8 @@
         "Name": "Seismic2DInterpretationSet",
         "Description": "A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic2DInterpretationSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -849,8 +1565,8 @@
         "Name": "Seismic3DInterpretationSet",
         "Description": "A seismic 3D interpretation survey is a collection of trace datasets with a common bin grid that are important for interpretation.  It does not comprise all of the datasets with a common bin grid, nor all of the datasets from a processing project, nor all of the datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity. Interpretation objects (horizons) are hung from an interpretation survey to give context and to derive spatial location based on the common bin grid.  Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Seismic3DInterpretationSet.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -884,8 +1600,8 @@
         "Name": "SeismicAcquisitionSurvey",
         "Description": "A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionSurvey.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicAcquisitionSurvey.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -919,8 +1635,43 @@
         "Name": "SeismicProcessingProject",
         "Description": "A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SurveyProgram",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SurveyProgram",
+        "Description": "Describes the non-contextual content of an OSDU Survey Program object.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SurveyProgram.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--SurveyProgram:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -964,6 +1715,140 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellActivityProgram",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellActivityProgram",
+        "Description": "A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellActivityProgram.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellActivityProgram:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellBarrierElementTest",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellBarrierElementTest",
+        "Description": "Describes a complete sequence to test for the Well Integrity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellBarrierElementTest.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellBarrierElementTest:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellPlanningWell",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPlanningWell",
+        "Description": "Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWell.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellPlanningWellbore",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellPlanningWellbore",
+        "Description": "A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellPlanningWellbore.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellPlanningWellbore:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:Wellbore",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -993,6 +1878,186 @@
         "GovernanceAuthorities": [
           "OSDU"
         ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellboreArchitecture",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellboreArchitecture",
+        "Description": "Describes the physical structures for a borehole",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellboreArchitecture.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellboreArchitecture:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityCode",
+        "Description": "ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), \u2026",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityLevel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityLevel",
+        "Description": "Proposed reference values: L1, L2, L3, L4, L5, L6",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityLevel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityOutcome",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityOutcome",
+        "Description": "Possible outcomes from a drilling activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityOutcome.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityOutcome:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityOutcomeDetail",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityOutcomeDetail",
+        "Description": "Detailed outcomes from a drilling activity",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityOutcomeDetail.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -1067,6 +2132,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:AdditiveType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AdditiveType",
+        "Description": "Items added to cement slurry or cement spacers, washes and fluids",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/AdditiveType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--AdditiveType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -1366,6 +2468,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:BhaStatus",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BhaStatus",
+        "Description": "The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BhaStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BhaStatus:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:BinGridDefinitionMethodType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1390,6 +2529,154 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BinGridDefinitionMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitDullCode",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitDullCode",
+        "Description": "The IADC bit dull codes",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitDullCode.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitDullCode:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitReasonPulled",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitReasonPulled",
+        "Description": "The IADC list of reasons why a bit might have been pulled",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitReasonPulled.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitReasonPulled:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BitType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BitType",
+        "Description": "The IADC list of Bit Types",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BitType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "IADC"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:BoundaryRelationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BoundaryRelationType",
+        "Description": "Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BoundaryRelationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--BoundaryRelationType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -1440,7 +2727,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CatalogMapStateType",
+      "id": "{{NAMESPACE}}:type--Type:CellShapeType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -1459,11 +2746,11 @@
         ]
       },
       "data": {
-        "Name": "CatalogMapStateType",
-        "Description": "A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported.",
+        "Name": "CellShapeType",
+        "Description": "An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CatalogMapStateType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CatalogMapStateType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CellShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CellShapeType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -1474,6 +2761,80 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:CementJobType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CementJobType",
+        "Description": "A single cement job. Possible Values: Primary, Plug, Squeeze, Unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CementJobType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CementJobType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ChronoStratigraphy",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ChronoStratigraphy",
+        "Description": "The reference value type for Chronostratigraphic classification. The purpose of chronostratigraphic classification is to organize systematically the rocks forming the Earth's crust into named units (chronostratigraphic units) that represent intervals of geologic time (geochronologic units) to serve as references in narratives about Earth history including the evolution of life. Records of this kind represent chronostratigraphic units, i.e., bodies of rocks that include all rocks representative of a specific interval of geologic time, and only this time span. Chronostratigraphic units are bounded by isochronous horizons which mark specific moments of geological time. The rank (via data.ChronostratigraphicHierarchy) and relative magnitude of the units in the chronostratigraphic hierarchy are a function of the durations they represent.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ChronoStratigraphy.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -1514,6 +2875,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTableType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnBasedTableType",
+        "Description": "ColumnBasedTableType holds the values for the various possible and non exhaustive column based table types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnBasedTableType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnBasedTableType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ColumnShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnShapeType",
+        "Description": "An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ColumnShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ColumnShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CompressionMethodType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1548,6 +2983,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ContactRoleType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ContactRoleType",
+        "Description": "Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ContactRoleType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ContactRoleType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -1773,6 +3245,44 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DepositionGeometryType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DepositionGeometryType",
+        "Description": "The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DepositionGeometryType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DepositionGeometryType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU",
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DimensionType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1881,6 +3391,80 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DomainType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DomainType",
+        "Description": "The vertical domain type of models, interpretations and representations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DomainType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DomainType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:DrillingActivityClassType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DrillingActivityClassType",
+        "Description": "The type of drilling activity classes",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DrillingActivityClassType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DrillingActivityClassType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -1996,7 +3580,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:ExternalCatalogNamespace",
+      "id": "{{NAMESPACE}}:type--Type:FacetRole",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -2015,25 +3599,26 @@
         ]
       },
       "data": {
-        "Name": "ExternalCatalogNamespace",
-        "Description": "A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups.",
+        "Name": "FacetRole",
+        "Description": "The role of a facet, e.g. maximum threshold, cumulative, surface condition, reservoir condition, oil, water, gas, condensate.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ExternalCatalogNamespace.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FacetRole:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
+          "Energistics",
           "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:ExternalUnitOfMeasure",
+      "id": "{{NAMESPACE}}:type--Type:FacetType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
         "owners": [
@@ -2052,58 +3637,21 @@
         ]
       },
       "data": {
-        "Name": "ExternalUnitOfMeasure",
-        "Description": "A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.",
+        "Name": "FacetType",
+        "Description": "Enumerations of the type of qualifier that applies to a property type to provide additional context about the nature of the property. For example, may include conditions, direction, qualifiers, or statistics. Facets are used in RESQML to provide qualifiers to existing property types, which minimizes the need to create specialized property types.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ExternalUnitOfMeasure.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FacetType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FacetType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:ExternalUnitQuantity",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "ExternalUnitQuantity",
-        "Description": "An external unit quantity definition to map to a platform standard UnitQuantity record. An ExternalUnitQuantity record can be seen as an 'alias' for the UnitQuantityID it refers to. Adding NameAliases to UnitQuantity is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ExternalUnitQuantity.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--ExternalUnitQuantity:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -2218,6 +3766,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FaultThrowType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FaultThrowType",
+        "Description": "Classification of the fault throw type, e.g. reverse, normal etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FaultThrowType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FaultThrowType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FeatureType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2255,6 +3840,303 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:FluidPhaseType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidPhaseType",
+        "Description": "The fluid phase present in a geological unit's pore space. Examples: aquifer, gas cap, oil column, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidPhaseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidPhaseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU",
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidPropertyFacetName",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidPropertyFacetName",
+        "Description": "Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidPropertyFacetName.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidPropertyFacetName:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidPropertyName",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidPropertyName",
+        "Description": "Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidPropertyName.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidPropertyName:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidRheologicalModelType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidRheologicalModelType",
+        "Description": "Mathematical model used in cement calculations",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRheologicalModelType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidRheologicalModelType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidRole",
+        "Description": "Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole Cleaning, Sweep, Completion Fluid",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FluidType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FluidType",
+        "Description": "Type of drilling or completions fluid",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FluidType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FluidType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FormationPressureTestType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FormationPressureTestType",
+        "Description": "FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/FormationPressureTestType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--FormationPressureTestType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GasReadingType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GasReadingType",
+        "Description": "Type of gas readings associated with an operations report",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GasReadingType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GasReadingType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:GeoPoliticalEntityType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2283,6 +4165,81 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeoReferencedImageType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoReferencedImageType",
+        "Description": "The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeoReferencedImageType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GeoReferencedImageType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeologicUnitShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeologicUnitShapeType",
+        "Description": "GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/GeologicUnitShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--GeologicUnitShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU",
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -2366,6 +4323,44 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:IndexableElement",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IndexableElement",
+        "Description": "IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/IndexableElement.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--IndexableElement:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics",
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:InterpolationMethod",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2400,6 +4395,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:KDirectionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KDirectionType",
+        "Description": "An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/KDirectionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--KDirectionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -2551,6 +4583,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:LithoStratigraphy",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LithoStratigraphy",
+        "Description": "Name of lithostratigraphy, regionally dependent",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithoStratigraphy.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LithoStratigraphy:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LithologyType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LithologyType",
+        "Description": "Geological description for the type of lithology",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LithologyType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LithologyType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:LogCurveBusinessValue",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -2608,14 +4714,14 @@
       },
       "data": {
         "Name": "LogCurveFamily",
-        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity",
+        "Description": "LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveFamily.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -2682,14 +4788,14 @@
       },
       "data": {
         "Name": "LogCurveType",
-        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list",
+        "Description": "LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/LogCurveType.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--LogCurveType:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "Energistics"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -2838,6 +4944,43 @@
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:MudClass",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MudClass",
+        "Description": "The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MudClass.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--MudClass:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -3029,6 +5172,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:OrderingCriteriaType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "OrderingCriteriaType",
+        "Description": "Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/OrderingCriteriaType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--OrderingCriteriaType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -3476,6 +5656,80 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:PersonnelOrganisationRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PersonnelOrganisationRole",
+        "Description": "Type of Organisational Role that a person can perform",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PersonnelOrganisationRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PersonnelServiceType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PersonnelServiceType",
+        "Description": "Type of drilling service that a person can perform",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PersonnelServiceType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PersonnelServiceType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:PetroleumSystemElementType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3513,6 +5767,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:PillarShapeType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PillarShapeType",
+        "Description": "An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PillarShapeType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PillarShapeType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:PlayType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3547,6 +5838,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PlugType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PlugType",
+        "Description": "Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PlugType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PlugType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -3809,6 +6137,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:PumpOpType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PumpOpType",
+        "Description": "Type of pump operations performed in the operations report",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PumpOpType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--PumpOpType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:QualitativeSpatialAccuracyType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3952,6 +6317,117 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ReasonTripType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ReasonTripType",
+        "Description": "BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ReasonTripType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ReasonTripType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RepresentationRole",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RepresentationRole",
+        "Description": "A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RepresentationRole.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RepresentationRole:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RepresentationType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RepresentationType",
+        "Description": "The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RepresentationType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RepresentationType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:ResourceCurationStatus",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4063,6 +6539,339 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:RigType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RigType",
+        "Description": "Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater, Jackup, Land, Platform, Semi_Submersible, Unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RigType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RigType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskCategory",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskCategory",
+        "Description": "Proposed reference values: hydraulics, mechanical, time related, wellbore stability, directional drilling, bit, equipment failure, completion, casing, other, HSE, unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskCategory.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskCategory:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskConsequenceCategory",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskConsequenceCategory",
+        "Description": "Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety\u2026",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskConsequenceCategory.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskConsequenceCategory:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskConsequenceSubCategory",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskConsequenceSubCategory",
+        "Description": "References the consequence sub-category of the risk. Possible effects arising were a risk event to occur.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskConsequenceSubCategory.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskDiscipline",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskDiscipline",
+        "Description": "Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskDiscipline.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskDiscipline:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskHierarchyLevel",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskHierarchyLevel",
+        "Description": "Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskHierarchyLevel.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskHierarchyLevel:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskResponseStatus",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskResponseStatus",
+        "Description": "Describes the status of the action such as In progress, done, cancelled\u2026",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskResponseStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskResponseStatus:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "Energistics"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskSubCategory",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskSubCategory",
+        "Description": "The reference values for risk sub-categories following the WITSML standard.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskSubCategory.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskSubCategory:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "WITSML"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RiskType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RiskType",
+        "Description": "Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/RiskType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--RiskType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SchemaFormatType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4134,6 +6943,43 @@
           "data.Name"
         ],
         "GovernanceModel": "LOCAL"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SeismicAcquisitionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicAcquisitionType",
+        "Description": "The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicAcquisitionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -4359,6 +7205,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicGatherType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicGatherType",
+        "Description": "The type of gathers represented in seismic pre-stack datasets.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicGatherType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicGatherType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "SomeAuthority"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicGeometryType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4544,6 +7427,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicReceiverType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicReceiverType",
+        "Description": "A catalog member defining a receiver type in seismic data acquisition.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicReceiverType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicReceiverType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicStackingType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4618,6 +7538,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SeismicTraceSortOrder",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SeismicTraceSortOrder",
+        "Description": "The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicTraceSortOrder.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SeismicWaveType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4642,6 +7599,80 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicWaveType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SequenceStratigraphicSchemaType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SequenceStratigraphicSchemaType",
+        "Description": "Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SequenceStratigraphicSchemaType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SequenceStratigraphySurfaceType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SequenceStratigraphySurfaceType",
+        "Description": "Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SequenceStratigraphySurfaceType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -4766,6 +7797,117 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicColumnRankUnitType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicColumnRankUnitType",
+        "Description": "The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicColumnRankUnitType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicColumnValidityAreaType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicColumnValidityAreaType",
+        "Description": "Member where the custom stratigraphic column has been produced.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicColumnValidityAreaType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicRoleType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicRoleType",
+        "Description": "The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/StratigraphicRoleType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--StratigraphicRoleType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:StringClass",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -4823,20 +7965,131 @@
       },
       "data": {
         "Name": "SurveyToolType",
-        "Description": "Used to describe The type of tool or equipment used to acquire this Directional Survey.  For example, gyroscopic, magnetic, MWD, TOTCO, acid bottle, etc. Follow OWSG reference data and support the ISCWSA survey tool definitions.",
+        "Description": "Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SurveyToolType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SurveyToolType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "ISCWSA"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TargetShape",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TargetShape",
+        "Description": "Target shape such as point, rectangular etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TargetShape.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TargetShape:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TargetType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TargetType",
+        "Description": "Target Category such as geological target or driller target",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TargetType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TargetType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TechnicalAssuranceType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TechnicalAssuranceType",
+        "Description": "The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single \"preferred\" or \"definitive\" record by comparison with other records.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TechnicalAssuranceType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TechnicalAssuranceType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -4874,6 +8127,80 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TestSubType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TestSubType",
+        "Description": "Well Barrier Element test sub-types for the barrier component being tested such as Subsea BOP interval test, Surface BOP test, Surface PCE test, Wireline PCE Test",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TestSubType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TestSubType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TestType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TestType",
+        "Description": "Well Barrier Element test types",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/TestType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--TestType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -5321,6 +8648,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ValueChainStatusType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ValueChainStatusType",
+        "Description": "Phase of the value chain where the custom stratigraphic column has been produced.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ValueChainStatusType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ValueChainStatusType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:VelocityAnalysisMethod",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5543,6 +8907,117 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WeatherType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WeatherType",
+        "Description": "Type of weather observed during the operations reporting period",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WeatherType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WeatherType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellActivityPhaseType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellActivityPhaseType",
+        "Description": "Key milestones in a well activity program, usually based on the major sections of the well or non well-related work",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellActivityPhaseType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellActivityPhaseType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:WellActivityProgramType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellActivityProgramType",
+        "Description": "Type of well activity program. Can be \"Primary\" or \"Contingency\"",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellActivityProgramType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellActivityProgramType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellInterestType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5617,6 +9092,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellSiteProductType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellSiteProductType",
+        "Description": "Type of product produced in context of the well site.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellSiteProductType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--WellSiteProductType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "osdu"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellboreTrajectoryType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5637,14 +9149,14 @@
       },
       "data": {
         "Name": "WellboreTrajectoryType",
-        "Description": "Used to describe the type of wellbore trajectories.",
+        "Description": "The general path of a wellbore from surface to target or total depth in the vertical plane.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/WellboreTrajectoryType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -5758,6 +9270,38 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ColumnBasedTable",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ColumnBasedTable",
+        "Description": "A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DataQuality",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5822,6 +9366,70 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:EarthModelInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EarthModelInterpretation",
+        "Description": "A single, consistent interpretation of an entire earth model.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/EarthModelInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--EarthModelInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:FaultInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "FaultInterpretation",
+        "Description": "Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:FaultSystem",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -5846,6 +9454,486 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GenericImage",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GenericImage",
+        "Description": "A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GenericImage:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GenericProperty",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GenericProperty",
+        "Description": "The reservoir property representation record, derived from the RESQML AbstractProperty. In RESQML, all subsurface or surface values tied to specific topological locations (or IndexableElements) in a model are carried by any concrete data object that derives from abstract property (contained in the properties package) attached to one or more representations. A representation can have several properties and provides the indexable elements for these lists of values (for more information see IndexableElement).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericProperty.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GenericProperty:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GenericRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GenericRepresentation",
+        "Description": "1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GenericRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GenericRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeoReferencedImage",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeoReferencedImage",
+        "Description": "An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeoReferencedImage.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeoReferencedImage:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeobodyBoundaryInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeobodyBoundaryInterpretation",
+        "Description": "Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeobodyInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeobodyInterpretation",
+        "Description": "One of potentially many geobody interpretations as a single consistent description of a local rock volume feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeobodyInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeobodyInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GeologicUnitOccurrenceInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GeologicUnitOccurrenceInterpretation",
+        "Description": "Interpretation of a sequence of geologic units actually observed (interpreted)  along or inside a representation, the representation can be \n\u2022\t1D such as a well or an arbitrary line\n\u2022\t2D like a cross section\n\u2022\t3D like a entire model or a group of fault blocks\nIt is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).\nAn ordering criteria indicates the reason for the order (age, apparent depth or measured depth).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GpGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GpGridRepresentation",
+        "Description": "General Purpose Grid. This Grid is the only one to be able to mix different grid representations (ijk, unstructured column layer, unstructured) into a single one without having to use grid refinement.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GpGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GpGridRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:GridConnectionSetRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "GridConnectionSetRepresentation",
+        "Description": "A list of cell (and optionally local face) connections in a grid.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/GridConnectionSetRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:HorizonInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HorizonInterpretation",
+        "Description": "Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc\u2026)",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/HorizonInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--HorizonInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:IjkGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "IjkGridRepresentation",
+        "Description": "Definition of a collection of hexahedra which are organized and indexable by means of 3 (almost orthogonal) directions and called I, J and K.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/IjkGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--IjkGridRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalBoundaryFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalBoundaryFeature",
+        "Description": "An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalBoundaryFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalModelCompoundCrs",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalModelCompoundCrs",
+        "Description": "This WPC intends to be a placeholder for storing metadata about the CRS in a Reservoir study. No attribute is present yet but could be added in next releases. The main intent is for now to be able to reference the same CRS (whatever how it is defined) from several representations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalModelCompoundCrs.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalModelFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalModelFeature",
+        "Description": "A LocalModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalModelFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalModelFeature:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:LocalRockVolumeFeature",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "LocalRockVolumeFeature",
+        "Description": "A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model, can be associated with a master-data--RockVolumeFeature for regional correlations.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/LocalRockVolumeFeature.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -5942,6 +10030,135 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/PersistedCollection.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--PersistedCollection:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:PlannedLithology",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PlannedLithology",
+        "Description": "Describes the sequence of expected lithologic intervals for the Wellbore",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/PlannedLithology.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--PlannedLithology:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RockFluidOrganizationInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockFluidOrganizationInterpretation",
+        "Description": "A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockFluidOrganizationInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:RockFluidUnitInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RockFluidUnitInterpretation",
+        "Description": "A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/RockFluidUnitInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU",
+          "Energistics"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SealedSurfaceFramework",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SealedSurfaceFramework",
+        "Description": "Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SealedSurfaceFramework.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6068,8 +10285,200 @@
         "Name": "SeismicTraceData",
         "Description": "A single logical dataset containing seismic samples.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicTraceData.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicTraceData.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicColumn",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicColumn",
+        "Description": "Representation describing the vertical location of rock units in a particular area",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicColumn.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--StratigraphicColumn:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicColumnRankInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicColumnRankInterpretation",
+        "Description": "A global hierarchy containing an ordered list of stratigraphic unit interpretations",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StratigraphicUnitInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StratigraphicUnitInterpretation",
+        "Description": "One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StratigraphicUnitInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:StructuralOrganizationInterpretation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "StructuralOrganizationInterpretation",
+        "Description": "Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/StructuralOrganizationInterpretation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SubRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SubRepresentation",
+        "Description": "An ordered list of indexable elements and/or indexable element pairs of existing representations",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/SubRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--SubRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:TimeSeries",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TimeSeries",
+        "Description": "Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TimeSeries.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--TimeSeries:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -6166,6 +10575,102 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/TubularUmbilical.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--TubularUmbilical:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnsealedSurfaceFramework",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnsealedSurfaceFramework",
+        "Description": "Unsealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnstructuredColumnLayerGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnstructuredColumnLayerGridRepresentation",
+        "Description": "Definition of a collection of polyhedra which are only organized by column.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0",
+        "GroupType": "work-product-component",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ]
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:UnstructuredGridRepresentation",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "UnstructuredGridRepresentation",
+        "Description": "Definition of a collection of polyhedra which are not organized in any dimension.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/UnstructuredGridRepresentation.1.0.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

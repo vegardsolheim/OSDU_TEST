@@ -24,7 +24,8 @@
         "Name": "Poststack Time",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces",
         "Code": "TimeMig",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Poststack Depth",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces",
         "Code": "DepthMig",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Prestack Time",
         "Description": "Imaging with approximately flat earth assumption applied to gathers",
         "Code": "PSTM",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Prestack Depth",
         "Description": "Imaging with lateral velocity gradients applied to gathers",
         "Code": "PSDM",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Poststack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm",
         "Code": "TimeMig-Kirch",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -154,7 +159,8 @@
         "Name": "Poststack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm",
         "Code": "DepthMig-Kirch",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -180,7 +186,8 @@
         "Name": "Prestack Time - Kirchhoff",
         "Description": "Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm",
         "Code": "PSTM-Kirch",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     },
     {
@@ -206,7 +213,8 @@
         "Name": "Prestack Depth - Kirchhoff",
         "Description": "Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm",
         "Code": "PSDM-Kirch",
-        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813."
+        "Source": "Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.",
+        "CommitDate": "2020-09-30T17:47:12-04:00"
       }
     }
   ]

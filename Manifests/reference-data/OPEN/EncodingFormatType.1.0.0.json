@@ -32,7 +32,8 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://tools.ietf.org/html/rfc4180",
         "AttributionRevision": "RFC 4180, October 2005",
-        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -65,7 +66,8 @@
         "Code": "text/markdown",
         "AttributionPublication": "https://tools.ietf.org/html/rfc7763",
         "AttributionRevision": "RFC 7763, March 2016",
-        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -98,7 +100,8 @@
         "Code": "text/xml",
         "AttributionPublication": "https://tools.ietf.org/html/rfc7303",
         "AttributionRevision": "RFC 7303, July 2014",
-        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -132,7 +135,8 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://www.iana.org/assignments/media-types/application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
         "AttributionRevision": "MURATA Makoto, 2011-03-16",
-        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -166,7 +170,8 @@
         "AttributionAuthority": "Esri",
         "AttributionPublication": "https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf",
         "AttributionRevision": "ESRI Shapefile Technical Description, July 1998",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -200,7 +205,8 @@
         "AttributionAuthority": "geojson.org",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc7946",
         "AttributionRevision": "RFC 7946, August 2016 (with errata)",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA b218521c."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -243,7 +249,8 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc3302.html",
         "AttributionRevision": "RFC 3302, September 2002",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -292,7 +299,8 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc2046.html",
         "AttributionRevision": "RFC 2046, November 1996",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -329,7 +337,8 @@
         "AttributionAuthority": "W3C",
         "AttributionPublication": "https://www.w3.org/TR/PNG/#A-Media-type",
         "AttributionRevision": "PNG Specification W3C, Recommendation 10 November 2003",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA d91c6796."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     },
     {
@@ -366,7 +375,8 @@
         "AttributionAuthority": "IANA",
         "AttributionPublication": "https://www.rfc-editor.org/rfc/rfc8118.html",
         "AttributionRevision": "RFC 8118, March 2017",
-        "Source": "Workbook Authoring/EncodingFormatType.1.0.0.xlsx; commit SHA e8de6951."
+        "Source": "Workbook Published/EncodingFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
+        "CommitDate": "2021-08-16T07:46:09+02:00"
       }
     }
   ]
