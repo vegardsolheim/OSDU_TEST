@@ -57,7 +57,7 @@ this phase and the order in which they should be performed.
 ## HoleSection
 
 HoleSection is a constant diameter section of the wellbore. In the worked example below, there are 3 HoleSections one of
-which can be seen [here](./master-data/HoleSection1.json).
+which can be seen below.
 
 <details>
 
