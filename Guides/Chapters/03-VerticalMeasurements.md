@@ -292,9 +292,11 @@ This scenario translates into the following record fragment:
 More complete examples are provided in context
 of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md).
 
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements)</OsduImportJSON>
+
 ```json
 {
-  "id": "partition-id:master-data--Wellbore:AB1234",
+  "id": "partition-id:master-data--Wellbore:AB1234-1",
   "kind": "osdu:wks:master-data--Wellbore:1.0.0",
   "data": {
     "VerticalMeasurements": [
@@ -333,6 +335,14 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "EffectiveDateTime": "2019-11-16"
       }
     ]
+  },
+  "acl": {
+    "owners": [],
+    "viewers": []
+  },
+  "legal": {
+    "legaltags": [],
+    "otherRelevantDataCountries": []
   }
 }
 ```
@@ -348,21 +358,15 @@ like this snippet:
 A more complete worked example record can
 be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md).
 
+<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing a VerticalReferenceID "KB-Reentry"](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceByName.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
+
 ```json
 {
-  "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
   "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:AB1234:",
     "VerticalMeasurement": {
       "VerticalReferenceID": "KB-Reentry"
-    },
-    "Markers": [
-      {
-        "MarkerName": "OWC",
-        "MarkerMeasuredDepth": 12110.0
-      }
-    ]
+    }
   }
 }
 ```
@@ -384,25 +388,18 @@ recorded within the marker:
 <details>
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
+<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing an explicit VerticalMeasurment](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceExplicit.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
 ```json
 {
-  "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
   "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:AB1234:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original"
-    },
-    "Markers": [
-      {
-        "MarkerName": "OWC",
-        "MarkerMeasuredDepth": 12110.0
-      }
-    ]
+    }
   }
 }
 ```
