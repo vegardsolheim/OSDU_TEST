@@ -29,8 +29,15 @@ details on the multiple phases in this WellActivityProgram. At the Phase level t
 to accomplish the objective of this phase. In addition, you also have links to the objects that hold the information on
 the planned BHA Runs, Planned Lithology you intend to drill through, any Cementjobs planned, the fluid plan for the
 program, any evaluation tests planned and any WellBarrierEvaluation tests that are planned as part of this
-ActivityProgram. In the worked example you can see [here](./master-data/WellActivityProgram.json) this
-WellActivityProgram has all the activities consolidated into 1 phase which has 4 BHARuns planned.
+ActivityProgram. In the worked example below, you can see this WellActivityProgram has all the activities consolidated into 1 phase which has 4 BHARuns planned.
+
+<details>
+
+<summary markdown="span">WellActivityProgram Example Record</summary>
+
+<OsduImportJSON>[WellActivityProgram Example Record](./master-data/WellActivityProgram.json)</OsduImportJSON>
+
+</details>
 
 ## ActivityPlan
 

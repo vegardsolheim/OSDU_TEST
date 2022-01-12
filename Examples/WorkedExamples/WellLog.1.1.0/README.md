@@ -74,25 +74,25 @@ The purpose of the changes were
 
 <details>
 
-<summary markdown="span">Depth Indexed Well Log Example Record</summary>
+<summary markdown="span">Depth Indexed WellLog Example Record</summary>
 
-<OsduImportJSON>[Depth Indexed Well Log Example Record](WellLog.in-depth.json)</OsduImportJSON>
-
-</details>
-
-<details>
-
-<summary markdown="span">Elapsed Time Indexed Well Log Example Record</summary>
-
-<OsduImportJSON>[Elapsed Time Indexed Well Log Example Record](WellLog.in-elapsed-time.json)</OsduImportJSON>
+<OsduImportJSON>[Depth Indexed WellLog Example Record](WellLog.in-depth.json)</OsduImportJSON>
 
 </details>
 
 <details>
 
-<summary markdown="span">Seismic Time Indexed Well Log Example Record</summary>
+<summary markdown="span">Elapsed Time Indexed WellLog Example Record</summary>
 
-<OsduImportJSON>[Seismic Time Indexed Well Log Example Record](WellLog.in-seismic-time.json)</OsduImportJSON>
+<OsduImportJSON>[Elapsed Time Indexed WellLog Example Record](WellLog.in-elapsed-time.json)</OsduImportJSON>
+
+</details>
+
+<details>
+
+<summary markdown="span">Seismic Time Indexed WellLog Example Record</summary>
+
+<OsduImportJSON>[Seismic Time Indexed WellLog Example Record](WellLog.in-seismic-time.json)</OsduImportJSON>
 
 </details>
 
