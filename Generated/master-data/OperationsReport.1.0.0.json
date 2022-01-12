@@ -2555,14 +2555,14 @@
                     "type": "string",
                     "title": "Product Type",
                     "description": "High Level cost category qualifier",
-                    "example": "namespace:reference-data--ProductType:cement:",
+                    "example": "namespace:reference-data--WellSiteProductType:cement:",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellSiteProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
                         "GroupType": "reference-data",
-                        "EntityType": "ProductType"
+                        "EntityType": "WellSiteProductType"
                       }
                     ]
                   }

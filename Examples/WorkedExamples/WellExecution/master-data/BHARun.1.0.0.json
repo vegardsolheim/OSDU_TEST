@@ -1,7 +1,7 @@
 {
 
   "id": "osdu:master-data--BHARun:dc718ede-76e5-41df-9ddd-2d396819c6d4",
-  "kind": "default-dev-sis-internal-hq:well-delivery:bharun:1.0.0",
+  "kind": "osdu:wks:master-data--BHARun:1.0.0",
   "version": 1641486899513,
   "legal": {
     "legaltags": [

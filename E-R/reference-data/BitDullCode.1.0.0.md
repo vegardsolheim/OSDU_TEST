@@ -95,40 +95,40 @@ The IADC bit dull codes
 
 # Reference Values for BitDullCode.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 27 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--BitDullCode:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|BC|BC|BC|Broken Cone|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|BT|BT|BT|Broken teeth/cutters|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|BU|BU|BU|Balled Up|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|CC|CC|CC|Cracked Cone|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|CD|CD|CD|Cone Dragged|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|CI|CI|CI|Cone Interference|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|CR|CR|CR|Cored|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|CT|CT|CT|Chipped Teeth|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|ER|ER|ER|Erosion|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|FC|FC|FC|Flat Crested Wear|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|HC|HC|HC|Heat Checking|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|JD|JD|JD|Junk Damage|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|LC|LC|LC|Lost Cone|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|LN|LN|LN|Lost Nozzle|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|LT|LT|LT|Lost Teeth/Cutters|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|NO|NO|NO|No Dull/No Other Wear|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|OC|OC|OC|Off-Center Wear|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|PB|PB|PB|Pinched Bit|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|PN|PN|PN|Plugged Nozzle|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|RG|RG|RG|Rounded Gauge|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|RO|RO|RO|Ring Out|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|SD|SD|SD|Shirttail Damage|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|SS|SS|SS|Self-Sharpening Wear|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|TR|TR|TR|Tracking|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|WO|WO|WO|WashOut on Bit|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|WT|WT|WT|Worn Teeth/Cutters|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Authoring/BitDullCode.1.0.0.xlsx; commit SHA 9da5da84.|2021-12-14T17:39:01-06:00|
+|BC|BC|BC|Broken Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|BT|BT|BT|Broken teeth/cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|BU|BU|BU|Balled Up|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CC|CC|CC|Cracked Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CD|CD|CD|Cone Dragged|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CI|CI|CI|Cone Interference|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CR|CR|CR|Cored|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|CT|CT|CT|Chipped Teeth|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|ER|ER|ER|Erosion|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|FC|FC|FC|Flat Crested Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|HC|HC|HC|Heat Checking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|JD|JD|JD|Junk Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LC|LC|LC|Lost Cone|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LN|LN|LN|Lost Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|LT|LT|LT|Lost Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|NO|NO|NO|No Dull/No Other Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|OC|OC|OC|Off-Center Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PB|PB|PB|Pinched Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|PN|PN|PN|Plugged Nozzle|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|RG|RG|RG|Rounded Gauge|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|RO|RO|RO|Ring Out|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|SD|SD|SD|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|SS|SS|SS|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|TR|TR|TR|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WO|WO|WO|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WT|WT|WT|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
