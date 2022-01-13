@@ -49,6 +49,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractSample:1.0.0](abstract/AbstractSample.1.0.0.md)|SampleStorageLocations[]|flattened|-|
+|&rarr; [osdu:wks:AbstractSample:1.0.0](abstract/AbstractSample.1.0.0.md)|SampleRemarks[]|flattened|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
@@ -162,6 +164,15 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Core:1.0.0](master-data/Core.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Core:1.0.0](master-data/Core.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Core:1.0.0](master-data/Core.1.0.0.md)|data.CoreStorageLocations[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Core:1.0.0](master-data/Core.1.0.0.md)|data.CoreRemarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--Core:1.0.0](master-data/Core.1.0.0.md)|data.CoreSections[]|flattened|-|
+|&rarr; [osdu:wks:master-data--CoreInterval:1.0.0](master-data/CoreInterval.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--CoreInterval:1.0.0](master-data/CoreInterval.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--CoreSample:1.0.0](master-data/CoreSample.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--CoreSample:1.0.0](master-data/CoreSample.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
@@ -176,6 +187,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md)|data.FieldNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--FluidSample:1.0.0](master-data/FluidSample.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidSample:1.0.0](master-data/FluidSample.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--FluidSample:1.0.0](master-data/FluidSample.1.0.0.md)|data.SampleStorageLocations[]|flattened|-|
+|&rarr; [osdu:wks:master-data--FluidSample:1.0.0](master-data/FluidSample.1.0.0.md)|data.SampleRemarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md)|data.FluidIntervals[]|object (default)|-|
@@ -255,8 +270,29 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md)|data.Mitigations[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md)|data.Mitigations[].Responsibles[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Risk:1.0.0](master-data/Risk.1.0.0.md)|data.RiskResponsibles[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleAliases[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleStorageLocations[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleRemarks[]|flattened|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [osdu:wks:master-data--RockStorageFacility:1.0.0](master-data/RockStorageFacility.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--RockVolumeFeature:1.0.0](master-data/RockVolumeFeature.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--RockVolumeFeature:1.0.0](master-data/RockVolumeFeature.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--Sample:1.0.0](master-data/Sample.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
@@ -432,6 +468,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.ConcatenatedTransformations[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.Usages[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoreAnalysisType:1.0.0](reference-data/CoreAnalysisType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CorePlugType:1.0.0](reference-data/CorePlugType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CorePreservationType:1.0.0](reference-data/CorePreservationType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoreSampleType:1.0.0](reference-data/CoreSampleType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoreType:1.0.0](reference-data/CoreType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoringFluidType:1.0.0](reference-data/CoringFluidType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--Currency:1.0.0](reference-data/Currency.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveIndexDimensionType:1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--DataRulePurposeType:1.0.0](reference-data/DataRulePurposeType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -508,6 +550,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PillarShapeType:1.0.0](reference-data/PillarShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PlayType:1.0.0](reference-data/PlayType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--PlugType:1.0.0](reference-data/PlugType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--PressureMeasurementType:1.0.0](reference-data/PressureMeasurementType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProcessingParameterType:1.0.0](reference-data/ProcessingParameterType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProjectRole:1.0.0](reference-data/ProjectRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ProjectStateType:1.0.0](reference-data/ProjectStateType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -535,6 +578,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--RiskResponseStatus:1.0.0](reference-data/RiskResponseStatus.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskSubCategory:1.0.0](reference-data/RiskSubCategory.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RiskType:1.0.0](reference-data/RiskType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RockSampleAnalysisFluidType:1.0.0](reference-data/RockSampleAnalysisFluidType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0](reference-data/RockSampleAnalysisMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RockSampleAnalysisType:1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--RockSampleType:1.0.0](reference-data/RockSampleType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SchemaFormatType:1.0.0](reference-data/SchemaFormatType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SectionType:1.0.0](reference-data/SectionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--SeismicAcquisitionType:1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -627,6 +674,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.Columns[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.ColumnValues[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--CoreAnalysis:1.0.0](work-product-component/CoreAnalysis.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CoreAnalysis:1.0.0](work-product-component/CoreAnalysis.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--CoreAnalysis:1.0.0](work-product-component/CoreAnalysis.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--CoreAnalysis:1.0.0](work-product-component/CoreAnalysis.1.0.0.md)|data.Measurements[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -721,6 +772,11 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.Analyses[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--RockSampleAnalysis:1.0.0](work-product-component/RockSampleAnalysis.1.0.0.md)|data.Analyses[].AnalysisSpecifications[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0](work-product-component/SealedSurfaceFramework.1.0.0.md)|data.LineageAssertions[]|flattened|-|

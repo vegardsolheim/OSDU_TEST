@@ -94,6 +94,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
