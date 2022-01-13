@@ -126,6 +126,12 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
+    "kind": "reference-data--CatalogMapStateType:1.0.0",
+    "Key": "CatalogMapStateType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json",
+    "LastCommitDate": "2021-10-06T20:14:53+02:00"
+  },
+  {
     "kind": "reference-data--CellShapeType:1.0.0",
     "Key": "CellShapeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/CellShapeType.1.0.0.json",
@@ -154,11 +160,6 @@
     "Key": "ChronoStratigraphy.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ChronoStratigraphy.1.0.0.json",
     "LastCommitDate": "2021-12-19T16:15:13+01:00"
-  },
-  {
-    "kind": "reference-data--CatalogMapStateType:1.0.0",
-    "Key": "CatalogMapStateType.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json"
   },
   {
     "kind": "reference-data--CollectionPurpose:1.0.0",
@@ -301,17 +302,20 @@
   {
     "kind": "reference-data--ExternalCatalogNamespace:1.0.0",
     "Key": "ExternalCatalogNamespace.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json"
+    "FileName": "Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json",
+    "LastCommitDate": "2021-10-10T12:23:24+02:00"
   },
   {
     "kind": "reference-data--ExternalUnitQuantity:1.0.0",
     "Key": "ExternalUnitQuantity.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json"
+    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json",
+    "LastCommitDate": "2021-10-16T11:43:54+02:00"
   },
   {
     "kind": "reference-data--ExternalUnitOfMeasure:1.0.0",
     "Key": "ExternalUnitOfMeasure.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json"
+    "FileName": "Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json",
+    "LastCommitDate": "2021-10-30T17:48:01+02:00"
   },
   {
     "kind": "reference-data--FacilityEventType:1.0.0",
