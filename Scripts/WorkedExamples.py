@@ -16,11 +16,12 @@ class WorkedExamples(object):
     RECORDS = 'records'
     READMES = 'readmes'
     INVENTORY = None
-    INVENTORY_PATH = os.path.join(*Constants.WORKED_EXAMPLES_FOLDER, INVENTORY_JSON)
+    INVENTORY_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.WORKED_EXAMPLES_FOLDER, INVENTORY_JSON)
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
-    ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+    ENTITY_TYPE_TO_MD = {} # EntityTypeToMarkdown()
 
     def __init__(self):
+        WorkedExamples.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
         self.kinds = {}
         self.mds = []
 
@@ -122,7 +123,7 @@ class WorkedExamples(object):
     def __get_readme_referenced_kinds(md_path: str) -> list:
         result = []
         if os.path.isfile(md_path):
-            with open(md_path) as f:
+            with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
             links = dict(WorkedExamples.INLINE_LINK_RE.findall(content))
             for key, value in links.items():

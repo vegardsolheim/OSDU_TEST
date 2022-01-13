@@ -1,0 +1,429 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+package "WellBarrierElementTest.1.0.0 Entity" <<rectangle>>
+{
+abstract class "Abstraction of Project" <<Project>>
+"Abstraction of Project" <|-- "WellBarrierElementTest"
+class "WellBarrierElementTest" <<master-data>>
+   note top of "WellBarrierElementTest" : Class evaluated\nin this E-R diagram
+   abstract class "AbstractMaster" <<abstract>>
+   abstract class "AbstractAliasNames" <<abstract>>
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
+   class "CoordinateReferenceSystem" <<reference-data>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   class "CoordinateTransformation" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
+   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
+   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   class "UnitOfMeasure" <<reference-data>>
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
+   class "UnitQuantity" <<reference-data>>
+   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
+   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
+   class "Basin" <<master-data>>
+   "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
+   "Basin" *-- "1" "AbstractMaster" : "allOf"
+   "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
+   "Basin" --> "1" "Basin" : "ParentBasinID"
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoFieldContext" : "oneOf"
+   class "Field" <<master-data>>
+   "AbstractGeoFieldContext" --> "1" "Field" : "FieldID"
+   "Field" *-- "1" "AbstractMaster" : "allOf"
+   "Field" *-- "*" "AbstractAliasNames" : "FieldNameAliases[]"
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPlayContext" : "oneOf"
+   class "Play" <<master-data>>
+   "AbstractGeoPlayContext" --> "1" "Play" : "PlayID"
+   "Play" *-- "1" "AbstractMaster" : "allOf"
+   "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoProspectContext" : "oneOf"
+   class "Prospect" <<master-data>>
+   "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
+   "Prospect" *-- "1" "AbstractMaster" : "allOf"
+   "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   abstract class "AbstractGeoBasinContext" <<abstract>>
+   abstract class "AbstractGeoFieldContext" <<abstract>>
+   abstract class "AbstractGeoPlayContext" <<abstract>>
+   abstract class "AbstractGeoProspectContext" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   abstract class "AbstractProject" <<abstract>>
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
+   class "Currency" <<reference-data>>
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
+   class "Agreement" <<master-data>>
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
+   "Agreement" *-- "1" "AbstractMaster" : "allOf"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties[]"
+   class "any-group-type/AnyObject" <<any-group-type>>
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "AbstractProject" --> "1" "Organisation" : "Operator"
+   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
+   class "ProjectRole" <<reference-data>>
+   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
+   "WellBarrierElementTest" *-- "1" "AbstractMaster" : "allOf"
+   "WellBarrierElementTest" *-- "1" "AbstractProject" : "allOf"
+   class "RigUtilization" <<master-data>>
+   "WellBarrierElementTest" --> "1" "RigUtilization" : "RigUtilizationID"
+   "RigUtilization" *-- "1" "AbstractMaster" : "allOf"
+   "RigUtilization" *-- "1" "AbstractProject" : "allOf"
+   class "HoleSection" <<master-data>>
+   "RigUtilization" --> "1" "HoleSection" : "HoleSectionId"
+   "HoleSection" *-- "1" "AbstractMaster" : "allOf"
+   class "Wellbore" <<master-data>>
+   "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   class "GeologicalFormation" <<reference-data>>
+   "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
+   "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "Rig" <<master-data>>
+   "RigUtilization" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
+   class "WellPlanningWellbore" <<master-data>>
+   "WellBarrierElementTest" --> "1" "WellPlanningWellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
+   class "WellPlanningWell" <<master-data>>
+   "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
+   "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"
+   "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
+   class "SurveyProgram" <<master-data>>
+   "WellPlanningWellbore" --> "*" "SurveyProgram" : "SurveyProgramIDs[]"
+   "SurveyProgram" *-- "1" "AbstractMaster" : "allOf"
+   "SurveyProgram" *-- "1" "AbstractProject" : "allOf"
+   "SurveyProgram" --> "1" "Wellbore" : "WellboreID"
+   "SurveyProgram" --> "*" "Organisation" : "SurveySections[].SurveyCompanyID"
+   class "GeometricTargetSet" <<master-data>>
+   "WellPlanningWellbore" --> "1" "GeometricTargetSet" : "TargetID"
+   "GeometricTargetSet" *-- "1" "AbstractMaster" : "allOf"
+   "GeometricTargetSet" --> "1" "Wellbore" : "WellboreID"
+   "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets[].Location"
+   class "TargetShape" <<reference-data>>
+   "GeometricTargetSet" --> "*" "TargetShape" : "Targets[].Geometry.Shape"
+   "GeometricTargetSet" *-- "*" "AbstractSpatialLocation" : "Targets[].Geometry.GeometrySections[].Location"
+   class "WellboreMarkerSet" <<work-product-component>>
+   "WellPlanningWellbore" --> "1" "WellboreMarkerSet" : "WellboreMarkerSetID"
+   "WellboreMarkerSet" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreMarkerSet" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreMarkerSet" --> "1" "Wellbore" : "WellboreID"
+   "WellboreMarkerSet" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "WellboreMarkerSet" --> "*" "UnitOfMeasure" : "AvailableMarkerProperties[].MarkerPropertyUnitID"
+   class "PlannedLithology" <<work-product-component>>
+   "WellPlanningWellbore" --> "1" "PlannedLithology" : "PlannedLithologyID"
+   "PlannedLithology" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PlannedLithology" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "PlannedLithology" --> "1" "WellPlanningWell" : "WellID"
+   "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
+   "WellPlanningWellbore" --> "1" "HoleSection" : "HoleSectionID"
+   class "PPFGDataset" <<work-product-component>>
+   "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
+   "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PPFGDataset" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "PPFGDataset" --> "1" "Well" : "WellID"
+   "PPFGDataset" --> "1" "Wellbore" : "WellboreID"
+   "PPFGDataset" --> "1" "Organisation" : "ServiceCompanyID"
+   "PPFGDataset" --> "1" "WellboreTrajectory" : "ReferenceWellTrajectoryID"
+   "PPFGDataset" --> "*" "Wellbore" : "OffsetWellboreIDs[]"
+   "PPFGDataset" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "PPFGCurveMainFamily" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveMainFamily" : "Curves[].CurveMainFamilyID"
+   class "PPFGCurveFamily" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveFamily" : "Curves[].CurveFamilyID"
+   class "PPFGCurveMnemonic" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveMnemonic" : "Curves[].CurveFamilyMnemonicID"
+   class "PPFGCurveProbability" <<reference-data>>
+   "PPFGDataset" --> "*" "PPFGCurveProbability" : "Curves[].CurveProbabilityID"
+   "PPFGDataset" --> "*" "UnitOfMeasure" : "Curves[].CurveUOM"
+   "WellPlanningWellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "LithoStratigraphy" <<reference-data>>
+   "PlannedLithology" --> "*" "LithoStratigraphy" : "GeologyIntervals[].LithostratigraphicIDs[]"
+   class "ChronoStratigraphy" <<reference-data>>
+   "PlannedLithology" --> "*" "ChronoStratigraphy" : "GeologyIntervals[].ChronostratigraphicIDs[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
+   "PlannedLithology" --> "*" "WellboreTrajectory" : "GeologyIntervals[].ReferenceWellboreTrajectoryID"
+   class "WellActivityProgram" <<master-data>>
+   "WellBarrierElementTest" --> "1" "WellActivityProgram" : "WellActivityProgramID"
+   "WellActivityProgram" *-- "1" "AbstractMaster" : "allOf"
+   "WellActivityProgram" *-- "1" "AbstractProject" : "allOf"
+   "WellActivityProgram" --> "1" "Rig" : "RigID"
+   class "Risk" <<master-data>>
+   "WellActivityProgram" --> "*" "Risk" : "RiskIDs[]"
+   "Risk" *-- "1" "AbstractMaster" : "allOf"
+   class "RiskResponseStatus" <<reference-data>>
+   "Risk" --> "*" "RiskResponseStatus" : "Preventions[].Status"
+   abstract class "AbstractContact" <<abstract>>
+   "Risk" *-- "*" "AbstractContact" : "Preventions[].Responsibles[]"
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
+   class "RiskConsequenceCategory" <<reference-data>>
+   "Risk" --> "1" "RiskConsequenceCategory" : "ConsequenceCategoryID"
+   class "RiskConsequenceSubCategory" <<reference-data>>
+   "Risk" --> "1" "RiskConsequenceSubCategory" : "ConsequenceSubCategoryID"
+   "RiskConsequenceSubCategory" --> "1" "RiskConsequenceCategory" : "RiskConsequenceCategoryID"
+   class "RiskHierarchyLevel" <<reference-data>>
+   "Risk" --> "1" "RiskHierarchyLevel" : "RiskHierarchyLevelID"
+   class "RiskCategory" <<reference-data>>
+   "Risk" --> "1" "RiskCategory" : "RiskCategoryID"
+   class "RiskSubCategory" <<reference-data>>
+   "Risk" --> "1" "RiskSubCategory" : "RiskSubCategoryID"
+   "RiskSubCategory" --> "1" "RiskCategory" : "RiskCategoryID"
+   class "RiskDiscipline" <<reference-data>>
+   "Risk" --> "1" "RiskDiscipline" : "RiskDisciplineID"
+   "Risk" --> "*" "RiskResponseStatus" : "Mitigations[].Status"
+   "Risk" *-- "*" "AbstractContact" : "Mitigations[].Responsibles[]"
+   "Risk" --> "1" "Organisation" : "AffectedPersonnel"
+   "Risk" *-- "*" "AbstractContact" : "RiskResponsibles[]"
+   class "PersistedCollection" <<work-product-component>>
+   "Risk" --> "1" "PersistedCollection" : "RelatedRiskSetID"
+   "PersistedCollection" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PersistedCollection" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "master-data/AnyObject" <<master-data>>
+   "PersistedCollection" --> "*" "master-data/AnyObject" : "MemberIDs[]"
+   class "reference-data/AnyObject" <<reference-data>>
+   "PersistedCollection" --> "*" "reference-data/AnyObject" : "MemberIDs[]"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "PersistedCollection" --> "*" "work-product-component/AnyObject" : "MemberIDs[]"
+   class "work-product/AnyObject" <<work-product>>
+   "PersistedCollection" --> "*" "work-product/AnyObject" : "MemberIDs[]"
+   class "CollectionPurpose" <<reference-data>>
+   "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
+   "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
+   "Risk" --> "1" "Wellbore" : "WellboreID"
+   class "ActivityPlan" <<master-data>>
+   "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
+   "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"
+   "ActivityPlan" *-- "1" "AbstractProject" : "allOf"
+   "ActivityPlan" --> "1" "Wellbore" : "WellboreID"
+   class "ActivityCode" <<reference-data>>
+   "ActivityPlan" --> "*" "ActivityCode" : "WellPlanningActivities[].ActivityCodeID"
+   class "ActivityLevel" <<reference-data>>
+   "ActivityCode" --> "1" "ActivityLevel" : "ActivityLevelID"
+   "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].ProductiveTimeStatistics[].ProbabilityTypeID"
+   "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].NonProductiveTimeStatistics[].ProbabilityTypeID"
+   "ActivityPlan" --> "*" "PPFGCurveProbability" : "WellPlanningActivities[].RateOfPenetrationStatistics[].ProbabilityTypeID"
+   "ActivityPlan" --> "*" "ActivityLevel" : "WellPlanningActivities[].ActivityLevel"
+   "ActivityPlan" --> "*" "Risk" : "WellPlanningActivities[].RiskIDs[]"
+   "WellActivityProgram" --> "*" "Wellbore" : "Phases[].WellboreID"
+   "WellActivityProgram" --> "*" "Risk" : "Phases[].RiskIDs[]"
+   class "BHARun" <<master-data>>
+   "WellActivityProgram" --> "*" "BHARun" : "Phases[].BHARunIDs[]"
+   "BHARun" *-- "1" "AbstractMaster" : "allOf"
+   "BHARun" *-- "1" "AbstractProject" : "allOf"
+   "BHARun" --> "1" "Wellbore" : "WellboreID"
+   class "TubularAssembly" <<work-product-component>>
+   "BHARun" --> "1" "TubularAssembly" : "TubularID"
+   "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TubularAssembly" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "TubularAssembly" --> "1" "Wellbore" : "ParentWellboreID"
+   "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
+   class "StringClass" <<reference-data>>
+   "TubularAssembly" --> "1" "StringClass" : "StringClassID"
+   "BHARun" --> "1" "HoleSection" : "HoleSectionID"
+   class "BhaStatus" <<reference-data>>
+   "BHARun" --> "1" "BhaStatus" : "StatusBhaID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MinimumTorqueOnBottom.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.MaximumRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.MinimumRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.RecommendedRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMaximumRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleMinimumRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.RPMGroup.DownHoleRecommendedRPM.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.MaximumROP.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.MinimumROP.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.ROPGroup.RecommendedROP.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.MaximumWOB.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.MinimumWOB.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.WOBGroup.RecommendedWOB.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MaximumFlowratePump.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.MinimumFlowratePump.Point[].PointsSources[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].ValueUnitID"
+   "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID"
+   class "MudClass" <<reference-data>>
+   "BHARun" --> "*" "MudClass" : "DrillingParams[].MudClass"
+   "WellActivityProgram" --> "*" "PlannedLithology" : "Phases[].PlannedLithologyIDs[]"
+   class "PlannedCementJob" <<master-data>>
+   "WellActivityProgram" --> "*" "PlannedCementJob" : "Phases[].PlannedCementJobIDs[]"
+   "PlannedCementJob" *-- "1" "AbstractMaster" : "allOf"
+   "PlannedCementJob" --> "1" "WellPlanningWellbore" : "WellboreID"
+   "PlannedCementJob" --> "1" "TubularAssembly" : "WorkStringID"
+   "PlannedCementJob" --> "1" "Organisation" : "ContractorID"
+   "PlannedCementJob" --> "1" "TubularAssembly" : "TubularAssemblyID"
+   class "WellboreArchitecture" <<master-data>>
+   "PlannedCementJob" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
+   "WellboreArchitecture" *-- "1" "AbstractMaster" : "allOf"
+   "WellboreArchitecture" --> "1" "Wellbore" : "WellboreID"
+   "WellboreArchitecture" --> "*" "HoleSection" : "HoleSectionIDs[]"
+   "WellboreArchitecture" --> "*" "TubularAssembly" : "InstalledTubulars[].TubularAssemblyID"
+   class "TubularComponent" <<work-product-component>>
+   "PlannedCementJob" --> "1" "TubularComponent" : "CementToolTubularComponentID"
+   "TubularComponent" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TubularComponent" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "TubularComponent" --> "1" "Wellbore" : "ParentWellboreID"
+   "TubularComponent" --> "1" "TubularAssembly" : "ParentAssemblyID"
+   "TubularComponent" --> "1" "Organisation" : "ManufacturerID"
+   "TubularComponent" --> "1" "Organisation" : "SupplierID"
+   class "TubularComponentGrade" <<reference-data>>
+   "TubularComponent" --> "1" "TubularComponentGrade" : "TubularComponentTubingGradeID"
+   class "EvaluationPlan" <<master-data>>
+   "WellActivityProgram" --> "*" "EvaluationPlan" : "Phases[].EvaluationPlanID"
+   "EvaluationPlan" *-- "1" "AbstractMaster" : "allOf"
+   "EvaluationPlan" *-- "1" "AbstractProject" : "allOf"
+   "EvaluationPlan" --> "*" "HoleSection" : "ReservoirEvaluations[].HoleSectionID"
+   "EvaluationPlan" --> "1" "Wellbore" : "WellboreID"
+   "WellActivityProgram" --> "*" "WellboreArchitecture" : "Phases[].WellboreArchitectureID"
+   class "WellBarrierElementTest" <<master-data>>
+   "WellActivityProgram" --> "*" "WellBarrierElementTest" : "Phases[].WellBarrierElementTestID"
+   "WellBarrierElementTest" --> "1" "WellboreArchitecture" : "WellboreArchitectureID"
+   class "Document" <<work-product-component>>
+   "WellBarrierElementTest" --> "*" "Document" : "TestSteps[].SchematicID"
+   "Document" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "Document" *-- "1" "AbstractWorkProductComponent" : "allOf"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

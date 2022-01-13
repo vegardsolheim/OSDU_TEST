@@ -55,5 +55,5 @@ class SemanticVersionComparison(object):
         for i in range(-4, -1):
             versions_s.append(parts[i])
             versions.append(int(parts[i]))
-        entity_name = '.'.join(parts[0:-4])
+        entity_name = '.'.join(parts[:-4])
         return entity_name, versions, versions_s

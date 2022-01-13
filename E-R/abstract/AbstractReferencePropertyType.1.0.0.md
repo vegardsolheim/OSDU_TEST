@@ -6,6 +6,7 @@
 # AbstractReferencePropertyType [Status: Accepted]
 The purpose of this schema is best understood in the context of a columnar dataset: the AbstractReferencePropertyType describes a column in a columnar dataset by declaring its value type (number, string), a UnitQuantity if the value type is a number, a kind if the string value is actually a relationship to a e.g. reference-data type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferencePropertyType:1.0.0`
+* **Superseded by** &rarr; [`osdu:wks:AbstractReferencePropertyType:1.1.0`](AbstractReferencePropertyType.1.1.0.md)
 * Link to &rarr; [Proposal workbook AbstractReferencePropertyType.1.0.0.xlsx](../../Proposals/abstract/AbstractReferencePropertyType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractReferencePropertyType.1.0.0.json](../../Authoring/abstract/AbstractReferencePropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferencePropertyType.1.0.0.json](../../Generated/abstract/AbstractReferencePropertyType.1.0.0.json)
@@ -68,5 +69,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

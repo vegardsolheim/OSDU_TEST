@@ -34,8 +34,8 @@ Used to describe the type of facility events.
 |createUser| |string|optional|Resource Object Creation User Reference|The user reference, which created the first version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
 |modifyTime| |string|optional|Resource Object Version Creation DateTime|Timestamp of the time at which this version of the OSDU resource object was created. Set by the System. The value is a combined date-time string in ISO-8601 given in UTC.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2020-12-16T11:52:24.477Z|
 |modifyUser| |string|optional|Resource Object Version Creation User Reference|The user reference, which created this version of this resource object. Set by the System.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|some-user@some-company-cloud.com|
-|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs. Fragment Description: A list of entity IDs in the data ecosystem, which act as legal parents to the current entity. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references in the data ecosystem, which identify the source of data in the legal sense. In contract to other relationships, the source record version is required. Example: the 'parents' will be queried when e.g. the subscription of source data services is terminated; access to the derivatives is also terminated.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+|_ancestry_|_[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)_|_object_|_optional_|_Parent List_|_The links to data, which constitute the inputs, from which this record instance is derived. Fragment Description: A list of entity id:version references to record instances recorded in the data platform, from which the current record is derived and from which the legal tags must be derived. This structure is included by the SystemProperties "ancestry", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|ancestry.parents[]|[AbstractLegalParentList.1.0.0](../abstract/AbstractLegalParentList.1.0.0.md)|string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
 |_meta[]_|_[AbstractMetaItem.1.0.0](../abstract/AbstractMetaItem.1.0.0.md) (nested structure, follow link for details)_|_object_|_optional_|_Frame of Reference Meta Data Item_|_The Frame of Reference meta data section linking the named properties to self-contained definitions. Fragment Description: A meta data item, which allows the association of named properties or property values to a Unit/Measurement/CRS/Azimuth/Time context._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -69,6 +69,7 @@ Used to describe the type of facility events.
 |data.AttributionAuthority|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Authority|Name of the authority, or organisation, which governs the entity value and from which it is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionPublication|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Publication|Name, URL, or other identifier of the publication, or repository, of the attribution source organisation from which the entity value is sourced.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AttributionRevision|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Attribution Revision|The distinct instance of the attribution publication, by version number, sequence number, date of publication, etc., that was used for the entity value.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.CommitDate|[AbstractReferenceType.1.0.0](../abstract/AbstractReferenceType.1.0.0.md)|string|optional|Commit Date|For reference values published and governed by OSDU: The date and time the record was committed into the OSDU member GitLab reference-values repository. The sole purpose of this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to figure out whether or not the record must be PUT into reference value storage.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2021-02-08T21:36:40-05:00|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,35 +90,35 @@ Used to describe the type of facility events.
 * The table below shows all 27 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Description|AttributionAuthority|Source|
-|-----|-----|-----|-----|-----|-----|
-|Abandon|Abandon|Abandon|Date of abandoning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Cancel|Cancel|Cancel|This is the Cancellation event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Closeout|Closeout|Closeout|Date data collected.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|CompletionReport|CompletionReport|Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Completion|Completion|Completion|Date of completion.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ConfidentialityRemove|ConfidentialityRemove|Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ContractDate|ContractDate|Contract Date|Date that the contract was agreed for drilling the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Decomissioned|Decomissioned|Decomissioned|Date of decomissioning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|EndOfWellReport|EndOfWellReport|End of Well Report|Date of end of well report for the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|LastCompletion|LastCompletion|Last Completion|Date of installing the final completion in the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|OnInjection|OnInjection|On Injection|Date when the wellbore first reported injection.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|OnProduction|OnProduction|On Production|Date the wellbore first went on production accounting hydrocarbons.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Permit|Permit|Permit|Date that the permit was issued.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Plugged|Plugged|Plugged|Date of plugging activity.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ProductionFinish|ProductionFinish|Production Finish|Date of Production Finish|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ProductionStart|ProductionStart|Production Start|Date of Production Start. When the well is flowing, but not on line. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|PublicRelease|PublicRelease|Public Release|Date that  the wellbore data was released to the public.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Reentry|Reentry|Reentry|Date of re-entry of the wellbore with a drilling rig.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ReportToGovernment|ReportToGovernment|Report to Government|Date that the end of wellbore report was filed with the government.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Resume|Resume|Resume|Date of resuming activities after suspension.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|RigRelease|RigRelease|Rig Release|Date of release of the drilling or workover rig following well operations. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|ShutIn|ShutIn|Shut-in|Date when well was temporarily closed to stop production.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Spud|Spud|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|Suspension|Suspension|Suspension|Date that the wellbore activities were suspended.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|TDReached|TDReached|TD Reached|Date of reaching the total depth of the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|WorkoverFinish|WorkoverFinish|Workover Finish|End date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
-|WorkoverStart|WorkoverStart|Workover Start|Start date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|
+|`id` with prefix `namespace:reference-data--FacilityEventType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abandon|Abandon|Abandon|Date of abandoning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Cancel|Cancel|Cancel|This is the Cancellation event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Closeout|Closeout|Closeout|Date data collected.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|CompletionReport|CompletionReport|Completion Report|Date of completion report of the wellbore (latest if there are re-completions).|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Completion|Completion|Completion|Date of completion.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ConfidentialityRemove|ConfidentialityRemove|Confidentiality Remove|Date that confidential information about the facility can be released outside the organisation. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ContractDate|ContractDate|Contract Date|Date that the contract was agreed for drilling the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Decomissioned|Decomissioned|Decomissioned|Date of decomissioning the facility.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|EndOfWellReport|EndOfWellReport|End of Well Report|Date of end of well report for the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|LastCompletion|LastCompletion|Last Completion|Date of installing the final completion in the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|OnInjection|OnInjection|On Injection|Date when the wellbore first reported injection.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|OnProduction|OnProduction|On Production|Date the wellbore first went on production accounting hydrocarbons.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Permit|Permit|Permit|Date that the permit was issued.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Plugged|Plugged|Plugged|Date of plugging activity.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ProductionFinish|ProductionFinish|Production Finish|Date of Production Finish|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ProductionStart|ProductionStart|Production Start|Date of Production Start. When the well is flowing, but not on line. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|PublicRelease|PublicRelease|Public Release|Date that  the wellbore data was released to the public.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Reentry|Reentry|Reentry|Date of re-entry of the wellbore with a drilling rig.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ReportToGovernment|ReportToGovernment|Report to Government|Date that the end of wellbore report was filed with the government.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Resume|Resume|Resume|Date of resuming activities after suspension.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|RigRelease|RigRelease|Rig Release|Date of release of the drilling or workover rig following well operations. |OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|ShutIn|ShutIn|Shut-in|Date when well was temporarily closed to stop production.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Spud|Spud|Spud|Date the drillbit first penetrates the earth&#x27;s surface for a new well which may coincide with the drilling start of the well&#x27;s first wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|Suspension|Suspension|Suspension|Date that the wellbore activities were suspended.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|TDReached|TDReached|TD Reached|Date of reaching the total depth of the wellbore.|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|WorkoverFinish|WorkoverFinish|Workover Finish|End date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|WorkoverStart|WorkoverStart|Workover Start|Start date of a workover event|OSDU|Workbook Published/FacilityEventType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
 
 
  
@@ -129,6 +130,8 @@ Used to describe the type of facility events.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractFacilityEvent.1.0.0](../abstract/AbstractFacilityEvent.1.0.0.md) | FacilityEventTypeID | one |  |
+| Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -165,5 +168,5 @@ In some places the schema uses the `oneOf` JSON schema keyword. The array member
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 # Copyright Notice
-_**Copyright 2021, The Open Group**_ <br/>
+_**Copyright 2022, The Open Group**_ <br/>
 _Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License._

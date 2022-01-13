@@ -1,11 +1,27 @@
 import os
+import wx
 
 from Scripts.Constants import Constants
 
 
+class FatalOsduComposerException(Exception):
+    def __init__(self, message):
+        if Logger.WIDGET is None:
+            print(' ', flush=True)  # this is to get the context of the exception printed before the exception
+        super().__init__(message)
+        if Logger.WIDGET is None:
+            exit(message)  # we are not in an APP context, which catches the exception
+
+
 class Logger(object):
-    SPELLING = list()
-    ERRORS = list()
+    SPELLING = []
+    ERRORS = []
+    WIDGET = None
+
+    @staticmethod
+    def reset():
+        Logger.SPELLING = []
+        Logger.ERRORS = []
 
     def __init__(self):
         """Static class, no init required"""
@@ -26,6 +42,9 @@ class Logger(object):
     def report(report_spelling=True):
         print('\n')
         if len(Logger.SPELLING) > 0:
+            if Logger.WIDGET is not None:
+                Logger.WIDGET.AppendText('\nSpelling mistakes?:\n')
+                Logger.WIDGET.AppendText('\n'.join(Logger.SPELLING))
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
@@ -34,13 +53,29 @@ class Logger(object):
         elif report_spelling:
             print('No spelling errors found.')
         if len(Logger.ERRORS) > 0:
-            print('\nErrors and warnings (summary):')
-            print('\n'.join(Logger.ERRORS))
+            if Logger.WIDGET is not None:
+                Logger.WIDGET.AppendText('\nErrors and warnings (summary):\n')
+                Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
+                wx.Yield()
+            else:
+                print('\nErrors and warnings (summary):')
+                print('\n'.join(Logger.ERRORS))
         else:
             print('Success: No Errors or Warnings.')
+        # Reset
+        Logger.ERRORS = []
+        Logger.SPELLING = []
 
     @staticmethod
     def error_abort(error_message: str):
-        Logger.log_error_or_warning(error_message)
+        Logger.ERRORS.append(error_message)
         Logger.report(False)
-        exit(-1)
+        if Logger.WIDGET is not None:
+            Logger.WIDGET.AppendText('\nProcess aborted! Fatal errors and warnings (summary):\n')
+            Logger.log_error_or_warning(error_message)
+            Logger.WIDGET.AppendText('\n'.join(Logger.ERRORS))
+            raise FatalOsduComposerException(error_message)
+        else:
+            Logger.log_error_or_warning(error_message)
+            exit(-1)
+

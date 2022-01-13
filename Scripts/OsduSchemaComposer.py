@@ -10,7 +10,7 @@ import functools
 from typing import Union, Any
 
 from Scripts.Constants import Constants
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityInfo import EntityInfo
 from Scripts.Utility import Utility
 from Scripts.ChangeReport import ChangeReport
@@ -20,15 +20,20 @@ from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.Progress import Progress
 
 
 class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
 
-    def __init__(self):
+    @staticmethod
+    def arguments():
         parser = argparse.ArgumentParser(
-            description="Compose a complete OSDU compliant production schema(s).")
+            description="Compose complete OSDU compliant production schema(s).")
+        parser.add_argument('-app', action='store_true',
+                            help='Run the OsduComposer via a User Interface.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
@@ -42,11 +47,17 @@ class OsduSchemaComposer(object):
         parser.add_argument('-orphans', action='store_true',
                             help='Report types, which are not referenced by others (potential orphans).',
                             default=False)
-        arguments = parser.parse_args()
+        return parser.parse_args()
+
+    def __init__(self, arguments=None):
+        if arguments is None:
+            arguments = self.arguments()
         self.recursion_level = 0
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
+        all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        Progress.SCHEMA_RANGE = len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
@@ -109,6 +120,7 @@ class OsduSchemaComposer(object):
                     Constants.X_SCHEMA_SOURCE]
                 if register:
                     self.__register_type(target)
+                Progress.increment_schemas()
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
@@ -209,8 +221,12 @@ class OsduSchemaComposer(object):
         self.__customize_governance_authorities(governance_authorities)
         if natural_keys:
             data_record['NaturalKeys'] = natural_keys
-        if len(governance_model) > 0 and (
-                Constants.is_schema_a_reference_data_type(schema) or governance_model != 'LOCAL'):
+        if governance_model != '' and (
+            (
+                Constants.is_schema_a_reference_data_type(schema)
+                or governance_model != 'LOCAL'
+            )
+        ):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
@@ -637,7 +653,7 @@ class OsduSchemaComposer(object):
             for info in infos:
                 pattern = derived_properties.name_to_pattern.get(rel_name)
                 groups, entities = Constants.unpack_pattern(pattern)
-                for i, entity in enumerate(entities):
+                for entity in entities:
                     self.__check_that_property_exists_in_target(entity, info)
                 if len(entities) == 0:
                     prp = info.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME).split('.')[-1]
@@ -1029,7 +1045,7 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __set_alternative_surrogate_key_pattern(schema):
         if isinstance(schema, dict):
-            candidate_keys = ['id', 'Datasets', 'DatasetIDs', 'ResourceID', 'Components']
+            candidate_keys = ['id', 'Datasets', 'ResourceID', 'Components']
             for k, v in schema.items():
                 if k in candidate_keys:
                     OsduSchemaComposer.__enable_surrogate_key_in_pattern(v)
@@ -1122,7 +1138,11 @@ class OsduSchemaComposer(object):
             for i, key in enumerate(ref_value_types):
                 related_types = self.__get_reference_value_relations(key)
                 for dep in related_types:
-                    if dep not in ref_value_types[0:i] and dep not in n_done and key != dep:
+                    if (
+                        dep not in ref_value_types[:i]
+                        and dep not in n_done
+                        and key != dep
+                    ):
                         n_done.append(dep)
                         recursive_types.append([key, dep])
                         swap = True

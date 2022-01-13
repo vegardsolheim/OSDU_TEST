@@ -69,7 +69,7 @@ class Utility(object):
     def get_target_path(path, top_path, sub_folder=None):
         rel_path = Utility.get_relative_path(path)
         parts = rel_path.split(os.sep)
-        parts[0] = os.path.abspath(top_path)
+        parts[0] = os.path.abspath(os.path.join(Constants.SCHEMA_ROOT, top_path))
         if sub_folder is not None:
             parts[0] = os.path.join(parts[0], sub_folder)
         return os.path.join(*parts)
@@ -148,5 +148,5 @@ class Utility(object):
     @staticmethod
     def save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding='utf-8') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))

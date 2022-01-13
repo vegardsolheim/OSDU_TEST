@@ -2,7 +2,7 @@
 
 ## Changes
 ### Rename
-1. This [template](../../Templates/_TemplatesUsedByScripts/SystemProperties.json)
+1. This [template](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json)
 was previously called `AbstractResource`. 
 1. The `PersistableReferences` array is renamed to `meta`.
 
@@ -17,6 +17,6 @@ was previously called `AbstractResource`.
 * Data property names in OSDU schemas stay PascalCased.
 
 ### Script
-The script picks up the [SystemProperties.json](../../Templates/_TemplatesUsedByScripts/SystemProperties.json).
+The script picks up the [AbstractSystemProperties.json](../../Authoring/abstract/AbstractSystemProperties.1.0.0.json).
 
-### Patterns
+Storable entities are constructed by a [reduced template](../../Templates/_TemplatesUsedByScripts/Template.json).

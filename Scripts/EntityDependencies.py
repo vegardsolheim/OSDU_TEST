@@ -3,6 +3,7 @@ import re
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import FatalOsduComposerException
 
 
 class EntityDependencies(object):
@@ -13,7 +14,7 @@ class EntityDependencies(object):
         if self.ENTITY_DEPENDENCIES is None:
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
             if not os.path.exists(path):
-                exit('Error dependency and relationship resource not found: {}'.format(path))
+                raise FatalOsduComposerException('Error dependency and relationship resource not found: {}'.format(path))
             self.ENTITY_DEPENDENCIES_PATH = path
             raw = Utility.load_json(path)
             self.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically

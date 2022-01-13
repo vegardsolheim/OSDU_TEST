@@ -88,7 +88,7 @@ class ExampleGenerator(object):
     @staticmethod
     def __strip_last_property(key):
         parts = key.split('.')
-        return '.'.join(parts[0:len(parts) - 1])
+        return '.'.join(parts[:len(parts) - 1])
 
     @staticmethod
     def __keep_last_property(key):
@@ -566,7 +566,7 @@ class ExampleGenerator(object):
         example['Data']['WorkProduct'][Constants.SYS_ID] = 'surrogate-key:wp-id-1'
         example['Data']['WorkProduct'][Constants.SYS_DATA]['Components'] = [wpc_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_ID] = wpc_key
-        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['DatasetIDs'] = [file_key]
+        example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Datasets'] = [file_key]
         example['Data']['WorkProductComponents'][0][Constants.SYS_DATA]['Artefacts'][0]['ResourceID'] = artefact_key
         example['Data']['Datasets'][0][Constants.SYS_ID] = file_key
         example['Data']['Datasets'].append(copy.deepcopy(example['Data']['Datasets'][0]))
