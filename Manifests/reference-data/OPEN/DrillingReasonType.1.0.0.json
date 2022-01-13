@@ -25,7 +25,8 @@
         "Description": "A wellbore drilled in a zone in an area already proved productive. (POSC definition \u2013 Development)",
         "Code": "Development",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Wellbore drilled to test geology.",
         "Code": "StratigraphicTest",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Exploratory well on untested structure",
         "Code": "NewFieldWildcat",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Exploratory well on tested structure outside known production",
         "Code": "NewPoolWildcat",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Exploratory well within known production but deeper than deepest test",
         "Code": "DeeperPoolTest",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Exploratory well within known production but shallower than deepest test",
         "Code": "ShallowerPoolTest",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "Well to significantly extend partly developed pool",
         "Code": "Extension",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -214,7 +221,8 @@
         "Description": "Well to support production (injection, disposal, observation)",
         "Code": "Service",
         "AttributionAuthority": "AAPG",
-        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/DrillingReasonType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

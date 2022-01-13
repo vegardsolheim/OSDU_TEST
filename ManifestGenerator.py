@@ -1,4 +1,5 @@
 import datetime
+import pytz
 import json
 import os
 import openpyxl
@@ -8,6 +9,7 @@ import urllib
 import fnmatch
 import argparse
 from typing import Union, Tuple
+
 from git import Repo
 # noinspection PyPackageRequirements
 from spellchecker import SpellChecker  # this is weird but the package is called pyspellchecker in requirements.txt
@@ -16,6 +18,9 @@ from spellchecker import SpellChecker  # this is weird but the package is called
 class Constants(object):
     COMMIT = 'commit'
     DATE = 'date'
+    DATA_SOURCE = 'Source'
+    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
+    COMMIT_DATE = 'CommitDate'
     SHA = 'sha'
     PATH = 'path'
     MANIFEST = 'manifest'
@@ -79,10 +84,12 @@ class Constants(object):
     ID = 'ID'
     SYS_ID = 'id'
     SYS_KIND = 'kind'
+    SYS_DATA = 'data'
     ARROW_LINK = '&rarr; [{}]({})'
     SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
                "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
     RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
+    OSDU_R3_DATE = datetime.datetime(year=2020, month=9, day=1, hour=12, minute=0, second=0, tzinfo=pytz.UTC)
     KEEP_ORIGINAL_ID = True
     FANCY_ID = False
     ADD_ENERGISTICS_PREFIX = False
@@ -294,7 +301,7 @@ class OrderManifestForReferentialIntegrity(object):
             msg = []
             rid = record['id']
             all_referenced_ids = []
-            self.__get_all_relationship_ids(record['data'], types_to_watch, all_referenced_ids)
+            self.__get_all_relationship_ids(record[Constants.SYS_DATA], types_to_watch, all_referenced_ids)
             ok = True
             for ref_id in all_referenced_ids:
                 if ref_id[:-1] == rid:
@@ -408,7 +415,7 @@ class TypeCatalog(object):
     def __read(types: list) -> dict:
         result = {}
         for t in types:
-            data = t.get('data')
+            data = t.get(Constants.SYS_DATA)
             if data and data.get('IsReferenceValueType', False):
                 kind_parts = data['SchemaKind'].split(':')[2:]  # strip osdu:wks
                 kind = ':'.join(kind_parts)
@@ -599,7 +606,7 @@ class ReferenceCatalogs(object):
     @staticmethod
     def __look_up(records: list, value: str, identifier: str) -> str:
         for item in records:
-            the_id = item.get('data', dict()).get(identifier, '')
+            the_id = item.get(Constants.SYS_DATA, dict()).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return ''
@@ -654,6 +661,7 @@ class ManifestGenerator(object):
             for item in items:
                 self.to_process.append(item.strip())
         Constants()  # initialize constants using the environment
+        self.last_commit_date = Constants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
         ReferenceCatalogs()
         self.entity = None
@@ -712,6 +720,7 @@ class ManifestGenerator(object):
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         look_up, previous_records = self.__read_previous_manifest_records(file_path)
+        previous_count = len(previous_records)
         records = []
         ids = list()
         n = 2
@@ -722,13 +731,18 @@ class ManifestGenerator(object):
                 data, add_me = self.__create_data_block(row)
                 if add_me:
                     new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
-                    new_record = self.__check_record_for_change(look_up, previous_records, new_record)
+                    new_record = self.__check_record_for_change(look_up, previous_records, new_record, reader.path, sha)
                     records.append(new_record)
                     if identity in ids:
                         Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
+        if len(records) < previous_count:
+            wbn = os.path.basename(file_path).replace(Constants.JSON, '')
+            Logger.log_error_or_warning('Error (likely): '
+                                        'the current workbook {} produced less records ({}) '
+                                        'then earlier {}.'.format(wbn, len(records), previous_count))
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
@@ -769,7 +783,7 @@ class ManifestGenerator(object):
         r = result
         k = key
         if '.' in key:
-            for ky in key.split('.')[0:-1]:
+            for ky in key.split('.')[:-1]:
                 if ky not in r:
                     r[ky] = {}
                 r = r[ky]
@@ -798,7 +812,7 @@ class ManifestGenerator(object):
     @staticmethod
     def __create_nested_structure(part, result):
         d_parts = part.split('.')
-        for d_part in d_parts[0:-1]:
+        for d_part in d_parts[:-1]:
             if d_part not in result:
                 result[d_part] = {}
             result = result[d_part]
@@ -857,13 +871,15 @@ class ManifestGenerator(object):
         else:
             return value.split(Constants.ARRAY_LIST_SEPARATOR)
 
-    @staticmethod
-    def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
+    def __create_manifest_record(self, entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
         parts = entity.split('.')
         version = '.'.join(parts[-3:])
         kind = entity.replace('.' + version, '') + ':' + version
-        data['Source'] = 'Workbook {}; commit SHA {}.'.format(path, sha)
+        data[Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(path, sha)
+        cdt = self.scanner.commit_lut.get(sha)
+        if cdt is not None:
+            data[Constants.COMMIT_DATE] = cdt.isoformat()
         return {
             'id': identity,
             Constants.SYS_KIND: '{}:reference-data{}{}'.format(
@@ -873,7 +889,7 @@ class ManifestGenerator(object):
             ),
             'acl': Constants.ACL,
             'legal': Constants.LEGAL,
-            'data': data,
+            Constants.SYS_DATA: data,
         }
 
     @staticmethod
@@ -934,19 +950,22 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        tbl = '|{}|'
         print('Updating the report...')
+        lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
                  'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
                  'Some columns may not fit on the screen.', '',
                  'There are some interdependencies between different reference value types, which require a specific '
                  'manifest processing/loading sequence. This sequence is published in ' +
-                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' '
+                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' ',
+                 '**Youngest commit date for all manifests: {} UTC**'.format(lcd), ' '
                  ]
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
-        lines.append('|'.join(header))
-        lines.append('|'.join('-----' for _ in range(len(header))))
+        lines.append(tbl.format('|'.join(header)))
+        lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
             data = self.data.get(key)
@@ -966,13 +985,12 @@ class ManifestGenerator(object):
                 else:
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
-                last_committed = d.get(Constants.DATE, '-').replace('+00:00',
-                                                                    '').replace(' ', '&nbsp;').replace('-', '&#8209;')
+                last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
                 parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
                          wb_link, mf_link, '<tt>{}</tt>'.format(last_committed)]
-                lines.append('|'.join(parts))
+                lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 
@@ -997,7 +1015,7 @@ class ManifestGenerator(object):
     def __augment_record_data_existing_manifest(self, data: dict):
         manifests = self.__find_manifest(data.get(Constants.PATH, {}))
         if Constants.MANIFEST not in data:
-            for i, candidate in enumerate(manifests):
+            for candidate in manifests:
                 data[Constants.MANIFEST] = candidate
                 break
         if Constants.NO_OF_RECORDS not in data and data.get(Constants.MANIFEST) is not None:
@@ -1063,25 +1081,43 @@ class ManifestGenerator(object):
                 serialized = serialized.replace(tag, swap)
         return json.loads(serialized)
 
-    @staticmethod
-    def __check_record_for_change(look_up: dict, previous_records: list, new_record: dict) -> dict:
+    def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str, sha: str) \
+            -> dict:
         result = new_record
         rid = new_record.get('id')
         if rid in look_up:
             record = previous_records[look_up[rid]]
             same = ManifestGenerator.__compare_records(new_record, record)
             if same:
-                return record
+                result = record
+        self.__patch_commit_date(result, path, sha)
         return result
+
+    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str):
+        src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
+        committed_path = src.split(';')[0].split(' ')[-1]
+        cdt = None
+        if not src[:-1].endswith(GitScanner.NO_SHA):
+            if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
+                sha = workbook_sha  # take workbook sha, update 'Source'
+                record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(current_path,
+                                                                                                     workbook_sha)
+            else:
+                sha = src[:-1].split(' ')[-1]
+            cdt = self.scanner.commit_lut.get(sha)
+        if cdt is not None:
+            record[Constants.SYS_DATA][Constants.COMMIT_DATE] = cdt.isoformat()
 
     @staticmethod
     def __compare_records(new_record, old_record):
         if isinstance(new_record, dict) and isinstance(old_record, dict):
             for key, value in new_record.items():
-                if key == 'Source':
+                if key == Constants.DATA_SOURCE:
                     o_value = old_record.get(key, '')
                     if o_value[:-1].endswith(GitScanner.NO_SHA):
                         return False  # This needs updating due to earlier uncommitted changes
+                    continue
+                elif key == Constants.COMMIT_DATE:  # skip in comparison, not significant
                     continue
                 if not ManifestGenerator.__compare_records(value, old_record.get(key)):
                     return False
@@ -1109,14 +1145,32 @@ class ManifestGenerator(object):
     def __create_ingestion_sequence(self) -> dict:
         result = []
         look_up = {}
+        lcd = Constants.OSDU_R3_DATE
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
             fn = self.scanner.json_manifests.all.get(key)
             if fn:
-                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn})
+                last_commit_date = self.__get_last_commit_from_manifest(fn)
+                lcd = last_commit_date if last_commit_date > lcd else lcd
+                result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
+                               'LastCommitDate': last_commit_date.isoformat()})
                 look_up[key] = i
         Constants.save_json(self.ingestion_seq_path, result)
+        self.last_commit_date = lcd
+        print('Youngest commit date of all manifests: {}'.format(lcd.isoformat()))
         return look_up
+
+    @staticmethod
+    def __get_last_commit_from_manifest(path: str) -> datetime:
+        last_commit = Constants.OSDU_R3_DATE
+        records = Constants.load_json(path).get(Constants.REFERENCE_DATA, [])
+        for record in records:
+            cdt_string = record.get(Constants.SYS_DATA, {}).get(Constants.COMMIT_DATE)
+            if cdt_string:
+                cdt = datetime.datetime.fromisoformat(cdt_string)
+                if cdt > last_commit:
+                    last_commit = cdt
+        return last_commit
 
     def __merge_manifests(self):
         look_ups = [self.scanner.json_manifests.fixed,
@@ -1132,7 +1186,7 @@ class ManifestGenerator(object):
             m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, manifest + Constants.JSON)
             records = []
             for one in to_merge:
-                for i, look_up in enumerate(look_ups):
+                for look_up in look_ups:
                     m_path = look_up.get(one)
                     if m_path is not None:
                         to_merge_manifest = Constants.load_json(m_path)
@@ -1165,9 +1219,11 @@ class GitScanner(object):
     NO_SHA = 'No SHA yet'
 
     def __init__(self):
-        print('Scanning repository', end='')
         self.data = {}
         self.repo = Repo()
+        print('Generating commit SHA look-up.')
+        self.commit_lut = self.__make_sha_look_up()
+        print('Scanning repository', end='')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.active_branch = self.repo.active_branch
         self.uncommitted = []
@@ -1187,7 +1243,7 @@ class GitScanner(object):
                 if len(log) > 0:
                     commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
                     commit = self.repo.commit(commit_id)
-                    data[folder][Constants.DATE] = str(commit.committed_datetime.replace(tzinfo=datetime.timezone.utc))
+                    data[folder][Constants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
                     if status == self.UNCOMMITTED_CHANGES:
                         sha = self.NO_SHA
                         self.untracked_or_uncommitted = True
@@ -1202,6 +1258,21 @@ class GitScanner(object):
                 self.data[workbook] = data
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
+
+    def __make_sha_look_up(self) -> dict:
+        commit_dict = {}
+        oldest = None
+        for c in self.repo.iter_commits(str(self.repo.active_branch)):
+            k = c.hexsha
+            k = self.repo.git.rev_parse(k, short=8)
+            if oldest is None:
+                oldest = c.committed_datetime
+            else:
+                oldest = c.committed_datetime if c.committed_datetime < oldest else oldest
+            commit_dict[k] = c.committed_datetime
+            if Constants.OSDU_R3_DATE > oldest:
+                break
+        return commit_dict
 
     @staticmethod
     def __get_folder_and_workbook(rel_path):

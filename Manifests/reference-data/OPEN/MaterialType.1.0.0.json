@@ -26,7 +26,8 @@
         "Code": "Steel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "Brass",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "Monel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "StainlessSteel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "Code": "253525Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -166,7 +171,8 @@
         "Code": "Super13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -194,7 +200,8 @@
         "Code": "9CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -222,7 +229,8 @@
         "Code": "SteelDrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -250,7 +258,8 @@
         "Code": "Super13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -278,7 +287,8 @@
         "Code": "Alloy25DrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -306,7 +316,8 @@
         "Code": "Alloy2827Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -334,7 +345,8 @@
         "Code": "13Cr1Ni",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -362,7 +374,8 @@
         "Code": "SuperDuplex26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -390,7 +403,8 @@
         "Code": "SuperDuplex25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -418,7 +432,8 @@
         "Code": "SteelLinePipeASTM",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -446,7 +461,8 @@
         "Code": "SteelCasing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -474,7 +490,8 @@
         "Code": "SteelDrillPipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -502,7 +519,8 @@
         "Code": "SteelLinePipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -530,7 +548,8 @@
         "Code": "SteelCoiledTubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -558,7 +577,8 @@
         "Code": "1515LCDrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -586,7 +606,8 @@
         "Code": "1515LC",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -614,7 +635,8 @@
         "Code": "CRAC27615Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -642,7 +664,8 @@
         "Code": "13CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -670,7 +693,8 @@
         "Code": "SteelLowAlloySteel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -698,7 +722,8 @@
         "Code": "13Cr",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -726,7 +751,8 @@
         "Code": "Duplex25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -754,7 +780,8 @@
         "Code": "Super13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -782,7 +809,8 @@
         "Code": "Super13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -810,7 +838,8 @@
         "Code": "Duplex22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -838,7 +867,8 @@
         "Code": "203522Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -866,7 +896,8 @@
         "Code": "255025Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -894,7 +925,8 @@
         "Code": "82521Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -922,7 +954,8 @@
         "Code": "G322Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -950,7 +983,8 @@
         "Code": "9Cr1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -978,7 +1012,8 @@
         "Code": "CS",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1006,7 +1041,8 @@
         "Code": "SST",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1034,7 +1070,8 @@
         "Code": "718",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1062,7 +1099,8 @@
         "Code": "925",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1090,7 +1128,8 @@
         "Code": "174PH",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1118,7 +1157,8 @@
         "Code": "4140",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1146,7 +1186,8 @@
         "Code": "42Cr4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1174,7 +1215,8 @@
         "Code": "4140110",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1208,7 +1250,8 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1242,7 +1285,8 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1277,7 +1321,8 @@
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
         "Comment": "Dropped \"Gas\" prefix from the name",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1311,7 +1356,8 @@
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1346,7 +1392,8 @@
         "AttributionPublication": "Well Status & Classification",
         "AttributionRevision": "v3",
         "Comment": "Replaced \"type\" with \"kind\"",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1381,7 +1428,8 @@
         "AttributionPublication": "Well Status & Classification",
         "AttributionRevision": "v3",
         "Comment": "Remove last sentence \"Water is denser than oil or gas.\"\nReplaced \"type\" with \"kind\"",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     }
   ]

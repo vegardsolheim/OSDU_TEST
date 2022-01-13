@@ -25,7 +25,8 @@
         "Description": "Curve describing the values from a Pore Pressure Analysis",
         "Code": "PorePressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Curve describing the values from a Formation Pressure Analysis",
         "Code": "FormationPressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Curve describing the values from a Fracture Pressure Analysis",
         "Code": "FracturePressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Curve describing a Stress test",
         "Code": "Stress",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Curve describing an Effective Stress test",
         "Code": "EffectiveStress",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Curve from an Overpressure analysis",
         "Code": "Overpressure",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "Curve describing the values from a Pore Pressure Gradient",
         "Code": "PorePressureGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -214,7 +221,8 @@
         "Description": "Curve describing the values from a Formation Pressure Gradient",
         "Code": "FormationPressureGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -241,7 +249,8 @@
         "Description": "Curve describing the values from a Fracture Pressure Gradient",
         "Code": "FracturePressureGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -268,7 +277,8 @@
         "Description": "Curve describing a Stress test Gradient",
         "Code": "StressGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -295,7 +305,8 @@
         "Description": "Curve describing an Effective Stress test Gradient",
         "Code": "EffectiveStressGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -322,7 +333,8 @@
         "Description": "Curve from an Overpressure Gradient",
         "Code": "OverpressureGradient",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -349,7 +361,8 @@
         "Description": "Curve describing The Normal Compaction Trend Line eg the sonic and resistivity values if the pore pressure were normal ",
         "Code": "CompactionTrendline",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -376,7 +389,8 @@
         "Description": "Curve describing the Transform Model applied to the data",
         "Code": "TransformModelParameter",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -403,7 +417,8 @@
         "Description": "Curve describing the Window of PPFG calculation",
         "Code": "Window",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -430,7 +445,8 @@
         "Description": "Curve describing the margin used for the PPFG Study",
         "Code": "Margin",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -457,7 +473,8 @@
         "Description": "Curve displaying the Managed Pressure Drilling",
         "Code": "MPD",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -484,7 +501,8 @@
         "Description": "Temperature values curve",
         "Code": "Temperature",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -511,7 +529,8 @@
         "Description": "Curve describing the sedimentation rate",
         "Code": "SedimentationRate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -538,7 +557,8 @@
         "Description": "Reference curve",
         "Code": "Reference",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -565,7 +585,8 @@
         "Description": "Curve describing the value from a Geomechanical answer analysis",
         "Code": "Geomechnanics",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

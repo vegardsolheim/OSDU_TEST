@@ -25,7 +25,8 @@
         "Description": "Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). ",
         "Code": "OrganisationUnit",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "An organization performing an official governmental function. \u00a0",
         "Code": "GovernmentAgency",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Institution of higher learning.",
         "Code": "AcademicInstitution",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Association of industry companies for benefit of common good.",
         "Code": "IndustryOrganization",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Not-for-profit private agency.",
         "Code": "NonGovernmentalOrganization",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

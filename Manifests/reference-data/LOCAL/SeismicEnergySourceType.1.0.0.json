@@ -24,7 +24,8 @@
         "Name": "Airgun",
         "Description": "Uses impulsive release of compressed gas within water column.",
         "Code": "Airgun",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8."
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.",
+        "CommitDate": "2021-02-08T21:11:43-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Vibroseis",
         "Description": "Uses oscillating mass coupled to Earth's surface onshore.",
         "Code": "Vibroseis",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8."
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.",
+        "CommitDate": "2021-02-08T21:11:43-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Dynamite",
         "Description": "Uses chemical explosives.",
         "Code": "Dynamite",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8."
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.",
+        "CommitDate": "2021-02-08T21:11:43-05:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Watergun",
         "Description": "Uses impulsive release of water within water column.",
         "Code": "Watergun",
-        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8."
+        "Source": "Workbook Published/SeismicEnergySourceType.1.0.0.xlsx; commit SHA 77a991c8.",
+        "CommitDate": "2021-02-08T21:11:43-05:00"
       }
     }
   ]

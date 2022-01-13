@@ -25,7 +25,8 @@
         "Description": "The location is validated directly by a trusted survey.",
         "Code": "Confirmed",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "The location is probably correct but has not been validated by independent data.",
         "Code": "Assumed",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "The location is challenged by other information or interpretation.",
         "Code": "Questioned",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "The location is probably incorrect but the evidence is incomplete.",
         "Code": "Doubtful",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "The location is known to be incorrect but the record has not been updated.",
         "Code": "Wrong",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QualitativeSpatialAccuracyType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]
