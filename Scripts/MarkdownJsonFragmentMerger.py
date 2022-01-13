@@ -87,21 +87,13 @@ class MarkdownJsonFragmentMerger(object):
         de_clutter = cumulative_path.startswith(MarkdownJsonFragmentMerger.__ONLY)
         if de_clutter:
             return {}
-        else:
-            result = {}
-            for key in ['id', 'kind', 'data', 'acl', 'legal']:
-                if key in json_content and not cumulative_path.startswith(key) and key != 'data':
-                    result[key] = json_content[key]
-                elif key == 'data':
-                    result[key] = {}
-            return result
-            #
-            # return {
-            #     key: json_content.get(key, {})
-            #     if not cumulative_path.startswith(key) and key != 'data'
-            #     else {}
-            #     for key in ['id', 'kind', 'data', 'acl', 'legal']
-            # }
+        result = {}
+        for key in ['id', 'kind', 'data', 'acl', 'legal']:
+            if key in json_content and not cumulative_path.startswith(key) and key != 'data':
+                result[key] = json_content[key]
+            elif key == 'data':
+                result[key] = {}
+        return result
 
     @staticmethod
     def __recursive_extract(some_json: dict, cumulative_path: str) -> Union[dict, list]:
@@ -116,7 +108,7 @@ class MarkdownJsonFragmentMerger(object):
             if '[]' not in address:
                 idx = int(address.split('[')[1].split(']')[0])
                 if isinstance(js, list):
-                    js = js[idx]
+                    js = [js[idx]]
             address = n_address
         else:
             js = some_json.get(address, {})
