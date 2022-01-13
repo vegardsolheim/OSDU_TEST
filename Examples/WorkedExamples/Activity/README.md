@@ -14,26 +14,393 @@ The H1 Horizon is the single representation of the Horizon, the contact depth at
 the single contact depth.
 
 ### Activity Record
-The example record [Activity_Simple](Activity_Simple.1.0.0.json) reflects this case. The 
-two inputs and single output are recorded in the 
-[Parameters array](Activity_Simple.1.0.0.json#L49):
-* Input [H1 Horizon](Activity_Simple.1.0.0.json#L51)
-* Input [1500 Contact Depth](Activity_Simple.1.0.0.json#L58)
-* Output [Volume 8200](Activity_Simple.1.0.0.json#L66)
+The example record below reflects this case. 
+
+<details>
+<summary markdown="span">Activity_Simple Example Record</summary>
+
+<OsduImportJSON>[Activity_Simple Example Record](Activity_Simple.1.0.0.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
+  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "NameOfKey": "String value"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "Made-up Example",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "IsExtendedLoad": false,
+    "IsDiscoverable": true,
+    "Name": "Volume Above Contact Computation Activity",
+    "Description": "Example activity record demonstrating the 'compute volume above contact'.",
+    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "LineageAssertions": [
+      {
+        "ID": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
+    "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Contact Depth",
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "Title": "Volume above Contact",
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ],
+    "PriorActivityIDs": [
+      "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+The two inputs and single output are recorded in the Activity_Simple example's `Parameters array`:
+
+<details>
+<summary markdown="span">Parameters array</summary>
+
+<OsduImportJSON>[Parameters array](Activity_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
+  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Contact Depth",
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "Title": "Volume above Contact",
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ]
+  },
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+```
+</details>
+ 
+<details>
+<summary markdown="span">Input [H1 Horizon]</summary>
+
+<OsduImportJSON>[Input [H1 Horizon]](Activity_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": {
+      "Title": "Horizon Above Contact",
+      "Selection": "Selected by end-user",
+      "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+      "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+      "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+    }
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">Input [1500 Contact Depth]</summary>
+
+<OsduImportJSON>[Input [1500 Contact Depth]](Activity_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Contact Depth",
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">Output [Volume 8200]</summary>
+
+<OsduImportJSON>[Output [Volume 8200]](Activity_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Volume above Contact",
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ]
+  }
+}
+```
+</details>
 
 The activity can be related to a TemplateActivity:
 
 ### TemplateActivity Record
 **The `Title` values in the Parameters array must match.**
 
-TemplateActivity is a master-data item and can be referred to by many activity runs, 
-see [ActivityTemplateID](Activity_Simple.1.0.0.json#L47). The expected inputs and 
-outputs are declared in the [Parameters array](ActivityTemplate_Simple.1.0.0.json#36):
-* [Horizon Above Contact](ActivityTemplate_Simple.1.0.0.json#L41) as a relationship to 
-  an [object of type](ActivityTemplate_Simple.1.0.0.json#L43) `DataObjectContentType` 
-  as `work-product-component--SeismicHorizon`.
-* [Contact Depth](ActivityTemplate_Simple.1.0.0.json#L52) as a number of type double.
-* [Volume above Contact](ActivityTemplate_Simple.1.0.0.json#L61)
+TemplateActivity is a master-data item and can be referred to by many activity runs.
+
+<details>
+<summary markdown="span">See <code>ActivityTemplateID</code></summary>
+
+<OsduImportJSON>[ActivityTemplateID](Activity_Simple.1.0.0.json#only.data.ActivityTemplateID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:"
+  }
+}
+```
+</details>
+
+The expected inputs and outputs are declared in the ActivityTemplate_Simple example's `Parameters array`:
+
+<details>
+<summary markdown="span">Parameters array</summary>
+
+<OsduImportJSON>[Parameters array](ActivityTemplate_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizon Above Contact",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Contact Depth",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "depth",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        }
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Volume above Contact",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "Volume",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        }
+      }
+    ]
+  },
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  }
+}
+```
+</details>
+  
+<details>
+<summary markdown="span">Horizon Above Contact as a relationship to an object of type <code>DataObjectContentType</code> 
+as <code>work-product-component--SeismicHorizon</code></summary>
+
+<OsduImportJSON>[Horizon Above Contact](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizon Above Contact",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">Contact Depth as a number of type double</summary>
+
+<OsduImportJSON>[Contact Depth](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Contact Depth",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "depth",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+<summary markdown="span">Volume above Contact</summary>
+
+<OsduImportJSON>[Volume above Contact](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Volume above Contact",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "Volume",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
 
 # Non-trivial Example
 
@@ -48,8 +415,15 @@ volume can be computed against multiple contacts.
 The `ActivityTemplate` for this non-trivial activity has four parameters types declared,
 all of them as arrays with unlimited number of elements, minimum 1 though:
 1. ["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L37) input SeismicHorizon
+
+   
+
 1. ["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#L48) - input double value
+
+
 1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L57) - output double value
+
+
 1. ["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#L64) - output FluidStatistics 
    (assumed work-product-component)
    

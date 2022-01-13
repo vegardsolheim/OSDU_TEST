@@ -292,7 +292,7 @@ This scenario translates into the following record fragment:
 More complete examples are provided in context
 of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md).
 
-<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements)</OsduImportJSON>
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements[1])</OsduImportJSON>
 
 ```json
 {
@@ -301,38 +301,12 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
   "data": {
     "VerticalMeasurements": [
       {
-        "VerticalMeasurementID": "KB-Original",
-        "VerticalMeasurement": 380.2,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
-      },
-      {
         "VerticalMeasurementID": "GL-Original",
         "VerticalMeasurement": 303.7,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GR:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
-      },
-      {
-        "VerticalMeasurementID": "TD-Original",
-        "VerticalMeasurement": 12479.0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-        "VerticalReferenceID": "KB-Original"
-      },
-      {
-        "VerticalMeasurementID": "KB-Reentry",
-        "VerticalMeasurement": 378.5,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "EffectiveDateTime": "2019-11-16"
       }
     ]
   },
