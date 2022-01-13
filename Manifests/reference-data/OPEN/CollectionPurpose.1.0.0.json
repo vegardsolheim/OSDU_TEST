@@ -25,7 +25,8 @@
         "Description": "A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.",
         "Code": "Project ",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.",
+        "CommitDate": "2021-06-30T07:00:44+02:00"
       }
     },
     {
@@ -53,7 +54,8 @@
         "Code": "Study",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.",
+        "CommitDate": "2021-06-30T07:00:44+02:00"
       }
     },
     {
@@ -81,7 +83,8 @@
         "Code": "Scenario",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.",
+        "CommitDate": "2021-06-30T07:00:44+02:00"
       }
     },
     {
@@ -109,7 +112,8 @@
         "Code": "Realization",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.",
+        "CommitDate": "2021-06-30T07:00:44+02:00"
       }
     },
     {
@@ -137,7 +141,8 @@
         "Code": "Folder",
         "AttributionAuthority": "Energistics",
         "AttributionPublication": "From RESQML 2.2 Data Exchange format",
-        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf."
+        "Source": "Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.",
+        "CommitDate": "2021-06-30T07:00:44+02:00"
       }
     }
   ]

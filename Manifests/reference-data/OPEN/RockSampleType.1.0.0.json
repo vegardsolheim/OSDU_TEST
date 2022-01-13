@@ -33,7 +33,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -68,7 +69,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -103,7 +105,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -138,7 +141,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -173,7 +177,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -208,7 +213,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     },
     {
@@ -237,7 +243,8 @@
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "Petrophysics DDSC",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b."
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
+        "CommitDate": "2021-09-24T12:53:42+02:00"
       }
     }
   ]

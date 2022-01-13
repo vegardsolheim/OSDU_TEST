@@ -24,7 +24,8 @@
         "Name": "Petrophysics",
         "Description": "Core analysis category Petrophysics.",
         "Code": "Petrophysics",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Petrology",
         "Description": "Core analysis category Petrology.",
         "Code": "Petrology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Mineralogy",
         "Description": "Core analysis category Mineralogy.",
         "Code": "Mineralogy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "Geomechanics",
         "Description": "Core analysis category Geomechanics.",
         "Code": "Geomechanics",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -128,7 +132,8 @@
         "Name": "Geochemistry",
         "Description": "Core analysis category Geochemistry.",
         "Code": "Geochemistry",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -154,7 +159,8 @@
         "Name": "Stratigraphy",
         "Description": "Core analysis category Stratigraphy.",
         "Code": "Stratigraphy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -180,7 +186,8 @@
         "Name": "Geology",
         "Description": "Core analysis category Geology.",
         "Code": "Geology",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -206,7 +213,8 @@
         "Name": "Biostratigraphy",
         "Description": "Core analysis category Biostratigraphy.",
         "Code": "Biostratigraphy",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -233,7 +241,8 @@
         "Description": "The set of measurements normally carried out on core plugs or whole core. These generally include porosity, grain density, horizontal permeability, fluid saturation and a lithologic description. Routine core analyses often include a core gamma log and measurements of vertical permeability. Measurements are made at room temperature and at either atmospheric confining pressure, formation confining pressure, or both. Routine core analysis is distinct from special core analysis (SCAL). Recommended practices for routine core analysis are available in the API document RP40.",
         "Code": "RCA",
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/r/routine_core_analysis",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -260,7 +269,8 @@
         "Description": "Special Core Analysis.",
         "Code": "SCAL",
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/s/scal",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -292,7 +302,8 @@
         "Description": "A technique for analyzing the grain-size distribution of a core sample. A cleaned, disaggregated sample is dispersed in a carrier fluid. The grains cause diffraction of a laser beam directed through the fluid. The angle of scattering is inversely proportional to the particle size, while the intensity of scattering is proportional to the number of particles. Laser diffraction also may be referred to as laser sieve analysis.",
         "Code": "LPSA",
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/l/laser_diffraction",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -319,7 +330,8 @@
         "Description": "The measurement of\u00a0pressure, volume, temperature. The term is used in fluid properties measurements.",
         "Code": "PVT",
         "AttributionPublication": "https://glossary.oilfield.slb.com/en/terms/p/pvt",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -345,7 +357,8 @@
         "Name": "Electric Log - Curve Data",
         "Code": "Petrophysics:ElectricLog-CurveData",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -371,7 +384,8 @@
         "Name": "Electric Log - Petrophysical Evaluation",
         "Code": "Petrophysics:ElectricLog-PetrophysicalEvaluation",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrophysics:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -397,7 +411,8 @@
         "Name": "Organic Petrography and UV Fluorescence",
         "Code": "Petrology:OrganicPetrographyAndUVFluorescence",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -423,7 +438,8 @@
         "Name": "Thin Section - Petrographic point count",
         "Code": "Petrology:ThinSection-PetrographicPointCount",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -449,7 +465,8 @@
         "Name": "Thin Section - Petrographic grain size",
         "Code": "Petrology:ThinSection-PetrographicGrainSize",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -475,7 +492,8 @@
         "Name": "Thin Section - Clay Coat",
         "Code": "Petrology:ThinSection-ClayCoat",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -501,7 +519,8 @@
         "Name": "Thin Section - Petrographic Analysis",
         "Code": "Petrology:ThinSection-PetrographicAnalysis",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -527,7 +546,8 @@
         "Name": "Whole Thin Section Image",
         "Code": "Petrology:WholeThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -553,7 +573,8 @@
         "Name": "Rock catalog - Whole thin section image",
         "Code": "Petrology:RockCatalog-WholeThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -579,7 +600,8 @@
         "Name": "Thin Section - Image (plane light)",
         "Code": "Petrology:ThinSection-ImagePlaneLight",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -605,7 +627,8 @@
         "Name": "Thin Section - Image (epifluorescent)",
         "Code": "Petrology:ThinSection-ImageEpifluorescent",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -631,7 +654,8 @@
         "Name": "Rock catalog - Thin section image",
         "Code": "Petrology:RockCatalog-ThinSectionImage",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -657,7 +681,8 @@
         "Name": "SEM - Image",
         "Code": "Petrology:SEM-Image",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -683,7 +708,8 @@
         "Name": "Rock catalog - SEM image",
         "Code": "Petrology:RockCatalog-SEM image",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -709,7 +735,8 @@
         "Name": "Rock catalog - SEM image - Pore cast",
         "Code": "Petrology:RockCatalog-SEM-Image-PoreCast",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Petrology:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -735,7 +762,8 @@
         "Name": "X-ray diffraction - QXRD",
         "Code": "Mineralogy:X-RayDiffraction-QXRD",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -761,7 +789,8 @@
         "Name": "X-ray diffraction - Bulk",
         "Code": "Mineralogy:X-RayDiffraction-Bulk",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -787,7 +816,8 @@
         "Name": "X-ray diffraction - Clay",
         "Code": "Mineralogy:X-RayDiffraction-Clay",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -813,7 +843,8 @@
         "Name": "Mineralogical Analysis -\u00a0Mineralog\u00a0(FTIR)",
         "Code": "Mineralogy:MineralogicalAnalysis-Mineralog-FTIR",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -839,7 +870,8 @@
         "Name": "Elemental analysis - EDS",
         "Code": "Mineralogy:ElementalAnalysis-EDS",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     },
     {
@@ -865,7 +897,8 @@
         "Name": "Cation Exchange Capacity - Ammonium Acetate",
         "Code": "Mineralogy:CationExchangeCapacity-AmmoniumAcetate",
         "ParentID": "{{NAMESPACE}}:reference-data--CoreAnalysisType:Mineralogy:",
-        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3."
+        "Source": "Workbook Authoring/CoreAnalysisType.1.0.0.xlsx; commit SHA 678189c3.",
+        "CommitDate": "2021-06-17T14:22:00+02:00"
       }
     }
   ]

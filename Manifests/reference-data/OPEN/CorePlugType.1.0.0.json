@@ -23,7 +23,8 @@
       "data": {
         "Name": "RSWC",
         "Code": "RSWC",
-        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -48,7 +49,8 @@
       "data": {
         "Name": "PSWC",
         "Code": "PSWC",
-        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CorePlugType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     }
   ]

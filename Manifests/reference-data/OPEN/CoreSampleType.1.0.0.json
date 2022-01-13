@@ -23,7 +23,8 @@
       "data": {
         "Name": "Barrel",
         "Code": "Barrel",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -48,7 +49,8 @@
       "data": {
         "Name": "Core Segment",
         "Code": "CoreSegment",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -73,7 +75,8 @@
       "data": {
         "Name": "Slab",
         "Code": "Slab",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -98,7 +101,8 @@
       "data": {
         "Name": "Core",
         "Code": "Core",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -123,7 +127,8 @@
       "data": {
         "Name": "Plug",
         "Code": "Plug",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -148,7 +153,8 @@
       "data": {
         "Name": "Cutting",
         "Code": "Cutting",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     },
     {
@@ -173,7 +179,8 @@
       "data": {
         "Name": "Mud Log",
         "Code": "MudLog",
-        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa."
+        "Source": "Workbook Authoring/CoreSampleType.1.0.0.xlsx; commit SHA bb1c15aa.",
+        "CommitDate": "2021-03-14T16:10:19+01:00"
       }
     }
   ]

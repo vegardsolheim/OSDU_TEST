@@ -139,7 +139,8 @@
         "Description": "A facility to store artefacts, e.g. rock samples from cores or outcrops. ",
         "Code": "Storage",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 1561ebbe."
+        "Source": "Workbook Published/FacilityType.1.0.0.xlsx; commit SHA 1561ebbe.",
+        "CommitDate": "2021-09-26T13:26:30+02:00"
       }
     }
   ]
