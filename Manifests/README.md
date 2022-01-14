@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-01-14T07:02:38+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-14T07:52:01+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -197,7 +197,7 @@ There are some interdependencies between different reference value types, which 
 |VerticalMeasurementSource:1.0.0|OPEN|Published|2|`c1d72417`|Committed|&rarr; [VerticalMeasurementSource.1.0.0.xlsx](../Published/VerticalMeasurementSource.1.0.0.xlsx)|&rarr; [VerticalMeasurementSource.1.0.0.json](reference-data/OPEN/VerticalMeasurementSource.1.0.0.json) [184]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |VerticalMeasurementType:1.0.0|OPEN|Published|32|`754ebd08`|Committed|&rarr; [VerticalMeasurementType.1.0.0.xlsx](../Published/VerticalMeasurementType.1.0.0.xlsx)|&rarr; [VerticalMeasurementType.1.0.0.json](reference-data/OPEN/VerticalMeasurementType.1.0.0.json) [185]|<tt>2021&#8209;06&#8209;17T10:27:22</tt>|
 |WeatherType:1.0.0|FIXED|Published|16|`f5dc1f98`|Committed|&rarr; [WeatherType.1.0.0.xlsx](../Published/WeatherType.1.0.0.xlsx)|&rarr; [WeatherType.1.0.0.json](reference-data/FIXED/WeatherType.1.0.0.json) [186]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
-|WellActivityPhaseType:1.0.0|OPEN|Published|23|`951f2a10`|Committed|&rarr; [WellActivityPhaseType.1.0.0.xlsx](../Published/WellActivityPhaseType.1.0.0.xlsx)|&rarr; [WellActivityPhaseType.1.0.0.json](reference-data/OPEN/WellActivityPhaseType.1.0.0.json) [187]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
+|WellActivityPhaseType:1.0.0|OPEN|Published|23|`ff4b1de9`|Committed|&rarr; [WellActivityPhaseType.1.0.0.xlsx](../Published/WellActivityPhaseType.1.0.0.xlsx)|&rarr; [WellActivityPhaseType.1.0.0.json](reference-data/OPEN/WellActivityPhaseType.1.0.0.json) [187]|<tt>2022&#8209;01&#8209;14T07:52:01</tt>|
 |WellActivityProgramType:1.0.0|OPEN|Published|2|`951f2a10`|Committed|&rarr; [WellActivityProgramType.1.0.0.xlsx](../Published/WellActivityProgramType.1.0.0.xlsx)|&rarr; [WellActivityProgramType.1.0.0.json](reference-data/OPEN/WellActivityProgramType.1.0.0.json) [188]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |WellInterestType:1.0.0|OPEN|Published|3|`38615b34`|Committed|&rarr; [WellInterestType.1.0.0.xlsx](../Published/WellInterestType.1.0.0.xlsx)|&rarr; [WellInterestType.1.0.0.json](reference-data/OPEN/WellInterestType.1.0.0.json) [189]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |WellLogSamplingDomainType:1.0.0|OPEN|Published|6|`8263ec72`|Committed|&rarr; [WellLogSamplingDomainType.1.0.0.xlsx](../Published/WellLogSamplingDomainType.1.0.0.xlsx)|&rarr; [WellLogSamplingDomainType.1.0.0.json](reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json) [190]|<tt>2021&#8209;05&#8209;14T06:41:10</tt>|
