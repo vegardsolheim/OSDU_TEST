@@ -18,6 +18,18 @@
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
   },
   {
+    "kind": "reference-data--ActivityOutcome:1.0.0",
+    "Key": "ActivityOutcome.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityOutcome.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
+    "kind": "reference-data--ActivityOutcomeDetail:1.0.0",
+    "Key": "ActivityOutcomeDetail.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ActivityOutcomeDetail.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
     "kind": "reference-data--ActivityType:1.0.0",
     "Key": "ActivityType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ActivityType.1.0.0.json",
@@ -84,6 +96,24 @@
     "LastCommitDate": "2021-02-08T21:36:40-05:00"
   },
   {
+    "kind": "reference-data--BitDullCode:1.0.0",
+    "Key": "BitDullCode.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitDullCode.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
+    "kind": "reference-data--BitReasonPulled:1.0.0",
+    "Key": "BitReasonPulled.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitReasonPulled.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
+    "kind": "reference-data--BitType:1.0.0",
+    "Key": "BitType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
     "kind": "reference-data--BoundaryRelationType:1.0.0",
     "Key": "BoundaryRelationType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/BoundaryRelationType.1.0.0.json",
@@ -141,7 +171,7 @@
     "kind": "reference-data--FacetType:1.0.0",
     "Key": "FacetType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/FacetType.1.0.0.json",
-    "LastCommitDate": "2022-01-07T07:56:27+00:00"
+    "LastCommitDate": "2022-01-14T08:01:38+01:00"
   },
   {
     "kind": "reference-data--UnitQuantity:1.0.0",
@@ -246,6 +276,12 @@
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
   },
   {
+    "kind": "reference-data--DrillingActivityClassType:1.0.0",
+    "Key": "DrillingActivityClassType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/DrillingActivityClassType.1.0.0.json",
+    "LastCommitDate": "2022-01-13T17:50:52+01:00"
+  },
+  {
     "kind": "reference-data--DrillingReasonType:1.0.0",
     "Key": "DrillingReasonType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json",
@@ -334,6 +370,12 @@
     "Key": "FormationPressureTestType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/FormationPressureTestType.1.0.0.json",
     "LastCommitDate": "2021-12-06T11:34:44+01:00"
+  },
+  {
+    "kind": "reference-data--GasReadingType:1.0.0",
+    "Key": "GasReadingType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/GasReadingType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
     "kind": "reference-data--GeoPoliticalEntityType:1.0.0",
@@ -468,6 +510,12 @@
     "LastCommitDate": "2021-06-22T16:46:22+00:00"
   },
   {
+    "kind": "reference-data--MudClass:1.0.0",
+    "Key": "MudClass.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/MudClass.1.0.0.json",
+    "LastCommitDate": "2022-01-13T17:47:11+01:00"
+  },
+  {
     "kind": "reference-data--OSDUJsonExtensions:1.0.0",
     "Key": "OSDUJsonExtensions.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json",
@@ -570,6 +618,18 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
+    "Key": "PersonnelOrganisationRole.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
+    "kind": "reference-data--PersonnelServiceType:1.0.0",
+    "Key": "PersonnelServiceType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PersonnelServiceType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
     "kind": "reference-data--PetroleumSystemElementType:1.0.0",
     "Key": "PetroleumSystemElementType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json",
@@ -630,6 +690,12 @@
     "LastCommitDate": "2021-06-17T11:11:56+00:00"
   },
   {
+    "kind": "reference-data--PumpOpType:1.0.0",
+    "Key": "PumpOpType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PumpOpType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
     "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
     "Key": "QualitativeSpatialAccuracyType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json",
@@ -663,7 +729,7 @@
     "kind": "reference-data--RepresentationType:1.0.0",
     "Key": "RepresentationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RepresentationType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "LastCommitDate": "2022-01-14T08:02:38+01:00"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -867,7 +933,7 @@
     "kind": "reference-data--SequenceStratigraphySurfaceType:1.0.0",
     "Key": "SequenceStratigraphySurfaceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "LastCommitDate": "2022-01-14T08:00:22+01:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
@@ -1032,10 +1098,16 @@
     "LastCommitDate": "2021-06-17T10:27:22+00:00"
   },
   {
+    "kind": "reference-data--WeatherType:1.0.0",
+    "Key": "WeatherType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/WeatherType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+  },
+  {
     "kind": "reference-data--WellActivityPhaseType:1.0.0",
     "Key": "WellActivityPhaseType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json",
-    "LastCommitDate": "2021-12-06T11:34:44+01:00"
+    "LastCommitDate": "2022-01-14T08:52:01+01:00"
   },
   {
     "kind": "reference-data--WellActivityProgramType:1.0.0",
@@ -1054,6 +1126,12 @@
     "Key": "WellLogSamplingDomainType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json",
     "LastCommitDate": "2021-05-14T06:41:10+00:00"
+  },
+  {
+    "kind": "reference-data--WellSiteProductType:1.0.0",
+    "Key": "WellSiteProductType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/WellSiteProductType.1.0.0.json",
+    "LastCommitDate": "2022-01-10T17:09:15+01:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",

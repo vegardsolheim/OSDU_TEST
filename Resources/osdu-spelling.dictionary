@@ -395,6 +395,7 @@ alrqi
 alrtm
 altb
 alu
+alumina
 aluminim
 alxl
 alxu
@@ -3104,6 +3105,7 @@ devx
 devxe
 devz
 dewater
+dewpoint
 dewt
 dexb
 dexp
@@ -6838,6 +6840,7 @@ jbox
 jboxchoke
 jboxhorn
 jboxlight
+jd
 jdev
 jetsubrunotheractivities
 jfe
@@ -8930,6 +8933,7 @@ obrea
 obreb
 obrec
 obred
+obscuration
 obtainstationmeasurementatdepth
 obtainstationmeasurementatdepthinsidedrillstring
 obtm
@@ -8942,6 +8946,7 @@ ocol
 ocq
 ocs
 octant
+octants
 oddiff
 oddiffcol
 oddiffmeth
@@ -9011,6 +9016,7 @@ oilc
 oilf
 oilfavg
 oilfbsmp
+oilgasglossary
 oilo
 oilp
 oilpa
@@ -9782,6 +9788,7 @@ poirx
 poiry
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
+polycrystalline
 polyline
 polylines
 polyol
@@ -11184,6 +11191,7 @@ reflectivity
 refr
 refri
 refrig
+refrozen
 regex
 regr
 reim
@@ -13899,6 +13907,7 @@ thkd
 thkp
 thmc
 thmd
+thmile
 thmn
 thmt
 thmx
@@ -13914,6 +13923,7 @@ thpg
 thpn
 thpx
 thr
+threadforms
 threshhold
 thresholding
 thrubit
@@ -15828,6 +15838,7 @@ zł
 ~rowlett
 £
 ¥
+¼
 åland
 ƒ
 ден
