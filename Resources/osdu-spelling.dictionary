@@ -395,6 +395,7 @@ alrqi
 alrtm
 altb
 alu
+alumina
 aluminim
 alxl
 alxu
@@ -867,6 +868,7 @@ autogain
 autotracked
 autotracking
 auu
+auxetic
 auxf
 auxg
 auxl
@@ -1223,6 +1225,7 @@ bicubic
 bidimensional
 bif
 bimodal
+binning
 binset
 biochronozone
 biostratigraphic
@@ -1260,6 +1263,7 @@ bkz
 bladeface
 blds
 bldt
+blick
 blk
 blka
 blkc
@@ -1365,6 +1369,7 @@ brcrf
 brd
 breakover
 breccia
+brep
 brf
 brh
 brho
@@ -1486,6 +1491,7 @@ c
 caaa
 cablehead
 cacl
+caco
 caep
 cagr
 caicos
@@ -2260,6 +2266,7 @@ comnbase
 comorian
 comoros
 compenent
+compensational
 compg
 compresibility
 compressibilities
@@ -2288,6 +2295,7 @@ constructandlinereservepits
 constructcellar
 constructenvironmentalberms
 contbi
+contractional
 controlmode
 conul
 convolve
@@ -2642,6 +2650,7 @@ cumm
 cumminv
 cumminw
 cummulative
+cumulated
 cumulatively
 cumv
 cumvol
@@ -3096,6 +3105,7 @@ devx
 devxe
 devz
 dewater
+dewpoint
 dewt
 dexb
 dexp
@@ -3186,6 +3196,8 @@ dhtn
 dhtnlo
 dhtnup
 dhtp
+diabase
+diachronous
 diag
 diagenetic
 diagnstic
@@ -4192,6 +4204,7 @@ eqmw
 eqn
 equalising
 equilibration
+equinor
 equivalentmeasurement
 erathem
 erathems
@@ -5267,6 +5280,7 @@ gacl
 gafa
 gafu
 gagdt
+galloway
 gambia
 gaod
 gapi
@@ -5342,6 +5356,7 @@ gelasian
 gelation
 genv
 geobiology
+geobody
 geochronologic
 geochronological
 geodesy
@@ -5424,6 +5439,7 @@ github
 gitlab
 givetian
 gj
+gjelberg
 gkgl
 gl
 glaso
@@ -5731,6 +5747,7 @@ halc
 halite
 hals
 hangoffconductor
+haq
 hardeq
 hardhx
 harseq
@@ -5827,6 +5844,7 @@ hectolitre
 hectometre
 hectonewton
 hectosecond
+helland
 hend
 henrys
 heptane
@@ -5835,6 +5853,7 @@ herzegovina
 heterogeneity
 hettangian
 hevi
+hexahedral
 hexar
 hexarbsmp
 hexdip
@@ -6344,6 +6363,7 @@ iddr
 idds
 iddv
 ideb
+identifing
 ider
 idfr
 idma
@@ -6517,11 +6537,13 @@ inclinometry
 inco
 incoherence
 incompliant
+incompressibility
 incp
 inct
 incx
 incy
 indb
+indexable
 indexadas
 indexer
 indic
@@ -6703,6 +6725,7 @@ isfq
 isk
 islt
 ismpsumlist
+isobath
 isobutane
 isochores
 isohexane
@@ -6817,6 +6840,7 @@ jbox
 jboxchoke
 jboxhorn
 jboxlight
+jd
 jdev
 jetsubrunotheractivities
 jfe
@@ -6833,6 +6857,7 @@ jncr
 jnv
 jnvo
 joa
+johannessen
 joti
 jpa
 jpb
@@ -7059,7 +7084,9 @@ lagtime
 lak
 laminations
 lamode
+lamé
 landcasinginwellhead
+landform
 landtubinghanger
 landtubinginwellhead
 landuppercompletionintolowercompletion
@@ -7363,6 +7390,7 @@ lottmap
 lowbound
 lowd
 lowfrq
+lowstand
 lowt
 loève
 lp
@@ -8548,6 +8576,7 @@ ndsp
 ndsu
 ndvpre
 neargaindata
+nearshore
 nech
 necn
 necs
@@ -8566,6 +8595,7 @@ neru
 nesg
 netc
 netdna
+netgross
 neumn
 neumx
 neut
@@ -8715,6 +8745,7 @@ normalizer
 norpentane
 northgrippian
 northing
+notionally
 novates
 novation
 nover
@@ -8884,12 +8915,12 @@ oai
 oal
 oazi
 obav
+obc
 obdt
 obg
 obga
 obl
 oblast
-obliqely
 obm
 obmf
 obmi
@@ -8902,11 +8933,11 @@ obrea
 obreb
 obrec
 obred
+obscuration
 obtainstationmeasurementatdepth
 obtainstationmeasurementatdepthinsidedrillstring
 obtm
 ocal
-occuring
 ocff
 ocfg
 ocli
@@ -8915,6 +8946,7 @@ ocol
 ocq
 ocs
 octant
+octants
 oddiff
 oddiffcol
 oddiffmeth
@@ -8984,6 +9016,7 @@ oilc
 oilf
 oilfavg
 oilfbsmp
+oilgasglossary
 oilo
 oilp
 oilpa
@@ -9131,6 +9164,7 @@ ovpr
 ovrb
 ovrl
 ovrs
+ovt
 owsg
 oxf
 oxfordian
@@ -9754,6 +9788,7 @@ poirx
 poiry
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
+polycrystalline
 polyline
 polylines
 polyol
@@ -9794,6 +9829,7 @@ porzdl
 porzls
 porzss
 posa
+posamentier
 posc
 poserr
 posi
@@ -10750,6 +10786,7 @@ qtsc
 qtss
 qttfit
 quadrature
+quadrilaterals
 quadrupole
 quaf
 qualaity
@@ -10857,6 +10894,7 @@ ratos
 ratrot
 ratsd
 raux
+ravinement
 rawdevi
 rawgtf
 rawhazi
@@ -11153,6 +11191,7 @@ reflectivity
 refr
 refri
 refrig
+refrozen
 regex
 regr
 reim
@@ -11173,6 +11212,7 @@ repf
 replenisher
 replinisher
 repn
+repsol
 rept
 reri
 resampling
@@ -13417,6 +13457,7 @@ stqfct
 str
 strai
 stratigraphic
+stratigraphically
 stratigraphy
 strc
 stren
@@ -13441,6 +13482,8 @@ sttim
 stwave
 stwd
 stx
+subaerial
+subaqueous
 subarray
 subband
 subchf
@@ -13454,6 +13497,7 @@ subframes
 subgenus
 submodel
 subn
+subnodes
 subns
 subsalt
 subsea
@@ -13472,6 +13516,7 @@ supertype
 supv
 surelock
 surfaceflowbacksystemotheractivities
+surfacic
 surfback
 surinam
 suriname
@@ -13746,6 +13791,7 @@ tensioned
 tensionmeter
 tensity
 tenslower
+tensorial
 tenst
 tensupper
 tenw
@@ -13861,6 +13907,7 @@ thkd
 thkp
 thmc
 thmd
+thmile
 thmn
 thmt
 thmx
@@ -13876,6 +13923,7 @@ thpg
 thpn
 thpx
 thr
+threadforms
 threshhold
 thresholding
 thrubit
@@ -14040,6 +14088,7 @@ topd
 topdep
 topdrive
 toplap
+topographically
 toptvd
 torcr
 torcx
@@ -14060,6 +14109,7 @@ totsettim
 totvolpmpbsmp
 toug
 tournaisian
+towable
 towr
 tp
 tpcc
@@ -14593,6 +14643,7 @@ unclamped
 unco
 uncompensated
 unconfined
+unconformable
 unconformity
 unconsolidated
 uncor
@@ -15100,6 +15151,7 @@ wacke
 wackestone
 wagm
 wagn
+wagoner
 waitingoncementtodevelopstrength
 wakstone
 walb
@@ -15551,6 +15603,7 @@ xsfl
 xsh
 xsl
 xslow
+xspread
 xsq
 xsr
 xstq
@@ -15785,6 +15838,7 @@ zł
 ~rowlett
 £
 ¥
+¼
 åland
 ƒ
 ден
