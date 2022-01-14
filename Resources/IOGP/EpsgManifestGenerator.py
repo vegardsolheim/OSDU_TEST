@@ -552,6 +552,8 @@ class EpsgManifestGenerator(object):
             if self.crs and self.trf:
                 self.total += 1
             self.__process_one_crs_or_ct()
+            self.__save_crs_manifest()  # save any unsaved changes
+            self.__save_trf_manifest()  # save any unsaved changes
         if arguments.workbook:
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
@@ -937,6 +939,8 @@ class EpsgManifestGenerator(object):
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
             data.persistable_reference = self.__create_lb_pr(code)
+            if crs.get('Deprecations'):
+                data.inactive_indicator = True
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
             item_id = record.get('id')
@@ -970,6 +974,8 @@ class EpsgManifestGenerator(object):
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
             data.persistable_reference = self.__create_s_trf_pr(code, data)
+            if trf.get('Deprecations'):
+                data.inactive_indicator = True
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
             item_id = record.get('id')
