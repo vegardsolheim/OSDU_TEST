@@ -1,20 +1,21 @@
 [[_TOC_]]
 
 # Worked Examples, Activity
-The examples are based on the following scenario of constant contacts, and a horizon for 
-top reservoir.
+
+The examples are based on the following scenario of constant contacts, and a horizon for top reservoir.
 ![Scenario.png](Illustrations/Scenario.png)
 
 ## Simple Example
+
 Starting with the simplest possible case, here the 'Compute volume above contact' activity:
 
 ![SimpleActivity.png](Illustrations/SimpleActivity.png)
 
-The H1 Horizon is the single representation of the Horizon, the contact depth at 1500 m is
-the single contact depth.
+The H1 Horizon is the single representation of the Horizon, the contact depth at 1500 m is the single contact depth.
 
 ### Activity Record
-The example record below reflects this case. 
+
+The example record below reflects this case.
 
 <details>
 <summary markdown="span">Activity_Simple Example Record</summary>
@@ -102,6 +103,7 @@ The example record below reflects this case.
   }
 }
 ```
+
 </details>
 
 The two inputs and single output are recorded in the Activity_Simple example's `Parameters array`:
@@ -161,8 +163,9 @@ The two inputs and single output are recorded in the Activity_Simple example's `
   }
 }
 ```
+
 </details>
- 
+
 <details>
 <summary markdown="span">Input [H1 Horizon]</summary>
 
@@ -181,6 +184,7 @@ The two inputs and single output are recorded in the Activity_Simple example's `
   }
 }
 ```
+
 </details>
 
 <details>
@@ -204,6 +208,7 @@ The two inputs and single output are recorded in the Activity_Simple example's `
   }
 }
 ```
+
 </details>
 
 <details>
@@ -227,11 +232,13 @@ The two inputs and single output are recorded in the Activity_Simple example's `
   }
 }
 ```
+
 </details>
 
 The activity can be related to a TemplateActivity:
 
 ### TemplateActivity Record
+
 **The `Title` values in the Parameters array must match.**
 
 TemplateActivity is a master-data item and can be referred to by many activity runs.
@@ -248,6 +255,7 @@ TemplateActivity is a master-data item and can be referred to by many activity r
   }
 }
 ```
+
 </details>
 
 The expected inputs and outputs are declared in the ActivityTemplate_Simple example's `Parameters array`:
@@ -319,8 +327,9 @@ The expected inputs and outputs are declared in the ActivityTemplate_Simple exam
   }
 }
 ```
+
 </details>
-  
+
 <details>
 <summary markdown="span">Horizon Above Contact as a relationship to an object of type <code>DataObjectContentType</code> 
 as <code>work-product-component--SeismicHorizon</code></summary>
@@ -346,6 +355,7 @@ as <code>work-product-component--SeismicHorizon</code></summary>
   }
 }
 ```
+
 </details>
 
 <details>
@@ -373,6 +383,7 @@ as <code>work-product-component--SeismicHorizon</code></summary>
   }
 }
 ```
+
 </details>
 
 <details>
@@ -400,20 +411,20 @@ as <code>work-product-component--SeismicHorizon</code></summary>
   }
 }
 ```
+
 </details>
 
 # Non-trivial Example
 
-This time the list of inputs and outputs is dynamic. A number of optional horizons
-are defined, which can be processed in an uncertainty scenario. Simultaneously, the
-volume can be computed against multiple contacts.
+This time the list of inputs and outputs is dynamic. A number of optional horizons are defined, which can be processed
+in an uncertainty scenario. Simultaneously, the volume can be computed against multiple contacts.
 
 ![NonTrivialActivity.png](Illustrations/NonTrivialActivity.png)
 
 ### TemplateActivity Record
 
-The `ActivityTemplate` for this non-trivial activity has four parameters types declared,
-all of them as arrays with unlimited number of elements, minimum 1 though:
+The `ActivityTemplate` for this non-trivial activity has four parameters types declared, all of them as arrays with
+unlimited number of elements, minimum 1 though:
 
 <details>
 
@@ -440,6 +451,7 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
   }
 }
 ```
+
 </details>   
 
 <details>
@@ -468,11 +480,13 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
   }
 }
 ```
+
 </details>
 
 1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L57) - output double value
 
-**TO DO - Check with Thomas where "Fluid Volume above Contact" is being refered to in ActivityTemplate_NonTrivial.1.0.0.json#L57?** 
+**TO DO - Check with Thomas where "Fluid Volume above Contact" is being refered to in
+ActivityTemplate_NonTrivial.1.0.0.json#L57?**
 
 <details>
 
@@ -509,36 +523,413 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
   }
 }
 ```
+
 </details>
 
 ### Activity Record
 
-The [Activity record](Activity_NonTrivial.1.0.0.json) picks up the parameter definitions 
-from the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
+The [Activity record](Activity_NonTrivial.1.0.0.json) picks up the parameter definitions from
+the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
+
 1. Inputs
-   1. "Horizon Above Contact"
-      1. [H1](Activity_NonTrivial.1.0.0.json#L50) object reference
-      1. [H2](Activity_NonTrivial.1.0.0.json#L58) object reference
-      1. [H3](Activity_NonTrivial.1.0.0.json#L66) object reference
-   1. "Contact Depth"
-      1. [GOC](Activity_NonTrivial.1.0.0.json#L74) number
-      1. [GOC](Activity_NonTrivial.1.0.0.json#L88) number
+    1. "Horizon Above Contact"
+
+<details>
+
+<summary markdown="span">1. H1 object reference</summary>
+
+<OsduImportJSON>[H1 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Index": 0,
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">2. H2 object reference</summary>
+
+<OsduImportJSON>[H2 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Index": 1,
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H2-cf71e25c-2581-4f0f-acfc-06c59b8304c3:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">3. H3 object reference</summary>
+
+<OsduImportJSON>[H3 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Index": 2,
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H3-ac47fe1d-c64c-488a-a1ce-051b45666420:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+1. "Contact Depth"
+
+<details>
+
+<summary markdown="span">1. GOC number</summary>
+
+<OsduImportJSON>[GOC number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Contact Depth",
+        "Index": 0,
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:",
+        "Keys": [
+          {
+            "ParameterKey": "GOC"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">2. GOC number</summary>
+
+<OsduImportJSON>[GOC number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[4])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Contact Depth",
+        "Index": 1,
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1550.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:",
+        "Keys": [
+          {
+            "ParameterKey": "OWC"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 1. Outputs
-   1. "Fluid Volume above Contact"
-      1. [H1, Oil](Activity_NonTrivial.1.0.0.json#L102) number
-      1. [H2, Oil](Activity_NonTrivial.1.0.0.json#L116) number
-      1. [H3, Oil](Activity_NonTrivial.1.0.0.json#L130) number
-      1. [H1, Gas](Activity_NonTrivial.1.0.0.json#L144) number
-      1. [H2, Gas](Activity_NonTrivial.1.0.0.json#L158) number
-      1. [H3, Gas](Activity_NonTrivial.1.0.0.json#L172) number
-   1. "Fluid Statistics"
-      1. [Oil](Activity_NonTrivial.1.0.0.json#L186) object reference
-      1. [Gas](Activity_NonTrivial.1.0.0.json#L200) object reference
-  
+    1. "Fluid Volume above Contact"
+
+<details>
+
+<summary markdown="span">1. H1, Oil number</summary>
+
+<OsduImportJSON>[H1, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[5])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 0,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Oil"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">2. H2, Oil number</summary>
+
+<OsduImportJSON>[H2, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[6])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 1,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8180.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Oil"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">3. H3, Oil number</summary>
+
+<OsduImportJSON>[H3, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[7])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 2,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8175.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Oil"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">4. H1, Gas number</summary>
+
+<OsduImportJSON>[H1, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[8])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 0,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 320.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Gas"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">5. H2, Gas number</summary>
+
+<OsduImportJSON>[H2, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[9])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 1,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 330.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Gas"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">6. H3, Gas number</summary>
+
+<OsduImportJSON>[H3, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[10])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Volume above Contact",
+        "Index": 2,
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 375.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Gas"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+1. "Fluid Statistics"
+
+<details>
+
+<summary markdown="span">1. Oil object reference</summary>
+
+<OsduImportJSON>[Oil object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[11])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Statistics",
+        "Index": 0,
+        "Selection": "Computed by the process",
+        "DataObjectParameter": "namespace:work-product-component--FluidStatistics:Oil-009ff575-b0fa-482d-95ed-a5580c22795e:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Oil"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">2. Gas object reference</summary>
+
+<OsduImportJSON>[Gas object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[12])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Fluid Statistics",
+        "Index": 1,
+        "Selection": "Computed by the process",
+        "DataObjectParameter": "namespace:work-product-component--FluidStatistics:Gas-0b1d8bda-12f3-47ba-86d5-5cb28d43c459:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:",
+        "Keys": [
+          {
+            "ParameterKey": "Gas"
+          }
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 # Building Workflows
 
-Using `ActivityTemplate` and `ActivityTemplateArc` enables the construction
-of workflows, i.e. chaining activities and binding the output (Parameters array elements) 
+Using `ActivityTemplate` and `ActivityTemplateArc` enables the construction of workflows, i.e. chaining activities and
+binding the output (Parameters array elements)
 to input (Parameters array elements).
 
 The use case has two activities (1) and (3), which are linked. The output of (1)
@@ -548,13 +939,12 @@ is used by (3).
 
 1. Seismic Processing [ActivityTemplate](ActivityTemplate_SeismicProcessing.1.0.0.json)
 1. _**ActivityTemplateArc**_ [ActivityTemplateArc](ActivityTemplateArc_1.1.0.0.json) <br>
-   This 'arc' links two outputs from the producing activity template to the inputs
-   of the consuming activity template. This is by reference to the ActivityTemplate record
+   This 'arc' links two outputs from the producing activity template to the inputs of the consuming activity template.
+   This is by reference to the ActivityTemplate record
    `id`s and the ActivityTemplate's `data.Parameters[].Title` references.
-   * Output SeismicTraceData to [Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#L40) 
-   * Output Velocity to [Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#L46) 
+    * Output SeismicTraceData to [Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#L40)
+    * Output Velocity to [Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#L46)
 1. Depth Conversion [ActivityTemplate](ActivityTemplate_SeismicDepthConversion.1.0.0.json)
 1. The following `ActivityArcs` [element](ActivityTemplateArc_1.1.0.0.json#L54) is
    **redundant**, however included here to demonstrate that `ActivityTemplate`
-   instances can be linked - even in a non-linear way by of pairs **without** sharing
-   outputs and inputs. 
+   instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs. 
