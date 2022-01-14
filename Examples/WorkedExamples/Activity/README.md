@@ -480,6 +480,35 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
 
 <OsduImportJSON>["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Fluid Phase",
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Fluids",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
+          "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+          "Keys": [
+            {
+              "ParameterKey": "Oil"
+            },
+            {
+              "ParameterKey": "Gas"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+```
 </details>
 
 ### Activity Record
