@@ -19,7 +19,7 @@ The purpose of the changes were
    **New:**
    This is achieved by a `FrameIdentifier` string property. If the source dataset only contains a single frame,
    the `FrameIdentifier` is omitted.
-   
+
 <details>
 
 <summary markdown="span"><code>FrameIdentifier</code> string property</summary>
@@ -36,14 +36,15 @@ The purpose of the changes were
 
 </details>
 
-**TO DO - Check with Thomas if WellLog.in-depth.json#L78 (original relative path), which is data.TopMeasuredDepth, is meant for `FrameIdentifier` string property?**
+**TO DO - Check with Thomas if WellLog.in-depth.json#L78 (original relative path), which is data.TopMeasuredDepth, is
+meant for `FrameIdentifier` string property?**
 
 1. **New:** Introduce a `ReferenceCurveID`, identifying the CurveID, which represents the 'index'. This is typically the
    MD curve.
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
+<summary markdown="span">1. Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "DEPT"` depth indexed log](WellLog.in-depth.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -54,11 +55,12 @@ The purpose of the changes were
   }
 }
 ```
+
 </details>       
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
+<summary markdown="span">2. Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "ETIM"` elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -69,13 +71,15 @@ The purpose of the changes were
   }
 }
 ```
+
 </details>
 
-**TO DO - Check with Thomas if WellLog.in-elapsed-time.json#L87 (original relative path), which is data.BottomMeasuredDepth, is meant for `"ReferenceCurveID": "ETIM"` elapsed time indexed log?**
+**TO DO - Check with Thomas if WellLog.in-elapsed-time.json#L87 (original relative path), which is
+data.BottomMeasuredDepth, is meant for `"ReferenceCurveID": "ETIM"` elapsed time indexed log?**
 
 <details>
 
-<summary markdown="span">Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
+<summary markdown="span">3. Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "TIME"` seismic time indexed log](WellLog.in-seismic-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
@@ -86,14 +90,34 @@ The purpose of the changes were
   }
 }
 ```
+
 </details>
 
-**TO DO - Check with Thomas if WellLog.in-seismic-time.json#L87 (original relative path), which is data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time indexed log?**
+**TO DO - Check with Thomas if WellLog.in-seismic-time.json#L87 (original relative path), which is
+data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time indexed log?**
 
 1. Support multiple indexing domains. This is achieved by the **new**
    `SamplingDomainTypeID` property, which refers to
    [WellLogSamplingDomainType](../../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+
     1. Example `"SamplingDomainTypeID"` [depth indexed log](WellLog.in-depth.json#L83)
+
+<details>
+
+<summary markdown="span">1. Example <code>"SamplingDomainTypeID"</code> depth indexed log</summary>
+
+<OsduImportJSON>[`"SamplingDomainTypeID"` depth indexed log](WellLog.in-depth.json#only.data.SamplingStart)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SamplingStart": 2182.0
+  }
+}
+```
+
+</details>       
+
     1. Example `"SamplingDomainTypeID"` [elapsed time indexed log](WellLog.in-elapsed-time.json#L91)
     1. Example `"SamplingDomainTypeID"` [seismic time indexed log](WellLog.in-seismic-time.json#L91)
 
