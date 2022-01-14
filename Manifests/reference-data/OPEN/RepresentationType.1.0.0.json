@@ -22,11 +22,11 @@
       },
       "data": {
         "Name": "Point Set",
-        "Description": "1D representation composed of a set of  points",
+        "Description": "1D representation composed of a set of points.",
         "Code": "PointSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "Polyline",
-        "Description": "2D representation: continuous line composed of one or more line segments ",
+        "Description": "2D representation: continuous line composed of one or more line segments.",
         "Code": "Polyline",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -78,11 +78,11 @@
       },
       "data": {
         "Name": "Polyline Set",
-        "Description": "2D representation: Set of polylines (used to define the same geological object)",
+        "Description": "2D representation: Set of polylines (used to define the same geological object).",
         "Code": "PolylineSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -106,11 +106,11 @@
       },
       "data": {
         "Name": "Triangulated Surface",
-        "Description": "2D representation composed of a set of triangles",
+        "Description": "2D representation composed of a set of triangles.",
         "Code": "TriangulatedSurface",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -195,11 +195,11 @@
       },
       "data": {
         "Name": "Plane Set",
-        "Description": "2D plane, horizontal or tilted, used to represent fluid contacts",
+        "Description": "2D plane, horizontal or tilted, used to represent fluid contacts.",
         "Code": "PlaneSet",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -223,11 +223,11 @@
       },
       "data": {
         "Name": "Graph 2D",
-        "Description": "A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other.",
+        "Description": "A representation composed of connected edges. Similar to Polyline Set where the polylines are connected to each other.",
         "Code": "Graph2D",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -251,11 +251,11 @@
       },
       "data": {
         "Name": "Non-Sealed Surface Framework",
-        "Description": "An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent)",
+        "Description": "An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent).",
         "Code": "NonSealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -279,11 +279,11 @@
       },
       "data": {
         "Name": "Sealed Surface Framework",
-        "Description": "An organization of surfacic representations which all together correspond to a  sealed representation of a structural model",
+        "Description": "An organization of surfacic representations which all together correspond to a  sealed representation of a structural model.",
         "Code": "SealedSurfaceFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     },
     {
@@ -307,11 +307,11 @@
       },
       "data": {
         "Name": "Sealed Volume Framework",
-        "Description": "A boundary representation (BREP) which represents the volume region of a structural model",
+        "Description": "A boundary representation (BREP) which represents the volume region of a structural model.",
         "Code": "SealedVolumeFramework",
         "AttributionAuthority": "Energistics ",
-        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.",
-        "CommitDate": "2022-01-06T09:31:36+01:00"
+        "Source": "Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.",
+        "CommitDate": "2022-01-14T08:02:38+01:00"
       }
     }
   ]
