@@ -308,8 +308,7 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
 
 </details>
 
-    1. For elapsed times with offset **new** property `ZeroTime`:
-       Example elapsed time indexed log. The value is given as date time string.
+    1. For elapsed times with offset **new** property `ZeroTime`: Example elapsed time indexed log. The value is given as date time string.
 
 <details>
 
