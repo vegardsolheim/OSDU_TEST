@@ -129,6 +129,7 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
   }
 }
 ```
+
 </details>
 
 <details>
@@ -144,6 +145,7 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
   }
 }
 ```
+
 </details>
 
 1. Replace the depth coding by the new flag `IsRegular`.
@@ -155,34 +157,264 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
    The unit context is associated via the meta[] elements, which refer to the property names.
     1. Example sampling [depth indexed log](WellLog.in-depth.json#L82) with
        [unit context](WellLog.in-depth.json#L41)
+
+<details>
+
+<summary markdown="span">sampling depth indexed log</summary>
+
+<OsduImportJSON>[sampling depth indexed log](WellLog.in-depth.json#only.data.SamplingInterval)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SamplingInterval": 0.0254
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">unit context</summary>
+
+<OsduImportJSON>[unit context](WellLog.in-depth.json#only.meta[0])</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "TopMeasuredDepth",
+        "BottomMeasuredDepth",
+        "SamplingInterval",
+        "SamplingStart",
+        "SamplingStop",
+        "Curves[].TopDepth",
+        "Curves[].BaseDepth"
+      ]
+    }
+  ]
+}
+```
+
+</details>
+
+** TO DO - Check with Thomas -> cannot resolve WellLog.in-depth.json#only.meta[0].propertyNames[2] **
+
     1. Example sampling [elapsed time indexed log](WellLog.in-elapsed-time.json#L90) with
        [unit context](WellLog.in-elapsed-time.json#L49)
+
+<details>
+
+<summary markdown="span">sampling elapsed time indexed log</summary>
+
+<OsduImportJSON>[sampling elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.SamplingInterval)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SamplingInterval": 10.0
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">unit context</summary>
+
+<OsduImportJSON>[unit context](WellLog.in-elapsed-time.json#only.meta[1])</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "us",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-06,\"c\":1.0,\"d\":0.0},\"symbol\":\"us\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:us:",
+      "propertyNames": [
+        "SamplingInterval",
+        "SamplingStart",
+        "SamplingStop",
+        "Curves[].TopDepth",
+        "Curves[].BaseDepth"
+      ]
+    }
+  ]
+}
+```
+
+</details>
+
+** TO DO - Check with Thomas -> cannot resolve WellLog.in-elapsed-time.json#only.meta[1].propertyNames[0] **
+
     1. Example sampling [seismic time indexed log](WellLog.in-seismic-time.json#L88) with
        [unit context](WellLog.in-seismic-time.json#L49)
+
+** TO DO - need update from Thomas for recursive extract under meta for WellLog.in-seismic-time.json#L49 **
+
 1. Indicate multiple index candidates via the new `CandidateReferenceCurveIDs` string array, which lists the `CurveID`s,
-   which can act as alternative reference or index curves. The hypothetical [example](WellLog.in-depth.json#L87) lists
-   all candidates. In simple, single reference or index curve cases the array can be omitted.
+   which can act as alternative reference or index curves. The hypothetical example below lists all candidates. In
+   simple, single reference or index curve cases the array can be omitted.
+
+<details>
+
+<summary markdown="span">hypothetical example</summary>
+
+<OsduImportJSON>[hypothetical example](WellLog.in-depth.json#only.data.CandidateReferenceCurveIDs)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CandidateReferenceCurveIDs": [
+      "MeasuredDepth",
+      "ElapsedLoggingTime",
+      "TravelTime"
+    ]
+  }
+}
+```
+
+</details>
 
 1. Special, extra reference points for index values are clarified.
     1. Vertical references for depth measurements are continued to be defined via the
        `VerticalMeasurement` referring to
        [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-       (unchanged). The [example](WellLog.in-depth.json#L64) uses an absolute reference from NAP as used in the TNO
-       dataset. </br>
+       (unchanged). The example below uses an absolute reference from NAP as used in the TNO dataset. </br>
+
+<details>
+
+<summary markdown="span">example</summary>
+
+<OsduImportJSON>[example](WellLog.in-depth.json#only.data.VerticalMeasurement.VerticalCRSID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:"
+    }
+  }
+}
+```
+
+</details>
+
     1. For elapsed times with offset **new** property `ZeroTime`:
-       Example [elapsed time indexed log](WellLog.in-elapsed-time.json#L100). The value is given as date time string.
+       Example elapsed time indexed log. The value is given as date time string.
+
+<details>
+
+<summary markdown="span">example elapsed time indexed log</summary>
+
+<OsduImportJSON>[example elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.ZeroTime)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ZeroTime": "2020-02-13T09:13:15.55Z"
+  }
+}
+```
+
+</details>
+
     1. For elapsed times with absolute reference, the `ZeroTime` is omitted. The absolute reference is implied by
        the `WellLogSamplingDomainType`, </br>e.g.
        `"SamplingDomainTypeID": "...WellLogSamplingDomainType:TimePast-1970-01-01:"`.
        The [unit context](WellLog.in-elapsed-time.json#L49) is provided via `meta[]`.
+
+<details>
+
+<summary markdown="span">unit context</summary>
+
+<OsduImportJSON>[unit context](WellLog.in-elapsed-time.json#only.meta[1])</OsduImportJSON>
+
+</details>
+
+** TO DO - need update from Thomas for recursive extract under meta for WellLog.in-elapsed-time.json#L49 **
+
     1. Seismic travel-times require a separated reference where the travel time is zero. The
        **new** `SeismicReferenceDatum` takes this responsibility, represented by
        [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md). See
        the [example SRD](WellLog.in-seismic-time.json#L74), which places SRD at NAP.
 
+<details>
+
+<summary markdown="span">example SRD</summary>
+
+<OsduImportJSON>[example SRD](WellLog.in-seismic-time.json#only.data.SeismicReferenceElevation)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SeismicReferenceElevation": {
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
+      "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
+    }
+  }
+}
+```
+
+</details>
+
 1. Support multi-channel curves like images or value series. The **new**
    Curve property `NumberOfColumns` can carry e.g. the number of columns in an FMI image.
    See [auto-generated example](../../../Examples/work-product-component/WellLog.1.1.0.json#L322).
+
+<details>
+
+<summary markdown="span">auto-generated example</summary>
+
+<OsduImportJSON>[auto-generated example](../../../Examples/work-product-component/WellLog.1.1.0.json#only.data.Curves[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "Example CurveID",
+        "DateStamp": "2020-02-13T09:13:15.55Z",
+        "CurveVersion": "Example CurveVersion",
+        "CurveQuality": "Example CurveQuality",
+        "InterpreterName": "Example InterpreterName",
+        "IsProcessed": true,
+        "NullValue": true,
+        "Interpolate": true,
+        "TopDepth": 12345.6,
+        "BaseDepth": 12345.6,
+        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "Mnemonic": "Example Mnemonic",
+        "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:A08A:",
+        "LogCurveBusinessValueID": "namespace:reference-data--LogCurveBusinessValue:High:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Acoustic:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Acoustic%20Amplitude:",
+        "NumberOfColumns": 192
+      }
+    ]
+  }
+}
+```
+
+</details>   
+
+** TO DO - need update from Thomas for recursive extract for
+../../../Examples/work-product-component/WellLog.1.1.0.json#L322 **
+
 1. **New** decoration `CompanyID` to allow recording other relationships that those of the `ServiceCompanyID`.
 
 <details>
