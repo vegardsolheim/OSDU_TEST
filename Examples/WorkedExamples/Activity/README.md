@@ -937,14 +937,223 @@ is used by (3).
 
 ![Workflow_1_3.png](Illustrations/Workflow_1_3.png)
 
-1. Seismic Processing [ActivityTemplate](ActivityTemplate_SeismicProcessing.1.0.0.json)
-1. _**ActivityTemplateArc**_ [ActivityTemplateArc](ActivityTemplateArc_1.1.0.0.json) <br>
+<details>
+
+<summary markdown="span">1. Seismic Processing <code>ActivityTemplate</code></summary>
+
+<OsduImportJSON>[Seismic Processing ActivityTemplate](ActivityTemplate_SeismicProcessing.1.0.0.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Name": "Seismic Processing",
+    "Description": "A template for a seismic processing work-step. This template is likely consisting of multiple child activity templates, which are not worked out here. The main purpose is to demonstrate the linking of activity templates via ActivityTemplateArc.",
+    "Source": "Ian Adams, Shell",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "VersionCreationReason": "Demonstrate workflow design",
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Pre-stack Seismic data",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Pre-stack Navigation",
+        "DataObjectContentType": [
+          "work-product-component--SeismicLineGeometry"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Post-stack Seismic",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Velocity Volume",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">2. <code>ActivityTemplateArc</code></summary>
+
+<OsduImportJSON>[_**ActivityTemplateArc**_](ActivityTemplateArc_1.1.0.0.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:master-data--ActivityTemplateArc:908c2239-bea8-59ec-a918-24b5994f6fa8",
+  "kind": "osdu:wks:master-data--ActivityTemplateArc:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "NameOfKey": "String value"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "Ian Adams, Shell",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "VersionCreationReason": "Example VersionCreationReason",
+    "Name": "Connection between Seismic Processing and Depth Conversion",
+    "OutputInputArcs": [
+      {
+        "ProducingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "ProducingParameterTitle": "Post-stack Seismic",
+        "ConsumingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:",
+        "ConsumingParameterTitle": "Seismic Data Time Domain"
+      },
+      {
+        "ProducingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "ProducingParameterTitle": "Velocity Volume",
+        "ConsumingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:",
+        "ConsumingParameterTitle": "Velocity Volume"
+      }
+    ],
+    "ActivityArcs": [
+      {
+        "PrecedingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "SucceedingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:"
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
    This 'arc' links two outputs from the producing activity template to the inputs of the consuming activity template.
    This is by reference to the ActivityTemplate record
    `id`s and the ActivityTemplate's `data.Parameters[].Title` references.
-    * Output SeismicTraceData to [Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#L40)
+<details>
+
+<summary markdown="span"><code>* Output SeismicTraceData to Depth Conversion input</summary>
+
+<OsduImportJSON>[Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "OutputInputArcs": [
+      {
+        "ProducingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "ProducingParameterTitle": "Post-stack Seismic",
+        "ConsumingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:",
+        "ConsumingParameterTitle": "Seismic Data Time Domain"
+      }
+    ]
+  }
+}
+```
+</details>
+
     * Output Velocity to [Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#L46)
+
+<details>
+
+<summary markdown="span"><code>* Output Velocity to Depth Conversion Velocity input</summary>
+
+<OsduImportJSON>[Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "OutputInputArcs": [
+      {
+        "ProducingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "ProducingParameterTitle": "Velocity Volume",
+        "ConsumingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:",
+        "ConsumingParameterTitle": "Velocity Volume"
+      }
+    ]
+  }
+}
+```
+</details>
+
 1. Depth Conversion [ActivityTemplate](ActivityTemplate_SeismicDepthConversion.1.0.0.json)
+
+
+
 1. The following `ActivityArcs` [element](ActivityTemplateArc_1.1.0.0.json#L54) is
    **redundant**, however included here to demonstrate that `ActivityTemplate`
    instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs. 
