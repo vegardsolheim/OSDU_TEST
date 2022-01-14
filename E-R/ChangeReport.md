@@ -394,3 +394,10 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
        26. [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](./work-product-component/UnsealedSurfaceFramework.1.0.0.md)
        27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
        28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
+
+
+# Snapshot 2022-01-14
+Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
+
+1. Earth Modeling/Reservoir
+   1. Changes to property descriptions of [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
