@@ -939,7 +939,7 @@ is used by (3).
 
 <details>
 
-<summary markdown="span">1. Seismic Processing <code>ActivityTemplate</code></summary>
+<summary markdown="span">1. Seismic Processing ActivityTemplate</summary>
 
 <OsduImportJSON>[Seismic Processing ActivityTemplate](ActivityTemplate_SeismicProcessing.1.0.0.json)</OsduImportJSON>
 
@@ -1033,9 +1033,9 @@ is used by (3).
 
 <details>
 
-<summary markdown="span">2. <code>ActivityTemplateArc</code></summary>
+<summary markdown="span">2. ActivityTemplateArc</summary>
 
-<OsduImportJSON>[_**ActivityTemplateArc**_](ActivityTemplateArc_1.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[ActivityTemplateArc](ActivityTemplateArc_1.1.0.0.json)</OsduImportJSON>
 
 ```json
 {
@@ -1106,7 +1106,7 @@ is used by (3).
    `id`s and the ActivityTemplate's `data.Parameters[].Title` references.
 <details>
 
-<summary markdown="span"><code>* Output SeismicTraceData to Depth Conversion input</summary>
+<summary markdown="span">* Output SeismicTraceData to Depth Conversion input</summary>
 
 <OsduImportJSON>[Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[0])</OsduImportJSON>
 
@@ -1126,11 +1126,9 @@ is used by (3).
 ```
 </details>
 
-    * Output Velocity to [Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#L46)
-
 <details>
 
-<summary markdown="span"><code>* Output Velocity to Depth Conversion Velocity input</summary>
+<summary markdown="span">* Output Velocity to Depth Conversion Velocity input</summary>
 
 <OsduImportJSON>[Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[1])</OsduImportJSON>
 
@@ -1150,10 +1148,109 @@ is used by (3).
 ```
 </details>
 
-1. Depth Conversion [ActivityTemplate](ActivityTemplate_SeismicDepthConversion.1.0.0.json)
+<details>
 
+<summary markdown="span">3. Depth Conversion ActivityTemplate</summary>
 
+<OsduImportJSON>[Depth Conversion ActivityTemplate](ActivityTemplate_SeismicDepthConversion.1.0.0.json)</OsduImportJSON>
 
-1. The following `ActivityArcs` [element](ActivityTemplateArc_1.1.0.0.json#L54) is
+```json
+{
+  "id": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb",
+  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Name": "Seismic Depth Conversion",
+    "Description": "A template for a seismic depth conversion work-step.",
+    "Source": "Ian Adams, Shell",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "VersionCreationReason": "Demonstrate workflow design",
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Seismic Data Time Domain",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Velocity Volume",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Seismic Data Depth Domain",
+        "DataObjectContentType": [
+          "work-product-component--SeismicTraceData"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+4. The following `ActivityArcs` element](ActivityTemplateArc_1.1.0.0.json#L54) is
    **redundant**, however included here to demonstrate that `ActivityTemplate`
    instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs. 
+   
+<details>
+
+<summary markdown="span"><code>`ActivityArcs`</code> element</summary>
+
+<OsduImportJSON>[`ActivityArcs` element](ActivityTemplateArc_1.1.0.0.json#only.data.ActivityArcs[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityArcs": [
+      {
+        "PrecedingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa:",
+        "SucceedingActivityTemplateID": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb:"
+      }
+    ]
+  }
+}
+```
+</details>
