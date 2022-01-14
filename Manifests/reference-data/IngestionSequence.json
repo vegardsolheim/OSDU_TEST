@@ -171,7 +171,7 @@
     "kind": "reference-data--FacetType:1.0.0",
     "Key": "FacetType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/FacetType.1.0.0.json",
-    "LastCommitDate": "2022-01-07T07:56:27+00:00"
+    "LastCommitDate": "2022-01-14T08:01:38+01:00"
   },
   {
     "kind": "reference-data--UnitQuantity:1.0.0",
@@ -274,6 +274,12 @@
     "Key": "DomainType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/DomainType.1.0.0.json",
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
+    "kind": "reference-data--DrillingActivityClassType:1.0.0",
+    "Key": "DrillingActivityClassType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/DrillingActivityClassType.1.0.0.json",
+    "LastCommitDate": "2022-01-13T17:50:52+01:00"
   },
   {
     "kind": "reference-data--DrillingReasonType:1.0.0",
@@ -504,6 +510,12 @@
     "LastCommitDate": "2021-06-22T16:46:22+00:00"
   },
   {
+    "kind": "reference-data--MudClass:1.0.0",
+    "Key": "MudClass.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/MudClass.1.0.0.json",
+    "LastCommitDate": "2022-01-13T17:47:11+01:00"
+  },
+  {
     "kind": "reference-data--OSDUJsonExtensions:1.0.0",
     "Key": "OSDUJsonExtensions.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json",
@@ -717,7 +729,7 @@
     "kind": "reference-data--RepresentationType:1.0.0",
     "Key": "RepresentationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RepresentationType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "LastCommitDate": "2022-01-14T08:02:38+01:00"
   },
   {
     "kind": "reference-data--ResourceCurationStatus:1.0.0",
@@ -921,7 +933,7 @@
     "kind": "reference-data--SequenceStratigraphySurfaceType:1.0.0",
     "Key": "SequenceStratigraphySurfaceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json",
-    "LastCommitDate": "2022-01-06T09:31:36+01:00"
+    "LastCommitDate": "2022-01-14T08:00:22+01:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
@@ -1095,7 +1107,7 @@
     "kind": "reference-data--WellActivityPhaseType:1.0.0",
     "Key": "WellActivityPhaseType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellActivityPhaseType.1.0.0.json",
-    "LastCommitDate": "2021-12-06T11:34:44+01:00"
+    "LastCommitDate": "2022-01-14T08:52:01+01:00"
   },
   {
     "kind": "reference-data--WellActivityProgramType:1.0.0",
