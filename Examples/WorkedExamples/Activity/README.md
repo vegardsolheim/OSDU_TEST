@@ -1029,6 +1029,7 @@ is used by (3).
   }
 }
 ```
+
 </details>
 
 <details>
@@ -1099,11 +1100,12 @@ is used by (3).
   }
 }
 ```
+
 </details>
 
-   This 'arc' links two outputs from the producing activity template to the inputs of the consuming activity template.
-   This is by reference to the ActivityTemplate record
-   `id`s and the ActivityTemplate's `data.Parameters[].Title` references.
+This 'arc' links two outputs from the producing activity template to the inputs of the consuming activity template. This
+is by reference to the ActivityTemplate record
+`id`s and the ActivityTemplate's `data.Parameters[].Title` references.
 <details>
 
 <summary markdown="span">* Output SeismicTraceData to Depth Conversion input</summary>
@@ -1124,6 +1126,7 @@ is used by (3).
   }
 }
 ```
+
 </details>
 
 <details>
@@ -1146,6 +1149,7 @@ is used by (3).
   }
 }
 ```
+
 </details>
 
 <details>
@@ -1229,12 +1233,12 @@ is used by (3).
   }
 }
 ```
+
 </details>
 
-4. The following `ActivityArcs` element](ActivityTemplateArc_1.1.0.0.json#L54) is
-   **redundant**, however included here to demonstrate that `ActivityTemplate`
-   instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs. 
-   
+4. The following `ActivityArcs` element is **redundant**, however included here to demonstrate that `ActivityTemplate`
+   instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs.
+
 <details>
 
 <summary markdown="span"><code>`ActivityArcs`</code> element</summary>
@@ -1253,4 +1257,5 @@ is used by (3).
   }
 }
 ```
+
 </details>
