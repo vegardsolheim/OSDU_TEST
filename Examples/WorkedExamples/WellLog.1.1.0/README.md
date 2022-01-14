@@ -44,7 +44,7 @@ meant for `FrameIdentifier` string property?**
 
 <details>
 
-<summary markdown="span">1. Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "DEPT"` depth indexed log](WellLog.in-depth.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -60,7 +60,7 @@ meant for `FrameIdentifier` string property?**
 
 <details>
 
-<summary markdown="span">2. Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "ETIM"` elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -79,7 +79,7 @@ data.BottomMeasuredDepth, is meant for `"ReferenceCurveID": "ETIM"` elapsed time
 
 <details>
 
-<summary markdown="span">3. Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "TIME"` seismic time indexed log](WellLog.in-seismic-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
@@ -100,11 +100,9 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
    `SamplingDomainTypeID` property, which refers to
    [WellLogSamplingDomainType](../../../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
 
-    1. Example `"SamplingDomainTypeID"` [depth indexed log](WellLog.in-depth.json#L83)
-
 <details>
 
-<summary markdown="span">1. Example <code>"SamplingDomainTypeID"</code> depth indexed log</summary>
+<summary markdown="span">Example <code>"SamplingDomainTypeID"</code> depth indexed log</summary>
 
 <OsduImportJSON>[`"SamplingDomainTypeID"` depth indexed log](WellLog.in-depth.json#only.data.SamplingStart)</OsduImportJSON>
 
@@ -118,8 +116,35 @@ data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time in
 
 </details>       
 
-    1. Example `"SamplingDomainTypeID"` [elapsed time indexed log](WellLog.in-elapsed-time.json#L91)
-    1. Example `"SamplingDomainTypeID"` [seismic time indexed log](WellLog.in-seismic-time.json#L91)
+<details>
+
+<summary markdown="span">Example <code>"SamplingDomainTypeID"</code> elapsed time indexed log</summary>
+
+<OsduImportJSON>[`"SamplingDomainTypeID"` elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.SamplingStart)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SamplingStart": 0.0
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Example <code>"SamplingDomainTypeID"</code> seismic time indexed log</summary>
+
+<OsduImportJSON>[`"SamplingDomainTypeID"` seismic time indexed log](WellLog.in-seismic-time.json#only.data.SamplingDomainTypeID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:SeismicTwoWayTravelTime:"
+  }
+}
+```
+</details>
 
 1. Replace the depth coding by the new flag `IsRegular`.
 
