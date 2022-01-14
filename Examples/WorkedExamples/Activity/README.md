@@ -414,19 +414,77 @@ volume can be computed against multiple contacts.
 
 The `ActivityTemplate` for this non-trivial activity has four parameters types declared,
 all of them as arrays with unlimited number of elements, minimum 1 though:
-1. ["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L37) input SeismicHorizon
 
-   
+<details>
 
-1. ["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#L48) - input double value
+<summary markdown="span">1. "Horizon Above Contact"  input SeismicHorizon</summary>
 
+<OsduImportJSON>["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizon Above Contact",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon"
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1
+      }
+    ]
+  }
+}
+```
+</details>   
+
+<details>
+
+<summary markdown="span">2. "Contact Depth" - input double value</summary>
+
+<OsduImportJSON>["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Contact Depth",
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "depth",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        }
+      }
+    ]
+  }
+}
+```
+</details>
 
 1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L57) - output double value
 
+**TO DO - Check with Thomas where "Fluid Volume above Contact" is being refered to in ActivityTemplate_NonTrivial.1.0.0.json#L57?** 
 
 1. ["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#L64) - output FluidStatistics 
    (assumed work-product-component)
    
+<details>
+
+<summary markdown="span">4. "Fluid Statistics" - output FluidStatistics (assumed work-product-component)</summary>
+
+<OsduImportJSON>["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+</details>
+
 ### Activity Record
 
 The [Activity record](Activity_NonTrivial.1.0.0.json) picks up the parameter definitions 
