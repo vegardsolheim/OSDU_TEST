@@ -43,7 +43,7 @@ The purpose of the changes were
 
 <details>
 
-<summary markdown="span">1. Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "DEPT"</code> depth indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "DEPT"` depth indexed log](WellLog.in-depth.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -58,7 +58,7 @@ The purpose of the changes were
 
 <details>
 
-<summary markdown="span">2. Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "ETIM"</code> elapsed time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "ETIM"` elapsed time indexed log](WellLog.in-elapsed-time.json#only.data.BottomMeasuredDepth)</OsduImportJSON>
 
@@ -75,7 +75,7 @@ The purpose of the changes were
 
 <details>
 
-<summary markdown="span">3. Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
+<summary markdown="span">Example <code>"ReferenceCurveID": "TIME"</code> seismic time indexed log</summary>
 
 <OsduImportJSON>[`"ReferenceCurveID": "TIME"` seismic time indexed log](WellLog.in-seismic-time.json#only.data.ReferenceCurveID)</OsduImportJSON>
 
