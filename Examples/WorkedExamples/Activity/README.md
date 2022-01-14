@@ -417,7 +417,7 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
 
 <details>
 
-<summary markdown="span">1. "Horizon Above Contact"  input SeismicHorizon</summary>
+<summary markdown="span">1. "Horizon Above Contact" input SeismicHorizon</summary>
 
 <OsduImportJSON>["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
 
@@ -474,9 +474,6 @@ all of them as arrays with unlimited number of elements, minimum 1 though:
 
 **TO DO - Check with Thomas where "Fluid Volume above Contact" is being refered to in ActivityTemplate_NonTrivial.1.0.0.json#L57?** 
 
-1. ["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#L64) - output FluidStatistics 
-   (assumed work-product-component)
-   
 <details>
 
 <summary markdown="span">4. "Fluid Statistics" - output FluidStatistics (assumed work-product-component)</summary>
