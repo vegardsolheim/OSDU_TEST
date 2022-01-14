@@ -153,9 +153,11 @@ class DesiredCatalog(object):
         self.total_count = 0
         self.wkt_look_up = wkt_look_up
         if self.ok:
+            print('...Reading desired catalog {}'.format(path))
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
             self.__parse()
             self.__augment_with_wkt()
+            print('Finished reading the desired catalog.')
 
     def __parse(self):
         relevant = ['CRS', 'CT', 'BoundCRS']
@@ -329,7 +331,7 @@ class GeoRepository(object):
         return (
             GeoRepository.GEO_REPOSITORY_URL.format(
                 geo_repository_type,
-                '?keywords={}&page=0&pageSize=20'
+                '?keywords=[code]={}&page=0'
                 '&includeDeprecated=true&includeWorld=true'.format(code),
             )
             if geo_repository_type in GeoRepository.GENERIC
@@ -359,7 +361,7 @@ class GeoRepository(object):
         # get first one to get the number of pages, pagesize=1
         # https://apps.epsg.org/api/v1/Change/?page=0&pageSize=1
         url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page=0&pageSize=1')
-        # get last one https://apps.epsg.org/api/swagger/ui/index#!/CoordRefSystem/CoordRefSystem_Search
+        # get last one https://apps.epsg.org/api/v1/Change/?page={{TotalResults-1}}&pageSize=1
         guess = GeoRepository.__make_request(url, None)
         last_page = guess.get('TotalResults', 1) - 1  # first page is 0
         url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page={}&pageSize=1'.format(last_page))
@@ -384,7 +386,7 @@ class GeoRepository(object):
     @staticmethod
     def __make_request(url: str, cache_path: Union[str, None]) -> Union[dict, list, None]:
         try:
-            response = requests.request("GET", url, headers=GeoRepository.HEADERS)
+            response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=20)
             if response.status_code in range(200, 300):
                 return GeoRepository.__extract_one_item(cache_path, response)
             Logger.log_error_or_warning('Error on request {}: {}.'.format(url, str(response.text)))
@@ -550,6 +552,8 @@ class EpsgManifestGenerator(object):
             if self.crs and self.trf:
                 self.total += 1
             self.__process_one_crs_or_ct()
+            self.__save_crs_manifest()  # save any unsaved changes
+            self.__save_trf_manifest()  # save any unsaved changes
         if arguments.workbook:
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
@@ -935,6 +939,8 @@ class EpsgManifestGenerator(object):
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
             data.persistable_reference = self.__create_lb_pr(code)
+            if crs.get('Deprecations'):
+                data.inactive_indicator = True
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
             item_id = record.get('id')
@@ -968,6 +974,8 @@ class EpsgManifestGenerator(object):
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
             data.persistable_reference = self.__create_s_trf_pr(code, data)
+            if trf.get('Deprecations'):
+                data.inactive_indicator = True
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
             item_id = record.get('id')
