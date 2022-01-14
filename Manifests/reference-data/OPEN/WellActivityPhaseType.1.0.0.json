@@ -470,11 +470,11 @@
       },
       "data": {
         "Name": "Resume",
-        "Description": "Activities untaken to return a well to an operational status folowing a suspension",
+        "Description": "Activities undertaken to return a well to an operational status following a suspension",
         "Code": "RES",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA ff4b1de9.",
+        "CommitDate": "2022-01-14T08:52:01+01:00"
       }
     },
     {
@@ -582,11 +582,11 @@
       },
       "data": {
         "Name": "Subsea",
-        "Description": "All activity associated with installing and maintaining subsea equipment and systems",
+        "Description": "All activities associated with installing and maintaining subsea equipment and system.",
         "Code": "SUBS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA 951f2a10.",
-        "CommitDate": "2021-12-06T11:34:44+01:00"
+        "Source": "Workbook Published/WellActivityPhaseType.1.0.0.xlsx; commit SHA ff4b1de9.",
+        "CommitDate": "2022-01-14T08:52:01+01:00"
       }
     },
     {
