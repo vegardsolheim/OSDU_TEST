@@ -184,7 +184,8 @@ class AllEnergisticsMaps(object):
             print('{} ambiguous mappings:'.format(len(warnings)))
             for warning in warnings:
                 for mapping in self.__all_mappings[warning]:
-                    print('"{}" --> "{}" {} {}'.format(warning, mapping['mapsTo'], mapping['namespace'], mapping['state']))
+                    print('"{}" --> "{}" {} {}'.format(warning, mapping['mapsTo'], mapping['namespace'],
+                                                       mapping['state']))
         print('{}{}'.format('Accepted mapping qualities: ', ', '.join(all_states)))
 
     def look_up(self, symbol: str, namespace: str) -> Union[str, None]:
@@ -195,7 +196,163 @@ class AllEnergisticsMaps(object):
         return None
 
 
-class ExxonMobilConfiguration(object):
+class RootConfiguration(object):
+    SYS_ID = 'id'
+    DATA_SOURCE = 'Source'
+    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
+    COMMIT_DATE = 'CommitDate'
+
+    def __init__(self, path: str, uom: UoM):
+        self.path = path
+        self.repo = GitRepo()
+        self.configurations = {}
+        self.uom = uom
+        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        fn = os.path.basename(path)
+        self.publication = os.path.join(*Utility.REL_PATH, fn)
+        sha, self.commit = self.repo.last_commit(self.publication)
+        self.source = self.DATA_SOURCE_FMT.format(self.publication, sha)
+
+    def _augment_property_type(self, name: str, cfg: Configuration) -> bool:
+        pty = self.uom.property_type.get(name)
+        if pty is not None:
+            pty_name = pty['Name']
+            pty_id = pty[self.SYS_ID]
+            cfg.property_type = AbstractPropertyType(name=pty_name, property_type_id=pty_id + ':')
+            return True
+        return False
+
+    def _save_manifest(self, records: list):
+        manifest = {
+            "kind": "osdu:wks:Manifest:1.0.0",
+            "ReferenceData": records
+        }
+        Utility.save_json(self.path.replace('.xlsx', '.json'), manifest, sort_keys=False)
+
+    @staticmethod
+    def _read_table(ws: Worksheet, c_names: list) -> list:
+        lut = {}
+        header = False
+        result = []
+        for row in ws:
+            if not header:
+                hds = list(row)
+                for hc in hds:
+                    h = hc.value
+                    i = hc.column
+                    if h is not None and h in c_names:
+                        lut[i] = h.strip()
+                        lut[h.strip()] = i
+                header = True
+                for c_n in c_names:
+                    header = header and c_n in lut
+            else:
+                record = {}
+                for cell in row:
+                    value = None
+                    i = cell.column
+                    if isinstance(cell.value, str):
+                        value = cell.value.strip()
+                    elif cell.value is not None:
+                        value = cell.value
+                    if value is not None and i in lut:
+                        record[lut[i]] = value
+                if record:
+                    result.append(record)
+        return result
+
+
+class ShellConfiguration(RootConfiguration):
+    TBL_NAMES = ['Name (UI UnitQuantity subset)', 'UnitQuantityID(Energistics)', 'DefaultUnitID (Energistics)',
+                 'PreferredUnitIDs(Energistics)']
+    C_NAME = TBL_NAMES[0]
+    C_UQ = TBL_NAMES[1]
+    C_DEFAULT = TBL_NAMES[2]
+    C_P_UOM = TBL_NAMES[3]
+    SHEET_NAME = 'Shell UoM Config'
+
+    def __init__(self, uom: UoM):
+        self.publication = os.path.join(*Utility.REL_PATH, 'Shell.xlsx')
+        path = os.path.join(Utility.ROOT, self.publication)
+        RootConfiguration.__init__(self, path, uom)
+        if self.SHEET_NAME in self.wb:
+            sheet = self.wb[self.SHEET_NAME]
+            self.specification = self._read_table(sheet, self.TBL_NAMES)
+            self.__create_configurations()
+            self.__create_manifest()
+
+    def __create_manifest(self):
+        name = self.SHEET_NAME
+        configurations = [self.configurations[k] for k in sorted(self.configurations.keys())]
+        uom_cfg = UnitOfMeasureConfigurationData(attribution_authority='Shell',
+                                                 attribution_publication=self.publication,
+                                                 attribution_revision='1.0',
+                                                 configurations=configurations,
+                                                 name=name
+                                                 )
+        identity = 'Shell-{}'.format(name.replace(' ', ''))
+        records = [Utility.manifest_record(identity, uom_cfg, self.source, self.commit)]
+        self._save_manifest(records)
+
+    def __create_configurations(self):
+        warnings = {}
+        for spec in self.specification:
+            name = spec.get(self.C_NAME)
+            n_qty = spec.get(self.C_UQ)
+            p_uom = self.__look_up_unit_symbol(spec.get(self.C_P_UOM))
+            d_uom = self.__look_up_unit_symbol(spec.get(self.C_DEFAULT)) if spec.get(self.C_DEFAULT) != 'NA' else p_uom
+            if name is not None and n_qty is not None and d_uom is not None and p_uom is not None:
+                self.__configuration(name, n_qty, d_uom, p_uom)
+            else:
+                items = warnings.get(name, [])
+                items.append(spec)
+                warnings[name] = items
+        self.__report_warnings(warnings)
+
+    def __report_warnings(self, warnings: dict):
+        if len(warnings) <= 0:
+            return
+        n_warnings = sum(len(values) for values in warnings.values())
+        print('\n{} out of total {} configurations did not succeed.\n'.format(n_warnings, len(self.specification)))
+        for name, specs in warnings.items():
+            for spec in specs:
+                n_qty = spec.get(self.C_UQ)
+                p_uom = self.__look_up_unit_symbol(spec.get(self.C_P_UOM))
+                d_uom = self.__look_up_unit_symbol(spec.get(self.C_DEFAULT)) if spec.get(
+                    self.C_DEFAULT) != 'NA' else p_uom
+                print('No match {}: UnitQuantity={} Default={} Preferred={}'.format(
+                    name, spec.get(self.C_UQ), spec.get(self.C_DEFAULT), spec.get(self.C_P_UOM)))
+                print('         {}: UnitQuantity={} Default={} Preferred={}'.format(
+                    name, str(n_qty), str(d_uom), str()))
+
+    def __look_up_unit_symbol(self, symbol: str) -> Union[str, None]:
+        found = self.uom.unit_of_measure.get(symbol)
+        if found is not None:
+            return found.get(self.SYS_ID)
+        for namespace in self.uom.NAMESPACE_PRIORITY:
+            found = self.uom.mappings.look_up(symbol, namespace)
+            if found is not None:
+                return found
+        return found
+
+    def __configuration(self, name: str, qty_name: str, default_uni_id: str, preferred_uno_id):
+        qty_id = self.uom.unit_quantity.get(qty_name, {}).get(self.SYS_ID) + ':'
+        cfg = self.configurations.get(name)
+        if cfg is None:
+            cfg = Configuration(name=name, unit_quantity_id=qty_id, preferred_unit_i_ds=[])
+        pu = cfg.preferred_unit_i_ds
+        pu.append(preferred_uno_id + ':')
+        cfg.preferred_unit_i_ds = pu
+        cfg.default_unit_id = default_uni_id + ':'
+        if not self._augment_property_type(qty_name, cfg):
+            for pty in self.uom.property_type.values():
+                if pty.get('UnitQuantityID', '') == qty_id:
+                    self._augment_property_type(pty.get('Name'), cfg)
+                    break
+        self.configurations[name] = cfg
+
+
+class ExxonMobilConfiguration(RootConfiguration):
     US_C_NAMES = ['Quantity', 'Unit System', 'Unit']
     US = US_C_NAMES[1]
     US_U = US_C_NAMES[2]
@@ -214,35 +371,23 @@ class ExxonMobilConfiguration(object):
     UNIT_ID = 'UnitID'
     MATCH_STATUS = 'MatchStatus'
     MATCHED_SYM = 'MatchedSymbol'
-    SYS_ID = 'id'
-    DATA_SOURCE = 'Source'
-    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
-    COMMIT_DATE = 'CommitDate'
 
     def __init__(self, uom: UoM):
-        self.repo = GitRepo()
-        self.configurations = {}
-        self.uom = uom
-        self.publication = os.path.join(*Utility.REL_PATH, 'ExxonMobil.xlsx')
-        path = os.path.join(Utility.ROOT, self.publication)
-        self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+        path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobil.xlsx')
+        RootConfiguration.__init__(self, path, uom)
         required = ['Quantities', 'unitSystems', 'Unit Collections']
         ok = True
         for r in required:
             ok = ok and r in self.wb.sheetnames
         sheet = self.wb[required[0]]
-        self.qty_and_unit = self.__read_table(sheet, self.QT_C_NAMES)
+        self.qty_and_unit = self._read_table(sheet, self.QT_C_NAMES)
         sheet = self.wb[required[1]]
-        self.unit_system = self.__make_unit_system(self.__read_table(sheet, self.US_C_NAMES))
+        self.unit_system = self.__make_unit_system(self._read_table(sheet, self.US_C_NAMES))
         sheet = self.wb[required[2]]
-        self.unit_collection = self.__read_table(sheet, self.UC_C_NAMES)
+        self.unit_collection = self._read_table(sheet, self.UC_C_NAMES)
         self.__link_to_energistics_uom()
         records = self.__create_configurations()
-        manifest = {
-            "kind": "osdu:wks:Manifest:1.0.0",
-            "ReferenceData": records
-        }
-        Utility.save_json(path.replace('.xlsx', '.json'), manifest, sort_keys=False)
+        self._save_manifest(records)
 
     def __make_unit_system(self, tbl: list) -> dict:
         result = {}
@@ -256,8 +401,6 @@ class ExxonMobilConfiguration(object):
         return result
 
     def __create_configurations(self) -> list:
-        sha, commit = self.repo.last_commit(os.path.join(*Utility.REL_PATH, 'ExxonMobil.xlsx'))
-        src = self.DATA_SOURCE_FMT.format(self.publication, sha)
         for item in self.unit_collection:
             self.__augment_configuration(item)
         self.__report_skipped()
@@ -273,7 +416,7 @@ class ExxonMobilConfiguration(object):
                                                      name=us
                                                      )
             identity = 'ExxonMobil-{}'.format(us)
-            records.append(Utility.manifest_record(identity, uom_cfg, src, commit))
+            records.append(Utility.manifest_record(identity, uom_cfg, self.source, self.commit))
         return records
 
     def __set_default_units(self, uqs: dict, configurations: list):
@@ -329,11 +472,7 @@ class ExxonMobilConfiguration(object):
         pu = cfg.preferred_unit_i_ds
         pu.append(uni_id + ':')
         cfg.preferred_unit_i_ds = pu
-        pty = self.uom.property_type.get(name)
-        if pty is not None:
-            pty_name = pty['Name']
-            pty_id = pty[self.SYS_ID]
-            cfg.property_type = AbstractPropertyType(name=pty_name, property_type_id=pty_id + ':')
+        self._augment_property_type(name, cfg)
         self.configurations[name] = cfg
 
     def __find_qty(self, qty: str) -> Union[str, None]:
@@ -369,41 +508,11 @@ class ExxonMobilConfiguration(object):
             if actual_code is not None:
                 item[self.UNIT_ID] = self.uom.unit_of_measure[actual_code]
 
-    @staticmethod
-    def __read_table(ws: Worksheet, c_names: list) -> list:
-        lut = {}
-        header = False
-        result = []
-        for row in ws:
-            if not header:
-                header = True
-                hds = list(row)
-                for hc in hds:
-                    h = hc.value
-                    i = hc.column
-                    if h is not None and h in c_names:
-                        lut[i] = h.strip()
-                        lut[h.strip()] = i
-                    header = header and h is not None and h in c_names
-            else:
-                record = {}
-                for cell in row:
-                    value = None
-                    i = cell.column
-                    if isinstance(cell.value, str):
-                        value = cell.value.strip()
-                    elif cell.value is not None:
-                        value = cell.value
-                    if value is not None and i in lut:
-                        record[lut[i]] = value
-                if record:
-                    result.append(record)
-        return result
-
 
 class UoMConfigurations(object):
     def __init__(self):
         uom = UoM()
+        ShellConfiguration(uom)
         ExxonMobilConfiguration(uom)
 
 
