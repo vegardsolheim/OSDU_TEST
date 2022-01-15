@@ -33,6 +33,117 @@ the example the size is minimal - and could easily be represented _inside_ a Sto
 the focus is on demonstrating the relation of work-product-components with datasets and geometry 'files'.
 The file is ingested/uploaded using the File Service or Dataset Service.
 
+<details>
+
+<summary markdown="span">GeoJSON file</summary>
+
+<OsduImportJSON>[GeoJSON file](./GeoJSON/CircleInFra.json)</OsduImportJSON>
+
+```json
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.01156019,
+              45.15163973,
+              -2000.00
+            ],
+            [
+              3.01059247,
+              45.15508459,
+              -2000.00
+            ],
+            [
+              3.00783506,
+              45.15800514,
+              -2000.00
+            ],
+            [
+              3.00370761,
+              45.15995665,
+              -2000.00
+            ],
+            [
+              2.99883863,
+              45.16064191,
+              -2000.00
+            ],
+            [
+              45.15995655,
+              2.99396967,
+              -2000.00
+            ],
+            [
+              2.98984230,
+              45.15800496,
+              -2000.00
+            ],
+            [
+              2.98708501,
+              45.15508435,
+              -2000.00
+            ],
+            [
+              2.98611743,
+              45.15163947,
+              -2000.00
+            ],
+            [
+              2.98708656,
+              45.14819482,
+              -2000.00
+            ],
+            [
+              2.98984456,
+              45.14527476,
+              -2000.00
+            ],
+            [
+              2.99397142,
+              45.14332375,
+              -2000.00
+            ],
+            [
+              2.99883899,
+              45.14263870,
+              -2000.00
+            ],
+            [
+              3.00370653,
+              45.14332385,
+              -2000.00
+            ],
+            [
+              3.00783331,
+              45.14527495,
+              -2000.00
+            ],
+            [
+              3.01059120,
+              45.14819506,
+              -2000.00
+            ],
+            [
+              3.01156019,
+              45.15163973,
+              -2000.00
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
+```
+</details>
+
 GeoJSON is by definition always based on the WGS 84 geographic CRS. Therefore, the
 dataset does not include the [`AbstractSpatialReference`](../../../E-R/abstract/AbstractSpatialReference.1.0.0.md)
 
@@ -40,6 +151,67 @@ The existence of GeoJSON content is advertised via the
 [following record](./datasets/File.GeoJSON.json) (typically created by the 
 File/Dataset service using the Storage service). 
 
+<details>
+
+<summary markdown="span">following record</summary>
+
+<OsduImportJSON>[following record](./datasets/File.GeoJSON.json)</OsduImportJSON>
+
+```json
+{
+  "id": "partition-id:dataset--File.GeoJSON:f68577a3-3657-5932-86de-618e4321536a",
+  "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "NameOfKey": "String value"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "Liberated from Petrel",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "Name": "A Circle in France",
+    "Description": "A circular shape positioned in France.",
+    "TotalSize": "2013",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:GeoJSON.FeatureCollection:",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/GeoJSON/CircleInFra.json",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/GeoJSON/CircleInFra.json",
+        "Name": "CircleInFra.json",
+        "FileSize": "2013",
+        "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:"
+      }
+    },
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
 
 ## Esri Shapefile
 An introduction to the shapefile format is available in 
@@ -55,6 +227,90 @@ Dataset service.
 The existence of the available content is advertised via the 
 [following record](./datasets/Esri.Shape.ExampleRecord.json).
 
+<details>
+
+<summary markdown="span">following record</summary>
+
+<OsduImportJSON>[following record](./datasets/Esri.Shape.ExampleRecord.json)</OsduImportJSON>
+
+```json
+{
+  "id": "namespace:dataset--FileCollection.Esri.Shape:a47838f2-3373-542b-8a73-426a09fc0017",
+  "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "createTime": "2020-12-16T11:46:20.163Z",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2020-12-16T11:52:24.477Z",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "Source": "Liberated from Petrel",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "Name": "A Circle in France",
+    "Description": "A circular shape positioned in France.",
+    "TotalSize": "6613",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:x-gis%2Fx-shapefile:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:Esri.ShapeFile:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileCollectionPath": "s3://default_bucket/opendes/data/made-up-path/my-shape/",
+      "IndexFilePath": "s3://default_bucket/opendes/data/made-up-path/my-shape/CircleInFra.shx",
+      "FileSourceInfos": [
+        {
+          "FileSource": "s3://default_bucket/opendes/data/made-up-path/my-shape/CircleInFra.shp",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/ShapeFileCollection/CircleInFra.shp",
+          "Name": "CircleInFra.shp"
+        },
+        {
+          "FileSource": "s3://default_bucket/opendes/data/made-up-path/my-shape/CircleInFra.prj",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/ShapeFileCollection/CircleInFra.prj",
+          "Name": "CircleInFra.prj"
+        },
+        {
+          "FileSource": "s3://default_bucket/opendes/data/made-up-path/my-shape/CircleInFra.dbf",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/ShapeFileCollection/CircleInFra.dbf",
+          "Name": "CircleInFra.dbf"
+        },
+        {
+          "FileSource": "s3://default_bucket/opendes/data/made-up-path/my-shape/CircleInFra.shx",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/ShapeFileCollection/CircleInFra.shx",
+          "Name": "CircleInFra.shx"
+        }
+      ]
+    },
+    "SpatialReference": {
+      "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031002:",
+      "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "PersistableReferenceCRS": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031002\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-cenEur / UTM zone 31N [23031,1134]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1134\"},\"name\":\"ED_1950_To_WGS_1984_2\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_2\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-96.0],PARAMETER[\\\"Z_Axis_Translation\\\",-120.0],AUTHORITY[\\\"EPSG\\\",1134]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+      "PersistableReferenceVerticalCRS": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
+      "PersistableReferenceUnitZ": "{'scaleOffset': {'scale': 1.0, 'offset': 0.0}, 'symbol': 'm', 'baseMeasurement': {'ancestry': 'Length', 'type': 'UM'}, 'type': 'USO'}"
+    },
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
 In this case the coordinate reference system of the data is a projected CRS,
 i.e., 'ED50 / UTM zone 31N'. This definition is also present in the
 [file with extension `.prj`](./ShapeFileCollection/CircleInFra.prj). 
@@ -62,3 +318,24 @@ This information is however insufficient to support a placement of the
 data on a world map. Therefore, the dataset can be augmented in the 
 `data.SpatialReference` section in the dataset 
 [record](./datasets/Esri.Shape.ExampleRecord.json#65).
+
+<details>
+
+<summary markdown="span">dataset record</summary>
+
+<OsduImportJSON>[dataset record](./datasets/Esri.Shape.ExampleRecord.json#only.data.SpatialReference)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialReference": {
+      "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031002:",
+      "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "PersistableReferenceCRS": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031002\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-cenEur / UTM zone 31N [23031,1134]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1134\"},\"name\":\"ED_1950_To_WGS_1984_2\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_2\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-96.0],PARAMETER[\\\"Z_Axis_Translation\\\",-120.0],AUTHORITY[\\\"EPSG\\\",1134]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+      "PersistableReferenceVerticalCRS": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
+      "PersistableReferenceUnitZ": "{'scaleOffset': {'scale': 1.0, 'offset': 0.0}, 'symbol': 'm', 'baseMeasurement': {'ancestry': 'Length', 'type': 'UM'}, 'type': 'USO'}"
+    }
+  }
+}
+```
+</details>
