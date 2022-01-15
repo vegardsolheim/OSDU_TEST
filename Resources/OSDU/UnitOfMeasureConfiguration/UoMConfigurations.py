@@ -15,6 +15,7 @@ class Utility(object):
     EPSILON = 1e-07
     ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
     REL_PATH = ['Resources', 'OSDU', 'UnitOfMeasureConfiguration']
+    ENERGISTICS_MAPPING_PATH = ['Resources', 'Energistics', 'EnergisticsMappings', 'UoM-Mappings']
     UTF8 = 'utf-8'
 
     @staticmethod
@@ -88,7 +89,11 @@ class Cleaner(object):
 
 
 class UoM(object):
+    ACCEPT_ANY_MAPPING = True
+    NAMESPACE_PRIORITY = ['OpenSpirit', 'POSC', 'RP66_V2', 'RP66_V1']
+
     def __init__(self):
+        self.mappings = AllEnergisticsMaps()
         directory = os.path.join(Utility.ROOT, 'Manifests', 'reference-data', 'OPEN')
         records = Utility.load_json(os.path.join(directory, 'UnitQuantity.1.0.0.json')).get('ReferenceData', [])
         self.unit_quantity = self.__create_dictionary(records)
@@ -114,13 +119,10 @@ class UoM(object):
                       c: Union[int, float], d: Union[int, float]) -> Tuple[Union[str, None], str]:
         o_code = code
         if code not in self.unit_of_measure:
-            # search in aliases
+            # search in mappings
             n_code = None
-            for u in self.unit_of_measure.values():
-                for ali in u.get('NameAlias', []):
-                    if ali.get('AliasName', '') == code:
-                        n_code = u.get('Code')
-                        break
+            for namespace in self.NAMESPACE_PRIORITY:
+                n_code = self.mappings.look_up(code, namespace)
                 if n_code is not None:
                     code = n_code
                     break
@@ -150,7 +152,47 @@ class UoM(object):
         if ea and eb and ec and ed:
             msg_r = msg[0] if msg else ''
             return code, msg_r
-        return None, 'Coefficient issues:' + '; '.join(msg)
+        r_code = code if self.ACCEPT_ANY_MAPPING else None
+        return r_code, 'Coefficient issues:' + '; '.join(msg)
+
+
+class AllEnergisticsMaps(object):
+    def __init__(self):
+        self.__simple_mappings = {}
+        self.__all_mappings = {}
+        files = ['EPSG', 'OpenSpirit', 'POSC', 'RP66_V1', 'RP66_V2']
+        folder_path = os.path.join(Utility.ROOT, *Utility.ENERGISTICS_MAPPING_PATH)
+        all_states = []
+        warnings = []
+        for file in files:
+            js = Utility.load_json(os.path.join(folder_path, file + '.json'))
+            for item in js.get('unitMappingSet', {}).get('unitMap', []):
+                m_from = item.get('mapsFrom')
+                m_to = item.get('mapsTo')
+                m_state = item.get('state')
+                if m_from and m_to and m_state and m_to != '' and m_state != 'unsupported':
+                    if m_state not in all_states:
+                        all_states.append(m_state)
+                    item = self.__all_mappings.get(m_from, [])
+                    item.append({'namespace': file, 'mapsTo': m_to, 'state': m_state})
+                    self.__all_mappings[m_from] = item
+                    if m_from not in self.__simple_mappings:
+                        self.__simple_mappings[m_from] = m_to
+                    elif m_to != self.__simple_mappings[m_from] and m_from not in warnings:
+                        warnings.append(m_from)
+        if warnings:
+            print('{} ambiguous mappings:'.format(len(warnings)))
+            for warning in warnings:
+                for mapping in self.__all_mappings[warning]:
+                    print('"{}" --> "{}" {} {}'.format(warning, mapping['mapsTo'], mapping['namespace'], mapping['state']))
+        print('{}{}'.format('Accepted mapping qualities: ', ', '.join(all_states)))
+
+    def look_up(self, symbol: str, namespace: str) -> Union[str, None]:
+        if symbol in self.__simple_mappings:
+            for mapping in self.__all_mappings[symbol]:
+                if mapping['namespace'] == namespace:
+                    return mapping['mapsTo']
+        return None
 
 
 class ExxonMobilConfiguration(object):
@@ -288,10 +330,6 @@ class ExxonMobilConfiguration(object):
         pu.append(uni_id + ':')
         cfg.preferred_unit_i_ds = pu
         pty = self.uom.property_type.get(name)
-        # this brings some weird associations
-        # if pty is None:
-        #     p_name = urllib.parse.unquote(qty_id.split(':')[-1])
-        #     pty = self.uom.property_type.get(p_name)
         if pty is not None:
             pty_name = pty['Name']
             pty_id = pty[self.SYS_ID]
