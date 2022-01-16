@@ -568,13 +568,13 @@ class PPDMWorkbook(object):
     DATA_SHEET = 'List values'
     PPDM_NAME = 'List Name'
     ALTERNATE_NAME = 'Alias/Alternate Name'
-    TYPE_DESCRIPTION = 'Description'
+    TYPE_DESCRIPTION = ['Description', 'Definition']
     OSDU_TYPE_NAME = 'OSDU Name'
     OSDU_RESOURCE_NAME = 'OSDU Resource'
     PPDM_TBL_NAME = 'PPDM Table Name'
     LIST_AUTHORITY_INFO = 'List Authority'
     PARENT_PROPERTY_KEY = 'OSDU Parent Property Name'
-    META_KEYS = [TYPE_DESCRIPTION, OSDU_TYPE_NAME, LIST_AUTHORITY_INFO, PARENT_PROPERTY_KEY, PPDM_NAME, PPDM_TBL_NAME,
+    META_KEYS = [*TYPE_DESCRIPTION, OSDU_TYPE_NAME, LIST_AUTHORITY_INFO, PARENT_PROPERTY_KEY, PPDM_NAME, PPDM_TBL_NAME,
                  ALTERNATE_NAME, OSDU_RESOURCE_NAME]
     PPDM_CONTEXT = {PPDM_NAME: 'PPDM ' + PPDM_NAME, PPDM_TBL_NAME: PPDM_TBL_NAME,
                     ALTERNATE_NAME: 'PPDM ' + ALTERNATE_NAME}
@@ -647,7 +647,7 @@ class PPDMWorkbook(object):
                     if value in self.META_KEYS:
                         key = value
                     elif key is not None and value != '':
-                        if key == self.TYPE_DESCRIPTION:
+                        if key in self.TYPE_DESCRIPTION:
                             self.entity_description = value
                         elif key == self.LIST_AUTHORITY_INFO:
                             self.list_authority = value
@@ -717,9 +717,15 @@ class PPDMWorkbook(object):
             record[WorkbookReader.ALIAS_NAME_TYPES].split('|')
         definition_org = [] if WorkbookReader.DEFINITION_ORG not in record else \
             record[WorkbookReader.DEFINITION_ORG].split('|')
-        alias_names.append(value)
-        alias_name_types.append(alias_type)
-        definition_org.append('PPDM')
+        n = len(value.split('|'))
+        alias_names.extend(value.split('|'))
+        if n > len(alias_type.split('|')):
+            for _ in range(n):
+                alias_name_types.append(alias_type)
+        else:
+            alias_name_types.extend(alias_type.split('|'))
+        for _ in range(n):
+            definition_org.append('PPDM')
         record[WorkbookReader.ALIAS_NAMES] = '|'.join(alias_names)
         record[WorkbookReader.ALIAS_NAME_TYPES] = '|'.join(alias_name_types)
         record[WorkbookReader.DEFINITION_ORG] = '|'.join(definition_org)
