@@ -167,12 +167,14 @@ The unit context is associated via the meta[] elements, which refer to the prope
 
 <summary markdown="span">Example depth indexed log sampling</summary>
 
-<OsduImportJSON>[Example depth indexed log sampling, full record](WellLog.in-depth.json#only.data.SamplingInterval)</OsduImportJSON>
+<OsduImportJSON>[Example depth indexed log sampling, full record](WellLog.in-depth.json#only.data.SamplingInterval|SamplingStart|SamplingStop)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "SamplingInterval": 0.0254
+    "SamplingInterval": 0.0254,
+    "SamplingStart": 2182.0,
+    "SamplingStop": 2481.0088
   }
 }
 ```
@@ -213,12 +215,14 @@ The unit context is associated via the meta[] elements, which refer to the prope
 
 <summary markdown="span">Example elapsed time indexed log sampling</summary>
 
-<OsduImportJSON>[Example elapsed time indexed log sampling, full record](WellLog.in-elapsed-time.json#only.data.SamplingInterval)</OsduImportJSON>
+<OsduImportJSON>[Example elapsed time indexed log sampling, full record](WellLog.in-elapsed-time.json#only.data.SamplingInterval|SamplingStart|SamplingStop)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "SamplingInterval": 10.0
+    "SamplingInterval": 10.0,
+    "SamplingStart": 0.0,
+    "SamplingStop": 1200210016
   }
 }
 ```
@@ -257,12 +261,14 @@ The unit context is associated via the meta[] elements, which refer to the prope
 
 <summary markdown="span">Example seismic time indexed log sampling</summary>
 
-<OsduImportJSON>[Example seismic time indexed log sampling, full record](WellLog.in-seismic-time.json#only.data.SamplingInterval)</OsduImportJSON>
+<OsduImportJSON>[Example seismic time indexed log sampling, full record](WellLog.in-seismic-time.json#only.data.SamplingInterval|SamplingStart|SamplingStop)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "SamplingInterval": 0.1
+    "SamplingInterval": 0.1,
+    "SamplingStart": 2213.5,
+    "SamplingStop": 2471.4
   }
 }
 ```
@@ -460,6 +466,23 @@ See `NumberOfColumns` in context of the auto-generated example record:
 ## 8. CompanyID
 
 **New** decoration `CompanyID` to allow recording other relationships that those of the `ServiceCompanyID`.
+
+<details>
+
+<summary markdown="span">Company reference example</summary>
+
+<OsduImportJSON>[Company reference example, full record](WellLog.in-depth.json#only.data.CompanyID|ServiceCompanyID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+  }
+}
+```
+
+</details>   
 
 # Deprecations
 

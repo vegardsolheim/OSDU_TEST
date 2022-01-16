@@ -99,22 +99,30 @@ class MarkdownJsonFragmentMerger(object):
     def __recursive_extract(some_json: dict, cumulative_path: str) -> Union[dict, list]:
         if cumulative_path.startswith(MarkdownJsonFragmentMerger.__ONLY):
             cumulative_path = cumulative_path[len(MarkdownJsonFragmentMerger.__ONLY):]
-        address = cumulative_path.split('.', 1)[0]
-        rest = cumulative_path.split('.', 1)[1] if '.' in cumulative_path else None
-        array = '[' in address and ']' in address
-        if array:
-            n_address = address.split('[')[0]
-            js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, n_address)
-            if '[]' not in address:
-                idx = int(address.split('[')[1].split(']')[0])
-                if isinstance(js, list):
-                    js = [js[idx]]
-            address = n_address
-        else:
-            js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, address)
-        if rest is not None:
-            js = MarkdownJsonFragmentMerger.__recursive_extract(js, rest)
-        return {address: js}
+        address_block = cumulative_path.split('.', 1)[0]
+        addresses = MarkdownJsonFragmentMerger.__multi_address(address_block)
+        final_result = {}
+        for address in addresses:
+            rest = cumulative_path.split('.', 1)[1] if '.' in cumulative_path else None
+            array = '[' in address and ']' in address
+            if array:
+                n_address = address.split('[')[0]
+                js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, n_address)
+                if '[]' not in address:
+                    idx = int(address.split('[')[1].split(']')[0])
+                    if isinstance(js, list):
+                        js = [js[idx]]
+                address = n_address
+            else:
+                js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, address)
+            if rest is not None:
+                js = MarkdownJsonFragmentMerger.__recursive_extract(js, rest)
+            final_result[address] = js
+        return final_result
+
+    @staticmethod
+    def __multi_address(address: str) -> list:
+        return address.split('|')
 
     @staticmethod
     def __extract_from_list_or_dict(some_json: Union[dict, list], address: str) -> dict:
