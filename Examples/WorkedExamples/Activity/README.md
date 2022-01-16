@@ -18,9 +18,9 @@ The H1 Horizon is the single representation of the Horizon, the contact depth at
 The example record below reflects this case.
 
 <details>
-<summary markdown="span">Activity_Simple Example Record</summary>
+<summary markdown="span">Simple Activity Example Record</summary>
 
-<OsduImportJSON>[Activity_Simple Example Record](Activity_Simple.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[Simple Activity Example, full Activity record](Activity_Simple.1.0.0.json)</OsduImportJSON>
 
 ```json
 {
@@ -106,12 +106,83 @@ The example record below reflects this case.
 
 </details>
 
-The two inputs and single output are recorded in the Activity_Simple example's `Parameters array`:
+The two inputs and single output are recorded in the Simple Activity example's `Parameters array`:
 
 <details>
-<summary markdown="span">Parameters array</summary>
+<summary markdown="span">Input [H1 Horizon]</summary>
 
-<OsduImportJSON>[Parameters array](Activity_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+<OsduImportJSON>[Input "H1 Horizon", full Activity Record](Activity_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Input [1500 Contact Depth]</summary>
+
+<OsduImportJSON>[Input "1500 Contact Depth", full Activity record](Activity_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Contact Depth",
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Output [Volume 8200]</summary>
+
+<OsduImportJSON>[Output "Volume 8200", full Activity record"](Activity_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "Title": "Volume above Contact",
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Finally, the complete <code>Parameters</code> array</summary>
+
+<OsduImportJSON>[Parameters array, full Activity record](Activity_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
 
 ```json
 {
@@ -166,74 +237,6 @@ The two inputs and single output are recorded in the Activity_Simple example's `
 
 </details>
 
-<details>
-<summary markdown="span">Input [H1 Horizon]</summary>
-
-<OsduImportJSON>[Input [H1 Horizon]](Activity_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": {
-      "Title": "Horizon Above Contact",
-      "Selection": "Selected by end-user",
-      "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
-      "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
-      "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
-    }
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">Input [1500 Contact Depth]</summary>
-
-<OsduImportJSON>[Input [1500 Contact Depth]](Activity_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": [
-      {
-        "Title": "Contact Depth",
-        "Selection": "Selected by end-user",
-        "DataQuantityParameter": 1500.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
-      }
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">Output [Volume 8200]</summary>
-
-<OsduImportJSON>[Output [Volume 8200]](Activity_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": [
-      {
-        "Title": "Volume above Contact",
-        "Selection": "Computed by the process",
-        "DataQuantityParameter": 8200.0,
-        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
-        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
-        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
-      }
-    ]
-  }
-}
-```
-
-</details>
 
 The activity can be related to a TemplateActivity:
 
@@ -246,7 +249,7 @@ TemplateActivity is a master-data item and can be referred to by many activity r
 <details>
 <summary markdown="span">See <code>ActivityTemplateID</code></summary>
 
-<OsduImportJSON>[ActivityTemplateID](Activity_Simple.1.0.0.json#only.data.ActivityTemplateID)</OsduImportJSON>
+<OsduImportJSON>[ActivityTemplateID, full Activity record](Activity_Simple.1.0.0.json#only.data.ActivityTemplateID)</OsduImportJSON>
 
 ```json
 {
@@ -261,9 +264,93 @@ TemplateActivity is a master-data item and can be referred to by many activity r
 The expected inputs and outputs are declared in the ActivityTemplate_Simple example's `Parameters array`:
 
 <details>
-<summary markdown="span">Parameters array</summary>
+<summary markdown="span">Input Horizon Above Contact as a relationship to an object of type <code>DataObjectContentType</code> 
+as <code>work-product-component--SeismicHorizon</code></summary>
 
-<OsduImportJSON>[Parameters array](ActivityTemplate_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+<OsduImportJSON>[Input Horizon Above Contact, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Horizon Above Contact",
+        "DataObjectContentType": [
+          "work-product-component--SeismicHorizon"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Input Contact Depth as a number of type double</summary>
+
+<OsduImportJSON>[Input Contact Depth, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Contact Depth",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "depth",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
+        }
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Output Volume above Contact</summary>
+
+<OsduImportJSON>[Output Volume above Contact, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Volume above Contact",
+        "MaxOccurs": 1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "Volume",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        }
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+<summary markdown="span">Finally the entire <code>Parameters</code> array.</summary>
+
+<OsduImportJSON>[Parameters array, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
 
 ```json
 {
@@ -330,89 +417,6 @@ The expected inputs and outputs are declared in the ActivityTemplate_Simple exam
 
 </details>
 
-<details>
-<summary markdown="span">Horizon Above Contact as a relationship to an object of type <code>DataObjectContentType</code> 
-as <code>work-product-component--SeismicHorizon</code></summary>
-
-<OsduImportJSON>[Horizon Above Contact](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": [
-      {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
-        "IsInput": true,
-        "IsOutput": false,
-        "Title": "Horizon Above Contact",
-        "DataObjectContentType": [
-          "work-product-component--SeismicHorizon"
-        ],
-        "MaxOccurs": 1,
-        "MinOccurs": 1
-      }
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">Contact Depth as a number of type double</summary>
-
-<OsduImportJSON>[Contact Depth](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": [
-      {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
-        "IsInput": true,
-        "IsOutput": false,
-        "Title": "Contact Depth",
-        "MaxOccurs": 1,
-        "MinOccurs": 1,
-        "PropertyType": {
-          "Name": "depth",
-          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:"
-        }
-      }
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">Volume above Contact</summary>
-
-<OsduImportJSON>[Volume above Contact](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Parameters": [
-      {
-        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
-        "IsInput": false,
-        "IsOutput": true,
-        "Title": "Volume above Contact",
-        "MaxOccurs": 1,
-        "MinOccurs": 1,
-        "PropertyType": {
-          "Name": "Volume",
-          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
-        }
-      }
-    ]
-  }
-}
-```
-
-</details>
 
 # Non-trivial Example
 
@@ -428,9 +432,9 @@ unlimited number of elements, minimum 1 though:
 
 <details>
 
-<summary markdown="span">1. "Horizon Above Contact" input SeismicHorizon</summary>
+<summary markdown="span">Inputs "Horizon Above Contact" of type <code>work-product-component--SeismicHorizon</code>.</summary>
 
-<OsduImportJSON>["Horizon Above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+<OsduImportJSON>[Inputs "Horizon Above Contact", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
 
 ```json
 {
@@ -456,9 +460,9 @@ unlimited number of elements, minimum 1 though:
 
 <details>
 
-<summary markdown="span">2. "Contact Depth" - input double value</summary>
+<summary markdown="span">Inputs "Contact Depth" - of type <code>Double</code> value</summary>
 
-<OsduImportJSON>["Contact Depth"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+<OsduImportJSON>[Inputs "Contact Depth", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
 
 ```json
 {
@@ -483,16 +487,11 @@ unlimited number of elements, minimum 1 though:
 
 </details>
 
-1. ["Fluid Volume above Contact"](ActivityTemplate_NonTrivial.1.0.0.json#L57) - output double value
-
-**TO DO - Check with Thomas where "Fluid Volume above Contact" is being refered to in
-ActivityTemplate_NonTrivial.1.0.0.json#L57?**
-
 <details>
 
-<summary markdown="span">4. "Fluid Statistics" - output FluidStatistics (assumed work-product-component)</summary>
+<summary markdown="span">Inputs "Fluid Phase" - of type <code>Double</code> value</summary>
 
-<OsduImportJSON>["Fluid Statistics"](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+<OsduImportJSON>[Inputs "Fluid Phase", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
 
 ```json
 {
@@ -526,19 +525,77 @@ ActivityTemplate_NonTrivial.1.0.0.json#L57?**
 
 </details>
 
+<details>
+
+<summary markdown="span">Outputs "Fluid Volume above Contact" - of type <code>Double</code> value</summary>
+
+<OsduImportJSON>[Outputs "Fluid Volume above Contact", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[3])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:Double:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Fluid Volume above Contact",
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "PropertyType": {
+          "Name": "Volume",
+          "PropertyTypeID": "namespace:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+        }
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Outputs "Fluid Statistics" - (assuming a <code>work-product-component--FluidStatistics</code> type). Note that this output is constrained by the "Fluid Phase" input keys via <code>KeyConstraints</code>.</summary>
+
+<OsduImportJSON>[Outputs "Fluid Statistics", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[4])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": false,
+        "IsOutput": true,
+        "Title": "Fluid Statistics",
+        "DataObjectContentType": [
+          "work-product-component--FluidStatistics"
+        ],
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "KeyConstraints": [
+          "Fluid Phase"
+        ]
+      }
+    ]
+  }
+}
+```
+
+</details>
+
 ### Activity Record
 
-The [Activity record](Activity_NonTrivial.1.0.0.json) picks up the parameter definitions from
-the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
+The `Activity` record picks up the parameter definitions from the `ActivityTemplate`.
 
-1. Inputs
-    1. "Horizon Above Contact"
+#### Inputs "Horizon Above Contact"
 
 <details>
 
 <summary markdown="span">1. H1 object reference</summary>
 
-<OsduImportJSON>[H1 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
+<OsduImportJSON>[H1 object reference, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[0])</OsduImportJSON>
 
 ```json
 {
@@ -563,7 +620,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">2. H2 object reference</summary>
 
-<OsduImportJSON>[H2 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
+<OsduImportJSON>[H2 object reference, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[1])</OsduImportJSON>
 
 ```json
 {
@@ -588,7 +645,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">3. H3 object reference</summary>
 
-<OsduImportJSON>[H3 object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+<OsduImportJSON>[H3 object reference, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
 
 ```json
 {
@@ -609,13 +666,13 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 </details>
 
-1. "Contact Depth"
+#### Inputs "Contact Depth"
 
 <details>
 
 <summary markdown="span">1. GOC number</summary>
 
-<OsduImportJSON>[GOC number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[3])</OsduImportJSON>
+<OsduImportJSON>[GOC number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[3])</OsduImportJSON>
 
 ```json
 {
@@ -646,7 +703,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">2. GOC number</summary>
 
-<OsduImportJSON>[GOC number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[4])</OsduImportJSON>
+<OsduImportJSON>[GOC number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[4])</OsduImportJSON>
 
 ```json
 {
@@ -673,14 +730,53 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 </details>
 
-1. Outputs
-    1. "Fluid Volume above Contact"
+#### Implicit Inputs via ActivityTemplate
+
+<details>
+
+<summary markdown="span">Implicit Input "Fluid Phase", which constrains the Output Fluid Statistics.</summary>
+
+<OsduImportJSON>[Implicit Input "Fluid Phase", full ActivityTemplate record](ActivityTemplate_NonTrivial.1.0.0.json#only.data.Parameters[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Fluid Phase",
+        "MaxOccurs": -1,
+        "MinOccurs": 1,
+        "DefaultValue": {
+          "Title": "Fluids",
+          "ParameterKindID": "namespace:reference-data--ParameterKind:String:",
+          "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+          "Keys": [
+            {
+              "ParameterKey": "Oil"
+            },
+            {
+              "ParameterKey": "Gas"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+#### Outputs "Fluid Volume above Contact"
 
 <details>
 
 <summary markdown="span">1. H1, Oil number</summary>
 
-<OsduImportJSON>[H1, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[5])</OsduImportJSON>
+<OsduImportJSON>[H1, Oil number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[5])</OsduImportJSON>
 
 ```json
 {
@@ -711,7 +807,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">2. H2, Oil number</summary>
 
-<OsduImportJSON>[H2, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[6])</OsduImportJSON>
+<OsduImportJSON>[H2, Oil number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[6])</OsduImportJSON>
 
 ```json
 {
@@ -742,7 +838,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">3. H3, Oil number</summary>
 
-<OsduImportJSON>[H3, Oil number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[7])</OsduImportJSON>
+<OsduImportJSON>[H3, Oil number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[7])</OsduImportJSON>
 
 ```json
 {
@@ -773,7 +869,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">4. H1, Gas number</summary>
 
-<OsduImportJSON>[H1, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[8])</OsduImportJSON>
+<OsduImportJSON>[H1, Gas number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[8])</OsduImportJSON>
 
 ```json
 {
@@ -804,7 +900,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">5. H2, Gas number</summary>
 
-<OsduImportJSON>[H2, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[9])</OsduImportJSON>
+<OsduImportJSON>[H2, Gas number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[9])</OsduImportJSON>
 
 ```json
 {
@@ -835,7 +931,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">6. H3, Gas number</summary>
 
-<OsduImportJSON>[H3, Gas number](Activity_NonTrivial.1.0.0.json#only.data.Parameters[10])</OsduImportJSON>
+<OsduImportJSON>[H3, Gas number, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[10])</OsduImportJSON>
 
 ```json
 {
@@ -862,13 +958,13 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 </details>
 
-1. "Fluid Statistics"
+#### Outputs "Fluid Statistics"
 
 <details>
 
 <summary markdown="span">1. Oil object reference</summary>
 
-<OsduImportJSON>[Oil object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[11])</OsduImportJSON>
+<OsduImportJSON>[Oil object reference, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[11])</OsduImportJSON>
 
 ```json
 {
@@ -899,7 +995,7 @@ the [ActivityTemplate](ActivityTemplate_NonTrivial.1.0.0.json).
 
 <summary markdown="span">2. Gas object reference</summary>
 
-<OsduImportJSON>[Gas object reference](Activity_NonTrivial.1.0.0.json#only.data.Parameters[12])</OsduImportJSON>
+<OsduImportJSON>[Gas object reference, full Activity record](Activity_NonTrivial.1.0.0.json#only.data.Parameters[12])</OsduImportJSON>
 
 ```json
 {
@@ -939,40 +1035,12 @@ is used by (3).
 
 <details>
 
-<summary markdown="span">1. Seismic Processing ActivityTemplate</summary>
+<summary markdown="span">(1) Seismic Processing ActivityTemplate</summary>
 
-<OsduImportJSON>[Seismic Processing ActivityTemplate](ActivityTemplate_SeismicProcessing.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[Seismic Processing ActivityTemplate, full ActivityTemplate record](ActivityTemplate_SeismicProcessing.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:master-data--ActivityTemplate:SeismicProcessing-9f807479-29bf-4b39-a2a1-c1d89826c5fa",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "Name": "Seismic Processing",
     "Description": "A template for a seismic processing work-step. This template is likely consisting of multiple child activity templates, which are not worked out here. The main purpose is to demonstrate the linking of activity templates via ActivityTemplateArc.",
@@ -1034,9 +1102,9 @@ is used by (3).
 
 <details>
 
-<summary markdown="span">2. ActivityTemplateArc</summary>
+<summary markdown="span">with ActivityTemplateArc</summary>
 
-<OsduImportJSON>[ActivityTemplateArc](ActivityTemplateArc_1.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[ActivityTemplateArc, full record](ActivityTemplateArc_1.1.0.0.json)</OsduImportJSON>
 
 ```json
 {
@@ -1108,9 +1176,9 @@ is by reference to the ActivityTemplate record
 `id`s and the ActivityTemplate's `data.Parameters[].Title` references.
 <details>
 
-<summary markdown="span">* Output SeismicTraceData to Depth Conversion input</summary>
+<summary markdown="span">OutputInputArcs (1) > (3) Output SeismicTraceData to Depth Conversion input</summary>
 
-<OsduImportJSON>[Depth Conversion input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[0])</OsduImportJSON>
+<OsduImportJSON>[OutputInputArcs (1)> (3) Output SeismicTraceData to Depth Conversion input, full ActivityTemplateArc record](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[0])</OsduImportJSON>
 
 ```json
 {
@@ -1131,9 +1199,9 @@ is by reference to the ActivityTemplate record
 
 <details>
 
-<summary markdown="span">* Output Velocity to Depth Conversion Velocity input</summary>
+<summary markdown="span">OutputInputArcs (1) > (3) Output Velocity to Depth Conversion Velocity input</summary>
 
-<OsduImportJSON>[Depth Conversion Velocity input](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[1])</OsduImportJSON>
+<OsduImportJSON>[OutputInputArcs (1) > (3) Output Velocity to Depth Conversion Velocity input, full ActivityTemplateArc record](ActivityTemplateArc_1.1.0.0.json#only.data.OutputInputArcs[1])</OsduImportJSON>
 
 ```json
 {
@@ -1154,40 +1222,12 @@ is by reference to the ActivityTemplate record
 
 <details>
 
-<summary markdown="span">3. Depth Conversion ActivityTemplate</summary>
+<summary markdown="span">(3) Depth Conversion ActivityTemplate</summary>
 
-<OsduImportJSON>[Depth Conversion ActivityTemplate](ActivityTemplate_SeismicDepthConversion.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[(3) Depth Conversion ActivityTemplate, full ActivityTemplate record](ActivityTemplate_SeismicDepthConversion.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:master-data--ActivityTemplate:SeismicDepthConversion-161dccd5-aed8-4940-a4f3-7cfa2e5c76fb",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "Name": "Seismic Depth Conversion",
     "Description": "A template for a seismic depth conversion work-step.",
@@ -1236,14 +1276,14 @@ is by reference to the ActivityTemplate record
 
 </details>
 
-4. The following `ActivityArcs` element is **redundant**, however included here to demonstrate that `ActivityTemplate`
-   instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs.
+The following `ActivityArcs` element is **redundant**, however included here to demonstrate that `ActivityTemplate`
+instances can be linked - even in a non-linear way by of pairs **without** sharing outputs and inputs.
 
 <details>
 
 <summary markdown="span"><code>`ActivityArcs`</code> element</summary>
 
-<OsduImportJSON>[`ActivityArcs` element](ActivityTemplateArc_1.1.0.0.json#only.data.ActivityArcs[0])</OsduImportJSON>
+<OsduImportJSON>[`ActivityArcs` element, full ActivityTemplateArc record](ActivityTemplateArc_1.1.0.0.json#only.data.ActivityArcs[0])</OsduImportJSON>
 
 ```json
 {
