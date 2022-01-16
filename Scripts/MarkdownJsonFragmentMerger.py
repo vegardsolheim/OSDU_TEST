@@ -104,17 +104,25 @@ class MarkdownJsonFragmentMerger(object):
         array = '[' in address and ']' in address
         if array:
             n_address = address.split('[')[0]
-            js = some_json.get(n_address)
+            js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, n_address)
             if '[]' not in address:
                 idx = int(address.split('[')[1].split(']')[0])
                 if isinstance(js, list):
                     js = [js[idx]]
             address = n_address
         else:
-            js = some_json.get(address, {})
+            js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, address)
         if rest is not None:
             js = MarkdownJsonFragmentMerger.__recursive_extract(js, rest)
         return {address: js}
+
+    @staticmethod
+    def __extract_from_list_or_dict(some_json: Union[dict, list], address: str) -> dict:
+        return (
+            some_json[0].get(address, {})
+            if isinstance(some_json, list)
+            else some_json.get(address, {})
+        )
 
     @staticmethod
     def __insert_or_swap(content: str, link: str, json_content: str) -> str:
@@ -140,7 +148,7 @@ class MarkdownJsonFragmentMerger(object):
 
 if __name__ == '__main__':
     MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Guides/Chapters/03-VerticalMeasurements.md')
+        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/WellLog.1.1.0/README.md')
     MarkdownJsonFragmentMerger().merge_json_fragments(
         '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/ChronoStratigraphy/README.md')
     MarkdownJsonFragmentMerger().merge_json_fragments(
