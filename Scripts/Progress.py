@@ -11,6 +11,9 @@ class Progress(object):
     DOCUMENTATIONS = 0
     DOCUMENTATION_RANGE = 0
     __DOCUMENTATION_GAUGE = None
+    GUIDES_EXAMPLES = 0
+    GUIDES_EXAMPLES_RANGE = 0
+    __GUIDES_EXAMPLES_GAUGE = None
 
     @staticmethod
     def increment_schemas():
@@ -26,6 +29,12 @@ class Progress(object):
     def increment_documentations():
         Progress.DOCUMENTATIONS += 1
         Progress.__update_gauge(Progress.__DOCUMENTATION_GAUGE, Progress.DOCUMENTATION_RANGE, Progress.DOCUMENTATIONS)
+
+    @staticmethod
+    def increment_guides_examples():
+        Progress.DOCUMENTATIONS += 1
+        Progress.__update_gauge(Progress.__GUIDES_EXAMPLES_GAUGE, Progress.GUIDES_EXAMPLES_RANGE,
+                                Progress.GUIDES_EXAMPLES)
 
     @staticmethod
     def __update_gauge(gauge: wx.Gauge, range: int, value: int):
@@ -49,6 +58,10 @@ class Progress(object):
         Progress.__DOCUMENTATION_GAUGE = gauge
 
     @staticmethod
+    def set_gauge_guides_examples(gauge: wx.Gauge):
+        Progress.__GUIDES_EXAMPLES_GAUGE = gauge
+
+    @staticmethod
     def reset():
         Progress.SCHEMA_RANGE = 0
         Progress.SCHEMAS = 0
@@ -67,4 +80,8 @@ class Progress(object):
         if Progress.__DOCUMENTATION_GAUGE is not None:
             Progress.__DOCUMENTATION_GAUGE.SetRange(100)
             Progress.__DOCUMENTATION_GAUGE.SetValue(0)
+            wx.Yield()
+        if Progress.__GUIDES_EXAMPLES_GAUGE is not None:
+            Progress.__GUIDES_EXAMPLES_GAUGE.SetRange(100)
+            Progress.__GUIDES_EXAMPLES_GAUGE.SetValue(0)
             wx.Yield()
