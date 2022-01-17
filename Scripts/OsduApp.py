@@ -75,8 +75,8 @@ class OsduApp(wx.Frame):
         if self.__on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
-            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(700, 500))
-        self.SetMinSize(wx.Size(750, 500))
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
+        self.SetMinSize(wx.Size(750, 600))
         self._schema_repo_sid = None
         self._ref_values_repo_sid = None
         self.panel = wx.Panel(self)
@@ -102,7 +102,7 @@ class OsduApp(wx.Frame):
 
     def __compose_btn(self) -> wx.Size:
         bs = wx.BoxSizer(wx.HORIZONTAL)
-        btn = wx.Button(self.panel, label='Compose Schemas')
+        btn = wx.Button(self.panel, label='Run Schema Generation')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
         bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         self.composer_to_run = self.__create_check_box(bs)
@@ -134,7 +134,7 @@ class OsduApp(wx.Frame):
 
     def __guide_examples_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
-        label = wx.StaticText(self.panel, label="Guides/Examples:", style=wx.ALIGN_RIGHT, size=size)
+        label = wx.StaticText(self.panel, label="Guides/JSON Injection:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         self.guides_to_run = self.__create_check_box(bs)
         self.guides_to_run.SetValue(False)
@@ -184,20 +184,20 @@ class OsduApp(wx.Frame):
         self.SetMenuBar(menu_bar)
 
     def __schema_repo(self):
-        repo = LocalRepo()
+        self.schema_repo = LocalRepo()
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Repo Branch:", style=wx.ALIGN_RIGHT)
-        combo = self.__create_combo(bs, label, repo)
+        combo = self.__create_combo(bs, label, self.schema_repo)
         self.schema_branch_combo = combo
         self._schema_repo_sid = combo.GetId()
-        self.schema_repo_branch = repo.branch_name
-        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(repo.branch_name)
+        self.schema_repo_branch = self.schema_repo.branch_name
+        self.reference_value_repo_branch = self.paired_repos.get_reference_value_branch(self.schema_repo.branch_name)
 
     def __ref_values_repo(self):
-        repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
+        self.ref_value_repo = LocalRepo(Constants.REFERENCE_VALUES_REPO)
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Reference Values Repo Branch:", style=wx.ALIGN_RIGHT)
-        combo = self.__create_combo(bs, label, repo)
+        combo = self.__create_combo(bs, label, self.ref_value_repo)
         self.ref_value_branch_combo = combo
         self._ref_values_repo_sid = combo.GetId()
         if self.reference_value_repo_branch is not None:
@@ -217,11 +217,12 @@ class OsduApp(wx.Frame):
         branches = [str(branch) for branch in repo.repo.heads]
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         style = 0 if self.__on_windows() else wx.CB_READONLY
-        combo = wx.ComboBox(self.panel, choices=branches, style=style)
+        combo = wx.ComboBox(self.panel, choices=branches, style=style, name=str(LocalRepo))
         combo.ChangeValue(repo.branch_name)
         bs.Add(combo, 2, wx.EXPAND | wx.ALL, 5)
         self.v_sizer.Add(bs, flag=wx.EXPAND | wx.LEFT | wx.RIGHT, border=5)
         combo.Bind(wx.EVT_COMBOBOX, self.__on_schema_repo_branch_select)
+        combo.Bind(wx.EVT_COMBOBOX_DROPDOWN, self.__on_schema_repo_dropdown)
         return combo
 
     def __options(self) -> Tuple[wx.CheckBox, wx.CheckBox]:
@@ -241,6 +242,19 @@ class OsduApp(wx.Frame):
         cid = event.EventObject.GetId()
         branch = event.EventObject.GetValue()
         self.__set_branch(cid, branch)
+
+    def __on_schema_repo_dropdown(self, event):
+        if event.EventObject.GetId() == self._ref_values_repo_sid:
+            repo = self.ref_value_repo
+            widget = self.ref_value_branch_combo
+        else:
+            repo = self.schema_repo
+            widget = self.schema_branch_combo
+        branches = [str(branch) for branch in repo.repo.heads]
+        already_known = widget.Items
+        for branch in branches:
+            if branch not in already_known:
+                widget.Append(branch)
 
     def __set_branch(self, cid: int, branch: str):
         if cid == self._ref_values_repo_sid:
@@ -319,6 +333,12 @@ class OsduApp(wx.Frame):
         Logger.reset()
         self.__start_and_finish_logging(start=True, message='Validate internal Hyperlinks: ')
         ValidateInternalLinks().validate()
+        self.__start_and_finish_logging(start=False)
+
+    def __on_report_orphans(self, event):
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message='Entity Types, which are not referred to by other types: ')
+        EntityDependencies.report_orphans()
         self.__start_and_finish_logging(start=False)
 
     def __on_report_orphans(self, event):
