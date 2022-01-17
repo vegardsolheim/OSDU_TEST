@@ -254,7 +254,7 @@ class OsduApp(wx.Frame):
         already_known = widget.Items
         for branch in branches:
             if branch not in already_known:
-                widget.Appen(branch)
+                widget.Append(branch)
 
     def __set_branch(self, cid: int, branch: str):
         if cid == self._ref_values_repo_sid:
