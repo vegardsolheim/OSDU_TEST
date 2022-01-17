@@ -81,6 +81,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [EarthModelInterpretation.1.0.0](../work-product-component/EarthModelInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |  |
+| Included by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | allOf | one |  |
@@ -105,6 +106,7 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [SealedSurfaceFramework.1.0.0](../work-product-component/SealedSurfaceFramework.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | allOf | one |  |

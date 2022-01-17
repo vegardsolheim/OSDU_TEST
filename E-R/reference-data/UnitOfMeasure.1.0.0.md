@@ -272,6 +272,13 @@ Used to describe the unit of measures.
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].FaultHeaveNumberUOM | many (as array) |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].FaultNetSlipNumberUOM | many (as array) |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].StratigraphicFaultOffsetUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | SeismicDomainUOM | one |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].SeismicFaultLengthUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].SeismicFaultSurfaceAreaUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].VerticalFaultDipAngleUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].FaultHeaveNumberUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].FaultNetSlipNumberUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].StratigraphicFaultOffsetUOM | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | many (as array) |  |
@@ -283,6 +290,8 @@ Used to describe the unit of measures.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |  |
+| Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicDomainUOM | one |  |
+| Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicAttributes[].SeismicAttributeUOM | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceDomainUOM | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceDomainUOM | one |  |
 | Referred to by | [UnitOfMeasureConfiguration.1.0.0](UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].DefaultUnitID | many (as array) |  |

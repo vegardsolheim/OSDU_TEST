@@ -361,6 +361,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
+   "SeismicHorizon" --> "1" "RepresentationRole" : "Role"
    "UnsealedSurfaceFramework" --> "1" "PersistedCollection" : "MarkerSetCollectionID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
