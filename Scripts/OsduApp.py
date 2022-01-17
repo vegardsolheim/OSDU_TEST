@@ -75,8 +75,8 @@ class OsduApp(wx.Frame):
         if self.__on_windows():
             wx.Frame.__init__(self, None, title="OSDU Schema Generation")
         else:
-            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(700, 500))
-        self.SetMinSize(wx.Size(750, 500))
+            wx.Frame.__init__(self, None, title="OSDU Schema Generation", size=(750, 600))
+        self.SetMinSize(wx.Size(750, 600))
         self._schema_repo_sid = None
         self._ref_values_repo_sid = None
         self.panel = wx.Panel(self)
@@ -102,7 +102,7 @@ class OsduApp(wx.Frame):
 
     def __compose_btn(self) -> wx.Size:
         bs = wx.BoxSizer(wx.HORIZONTAL)
-        btn = wx.Button(self.panel, label='Compose Schemas')
+        btn = wx.Button(self.panel, label='Run Schema Generation')
         btn.Bind(wx.EVT_BUTTON, self.__on_start)
         bs.Add(btn, 1, wx.EXPAND | wx.ALL, 10)
         self.composer_to_run = self.__create_check_box(bs)
@@ -134,7 +134,7 @@ class OsduApp(wx.Frame):
 
     def __guide_examples_gauge(self, size: wx.Size):
         bs = wx.BoxSizer(wx.HORIZONTAL)
-        label = wx.StaticText(self.panel, label="Guides/Examples:", style=wx.ALIGN_RIGHT, size=size)
+        label = wx.StaticText(self.panel, label="Guides/JSON Injection:", style=wx.ALIGN_RIGHT, size=size)
         bs.Add(label, 1, wx.EXPAND | wx.ALL, 10)
         self.guides_to_run = self.__create_check_box(bs)
         self.guides_to_run.SetValue(False)
