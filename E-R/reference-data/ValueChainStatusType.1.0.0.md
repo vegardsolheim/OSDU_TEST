@@ -93,25 +93,6 @@ Phase of the value chain where the custom stratigraphic column has been produced
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ValueChainStatusType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 4 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in exploration phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|FieldDevelopment|FieldDevelopment|FieldDevelopment|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field development phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|LateLife|LateLife|LateLife|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field late life phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Production|Production|Production|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field production phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ValueChainStatusType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

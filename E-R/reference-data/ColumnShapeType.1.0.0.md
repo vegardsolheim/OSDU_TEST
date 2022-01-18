@@ -93,24 +93,6 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ColumnShapeType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--ColumnShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|polygonal|polygonal|polygonal|A column looking as a stack of polygons|Energistics|From RESQML 2.0.1 Data Exchange format|polygonal|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|quadrilateral|quadrilateral|quadrilateral|A column looking as a stack of quadrilaterals|Energistics|From RESQML 2.0.1 Data Exchange format|quadrilateral|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|triangular|triangular|triangular|A column looking as a stack of triangles|Energistics|From RESQML 2.0.1 Data Exchange format|triangular|Workbook Published/ColumnShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ColumnShapeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

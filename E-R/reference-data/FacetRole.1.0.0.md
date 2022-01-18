@@ -93,55 +93,6 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for FacetRole.1.0.0
-
-* Status: Published
-* Governance: OPEN
-* The table below shows all 34 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--FacetRole:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|I%2B|I+|I+|Linked to FacetType direction: Indicates that the property is directional along I direction for a reservoir grid (along increasing I values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|I-|I-|I-|Linked to FacetType direction: Indicates that the property is directional along I direction for a reservoir grid (along decreasing I values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|I|I|I|Linked to FacetType direction: Indicates that the property is aligned with the I axis. For instance permeability in the I direction.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|J%2B|J+|J+|Linked to FacetType direction: Indicates that the property is directional along J direction for a reservoir grid (along increasing J values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|J-|J-|J-|Linked to FacetType direction: Indicates that the property is directional along J direction for a reservoir grid (along decreasing J values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|J|J|J|Linked to FacetType direction: Indicates that the property property is aligned with the J axis. For instance permeability in the J direction.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|K%2B|K+|K+|Linked to FacetType direction: Indicates that the property is directional along K direction for a reservoir grid (along increasing K values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|K-|K-|K-|Linked to FacetType direction: Indicates that the property is directional along K direction for a reservoir grid (along decreasing K values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|K|K|K|Linked to FacetType direction: Indicates that the  property is aligned with the K axis. For instance vertical permeability (along K).|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|X%2B|X+|X+|Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along increasing X values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|X-|X-|X-|Linked to FacetType direction: Indicates that the property is directional along X direction for vectorial properties (along decreasing X values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|X|X|X|Linked to FacetType direction: Indicates that the property is defined along X direction. |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Y%2B|Y+|Y+|Linked to FacetType direction: Indicates that the property is directional along Y direction for vectorial properties (along increasing Y values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Y-|Y-|Y-|Linked to FacetType direction: Indicates that the property is directional along Y direction for vectorial properties (along decreasing Y values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.|2022-01-07T07:57:11+00:00|
-|Y|Y|Y|Linked to FacetType direction: Indicates that the property is defined along Y direction. |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Z%2B|Z+|Z+|Linked to FacetType direction: Indicates that the property is directional along Z direction for vectorial properties (along increasing Z values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Z-|Z-|Z-|Linked to FacetType direction: Indicates that the property is directional along Z direction for vectorial properties (along decreasing Z values)|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.|2022-01-07T07:57:11+00:00|
-|Z|Z|Z|Linked to FacetType direction: Indicates that the property  is defined along Z direction. |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|average|average|average|Linked to FacetType Statistics - Indicates that property value defines a average (i.e. average property) |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|condensate|condensate|condensate|Linked to FacetType &quot;what&quot;. Indicates that condensate is the element a measure is based on. |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|cumulative|cumulative|cumulative|Linked to FacetType &quot;statistics&quot;. Indicates that the associated values are cumulated. Example : &quot;Cumulative&quot; for a property kind &quot;Volume&quot; indicates that the measured volume have been cumulated.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|gas|gas|gas|Linked to FacetType &quot;what&quot;. Indicates that the gas is the element a measure is based on. Example &quot;gas&quot; for a property kind &quot;saturation&quot; indicates that the quantity is a &quot;saturation&quot; of &quot;gas&quot;.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|gross|gross|gross|Linked to FacetType netgross: Indicates that the property is of kind gross,for instance indicates that the spatial support of a property is averaged over the gross rock |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|maximum%20threshold|maximum threshold|maximum threshold|Linked to FacetType Statistics - Indicates that property value defines a maximum threshold|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|maximum|maximum|maximum|Linked to FacetType Statistics - Indicates that property value defines a maximum |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|minimum%20threshold|minimum threshold|minimum threshold|Linked to FacetType Statistics - Indicates that property value defines a minimum threshold|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|minimum|minimum|minimum|Linked to FacetType Statistics - Indicates that property value defines a minimum |Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|minus|minus|minus|Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a minus side|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|net|net|net|Linked to FacetType netgross: Indicates that the property is of kind net, for instance indicates that the spatial support of a property is averaged only over the net rock|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|oil|oil|oil|Linked to FacetType &quot;what&quot;. Indicates that the oil is the element a measure is based on. Example &quot;oil&quot; for a property kind &quot;saturation&quot; indicates that the quantity is a &quot;saturation&quot; of &quot;oil&quot;.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|plus|plus|plus|Linked to FacetType side: Indicates on which side of a surface the property applies, in this case it indicates a plus side|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|reservoir%20condition|reservoir condition|reservoir condition|Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g.,  reservoir conditions.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|surface%20condition|surface condition|surface condition|Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., surface conditions|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 397fb3c4.|2022-01-07T07:57:11+00:00|
-|water|water|water|Linked to FacetType &quot;what&quot;. Indicates that the water is the element a measure is based on. Example &quot;water&quot; for a property kind &quot;saturation&quot; indicates that the quantity is a &quot;saturation&quot; of &quot;water&quot;.|Energistics|RESQML 2.2 Data Exchange format|Workbook Published/FacetRole.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # FacetRole.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

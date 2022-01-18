@@ -93,23 +93,6 @@ Possible outcomes from a drilling activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for ActivityOutcome.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 2 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|OK|OK|OK|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|fail|fail|Fail|The operation failed|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # ActivityOutcome.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

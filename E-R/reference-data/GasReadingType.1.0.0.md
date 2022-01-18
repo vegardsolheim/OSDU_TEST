@@ -93,29 +93,6 @@ Type of gas readings associated with an operations report
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for GasReadingType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 8 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--GasReadingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|background_gas|background_gas|Background Gas|Gas liberated from the pores of the rock volume destroyed by the bit|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|circulating|circulating|Circulating|Gas that enters the wellbore after cuttings have been circulated out and while the mud pumps are still on|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|connection_gas|connection_gas|Connection Gas|Gas associated with drilling connections whereby the mud pumps are turned off and the bit is off bottom|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|drilling_gas_peak|drilling_gas_peak|Drilling Gas Peak|A peak above background gas levels typically associated with a change in lithology and/or rock organic content.|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|flow_check_gas|flow_check_gas|Flow Check Gas|Gas that enters the wellbore when the mud pumps are turned off to determine whether pore pressure is greater than the hydrostatic pressure of the mud column|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|no_readings|no_readings|No Readings / Unknown|No readings or unknown|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|shut_down_gas|shut_down_gas|Shut Down Gas|Gas that enters the wellbore when the mud pumps are turned off|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|trip_gas|trip_gas|Trip Gas|Gas from circulating bottoms up after a trip or short trip (extended time with the mud pumps off)|OSDU|Workbook Published/GasReadingType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # GasReadingType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

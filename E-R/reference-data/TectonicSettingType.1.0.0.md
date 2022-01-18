@@ -87,15 +87,13 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 7 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--TectonicSettingType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |Compressional|Compressional|Compressional|Dataset computed within a compressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Extensional|Extensional|Extensional|Dataset computed within an extensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Inversion|Inversion|Inversion|Dataset computed within a inversion tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
-|SaltTectonics|SaltTectonics|Salt Tectonics|Dataset computed within a salt-tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA 8553c83d.|2021-07-30T08:33:57+02:00|
 |StrikeSlip|StrikeSlip|Strike Slip|Dataset computed within a StrikeSlip tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Transpressional|Transpressional|Transpressional|Dataset computed within a transpressional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Transtensional|Transtensional|Transtensional|Dataset computed within a transtensional tectonic context|OSDU|Workbook Published/TectonicSettingType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

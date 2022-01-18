@@ -93,40 +93,6 @@ The IADC list of reasons why a bit might have been pulled
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for BitReasonPulled.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 19 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--BitReasonPulled:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|BHA|BHA|BHA|Change Bottom Hole Assembly|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CM|CM|CM|Condition Mud|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|CP|CP|CP|Core Point|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DMF|DMF|DMF|Downhole Motor Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DP|DP|DP|Drill Plug|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DST|DST|DST|Drill Stem Test|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|DTF|DTF|DTF|Downhole Tool Failure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|FM|FM|FM|Formation Change|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HP|HP|HP|Hole Problems|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|HR|HR|HR|Hours on Bit|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|LOG|LOG|LOG|Run Logs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PP|PP|PP|Pump Pressure|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PR|PR|PR|Penetration Rate|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|RIG|RIG|RIG|Rig Repairs|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TQ|TQ|TQ|Torque|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|TW|TW|TW|Twist Off|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # BitReasonPulled.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

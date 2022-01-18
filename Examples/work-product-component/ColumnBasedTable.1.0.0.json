@@ -268,8 +268,8 @@
         "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
         "FacetIDs": [
           {
-            "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
-            "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+            "FacetTypeID": "namespace:reference-data--FacetType:SomeUniqueFacetTypeID:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:SomeUniqueFacetRoleID:"
           }
         ]
       }
@@ -286,8 +286,8 @@
         "RelationshipTargetKind": "osdu:wks:reference-data--UnitOfMeasure:",
         "FacetIDs": [
           {
-            "FacetTypeID": "namespace:reference-data--FacetType:conditions:",
-            "FacetRoleID": "namespace:reference-data--FacetRole:I:"
+            "FacetTypeID": "namespace:reference-data--FacetType:SomeUniqueFacetTypeID:",
+            "FacetRoleID": "namespace:reference-data--FacetRole:SomeUniqueFacetRoleID:"
           }
         ]
       }

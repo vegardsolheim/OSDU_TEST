@@ -93,28 +93,6 @@ The IADC list of Bit Types
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for BitType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 7 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|PDC%20core|PDC core|PDC Core|polycrystalline diamond compact core bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PDC|PDC|PDC|polycrystalline diamond compact fixed cutter bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|diamond%20core|diamond core|Diamond Core|Diamond core bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|diamond|diamond|Diamond|Diamond bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|insert%20roller%20cone|insert roller cone|Insert Roller Cone|Insert roller cone bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|roller%20cone|roller cone|Roller Cone|Milled tooth roller cone bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # BitType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

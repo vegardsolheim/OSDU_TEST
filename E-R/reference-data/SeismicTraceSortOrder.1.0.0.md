@@ -94,29 +94,6 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for SeismicTraceSortOrder.1.0.0
-
-* Status: Published
-* Governance: OPEN
-* The table below shows all 8 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--SeismicTraceSortOrder:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|
-|CMP.AbsoluteOffset|CMP.AbsoluteOffset|CMP/Absolute Offset|Traces are sorted by common mid or image point and increasing absolute source-receiver offset.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|CMP.Azimuth.Offset|CMP.Azimuth.Offset|CMP/Azimuth/Offset|For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|CACO|
-|CMP.Offset.Azimuth|CMP.Offset.Azimuth|CMP/Offset/Azimuth|For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|COCA|
-|CrossSpreadSort|CrossSpreadSort|Cross Spread Sort|Traces are sorted by increasing source line and source point and increasing detect line and detect point.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|DetectLine.DetectPoint.SourceLine.SourcePoint|DetectLine.DetectPoint.SourceLine.SourcePoint|Detect Line/Detect Point/Source Line/Source Point|Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|DetectPoint.SourceLine.SourcePoint|DetectPoint.SourceLine.SourcePoint|Detect Point/Source Line/Source Point|Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|Receiver.Cable.Shot|Receiver.Cable.Shot|Receiver/Cable/Shot|Traces are sorted by receiver, cable and shot number in marine acquisition case.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-|Shot.DetectLine.DetectPoint|Shot.DetectLine.DetectPoint|Shot/Detect Line/Detect Point|Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.|Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # SeismicTraceSortOrder.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

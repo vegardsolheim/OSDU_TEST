@@ -93,48 +93,6 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for IndexableElement.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 27 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|I0%20edges|I0 edges|I0 edges|Allows to select representation&#x27;s I0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|I0|I0|I0|Allows to select representation&#x27;s I0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|J0%20edges|J0 edges|J0 edges|Allows to select representation&#x27;s J0 edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|J0|J0|J0|Allows to select representation&#x27;s J0|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|cells|cells|cells|Allows to select representation&#x27;s cells|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|column%20edges|column edges|column edges|Allows to select representation&#x27;s column edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|columns|columns|columns|Allows to select representation&#x27;s columns|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|contacts|contacts|contacts|Allows to select representation&#x27;s contacts|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|coordinate%20lines|coordinate lines|coordinate lines|Allows to select representation&#x27;s coordinate lines|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|edges%20per%20column|edges per column|edges per column|Allows to select representation&#x27;s edges per column|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|edges|edges|edges|Allows to select representation&#x27;s edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|enumerated%20elements|enumerated elements|enumerated elements|Allows to select representation&#x27;s enumerated elements|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|faces%20per%20cell|faces per cell|faces per cell|Allows to select representation&#x27;s faces per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|faces|faces|faces|Allows to select representation&#x27;s faces|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|interval%20edges|interval edges|interval edges|Allows to select representation&#x27;s interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|intervals|intervals|intervals|Allows to select representation&#x27;s intervals|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|layers|layers|layers|Allows to select representation&#x27;s layers|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|nodes%20per%20cell|nodes per cell|nodes per cell|Allows to select representation&#x27;s nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|nodes%20per%20edge|nodes per edge|nodes per edge|Allows to select representation&#x27;s nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|nodes%20per%20face|nodes per face|nodes per face|Allows to select representation&#x27;s nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|nodes|nodes|nodes|Allows to select representation&#x27;s nodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|patches|patches|patches|Allows to select representation&#x27;s patches|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|pillars|pillars|pillars|Allows to select representation&#x27;s pillars|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|regions|regions|regions|Allows to select representation&#x27;s regions|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|representation|representation|representation|Allows to select representation&#x27;s representation|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|subnodes|subnodes|subnodes|Allows to select representation&#x27;s subnodes|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|triangles|triangles|triangles|Allows to select representation&#x27;s triangles|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # IndexableElement.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

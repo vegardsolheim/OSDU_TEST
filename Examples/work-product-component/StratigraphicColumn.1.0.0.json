@@ -260,8 +260,8 @@
       "namespace:work-product-component--StratigraphicColumnRankInterpretation:StratigraphicColumnRankInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
     "ValidationDate": "2011-03-01T11:46:20.163Z",
-    "ValueChainStatusType": "namespace:reference-data--ValueChainStatusType:Exploration:",
-    "StratigraphicColumnValidityAreaType": "namespace:reference-data--StratigraphicColumnValidityAreaType:global:",
+    "ValueChainStatusType": "namespace:reference-data--ValueChainStatusType:SomeUniqueValueChainStatusTypeID:",
+    "StratigraphicColumnValidityAreaType": "namespace:reference-data--StratigraphicColumnValidityAreaType:SomeUniqueStratigraphicColumnValidityAreaTypeID:",
     "ExtensionProperties": {}
   }
 }

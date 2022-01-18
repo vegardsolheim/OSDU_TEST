@@ -93,25 +93,6 @@ The type of drilling activity classes
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for DrillingActivityClassType.1.0.0
-
-* Status: Published
-* Governance: OPEN
-* The table below shows all 4 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--DrillingActivityClassType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|downtime|downtime|downtime|The activity was non productive time|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|planned|planned|planned|The activity was planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-|unplanned|unplanned|unplanned|The activity was not planned to have been performed|WITSML|Workbook Published/DrillingActivityClassType.1.0.0.xlsx; commit SHA c2a15141.|2022-01-13T17:50:52+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # DrillingActivityClassType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

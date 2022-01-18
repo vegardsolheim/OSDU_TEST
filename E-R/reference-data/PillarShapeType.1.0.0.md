@@ -93,24 +93,6 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for PillarShapeType.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 3 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--PillarShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|curved|curved|curved|The pillar is not straight|Energistics|From RESQML 2.0.1 Data Exchange format|curved|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|straight|straight|straight|The pillar is straight as a segment/line and not vertical|Energistics|From RESQML 2.0.1 Data Exchange format|straight|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|vertical|vertical|vertical|The pillar is parallel to a vertical line|Energistics|From RESQML 2.0.1 Data Exchange format|vertical|Workbook Published/PillarShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # PillarShapeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

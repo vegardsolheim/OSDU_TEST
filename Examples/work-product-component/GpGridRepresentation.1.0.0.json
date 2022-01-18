@@ -266,7 +266,7 @@
     "IndexableElementCount": [
       {
         "Count": 10000,
-        "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
+        "IndexableElementID": "namespace:reference-data--IndexableElement:SomeUniqueIndexableElementID:"
       }
     ],
     "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
