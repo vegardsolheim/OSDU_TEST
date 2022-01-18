@@ -63,6 +63,7 @@ class EntityDependencies(object):
                    Constants.DATA_COLLECTION_KIND,
                    'AbstractPersistableReference',  # this is the schema for the serialized JSON in persistableReference
                    'schema-namespace:source-context:entity-type']
+        EntityDependencies.ENTITY_DEPENDENCIES = None
         dependencies = EntityDependencies()
         kinds_not_orphaned = []
         kinds_to_test = []
