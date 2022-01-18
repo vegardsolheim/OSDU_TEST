@@ -182,7 +182,7 @@ The two inputs and single output are recorded in the Simple Activity example's `
 <details>
 <summary markdown="span">Finally, the complete <code>Parameters</code> array</summary>
 
-<OsduImportJSON>[Parameters array, full Activity record](Activity_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+<OsduImportJSON>[Parameters array, full Activity record](Activity_Simple.1.0.0.json#only.data.Parameters)</OsduImportJSON>
 
 ```json
 {
@@ -350,7 +350,7 @@ as <code>work-product-component--SeismicHorizon</code></summary>
 <details>
 <summary markdown="span">Finally the entire <code>Parameters</code> array.</summary>
 
-<OsduImportJSON>[Parameters array, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#data.Parameters)</OsduImportJSON>
+<OsduImportJSON>[Parameters array, full ActivityTemplate record](ActivityTemplate_Simple.1.0.0.json#only.data.Parameters)</OsduImportJSON>
 
 ```json
 {
@@ -1281,7 +1281,7 @@ instances can be linked - even in a non-linear way by of pairs **without** shari
 
 <details>
 
-<summary markdown="span"><code>`ActivityArcs`</code> element</summary>
+<summary markdown="span"><code>ActivityArcs</code> element</summary>
 
 <OsduImportJSON>[`ActivityArcs` element, full ActivityTemplateArc record](ActivityTemplateArc_1.1.0.0.json#only.data.ActivityArcs[0])</OsduImportJSON>
 
