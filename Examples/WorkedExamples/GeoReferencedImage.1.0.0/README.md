@@ -280,7 +280,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
    
 <details>
 
-<summary markdown="span"><code>`dataset--File.Image.TIFF` record</code></summary>
+<summary markdown="span"><code>`dataset--File.Image.TIFF`</code> record</summary>
 
 <OsduImportJSON>[`dataset--File.Image.TIFF` record](dataset/File.Image.TIFF-Example.json)</OsduImportJSON>
 
