@@ -186,8 +186,6 @@ The two inputs and single output are recorded in the Simple Activity example's `
 
 ```json
 {
-  "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
   "data": {
     "Parameters": [
       {
@@ -214,23 +212,6 @@ The two inputs and single output are recorded in the Simple Activity example's `
         "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
       }
     ]
-  },
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
   }
 }
 ```
@@ -354,8 +335,6 @@ as <code>work-product-component--SeismicHorizon</code></summary>
 
 ```json
 {
-  "id": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b",
-  "kind": "osdu:wks:master-data--ActivityTemplate:1.0.0",
   "data": {
     "Parameters": [
       {
@@ -394,23 +373,6 @@ as <code>work-product-component--SeismicHorizon</code></summary>
         }
       }
     ]
-  },
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
   }
 }
 ```
