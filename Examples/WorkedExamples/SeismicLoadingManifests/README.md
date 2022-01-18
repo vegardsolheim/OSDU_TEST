@@ -518,8 +518,6 @@ Iterate over the items in the manifest, for each item
 
 Outcome (WorkProduct instance is omitted):
 
-1. SeismicTraceData wpc [record, enriched](Examples/Records/seismic/seismic-wpc.json)
-
 <details>
 
 <summary markdown="span">1. SeismicTraceData wpc record, enriched</summary>
@@ -811,8 +809,6 @@ Outcome (WorkProduct instance is omitted):
 
 </details>   
 
-1. Original SEG-Y file [record](Examples/Records/seismic/seismic-segy-file.json)
-
 <details>
 
 <summary markdown="span">2. Original SEG-Y file record</summary>
@@ -910,8 +906,6 @@ Outcome (WorkProduct instance is omitted):
 
 </details>   
 
-1. Artefact OVDS dataset [record](Examples/Records/seismic/seismic-ovds-file.json)
-
 <details>
 
 <summary markdown="span">3. Artefact OVDS dataset record</summary>
@@ -977,8 +971,6 @@ Outcome (WorkProduct instance is omitted):
 ## Schemas
 
 Here the schemas involved in this exercise:
-
-1. [Manifest](../../../Generated/manifest/Manifest.1.0.0.json)
 
 <details>
 
@@ -1047,8 +1039,6 @@ Here the schemas involved in this exercise:
 ```
 
 </details>   
-
-1. [SeismicTraceData](../../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
 
 <details>
 
@@ -1631,8 +1621,6 @@ Here the schemas involved in this exercise:
 
 </details>   
 
-1. [FileCollection.SEGY](../../../Generated/dataset/FileCollection.SEGY.1.0.0.json)
-
 <details>
 
 <summary markdown="span">3. FileCollection.SEGY</summary>
@@ -1799,8 +1787,6 @@ Here the schemas involved in this exercise:
 ```
 
 </details>   
-
-1. [FileCollection.Bluware.OVDS](../../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 
 <details>
 
