@@ -4,8 +4,8 @@
 
 ## Ingestion Use Case
 The use case is the following:
-1. A SEG-Y revision 0 bulk file is uploaded to the cloud. 
-1. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the
+- A SEG-Y revision 0 bulk file is uploaded to the cloud. 
+- A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the
    manifest schema as define in 
    [this DD schema repo branch](../../../Generated/manifest/Manifest.1.0.0.json)
    .
@@ -241,10 +241,10 @@ The use case is the following:
 
 </details>
 
-1. The manifest is passed as payload to the ingestion service (API to be defined), 
+- The manifest is passed as payload to the ingestion service (API to be defined), 
    the body of the POST message is likely to refer to the manifest schema, which is 
    flexible enough to carry any type of metadata record bound for ingestion
-1. The ingestion service receives the request, including 
+- The ingestion service receives the request, including 
    [manifest](Examples/Manifests/seismic-manifest.json) payload. 
 
 <details>
@@ -470,10 +470,9 @@ The use case is the following:
 ```
 </details>   
 
-   1. Validate the payload contents, 
-      1. Validate the manifest against the 
-         [manifest schema](../../../Generated/manifest/Manifest.1.0.0.json).
-         
+Validate the payload contents, 
+
+1. Validate the manifest against the manifest schema
 <details>
 
 <summary markdown="span">manifest schema</summary>
@@ -482,8 +481,8 @@ The use case is the following:
 
 </details>
 
-      1. Iterate over the items in the manifest, for each item
-         1. Resolve the item `kind` with the Schema Service to obtain the item schema.
+2. Iterate over the items in the manifest, for each item </br>
+         1. Resolve the item `kind` with the Schema Service to obtain the item schema. </br>
          1. Validate the item against the item resolved schema.
    1. Iterate over the items in the manifest, for each item
       1. Determine whether a specific workflow has been registered with
