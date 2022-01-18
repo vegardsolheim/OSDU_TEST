@@ -478,7 +478,7 @@ Validate the payload contents,
 
 <details>
 
-<summary markdown="span">1. Validate the manifest against the manifest schema</summary>
+<summary markdown="span">Validate the manifest against the manifest schema</summary>
 
 <OsduImportJSON>[manifest schema](../../../Generated/manifest/Manifest.1.0.0.json)</OsduImportJSON>
 
@@ -486,7 +486,7 @@ Validate the payload contents,
 
 <details>
 
-<summary markdown="span">2. Iterate over the items in the manifest, for each item</summary>
+<summary markdown="span">Iterate over the items in the manifest, for each item</summary>
 
 </details>
 
