@@ -788,7 +788,7 @@ seismic reference datum (SRD) aligned with Mean Sea Level.
 
 <details>
 
-<summary markdown="span"><code>`master-data--ReferenceLevel`</code> record</summary>
+<summary markdown="span"><code>master-data--ReferenceLevel</code> record</summary>
 
 <OsduImportJSON>[`master-data--ReferenceLevel` record](master-data/ReferenceLevel-SharedSRD.json)</OsduImportJSON>
 
@@ -910,7 +910,7 @@ like this:
 
 <details>
 
-<summary markdown="span"><code>`GeoReferencedImage`</code> example record</summary>
+<summary markdown="span"><code>GeoReferencedImage</code> example record</summary>
 
 <OsduImportJSON>[`GeoReferencedImage` example record](work-product-component/SeismicImage-Example-sharedSRD.json)</OsduImportJSON>
 
