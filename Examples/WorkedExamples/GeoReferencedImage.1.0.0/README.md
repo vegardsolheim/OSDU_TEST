@@ -39,7 +39,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 
 <details>
 
-<summary markdown="span"><code>`work-product-component--GeoReferencedImage`</code> record</summary>
+<summary markdown="span"><code>work-product-component--GeoReferencedImage</code> record</summary>
 
 <OsduImportJSON>[`work-product-component--GeoReferencedImage` record](work-product-component/ExactMap.json)</OsduImportJSON>
 
@@ -281,7 +281,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 
 <details>
 
-<summary markdown="span"><code>`dataset--File.Image.TIFF`</code> record</summary>
+<summary markdown="span"><code>dataset--File.Image.TIFF</code> record</summary>
 
 <OsduImportJSON>[`dataset--File.Image.TIFF` record](dataset/File.Image.TIFF-Example.json)</OsduImportJSON>
 
@@ -354,9 +354,9 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 
 <details>
 
-<summary markdown="span"><code>`dataset--File.Image.WorldFile`</code> record</summary>
+<summary markdown="span"><code>dataset--File.Image.WorldFile</code> record</summary>
 
-<OsduImportJSON>[`dataset--File.Image.TIFF` record](dataset/File.Image.WorldFile-Example.json)</OsduImportJSON>
+<OsduImportJSON>[`dataset--File.Image.WorldFile` record](dataset/File.Image.WorldFile-Example.json)</OsduImportJSON>
 
 ```json
 {
