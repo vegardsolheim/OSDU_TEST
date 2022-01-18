@@ -490,11 +490,12 @@ Validate the payload contents,
 </details>
 
    1. Resolve the item `kind` with the Schema Service to obtain the item schema. </br>
-   1. Validate the item against the item resolved schema.
-    1. Iterate over the items in the manifest, for each item
-        1. Determine whether a specific workflow has been registered with the `kind`.
-            * if yes, invoke the workflow with the item in context
-            * else, invoke a default workflow, which simply sends the item to the Storage Service.
+   1. Validate the item against the item resolved schema. 
+      
+Iterate over the items in the manifest, for each item
+   1. Determine whether a specific workflow has been registered with the `kind`.
+         * if yes, invoke the workflow with the item in context
+         * else, invoke a default workflow, which simply sends the item to the Storage Service.
 
 5. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
   and `osdu:wks:dataset--.FileCollection.SEGY:1.0.0`. Then this workflow
