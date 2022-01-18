@@ -273,11 +273,12 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
   }
 }
 ```
+
 </details>
 
 1. [`dataset--File.Image.TIFF`](dataset/File.Image.TIFF-Example.json) with
    actual [image here](https://download.osgeo.org/geotiff/samples/usgs/o41078a1.tif), and
-   
+
 <details>
 
 <summary markdown="span"><code>`dataset--File.Image.TIFF`</code> record</summary>
@@ -345,6 +346,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
   }
 }
 ```
+
 </details>
 
 2. [`dataset--File.Image.WorldFile`](dataset/File.Image.WorldFile-Example.json) referring to content as
@@ -412,6 +414,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
   }
 }
 ```
+
 </details>
 
 The world file provides the exact context to set up the BinGrid:
@@ -552,6 +555,7 @@ The CoordinateReferenceSystem definition is given by `PCS = 32617 (WGS 84 / UTM 
 }
 
 ```
+
 </details>
 
 With this the AsIngestedCoordinates can be computed and checked against the corner coordinates.  
@@ -565,7 +569,7 @@ The outline on the world map looks like this:
 
 This [example record](./work-product-component/SeismicImage-Example-embeddedSRD.json) demonstrates a horizontal seismic
 slice as geo-referenced image with embedded vertical reference, i.e., the time/depth zero reference level. This is
-conveniently used for ad-hoc references. 
+conveniently used for ad-hoc references.
 
 <details>
 
@@ -761,6 +765,7 @@ conveniently used for ad-hoc references.
   }
 }
 ```
+
 </details>
 
 The reference description looks like:
@@ -779,7 +784,7 @@ The reference description looks like:
 
 Alternatively, it is possible to create a
 reusable `master-data--ReferenceLevel` [record](master-data/ReferenceLevel-SharedSRD.json) - like in this case a generic
-seismic reference datum (SRD) aligned with Mean Sea Level. 
+seismic reference datum (SRD) aligned with Mean Sea Level.
 
 <details>
 
@@ -847,32 +852,32 @@ seismic reference datum (SRD) aligned with Mean Sea Level.
             "type": "Feature",
             "properties": {},
             "geometry": {
-  "type": "Polygon",
-  "coordinates": [
-    [
-      [
-        -180.0,
-        -90.0
-      ],
-      [
-        180.0,
-        -90.0
-      ],
-     [
-        180.0,
-        90.0
-      ],
-      [
-        -180.0,
-        90.0
-      ],
-      [
-        -180.0,
-        -90.0
-      ]
-    ]
-  ]
-}
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -180.0,
+                    -90.0
+                  ],
+                  [
+                    180.0,
+                    -90.0
+                  ],
+                  [
+                    180.0,
+                    90.0
+                  ],
+                  [
+                    -180.0,
+                    90.0
+                  ],
+                  [
+                    -180.0,
+                    -90.0
+                  ]
+                ]
+              ]
+            }
           }
         ]
       },
@@ -891,6 +896,7 @@ seismic reference datum (SRD) aligned with Mean Sea Level.
   }
 }
 ```
+
 </details>
 
 In the `GeoReferencedImage` [example record](work-product-component/SeismicImage-Example-sharedSRD.json) this will look
@@ -1071,6 +1077,7 @@ like this:
   }
 }
 ```
+
 </details>
 
 The following figure summarises the horizontal and vertica references in the `GeoReferencedImage` - it can carry the
@@ -1249,6 +1256,7 @@ the [work-product-component--GeoReferencedImage record](./work-product-component
   }
 }
 ```
+
 </details>
 
 [Back to TOC](#TOC)
