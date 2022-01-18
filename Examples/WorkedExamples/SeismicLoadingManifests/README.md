@@ -6,8 +6,8 @@
 
 The use case is the following:
 
-- A SEG-Y revision 0 bulk file is uploaded to the cloud.
-- A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
+1. A SEG-Y revision 0 bulk file is uploaded to the cloud.
+2. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
   define in
   [this DD schema repo branch](../../../Generated/manifest/Manifest.1.0.0.json)
   .
@@ -244,9 +244,9 @@ The use case is the following:
 
 </details>
 
-- The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is likely
+3. The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is likely
   to refer to the manifest schema, which is flexible enough to carry any type of metadata record bound for ingestion
-- The ingestion service receives the request, including
+4. The ingestion service receives the request, including
   [manifest](Examples/Manifests/seismic-manifest.json) payload.
 
 <details>
@@ -471,21 +471,24 @@ The use case is the following:
 
 ```
 
-</details>   
+</details>
 
 Validate the payload contents,
 
-1. Validate the manifest against the manifest schema
-
 <details>
 
-<summary markdown="span">manifest schema</summary>
+<summary markdown="span">1. Validate the manifest against the manifest schema</summary>
 
 <OsduImportJSON>[manifest schema](../../../Generated/manifest/Manifest.1.0.0.json)</OsduImportJSON>
 
 </details>
 
-2. Iterate over the items in the manifest, for each item </br>
+<details>
+
+<summary markdown="span">2. Iterate over the items in the manifest, for each item</summary>
+
+</details>
+
    1. Resolve the item `kind` with the Schema Service to obtain the item schema. </br>
    1. Validate the item against the item resolved schema.
     1. Iterate over the items in the manifest, for each item
@@ -493,7 +496,7 @@ Validate the payload contents,
             * if yes, invoke the workflow with the item in context
             * else, invoke a default workflow, which simply sends the item to the Storage Service.
 
-- Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
+5. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
   and `osdu:wks:dataset--.FileCollection.SEGY:1.0.0`. Then this workflow
     1. Creates the `FileCollection.SEGY` dataset metadata records in Storage.
     1. Augments the `SeismicTraceData` work-product-component and replaces `
