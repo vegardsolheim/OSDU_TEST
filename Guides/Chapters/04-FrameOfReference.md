@@ -41,6 +41,62 @@ state, it must be possible to normalize data records automatically when requeste
 consumers of normalization is the indexer for search, which requires comparable numerical values for all FoR sensitive
 data. Other consumers require similar transformations into an application FoR context.
 
+> **Note**<br>
+> The normalization is performed by the Storage Service's 
+> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records) 
+> API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property. 
+> Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are 
+> **_not_** processed.
+
+The frame of reference definition via `meta[]` supports an inhomogeneous context with different units associated to
+different properties and in the example below, where `SamplingInterval`, `StartTime` and `EndTime`, and `TraceLength` 
+are represented in three different units, `us`, `ms` and `s`.
+
+<details>
+<summary markdown="span">Example <code>meta[]</code> section in a <code>SeismicTraceData</code> record with different units associated to individual properties.</summary>
+
+<OsduImportJSON>[Complete, though abridged `SeismicTraceData` record](../../Examples/WorkedExamples/SeismicLoadingManifests/Examples/Records/seismic/seismic-wpc-inhomogeneous-for.json#only.meta)</OsduImportJSON>
+
+```json
+{
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "us",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-06,\"c\":1.0,\"d\":0.0},\"symbol\":\"us\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:us:",
+      "propertyNames": [
+        "SampleInterval"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ms",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ms:",
+      "propertyNames": [
+        "StartTime",
+        "EndTime"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "s",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:s:",
+      "propertyNames": [
+        "TraceLength"
+      ]
+    }
+  ]
+}
+```
+</details>
+
+> **Recommendation**<br>
+> This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
+> recommended reducing the complexity by using the same units for the same measurements in one and the same record.
+
 ### 4.1.2 Data Consistency and Validation
 
 Data quality management and validation require additional indicators to constrain a specific FoR context for a property.
