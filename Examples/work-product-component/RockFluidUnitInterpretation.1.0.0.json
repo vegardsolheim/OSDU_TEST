@@ -264,7 +264,7 @@
     "DomainTypeID": "namespace:reference-data--DomainType:Time:",
     "FeatureID": "namespace:work-product-component--LocalRockVolumeFeature:LocalRockVolumeFeature-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "FeatureName": "Example FeatureName",
-    "FluidPhaseTypeID": "namespace:reference-data--FluidPhaseType:SomeUniqueFluidPhaseTypeID:",
+    "FluidPhaseTypeID": "namespace:reference-data--FluidPhaseType:Aquifer:",
     "ExtensionProperties": {}
   }
 }

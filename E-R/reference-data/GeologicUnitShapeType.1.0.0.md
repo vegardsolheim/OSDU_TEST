@@ -93,6 +93,31 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for GeologicUnitShapeType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--GeologicUnitShapeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Channel|Channel|Channel|channel|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|A linear, commonly concave-based depression through which water and sediment flow and into which sediment can be deposited in distinctive, often elongated bodies|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Delta|Delta|Delta|delta|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Fan-shaped area at the mouth, or lower end, of a river, formed by eroded material that has been carried downstream and dropped in quantities that can not be carried off by tides or currents.|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dome|Dome|Dome|dome|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Curved rock formation or structure|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dune|Dune|Dune|dune|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Dyke|Dyke|Dyke|dyke|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Sheet of rock that is formed in a fracture of a pre-existing rock body.|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Fan|Fan|Fan|fan|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Triangle-shaped deposit of gravel, sand, and even smaller pieces of sediment, such as silt|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Mushroom|Mushroom|Mushroom|mushroom|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Naturally occurring rock whose shape, as its name implies, resembles a mushroom|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Reef|Reef|Reef|reef|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Ridge or shoal of rock, coral or similar relatively stable material, lying beneath the surface of a natural body of water|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Sheet|Sheet|Sheet|sheet|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Flat-shaped rocks|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Wedge|Wedge|Wedge|wedge|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Prism-shaped mass of sediments and rock fragments which has accumulated where a downgoing oceanic plate meets an overriding plate at a subduction zone|Energistics|RESQML|2|Workbook Published/GeologicUnitShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # GeologicUnitShapeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

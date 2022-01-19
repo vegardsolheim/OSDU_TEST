@@ -93,6 +93,26 @@ An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for CellShapeType.1.0.0
+
+* Status: Published
+* Governance: FIXED
+* The table below shows all 5 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--CellShapeType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|ID|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|hexahedral|hexahedral|hexahedral|A cell composed of 6 quadrilateral faces|Energistics|From RESQML 2.0.1 Data Exchange format|hexahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|polyhedral|polyhedral|polyhedral|A cell which is not tetrahedral, pyramidal, prism, neither hexahedral|Energistics|From RESQML 2.0.1 Data Exchange format|polyhedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|prism|prism|prism|A cell composed of 3 quadrilateral and 2 triangular faces|Energistics|From RESQML 2.0.1 Data Exchange format|prism|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|pyramidal|pyramidal|pyramidal|A cell composed of one quadrilateral and 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|pyramidal|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|tetrahedral|tetrahedral|tetrahedral|A cell composed of 4 triangular faces.|Energistics|From RESQML 2.0.1 Data Exchange format|tetrahedral|Workbook Published/CellShapeType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # CellShapeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

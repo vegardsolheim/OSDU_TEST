@@ -97,7 +97,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 29 values in the reference-values repository's manifest.
+* The table below shows all 30 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--StandardsOrganisation:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
@@ -109,6 +109,7 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 |BakerHughesInteq|BakerHughesInteq|Baker Hughes Inteq|Baker Hughes Inteq. Company code used by PWLS 3.0 Logs.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|PWLS|V3.0|15|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20PWLS%203:|
 |CWLS|CWLS|Canadian Well Logging Society|Canadian Well Logging Society - The oldest organization devoted to log analysis, incorporated in Calgary, Canada in 1957.|CWLS|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|https://www.cwls.org|-|CWLS|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|None|
 |EPSG|EPSG|European Petroleum Survey Group|EPSG was a scientific organization with ties to the European petroleum industry consisting of specialists working in applied geodesy, surveying, and cartography related to oil exploration.|OSDU|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|-|-|None|None|None|
+|EQN|EQN|Equinor|Equinor as organisation contributing to OSDU standards.|Equinor|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA 83d41052.|2021-12-22T09:23:30+01:00|-|-|None|None|None|
 |Energistics%20PWLS%201|Energistics PWLS 1|Energistics PWLS 1|Energistics Practical Well Log Standard version 1.0.1, February 27, 2001.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|http://w3.energistics.org/PWLS/pwls_10.htm|1.0.1|None|None|None|
 |Energistics%20PWLS%202|Energistics PWLS 2|Energistics PWLS 2|Energistics Practical Well Log Standard version 2.0, September 30, 2003.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|http://w3.energistics.org/PWLS/pwls_20.htm|2.0|None|None|None|
 |Energistics%20PWLS%203|Energistics PWLS 3|Energistics PWLS 3|Energistics Practical Well Log Standard version 3, February 25, 2021.|Energistics|Workbook Published/StandardsOrganisation.1.0.0.xlsx; commit SHA f103be06.|2021-11-22T09:20:33+01:00|https://www.energistics.org/practical-well-log-standard-v3/|3.0|None|None|None|

@@ -492,8 +492,8 @@
         "Maximum": 12345.6
       }
     ],
-    "SortOrderID": "namespace:reference-data--SeismicTraceSortOrder:SomeUniqueSeismicTraceSortOrderID:",
-    "GatherTypeID": "namespace:reference-data--SeismicGatherType:SomeUniqueSeismicGatherTypeID:",
+    "SortOrderID": "namespace:reference-data--SeismicTraceSortOrder:CMP.AbsoluteOffset:",
+    "GatherTypeID": "namespace:reference-data--SeismicGatherType:CommonShot:",
     "ExtensionProperties": {}
   }
 }

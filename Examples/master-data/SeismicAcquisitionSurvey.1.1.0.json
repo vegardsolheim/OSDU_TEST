@@ -291,7 +291,7 @@
       }
     ],
     "SeismicGeometryTypeID": "namespace:reference-data--SeismicGeometryType:Borehole:",
-    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:SomeUniqueSeismicAcquisitionTypeID:",
+    "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:Marine2D:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "AreaCalculated": 12345.6,
     "AreaNominal": 12345.6,
@@ -323,7 +323,7 @@
         "CableLength": 12345.6,
         "CableSpacing": 12345.6,
         "CableDepth": 12345.6,
-        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:SomeUniqueSeismicReceiverTypeID:",
+        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:MarineStreamer:",
         "ReceiverCount": 2,
         "ReceiverSpacingInterval": 12345.6,
         "ReceiverGroupSpacing": 12345.6,

@@ -93,6 +93,24 @@ The vertical domain type of models, interpretations and representations.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for DomainType.1.0.0
+
+* Status: Published
+* Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--DomainType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Depth|Depth|Depth|Indicates that the interpretation contains representations in depth domain - the CRS will define whether data is defined in elevation or depth|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Mixed|Mixed|Mixed|Indicates that the interpretation contains representations in both time and depth domains|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Time|Time|Time|Indicates that the interpretation contains representations in time domain|Energistics|From RESQML 2.2 Data Exchange format|Workbook Published/DomainType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # DomainType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

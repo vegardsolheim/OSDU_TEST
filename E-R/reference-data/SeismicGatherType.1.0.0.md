@@ -94,6 +94,31 @@ The type of gathers represented in seismic pre-stack datasets.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SeismicGatherType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 10 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--SeismicGatherType:`|Code|Name|Description|ID|Source|CommitDate|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CommonImagePoint|CommonImagePoint|Common Image Point|Collection of traces from migrated partial images at a single location. |CommonImagePoint|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|CIP|
+|CommonIncidenceAngleGather|CommonIncidenceAngleGather|Common Incidence Angle Gather|Migrated or moveout-corrected Common Image Point (CIP) or Common Merge Point (CMP) gathers decomposed into gathers of common incidence angle traces|CommonIncidenceAngleGather|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|CommonMidPoint|CommonMidPoint|Common Mid Point|Collection of traces originating from a several source and recorded by several receivers, which have a common trace midpoint|CommonMidPoint|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|CMP|
+|CommonReceiver|CommonReceiver|Common Receiver|Collection of traces recorded at a single receiver and originating from several sources, with multiple offsets|CommonReceiver|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|CommonShot|CommonShot|Common Shot|Collection of traces originating from a single source and recorded by several receivers, with multiple offsets.  2D: A single shot into a single common receiver line 3D: A single shot into multiple receiver lines|CommonShot|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|ContinuousAcquisitionCableGather|ContinuousAcquisitionCableGather|Continuous Acquisition Cable Gather|A collection of traces associated with a common cabled receiver line that all have a constant GPS acquisition time|ContinuousAcquisitionCableGather|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|ContinuousAcquisitionNodeGather|ContinuousAcquisitionNodeGather|Continuous Acquisition Node Gather|A collection of traces associated with a common node that have increasing GPS acquisition time|ContinuousAcquisitionNodeGather|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|None|
+|CrossSpread|CrossSpread|Cross-Spread|Collection of traces from a combination of a single common source line into a single common receiver line i.e. all shots along a common source line that are then recorded into a common receiver line. Note: associated with orthogonal source/receiver line acquisition geometries|CrossSpread|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|X-spread|
+|OffsetVectorTilePlane|OffsetVectorTilePlane|Offset Vector Tile Plane|Offset Vector Tile - An offset vector tile is a collection of traces whose common mid-point locations fall within the surface area between a pair of adjacent source and adjacent receiver lines in an orthogonal source/receiver line geometry. The subsequent OVT plane is then constructed by taking the same relative OVT from every Xspread in the survey area to create notionally a single fold volume that represents a range of common offsets azimuths (depending on the tiles position relative to the Xspread).|OffsetVectorTilePlane|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|OVT|
+|VectorImagePartition|VectorImagePartition|Vector Image Partition|Collection of traces representing migrated energy partitioned into defined tiles at a single location. Tiles can be rectangular or circular.|VectorImagePartition|Workbook Published/SeismicGatherType.1.0.0.xlsx; commit SHA 3b2195ed.|2021-12-08T19:13:29+01:00|VIP|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SeismicGatherType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

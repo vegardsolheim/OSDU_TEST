@@ -93,6 +93,32 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for RepresentationType.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--RepresentationType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Graph2D|Graph2D|Graph 2D|A representation composed of connected edges. Similar to Polyline Set where the polylines are connected to each other.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|Irregular2DGrid|Irregular2DGrid|Irregular 2D Grid|2D grid representation where the I axis and J axis are not cartesian ones.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|None|
+|NonSealedSurfaceFramework|NonSealedSurfaceFramework|Non-Sealed Surface Framework|An organization of surfacic representations which all together correspond to a non-sealed representation of a structural model (not topographically fully consistent).|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|PlaneSet|PlaneSet|Plane Set|2D plane, horizontal or tilted, used to represent fluid contacts.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|PointSet|PointSet|Point Set|1D representation composed of a set of points.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|PolylineSet|PolylineSet|Polyline Set|2D representation: Set of polylines (used to define the same geological object).|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|Polyline|Polyline|Polyline|2D representation: continuous line composed of one or more line segments.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|Regular2DGrid|Regular2DGrid|Regular 2D Grid|A regular 2D grid which is not based on a seismic lattice. If your 2d grid is based on a seismic lattice, please use SeismicHorizon instead.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|Regular Height Field|
+|SealedSurfaceFramework|SealedSurfaceFramework|Sealed Surface Framework|An organization of surfacic representations which all together correspond to a  sealed representation of a structural model.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|SealedVolumeFramework|SealedVolumeFramework|Sealed Volume Framework|A boundary representation (BREP) which represents the volume region of a structural model.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+|TriangulatedSurface|TriangulatedSurface|Triangulated Surface|2D representation composed of a set of triangles.|Energistics |Workbook Published/RepresentationType.1.0.0.xlsx; commit SHA ced93ae7.|2022-01-14T08:02:38+01:00|None|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # RepresentationType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
