@@ -1,6 +1,6 @@
 import os
 import re
-
+from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.Logger import FatalOsduComposerException
@@ -111,6 +111,7 @@ class EntityDependencies(object):
         accepted = 'Accepted'
         EntityDependencies()
         issues = []
+        descriptions = []
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' not in entity:
                 gt = dep.get('group', '-')
@@ -121,11 +122,29 @@ class EntityDependencies(object):
                     status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
                     if status != accepted:
                         issues.append('Review status warning: {} for {}/{}'.format(status, gt, entity))
+                    msg = EntityDependencies.__check_description(js, descriptions)
+                    if msg is not None:
+                        descriptions.append('Main description for {}/{} missing or '
+                                            'still containing dummy text ({}).'.format(gt, entity, msg))
                 if incrementer is not None:
                     incrementer()
+        if descriptions:
+            Logger.log_error_or_warning('\nReport of all entities with suspicious description texts:\n')
+            Logger.log_error_or_warning('\n'.join(sorted(descriptions)))
         if issues:
             Logger.log_error_or_warning('\nReport of all entities with Review Status issues:\n')
             Logger.log_error_or_warning('\n'.join(sorted(issues)))
+
+    @staticmethod
+    def __check_description(js: dict, descriptions: list) -> Union[str, None]:
+        missing = 'entirely missing'
+        dummy = 'a meaningful description for'
+        description = js.get(Constants.DESCRIPTION, missing)
+        if description == missing or description.strip() == '':
+            return missing
+        if dummy in description:
+            return description
+        return None
 
 
 if __name__ == '__main__':
