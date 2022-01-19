@@ -408,7 +408,7 @@ class OsduApp(wx.Frame):
 
     @staticmethod
     def __create_missing_reference_value_workbooks():
-        EntityDependencies.ENTITY_DEPENDENCIES = None
+        EntityDependencies.reset()
         EntityDependencies()
         generator = GenerateProposedReferenceValueWorkbooks()
         if generator.count_created == 0:

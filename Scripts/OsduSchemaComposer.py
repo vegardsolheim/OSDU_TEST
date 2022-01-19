@@ -1273,44 +1273,4 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __check_for_orphans():
-        to_skip = [Constants.DATASET_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED,  # no explicitly usage
-                   Constants.MANIFEST_KIND,  # not used by schemas
-                   Constants.TYPE + Constants.SEPARATOR_UNESCAPED,  # type--Type
-                   'OSDUJsonExtensions',  # declaration of custom OSDU JSON schema tags
-                   'LegalStatus', 'LicenseState',  # enumerations hard-coded in Storage
-                   Constants.SEPARATOR_UNESCAPED + 'Generic',  # all Generic (not real schemas)
-                   Constants.DATA_COLLECTION_KIND,
-                   'AbstractPersistableReference',  # this is the schema for the serialized JSON in persistableReference
-                   'schema-namespace:source-context:entity-type']
-        dependencies = EntityDependencies()
-        kinds_not_orphaned = []
-        kinds_to_test = []
-        for values in dependencies.ENTITY_DEPENDENCIES.values():
-            kind = values.get(Constants.SYS_KIND)
-            if kind is not None:
-                skip = any(try_this in kind for try_this in to_skip)
-                if not skip:
-                    kinds_to_test.append(kind)
-        used_by = dependencies.find_orphaned_types()
-        to_match = used_by.keys()
-        for kind in kinds_to_test:
-            for pattern in to_match:
-                match = re.compile(pattern)
-                matches = match.search(kind)
-                if matches:
-                    kinds_not_orphaned.append(kind)
-                    break
-        print('\nOrphan survey:')
-        hot_candidates = []
-        candidates = []
-
-        for kind in kinds_to_test:
-            if kind not in kinds_not_orphaned:
-                if ':work-product' in kind or ':master-data' in kind:
-                    candidates.append(kind)
-                else:
-                    hot_candidates.append(kind)
-        for one in sorted(candidates):
-            print('Unreferenced type: {}'.format(one))
-        for one in sorted(hot_candidates):
-            print('Orphaned type? {}'.format(one))
+        EntityDependencies.report_orphans()
