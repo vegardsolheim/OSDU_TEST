@@ -17,6 +17,7 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.ProposalInventory import ProposalInventory
 
 
 class ErAnalyzerArguments(object):
@@ -65,6 +66,7 @@ class ErAnalyzer(object):
             arguments = in_app
         else:
             arguments = ErAnalyzerArguments()
+        ProposalInventory.reset()
         EntityDependencies.reset()  # force Re-load
         e_dep = EntityDependencies()
         self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
