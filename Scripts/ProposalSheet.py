@@ -148,6 +148,7 @@ class ProposalSheet(object):
                            ' please open the workbook and save it to make computed values available.'.format(sheet))
             return message
         else:
+            self.entity_type = self.entity_type.strip()  # I got a \n once, not funny.
             et = self.entity_type
             self.authoring = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, self.group_type,
                                           Constants.SCHEMA_FILE_NAME.format(self.entity_type, self.sem_version))
