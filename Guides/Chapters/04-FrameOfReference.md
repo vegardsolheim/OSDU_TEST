@@ -93,9 +93,14 @@ are represented in three different units, `us`, `ms` and `s`.
 ```
 </details>
 
-> **Recommendation**<br>
+> **Recommendation 1**<br>
 > This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
-> recommended reducing the complexity by using the same units for the same measurements in one and the same record.
+> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_ 
+> record.
+
+> **Recommendation 2**<br>
+> If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the 
+> record - in the example the `TraceDomainUOM` is not present. This avoids confusion.
 
 ### 4.1.2 Data Consistency and Validation
 
