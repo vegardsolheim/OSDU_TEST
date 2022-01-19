@@ -323,7 +323,7 @@ class ShellConfiguration(RootConfiguration):
                 print('No match {}: UnitQuantity={} Default={} Preferred={}'.format(
                     name, spec.get(self.C_UQ), spec.get(self.C_DEFAULT), spec.get(self.C_P_UOM)))
                 print('         {}: UnitQuantity={} Default={} Preferred={}'.format(
-                    name, str(n_qty), str(d_uom), str()))
+                    name, str(n_qty), str(d_uom), str(p_uom)))
 
     def __look_up_unit_symbol(self, symbol: str) -> Union[str, None]:
         found = self.uom.unit_of_measure.get(symbol)
