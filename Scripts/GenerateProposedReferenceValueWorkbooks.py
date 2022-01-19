@@ -20,6 +20,8 @@ class GenerateProposedReferenceValueWorkbooks(object):
             Logger.log_error_or_warning('Warning: Environment setting "REFERENCE_VALUES_REPO" to connect to the '
                                         'reference-data repository is missing.')
             return
+        self.count_created = 0
+        self.generated = []
         existing = set()
         defined = set()
         paths = copy.deepcopy(Constants.GENERATED_FOLDER)
@@ -45,6 +47,8 @@ class GenerateProposedReferenceValueWorkbooks(object):
             if entity not in existing and entity not in self.EXCLUDED and not is_deprecated:
                 book = ReferenceValueProposalWorkbook(entity)
                 book.save_wb()
+                self.count_created += 1
+                self.generated.append(book.xls_path)
 
     @staticmethod
     def __is_reference(path: str) -> bool:
