@@ -65,6 +65,7 @@ class ErAnalyzer(object):
             arguments = in_app
         else:
             arguments = ErAnalyzerArguments()
+        EntityDependencies().ENTITY_DEPENDENCIES = None
         self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
         self.generate_review_proposal = arguments.review_template
