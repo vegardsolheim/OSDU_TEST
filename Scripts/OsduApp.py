@@ -398,7 +398,9 @@ class OsduApp(wx.Frame):
                 er_arguments = ErAnalyzerArguments()
                 ErAnalyzer(er_arguments)
             if self.guides_to_run.GetValue():
-                for md in MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging():
+                all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
+                Progress.SCHEMA_RANGE = len(all_mds)
+                for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
         except FatalOsduComposerException as err:

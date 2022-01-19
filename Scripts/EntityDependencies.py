@@ -15,7 +15,8 @@ class EntityDependencies(object):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
             if not os.path.exists(path):
-                raise FatalOsduComposerException('Error dependency and relationship resource not found: {}'.format(path))
+                raise FatalOsduComposerException(
+                    'Error dependency and relationship resource not found: {}'.format(path))
             self.ENTITY_DEPENDENCIES_PATH = path
             raw = Utility.load_json(path)
             EntityDependencies.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
@@ -105,6 +106,27 @@ class EntityDependencies(object):
         else:
             print(message)
 
+    @staticmethod
+    def report_non_approved_schemas(incrementer=None):
+        accepted = 'Accepted'
+        EntityDependencies()
+        issues = []
+        for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            if '*' not in entity:
+                gt = dep.get('group', '-')
+                path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
+                                    entity + Constants.JSON_EXTENSION)
+                if os.path.isfile(path):
+                    js = Utility.load_json(path)
+                    status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
+                    if status != accepted:
+                        issues.append('Review status warning: {} for {}/{}'.format(status, gt, entity))
+                if incrementer is not None:
+                    incrementer()
+        if issues:
+            Logger.log_error_or_warning('\nReport of all entities with Review Status issues:\n')
+            Logger.log_error_or_warning('\n'.join(sorted(issues)))
+
 
 if __name__ == '__main__':
-    EntityDependencies.report_orphans()
+    EntityDependencies.report_non_approved_schemas()
