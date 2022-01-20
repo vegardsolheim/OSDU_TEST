@@ -105,6 +105,7 @@
   "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0": "DEVELOPMENT",
+  "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0": "DEVELOPMENT",
   "osdu:wks:master-data--SeismicProcessingProject:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--SeismicProcessingProject:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--SurveyProgram:1.0.0": "DEVELOPMENT",
