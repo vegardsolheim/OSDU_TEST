@@ -86,7 +86,8 @@ class ProposalSheet(object):
 
     def __add_this_property(self, prp):
         current_state = prp.get(ProposalConstants.STATE, self.NO_STATE)
-        add = current_state == self.ACCEPTED or (current_state == self.PENDING and Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION)
+        add = current_state == self.ACCEPTED or (
+                    current_state in [self.PENDING, self.NO_STATE] and Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION)
         if add:  # change was approved, now see whether it was removed/moved, then don't add
             add = prp.get(ProposalConstants.ACTION, self.NO_STATE) not in self.IGNORE_PROPERTY
         return add
@@ -100,7 +101,7 @@ class ProposalSheet(object):
     @staticmethod
     def __check_and_set_value(name, prp, value):
         if isinstance(value, str) and len(value) > 0:
-            prp[name] = value.strip().replace('_x000D_','\n')
+            prp[name] = value.strip().replace('_x000D_', '\n')
         elif isinstance(value, (int, float)):
             prp[name] = value
 
