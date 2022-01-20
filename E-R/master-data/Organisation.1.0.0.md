@@ -7,6 +7,7 @@
 A legal or administrative body, institution, or company, or any of its divisions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Organisation:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Organisation:1.1.0`](Organisation.1.1.0.md)
 * Link to &rarr; [Authoring Schema Organisation.1.0.0.json](../../Authoring/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.0.0.json](../../Generated/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Example Record Organisation.1.0.0.json](../../Examples/master-data/Organisation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -150,6 +151,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyTeamID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [Organisation.1.1.0](Organisation.1.1.0.md) | ParentOrganisationID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |

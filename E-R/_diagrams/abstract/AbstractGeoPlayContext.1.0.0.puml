@@ -126,6 +126,7 @@ abstract class "AbstractGeoPlayContext" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "Play" *-- "*" "AbstractAliasNames" : "PlayNameAliases[]"
    "Play" --> "1" "PlayType" : "PlayTypeID"
 }

@@ -125,6 +125,7 @@ abstract class "AbstractGeoBasinContext" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    "Basin" --> "1" "BasinType" : "BasinTypeID"
    "Basin" --> "1" "Basin" : "ParentBasinID"

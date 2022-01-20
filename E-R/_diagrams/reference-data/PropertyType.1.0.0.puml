@@ -99,6 +99,7 @@ class "PropertyType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "PropertyType" *-- "1" "AbstractReferenceType" : "allOf"
    "PropertyType" --> "1" "UnitQuantity" : "UnitQuantityID"
 }
