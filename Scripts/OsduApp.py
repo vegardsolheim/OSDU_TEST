@@ -16,6 +16,7 @@ from Scripts.EntityDependencies import EntityDependencies
 from Scripts.UserGuide import ValidateInternalLinks
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
+from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
 
 
 class PairedRepos(object):
@@ -63,6 +64,7 @@ class OsduApp(wx.Frame):
     ARGUMENTS = None
 
     def __init__(self):
+        self.widget_to_function = {}
         self.reference_value_repo_branch = None
         self.schema_repo_branch = None
         self.schema_branch_combo = None
@@ -172,16 +174,26 @@ class OsduApp(wx.Frame):
         self.Bind(wx.EVT_MENU, self.__on_exit, exit_menu)
         menu_bar.Append(file_menu, "&File")
         functions_menu = wx.Menu()
-        report_orphans_menu = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
-                                                    'Report types, which are not referred to by any other type.'
-                                                    'Unused reference-data types are considered real orphans.')
-        self.Bind(wx.EVT_MENU, self.__on_report_orphans, report_orphans_menu)
-        validate_links_menu = functions_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
-                                                    'Look for broken hyperlinks in the repository')
-        self.Bind(wx.EVT_MENU, self.__on_validate_links, validate_links_menu)
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Report Orphan Types',
+                                         'Report types, which are not referred to by any other type.'
+                                         'Unused reference-data types are considered real orphans.')
+        self.__populate_widget_function_lookup(m_widget, EntityDependencies.report_orphans,
+                                               'Entity Types, which are not referred to by other types:\n')
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Validate Internal &Links',
+                                         'Look for broken hyperlinks in the repository.\n')
+        self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
+                                               'Validate internal Hyperlinks: ')
+        functions_menu.AppendSeparator()
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Reference Value workbooks for new '
+                                                    'reference-data Schemas')
+        self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
+                                               'Creating missing Excel workbooks in the reference-values repos.\n')
         menu_bar.Append(functions_menu, "&Functions")
-
         self.SetMenuBar(menu_bar)
+
+    def __populate_widget_function_lookup(self, widget, function, message: str):
+        self.widget_to_function[widget.GetId()] = (function, message)
+        self.Bind(wx.EVT_MENU, self.__on_menu_bar_callback, widget)
 
     def __schema_repo(self):
         self.schema_repo = LocalRepo()
@@ -329,17 +341,17 @@ class OsduApp(wx.Frame):
     def __on_exit(self, event):
         self.Close()
 
-    def __on_validate_links(self, event):
-        Logger.reset()
-        self.__start_and_finish_logging(start=True, message='Validate internal Hyperlinks: ')
-        ValidateInternalLinks().validate()
-        self.__start_and_finish_logging(start=False)
-
-    def __on_report_orphans(self, event):
-        Logger.reset()
-        self.__start_and_finish_logging(start=True, message='Entity Types, which are not referred to by other types: ')
-        EntityDependencies.report_orphans()
-        self.__start_and_finish_logging(start=False)
+    def __on_menu_bar_callback(self, event):
+        mid = event.GetId()
+        if mid in self.widget_to_function:
+            function, message = self.widget_to_function[mid]
+            Logger.reset()
+            self.__start_and_finish_logging(start=True, message=message)
+            function()
+            Logger.report(report_spelling=False)
+            self.__start_and_finish_logging(start=False)
+        else:
+            Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
     def __on_community_select(self, event):
         with wx.DirDialog(self, "Select Path to Community Mirror Repository") as fileDialog:
@@ -386,13 +398,25 @@ class OsduApp(wx.Frame):
                 er_arguments = ErAnalyzerArguments()
                 ErAnalyzer(er_arguments)
             if self.guides_to_run.GetValue():
-                for md in MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging():
+                all_mds = MarkdownJsonFragmentMerger.all_markdowns_to_check_for_merging()
+                Progress.SCHEMA_RANGE = len(all_mds)
+                for md in all_mds:
                     MarkdownJsonFragmentMerger.merge_json_fragments(md)
                     Progress.increment_guides_examples()
         except FatalOsduComposerException as err:
             with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
                 message.ShowModal()
         self.__start_and_finish_logging(start=False)
+
+    @staticmethod
+    def __create_missing_reference_value_workbooks():
+        EntityDependencies.reset()
+        EntityDependencies()
+        generator = GenerateProposedReferenceValueWorkbooks()
+        if generator.count_created == 0:
+            Logger.log_error_or_warning('Warning: No missing reference-value workbooks found.')
+        else:
+            Logger.WIDGET.AppendText('\nCreated:\n{}\n'.format('\n'.join(generator.generated)))
 
     @staticmethod
     def __start_and_finish_logging(start: bool, message=''):
