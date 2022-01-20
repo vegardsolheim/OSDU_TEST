@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# MudClass [Status: NOT APPROVED!]
+# MudClass [Status: Accepted]
 The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudClass:1.0.0`
 * Governance Authorities: osdu
