@@ -11,6 +11,7 @@ class EntityTypeToMarkdown(object):
     LT = 'lt'
 
     def __init__(self):
+        self.re_run_flag = False
         self.entity_md = {}
         self.entity_json = {}
         self.__build_dictionaries(self.entity_md, '*.md')
@@ -73,3 +74,6 @@ class EntityTypeToMarkdown(object):
 
     def find_generated_for_entity(self, entity: str) -> Union[str, None]:
         return self.entity_json.get(entity)
+
+    def set_re_run_flag(self):
+        self.re_run_flag = True

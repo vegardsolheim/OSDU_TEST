@@ -104,17 +104,26 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
-        IndexerHintsReport.reset()
-        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
-        workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
-        for entity in entities:
-            if not Constants.skip_this(entity):
-                print('Working on markdown for {}'.format(entity))
-                dependencies = self.entity_dependencies.get(entity, None)
-                Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
-            Progress.increment_documentations()
-        IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
-        VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
+        do_reporting = True
+        count = 0
+        while do_reporting:
+            IndexerHintsReport.reset()
+            VirtualPropertiesReport.reset()
+            Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+            workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
+            for entity in entities:
+                if not Constants.skip_this(entity):
+                    print('Working on markdown for {}'.format(entity))
+                    dependencies = self.entity_dependencies.get(entity, None)
+                    Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+                Progress.increment_documentations()
+            IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
+            VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
+            do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
+            if do_reporting:
+                Logger.report(report_spelling=False)
+                Progress.DOCUMENTATION_RANGE += len(entities)
+                count += 1  # emergency break
         Report.create_e_r_readme()
 
     @staticmethod
