@@ -107,8 +107,138 @@ class "SeismicHorizon" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractRepresentation" <<abstract>>
+   class "EarthModelInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "EarthModelInterpretation" : "InterpretationID"
+   "EarthModelInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "EarthModelInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractInterpretation" <<abstract>>
+   "EarthModelInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalModelFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalRockVolumeFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "EarthModelInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   class "StructuralOrganizationInterpretation" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "StructuralOrganizationInterpretation" : "StructuralOrganizationInterpretationIDs[]"
+   "StructuralOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StructuralOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StructuralOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "HorizonInterpretation" <<work-product-component>>
+   "StructuralOrganizationInterpretation" --> "*" "HorizonInterpretation" : "HorizonInterpretationIDs[]"
+   "HorizonInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "FaultInterpretation" <<work-product-component>>
+   "StructuralOrganizationInterpretation" --> "*" "FaultInterpretation" : "FaultInterpretationIDs[]"
+   "FaultInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "FaultInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "GeobodyBoundaryInterpretation" <<work-product-component>>
+   "StructuralOrganizationInterpretation" --> "*" "GeobodyBoundaryInterpretation" : "GeobodyBoundaryInterpretationIDs[]"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   class "PersistedCollection" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "PersistedCollection" : "WellboreCollectionIDs[]"
+   "PersistedCollection" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "PersistedCollection" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "master-data/AnyObject" <<master-data>>
+   "PersistedCollection" --> "*" "master-data/AnyObject" : "MemberIDs[]"
+   class "reference-data/AnyObject" <<reference-data>>
+   "PersistedCollection" --> "*" "reference-data/AnyObject" : "MemberIDs[]"
+   class "work-product-component/AnyObject" <<work-product-component>>
+   "PersistedCollection" --> "*" "work-product-component/AnyObject" : "MemberIDs[]"
+   class "work-product/AnyObject" <<work-product>>
+   "PersistedCollection" --> "*" "work-product/AnyObject" : "MemberIDs[]"
+   class "CollectionPurpose" <<reference-data>>
+   "PersistedCollection" --> "1" "CollectionPurpose" : "PurposeID"
+   "PersistedCollection" --> "1" "PersistedCollection" : "ParentCollectionID"
+   class "StratigraphicColumn" <<work-product-component>>
+   "EarthModelInterpretation" --> "1" "StratigraphicColumn" : "StratigraphicColumnID"
+   "StratigraphicColumn" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicColumn" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "StratigraphicColumnRankInterpretation" <<work-product-component>>
+   "StratigraphicColumn" --> "*" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationSet[]"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "StratigraphicColumnRankInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "StratigraphicUnitInterpretation" <<work-product-component>>
+   "StratigraphicColumnRankInterpretation" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicUnitInterpretationSet[]"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
+   "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
+   class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "GeologicUnitOccurrenceInterpretation" : "GeologicUnitOccurrenceInterpretationIDs[]"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeologicUnitOccurrenceInterpretation" --> "1" "StratigraphicColumnRankInterpretation" : "StratigraphicColumnRankInterpretationID"
+   class "RockFluidUnitInterpretation" <<work-product-component>>
+   "GeologicUnitOccurrenceInterpretation" --> "*" "RockFluidUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "GeologicUnitOccurrenceInterpretation" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
+   class "RockFluidOrganizationInterpretation" <<work-product-component>>
+   "EarthModelInterpretation" --> "*" "RockFluidOrganizationInterpretation" : "RockFluidOrganizationInterpretationIDs[]"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
+   "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
+   "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
+   class "GeobodyInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "GeobodyInterpretation" : "InterpretationID"
+   "GeobodyInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
+   "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
+   "AbstractRepresentation" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
+   "AbstractRepresentation" --> "1" "RockFluidUnitInterpretation" : "InterpretationID"
+   "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
+   "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
+   "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
+   class "TimeSeries" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
+   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "IndexableElement" <<reference-data>>
+   "AbstractRepresentation" --> "*" "IndexableElement" : "IndexableElementCount[].IndexableElementID"
+   class "LocalModelCompoundCrs" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "LocalModelCompoundCrs" : "LocalModelCompoundCrsID"
+   "LocalModelCompoundCrs" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "LocalModelCompoundCrs" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicHorizon" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicHorizon" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicHorizon" *-- "1" "AbstractRepresentation" : "allOf"
    class "Seismic3DInterpretationSet" <<master-data>>
    "SeismicHorizon" --> "1" "Seismic3DInterpretationSet" : "Seismic3DInterpretationSetID"
    "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"

@@ -251,6 +251,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "UnsealedSurfaceFramework" --> "*" "SeismicHorizon" : "SeismicHorizonIDs[]"
    "SeismicHorizon" *-- "1" "AbstractWPCGroupType" : "allOf"
    "SeismicHorizon" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicHorizon" *-- "1" "AbstractRepresentation" : "allOf"
    class "Seismic3DInterpretationSet" <<master-data>>
    "SeismicHorizon" --> "1" "Seismic3DInterpretationSet" : "Seismic3DInterpretationSetID"
    "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
