@@ -52,8 +52,8 @@
     ],
     "GeoContexts": [
       {
-        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:Asia Pacific:",
+        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:Region:"
       }
     ],
     "SpatialLocation": {
@@ -146,15 +146,15 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "OrganisationID": "Example External Organisation Identifier",
-    "OrganisationName": "Example OrganisationName",
+    "OrganisationID": "LOB Id 1",
+    "OrganisationName": "SU 1",
     "InternalOrganisationIndicator": true,
     "OrganisationPurposeDescription": "Example OrganisationPurposeDescription",
     "OrganisationDescription": "Example OrganisationDescription",
     "EffectiveDate": "2020-02-13T09:13:15.55Z",
     "TerminationDate": "2020-02-13T09:13:15.55Z",
-    "OrganisationTypeID": "namespace:reference-data--OrganisationType:OrganisationUnit:",
-    "ParentOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "OrganisationTypeID": "partition_id:reference-data--OrganisationType:OrganisationUnit:",
+    "ParentOrganisationID": "partition_id:master-data--Organisation:LOB Id 2:",
     "ExtensionProperties": {}
   }
 }
