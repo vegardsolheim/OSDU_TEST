@@ -19,10 +19,14 @@ class VirtualPropertiesReport(object):
     COMMENT = 'comment'
     NO_NAM = 'No name found'
     NO_LOC = 'No location defined in schema'
-    SPC_PRIORITY = dict()
+    SPC_PRIORITY = {}
 
     def __init__(self):
         pass  # all static
+
+    @staticmethod
+    def reset():
+        VirtualPropertiesReport.SPC_PRIORITY = {}
 
     @staticmethod
     def __empty():
@@ -99,6 +103,7 @@ class VirtualPropertiesReport(object):
                 ref = pathlib.Path(os.path.relpath(md, e_r_path)).as_posix()
                 link = '&rarr; [{}]({})'.format(k, ref)
             else:
+                et_to_md.set_re_run_flag()
                 link = k
                 Logger.log_error_or_warning(
                     'Warning: md-file for {} does not yet exist. Re-run.'.format(link)
