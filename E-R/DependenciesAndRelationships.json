@@ -10509,7 +10509,8 @@
   "SeismicHorizon.1.1.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractRepresentation.1.0.0"
     ],
     "entity_name": "SeismicHorizon",
     "group": "work-product-component",
@@ -10532,6 +10533,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

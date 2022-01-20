@@ -278,6 +278,20 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "InterpretationID": "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationName": "My Interpretation",
+    "TimeSeries": {
+      "TimeIndex": 3,
+      "TimeSeriesID": "namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:"
+    },
+    "RealizationIndex": 10,
+    "IndexableElementCount": [
+      {
+        "Count": 10000,
+        "IndexableElementID": "namespace:reference-data--IndexableElement:cells:"
+      }
+    ],
+    "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "Seismic3DInterpretationSetID": "namespace:master-data--Seismic3DInterpretationSet:SomeUniqueSeismic3DInterpretationSetID:",
     "Seismic2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
     "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",

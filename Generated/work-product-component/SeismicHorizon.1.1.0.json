@@ -100,6 +100,9 @@
           "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
         },
         {
+          "$ref": "../abstract/AbstractRepresentation.1.0.0.json"
+        },
+        {
           "type": "object",
           "properties": {
             "Seismic3DInterpretationSetID": {

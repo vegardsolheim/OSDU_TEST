@@ -125,7 +125,26 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of SeismicHorizon Data Properties, Section IndividualProperties
+## 5. Table of SeismicHorizon Data Properties, Section AbstractRepresentation
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_|_[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)_|_object_|_optional_|_AbstractRepresentation_|_The group of properties shared by all different kinds of representations._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.InterpretationID|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|string|optional|ID of the interpretation|Allow to link an interpretation with this representation|<code>^[\w\-\.]+:(work-product-component\-\-EarthModelInterpretation&#124;work-product-component\-\-GeobodyBoundaryInterpretation&#124;work-product-component\-\-GeobodyInterpretation&#124;work-product-component\-\-HorizonInterpretation&#124;work-product-component\-\-RockFluidOrganizationInterpretation&#124;work-product-component\-\-RockFluidUnitInterpretation&#124;work-product-component\-\-StratigraphicUnitInterpretation&#124;work-product-component\-\-StructuralOrganizationInterpretation&#124;work-product-component\-\-FaultInterpretation):[\w\-\.\:\%]+:[0-9]*$</code>|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.InterpretationName|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|string|optional|Name of the interpretation|Name of the interpretation the representation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "InterpretationID", "TargetPropertyName": "Name"}|(No natural key)|My Interpretation|
+|_data.TimeSeries_|_[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)_|_object_|_optional_|_Time Series_|_Allow to link the geometry of the representation to a particular index of a time series. This is particularly useful for IJK grids used in geomechanical or basin context where the topology and geometry varies against the time._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.TimeSeries.TimeIndex|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|integer|required|TimeIndices|Index of the timestamp of the representation in the associated TimeSeries|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
+|data.TimeSeries.TimeSeriesID &rarr; [TimeSeries](TimeSeries.1.0.0.md)|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|string|required|TimeSeriesID|Time series the representation is associated to|<code>^[\w\-\.]+:work-product-component\-\-TimeSeries:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [TimeSeries](TimeSeries.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--TimeSeries:85348741-3433-406B-9189-22B298C3E2D2:|
+|data.RealizationIndex|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|integer|optional|Realization Index|The index of the realization of this representation|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
+|_data.IndexableElementCount[]_|_[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)_|_object_|_optional_|_IndexableElementCount_|_Several optional indexable element counts Fragment Description: Defines the count of a particular indexable element in a representation_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.IndexableElementCount[].Count|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|integer|required|Count|The count of indexable element|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10000|
+|data.IndexableElementCount[].IndexableElementID &rarr; [IndexableElement](../reference-data/IndexableElement.1.0.0.md)|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|string|optional|IndexableElementID|The indexable element which is counted|<code>^[\w\-\.]+:reference-data\-\-IndexableElement:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IndexableElement](../reference-data/IndexableElement.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.LocalModelCompoundCrsID &rarr; [LocalModelCompoundCrs](LocalModelCompoundCrs.1.0.0.md)|[AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md)|string|optional|ID of the compound CRS where this representation is given|Allow to link a local CRS with this representation|<code>^[\w\-\.]+:work-product-component\-\-LocalModelCompoundCrs:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LocalModelCompoundCrs](LocalModelCompoundCrs.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 6. Table of SeismicHorizon Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -166,7 +185,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of SeismicHorizon Data Properties, Section ExtensionProperties
+## 7. Table of SeismicHorizon Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
