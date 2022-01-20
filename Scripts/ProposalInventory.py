@@ -12,6 +12,10 @@ class ProposalInventory(object):
         pass
 
     @staticmethod
+    def reset():
+        ProposalInventory.PROPOSALS = None
+
+    @staticmethod
     def get_proposal(folder: str, entity: str) -> Union[str, None]:
         if ProposalInventory.PROPOSALS is None:
             ProposalInventory.PROPOSALS = ProposalInventory.__create_proposal_dictionary()

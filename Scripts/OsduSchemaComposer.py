@@ -57,7 +57,7 @@ class OsduSchemaComposer(object):
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        Progress.SCHEMA_RANGE = len(all_files)
+        Progress.SCHEMA_RANGE = len(all_files) if arguments.speculative else 2 * len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
@@ -79,7 +79,6 @@ class OsduSchemaComposer(object):
             all_files = [
                 Utility.get_authoring_path(item) for item in arguments.e.split(',')
             ]
-
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__add_super_classes()
@@ -129,9 +128,10 @@ class OsduSchemaComposer(object):
         self.__check_and_record_reference_value_dependencies()
         self.__save_type_repo()
         if arguments.orphans:
-            print('\nOrphan survey:')
-            EntityDependencies.report_orphans()
+            self.__check_for_orphans()
         ChangeReport(self.entity_dependencies)
+        if not arguments.speculative:
+            EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
         self.spell.export()
 
@@ -223,10 +223,10 @@ class OsduSchemaComposer(object):
         if natural_keys:
             data_record['NaturalKeys'] = natural_keys
         if governance_model != '' and (
-            (
-                Constants.is_schema_a_reference_data_type(schema)
-                or governance_model != 'LOCAL'
-            )
+                (
+                        Constants.is_schema_a_reference_data_type(schema)
+                        or governance_model != 'LOCAL'
+                )
         ):
             data_record['GovernanceModel'] = governance_model
 
@@ -1140,9 +1140,9 @@ class OsduSchemaComposer(object):
                 related_types = self.__get_reference_value_relations(key)
                 for dep in related_types:
                     if (
-                        dep not in ref_value_types[:i]
-                        and dep not in n_done
-                        and key != dep
+                            dep not in ref_value_types[:i]
+                            and dep not in n_done
+                            and key != dep
                     ):
                         n_done.append(dep)
                         recursive_types.append([key, dep])
@@ -1271,3 +1271,7 @@ class OsduSchemaComposer(object):
                         if other not in cyc:
                             cyc.append(other)
         return merge
+
+    @staticmethod
+    def __check_for_orphans():
+        EntityDependencies.report_orphans()
