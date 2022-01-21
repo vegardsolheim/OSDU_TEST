@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# FluidsReport [Status: NOT APPROVED!]
+# FluidsReport [Status: Accepted]
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.0.0`
 * Governance Authorities: OSDU
