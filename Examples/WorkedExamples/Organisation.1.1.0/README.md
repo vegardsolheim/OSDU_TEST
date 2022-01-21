@@ -19,9 +19,8 @@ In the examples below, see how Company A's entities are properly represented in 
 
 ## Regions representation in `master-data--GeoPoliticalEntity` schema
 
-For each `Region` type record in `data.GeoPoliticalEntityTypeID` from the **Regions** table, the `RegionId`
-is represented in `data.GeoPoliticalEntityID`, the `Name` is represented in `data.GeoPoliticalEntityName`, and
-the `Code` is also represented in data.NameAliases[].AliasName.
+For each record from the **Regions** table, the `RegionId` is represented in `data.GeoPoliticalEntityID`, the `Name` is
+represented in `data.GeoPoliticalEntityName`, and the `Code` is represented in `data.NameAliases[].AliasName`.
 
 #### Example Records
 
@@ -100,9 +99,111 @@ the `Code` is also represented in data.NameAliases[].AliasName.
 
 </details>
 
-## 2    Line of Business representation in `master-data--Organisation` schema
+## Line of Business representation in `master-data--Organisation` schema
 
-## 3    SubUnits of Line of Business representation in `master-data--Organisation` schema with parent-child relationship
+For each record from the **LineOfBusiness** table, the `LOBId` is represented in `data.OrganisationID`, the `Name` is
+represented in `data.OrganisationName`, and the `Code` is represented in `data.NameAliases[].AliasName`. Here for the
+fact that the Line of Business operates in a Region, the `RegionId` is represented
+in `data.GeoContexts[].GeoPoliticalEntityID`, which is where the relationship to `master-data--GeoPoliticalEntity` is
+established.
+
+#### Example Records
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for Prelude-xxxx Line of Business in Australia Region "1,Prelude-xxxx,UI,2"</summary>
+
+<OsduImportJSON>[Organisation for Prelude-xxxx Line of Business in Australia Region, Full record](./master-data/Organisation-LOBUI.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "UI",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:AU:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "1",
+    "OrganisationName": "Prelude-xxxx",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for Singapore-xxxx Line of Business in Asia Pacific Region "2,Singapore-xxxx,DW,3"</summary>
+
+<OsduImportJSON>[Organisation for Prelude-xxxx Line of Business in Australia Region, Full record](./master-data/Organisation-LOBDW.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "DW",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:APAC:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "2",
+    "OrganisationName": "Singapore-xxxx",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for Hazira-xxxx Line of Business in Asia Pacific Region "3,Hazira-xxxx,NOV,3"</summary>
+
+<OsduImportJSON>[Organisation for Prelude-xxxx Line of Business in Australia Region, Full record](./master-data/Organisation-LOBNOV.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "NOV",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:APAC:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "3",
+    "OrganisationName": "Hazira-xxxx",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+## SubUnits of Line of Business representation in `master-data--Organisation` schema with parent-child relationship
 
 ...
 
