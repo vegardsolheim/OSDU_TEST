@@ -32,6 +32,10 @@ class MigrationGuideInventory(object):
         MigrationGuideInventory.INVENTORY = self.kinds
 
     @staticmethod
+    def reset():
+        MigrationGuideInventory.INVENTORY = None
+
+    @staticmethod
     def get_migration_guide(in_kind: str, ref_path: str) -> Tuple[Union[str, None], Union[str, None]]:
         kind = in_kind
         if in_kind == Constants.SYSTEM_PROPERTIES_KIND:
