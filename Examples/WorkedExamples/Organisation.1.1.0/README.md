@@ -27,7 +27,7 @@ In the examples below, see how Company A's entities are properly represented in 
 
 <details>
 
-<summary markdown="span">GeoPoliticalEntity for Europe Region example record</summary>
+<summary markdown="span">GeoPoliticalEntity schema fragment for Europe Region example record</summary>
 
 <OsduImportJSON>[GeoPoliticalEntity for Europe Region, Full record](./master-data/GeoPoliticalEntity-RegionEU.json#only.data)</OsduImportJSON>
 
@@ -172,7 +172,7 @@ In the examples below, see how Company A's entities are properly represented in 
 
 <details>
 
-<summary markdown="span">GeoPoliticalEntity for Australia Region example record</summary>
+<summary markdown="span">GeoPoliticalEntity schema fragment for Australia Region example record</summary>
 
 <OsduImportJSON>[GeoPoliticalEntity for Australia Region, Full record](./master-data/GeoPoliticalEntity-RegionAU.json#only.data)</OsduImportJSON>
 
@@ -318,7 +318,7 @@ In the examples below, see how Company A's entities are properly represented in 
 
 <details>
 
-<summary markdown="span">GeoPoliticalEntity for Asia Pacific Region example record</summary>
+<summary markdown="span">GeoPoliticalEntity schema fragment for Asia Pacific Region example record</summary>
 
 <OsduImportJSON>[GeoPoliticalEntity for Asia Pacific Region, Full record](./master-data/GeoPoliticalEntity-RegionAPAC.json#only.data)</OsduImportJSON>
 
