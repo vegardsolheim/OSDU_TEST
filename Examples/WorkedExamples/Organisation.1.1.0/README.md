@@ -4,16 +4,18 @@ This document describes and provides examples for the different data elements
 of [`osdu:wks:master-data--Organisation:1.1.0`](../../../E-R/master-data/Organisation.1.0.0.md) and the relationship
 to [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../../../E-R/master-data/GeoPoliticalEntity.1.0.0.md).
 
-The important update in master-data--Organisation:1.1.0 is the introduction of parent-child relationship attribute to be
-able to support (which business case?).
+The important update in `master-data--Organisation:1.1.0` is the introduction of parent-child relationship attribute to
+be able to support (which business case?).
+
+Company A has a number of organisations (`LOBId` in LineOfBusiness table), which operate in different
+regions (`RegionId` in Regions table). Within each organisation, there are so-called SubUnits (`LOBId` in SubUnits
+table). Company A has recently joined OSDU and would like to adopt OSDU schemas.
 
 The entity relationships are shown in the diagram below:
 
 ![Model](Illustrations/OrganisationParentChild.png)
 
-Company A has a number of organisations (`LOBId` in LineOfBusiness table), which operate in different
-regions (`RegionId` in Regions table). Within each organisation, there are so-called SubUnits (`LOBId` in SubUnits
-table). In the examples below, the entities are properly represented in comformance to OSDU schema definitions.
+In the examples below, see how Company A's entities are properly represented in comformance to OSDU schema definitions.
 
 ## 1    Regions representation in `master-data--GeoPoliticalEntity` schema
 
@@ -305,6 +307,7 @@ table). In the examples below, the entities are properly represented in comforma
   }
 }
 ```
+
 </details>
 
 ### 1.3 Asia Pacific region
@@ -450,11 +453,12 @@ table). In the examples below, the entities are properly represented in comforma
   }
 }
 ```
+
 </details>
 
-## 2 Line of Business representation in `master-data--Organisation` schema
+## 2    Line of Business representation in `master-data--Organisation` schema
 
-## SubUnits of Line of Business representation in `master-data--Organisation` schema with parent-child relationship
+## 3    SubUnits of Line of Business representation in `master-data--Organisation` schema with parent-child relationship
 
 ...
 
