@@ -19,16 +19,11 @@ In the examples below, see how Company A's entities are properly represented in 
 
 ## Regions representation in `master-data--GeoPoliticalEntity` schema
 
-`Region Id 1` is represented in `data.GeoPoliticalEntityID`, Europe in `data.GeoPoliticalEntityName`, Region type
-in `data.GeoPoliticalEntityTypeID`.
+For each `Region` type record in `data.GeoPoliticalEntityTypeID` from the **Regions** table, the `RegionId`
+is represented in `data.GeoPoliticalEntityID`, the `Name` is represented in `data.GeoPoliticalEntityName`, and
+the `Code` is also represented in data.NameAliases[].AliasName.
 
-`Region Id 2` is represented in `data.GeoPoliticalEntityID`, Australia in `data.GeoPoliticalEntityName`, Region type
-in `data.GeoPoliticalEntityTypeID`.
-
-`Region Id 3` is represented in `data.GeoPoliticalEntityID`, Asia Pacific in `data.GeoPoliticalEntityName`, as Region
-type in `data.GeoPoliticalEntityTypeID`.
-
-### Example Records
+#### Example Records
 
 <details>
 
