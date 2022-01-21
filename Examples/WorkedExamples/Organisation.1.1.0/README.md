@@ -17,17 +17,22 @@ The entity relationships are shown in the diagram below:
 
 In the examples below, see how Company A's entities are properly represented in comformance to OSDU schema definitions.
 
-## 1    Regions representation in `master-data--GeoPoliticalEntity` schema
+## Regions representation in `master-data--GeoPoliticalEntity` schema
 
-### 1.1 Europe region
+`Region Id 1` is represented in `data.GeoPoliticalEntityID`, Europe in `data.GeoPoliticalEntityName`, Region type
+in `data.GeoPoliticalEntityTypeID`.
 
-- `Region Id 1` is represented in `data.GeoPoliticalEntityID`,
-- Europe in `data.GeoPoliticalEntityName`,
-- Region type in `data.GeoPoliticalEntityTypeID`.
+`Region Id 2` is represented in `data.GeoPoliticalEntityID`, Australia in `data.GeoPoliticalEntityName`, Region type
+in `data.GeoPoliticalEntityTypeID`.
+
+`Region Id 3` is represented in `data.GeoPoliticalEntityID`, Asia Pacific in `data.GeoPoliticalEntityName`, as Region
+type in `data.GeoPoliticalEntityTypeID`.
+
+### Example Records
 
 <details>
 
-<summary markdown="span">GeoPoliticalEntity schema fragment for Europe Region example record</summary>
+<summary markdown="span">GeoPoliticalEntity schema fragment for Europe Region "1,Europe,EU"</summary>
 
 <OsduImportJSON>[GeoPoliticalEntity for Europe Region, Full record](./master-data/GeoPoliticalEntity-RegionEU.json#only.data)</OsduImportJSON>
 
@@ -50,14 +55,9 @@ In the examples below, see how Company A's entities are properly represented in 
 
 </details>
 
-### 1.2 Australia region
-
-- `Region Id 2` is represented in `data.GeoPoliticalEntityID`,
-- Australia in `data.GeoPoliticalEntityName`, -Region type in `data.GeoPoliticalEntityTypeID`.
-
 <details>
 
-<summary markdown="span">GeoPoliticalEntity schema fragment for Australia Region example record</summary>
+<summary markdown="span">GeoPoliticalEntity schema fragment for Australia Region "2,Australia,AU"</summary>
 
 <OsduImportJSON>[GeoPoliticalEntity for Australia Region, Full record](./master-data/GeoPoliticalEntity-RegionAU.json#only.data)</OsduImportJSON>
 
@@ -79,12 +79,6 @@ In the examples below, see how Company A's entities are properly represented in 
 ```
 
 </details>
-
-### 1.3 Asia Pacific region
-
-- `Region Id 3` is represented in `data.GeoPoliticalEntityID`,
-- Asia Pacific in `data.GeoPoliticalEntityName`,
-- as Region type in `data.GeoPoliticalEntityTypeID`.
 
 <details>
 
