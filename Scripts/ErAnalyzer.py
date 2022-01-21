@@ -18,6 +18,7 @@ from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.ProposalInventory import ProposalInventory
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
 
 
 class ErAnalyzerArguments(object):
@@ -109,6 +110,7 @@ class ErAnalyzer(object):
         while do_reporting:
             IndexerHintsReport.reset()
             VirtualPropertiesReport.reset()
+            MigrationGuideInventory.reset()
             Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
             workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
             for entity in entities:
