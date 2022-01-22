@@ -5,9 +5,9 @@ to [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../../../E-R/master-data/G
 The important update in `master-data--Organisation:1.1.0` is the introduction of parent-child relationship within the
 Organisation data type.
 
-Company A has a number of organisations (`LOBId` in the **LineOfBusiness** table), which operate in different
-regions (`RegionId` in the **Regions** table). Within each organisation, there are so-called SubUnits (`LOBId` in the **
-SubUnits** table). Company A would like to consume OSDU schemas.
+Company A has a number of Line of Businesses (see **LineOfBusiness** table), which operate in different
+regions (see **Regions** table). Within each Line of Business, there are so-called SubUnits (see **SubUnits** table).
+Company A would like to consume OSDU schemas.
 
 The entity relationships are shown in the diagram below:
 
