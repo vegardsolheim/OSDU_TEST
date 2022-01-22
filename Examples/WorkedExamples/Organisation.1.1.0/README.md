@@ -1,15 +1,15 @@
-**DRAFT to be completed...**
+[[_TOC_]]
 
 This document describes and provides examples for the different data elements
 of [`osdu:wks:master-data--Organisation:1.1.0`](../../../E-R/master-data/Organisation.1.0.0.md) and the relationship
 to [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../../../E-R/master-data/GeoPoliticalEntity.1.0.0.md).
 
-The important update in `master-data--Organisation:1.1.0` is the introduction of parent-child relationship attribute to
-be able to support (which business case?).
+The important update in `master-data--Organisation:1.1.0` is the introduction of parent-child relationship within the
+Organisation data type.
 
-Company A has a number of organisations (`LOBId` in LineOfBusiness table), which operate in different
-regions (`RegionId` in Regions table). Within each organisation, there are so-called SubUnits (`LOBId` in SubUnits
-table). Company A has recently joined OSDU and would like to adopt OSDU schemas.
+Company A has a number of organisations (`LOBId` in the **LineOfBusiness** table), which operate in different
+regions (`RegionId` in the **Regions** table). Within each organisation, there are so-called SubUnits (`LOBId` in the **
+SubUnits** table). Company A would like to consume OSDU schemas.
 
 The entity relationships are shown in the diagram below:
 
@@ -19,8 +19,8 @@ In the examples below, see how Company A's entities are properly represented in 
 
 ## Regions representation in `master-data--GeoPoliticalEntity` schema
 
-For each record from the **Regions** table, the `RegionId` is represented in `data.GeoPoliticalEntityID`, the `Name` is
-represented in `data.GeoPoliticalEntityName`, and the `Code` is represented in `data.NameAliases[].AliasName`.
+For each record from the **Regions** table, the `RegionId` is represented in `data.GeoPoliticalEntityID` and the `Name`
+is represented in `data.GeoPoliticalEntityName`. Here the `Code` is also represented in `data.NameAliases[].AliasName`.
 
 #### Example Records
 
@@ -103,7 +103,7 @@ represented in `data.GeoPoliticalEntityName`, and the `Code` is represented in `
 
 For each record from the **LineOfBusiness** table, the `LOBId` is represented in `data.OrganisationID`, the `Name` is
 represented in `data.OrganisationName`, and the `Code` is represented in `data.NameAliases[].AliasName`. Here for the
-fact that the Line of Business operates in a Region, the `RegionId` is represented
+fact that the Line of Business operates in a Region, the `RegionId` as foreign key is represented
 in `data.GeoContexts[].GeoPoliticalEntityID`, which is where the relationship to `master-data--GeoPoliticalEntity` is
 established.
 
@@ -170,6 +170,7 @@ established.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -201,11 +202,125 @@ established.
   }
 }
 ```
+
 </details>
 
 ## SubUnits of Line of Business representation in `master-data--Organisation` schema with parent-child relationship
 
-...
+The SubUnit, as an organisation by itself, has similar properties as the Line of Business parent organisation. For each
+record from the **SubUnits** table, the SubUnit's `LOBId` is represented in `data.OrganisationID`, the `Name`
+is represented in `data.OrganisationName`, and the `Code` is represented in `data.NameAliases[].AliasName`. The region,
+where the SubUnit organisation operates, is identifiable in `data.GeoContexts[].GeoPoliticalEntityID`.
+
+The question now is how then SubUnit(s) within Line of Business(es) are supposed to be represented in Organisation data
+type? To satisfy such parent-child relationship requirement, `data.ParentOrganisationID` property is introduced
+in `master-data--Organisation:1.1.0` to identify the Line of Business parent organisation for the SubUnit organisation.
+This property, if populated, indicates that the current SubUnit organisation is a sub-organisation or a department in a
+Line of Business parent organisation. Hence, the second `LOBId` in the **SubUnits** table, which is the foreign key from
+the **LineOfBusiness** table (aka parent organisation), refers to the LineOfBusiness record identifier and is
+represented in `data.ParentOrganisationID` property in the SubUnit record.
+
+#### Example Records
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for SU 1 SubUnit (child) of the Singapore-xxxx Line of Business (parent) "1,SU 1,SUA,2"</summary>
+
+<OsduImportJSON>[Organisation for SU 1 SubUnit (child) of the Singapore-xxxx Line of Business (parent), Full record](./master-data/Organisation-LOB-SubUnitSUA.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "SUA",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:APAC:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "1",
+    "OrganisationName": "SU 1",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ParentOrganisationID": "partition-id:master-data--Organisation:DW:",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for SU 2 SubUnit (child) of the Hazira-xxxx Line of Business (parent) "2,SU 2,SUB,3"</summary>
+
+<OsduImportJSON>[Organisation for SU 2 SubUnit (child) of the Hazira-xxxx Line of Business (parent), Full record](./master-data/Organisation-LOB-SubUnitSUB.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "SUB",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:APAC:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "2",
+    "OrganisationName": "SU 2",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ParentOrganisationID": "partition-id:master-data--Organisation:NOV:",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Organisation schema fragment for SU 3 SubUnit (child) of the Hazira-xxxx Line of Business (parent) "3,SU 3,SUC,3"</summary>
+
+<OsduImportJSON>[Organisation for SU 3 SubUnit (child) of the Hazira-xxxx Line of Business (parent), Full record](./master-data/Organisation-LOB-SubUnitSUC.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "NameAliases": [
+      {
+        "AliasName": "SUC",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Acronym:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:APAC:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Region:"
+      }
+    ],
+    "OrganisationID": "3",
+    "OrganisationName": "SU 3",
+    "InternalOrganisationIndicator": true,
+    "OrganisationTypeID": "partition-id:reference-data--OrganisationType:OrganisationUnit:",
+    "ParentOrganisationID": "partition-id:master-data--Organisation:NOV:",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
 
 
 
