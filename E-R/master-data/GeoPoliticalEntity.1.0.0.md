@@ -10,6 +10,7 @@ A named geographical area which is defined and administered by an official entit
 * Link to &rarr; [Authoring Schema GeoPoliticalEntity.1.0.0.json](../../Authoring/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoPoliticalEntity.1.0.0.json](../../Generated/master-data/GeoPoliticalEntity.1.0.0.json)
 * Link to &rarr; [Example Record GeoPoliticalEntity.1.0.0.json](../../Examples/master-data/GeoPoliticalEntity.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: # Regions representation in `master-data--GeoPoliticalEntity` schema](../../Examples/WorkedExamples/Organisation.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
