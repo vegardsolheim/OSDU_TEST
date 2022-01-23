@@ -107,9 +107,6 @@ this phase and the order in which they should be performed.
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 28800.0,
         "NonProductiveTimeDuration": 1440.0,
-        "ObjectReferencesID": [
-          "42375243-a23b-4323-93e5-5b0f34021732"
-        ],
         "ActivityID": "53b0201a-1f5d-4f29-b068-e00b385e643e"
       },
       {
@@ -169,9 +166,6 @@ this phase and the order in which they should be performed.
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 115590.27358263466,
         "NonProductiveTimeDuration": 5779.5136791317345,
-        "ObjectReferencesID": [
-          "341b6f97-8dc9-42bc-b825-0049d8753b51"
-        ],
         "ActivityID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b"
       },
       {
@@ -366,9 +360,6 @@ this phase and the order in which they should be performed.
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 335619.1719899368,
         "NonProductiveTimeDuration": 16780.958599496837,
-        "ObjectReferencesID": [
-          "494566fd-8058-4f59-bae2-03953ac2707c"
-        ],
         "ActivityID": "9b83be09-b5c2-4a49-80e3-87e07453f613"
       },
       {
@@ -563,9 +554,6 @@ this phase and the order in which they should be performed.
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 1098306.8857695216,
         "NonProductiveTimeDuration": 54915.34428847607,
-        "ObjectReferencesID": [
-          "da97410e-b8fb-447e-848b-dbe88ca442b3"
-        ],
         "ActivityID": "f996ded3-7149-4b32-85bc-79a3d48e26fb"
       },
       {
@@ -924,8 +912,7 @@ which can be seen below.
     "Size": 0.4445,
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
-    "MeasuredDepthBase": 274.32,
-    "HoleSectionType": "namespace:reference-data--HoleSectionType:Unknown:"
+    "MeasuredDepthBase": 274.32
   },
   "meta": [
     {
@@ -2192,14 +2179,12 @@ sections, Start and End depths, Survey Company, Tool Type etc. can be seen at th
   },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
-    "NameWell": "Jorge_Well-01",
-    "NameWellbore": "Jorge_Well-01",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
     "SurveySections": [
       {
         "Sequence": 1.0,
-        "MeasuredDepthStart": 0.0,
-        "MeasuredDepthEnd": 3358.957180325152,
+        "StartMeasuredDepth": 0.0,
+        "EndMeasuredDepth": 3358.957180325152,
         "SurveyCompanyID": "namespace:master-data--Organisation:Schlumberger:",
         "SurveyToolName": "NAL_MWD_2.0_DEG",
         "SurveyToolTypeID": "namespace:reference-data--SurveyToolType:Unknown:",
@@ -2215,8 +2200,8 @@ sections, Start and End depths, Survey Company, Tool Type etc. can be seen at th
       "name": "m",
       "persistableReference": "",
       "propertyNames": [
-        "MeasuredDepthStart",
-        "MeasuredDepthEnd",
+        "StartMeasuredDepth",
+        "EndMeasuredDepth",
         "FrequencyMx"
       ]
     }
@@ -2284,7 +2269,91 @@ An example WellboreMarkerSet can be found below.
 <OsduImportJSON>[WellboreMarkerSet Example Record](./work-product-component/WellboreMarkerSet.json)</OsduImportJSON>
 
 ```json
-{}
+{
+  "id": "osdu:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+  "version": 1635454827754,
+  "legal": {
+    "legaltags": [
+      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ],
+    "owners": [
+      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "Markers": [
+      {
+        "MarkerName": "Formation A",
+        "MarkerSubSeaVerticalDepth": 243.84
+      },
+      {
+        "MarkerName": "Formation B",
+        "MarkerSubSeaVerticalDepth": 335.28000000000003
+      },
+      {
+        "MarkerName": "Formation C",
+        "MarkerSubSeaVerticalDepth": 457.20000000000005
+      },
+      {
+        "MarkerName": "Formation D",
+        "MarkerSubSeaVerticalDepth": 609.6
+      },
+      {
+        "MarkerName": "Formation E",
+        "MarkerSubSeaVerticalDepth": 762.0
+      },
+      {
+        "MarkerName": "Formation F",
+        "MarkerSubSeaVerticalDepth": 975.36
+      },
+      {
+        "MarkerName": "Formation G",
+        "MarkerSubSeaVerticalDepth": 1158.24
+      },
+      {
+        "MarkerName": "Formation H",
+        "MarkerSubSeaVerticalDepth": 1402.0800000000002
+      },
+      {
+        "MarkerName": "Formation I",
+        "MarkerSubSeaVerticalDepth": 1584.96
+      },
+      {
+        "MarkerName": "Formation J",
+        "MarkerSubSeaVerticalDepth": 1798.3200000000002
+      },
+      {
+        "MarkerName": "Formation K",
+        "MarkerSubSeaVerticalDepth": 2097.3288000000002
+      },
+      {
+        "MarkerName": "Formation L",
+        "MarkerSubSeaVerticalDepth": 2111.3496
+      }
+    ]
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "MarkerSubSeaVerticalDepth"
+      ]
+    }
+  ]
+}
 ```
 </details>
 
@@ -2333,7 +2402,7 @@ worked example of this class can be found below.
   },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
-    "FacilityName": "Jorge_Well-01",
+    "Name": "Jorge_Well-01",
     "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454815323",
     "TimeZone": "+00:00",
     "ExtensionProperties": {
@@ -2448,13 +2517,11 @@ below.
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
     "WellPlanningWellID": "namespace:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454816060",
-    "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:4b44b41a-6373-5373-8971-e16c99ec34f0:1635454826926",
     "SurveyProgramIDs": [
       "namespace:master-data--SurveyProgram:sp_4b44b41a-6373-5373-8971-e16c99ec34f0:1635454828206"
     ],
     "TargetID": "namespace:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a:1635454828841",
     "WellboreMarkerSetID": "namespace:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f:1635454827754",
-    "WellboreArchitectureID": "namespace:master-data--WellboreArchitecture:wa_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454826101",
     "PPFGDatasetID": "namespace:work-product-component--PPFGDataset:ppfg_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454829421"
   }
 }
