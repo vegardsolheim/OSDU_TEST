@@ -2274,13 +2274,14 @@ place. An example WellboreArchitecture file can be found below.
 ## WellboreMarkerSet
 
 This object contains the markers that are of interest to the planned well path. In the worked example there are a total
-of 12 markers defined which appear in the WellboreMarkerSet. An example WellboreMarkerSet can be found below.
+of 12 markers defined which appear in the WellboreMarkerSet. 
+An example WellboreMarkerSet can be found below.
 
 <details>
 
 <summary markdown="span">WellboreMarkerSet Example Record</summary>
 
-<OsduImportJSON>[WellboreMarkerSet Example Record](./master-data/WellboreMarkerSet.json)</OsduImportJSON>
+<OsduImportJSON>[WellboreMarkerSet Example Record](./work-product-component/WellboreMarkerSet.json)</OsduImportJSON>
 
 ```json
 {}
