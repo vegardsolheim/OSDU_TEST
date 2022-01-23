@@ -6,7 +6,7 @@ from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
 from Scripts.Constants import Constants
-from Scripts.LocalRepo import LocalRepo
+from Scripts.LocalRepo import LocalRepo, BranchStatusReport
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
@@ -84,6 +84,7 @@ class OsduApp(wx.Frame):
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
+        self.schema_repo = LocalRepo()
         self.__set_up_menubar()
         self.__schema_repo()
         try_again = Constants.REFERENCE_VALUES_REPO is None
@@ -188,6 +189,12 @@ class OsduApp(wx.Frame):
                                                     'reference-data Schemas')
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                'Creating missing Excel workbooks in the reference-values repos.\n')
+        functions_menu.AppendSeparator()
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Remote Branch Report',
+                                         'Create Remote Branch Report.\n')
+        bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
+        self.__populate_widget_function_lookup(m_widget, bsr.report,
+                                               'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
         self.SetMenuBar(menu_bar)
 
@@ -196,7 +203,6 @@ class OsduApp(wx.Frame):
         self.Bind(wx.EVT_MENU, self.__on_menu_bar_callback, widget)
 
     def __schema_repo(self):
-        self.schema_repo = LocalRepo()
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Repo Branch:", style=wx.ALIGN_RIGHT)
         combo = self.__create_combo(bs, label, self.schema_repo)
