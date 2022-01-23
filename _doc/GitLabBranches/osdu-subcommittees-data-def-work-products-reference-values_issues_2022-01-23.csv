@@ -1,0 +1,801 @@
+Issue ID,URL,Title,State,Description,Author,Author Username,Assignee,Assignee Username,Confidential,Locked,Due Date,Created At (UTC),Updated At (UTC),Closed At (UTC),Milestone,Weight,Labels,Time Estimate,Time Spent
+1,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/1,Set up Reference values project,Closed,"* [x] Set up repository folder structure
+* [x] Create templates for curating reference values
+* [x] Create template for manifest file
+* [x] Create script for manifest and documentation generation from curation file
+* [x] Create wiki page structure
+* [x] Populate wiki home page
+* [x] Create minutes wiki page",James Pipe,james.pipe,James Pipe,james.pipe,No,No,2020-06-30,2020-06-12 15:43:01,2021-06-15 11:08:45,2021-06-15 11:08:45,,,,0,0
+2,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/2,Final R3 changes from seismic,Closed,"LineageRelationshipType renaming.
+VectorHeaderMapping types finalized.
+InterpretationSurvey renaming.",Doug Gregory,hgregory,Doug Gregory,hgregory,No,No,,2020-07-08 20:28:01,2020-07-22 18:23:12,2020-07-22 18:23:12,R3-Reference-Values,,,0,0
+3,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/3,Evaluate PPDM Well Status & Classification Input,Closed,PPDM have published the new 'Well Status & Classification'. This will be evaluated as potential reference value lists for OSDU. [WellStatusClassificationV3_2020.pdf](/uploads/42d9f9f599f0eb6b7c96ff8aa03f64c9/WellStatusClassificationV3_2020.pdf),Ivar Sørheim,s0rhe1m,Ivar Sørheim,s0rhe1m,No,No,,2020-08-31 08:56:37,2021-06-15 11:14:37,2021-06-15 11:14:37,R3-Reference-Values,,KB::On Hold,0,0
+4,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/4,Finalize reference value delivery items for R3,Closed,"Agree on delivery items that needs to be finalized prior to R3 and assign tasks. 
+
+This will work as the reference value prioritized backlog. 
+
+Assume R3 deadline is Q1 2021. 
+
+- [ ] Documentation and User Guide for reference values
+- [x] Finalize style and use of codes, SRN case format, *number 1 priority - reach out to Jay
+- [ ] Generate manifests ready for ingestion (CSV parser work is being done by Schlumberger)
+- [ ] PWLS (xlsx?) well log reference values - Debasis & TBD Energistics 
+- [ ] PPDM Well Status & Classification
+- [ ] Investigate integration with PPDM reference values library 
+- [ ] Ensure complete descriptions and attribution for all R3 reference values 
+- [ ] Publish finalized lists from authoring folder and set up process for finalizing these lists (document this in a readme file, how to do this, create backlog items to see when things are done) 
+- [ ] Format tubular and PPFG reference lists according to the correct schema 
+- [ ] Add resource agreements within the resource folder in the gitlab repo & create the agreement record (find agreement with Energistics)
+- [ ] Prepare merge request for the manifest generator - Thomas Gehrmann",Ivar Sørheim,s0rhe1m,"","",No,No,2020-09-29,2020-09-22 10:42:20,2021-06-15 11:13:56,2021-06-15 11:13:56,R3-Reference-Values,,,0,0
+5,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/5,Finalize style for use of codes and SRN case format,Open,"## Background
+We need to formalize the standardization for use of Codes and the SRN for reference values in order to complete the manifest generation tools
+
+- [ ] style guide for codes
+- [ ] style guide for SRN",Ivar Sørheim,s0rhe1m,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-09-29 10:06:26,2020-10-20 13:43:00,,,,"DD::Reference Values,KB::In Progress,doing",0,0
+6,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/6,collect governance level for schemas and execute schema typing,Closed,"",Ivar Sørheim,s0rhe1m,Ivar Sørheim,s0rhe1m,No,No,,2020-09-29 14:42:11,2021-06-15 11:14:53,2021-06-15 11:14:53,,,,0,0
+7,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/7,Populate QualityDataRule examples,Closed,"For QualityDataRules.1.0.0.xlsx:
+
+ - [ ] Translate property references to match schema property nesting/naming and make sure that reference values are in fact defined. 
+
+Related to [schema issue 116](schema#116)",Thomas Gehrmann [SLB],gehrmann,Ivar Sørheim,s0rhe1m,No,No,,2020-10-06 15:04:27,2020-11-19 12:25:37,2020-11-19 12:25:37,R3-Reference-Values,,"DD::Reference Values,KB::Backlog",0,0
+8,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/8,Upload vertical measurement reference values,Closed,"Propose to upload these value lists to reference value repository. 
+
+Path and Source would be added as new (currently not populated) Type will be correcting minor case errors. 
+
+[Authoring_VerticalMeasurementPath.1.0.0.xlsx](/uploads/15a24e84e3887bffb99ea9752a3565b1/Authoring_VerticalMeasurementPath.1.0.0.xlsx)
+
+[Authoring_VerticalMeasurementSource.1.0.0.xlsx](/uploads/7762179516b02c62ae4af6c3853a572f/Authoring_VerticalMeasurementSource.1.0.0.xlsx)
+
+[Published_VerticalMeasurementType.1.0.0.xlsx](/uploads/014af205e47bde96808e4e2cbb771573/Published_VerticalMeasurementType.1.0.0.xlsx)",Ivar Sørheim,s0rhe1m,Ivar Sørheim,s0rhe1m,No,No,,2020-10-19 10:59:37,2021-06-15 15:30:53,2021-06-15 11:41:22,R3-Reference-Values,,,0,0
+9,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/9,Conformance of reference values to style guide,Closed,"Implement style guide in repository. 
+
+Background: 
+
+Definition of Done: 
+
+Prerequisites:",Ivar Sørheim,s0rhe1m,"","",No,No,,2020-10-20 13:34:35,2021-03-14 13:36:14,2021-03-14 13:36:14,R3-Reference-Values,,"DD::Reference Values,KB::Up Next",0,0
+10,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/10,Document conceptual workflow for reference values and objects,Closed,DoD: shared with rest of group as documentation,Ivar Sørheim,s0rhe1m,Ivar Sørheim,s0rhe1m,No,No,,2020-10-20 14:30:06,2021-06-15 11:15:03,2021-06-15 11:15:03,,,"DD::Reference Values,Data Definitions::New",0,0
+11,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/11,Scan for spelling mistakes,Closed,"Just like schema descriptions, during manifest generation scan the relevant texts for spelling mistakes and report suspicious strings.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-11-15 11:09:30,2020-11-23 09:54:40,2020-11-18 12:45:35,R3-Reference-Values,,"DD::Reference Values,KB::In Progress",0,0
+12,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/12,Upload Reservoir reference values,Closed,"**Description**
+
+This issue is a placeholder for updating reservoir reference values linked to AbstractProperties. The following reference files (with values) have been attached:
+
+| File| Description| Governance
+| ------ | ------ | ------ |
+| PropertyType.1.0.0.xlsx| Defined list of property types based on PWLS3 standard| Open or Local
+| PropertyCategory.1.0.0.xlsx| List of property categories (Continuous, Discrete...)| Fixed
+| FacetType.1.0.0.xlsx| List of Facet Type, used to complement PropertyType description| Fixed
+| FacetRole.1.0.0.xlsx| List of Facet Role, used to complement FacetType description| Open
+|IndexableElement.1.0.0.xlsx| List how property values are linked to the geometry to a representation| Fixed
+
+**Definition of done:**
+- [x] Upload reservoir reference values linked to AbstractProperties
+- [x] Create the schema - see initial issue schema#140  and schema#230 for the official reservoir/earth modeling branch
+- [x] Autogenerate empty spreasheet
+- [x] Populate the spreadsheet with attached files (in branch 140-reservoir-property)
+- [x] Document references (in branch associated with schema#230)",Ivar Sørheim,s0rhe1m,Alice Chanvin,alice_chanvin,No,No,,2020-11-18 12:37:09,2022-01-22 12:24:04,2022-01-22 12:24:04,DD M3,,"DD::Reference Values,DD::Reservoir,KB::Backlog",0,0
+13,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/13,Replace ExistenceKind.1.0.0.xlsx merge request,Closed,"Please define issue and create merge request @pierrick.gaudin. 
+
+I see that you have created a branch last week.",Ivar Sørheim,s0rhe1m,Pierrick Gaudin,pierrick.gaudin,No,No,,2020-11-18 12:40:16,2020-11-23 09:49:04,2020-11-23 09:49:04,R3-Reference-Values,,"DD::Reference Values,KB::In Progress,ready for review",0,0
+14,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/14,"Expect value list of  QualityDataRule in documentation of Data Definition related to ""Data Quality""",Closed,"Please see the suggested content list here -
+
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/data-quality/docs/-/blob/master/Design Documents/DataQuality-QualtiyRules-ExampleSet.md#seismic-data-rules-draft
+
+However when I go to wiki page of Data Definition, I do not see list of values -
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/QualityDataRule.1.0.0.md
+
+My expectation is similar to other Reference entities such as WellInterstType -
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/WellInterestType.1.0.0.md
+
+Copying to @gehrmann , @s0rhe1m and @sunl for information.",Debasis Chatterjee,debasisc,Ivar Sørheim,s0rhe1m,No,No,,2020-11-18 14:36:16,2020-11-19 12:13:16,2020-11-19 11:40:08,,,,0,0
+15,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/15,"Please add ""Value list"" for Agreement Type (Reference data)",Closed,"https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/AgreementType.1.0.0.md
+
+Please add initial seed values for this Reference Entity.",Debasis Chatterjee,debasisc,"","",No,No,,2020-11-18 17:27:20,2021-06-15 11:16:14,2021-06-15 11:16:14,,,,0,0
+16,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/16,Integrate Tubular and PPFG Reference Values into the R#3 contents.,Closed,"Hi @s0rhe1m ,
+Following the work made on Well Delivery Schema effort - there are a couple of Reference Data (Objects and Value lists) that have been created.
+The schemas have been already merged - but now it's time for Reference Values.
+In particular - we are trying to leverage ""MaterialType"" object (and list) that is already existing - consequently for those objects the proposals are add-ons to potential pre-existing ones...
+Merge request will follow",Pierrick Gaudin,pierrick.gaudin,Ivar Sørheim,s0rhe1m,No,No,,2020-11-23 09:43:02,2021-02-25 14:18:48,2020-11-30 16:59:04,,,,0,0
+17,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/17,Populate Currency,Closed,"Add the ISO 4217 Currency Codes as publicly available to the reference value workbook.
+- [x] download ISO 4217 contents and add as Excel workbook under Resources/ISO.
+- [x] download ISO 3166 contents.
+- [x] add a script to combine currency and country of usage and
+- [x] use the script to populate the reference value workbook.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-11-27 16:28:44,2020-11-27 16:31:18,2020-11-27 16:31:05,R3-Reference-Values,,"DD::Reference Values,KB::Done,done",0,0
+18,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/18,Adjust governance for reference types,Closed,"## User story
+The reference types must be tagged with the appropriate governance mode as given in the list below.
+  
+## Acceptance criteria 
+Merged with master in the schema repo
+
+**Definition Of Done:** 
+
+List of Reference Types and their governance mode: (_italic_ Governance codes are added by @gehrmann)
+
+|Done|Reference Type|Governance|
+|------|--------------|------------------------------|
+| Done | ActivityType | _LOCAL_ |
+| Done | ActualIndicatorType |_LOCAL_|
+| Done | AgreementType | _LOCAL_ |
+| Done | AliasNameType | OPEN |
+| Done | AliasNameTypeClass | _LOCAL_ |
+| Done | AnisotropyType | Open |
+| Done | ArtefactRole | _LOCAL_ |
+| Done | ArtificialLiftType | _LOCAL_ |
+| Done | AzimuthReferenceType | OPEN |
+| Done | BasinType | OPEN |
+| Done | BinGridDefinitionMethodType | Fixed |
+| Done | CalculationMethodType | OPEN |
+| Done | CompressionMethodType | _LOCAL_ |
+| Done | ContractorType | Local |
+| Done | CoordinateReferenceSystem | _LOCAL_ |
+| Done | CoordinateTransformation | _LOCAL_ |
+| Done | Currency | _OPEN_ |
+| Done | CurveIndexDimensionType | _LOCAL_ |
+| Done | DimensionType | OPEN |
+| Done | DiscretizationSchemeType | OPEN |
+| Done | DocumentType | Local |
+| Done | DrillingReasonType | OPEN |
+| Done | EncodingFormatType |  _LOCAL_ |
+| Done | ExistenceKind | _OPEN_  |
+| Done | FacilityEventType | OPEN |
+| Done | FacilityStateType | _LOCAL_ |
+| Done | FacilityType | OPEN |
+| Done | FeatureType | OPEN |
+| Done | GeologicalFormation | _LOCAL_ |
+| Done | GeologicalFormation | Local |
+| Done | GeoPoliticalEntityType | _OPEN_ |
+| Done | HeaderKeyName | Open |
+| Done | InterpolationMethod | Open |
+| Done | LegalStatus | _FIXED_ |
+| Done | LicenseState | _LOCAL_ |
+| Done | LineageRelationshipType | _FIXED_ |
+| Done | LinerType | _LOCAL_ |
+| Done | LogCurveBusinessValue | _LOCAL_ |
+| Done | LogCurveFamily | _LOCAL_ |
+| Done | LogCurveMainFamily | _LOCAL_ |
+| Done | LogCurveType | _LOCAL_ |
+| Done | LogType | _LOCAL_ |
+| Done | MarkerType | OPEN |
+| Done | MaterialType | OPEN |
+| Done | ObjectiveType | OPEN |
+| Done | ObligationType | _LOCAL_ |
+| Done | OperatingEnvironment | OPEN |
+| Done | OrganisationType | OPEN |
+| Done | OsduJsonExtensions | _FIXED_ |
+| Done | OSDURegion | LOCAL |
+| Done | PPFGContextType | _LOCAL_ |
+| Done | PPFGCurveFamily | _LOCAL_ |
+| Done | PPFGCurveLithoType | _LOCAL_ |
+| Done | PPFGCurveMainFamily | _LOCAL_ |
+| Done | PPFGCurveMnemonic | _LOCAL_ |
+| Done | PPFGCurveProbability | _LOCAL_ |
+| Done | PPFGCurveProcessingType | _LOCAL_ |
+| Done | PPFGCurveTransformModelType | _LOCAL_ |
+| Done | ParameterType | OPEN |
+| Done | PetroleumSystemElementType | _LOCAL_ |
+| Done | PlayType | _LOCAL_ |
+| Done | ProcessingParameterType | LOCAL |
+| Done | ProjectRole | LOCAL |
+| Done | ProjectStateType | _LOCAL_ |
+| Done | PropertyFieldRepresentationType | OPEN |
+| Done | PropertyNameType | OPEN |
+| Done | ProspectType | _LOCAL_ |
+| Done | QualitativeSpatialAccuracyType | _LOCAL_ |
+| Done | QualityDataRule | _LOCAL_ |
+| Done | QualityDataRuleSet | _LOCAL_ |
+| Done | QuantitativeAccuracyBand | OPEN |
+| Done | ResourceCurationStatus | FIXED |
+| Done | ResourceLifecycleStatus | FIXED |
+| Done | ResourceSecurityClassification | _LOCAL_ |
+| Done | SchemaFormatType | _LOCAL_ |
+| Done | SectionType | _LOCAL_ |
+| Done | SeismicAttributeType | LOCAL |
+| Done | SeismicBinGridType | LOCAL |
+| Done | SeismicDomainType | FIXED |
+| Done | SeismicEnergySourceType | LOCAL |
+| Done | SeismicFaultType | OPEN |
+| Done | SeismicFilteringType | LOCAL |
+| Done | SeismicGeometryType | OPEN |
+| Done | SeismicHorizonType | OPEN |
+| Done | SeismicMigrationType | OPEN |
+| Done | SeismicPickingType | OPEN |
+| Done | SeismicProcessingStageType | OPEN |
+| Done | SeismicStackingType | LOCAL |
+| Done | SeismicTraceDataDimensionalityType | OPEN |
+| Done | SeismicWaveType | OPEN |
+| Done | SpatialGeometryType | OPEN |
+| Done | SpatialParameterType | OPEN |
+| Done | StringClass | _LOCAL_ |
+| Done | TectonicSettingType | OPEN |
+| Done | TubularAssemblyType | _LOCAL_ |
+| Done | TubularComponentConnectionType | _LOCAL_ |
+| Done | TubularComponentGrade | _LOCAL_ |
+| Done | TubularComponentPinBoxType | _LOCAL_ |
+| Done | TubularComponentType | _LOCAL_ |
+| Done | TubularUmbilicalServiceType | _LOCAL_ |
+| Done | TubularUmbilicalType | _LOCAL_ |
+| Done | UnitOfMeasure | OPEN |
+| Done | UnitQuantity |  OPEN |
+| Done | VelocityAnalysisMethod | OPEN |
+| Done | VelocityDirectionType | OPEN |
+| Done | VelocityType | OPEN |
+| Done | VerticalMeasurementPath | OPEN |
+| Done | VerticalMeasurementSource | OPEN |
+| Done | VerticalMeasurementType | OPEN |
+| Done | WellboreTrajectoryType | OPEN |
+| Done | WellInterestType | OPEN |
+| Done | WellDatumType | OPEN |
+| Done | WordFormatType | OPEN |
+
+## Contact persons (Name, Company)
+*Contact persons is a list of people that needs to be involved and people needed for approval of the completing (closing) the task.*
+
+- [x] Thomas Gehrmann, SLB, @gehrmann",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-11-28 17:40:54,2020-11-30 16:59:58,2020-11-30 16:59:58,DD M2,,"DD::Data Definition,DD::Reference Values,KB::Done",0,0
+19,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/19,Cleanup deleted/renamed reference types,Closed,"The following types have beed deleted (replaced by CoordinateReferenceSystem) and should be removed as workbooks:
+* `HorizontalCRS.1.0.0.xlsx`
+* `VerticalCRS.1.0.0.xlsx`
+* `TubularComponentCollarType.1.0.0.xlsx`
+
+The `SeismicTraceDataDimensionType` has been renamed to `SeismicTraceDataDimensionalityType`
+* remove `SeismicTraceDataDimensionType`
+
+Rename:
+* `OperatingEnvironment.1.0.0.xlsx` (renamed from `WellOperatingEnvironment.1.0.0.xlsx`)
+* `PPFGCurveMnemonic.1.0.0.xlsx` (renamed from `PPFGCurveFamiliyMnemonic.1.0.0.xlsx`)
+* `TubularComponentPinBoxType.1.0.0.xlsx` (renamed from `TubularComponentPinBoxType.xlsx`)
+* `TubularUmbilicalServiceType.1.0.0.xlsx` (renamed from `TubularUmbilicalService.1.0.0.xlsx`)
+
+
+Add empty missing workbooks:
+* `ActualIndicatorType.1.0.0.xlsx`
+* `CoordinateReferenceSystem.1.0.0.xlsx`
+* `CoordinateTransformation.1.0.0.xlsx`
+* `TubularAssemblyStatusType.1.0.0.xlsx`
+* `TubularUmbilicalServiceType.1.0.0.xlsx`",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-12-01 11:45:29,2020-12-09 13:37:53,2020-12-09 13:37:52,,,"DD::Data Definition,DD::Reference Values,KB::In Progress",0,0
+20,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/20,"Add the ""Block"" value in GeopoliticalEntityType",Closed,"HI @s0rhe1m , While working on the Well revision (from Well Planning integration) we have rejected a property refering to the Block Id - assuming that the Block datatype (as defined for R1 & R2) has disappeared in R3 to be genericized into the GGeopoliticalEntity notion... My concern is that the ""Block"" value is not available in the GeopoliticalEntityType value list - while it's one of the most used one... Can we consider adding it to the list in R3 perspective ? Thanks a lot !",Pierrick Gaudin,pierrick.gaudin,Ivar Sørheim,s0rhe1m,No,No,,2020-12-02 10:14:55,2021-01-21 10:26:17,2021-01-21 10:26:16,R3-Reference-Values,,DD::Reference Values,0,0
+21,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/21,Ingest ISCWSA/OWSG into OSDU for SurveyToolType (Ref Trajectory,Closed,"Hi all,
+
+In order to complete the WellboreTrajectory reference data work - we need to add values for the SurveyToolType reference data.
+We agreed in leveraging the ISCWSA list.
+@nawhiteley - Could you please share this list with @gehrmann & @s0rhe1m 
+@s0rhe1m - Could you please chek with ISCWSA if we have rights to do it - or do you prefere us to do it directly ? (@nawhiteley - do you have a contact name?)",Pierrick Gaudin,pierrick.gaudin,Nicholas Whiteley,nawhiteley,No,No,2020-12-31,2020-12-02 14:38:00,2021-05-25 08:37:32,2021-05-25 08:37:32,,,"DD::Reference Values,KB::In Progress",0,0
+22,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/22,Remove resourceObject*DateTime from records,Closed,"These properties are set by the system. Remove from the manifests.
+- [x] remove `resourceObjectCreationDateTime`
+- [x] remove `resourceVersionCreationDateTime`
+- [x] remove `groupType`
+- [x] set `ADD_ENERGISTICS_PREFIX` to False",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-12-18 09:09:20,2020-12-18 09:57:49,2020-12-18 09:57:24,DD M3,,"DD::Reference Values,KB::Done",0,0
+23,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/23,Update OsduJsonExtension values,Closed,A few new JSON extension tags have been defined. They need to be added to the reference value list.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-12-25 10:14:39,2020-12-25 10:34:50,2020-12-25 10:33:59,R3-Reference-Values,,KB::Done,0,0
+24,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/24,PPFGCurveProbability spelling,Closed,Descriptions contained the mis-spelled word occurence - which is also present (by mistake) in the spell-checker's word list. The spell-checking doesn't pick it up.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-12-28 14:41:31,2020-12-28 14:47:06,2020-12-28 14:47:06,R3-Reference-Values,,,0,0
+25,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/25,Reference data (sample values for CalculationMethodTypes (used in WellboreTrajectory),Closed,Requesting population of seed values. Perhaps PPDM can provide some standard value list. copying to @trudy.curtis for information.,Debasis Chatterjee,debasisc,"","",No,No,,2020-12-24 02:00:30,2021-06-15 11:12:00,2021-06-15 11:12:00,,,DD::Reference Values,0,0
+26,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/26,Reference data (sample values for Obligation types),Open,"Request addition of a few sample values.
+
+cc - @kblinston and @hmarkovic",Debasis Chatterjee,debasisc,"","",No,No,,2020-11-20 19:20:04,2020-12-28 15:20:44,,,,DD::Reference Values,0,0
+27,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/27,Reference data (sample values for Agreement types),Closed,"Request addition of a few sample values for this Reference entity.
+
+cc - @hmarkovic and @kblinston",Debasis Chatterjee,debasisc,"","",No,No,,2020-11-20 19:18:31,2021-06-15 11:16:02,2021-06-15 11:16:02,,,DD::Reference Values,0,0
+28,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/28,Reference data (sample values for ResourceSecurityClassification),Closed,There is no data content and the value list does not appear at the end of structure description.,Debasis Chatterjee,debasisc,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-11-19 19:23:16,2021-01-21 10:29:48,2021-01-21 10:29:48,,,DD::Reference Values,0,0
+29,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/29,Example CRS catalog,Closed,"CoordinateReferenceSystem and CoordinateTransformation are governed 'Local'. However, the complexity is large enough to provide some decent examples, showing how to populate the reference value records and how to relate to other data, e.g. UnitOfMeasure.
+
+Ideally a script should connect to the online EPSG registry such that OSDU doesn't have to sit with a copy of the EPSG registry. The URL is https://apps.epsg.org/api/swagger/ui/index#",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2020-12-30 14:59:39,2022-01-13 11:38:53,2022-01-13 11:38:37,DD M4,,DD::Reference Values,0,0
+30,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/30,Fix typo in legaltags,Closed,The manifests are using the wrong spelling of `legaltags` (camelCase). This does not pass schema validation.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-02 14:55:01,2021-01-02 16:11:30,2021-01-02 16:11:30,DD M4,,DD::Reference Values,0,0
+31,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/31,Manifest Inconsistencies,Closed,"The reference value manifests do not validate against the schema.
+- [x] `kind` has the wrong format ReferenceType.1.0.0 instead of expected ReferenceType:1.0.0
+
+A number of values declared in the schemas as integer are passed as string. This is likely due to incorrect formatting in Excel.
+- [x] Currency.1.0.0.xlsx 
+- [x] QualityDataRule.1.0.0.xlsx ExternalRuleID were numbers but declared as string in the schema
+- [x] MaterialType.1.0.0.xlsx",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-03 12:16:27,2021-01-04 11:26:00,2021-01-04 11:26:00,DD M4,,"DD::Data Definition,DD::Reference Values",0,0
+32,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/32,Reference data (sample values for FacilityStateType),Closed,"Currently, no sample values are provided for this. Check here.
+
+`https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/FacilityStateType.1.0.0.md`
+
+Copying to @keith_wall and @trudy.curtis for information.
+
+Note that for test data (OGA etc.) loading in R3, this field is utilized for Master data Well.
+
+ex:
+```
+           ""FacilityState"": [
+                {
+                    ""FacilityStateTypeID"": ""srn:osdu:reference-data/FacilityStateType:AB3:""
+                }
+            ],
+```",Debasis Chatterjee,debasisc,"","",No,No,,2021-01-06 19:35:47,2021-03-14 13:30:27,2021-03-14 13:30:27,,,,0,0
+33,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/33,Add kind to reference value manifests,Closed,"To indicate the schema version of the Manifest, `kind` was added to [Manifest](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/Generated/manifest/Manifest.1.0.0.json#L10).
+The MangestGenerator needs to populate this although it is not declaresd as mandatory property.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-08 07:56:43,2021-01-08 08:00:36,2021-01-08 08:00:36,DD M4,,DD::Reference Values,0,0
+34,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/34,Country list as reference data,Closed,"## User story
+As a implementator of OSDU I need a list of countries to use as reference data. 
+
+ 
+## Background 
+Currently country (geopoliticalentity is master data in OSDU)
+ 
+## Acceptance criteria 
+Country list as reference data that I can use.
+
+**Definition Of Done:** 
+List made available
+
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/master-data/GeoPoliticalEntity.1.0.0.md
+
+
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/GeoPoliticalEntityType.1.0.0.md
+*Country is listed here",Ivar Sørheim,s0rhe1m,"","",No,No,,2021-01-08 13:30:02,2021-06-15 11:12:53,2021-06-15 11:12:53,,,,0,0
+35,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/35,Provide sample values for Reference data ArtefactRole,Closed,Provide initial value list for this.,Debasis Chatterjee,debasisc,"","",No,No,,2021-01-08 19:12:36,2021-03-02 18:51:19,2021-03-02 18:51:19,,,,0,0
+36,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/36,Reference-value Manifests,Closed,"Reference values are delivered as Manifests. Depending on the governance type FIXED, OPEN or LOCAL, the manifests are placed in separate directories.
+- [x] Manifests/FIXED for FIXED
+- [x] Manifests/OPEN for OPEN
+- [x] Manifests/LOCAL for LOCAL
+
+In the same modification, change the record `id` to a Storage service compliant value using `urllib.parse.quote`.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-19 14:25:43,2021-01-28 10:49:48,2021-01-26 14:06:35,DD M4,,DD::Reference Values,0,0
+37,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/37,Adopt changed group-type--IndividualType separator in ids,Closed,"Update ManifestGenerator to support the changes required in [issue 175](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/175), branch ""175-group-type-separator"".",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-20 09:26:34,2021-01-21 10:32:49,2021-01-21 10:32:49,DD M4,,DD::Reference Values,0,0
+38,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/38,"Provide sample values for Reference data - SchemaFormatType, EncodingFormatType",Closed,"Please add seed value list for this Reference entity.
+
+`SchemaFormatType` and `EncodingFormatType` must be treated together.",Debasis Chatterjee,debasisc,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-08 19:13:43,2021-01-21 12:07:36,2021-01-21 12:07:36,,,DD::Reference Values,0,0
+39,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/39,New Types after style guide review,Closed,"Add 
+- [ ] DataRulePurposeType
+- [ ] StandardsOrganisation
+
+Rename 
+- [ ] DiscretizationSchemeType DiscretisationSchemeType
+- [ ] OsduJsonExtensions to OSDUJsonExtensions",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-01-28 10:57:21,2021-01-31 16:29:42,2021-01-31 16:29:42,DD M4,,"DD::Reference Values,Data Definitions",0,0
+40,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/40,Energistics PWLS3,Closed,'- [x] place the Energistics artefact ready for consumption.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-03-02 18:56:10,2021-03-16 10:02:46,2021-03-16 10:02:46,,,DD::Reference Values,0,0
+41,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/41,Core Analysis,Open,Add reference values related to new types introduced by schema#186 (Core Analysis),Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-03-14 13:38:57,2022-01-08 18:03:48,,M11,,DD::Data Definition,0,0
+42,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/42,Seismic 1.1,Closed,New reference types for Seismic domain supporting pre-stack data,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-03-21 09:09:13,2021-12-28 15:11:41,2021-12-28 15:11:41,,,"DD::Reference Values,DD::Seismic",0,0
+43,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/43,Well Planning Reference Values,Closed,"Add agreed reference values to the repo
+
+ - [x]  Authoring/ActivityCode.1.0.0.xlsx              
+ - [x]  Authoring/ActivityLevel.1.0.0.xlsx             
+ - [x]  Authoring/AdditiveType.1.0.0.xlsx              
+ - [x]  Authoring/BhaStatus.1.0.0.xlsx                 
+ - [x]  Authoring/CementJobType.1.0.0.xlsx --**Description empty -> updated now**--            
+ - [x]  Authoring/ChronoStratigraphy.1.0.0.xlsx        
+ - [x]  ~~Authoring/CollectionPurpose.1.0.0.xlsx~~ --**Not related to this work-stream**--        
+ - [x]  ~~Authoring/ConsequenceCategoryType.1.0.0.xlsx~~ removed from this project  
+ - [x]  ~~Authoring/ConsequenceType.1.0.0.xlsx~~ removed from this project           
+ - [x]  Authoring/ContactRoleType.1.0.0.xlsx --**Description empty + Action empty + State empty -> updated now**--           
+ - [x]  ~~Authoring/ElevCodeEnum.1.0.0.xlsx~~ removed from this project              
+ - [x]  ~~Authoring/FluidFacetPropertyName.1.0.0.xlsx~~ removed from this project    
+ - [x]  Authoring/FluidPropertyFacetName.1.0.0.xlsx --**Description empty -> updated now**--   
+ - [x]  Authoring/FluidPropertyName.1.0.0.xlsx         
+ - [x]  Authoring/FluidRheologicalModelType.1.0.0.xlsx 
+ - [x]  Authoring/FluidRole.1.0.0.xlsx                 
+ - [x]  Authoring/FluidType.1.0.0.xlsx                 
+ - [x]  ~~Authoring/ItemState.1.0.0.xlsx~~ removed from this project                 
+ - [x]  ~~Authoring/LithologyCode.1.0.0.xlsx~~ removed from this project             
+ - [x]  ~~Authoring/LithologySource.1.0.0.xlsx~~ removed from this project           
+ - [x]  Authoring/LithologyType.1.0.0.xlsx             
+ - [x]  Authoring/LithoStratigraphy.1.0.0.xlsx         
+ - [x]  ~~Authoring/LossCategoryType.1.0.0.xlsx~~ removed from this project          
+ - [x]  ~~Authoring/MudClass.1.0.0.xlsx~~ removed from this project                  
+ - [x]  ~~Authoring/MudLogParameterType.1.0.0.xlsx~~ removed from this project       
+ - [x]  Authoring/PlugType.1.0.0.xlsx                  
+ - [x]  ~~Authoring/PressureTestType.1.0.0.xlsx~~ removed from this project          
+ - [x]  Authoring/ReasonTripType.1.0.0.xlsx            
+ - [x]  Authoring/RigType.1.0.0.xlsx                   
+ - [x]  ~~Authoring/RiskAffectedPersonnel.1.0.0.xlsx~~ removed from this project     
+ - [x]  Authoring/RiskCategory.1.0.0.xlsx --**State = Approved -> Accepted**--             
+ - [x]  Authoring/RiskDiscipline.1.0.0.xlsx --**Action empty + State empty -> updated now**--           
+ - [x]  Authoring/RiskHierarchyLevel.1.0.0.xlsx        
+ - [x]  Authoring/RiskResponseStatus.1.0.0.xlsx --**Action empty + State empty -> updated now**--       
+ - [x]  Authoring/RiskSubCategory.1.0.0.xlsx           
+ - [x]  Authoring/RiskType.1.0.0.xlsx --**Action empty + State empty -> updated now**--                 
+ - [x]  Authoring/SurveyToolType.1.0.0.xlsx            
+ - [x]  Authoring/TargetShape.1.0.0.xlsx               
+ - [x]  Authoring/TargetType.1.0.0.xlsx                
+ - [x]  Authoring/TestSubType.1.0.0.xlsx               
+ - [x]  Authoring/TestType.1.0.0.xlsx                  
+ - [x]  ~~Authoring/TrajectoryType.1.0.0.xlsx~~ removed from this project            
+ - [x]  Authoring/WellActivityPhaseType.1.0.0.xlsx --**Action empty + State empty -> updated now**--    
+ - [x]  Authoring/WellActivityProgramType.1.0.0.xlsx --**Action empty + State empty -> updated now**-- 
+ - [x]  ~~Authoring/WellDirection.1.0.0.xlsx~~ removed from this project             
+ - [x]  ~~Authoring/WellFluid.1.0.0.xlsx~~ removed from this project                 
+ - [x]  ~~Authoring/WellheadType.1.0.0.xlsx~~ removed from this project              
+ - [x]  ~~Authoring/WellPurpose.1.0.0.xlsx~~ removed from this project               
+ - [x]  ~~Authoring/WellStatus.1.0.0.xlsx~~ removed from this project",Thomas Gehrmann [SLB],gehrmann,Ivar Sørheim,s0rhe1m,No,No,2021-08-31,2021-04-09 16:11:52,2021-12-07 12:47:32,2021-12-07 12:47:31,,,"DD::Reference Values,DD::Well Delivery",0,0
+44,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/44,Duplicate record ids,Closed,"See [community issue #15](https://community.opengroup.org/osdu/data/data-definitions/-/issues/15):
+
+It has been observed that the reference value manifests contain records with duplicate ids. The list of duplicates is:
+
+- [x] Duplicate id: `{{NAMESPACE}}:reference-data--AgreementType:MasterRoadUse`
+- [x] Duplicate id: `{{NAMESPACE}}:reference-data--TubularComponentGrade:L485`
+- [x] Duplicate id: `{{NAMESPACE}}:reference-data--TubularComponentType:Casing`
+- [x] Duplicate id: `{{NAMESPACE}}:reference-data--TubularUmbilicalServiceType:CO2Service`
+- [x] Missed 392 records in `LogCurveType`; add disambiguated records
+
+Combine with the following change (insignficant, not affecting schemas):
+- [x] Update OSDUJsonExtensions.xlsx with `x-osdu-indexing`.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-04-12 05:31:02,2021-04-29 12:07:40,2021-04-29 11:51:49,R3-Reference-Values,,DD::Reference Values,0,0
+45,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/45,WellLog Reference,Closed,"'- [x] Add `WellLogSamplingDomainType` and populate with values. Governance OPEN.
+
+This issue is related to https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/206 and provides the reference values needed by the changes in issue ""Unclear topics with the WellLog entity"".",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-04-19 07:23:23,2021-05-14 06:41:12,2021-05-14 06:41:11,R3-Reference-Values,,DD::Well Delivery,0,0
+46,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/46,WellboreTrajectory CurveType,Closed,"Add a reference type for `TrajectoryCurveType`, similar to `LogCurveType`, which lists the permissible 'type'curve' types associated with a WellboreTrajectory.
+
+- [x] Add ~~`TrajectoryCurveType`~~ renamed to `TrajectoryStationPropertyType`
+
+`TrajectoryStationPropertyType` refers to `PropertyType`, which holds the Energistics PWLS 3 property codes.
+
+- [x] Add `PropertyType`, populated by the [PWLS 3 v3.0 Properties.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Resources/Energistics/PWLS%20v3.0%20Properties.xlsx), except records, which do not resolve to defined UnitQuantity.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-05-10 07:33:12,2021-06-22 16:46:27,2021-06-22 16:46:27,,,,0,0
+47,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/47,VerticalMeasurementType,Closed,"Augment `VerticalMeasurementType` with the following SDU `WellDatumType` values, which are not already covered:
+
+Code|Name
+---|---
+BH|Braden Head Spool
+CH|Casing Head Spool
+CB|Center Line Braden Head Outlet
+CO|Conductor
+MT|Drilling Floor Mat
+EST|Estimated Elevation
+~~GL~~|~~Ground Level~~ (Already covered by `GR`)
+GM|Ground Mat
+PT|Pipe Top
+BR|Rig Bracing
+RF|Rig Floor
+RB|Rotary Bushing
+SF|Sea Floor
+TBF|Top Bottom Flange
+TC|Top Cellar
+
+In conjunction with the [Side-Track issue #224](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/224), the following change and add-on code is required:
+
+Code|Name|Description
+---|---|---
+KOP|Kick Off Point | The point where the main wellbore starts deviating from the vertical.
+TIP|Tie In Point|Position along the wellbore, where the side-track/lateral wellbore ties into the parent wellbore.",Thomas Gehrmann [SLB],gehrmann,Keith Wall,keith_wall,No,No,,2021-05-19 11:47:31,2021-06-17 10:27:23,2021-06-17 10:27:23,R3-Reference-Values,,DD::Reference Values,0,0
+48,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/48,Incorrect AliasNameTypeClass reference,Closed,"https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values[…]ifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json
+line 28: ""AliasNameTypeID"": ""{{NAMESPACE}}:reference-data--AliasNameType:StandardIdentifier:""
+
+
+This seems like a mistake and should be AliasNameTypeClass.
+
+The values inside AliasNameTypeClass matches the recorded value.
+
+Let me know if this is not a issue in comments.",Ivar Sørheim,s0rhe1m,Thomas Gehrmann [SLB],gehrmann,No,No,2021-05-26,2021-05-19 12:37:35,2021-05-21 07:16:43,2021-05-21 07:16:43,R3-Reference-Values,,DD::Reference Values,0,0
+49,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/49,MaterialType content,Open,"`MaterialType` is used by 
+
+|Usage Kind|Target Entity|Target Property|Cardinality|
+|-----|-----|-----|-----|
+| Referred to by | [TubularComponent.1.0.0](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/work-product-component/TubularComponent.1.0.0.md) | TubularComponentMaterialTypeID | one |
+| Referred to by | [Wellbore.1.0.0](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/master-data/Wellbore.1.0.0.md) | PrimaryMaterialID | one |
+
+However, the values currently defined make only sense for `TubularComponent`. 
+
+# Suggestion
+
+- [ ] Add the relevant 'primary materials' relevant to production to the list.
+
+CC @james.pipe",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-06-05 16:06:05,2022-01-08 18:03:21,,M11,,DD::Production,0,0
+50,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/50,FacilityType Heliport/Rig,Closed,"'- [x] Add Heliport to the reference values for `FacilityType`.
+- [x] Add `Rig` (coming soon with the Well Planning domain).",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-06-08 16:57:43,2021-09-17 07:32:39,2021-09-17 07:32:39,R3-Reference-Values,,"DD::Reference Values,Data Definition::CheckPoint",0,0
+51,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/51,ProspectType MixUp,Closed,"'- [x] The codes for the ProspectType values do not match the names and descriptions. Cut & Paste error.
+- [x] fix the annoying typo enery in Energistics PWLS 3 PropertyType
+- [x] re-generate manifests",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-06-17 08:16:29,2021-06-17 11:12:01,2021-06-17 11:12:01,,,DD::Reference Values,0,0
+52,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/52,Do not populate data.ID for OSDU reference values,Closed,"This is the action related to https://gitlab.opengroup.org/osdu/subcommittees/data-def/home/-/issues/31:
+
+- [x] In the ManifestGenerator, do **not** populate `data.ID` for reference data.
+- [x] Regenerate the manifests",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-06-22 13:22:07,2021-06-25 07:54:49,2021-06-25 07:54:49,,,DD::Reference Values,0,0
+53,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/53,IOGP P7 compliant VerticalMeasurementType Definition,Open,"# TIP Tie-in Point
+## Old TIP description:
+Position along the side-tracked wellbore where the side-tracked wellbore ties into its parent wellbore. A separate vertical measurement, Kick Off Point (KOP), is recorded on the parent wellbore.
+## New TIP description
+The Tie-in point (TIP) is used in conjunction with side-track wellbores. TIP is a real survey station common to both the parent wellbore and the sidetrack. It is the last real, measured survey station in the parent wellbore that is above the kick-off point (KOP). If the Tie-in survey is within 1.5 metres (5 ft) above the KOP, it is common to select the next survey station as the tie-in, moving up the parent wellbore. 
+
+# KOP Kick-off Point
+## Old KOP description
+Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. In the case that a side-track is created, KOP is captured on the parent wellbore, and a separate vertical measurement, Tie-In Point (TIP) is captured on the side-track Wellbore record.
+
+## New KOP description
+Position along a wellbore where directional drilling operations begin in order to deviate the wellbore. These operations may result in a deviated portion of a single wellbore (such as vertical transitioning to lateral), or they may result in a new side-track wellbore. For side-tracks the kick-off point (KOP), and sometimes referred to as a window point, is intended to be the last ‘point’ in the parent wellbore before deviation. The kick-off point is interpolated using the tie-in survey above the KOP and the next survey below the KOP within the parent wellbore. This point is then added to the sidetrack survey file as an interpolation and labelled KOP. In case of an open hole, the KOP is often determined by the directional drilling contractor, typically the directional driller, in agreement with the Wellsite Leader. Like the other two KOPs, the intention is to define the last point in the parent wellbore before deviation. This does not need to be a surveyed point, but can be interpolated like the other KOPs. When drilling out the bottom of an existing parent wellbore (deepening), the tie-in survey station (see TIP) is the last actual survey station in the parent well. It is not the parent well projected depth. There is no KOP associated with this scenario. 
+
+Reference https://www.iogp.org/bookstore/product/p7-17-wellbore-positioning-data-exchange-format/",Thomas Gehrmann [SLB],gehrmann,"","",No,No,,2021-06-24 07:58:19,2021-06-24 13:13:34,,,,DD::Reference Values,0,0
+54,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/54,MarkerPropertyType,Closed,"'- [x] Create reference values for `MarkerPropertyType`
+- [x] Populate from [OSDU_WellboreMarkerSet_CSV_template_2021-Feb-19.xlsx](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/uploads/1562efed22aa56faa743238faceb073f/OSDU_WellboreMarkerSet_CSV_template_2021-Feb-19.xlsx)",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-06-28 18:19:15,2021-08-02 08:11:15,2021-08-02 08:11:15,,,DD::Core Concepts,0,0
+55,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/55,UnitOfMeasureConfiguration,Open,"'- [x] Provide example content for `UnitOfMeasureConfiguration`
+- [x] Take the ExxonMobil donation and create the unit systems as UoM configurations
+- [ ] Take the Shell donation and create a UoM Configuration",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-07 06:02:07,2022-01-07 11:27:57,,,,"DD::Core Concepts,DD::Reference Values",0,0
+56,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/56,Update OSDUJsonExtensions,Closed,Add the new extension tag to the definition list.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-07 09:49:47,2021-11-05 13:32:30,2021-11-05 13:32:30,,,"DD::Core Concepts,DD::Reference Values",0,0
+57,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/57,Drop Rejected state values in manifest,Closed,"'- [ ] Values in Rejected state should not be part of the manifest.
+- [ ] Company insert comments should not be part of data properties.",Junadi Junadi,junadi,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-16 15:16:13,2021-07-20 09:38:44,2021-07-20 09:38:44,,,DD::Reference Values,0,0
+58,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/58,Well Planning Survey Calculation Type and Survey Type,Closed,"'- [ ] SurveyCalculationType: 
+- The reference-values in SurveyCalculationType should be merged into CalculationMethodType's existing reference-value.
+- SurveyCalculationType should be removed because it is not used from Well Planning schemas.
+
+- [ ] SurveyType:
+- The reference-values (not used as well) should be removed.",Junadi Junadi,junadi,"","",No,No,,2021-07-19 12:33:53,2021-07-22 10:29:45,2021-07-21 15:59:49,,,,0,0
+59,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/59,External Data Service,Open,"Provide reference value examples for:
+- [x] Authoring/OAuth2FlowType.0.1.0.xlsx
+- [x] Authoring/SecuritySchemeType.0.1.0.xlsx
+- [ ] Authoring/AuthorizationType.1.0.0.xlsx
+- [x] ~~Authoring/ContactRoleType.1.0.0.xlsx~~ removed from this project; part of Well Planning
+- [ ] Authoring/ConnectedDataSourceType.1.0.0.xlsx",Thomas Gehrmann [SLB],gehrmann,Jacob Rougeau,jrougeau,No,No,,2021-07-20 16:25:42,2021-08-07 10:02:04,,,,DD::Reference Values,0,0
+60,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/60,CRS naming,Closed,"The naming of projected bound CRSs is not compliant with IOGP's recommendations.
+
+Currently: 
+* `ED50 / TM 5 NE * DMA-mean [23095,1133]`
+
+Recommended: 
+* `ED50 * DMA-mean / TM 5 NE [23095,1133]`
+
+The additional EPSG codes are considered an improvement over the IOGP recommendation.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-21 05:42:00,2021-07-22 16:05:37,2021-07-22 15:31:51,,,DD::Reference Values,0,0
+61,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/61,TrajectoryStationPropertyType,Closed,"The PropertyType relations are lacking the trailing `:`. The generated manifest records are not valid.
+- [x] TrajectoryStationPropertyType manifest is passing schema validation.
+- [x] Fix typo in ""True Vertical Depth Sub Sea""",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-21 15:37:20,2021-07-21 16:40:09,2021-07-21 16:40:09,R3-Reference-Values,,DD::Reference Values,0,0
+62,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/62,SurveyToolType AttributionRevision,Closed,"'- [x] The AttributionRevision appears as a number on the manifest records but is declared as a string. Convert number to string.
+- [x] Regenerate SurveyToolType",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-22 09:37:59,2021-07-22 10:30:27,2021-07-22 10:30:27,,,,0,0
+63,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/63,Fix related code look-up,Closed,"The ManifestGenerator looks up RelatedReferenceIDs if a RelatedReference manifest file exists. The look-up goes via Code, except for PWLS3 PropertyType, where the ID is used
+- [x] Adjust the look-up to default to Code
+- [x] Implement exception for PropertyType
+- [x] Add a note to the documentation to socialise the feature",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-07-23 08:38:53,2021-07-23 09:10:15,2021-07-23 09:10:15,,,DD::Reference Values,0,0
+64,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/64,Well Planning reference values / Action / State empty,Closed,"A number of reference-data values with empty values / Action / State in Authoring in 43-well-planning-ref-values branch of reference-values repository:
+
+| reference-data value workbook | issue with empty values / Action / State | 
+| ------ | ------ | 
+| CollectionPurpose.1.0.0.xlsx | all empty including Action and State |
+| ContactRoleType.1.0.0.xlsx | empty Action and State | 
+| RiskCategory.1.0.0.xlsx | empty Action and State | 
+| RiskConsequenceSubCategory.1.0.0.xlsx | empty Action | 
+| RiskDiscipline.1.0.0.xlsx | empty Action and State | 
+| RiskResponseStatus.1.0.0.xlsx | empty Action and State | 
+| RiskSubCategory.1.0.0.xlsx  | empty Action and State |
+| RiskType.1.0.0.xlsx  | empty Action and State | 
+| WellActivityPhaseType.1.0.0.xlsx | empty Action and State |
+| WellActivityProgramType.1.0.0.xlsx | all empty including Action and State |",Junadi Junadi,junadi,"","",No,No,,2021-07-27 15:00:05,2021-07-28 15:48:05,2021-07-28 15:48:05,,,DD::Well Delivery,0,0
+65,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/65,Media Types for Geometries,Closed,"Standard file types required for geometry datasets (File/FileCollection) must have their corresponding media types define in the OSDU reference data.
+- [x] EncodingFormatType: code x-gis/x-shapefile
+- [x] SchemaFormatType: Esri.ShapeFile
+- [x] EncodingFormatType: code application/geo+json
+- [x] SchemaFormatType: GeoJSON",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-08-07 10:31:19,2021-08-17 07:13:52,2021-08-17 07:13:52,,,"DD::Core Concepts,DD::Reference Values",0,0
+66,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/66,UoM NameAliases,Open,"Consume the legacy 'standard' mappings provided by Energistics
+
+Issue #76 and associated branch must be merged first.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-09-08 16:43:49,2021-10-30 15:10:11,,,,DD::Reference Values,0,0
+67,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/67,CollectionPurpose in LOCAL,Closed,"'- [x] CollectionPurpose governance was moved from LOCAL to OPEN, but the LOCAL manifest still remained.
+- [x] Relative links in manifest README can be simplified
+- [x] Add value count to the manifest README table (Requested by Trudy Curtis)
+- [x] Add a last commit date to the README table
+- [x] Add a warning with instructions for uncommitted workbooks",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-09-11 15:45:11,2021-09-15 09:25:24,2021-09-15 09:25:24,,,DD::Reference Values,0,0
+68,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/68,North Reference Kind,Closed,"Hi,
+
+At reservoir data def meeting this week, we observed that the master branch of this repo did not contain the latest North Reference kind reference data from Energistics although @jayholl thought he has already sent them.
+
+In this issue, I just want to check if it is done (in another branch) and, if not, provide herunder the latest reference data from Energistics.
+
+Please notice that the term NorthReferenceKind has been preferred to AzimuthRefernceKind.
+
+> The kinds of north references likely to be encountered in oil & gas data. A north reference is a clear definition of what is meant by the word ""north"" (and by extension all of the compass points). Some of this wording is from the NGS Geodetic Glossary.
+> 
+> true north - the common name of what is formally called geodetic north. This is along the rotational axis of the earth, and cannot be easily measured in the field. The rigorous definition of geodetic north is ""the positive direction of that line parallel to the Earth's axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth's rotation."" True north is normally computed from an imperfect measurement of north.
+> 
+> astronomic north - An estimate of true north derived from astronomic observations. This differs from true north slightly because astronomic instruments rely on gravity to define ""up"" (the vertical) while the earth's gravity field is seldom perfectly vertical. A ""Laplace correction"" is applied to the astronomic north to get geodetic north. Astronomic north is seldom used in oil & gas operations.
+> 
+> magnetic north - The direction of the Earth's magnetic north pole. A ""declination"" correction is applied to calculate true north from magnetic north. Since the Earth's magnetic north pole is constantly in motion, the date and time an observation is made are critically important to be able to find the correct declination value to be used.
+> 
+> compass north - A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth's magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil & gas data.
+> 
+> grid north - The direction of the north lines on a map projection. In most projections there is only one north line which points to true geodetic north, the central meridian in a UTM projection, for example. At any point on a grid there can be a ""convergence angle"" defined which relates the grid north to true geodetic north. Grid north is not measured in the field; it must be calculated.
+> 
+> plant north - A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.",Philippe Verney,philippe.verney,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-09-14 08:26:29,2021-09-17 07:32:52,2021-09-17 07:32:52,,,DD::Reference Values,0,0
+69,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/69,Load Sequence of Reference Values,Closed,"## User story
+As a user I want to ingest the reference data from this repository. 
+
+Some reference values may be interconnected or related to other reference value records inside the same repository. 
+
+If reference value contains relationships to other reference values, our Ingestion DAG checks presence of related data saved in Storage, and if the related data is not present in Storage, we skip processing the reference value and don't save it. 
+
+So, the reference data must be ingested in the right order, where parent values are ingested firstly.
+
+## Acceptance criteria 
+
+**Definition Of Done:** 
+- [x] Create `load-sequence.json` file with the right order of ingestion. Actual location and location: `Manifests/reference-data/IngestionSequence.json`
+
+Example: https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/load_sequence.1.0.0.json
+
+- [x] The reference values in the manifests must be tested for referential integrity, e.g. a reference to a non-existing reference-value record must be reported as an error. Published OSDU reference values must not contain invalid relationships.
+- [x] Dates and date-time values should conform to ISO8601.",Yan Sushchynski,yan_su,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-09-17 09:48:20,2021-09-25 14:13:20,2021-09-25 14:13:20,,,"DD::Reference Values,Data Definitions",0,0
+70,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/70,Production MVP1 Reference Values,Open,"Reference values for MVP 1 production data types (Production values, Downtime, and Well Test)
+
+In support of Production Value:
+- Open Governance
+- [x] Authoring/ReportingPeriod.1.0.0.xlsx
+- [x] Authoring/QuantityMethod.1.0.0.xlsx
+- [x] Authoring/DurationContext.1.0.0.xlsx
+- [ ] Authoring/ProductionProperty.1.0.0.xlsx
+- [x] Authoring/ProductKind.1.0.0.xlsx
+- [x] Authoring/FlowDirection.1.0.0.xlsx
+- [x] Authoring/Disposition.1.0.0.xlsx (also supports Volume Well Test)
+
+In support of Downtime Event:
+- Local Governance
+- [ ] Authoring/DowntimeComponent.1.0.0.xlsx
+- [ ] Authoring/DowntimeReason.1.0.0.xlsx
+- [ ] Authoring/DowntimeReasonDetail.1.0.0.xlsx
+
+In support of Volume Well Test:
+- Open Governance
+- [x] Authoring/WellTestResultStatus.1.0.0.xlsx
+- [ ] Authoring/WellTestType.1.0.0.xlsx
+- [ ] Authoring/VolumeTestMeasurement.1.0.0.xlsx",James Pipe,james.pipe,James Pipe,james.pipe,No,No,,2021-09-22 13:25:53,2021-10-05 18:22:07,,,,DD::Reference Values,0,0
+71,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/71,140-reservoir-property reference-data catalogs validation,Closed,"For all the new reference-data schemas in 230-reservoir branch of Schema Definitions repository, I have also validated their corresponding reference-data catalogs in 140-reservoir-property branch of Reference Data Values repository. Below are my findings for @alice_chanvin further review and validation.
+
+| reference-data catalog | remark | from Alice |
+| ------ | ------ | ---------- |
+| BoundaryRelationType.1.0.0 | Missing Description | Description added and workbook updated                                                                    
+| DepositionGeometryType.1.0.0 | Missing Description | Description added and workbook updated           
+| DomainType.1.0.0 | Indicates or Indicated typo in Description | Typos corrected and workbook updated                                              
+| FacetRole.1.0.0 | Description filled with many similar |Won't change
+| FluidPhaseType.1.0.0 | Missing Description | Description added and workbook updated           
+| GeologicUnitShapeType.1.0.0 | Missing Description | Description added and workbook updated  
+| HorizonStratigraphicRoleType.1.0.0 | Missing Description | Remove workbook as duplicate of other enums in. Replaced by StratigraphicRoleType
+| PropertyTableLookupType.1.0.0 | A Double lookup table, used to associated key value pairs typo in Description | Done and workbook updated           
+| RepresentationRole.1.0.0 | Deposition Line and Erosion Line have same Description | Done and workbook updated                                          
+| RepresentationType.1.0.0 | Non-Sealed Surface Framework and Sealed Surface Framework have non-matching Description | Done and workbook updated           
+| SequenceStratigraphySurfaceType.1.0.0 | Missing Description | Workbook updated with description
+| StratigraphicUnitType.1.0.0 | Missing Description | Remove workbook as duplicate of other enums in HorizonStratigraphicRoleType. Replaced by StratigraphicRoleType",Junadi Junadi,junadi,Alice Chanvin,alice_chanvin,No,No,,2021-09-24 03:41:40,2021-12-13 16:31:37,2021-12-13 13:37:55,,,DD::Reservoir,0,0
+72,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/72,LithologyType.1.0.0 validation between Reservoir and Well Planning,Closed,"'@gehrmann and I reviewed together **LithologyType.1.0.0** reference-data values in 140-reservoir-property branch and 43-well-planning-ref-values branch.  We think that we would need to merge them together, or else Reservoir and Well Planning would need to have its own different LithologyType reference-data values respectively.  
+
+Please find attached **the merged** LithologyType.1.0.0 reference-data values for your further review, and let us know your thoughts.
+
+If you agree with **the merged** LithologyType.1.0.0 reference-data values:
+- Please review the Description for appropriateness.
+- For the values with Descripton = empty, would you please provide the appropriate Description?
+- Also, please confirm if they are all Action = Add and State = Accepted.
+
+[LithologyType.1.0.0.xlsx](/uploads/ed6da6bda1e3980f07c514951ba8d87f/LithologyType.1.0.0.xlsx)",Junadi Junadi,junadi,Alice Chanvin,alice_chanvin,No,No,,2021-09-27 18:37:30,2021-10-20 13:57:30,2021-10-20 13:57:30,,,DD::Reservoir,0,0
+73,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/73,LogCurveType.1.1.0 LogCurveFamily.1.1.0,Closed,"Populate the navigable/searchable relationships to as per schema#245 :
+- [x] `osdu:wks:reference-data--LogCurveType:1.1.0` 
+- [x] `osdu:wks:reference-data--LogCurveFamily:1.1.0`",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-10-11 10:52:55,2021-11-23 16:54:51,2021-11-23 16:54:51,,,DD::Reference Values,0,0
+74,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/74,GeoReferencedImageType,Closed,"Add a classifier type for GeoReferencedImage work-product-components
+- [x] add GeoReferencedImageType
+- [x] add content
+
+| Code                     | Name                       | Description                                                                                                                                               |
+|--------------------------|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
+| HorizontalExactMap       | Horizontal Exact Map       | An image, which is precisely geo-referenced using a bin grid definition (affine transform from pixel to map CRS coordinates).                             |
+| HorizontalApproximateMap | Horizontal Approximate Map | An image, which does not deliver an exact affine transform from pixel to map CRS coordinates, but can be placed at least for one corner point on the map. |
+| VerticalCurtain          | Vertical Curtain           | A vertical image, which is geo-referenced by a line segment or a polyline (GeoJSON type ""LineString"").                                                    |
+| VerticalColumn           | Vertical Column            | A vertical image geo-referenced at a map position (no horizontal extent).                                                                                 |",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-10-19 08:42:52,2021-12-14 16:48:01,2021-12-14 16:48:01,,,DD::Reference Values,0,0
+75,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/75,ManifestGenerator: support array of numbers,Closed,'- [ ] don't crash when numbers are to be added as array members,Thomas Gehrmann [SLB],gehrmann,"","",No,No,,2021-10-20 13:20:42,2021-10-20 13:54:06,2021-10-20 13:54:06,,,DD::Script Issues,0,0
+76,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/76,"UnitOfMeasure, PropertyType Corrections",Closed,"The current reference values have some incorrect associations:
+- [x] `UnitOfMeasure`: a number of non-dimensional units are incorrectly associated with dimension/UnitQuantity none
+- [x] `PropertyType`: when searching for UnitQuantity matches, perform them case-insensitive to catch ""api gamma ray"" versus ""API gamma ray"" discrepancies. See page 14 of the [PWLS3 Usage Guide](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Resources/Energistics/PWLS_Usage_Guide_v3.0_Doc_v1.0.pdf)
+- [x] `PropertyType`: stop traversing the PWLS Property hierarchy to find matching UnitQuantity. `""unitless"" == ""none""`
+- [x] `UnitQuantity`: from issue #66, add Energistics quantity mappings as aliases - this is to decouple from larger issue scope
+- [x] `UnitOfMeasure`: from issue #66, add Energistics unit mappings as aliases - this is to decouple from larger issue scope",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-10-30 13:53:26,2021-11-15 08:17:37,2021-11-15 08:17:37,M10,,,0,0
+77,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/77,OSDU CRS catalog Content,Open,Umbrella issue for the provisioning of a OSDU standard CRS catalog.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-09 06:54:39,2022-01-14 11:32:41,,,,"DD::Reference Values,Geomatics Integration",0,0
+78,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/78,Do not include 'Missing' files in IngestionSequence.json,Closed,'- [ ] Prevent adding 'Missing' ad file names in the IngestionSequence if a new schema version has superseded the previous version and the workbook/manifests have been removed.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-16 09:49:28,2021-11-16 10:01:03,2021-11-16 10:01:03,M10,,DD::Script Issues,0,0
+79,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/79,Handle breaking change - when Reference value list is altered,Open,"Take the case of 
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/FacilityEventType.1.0.0.md
+
+with current values such as ""Spud"", ""Completion"" and so on.
+
+Hypothetically, if the Data Definition team decides to change the value from ""Spud"" to ""Spudding"", then Operators' existing programs which potentially wanted to flatten the structure of Well or Wellbore with specific fields for Spud-date, completion-date, Finished-drilling-date and so on, will break. Right?
+
+Similar example can be built around KB-elevation, DF_elevation and so on
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/VerticalMeasurementType.1.0.0.md
+
+Also, I think some such change was done recently for this (**Elevation to ELEV**)
+https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/VerticalMeasurementPath.1.0.0.md
+
+What we are looking for is the process to notify existing customers if and when such breaking changes are implemented.
+
+cc - @trudy.curtis and @braggl (Please add your two cents)
+
+cc - @dperna for information",Debasis Chatterjee,debasisc,"","",No,No,,2021-11-17 16:52:44,2021-11-30 14:47:33,,,,,0,0
+80,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/80,Remove spaces from reference value ids codes,Open,"It appears the pattern is that reference value ids and codes is that they contain no spaces (and therefore require no special URL encoding like %20). E.g. [AzimuthReferenceType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/AzimuthReferenceType.1.0.0.md)   (This seems like a good principle to follow.)
+
+At least one existing list does have spaces in the Id and Code of values: [WellInterestType](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/blob/master/E-R/reference-data/WellInterestType.1.0.0.md)
+
+Unless there is a reason to maintain spaces in some, it would be best to systematically remove spaces for the Id and Code of reference values for consistency across lists.",Daniel Perna,dperna,"","",No,No,,2021-11-17 22:38:35,2021-12-17 08:30:26,,,,,0,0
+81,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/81,WellPlanning: fix RiskCategory Code,Closed,"The codes and subsequently the ids of the RiskCategory records are sometimes not following the Schema Style Guide rules.
+
+- [x] Change the Code values to consistently follow the Name (Title Case) to Code (PascalCase) transformation.
+- [x] Validate referential integrity.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-20 10:29:45,2021-11-20 14:56:44,2021-11-20 12:24:08,M10,,"DD::Reference Values,DD::Well Delivery",0,0
+82,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/82,ActivityCode,Closed,"'- [x] Add and populate ActivityLevelID
+- [x] Create a Description from use-friendly Name and ActivityLevelID code.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-21 11:42:50,2021-11-21 12:07:29,2021-11-21 12:06:03,M10,,DD::Well Delivery,0,0
+83,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/83,"Seismic Checkshot, TDR codes",Closed,"Add codes requested by Keith Wall on behalf of the seismic work-stream:
+- [x] LogCurveFamily
+- [x] LogCurveMainFamily
+- [x] LogCurveType",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-22 09:33:15,2021-11-22 17:57:52,2021-11-22 17:57:52,M10,,"DD::Reference Values,DD::Seismic",0,0
+84,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/84,Consume PPDM Reference Value Workbooks,Open,"PPDM delivers reference value lists in a consistent format.
+- [x] enable the ManifestGenerator script to parse PPDM-style workbooks and map the PPDM-standard columns to the respective properties/alias names/attribution. For testing, create
+- [x] [WellboreTrajectoryType](https://opensdu.slack.com/files/U027UFFRUUA/F02N24AKWLA/wellboretrajectorytype_osdu.xlsx) provided by @braggl 
+- [x] Keep the PPDM workbooks **instead** of the OSDU versions - in this case in the Published folder.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-23 17:43:42,2022-01-13 09:09:20,,M11,,"DD::Reference Values,DD::Script Issues,PPDM",0,0
+85,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/85,PPDM DrillingReasonType,Open,"A follow-up issue for #84:
+- [ ] [DrillingReasonType](https://opensdu.slack.com/files/U027UFFRUUA/F02NEP6V77B/drillingreasontype_osdu.xlsx) provided by @braggl",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-11-25 07:38:10,2022-01-13 09:20:58,,M11,,"DD::Reference Values,PPDM",0,0
+86,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/86,Technical Assurance,Closed,'- [ ] Provide the reference values for `reference-data--TechnicalAssuranceType`,Thomas Gehrmann [SLB],gehrmann,"","",No,No,,2021-12-01 09:45:24,2021-12-11 10:11:44,2021-12-11 10:11:44,M10,,"DD::Core Concepts,DD::Reference Values",0,0
+87,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/87,"Well Status and Classification Reference Objects adapted from PPDM (several) - Create reference values, lists, and governance",Open,"As discussed, the PPDM Well Status and Classification v.3 values will add value by being adapted into OSDU by reference. This issue/ticket is for **reference-value-related actions.**  
+
+I am attaching a spreadsheet with proposals on how to incorporate them. Unfortunately, the spreadsheet is not a perfectly standard format, but it should be comprehensible. Let me know if there are questions. 
+
+The associated schema-related issue/ticket is [here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/301).
+
+cc: @gehrmann @james.pipe @debasisc @marcus.ridgway @braggl 
+
+[WellStatus-proposal-PPDM-multiplelists-2021Dec_updated.xlsx](/uploads/a2f116356cffae5d0c3f19b2dc0bfbed/WellStatus-proposal-PPDM-multiplelists-2021Dec_updated.xlsx)
+
+[WellStatusClassificationV3_2020.pdf](/uploads/f77c4d94af48e456dbe7c4ea354b575c/WellStatusClassificationV3_2020.pdf)",Daniel Perna,dperna,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-12-02 22:55:57,2021-12-14 14:49:37,,,,,0,0
+88,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/88,CommitDate in reference-data records,Closed,"Here is the challenge for consumers for reference value **_updates_** when new OSDU content is published with milestones:
+- Which reference value lists have **_not_** changed and can be skipped altogether?
+- If a reference value list has been augmented or updated, which records have changed/have been added and which records can be ignored as updates?
+
+This implies the following requirements for the OSDU reference-value record and manifest generation as well as process:
+- [x] Establish a process around 'publishing' reference value content. When new domains are introduced, reference values are reviewed and edited over a long period reaching back to dates long before they are published in a particular milestone. For this OSDU has created separate folders in the reference-values repository as Authoring and Published. Moving content from Authoring to Published requires a commit at the level of the reference list. This transition must set all Authoring records to the latest commit date of the Published reference list.
+- [x] Individual records must carry the `CommitDate`, which is derived from the commit date, which either 1) caused the record to be transferred from Authoring to Published, 2) marked the addition of a value to a Published list, or 3) marked a change of a value (e.g., due to a schema change or correction).
+- [x] The [IngestionSequence.json](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/reference-data/IngestionSequence.json) holds the list of all the manifests published by OSDU. This list must contain a `LastCommitDate`, which captures the youngest `CommitDate` of any record contained in the list. This enables consumers to decide which manifests to skip altogether in a milestone upgrade.
+
+The above requirements should address the platform and data-partition upgrade/update needs:
+1. For a given milestone snapshot consumers can find the youngest commit date by scanning the [IngestionSequence.json](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/reference-data/IngestionSequence.json) looking for the youngest `LastCommitDate` per manifest. This is a requirement for the consumer to record this value for the next upgrade as it is not mandatory to consume _every_ OSDU milestone release. This is called **LastMilestoneCommitDate** to be captured by the OSDU environment/data-partition. 
+2. For the next milestone upgrade the manifests in [IngestionSequence.json](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/blob/master/Manifests/reference-data/IngestionSequence.json) can be checked against the previous installed milestone `LastCommitDate` (see 1.):
+   1. Unchanged manifests can be skipped. 
+   1. Manifests with a younger `LastCommitDate` than the LastMilestoneCommitDate must be inspected record by record. Records with a `CommitDate` > LastMilestoneCommitDate must be created or updated.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-12-17 08:18:41,2021-12-19 14:59:46,2021-12-19 14:59:46,M10,,DD::Reference Values,0,0
+89,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/89,PPDM AzimuthReferenceType,Open,"'- [ ] Consume the [Azimuth_Reference_Type_OSDU_20211217.xlsx](/uploads/c7a3eae9ee24e0dd8e2d233b50cd0ef3/Azimuth_Reference_Type_OSDU_20211217.xlsx) and generate OSDU manifests.
+
+Delivered by @braggl",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-12-17 16:57:08,2022-01-13 09:06:02,,M11,,PPDM,0,0
+90,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/90,ChronoStratigraphy lacks AttributionRevision,Closed,'- [ ] Add `AttributionRevision` values to the ICS Chronostratigraphic-stratigraphy records,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-12-18 16:04:10,2021-12-19 15:21:27,2021-12-19 15:21:27,M10,,DD::Reference Values,0,0
+91,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/91,StandardsOrganisation,Closed,'- [ ] add EQN/Equinor as standards organisation - and merge separately into master,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2021-12-22 08:32:50,2021-12-22 08:36:42,2021-12-22 08:36:42,M10,,"DD::Reference Values,DD::Reservoir",0,0
+92,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/92,Fix spelling mistake,Closed,"There is in incorrect spelling in the dictionary _occuring_, which let a number of such cases in the description of `BasinType` slip through.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-03 13:58:22,2022-01-04 13:06:39,2022-01-03 14:26:49,M10,,DD::Reference Values,0,0
+93,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/93,"DrillingActivityClassType, MudClass - no values",Closed,"We have a reference value type without values, which is declared as OPEN. OSDU **must** provide generally accepted industry values.
+- [x] DrillingActivityClassType: Add missing values with proper descriptions.
+- [x] MudClass: Add missing values with proper descriptions.",Thomas Gehrmann [SLB],gehrmann,"","",No,No,,2022-01-13 08:46:44,2022-01-14 10:19:20,2022-01-14 10:19:20,M11,,DD::Well Delivery,0,0
+94,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/94,EpsgManifestGenerator API call,Closed,"'@gehrmann @lifeiliu 
+
+Line 172 create_url method of EpsgManifestGenerator says 
+```python
+            url = GeoRepository.GEO_REPOSITORY_URL.format(geo_repository_type,
+                                                          '?keywords={}&page=0&pageSize=1'
+                                                          '&includeDeprecated=true&includeWorld=true'.format(code))
+```
+
+This uses a search for API e.g., ""2671"" which can return multiple elements (if for example ""2671"" would be in the alias name of multiple CRSs).  The solution pageSize=1 will limit to 0 or 1 results returned but it may not be the correct CRS.
+
+Improved call would use the API ""[code]="" syntax and returns one element (or zero).  Example:
+
+https://apps.epsg.org/api/v1/CoordRefSystem/?keywords=%5Bcode%5D%3D2671&includeWorld=true
+swagger: https://apps.epsg.org/api/swagger/ui/index#!/CoordRefSystem/CoordRefSystem_Search
+
+The python code fix would be:
+url = GeoRepository.GEO_REPOSITORY_URL.format(geo_repository_type,
+     '?keywords=[code]={}&includeWorld=true'.format(code))
+
+Notes:
+1) Which also does not download deprecated systems (note: I assume we don't want those - especially not without warning/explicitly though perhaps there is an argument to be made that deprecated systems can be in the OSDU reference data).
+2) The script would ideally check the returned  ""TotalResults"": 1.   If it is 0 then of course the code is not in there.  If it is >1 then this should never occur with properly formatted ""[code]="" request but why not check for that.  This avoids the instable ""pagesize=1"" method that forces 1 result (or 0) but not which.
+3) in python it is not necessary to use unicode or escape the brackets or equal sign but swagger returns as self.href the following:
+""href"": ""https://apps.epsg.org/api/v1/CoordRefSystem/?keywords=[code]%3D2671&includeWorld=true""
+4) the CoordRefSystem APIs do not have an ""/{id}/"" method and the ""[code]=number"" syntax is basically the way to achieve it and not a search for the number.  I confirmed this with Geomatics Solutions.",Bert Kampes,bert.kampes,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-13 23:58:19,2022-01-14 12:35:15,2022-01-14 12:35:15,,,,0,0
+95,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/95,Reservoir \ReferenceValues\Published in 23-M10-Schemas branch final re-check Jan132022,Closed,"I have done final re-check of 21 new reference-data types for Values + Descriptions in OSDU Community Data Definitions [23-M10-Schemas/ReferenceValues/Published](https://community.opengroup.org/osdu/data/data-definitions/-/tree/23-M10-Schemas/ReferenceValues/Published). Please find below my findings as I had previously looked into these being used by Reservoir:
+
+| Number | New Schema                                                | Findings                                                                                                                                                                                                                                                                                                                                                                              | Decision          |
+|--------|-----------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
+| 1      | reference-data--BoundaryRelationType:1.0.0                | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 2      | reference-data--CellShapeType:1.0.0                       | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 3      | reference-data--ColumnBasedTableType:1.0.0                | schema: A common colum storing values of a particular property kind. typo in Columns Property Description had been fixed; schema: A columns whose values are considered as keys/indices. in KeyColumns Property Description -> no change decision?                                                                                                                                    |                   |
+| 4      | reference-data--ColumnShapeType:1.0.0                     | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 5      | reference-data--DepositionGeometryType:1.0.0              | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 6      | reference-data--DomainType:1.0.0                          | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 7      | reference-data--FacetRole:1.0.0                           | remains OK but: reservoir condition Value's Description Linked to FacetType conditions: Indicates condition of how the property was acquired, e.g., reservoir conditions. (notice extra space typo between e.g., and before reservoir -> leave as-is?)                                                                                                                                |                   |
+| 8      | reference-data--FacetType:1.0.0                           | remains OK but: netgross Value's Description Indicates that the property is of kind net or gross, i.e., indicates that the spatial support of a property is averaged only over the net rock or all of the rock. rock or all of the rock. (is rock or all of the rock a repeat of net rock or all of the rock? re-verify with Alice or leave as-is?)                                   |                   |
+| 9      | reference-data--FaultThrowType:1.0.0                      | remains OK but: Strike-Slip Value vs. StrikeSlip Code -> leave as-is?                                                                                                                                                                                                                                                                                                                 |                   |
+| 10     | reference-data--FluidPhaseType:1.0.0                      | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 11     | reference-data--GeologicUnitShapeType:1.0.0               | remains OK but: Dune Value's Description Landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill (notice wind- -> suggest to use wind)                                                                                                                                                                                                |                   |
+| 12     | reference-data--IndexableElement:1.0.0                    | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 13     | reference-data--KDirectionType:1.0.0                      | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 14     | reference-data--OrderingCriteriaType:1.0.0                | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 15     | reference-data--PillarShapeType:1.0.0                     | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 16     | reference-data--RepresentationRole:1.0.0                  | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 17     | reference-data--RepresentationType:1.0.0                  | remains OK but: Point Set Value's Description 1D representation composed of a set of points (notice extra space typo between of and points); also, Graph 2D Value's Description A representation composed of connected edges. Similar as a polylineSet where the polylines are connected to each other. (notice polylineSet -> suggest to use Polyline Set as per Polyline Set Value) |                   |
+| 18     | reference-data--SequenceStratigraphicSchemaType:1.0.0     | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 19     | reference-data--SequenceStratigraphySurfaceType:1.0.0     | remains OK but: Maximum Flooding Vaue vs. MaximumFlooding Code -> leave as-is?                                                                                                                                                                                                                                                                                                        |                   |
+| 20     | reference-data--StratigraphicColumnValidityAreaType:1.0.0 | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |
+| 21     | reference-data--ValueChainStatusType:1.0.0                | remains OK                                                                                                                                                                                                                                                                                                                                                                            | no further action |",Junadi Junadi,junadi,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-14 00:15:54,2022-01-14 17:33:20,2022-01-14 10:16:19,M10,,DD::Reservoir,0,0
+96,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/96,Fix Typo in Resources folder,Closed,"'- [x] Rename folder Resources/ICSWSA to correct abbreviation Resources/ISCWSA
+
+Reported by @bert.kampes",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-16 17:38:56,2022-01-16 17:46:07,2022-01-16 17:46:07,M11,,DD::Reference Values,0,0
+97,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/97,InSAR Reference Values,Open,"InSAR Reference values
+- [ ] InSAR Application
+- [ ] InSAR Frequency Band
+- [ ] InSAR Image Mode
+- [ ] InSAR Polarisation
+- [ ] InSAR Processing Type
+- [ ] Satellite
+- [ ] Satellite Geometry",Chris Hough [BP],chough,Chris Hough [BP],chough,No,No,,2022-01-19 07:05:26,2022-01-19 07:49:40,,M11,,DD::Reference Values,0,0
+98,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/98,Reservoir-Well Integration,Open,Reference values required for the Reservoir-Well Integration work under schema#328.,Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-19 09:33:47,2022-01-19 09:35:07,,M11,,DD::Reference Values,0,0
