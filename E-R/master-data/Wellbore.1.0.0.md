@@ -13,6 +13,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Sample Records for the Usage Guide](../../Examples/WorkedExamples/_Guide/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
