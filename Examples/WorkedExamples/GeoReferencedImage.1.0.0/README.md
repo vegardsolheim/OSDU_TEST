@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-# Geo-References Images
+# Geo-Referenced Images
 
 For background see the [Wikipedia article about Geo-referencing](https://en.wikipedia.org/wiki/Georeferencing). It deals
 mainly with map references, i.e. images, which can be placed on a map (projection).
