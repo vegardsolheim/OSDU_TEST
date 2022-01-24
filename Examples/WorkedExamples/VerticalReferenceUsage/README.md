@@ -150,7 +150,7 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellOffshore example with <code>VerticalCRS::EPSG::5714</code> VerticalCRSID schema fragment</summary>
+<summary markdown="span">WellOffshore schema fragment example with <code>VerticalCRS::EPSG::5714</code> VerticalCRSID</summary>
 
 <OsduImportJSON>[WellOffshore example, Full record](Records/WellOffshore.json#only.data.VerticalMeasurements[0].VerticalCRSID)</OsduImportJSON>
 
