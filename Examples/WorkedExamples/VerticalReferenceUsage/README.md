@@ -96,9 +96,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellOffshore example record</summary>
+<summary markdown="span">Well offshore example record</summary>
 
-<OsduImportJSON>[WellOffshore example record](Records/WellOffshore.json)</OsduImportJSON>
+<OsduImportJSON>[Well offshore example record](Records/WellOffshore.json)</OsduImportJSON>
 
 ```json
 {
@@ -150,9 +150,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellOffshore schema fragment example with <code>VerticalCRS::EPSG::5714</code> VerticalCRSID</summary>
+<summary markdown="span">Well offshore schema fragment example with <code>VerticalCRS::EPSG::5714</code> VerticalCRSID</summary>
 
-<OsduImportJSON>[WellOffshore example, Full record](Records/WellOffshore.json#only.data.VerticalMeasurements[0].VerticalCRSID)</OsduImportJSON>
+<OsduImportJSON>[Well offshore example, Full record](Records/WellOffshore.json#only.data.VerticalMeasurements[0].VerticalCRSID)</OsduImportJSON>
 
 ```json
 {
@@ -168,9 +168,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore example record</summary>
+<summary markdown="span">Wellbore offshore example record</summary>
 
-<OsduImportJSON>[WellboreOffshore example record](Records/WellboreOffshore.json)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example record](Records/WellboreOffshore.json)</OsduImportJSON>
 
 ```json
 {
@@ -256,9 +256,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore schema fragment example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference for the VerticalMeasurementID</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference for the VerticalMeasurementID</summary>
 
-<OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[0].VerticalMeasurementID)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[0].VerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -274,9 +274,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore schema fragment example with <code>DF 25 m</code> as the Drill floor for the VerticalMeasurementID</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>DF 25 m</code> as the Drill floor for the VerticalMeasurementID</summary>
 
-<OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[1].VerticalMeasurementID)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[1].VerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -292,9 +292,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore schema fragment example with <code>SF 76.5 m</code> as the Seafloor for the VerticalMeasurementID</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>SF 76.5 m</code> as the Seafloor for the VerticalMeasurementID</summary>
 
-<OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2].VerticalMeasurementID)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2].VerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -310,9 +310,9 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore schema fragment example with <code>TD TVDVRS</code> as the TVDSS for the VerticalMeasurementID</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDVRS</code> as the TVDSS for the VerticalMeasurementID</summary>
 
-<OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3].VerticalMeasurementID)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3].VerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
@@ -327,15 +327,54 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreOffshore schema fragment example with <code>TD TVDZDP</code> as the TD from DF for the VerticalMeasurementID</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDZDP</code> as the TD from DF for the VerticalMeasurementID</summary>
 
-<OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4].VerticalMeasurementID)</OsduImportJSON>
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4].VerticalMeasurementID)</OsduImportJSON>
 
 ```json
 {
   "data": {
     "VerticalMeasurements": {
       "VerticalMeasurementID": "TD TVDZDP"
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">WellboreMarkerSet offshore schema fragment example referring to the <code>DF 25 m</code> Drill Floor <code>VerticalMeasurements</code> array element in the parent <code>Wellbore</code></summary>
+
+<OsduImportJSON>[WellboreMarkerSet offshore example, Full record](Records/WellboreMarkerOffshoreReferencingWellboreVR.json#only.data.VerticalMeasurement.VerticalReferenceID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "DF 25 m"
+    }
+  }
+}
+```
+</details>
+
+[WellboreMarkerSet](Records/WellboreMarkerOffshoreStandaloneVR.json)
+  a well marker set, which is independent of the parent `Wellbore`'s `VerticalMeasurements` array. Instead, it contains
+  a [different vertical reference point](Records/WellboreMarkerOffshoreStandaloneVR.json#L7) - with the same vertical
+  position as in the previous example.
+
+<details>
+
+<summary markdown="span">WellboreMarkerSet offshore schema fragment example with different vertical reference point</summary>
+
+<OsduImportJSON>[WellboreMarkerSet offshore example, Full record](Records/WellboreMarkerOffshoreStandaloneVR.json#only.data.VerticalMeasurement.VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalMeasurement": 27.5
     }
   }
 }
