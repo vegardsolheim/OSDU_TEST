@@ -3322,3 +3322,5 @@ Review
 * well construction intervals to earth modeling domain (interpretations of a reservoir)
 
 Previous attempts will be related to this one and formally closed.",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-19 09:26:48,2022-01-19 09:33:48,,M11,,"DD::Production,DD::Reservoir,DD::Well Delivery",0,0
+329,https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/329,Schema Usage Guide M11,Open,"Updates to the Schema Usage Guide for Milestone 11
+- [ ] Describe all system properties and their relationships to other system service (Compliance, Storage)",Thomas Gehrmann [SLB],gehrmann,Thomas Gehrmann [SLB],gehrmann,No,No,,2022-01-24 09:27:28,2022-01-24 09:27:28,,M11,,DD::Documentation,0,0

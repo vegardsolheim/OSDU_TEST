@@ -4,7 +4,7 @@ schema,326-seismic-earth-modeling-integration,Keith Wall,M11 Construction,Keep i
 schema,327-schema-composer-app-enhancement,Thomas Gehrmann,M11 script issue umbrella,Keep it,Existing
 schema,319-example-json-injection,Thomas Gehrmann,"M11 examples, guide",Keep it,Existing
 schema,321-vsp-support,Keith Wall,M11 Construction,Keep it,Existing
-schema,ProcessedInSar_CCUS,Chris Hough,M11 Construction,Associate to an issue?,Existing
+schema,ProcessedInSar_CCUS,Chris Hough,M11 Construction,Associate to an issue? [Chris] Happy to create an issue for this if required - Is this what is required for a every new data type?,Existing
 schema,328-reservoir-well-integration,Alice Chanvin / John Thibeaux,M11 Construction,Keep it,Existing
 schema,325-cosmetic-schema-issues,Thomas Gehrmann,M11 Construction,Keep it,Existing
 schema,274-aquifer,Alice Chanvin (Philippe Verney),M11 Construction,Keep it,Existing
@@ -19,7 +19,7 @@ schema,295-DrillingReasonType-Hierarchy,Kim Brosnan,(PPDM) M11 Construction,,Exi
 schema,200-reference-point,Thomas Gehrmann,Achive for 3D/1D re-usable positions,Salvage proposals,Existing
 schema,272-IsolatedInterval,John Thibeaux,"M10 consolidation (failed), acts as source for 328-reservoir-well-integration",Salvage proposals,Existing
 schema,keith_wall-master-patch-15270,Keith Wall,,,Existing
-schema,225-helicopter-resources-coordination,Ivar Sørheim,"Very out of date, waiting for Equinor/Shell validation.",,Existing
+schema,225-helicopter-resources-coordination,Ivar Soerheim,"Very out of date, waiting for Equinor/Shell validation.",,Existing
 schema,28-ZoneAttributes-Reservoir-WellboreIntervalProperties,Pierrick Gaudin (Ryan Jarvis),Should og into 328-reservoir-well-integration.,May be a Op Led proposal dropped at the wrong place - Pierrick to check with Ryan.,Existing
 schema,254-well-taxonomy,John Thibeaux,Should og into 328-reservoir-well-integration.,Finalize work and merge to master,Existing
 schema,186-core-analysis,Jenni LaRue,"appears to be a duplicate; CVX proposal, got combined with Shell donation 186-core-analysis-sample",merge with core analysis sample branch and remove,Existing
@@ -54,3 +54,4 @@ reference-values,49-materialtype-content,Linda Bragg / Thomas Gehrmann,Dead end 
 reference-values,percent-crusade,Thomas Gehrmann,,,Existing
 schema,master,Protected Branch,Protected Branch,Protected Branch,Existing
 reference-values,master,Protected Branch,Protected Branch,Protected Branch,Existing
+schema,329-schema-usage-guide-m11,Thomas Gehrmann,M11 Schema Usage Guide updates,Keep it,Existing
