@@ -314,6 +314,15 @@ The examples are based on the appendix C in
 
 <OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3].VerticalMeasurementID)</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurementID": "TD TVDVRS"
+    }
+  }
+}
+```
 </details>
 
 <details>
@@ -322,6 +331,15 @@ The examples are based on the appendix C in
 
 <OsduImportJSON>[WellboreOffshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4].VerticalMeasurementID)</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurementID": "TD TVDZDP"
+    }
+  }
+}
+```
 </details>
 
 ### Vertical Reference Chains
