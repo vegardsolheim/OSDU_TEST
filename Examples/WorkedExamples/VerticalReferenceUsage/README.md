@@ -362,11 +362,6 @@ The examples are based on the appendix C in
 
 </details>
 
-[WellboreMarkerSet](Records/WellboreMarkerOffshoreStandaloneVR.json)
-a well marker set, which is independent of the parent `Wellbore`'s `VerticalMeasurements` array. Instead, it contains
-a [different vertical reference point](Records/WellboreMarkerOffshoreStandaloneVR.json#L7) - with the same vertical
-position as in the previous example.
-
 <details>
 
 <summary markdown="span">WellboreMarkerSet offshore schema fragment example with different vertical reference point</summary>
