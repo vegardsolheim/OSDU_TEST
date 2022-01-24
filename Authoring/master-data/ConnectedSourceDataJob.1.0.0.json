@@ -77,7 +77,7 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
         },
-        "OnIngestionPartitionID": {
+        "OnIngestionDataPartitionID": {
           "type": "string",
           "title": "Partition ID",
           "description": "Consumer partition the incoming data will be placed in.",
@@ -106,7 +106,7 @@
               ],
               "SourceType": "OSDUCore",
               "Url": "https://www.tgs.com/osdu/indexSearch",
-              "SecuritySchemeName": "TGS_Main"
+              "SecuritySchemeName": "TGS account"
             },
             {
               "WorkflowTag": "INGEST",
@@ -123,7 +123,7 @@
               ],
               "SourceType": "null",
               "Url": "null",
-              "SecuritySchemaName": "null"
+              "SecuritySchemaName": "TGS account"
             }
           ],
           "x-osdu-attribution-authority": "The Open Group",
@@ -215,7 +215,10 @@
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
               }
-            }
+            },
+            "required": [
+              "SecuritySchemeName"
+            ]
           }
         },
         "OnIngestionLegalTags": {
@@ -262,7 +265,7 @@
         "Filter",
         "ConnectedSourceDataPartitionID",
         "ScheduleUTC",
-        "OnIngestionPartitionID"
+        "OnIngestionDataPartitionID"
       ]
     }
   ]

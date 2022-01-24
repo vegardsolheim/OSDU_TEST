@@ -1,5 +1,5 @@
 {
-  "x-osdu-license": "Copyright 2021, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
@@ -224,7 +224,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "ScopesKey": {
+                  "ScopesKeyName": {
                     "type": "string",
                     "title": "Secret key for Scopes",
                     "description": "Key for obtaining the space-delimited scopes list for use in OAuth2 flows from the secret repository",
@@ -241,7 +241,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "ClientSecretKey": {
+                  "ClientSecretKeyName": {
                     "type": "string",
                     "title": "Client Secret",
                     "description": "Key for obtaining the client secret for use in OAuth2 flows from the secret repository",
@@ -259,7 +259,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "RefreshTokenKey": {
+                  "RefreshTokenKeyName": {
                     "type": "string",
                     "title": "Secret key for Refresh token",
                     "description": "Key for obtaining a refresh token from the secret repository",
@@ -268,7 +268,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "AccessTokenKey": {
+                  "AccessTokenKeyName": {
                     "type": "string",
                     "title": "Secret key for Access token",
                     "description": "Key for obtaining an access token from the secret repository",
@@ -277,7 +277,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "APIKeyKey": {
+                  "APIKeyKeyName": {
                     "type": "string",
                     "title": "Secret key for API key",
                     "description": "Key for obtaining an API key from the secret repository",
@@ -286,7 +286,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "UsernameKey": {
+                  "UsernameKeyName": {
                     "type": "string",
                     "title": "Secret key for Username",
                     "description": "Key for obtaining Username from the secret repository",
@@ -295,7 +295,7 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "PasswordKey": {
+                  "PasswordKeyName": {
                     "type": "string",
                     "title": "Secret key for Password",
                     "description": "Key for obtaining Password from the secret repository",
@@ -316,8 +316,7 @@
                 },
                 "required": [
                   "Name",
-                  "TypeID",
-                  "SecretRepoUrl"
+                  "TypeID"
                 ]
               }
             },
