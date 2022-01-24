@@ -33,6 +33,9 @@ class CsvReader(object):
         self.__data = result
         return result
 
+    def get_report_date(self) -> str:
+        return os.path.splitext(os.path.basename(self.__path))[0][-10:]
+
     def save(self):
         path = self.__path
         with open(path, 'w', newline='') as csv_file:
@@ -97,6 +100,26 @@ class BranchResponsibilities(CsvReader):
         self.set_value(row_key, key, state)
 
 
+class ProgressInterface(object):
+    WIDGET = None
+    COUNT = 0
+
+    @staticmethod
+    def set_widget(progress, max_count: int):
+        ProgressInterface.WIDGET = progress
+        ProgressInterface.WIDGET.SetRange(max_count)
+
+    @staticmethod
+    def increment() -> bool:
+        ProgressInterface.COUNT += 1
+        ProgressInterface.WIDGET.Update(ProgressInterface.COUNT)
+        return ProgressInterface.WIDGET.WasCancelled()
+
+    @staticmethod
+    def was_cancelled():
+        return ProgressInterface.WIDGET.WasCancelled()
+
+
 class LocalRepo(object):
     QUICK = False
 
@@ -152,6 +175,17 @@ class LocalRepo(object):
         return ['Repo', 'Branch', 'Branch Status', 'Last Author', 'Last Commit', 'Issue', 'Issue Status',
                 'Issue Author', 'Owner', 'Purpose', 'Action']
 
+    def remote_branch_count(self) -> int:
+        n = 0
+        for remote in self.repo.remotes:
+            master_commit = None
+            for branch in remote.refs:
+                if branch.name.split('/')[-1] == 'master':
+                    master_commit = branch.commit
+            for branch in remote.refs:
+                n += self.__compute_number_of_commits_to_test(branch.commit, master_commit)
+        return n
+
     def report_remote_branches(self, responsibilities: BranchResponsibilities, issues: IssuesReport):
         columns = self.report_columns()
         all_branches = {}
@@ -182,6 +216,8 @@ class LocalRepo(object):
             if branch not in all_branches.keys():
                 responsibilities.set_branch_deleted_state(repo_name, branch, 'Deleted')
         lines = ['# "{}" Repository Branch Status'.format(repo_name), '',
+                 '* Issues Report date {}'.format(issues.get_report_date()),
+                 '* Branch Report date {}'.format(datetime.datetime.utcnow().isoformat()), '',
                  self.__format_row(columns),
                  self.__format_row(['---' for i in range(len(columns))])]
         for key in sorted(all_branches.keys(), key=str.casefold):
@@ -211,6 +247,10 @@ class LocalRepo(object):
     def __link_fmt() -> str:
         return '[{}]({})'
 
+    def __compute_number_of_commits_to_test(self, b_commit, m_commit) -> int:
+        commit_range = f"{b_commit}...{m_commit}"
+        return len(list(self.repo.iter_commits(commit_range)))
+
     def __compute_staleness(self, b_commit, m_commit, branch_name):
         commit_range = f"{b_commit}...{m_commit}"
         results = list(self.repo.iter_commits(commit_range))
@@ -221,6 +261,8 @@ class LocalRepo(object):
             return str(len(results))
         for commit in results:
             nrv = str(commit.name_rev).split(' ')[-1].split('/')[-1].split('~')[0]
+            if ProgressInterface.increment():
+                break
             if branch_name == nrv:
                 ahead += 1
             else:
@@ -237,14 +279,16 @@ class BranchStatusReport(object):
         self.schema_repo_path = schema_repo_path
         self.ref_values_repo_path = ref_values_repo_path
 
-    def report(self):
+    def report(self, progress):
         responsibilities = BranchResponsibilities()
         issues = IssuesReport('schema')
         schema_repo = LocalRepo(self.schema_repo_path)
+        ref_values_repo = LocalRepo(self.ref_values_repo_path)
+        max_branches = schema_repo.remote_branch_count() + ref_values_repo.remote_branch_count()
+        ProgressInterface.set_widget(progress, max_branches)
         lines = schema_repo.report_remote_branches(responsibilities, issues)
         lines.extend(['', ''])
         issues = IssuesReport('schema')
-        ref_values_repo = LocalRepo(self.ref_values_repo_path)
         lines.extend(ref_values_repo.report_remote_branches(responsibilities, issues))
         md_path = os.path.join(Constants.SCHEMA_ROOT, '_doc', 'GitLabBranches', 'README.md')
         Utility.save_md(lines, md_path)

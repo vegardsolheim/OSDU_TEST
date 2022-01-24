@@ -192,8 +192,7 @@ class OsduApp(wx.Frame):
         functions_menu.AppendSeparator()
         m_widget = functions_menu.Append(wx.ID_ANY, 'Create Remote Branch Report',
                                          'Create Remote Branch Report.\n')
-        bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
-        self.__populate_widget_function_lookup(m_widget, bsr.report,
+        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
                                                'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
         self.SetMenuBar(menu_bar)
@@ -434,6 +433,12 @@ class OsduApp(wx.Frame):
                                                              datetime.datetime.now(tz=get_localzone()).isoformat()))
         else:
             Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+
+    def __branch_report(self):
+        bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
+        with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
+                               style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
+            bsr.report(progress)
 
     @staticmethod
     def launch_app(arguments=None):

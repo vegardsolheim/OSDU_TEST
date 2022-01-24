@@ -1,7 +1,7 @@
 # "schema" Repository Branch Status
 
 * Issues Report date 2022-01-24
-* Branch Report date 2022-01-24T10:06:32.116739
+* Branch Report date 2022-01-24T13:07:03.813926
 
 | Repo | Branch | Branch Status | Last Author | Last Commit | Issue | Issue Status | Issue Author | Owner | Purpose | Action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@
 | schema | [keith_wall-master-patch-15270](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/keith_wall-master-patch-15270) | -1093 +1 | Keith Wall | 2021-10-31T23:22:32+00:00 | - | - | - | Keith Wall |  |  |
 | schema | [master](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/master) | -0 +0 | Stuart Donaldson | 2022-01-21T15:16:48+00:00 | - | - | - | Protected Branch | Protected Branch | Protected Branch |
 | schema | [OpenDES_Archive](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/OpenDES_Archive) | -2354 +22 | Thomas Gehrmann | 2020-02-13T08:33:56+01:00 | - | - | - | Pierrick Gaudin |  | Review and move content to document repository if necessary, then deprecate |
-| schema | [ProcessedInSar_CCUS](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/ProcessedInSar_CCUS) | -21 +10 | Thomas Gehrmann | 2022-01-19T20:47:53+01:00 | - | - | - | Chris Hough | M11 Construction | Associate to an issue? |
+| schema | [ProcessedInSar_CCUS](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/ProcessedInSar_CCUS) | -21 +10 | Thomas Gehrmann | 2022-01-19T20:47:53+01:00 | - | - | - | Chris Hough | M11 Construction | Associate to an issue? [Chris] Happy to create an issue for this if required - Is this what is required for a every new data type? |
 | schema | [R1_Archive](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/R1_Archive) | -2264 +0 | James Pipe | 2020-02-07T15:48:01-05:00 | - | - | - | Pierrick Gaudin | back up of R1 release | Deprecate - enough subsequent versions have been preserved as tags |
 | schema | [R2_Archive](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/R2_Archive) | -1931 +1 | Thomas Gehrmann | 2020-05-04T16:57:50+02:00 | - | - | - | Pierrick Gaudin | back up of R2 release | Deprecate - enough subsequent versions have been preserved as tags |
 | schema | [SDU_Archive](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/tree/SDU_Archive) | -2526 +30 | Doug Gregory | 2019-11-06T20:55:55+00:00 | - | - | - | Pierrick Gaudin |  | Deprecate - original SDU contributions have been fully incorporated |
@@ -48,7 +48,7 @@
 # "reference-values" Repository Branch Status
 
 * Issues Report date 2022-01-24
-* Branch Report date 2022-01-24T10:08:00.896012
+* Branch Report date 2022-01-24T13:08:57.178435
 
 | Repo | Branch | Branch Status | Last Author | Last Commit | Issue | Issue Status | Issue Author | Owner | Purpose | Action |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
