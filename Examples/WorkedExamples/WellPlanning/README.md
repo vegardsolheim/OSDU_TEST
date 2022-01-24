@@ -99,7 +99,7 @@ place. An example WellboreArchitecture file can be found [here](./master-data/We
 
 This object contains the markers that are of interest to the planned well path. In the worked example there are a total
 of 12 markers defined which appear in the WellboreMarkerSet. An example WellboreMarkerSet can be
-found [here](./master-data/WellboreMarkerSet.json).
+found [here](./work-product-component/WellboreMarkerSet.json).
 
 # SideCar objects
 
