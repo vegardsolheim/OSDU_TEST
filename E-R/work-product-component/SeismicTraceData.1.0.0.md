@@ -227,6 +227,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicTraceDataID[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
