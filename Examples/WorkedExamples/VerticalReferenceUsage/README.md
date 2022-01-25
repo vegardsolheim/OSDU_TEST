@@ -346,7 +346,7 @@ The examples are based on the appendix C in
 
 <details>
 
-<summary markdown="span">WellboreMarkerSet offshore schema fragment example referring to the <code>DF 25 m</code> Drill Floor <code>VerticalMeasurements</code> array element in the parent <code>Wellbore</code></summary>
+<summary markdown="span">WellboreMarkerSet offshore schema fragment example, which refers through the parent <code>`Wellbore`</code> to the to the <code>DF 25 m</code> named element in the <code>VerticalMeasurements</code> array</summary>
 
 <OsduImportJSON>[WellboreMarkerSet offshore example, Full record](Records/WellboreMarkerOffshoreReferencingWellboreVR.json#only.data.VerticalMeasurement.VerticalReferenceID)</OsduImportJSON>
 
