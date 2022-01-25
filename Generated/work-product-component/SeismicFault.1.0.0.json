@@ -161,9 +161,9 @@
                 }
               ]
             },
-            "SeismiLineGeometryIDs": {
+            "SeismicLineGeometryIDs": {
               "type": "array",
-              "title": "Seismic Line Geometry Ids",
+              "title": "Seismic Line Geometry IDs",
               "description": "The list of explicit 2D seismic line geometries overriding any definitions inferred from Seismic2DInterpretationSet. If empty and Seismic2DInterpretationSetID is populated, Seismic2DInterpretationSet.SeismicLineGeometries[].SeismicLineGeometryID apply.",
               "items": {
                 "type": "string"

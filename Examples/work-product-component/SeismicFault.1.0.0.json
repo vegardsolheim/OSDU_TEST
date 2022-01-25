@@ -326,8 +326,8 @@
     ],
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "SeismiLineGeometryIDs": [
-      "Example SeismiLineGeometryIDs"
+    "SeismicLineGeometryIDs": [
+      "Example SeismicLineGeometryIDs"
     ],
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
