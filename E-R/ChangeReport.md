@@ -401,3 +401,19 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 
 1. **Earth Modeling/Reservoir**
    1. Changes to property descriptions of [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
+
+# Snapshot 2022-01-25
+
+1. **New Schemas for Earth Modeling/Reservoir**<br> 
+   Adds support for aquifer. For now, it only allows aquifer to be defined as a numerical one on an IJK Grid Representation.
+    1. `abstract`
+       1. [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](./abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)
+    2. `reference-data`
+       1. [`osdu:wks:reference-data--IjkCellFace:1.0.0`](./reference-data/IjkCellFace.1.0.0.md)
+    3. `work-product-component`
+       1. [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](./work-product-component/AquiferInterpretation.1.0.0.md)
+       2. [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](./work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)
+2. **Schema Changes for Earth Modeling/Reservoir**<br> 
+    Allow a representation to reference an AquiferInterpretation which is important in case of IjkGridNumericalAquiferRepresentation.
+    1. `abstract`
+       1. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
