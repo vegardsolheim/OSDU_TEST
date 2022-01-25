@@ -467,6 +467,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--GeologicUnitShapeType:1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--GeologicalFormation:1.0.0](reference-data/GeologicalFormation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--HeaderKeyName:1.0.0](reference-data/HeaderKeyName.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IjkCellFace:1.0.0](reference-data/IjkCellFace.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--IndexableElement:1.0.0](reference-data/IndexableElement.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--KDirectionType:1.0.0](reference-data/KDirectionType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -622,6 +623,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.Parameters[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.Parameters[].Keys[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](work-product-component/Activity.1.0.0.md)|data.SoftwareSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](work-product-component/AquiferInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](work-product-component/ColumnBasedTable.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -688,6 +692,12 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--HorizonInterpretation:1.0.0](work-product-component/HorizonInterpretation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.SingleCellAquiferSet[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0](work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|data.ConnectionSet[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--IjkGridRepresentation:1.0.0](work-product-component/IjkGridRepresentation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--IjkGridRepresentation:1.0.0](work-product-component/IjkGridRepresentation.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--IjkGridRepresentation:1.0.0](work-product-component/IjkGridRepresentation.1.0.0.md)|data.LineageAssertions[]|flattened|-|
