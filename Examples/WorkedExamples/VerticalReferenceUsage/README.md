@@ -385,12 +385,86 @@ The examples are based on the appendix C in
 The following chains are constructed:
 
 1. [`DF 25 m`](Records/WellboreOffshore.json#L18) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10)
+
+<details>
+
+<summary markdown="span">Wellbore offshore schema fragment example with <code>DF 25 m</code> Drill floor</summary>
+
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "DF 25 m",
+        "VerticalMeasurement": 25.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Wellbore offshore schema fragment example with <code>MSL EPSG:5714</code> Mean Sea Level height reference</summary>
+
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "MSL EPSG:5714",
+        "VerticalMeasurement": 0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      }
+    ]
+  }
+}
+```
+</details>
+
 1. [`SF 76.5 m`](Records/WellboreOffshore.json#L26) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - this
    is an invented number, not found in the figure above
+
+<details>
+
+<summary markdown="span">Wellbore offshore schema fragment example with <code>SF 76.5 m</code> Seafloor</summary>
+
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2])</OsduImportJSON>
+
+</details>
+
 1. [`TD TVDVRS`](Records/WellboreOffshore.json#L34) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total
    Depth TVD below MSL
+
+<details>
+
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDVRS</code> TVDSS</summary>
+
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3])</OsduImportJSON>
+
+</details>
+
 1. [`TD TVDZDP`](Records/WellboreOffshore.json#L42) &rarr; [`DF 25 m`](Records/WellboreOffshore.json#L17)
    &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total Depth TVD below DF
+
+<details>
+
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDZDP</code> TD from DF</summary>
+
+<OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4])</OsduImportJSON>
+
+</details>
 
 ## Onshore Example
 
