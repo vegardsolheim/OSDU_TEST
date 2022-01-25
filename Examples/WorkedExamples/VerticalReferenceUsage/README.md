@@ -408,6 +408,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 <details>
@@ -431,6 +432,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 2. [`SF 76.5 m`](Records/WellboreOffshore.json#L26) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - this
@@ -458,6 +460,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 3. [`TD TVDVRS`](Records/WellboreOffshore.json#L34) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total
@@ -485,6 +488,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 4. [`TD TVDZDP`](Records/WellboreOffshore.json#L42) &rarr; [`DF 25 m`](Records/WellboreOffshore.json#L17)
@@ -512,6 +516,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 ## Onshore Example
@@ -525,19 +530,177 @@ The following chains are constructed:
   CoordinateReferenceSystem record describing Mean Sea Level Height for the North American Vertical Datum of 1988 (
   vertical reference surface VRS in the figure above). <br> `GL 984.3 ft` is defining the well's reference point WRP.
   This reference is also expressed as absolute reference.
+
+<details>
+
+<summary markdown="span">Well onshore example record</summary>
+
+<OsduImportJSON>[Well onshore example record](Records/WellOnshore.json)</OsduImportJSON>
+
+```json
+{
+  "id": "partition-id:master-data--Well:WellOnshore-1",
+  "kind": "osdu:wks:master-data--Well:1.0.0",
+  "data": {
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "NAVD88 EPSG:5703",
+        "VerticalMeasurement": 0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+      },
+      {
+        "VerticalMeasurementID": "GL 984.3 ft",
+        "VerticalMeasurement": 984.3,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:ft:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+      }
+    ]
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "VerticalMeasurements[].VerticalMeasurement"
+      ]
+    }
+  ],
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  }
+}
+```
+
+</details>
+
 * [Wellbore](Records/WellboreOffshore.json)
   contains a list of vertical depths, some of them reusable by work-product-components.
     1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
        reference as in the parent well (VRS in the figure above).
+
+<details>
+
+<summary markdown="span">Wellbore onshore schema fragment example with <code>NAVD88 EPSG:5703</code> NADV88 height reference as in the parent well</summary>
+
+<OsduImportJSON>[Wellbore onshore example record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[0].VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurement": 0
+    }
+  }
+}
+```
+
+</details>
+
     1. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
+
+<details>
+
+<summary markdown="span">Wellbore onshore schema fragment example with <code>GL 300 m</code> Ground Level</summary>
+
+<OsduImportJSON>[Wellbore onshore example record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[1].VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurement": 300.0
+    }
+  }
+}
+```
+
+</details>
+
     1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
+
+<details>
+
+<summary markdown="span">Wellbore onshore schema fragment example with <code>RT 10 m</code> Rotary Table</summary>
+
+<OsduImportJSON>[Wellbore onshore example record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[2].VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurement": 10.0
+    }
+  }
+}
+```
+</details>
+
     1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
+
+<details>
+
+<summary markdown="span">Wellbore onshore schema fragment example with <code>TD TVDVRS</code> TD from VRS</summary>
+
+<OsduImportJSON>[Wellbore onshore example record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[3].VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurement": 1200.0
+    }
+  }
+}
+```
+</details>
+
     1. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
+
+<details>
+
+<summary markdown="span">Wellbore onshore schema fragment example with <code>TD TVDZDP</code> TD from RT</summary>
+
+<OsduImportJSON>[Wellbore onshore example record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[4].VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurements": {
+      "VerticalMeasurement": 1510.0
+    }
+  }
+}
+```
+</details>
 
 ### Vertical Reference Chains
 
 1. [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr; [`GL 300 m`](Records/WellboreOnshore.json#L19)
    &rarr; absolutely referencing CRS `EPSG:5703`
+
+
+
 1. [`TD TVDVRS`](Records/WellboreOnshore.json#L35) &rarr; [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - TVDSS
 1. [`TD TVDZDP`](Records/WellboreOnshore.json#L43) &rarr; [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr;
    [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - Total Depth TVD below RT
