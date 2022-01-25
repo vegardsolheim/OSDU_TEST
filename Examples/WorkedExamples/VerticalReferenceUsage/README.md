@@ -442,6 +442,22 @@ The following chains are constructed:
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2])</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "SF 76.5 m",
+        "VerticalMeasurement": 76.5,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MLS:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      }
+    ]
+  }
+}
+```
 </details>
 
 1. [`TD TVDVRS`](Records/WellboreOffshore.json#L34) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total
@@ -453,6 +469,22 @@ The following chains are constructed:
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3])</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "TD TVDVRS",
+        "VerticalMeasurement": 1300.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "MSL EPSG:5714"
+      }
+    ]
+  }
+}
+```
 </details>
 
 1. [`TD TVDZDP`](Records/WellboreOffshore.json#L42) &rarr; [`DF 25 m`](Records/WellboreOffshore.json#L17)
@@ -464,6 +496,22 @@ The following chains are constructed:
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4])</OsduImportJSON>
 
+```json
+{
+  "data": {
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "TD TVDZDP",
+        "VerticalMeasurement": 1325.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceID": "DF 25 m"
+      }
+    ]
+  }
+}
+```
 </details>
 
 ## Onshore Example
