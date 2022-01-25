@@ -385,10 +385,16 @@ The examples are based on the appendix C in
 The following chains are constructed:
 
 1. [`DF 25 m`](Records/WellboreOffshore.json#L18) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10)
+1. [`SF 76.5 m`](Records/WellboreOffshore.json#L26) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - this
+   is an invented number, not found in the figure above
+1. [`TD TVDVRS`](Records/WellboreOffshore.json#L34) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total
+   Depth TVD below MSL
+1. [`TD TVDZDP`](Records/WellboreOffshore.json#L42) &rarr; [`DF 25 m`](Records/WellboreOffshore.json#L17)
+   &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total Depth TVD below DF
 
 <details>
 
-<summary markdown="span">Wellbore offshore schema fragment example with <code>DF 25 m</code> Drill floor and <code>MSL EPSG:5714</code> Mean Sea Level height reference</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>DF 25 m</code> Drill floor and <code>MSL EPSG:5714</code> Mean Sea Level height reference chain</summary>
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[1])</OsduImportJSON>
 
@@ -411,12 +417,9 @@ The following chains are constructed:
 
 </details>
 
-2. [`SF 76.5 m`](Records/WellboreOffshore.json#L26) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - this
-   is an invented number, not found in the figure above
-
 <details>
 
-<summary markdown="span">Wellbore offshore schema fragment example with <code>SF 76.5 m</code> Seafloor</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>SF 76.5 m</code> Seafloor and <code>MSL EPSG:5714</code> Mean Sea Level height reference chain</summary>
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2])</OsduImportJSON>
 
@@ -439,12 +442,9 @@ The following chains are constructed:
 
 </details>
 
-3. [`TD TVDVRS`](Records/WellboreOffshore.json#L34) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total
-   Depth TVD below MSL
-
 <details>
 
-<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDVRS</code> TVDSS</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDVRS</code> TVDSS and <code>MSL EPSG:5714</code> Mean Sea Level height reference chain</summary>
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3])</OsduImportJSON>
 
@@ -467,12 +467,9 @@ The following chains are constructed:
 
 </details>
 
-4. [`TD TVDZDP`](Records/WellboreOffshore.json#L42) &rarr; [`DF 25 m`](Records/WellboreOffshore.json#L17)
-   &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total Depth TVD below DF
-
 <details>
 
-<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDZDP</code> TD from DF</summary>
+<summary markdown="span">Wellbore offshore schema fragment example with <code>TD TVDZDP</code> TD from DF and <code>DF 25 m</code> Drill Floor and <code>MSL EPSG:5714</code> Mean Sea Level height reference chain</summary>
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4])</OsduImportJSON>
 
@@ -573,7 +570,7 @@ The following chains are constructed:
 * [Wellbore](Records/WellboreOffshore.json) contains a list of vertical depths, some of them reusable by
   work-product-components.
     1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
-    reference as in the parent well (VRS in the figure above).
+       reference as in the parent well (VRS in the figure above).
     1. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
     1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
     1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
@@ -696,6 +693,7 @@ The following chains are constructed:
   }
 }
 ```
+
 </details>
 
 2. [`TD TVDVRS`](Records/WellboreOnshore.json#L35) &rarr; [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - TVDSS
@@ -723,6 +721,7 @@ in the parent well chain</summary>
   }
 }
 ```
+
 </details>
 
 3. [`TD TVDZDP`](Records/WellboreOnshore.json#L43) &rarr; [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr;
@@ -750,4 +749,5 @@ in the parent well chain</summary>
   }
 }
 ```
+
 </details>
