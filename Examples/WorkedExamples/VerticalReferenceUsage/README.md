@@ -503,6 +503,14 @@ The following chains are constructed:
   CoordinateReferenceSystem record describing Mean Sea Level Height for the North American Vertical Datum of 1988 (
   vertical reference surface VRS in the figure above). <br> `GL 984.3 ft` is defining the well's reference point WRP.
   This reference is also expressed as absolute reference.
+* [Wellbore](Records/WellboreOffshore.json) contains a list of vertical depths, some of them reusable by
+  work-product-components.
+    1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
+       reference as in the parent well (VRS in the figure above).
+    1. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
+    1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
+    1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
+    1. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
 
 <details>
 
@@ -566,15 +574,6 @@ The following chains are constructed:
 ```
 
 </details>
-
-* [Wellbore](Records/WellboreOffshore.json) contains a list of vertical depths, some of them reusable by
-  work-product-components.
-    1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
-       reference as in the parent well (VRS in the figure above).
-    1. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
-    1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
-    1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
-    1. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
 
 <details>
 
@@ -670,6 +669,9 @@ The following chains are constructed:
 
 1. [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr; [`GL 300 m`](Records/WellboreOnshore.json#L19)
    &rarr; absolutely referencing CRS `EPSG:5703`
+1. [`TD TVDVRS`](Records/WellboreOnshore.json#L35) &rarr; [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - TVDSS
+1. [`TD TVDZDP`](Records/WellboreOnshore.json#L43) &rarr; [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr;
+   [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - Total Depth TVD below RT
 
 <details>
 
@@ -696,8 +698,6 @@ The following chains are constructed:
 
 </details>
 
-2. [`TD TVDVRS`](Records/WellboreOnshore.json#L35) &rarr; [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - TVDSS
-
 <details>
 
 <summary markdown="span">Wellbore onshore schema fragment example with <code>TD TVDVRS</code> TVDSS and <code>NAVD88 EPSG:5703</code> NADV88 height reference as
@@ -723,9 +723,6 @@ in the parent well chain</summary>
 ```
 
 </details>
-
-3. [`TD TVDZDP`](Records/WellboreOnshore.json#L43) &rarr; [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr;
-   [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - Total Depth TVD below RT
 
 <details>
 
