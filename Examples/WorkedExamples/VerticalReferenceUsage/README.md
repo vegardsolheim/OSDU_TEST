@@ -572,9 +572,12 @@ The following chains are constructed:
 
 * [Wellbore](Records/WellboreOffshore.json) contains a list of vertical depths, some of them reusable by
   work-product-components.
-
-1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
-   reference as in the parent well (VRS in the figure above).
+    1. The root element is [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11), which represents the NADV88 height
+    reference as in the parent well (VRS in the figure above).
+    1. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
+    1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
+    1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
+    1. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
 
 <details>
 
@@ -594,8 +597,6 @@ The following chains are constructed:
 
 </details>
 
-2. Ground Level [`GL 300 m`](Records/WellboreOnshore.json#L19) (WRP in the figure above).
-
 <details>
 
 <summary markdown="span">Wellbore onshore schema fragment example with <code>GL 300 m</code> Ground Level</summary>
@@ -613,8 +614,6 @@ The following chains are constructed:
 ```
 
 </details>
-
-3. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
 
 <details>
 
@@ -634,8 +633,6 @@ The following chains are constructed:
 
 </details>
 
-4. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
-
 <details>
 
 <summary markdown="span">Wellbore onshore schema fragment example with <code>TD TVDVRS</code> TD from VRS</summary>
@@ -653,8 +650,6 @@ The following chains are constructed:
 ```
 
 </details>
-
-5. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
 
 <details>
 
