@@ -137,6 +137,7 @@ abstract class "AbstractIjkGridFlowSimulationBoundaryConnection" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    class "GeoPoliticalEntityType" <<reference-data>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
