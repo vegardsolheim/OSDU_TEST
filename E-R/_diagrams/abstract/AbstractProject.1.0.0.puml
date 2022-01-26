@@ -128,6 +128,7 @@ abstract class "AbstractProject" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
    class "Currency" <<reference-data>>
    "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"

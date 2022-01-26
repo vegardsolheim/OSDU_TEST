@@ -99,6 +99,7 @@ class "ChronoStratigraphy" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ChronoStratigraphy" *-- "1" "AbstractReferenceType" : "allOf"
    class "ChronoStratigraphy" <<reference-data>>
    "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"

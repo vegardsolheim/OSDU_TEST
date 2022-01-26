@@ -99,6 +99,7 @@ class "RiskSubCategory" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "RiskSubCategory" *-- "1" "AbstractReferenceType" : "allOf"
    class "RiskCategory" <<reference-data>>
    "RiskSubCategory" --> "1" "RiskCategory" : "RiskCategoryID"
