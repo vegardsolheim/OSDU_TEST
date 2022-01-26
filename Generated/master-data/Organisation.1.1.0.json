@@ -151,7 +151,7 @@
             "ParentOrganisationID": {
               "type": "string",
               "title": "Parent Organisation ID",
-              "description": "If populated, the current Organisation is a sub-organisation or a department in an organisation.",
+              "description": "If populated, this is the parent organisation of the current organisation.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
