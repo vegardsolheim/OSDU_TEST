@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 274-aquifer-bis</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 322-build-parent-child-relationship-within-organization-data-type</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-01-14 10:33:27+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|f6208166f3ddb21b473f722dce3d27283946fee1|_To be updated manually when publishing to the community repository._|
@@ -125,13 +125,14 @@
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--FluidsProgram:1.0.0`](../master-data/FluidsProgram.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|Changes: Differences: Different values for items.description; <br />Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../master-data/GeoPoliticalEntity.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](../master-data/PlannedCementJob.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](../master-data/Play.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Prospect:1.0.0`](../master-data/Prospect.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -440,17 +441,18 @@
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractRepresentation:1.0.0`](../abstract/AbstractRepresentation.1.0.0.md)|Changes: Differences: Different values for InterpretationID.pattern; <br />Different array length; current schema 10, baseline 9|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|Changes: Differences: Different values for items.description; <br />Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md)|Changes: Differences: Different values for items.description; <br />Different values for BooleanColumn.description; <br />Different values for IntegerColumn.description; <br />Different values for NumberColumn.description; <br />Different values for StringColumn.description|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 4**
+**Number of new Schemas: 5**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](../abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](../work-product-component/AquiferInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|

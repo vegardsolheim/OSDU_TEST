@@ -142,6 +142,7 @@ abstract class "AbstractWPCActivity" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
    "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
    abstract class "AbstractPropertyType" <<abstract>>
