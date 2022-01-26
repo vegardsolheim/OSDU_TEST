@@ -24,6 +24,10 @@ class ReferenceValueExamples(object):
         ReferenceValueExamples.INITIALIZED = True
 
     @staticmethod
+    def reset():
+        ReferenceValueExamples.INITIALIZED = False
+
+    @staticmethod
     def __find_manifest_files(path: str) -> list:
         all_files = Utility.find_files(directory_parts=None, root=path, search_expression='*.json')
         files = ['', '']

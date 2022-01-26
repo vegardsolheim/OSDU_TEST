@@ -11,12 +11,10 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 class WorkedExamples(object):
     """This class is responsible to create an inventory of example records and README.md.
     The records are then subject to validation"""
-    INVENTORY_JSON = 'WorkedExamplesInventory.json'
     README = 'README.md'
     RECORDS = 'records'
     READMES = 'readmes'
     INVENTORY = None
-    INVENTORY_PATH = os.path.join(Constants.SCHEMA_ROOT, *Constants.WORKED_EXAMPLES_FOLDER, INVENTORY_JSON)
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
     ENTITY_TYPE_TO_MD = {} # EntityTypeToMarkdown()
 
@@ -28,7 +26,11 @@ class WorkedExamples(object):
         self.__get_all_mds()
         self.__get_all_json()
         self.__sort_readme_references()
-        Utility.save_json(self.kinds, self.INVENTORY_PATH, sort_keys=True)
+        WorkedExamples.INVENTORY = self.kinds
+
+    @staticmethod
+    def reset():
+        WorkedExamples.INVENTORY = None
 
     def __get_all_mds(self):
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
@@ -97,9 +99,7 @@ class WorkedExamples(object):
             kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
         result = []
         if WorkedExamples.INVENTORY is None:
-            if not os.path.isfile(WorkedExamples.INVENTORY_PATH):
-                WorkedExamples()
-            WorkedExamples.INVENTORY = Utility.load_json(WorkedExamples.INVENTORY_PATH)
+            WorkedExamples()
         if kind in WorkedExamples.INVENTORY:
             readmes = WorkedExamples.INVENTORY[kind].get(WorkedExamples.READMES)
             for r in readmes:

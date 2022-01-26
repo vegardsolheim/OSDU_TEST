@@ -19,6 +19,7 @@ from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.WorkedExamples import WorkedExamples
 
 
 class ErAnalyzerArguments(object):
@@ -105,6 +106,7 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
+        WorkedExamples.reset()  # reset, re-create inventory
         do_reporting = True
         count = 0
         while do_reporting:
