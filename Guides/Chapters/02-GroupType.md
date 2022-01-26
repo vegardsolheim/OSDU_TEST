@@ -233,12 +233,29 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product--WorkProduct schema fragment example</summary>
 
-<OsduImportJSON>[work-product--WorkProduct, Full record](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.SpatialPoint.AsIngestedCoordinates)</OsduImportJSON>
+<OsduImportJSON>[work-product--WorkProduct, Full record](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.BusinessActivities)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "SpatialPoint": {
+    "BusinessActivities": [
+      "Example BusinessActivities"
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">work-product-component--WellLog schema fragment example</summary>
+
+<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialArea.AsIngestedCoordinates)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialArea": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
         "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS.SLB.32021.15851:",
@@ -276,49 +293,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
           12345.6,
           12345.6,
           12345.6
-        ]
-      }
-    }
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span">work-product-component--WellLog schema fragment example</summary>
-
-<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialArea.AsIngestedCoordinates.features)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "SpatialArea": {
-      "AsIngestedCoordinates": {
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "properties": {},
-            "geometry": {
-              "type": "AnyCrsPoint",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
-          }
         ]
       }
     }
