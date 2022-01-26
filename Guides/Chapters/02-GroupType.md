@@ -46,8 +46,8 @@ some characteristics:
   This means that the object is versioned while its identity remains the same.
 
 - The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition); refer
-  to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a
-  list of current entities
+  to Section 4.3.2 of the *OSDU Technical Standard* (
+  see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a list of current entities
 
 ## 2.2 Reference Data
 
@@ -59,7 +59,8 @@ exist outside a company’s business processes. They have the following characte
 - The catalog of objects grows very slowly
 - They are often “type” concepts
 - Their names and identities are often dictated by entities outside the company, such as standards organizations
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
+- Refer to Section 4.3.2 of the *OSDU Technical Standard* (
+  see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
@@ -92,20 +93,21 @@ computer system; for example, it has properties like `Filesize`, the number of b
 a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. Key characteristics about datasets are:
 
 - They are immutable; the underlying binary file is not updated or replaced, and only new dataset objects are created
-- There are two entities defined in this group type, which is meant to cover all kinds of files, and 
-  specialized schemas for specific file types will be developed. For example:
-  - File.GeoJSON: a dataset schema for a circular shape position on earth.
-  - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
-    (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
-    will be useful to include the specialized properties needed for reading non-standard variants.
+- There are two entities defined in this group type, which is meant to cover all kinds of files, and specialized schemas
+  for specific file types will be developed. For example:
+    - File.GeoJSON: a dataset schema for a circular shape position on earth.
+    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
+      (
+      see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
+      will be useful to include the specialized properties needed for reading non-standard variants.
 
 ## 2.4 Work Product Component
 
 Work product components are metadata about the logical concept. Unlike the `dataset` group type, work product components
-describe the business content of a File or FileCollection entity. A work product component may describe a set of files when the
-individual files are not meant to stand on their own but have information about a single logical concept spread across
-more than one file. An example would be a seismic trace dataset that separates its headers from the traces into two or
-more separate files. These are some characteristics of work product components:
+describe the business content of a File or FileCollection entity. A work product component may describe a set of files
+when the individual files are not meant to stand on their own but have information about a single logical concept spread
+across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
+two or more separate files. These are some characteristics of work product components:
 
 - They are typically the output of a business object which is master data; for example, they may be measurements or
   observations from that business object, or derivatives and interpretations of those original outputs
@@ -198,7 +200,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
   A File record describes data file information. In the case of a well log, the data file would be something like a LAS
   or DLIS file. The File record contains metadata about it, such as the location of the file in the storage system or
   the format of the file.
-  
+
 <details>
 
 <summary markdown="span">master-data--Wellbore schema fragment example</summary>
@@ -227,6 +229,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -244,6 +247,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -299,6 +303,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
   }
 }
 ```
+
 </details>
 
 <details>
