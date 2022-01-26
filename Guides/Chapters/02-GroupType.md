@@ -288,20 +288,19 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product-component--WellLog schema fragment example</summary>
 
-<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialPoint.Wgs84Coordinates)</OsduImportJSON>
+<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialArea.AsIngestedCoordinates.features)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "SpatialPoint": {
-      "Wgs84Coordinates": {
-        "type": "FeatureCollection",
+    "SpatialArea": {
+      "AsIngestedCoordinates": {
         "features": [
           {
-            "type": "Feature",
+            "type": "AnyCrsFeature",
             "properties": {},
             "geometry": {
-              "type": "Point",
+              "type": "AnyCrsPoint",
               "coordinates": [
                 12345.6,
                 12345.6
@@ -320,12 +319,6 @@ necessarily drawn from the OSDU Forum-approved value lists.
               12345.6
             ]
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       }
     }
@@ -336,43 +329,12 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <details>
 
-<summary markdown="span">dataset--File.Generic.CSV example record</summary>
+<summary markdown="span">dataset--File.Generic.CSV schema fragment example</summary>
 
-<OsduImportJSON>[dataset--File.Generic.CSV](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/datasets/File.Generic.CSV.8816.completed.json)</OsduImportJSON>
+<OsduImportJSON>[dataset--File.Generic.CSV, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/datasets/File.Generic.CSV.8816.completed.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "partition_id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33",
-  "kind": "osdu:wks:dataset--File.Generic.CSV:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 completed",
