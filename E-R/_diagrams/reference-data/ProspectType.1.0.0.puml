@@ -99,6 +99,7 @@ class "ProspectType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ProspectType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

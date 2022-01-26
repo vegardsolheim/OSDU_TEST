@@ -137,6 +137,7 @@ abstract class "AbstractRepresentation" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    class "GeoPoliticalEntityType" <<reference-data>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -313,6 +314,12 @@ abstract class "AbstractRepresentation" <<abstract>>
    "AbstractRepresentation" --> "1" "StratigraphicUnitInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "StructuralOrganizationInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "FaultInterpretation" : "InterpretationID"
+   class "AquiferInterpretation" <<work-product-component>>
+   "AbstractRepresentation" --> "1" "AquiferInterpretation" : "InterpretationID"
+   "AquiferInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "AquiferInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AquiferInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "AquiferInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "TimeSeries" <<work-product-component>>
    "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
    "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
