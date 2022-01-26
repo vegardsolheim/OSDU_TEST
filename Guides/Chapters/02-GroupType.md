@@ -140,7 +140,7 @@ more separate files. These are some characteristics of work product components:
   original, leaving their status and identity ambiguous. The well-known entity, then, does not designate the
   authoritative record, but it designates a work product component that is preferred over similar objects. This is the
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
-  purpose of the `technicalAssurance` property (see [Chapter 4]()).
+  purpose of the `technicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
 
 - Work product components have artifacts
 
