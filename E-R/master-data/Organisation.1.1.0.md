@@ -7,6 +7,7 @@
 A legal or administrative body, institution, or company, or any of its divisions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Organisation:1.1.0`
 * Governance Authorities: OSDU
+* **Migration Guide** from schema kind [`osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
 * Link to &rarr; [Proposal workbook Organisation.1.1.0.xlsx](../../Proposals/master-data/Organisation.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema Organisation.1.1.0.json](../../Authoring/master-data/Organisation.1.1.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.1.0.json](../../Generated/master-data/Organisation.1.1.0.json)
