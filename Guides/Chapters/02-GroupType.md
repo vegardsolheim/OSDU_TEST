@@ -203,7 +203,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">master-data--Wellbore schema fragment example</summary>
 
-<OsduImportJSON>[master-data--Wellbore](../../Examples/master-data/Wellbore.1.0.0.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
+<OsduImportJSON>[master-data--Wellbore, Full record](../../Examples/master-data/Wellbore.1.0.0.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
 
 ```json
 {
@@ -233,7 +233,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product--WorkProduct schema fragment example</summary>
 
-<OsduImportJSON>[work-product--WorkProduct](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.SpatialPoint.AsIngestedCoordinates)</OsduImportJSON>
+<OsduImportJSON>[work-product--WorkProduct, Full record](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.SpatialPoint.AsIngestedCoordinates)</OsduImportJSON>
 
 ```json
 {
@@ -288,7 +288,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product-component--WellLog schema fragment example</summary>
 
-<OsduImportJSON>[work-product-component--WellLog](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialPoint.Wgs84Coordinates)</OsduImportJSON>
+<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialPoint.Wgs84Coordinates)</OsduImportJSON>
 
 ```json
 {
