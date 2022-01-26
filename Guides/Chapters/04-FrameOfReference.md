@@ -42,14 +42,14 @@ consumers of normalization is the indexer for search, which requires comparable 
 data. Other consumers require similar transformations into an application FoR context.
 
 > **Note**<br>
-> The normalization is performed by the Storage Service's 
-> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records) 
-> API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property. 
-> Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are 
+> The normalization is performed by the Storage Service's
+> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records)
+> API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property.
+> Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are
 > **_not_** processed.
 
 The frame of reference definition via `meta[]` supports an inhomogeneous context with different units associated to
-different properties and in the example below, where `SamplingInterval`, `StartTime` and `EndTime`, and `TraceLength` 
+different properties and in the example below, where `SamplingInterval`, `StartTime` and `EndTime`, and `TraceLength`
 are represented in three different units, `us`, `ms` and `s`.
 
 <details>
@@ -91,15 +91,16 @@ are represented in three different units, `us`, `ms` and `s`.
   ]
 }
 ```
+
 </details>
 
 > **Recommendation 1**<br>
 > This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
-> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_ 
+> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_
 > record.
 
 > **Recommendation 2**<br>
-> If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the 
+> If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the
 > record - in the example the `TraceDomainUOM` is not present. This avoids confusion.
 
 ### 4.1.2 Data Consistency and Validation
@@ -135,14 +136,21 @@ the sensitivity to the normalizer. A given data record will contain a unit of me
 providing the detailed context. The schema can further constrain the context by adding a `UnitQuantity`;
 
 <details>
-<summary markdown="span">for example:</summary>
+
+<summary markdown="span">In WellboreTrajectory.8816.completed schema fragment for example:</summary>
+
+<OsduImportJSON>[WellboreTrajectory.8816.completed, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/work-product-component/WellboreTrajectory.8816.completed.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
 ```json
 {
-  "ShotpointIncrementDistance": {
-    "type": "number",
-    "description": "Horizontal distance between shotpoint locations",
-    "x-osdu-frame-of-reference": "UOM:length"
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalMeasurement": 42.51,
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+    }
   }
 }
 ```
@@ -153,19 +161,26 @@ providing the detailed context. The schema can further constrain the context by 
 context may be shared across multiple properties, which may vary across array elements.
 
 <details>
-<summary markdown="span">This example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
+
+<summary markdown="span">This schema fragment example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
+
+<OsduImportJSON>[WellLog:1.1.0, Full record](../../Examples/WorkedExamples/WellLog.1.1.0/WellLog.in-depth.json#only.data.Curves[3])</OsduImportJSON>
 
 ```json
 {
-  "TopDepth": {
-    "type": "number",
-    "description": "Top Depth",
-    "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
-  },
-  "BaseDepth": {
-    "type": "number",
-    "description": "Base Depth",
-    "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "Density",
+        "Mnemonic": "RHOB",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
+      }
+    ]
   }
 }
 ```
