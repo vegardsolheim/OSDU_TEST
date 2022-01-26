@@ -349,12 +349,16 @@ class OsduApp(wx.Frame):
     def __on_menu_bar_callback(self, event):
         mid = event.GetId()
         if mid in self.widget_to_function:
-            function, message = self.widget_to_function[mid]
-            Logger.reset()
-            self.__start_and_finish_logging(start=True, message=message)
-            function()
-            Logger.report(report_spelling=False)
-            self.__start_and_finish_logging(start=False)
+            try:
+                function, message = self.widget_to_function[mid]
+                Logger.reset()
+                self.__start_and_finish_logging(start=True, message=message)
+                function()
+                Logger.report(report_spelling=False)
+                self.__start_and_finish_logging(start=False)
+            except FatalOsduComposerException as err:
+                with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+                    message.ShowModal()
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 

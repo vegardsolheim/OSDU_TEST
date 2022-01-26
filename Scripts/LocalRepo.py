@@ -63,8 +63,9 @@ class IssuesReport(CsvReader):
         super().__init__()
         search = 'osdu-subcommittees-data-def-work-products-{}_issues_*.csv'.format(rep_name)
         files = Utility.find_files(['_doc', 'GitLabBranches'], Constants.SCHEMA_ROOT, search)
-        if files is None:
-            Logger.error_abort('No issue reports found')
+        if not files:
+            Logger.error_abort('No issue reports found.\n'
+                               'Create the reports via the web interface "All, Export as csv".')
             return
         files = sorted(files)
         path = files[-1]
@@ -84,7 +85,10 @@ class BranchResponsibilities(CsvReader):
     def __init__(self):
         super().__init__()
         path = os.path.join(Constants.SCHEMA_ROOT, *['_doc', 'GitLabBranches', 'BranchResponsibilities.csv'])
-        self.responsibilities = self.read(path, ['Repo', 'Branch'])
+        if os.path.isfile(path):
+            self.responsibilities = self.read(path, ['Repo', 'Branch'])
+        else:
+            Logger.error_abort('Expected BranchResponsibilities.csv is missing: {}'.format(path))
 
     def get_info(self, repo_name: str, branch: str):
         key = '.'.join([repo_name, branch])
