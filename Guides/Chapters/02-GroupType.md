@@ -203,52 +203,10 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">master-data--Wellbore example record</summary>
 
-<OsduImportJSON>[master-data--Wellbore](../../Examples/master-data/Wellbore.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[master-data--Wellbore](../../Examples/master-data/Wellbore.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
-  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "FacilitySpecifications[0].FacilitySpecificationQuantity",
-        "VerticalMeasurements[0].VerticalMeasurement"
-      ]
-    }
-  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -625,41 +583,10 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product--WorkProduct example record</summary>
 
-<OsduImportJSON>[work-product--WorkProduct](../../Examples/work-product/WorkProduct.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[work-product--WorkProduct](../../Examples/work-product/WorkProduct.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:work-product--WorkProduct:43809ad8-f097-58b0-ba61-343d848a6047",
-  "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -886,56 +813,10 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">work-product-component--WellLog example record</summary>
 
-<OsduImportJSON>[work-product-component--WellLog](../../Examples/work-product-component/WellLog.1.1.0.json)</OsduImportJSON>
+<OsduImportJSON>[work-product-component--WellLog](../../Examples/work-product-component/WellLog.1.1.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-  "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "TopMeasuredDepth",
-        "BottomMeasuredDepth",
-        "VerticalMeasurement.VerticalMeasurement",
-        "Curves[0].TopDepth",
-        "Curves[0].BaseDepth",
-        "SeismicReferenceElevation.VerticalMeasurement"
-      ]
-    }
-  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
