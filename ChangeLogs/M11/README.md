@@ -11,5 +11,5 @@ Changes since: 2021-11-16 (first changes by PPDM)
 ## AzimuthReferenceType
 
 The values are now sourced from PPDM, see
-[AzimuthReferenceType.1.0.0.xlsx](../../Authoring/AzimuthReferenceType.1.0.0.xlsx). The workbook format follows PPDM
+[AzimuthReferenceType.1.0.0.xlsx](../../Published/AzimuthReferenceType.1.0.0.xlsx). The workbook format follows PPDM
 standard.
