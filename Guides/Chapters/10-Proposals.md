@@ -872,12 +872,13 @@ In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down 
 ![DatasetFileGroupType.png](Illustrations/10/DatasetFileGroupType.png)
 
 <details>
+
 <summary markdown="span">Example of .json schema record of "NPD-LithoChartNorthSea" PNG image file (which Group Type is dataset/File) containing <code>AbstractFile</code> schema fragment:</summary>
+
+<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:dataset--File.GenericImage.PNG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d",
-  "kind": "osdu:wks:dataset--File.GenericImage.PNG:1.0.0",
   "data": {
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Name": "NPD-LithoChartNorthSea",
@@ -899,9 +900,10 @@ In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down 
         "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
         "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
         "ChecksumAlgorithm": "SHA-256"
-      },
-      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
-    }
+      }
+    },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+    "ExtensionProperties": {}
   }
 }
 ```
@@ -918,28 +920,29 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
 ![DatasetFileCollectionGroupType.png](Illustrations/10/DatasetFileCollectionGroupType.png)
 
 <details>
+
 <summary markdown="span">Example of .json schema record of "Dataset X221/15" with multiple Bluware OpenVDS files (which Group Type is dataset/FileCollection) containing <code>AbstractFileCollection</code> schema fragment:</summary>
+
+<OsduImportJSON>[Dataset X221/15 with multiple Bluware OpenVDS file collection, Full record](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:dataset--FileCollection.Bluware.OpenVDS:db7e8d3e-4a3f-5007-aa82-a5cf427fb8b4",
-  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
   "data": {
-    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:text%2Fcsv:",
-    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:CWLS%20LAS3:",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
@@ -972,7 +975,8 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
       ],
       "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
     },
-    "ImportTimeStamp": "2020-12-16T11:52:24.477Z"
+    "ImportTimeStamp": "2020-12-16T11:52:24.477Z",
+    "ExtensionProperties": {}
   }
 }
 ```
@@ -981,7 +985,6 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
 
 A complete list of `osdu:wks:AbstractFileCollection:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfilecollection-properties-version-100).
-
 
 ---
 
