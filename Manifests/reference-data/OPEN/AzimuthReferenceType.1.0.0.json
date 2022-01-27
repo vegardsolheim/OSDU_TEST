@@ -89,7 +89,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AzimuthReferenceType:AstronomicalNorth",
+      "id": "{{NAMESPACE}}:reference-data--AzimuthReferenceType:AstronomicNorth",
       "kind": "osdu:wks:reference-data--AzimuthReferenceType:1.0.0",
       "acl": {
         "owners": [
@@ -108,14 +108,40 @@
         ]
       },
       "data": {
-        "Name": "Astronomical North",
-        "Code": "AstronomicalNorth",
-        "InactiveIndicator": true,
-        "Description": "The direction toward the north celestial pole. DO NOT USE.",
-        "AttributionAuthority": "PPDM Members",
-        "AttributionPublication": "https://en.wikipedia.org/wiki/True_north",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA aa60f21e.",
-        "CommitDate": "2021-12-19T18:29:51+01:00"
+        "Name": "Astronomic North",
+        "Code": "AstronomicNorth",
+        "Description": "The direction toward the north celestial pole, derived from astronomic observations.",
+        "AttributionAuthority": "OSDU/PPDM",
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AzimuthReferenceType:CompassNorth",
+      "kind": "osdu:wks:reference-data--AzimuthReferenceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Compass North",
+        "Code": "CompassNorth",
+        "Description": "A raw reading of the north-seeking end of a needle or other magnetic component of a compass. This differs from magnetic north because of the influence of iron and other magnetic materials which disturb the Earth's magnetic field close to the compass instrument. There may be a correction applied to compass north to realize a magnetic north reading. This kind of north is encountered in older oil & gas data.",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
       }
     },
     {
@@ -141,21 +167,21 @@
         "Name": "Grid North",
         "NameAlias": [
           {
-            "AliasName": "Map North",
+            "AliasName": "GN",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           },
           {
-            "AliasName": "GN",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "AliasName": "Map North",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "GridNorth",
-        "Description": "Grid north (GN) is a navigational term referring to the direction northwards along the grid lines of a map projection.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA aa60f21e.",
-        "CommitDate": "2021-12-19T18:29:51+01:00"
+        "Description": "The direction of the north lines on a map projection.",
+        "AttributionAuthority": "OSDU/PPDM",
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
       }
     },
     {
@@ -273,16 +299,44 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           },
           {
-            "AliasName": "MagNorth",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "AliasName": "Mag North",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "MagneticNorth",
-        "Description": "Magnetic North depends on location and time. North is aligned with the direction in which the compass needle points.",
+        "Description": "The direction to the Earth's magnetic north pole.",
+        "AttributionAuthority": "OSDU/PPDM",
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AzimuthReferenceType:PlantNorth",
+      "kind": "osdu:wks:reference-data--AzimuthReferenceType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plant North",
+        "Code": "PlantNorth",
+        "Description": "A direction in a local engineering coordinate reference system which is normally oriented more or less north. This is used in industrial facilities (like gas plants or offshore platforms) and for smaller areas like drilling pads. Distances and directions in this local system are easier to handle without need for a professional land surveyor because the need for accuracy is less and the distances involved are limited. In this case a surveyor might determine the location of a corner of the facility and the angle between true north and the apparent north of the facility.",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA aa60f21e.",
-        "CommitDate": "2021-12-19T18:29:51+01:00"
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
       }
     },
     {
@@ -305,24 +359,29 @@
         ]
       },
       "data": {
-        "Name": "True North",
+        "Name": "Geodetic North",
         "NameAlias": [
           {
-            "AliasName": "Geographic North",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "AliasName": "True North",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:ShortName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           },
           {
             "AliasName": "TN",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Geographic North",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "TrueNorth",
-        "Description": "True North (also called geodetic north) is the direction along Earth's surface towards the geographic North Pole or True North Pole.",
-        "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA aa60f21e.",
-        "CommitDate": "2021-12-19T18:29:51+01:00"
+        "Description": "The direction towards the true North Pole. Formally, it is the positive direction of that line parallel to the Earth's axis of rotation and perpendicularly to the left of an observer facing in the direction of the Earth's rotation.",
+        "AttributionAuthority": "OSDU/PPDM",
+        "Source": "Workbook Authoring/AzimuthReferenceType.1.0.0.xlsx; commit SHA 2af2d75c.",
+        "CommitDate": "2022-01-16T18:11:05+01:00"
       }
     }
   ]

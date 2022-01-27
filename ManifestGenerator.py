@@ -1472,7 +1472,7 @@ class ManifestGenerator(object):
         if since == datetime.date.min:
             return  # give up
         path = os.path.abspath(os.path.dirname(read_me))
-        path = os.path.join(path, 'ChangesAfter{}.md'.format(str(since)))
+        path = os.path.join(path, 'ChangesAfter-{}.md'.format(str(since)))
         self.__save_md(lines, path)
         self.__update_milestone_readme(read_me, path)
 

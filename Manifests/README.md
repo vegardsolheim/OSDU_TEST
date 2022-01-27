@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-01-14T07:52:01+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-25T10:50:16+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -22,7 +22,7 @@ There are some interdependencies between different reference value types, which 
 |AnisotropyType:1.0.0|OPEN|Published|5|`592f48a5`|Committed|&rarr; [AnisotropyType.1.0.0.xlsx](../Published/AnisotropyType.1.0.0.xlsx)|&rarr; [AnisotropyType.1.0.0.json](reference-data/OPEN/AnisotropyType.1.0.0.json) [9]|<tt>2021&#8209;02&#8209;09T02:37:48</tt>|
 |ArtefactRole:1.0.0|LOCAL|Published|16|`c1d72417`|Committed|&rarr; [ArtefactRole.1.0.0.xlsx](../Published/ArtefactRole.1.0.0.xlsx)|&rarr; [ArtefactRole.1.0.0.json](reference-data/LOCAL/ArtefactRole.1.0.0.json) [10]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ArtificialLiftType:1.0.0|LOCAL|Published|6|`a087c15b`|Committed|&rarr; [ArtificialLiftType.1.0.0.xlsx](../Published/ArtificialLiftType.1.0.0.xlsx)|&rarr; [ArtificialLiftType.1.0.0.json](reference-data/LOCAL/ArtificialLiftType.1.0.0.json) [11]|<tt>2021&#8209;05&#8209;21T07:16:42</tt>|
-|AzimuthReferenceType:1.0.0|OPEN|Authoring|10|`aa60f21e`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [12]|<tt>2021&#8209;12&#8209;19T17:29:51</tt>|
+|AzimuthReferenceType:1.0.0|OPEN|Authoring|12|`47481166`|Committed|&rarr; [AzimuthReferenceType.1.0.0.xlsx](../Authoring/AzimuthReferenceType.1.0.0.xlsx)|&rarr; [AzimuthReferenceType.1.0.0.json](reference-data/OPEN/AzimuthReferenceType.1.0.0.json) [12]|<tt>2022&#8209;01&#8209;27T09:59:11</tt>|
 |BasinType:1.0.0|OPEN|Published|30|`6d56d60b`|Committed|&rarr; [BasinType.1.0.0.xlsx](../Published/BasinType.1.0.0.xlsx)|&rarr; [BasinType.1.0.0.json](reference-data/OPEN/BasinType.1.0.0.json) [13]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
 |BhaStatus:1.0.0|OPEN|Published|2|`951f2a10`|Committed|&rarr; [BhaStatus.1.0.0.xlsx](../Published/BhaStatus.1.0.0.xlsx)|&rarr; [BhaStatus.1.0.0.json](reference-data/OPEN/BhaStatus.1.0.0.json) [14]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [15]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|
@@ -74,7 +74,7 @@ There are some interdependencies between different reference value types, which 
 |GeologicUnitShapeType:1.0.0|OPEN|Published|10|`285303df`|Committed|&rarr; [GeologicUnitShapeType.1.0.0.xlsx](../Published/GeologicUnitShapeType.1.0.0.xlsx)|&rarr; [GeologicUnitShapeType.1.0.0.json](reference-data/OPEN/GeologicUnitShapeType.1.0.0.json) [66]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |GeologicalFormation:1.0.0|LOCAL|Published|14|`c1d72417`|Committed|&rarr; [GeologicalFormation.1.0.0.xlsx](../Published/GeologicalFormation.1.0.0.xlsx)|&rarr; [GeologicalFormation.1.0.0.json](reference-data/LOCAL/GeologicalFormation.1.0.0.json) [67]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |HeaderKeyName:1.0.0|OPEN|Published|24|`38615b34`|Committed|&rarr; [HeaderKeyName.1.0.0.xlsx](../Published/HeaderKeyName.1.0.0.xlsx)|&rarr; [HeaderKeyName.1.0.0.json](reference-data/OPEN/HeaderKeyName.1.0.0.json) [68]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|IjkCellFace:1.0.0|FIXED|Published|6|`e668e1c0`|Committed|&rarr; [IjkCellFace.1.0.0.xlsx](../Published/IjkCellFace.1.0.0.xlsx)|&rarr; [IjkCellFace.1.0.0.json](reference-data/FIXED/IjkCellFace.1.0.0.json)|<tt>2022&#8209;01&#8209;25T10:50:16</tt>|
+|IjkCellFace:1.0.0|FIXED|Published|6|`e668e1c0`|Committed|&rarr; [IjkCellFace.1.0.0.xlsx](../Published/IjkCellFace.1.0.0.xlsx)|&rarr; [IjkCellFace.1.0.0.json](reference-data/FIXED/IjkCellFace.1.0.0.json) [69]|<tt>2022&#8209;01&#8209;25T10:50:16</tt>|
 |IndexableElement:1.0.0|FIXED|Published|27|`285303df`|Committed|&rarr; [IndexableElement.1.0.0.xlsx](../Published/IndexableElement.1.0.0.xlsx)|&rarr; [IndexableElement.1.0.0.json](reference-data/FIXED/IndexableElement.1.0.0.json) [70]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |InterpolationMethod:1.0.0|OPEN|Published|8|`38615b34`|Committed|&rarr; [InterpolationMethod.1.0.0.xlsx](../Published/InterpolationMethod.1.0.0.xlsx)|&rarr; [InterpolationMethod.1.0.0.json](reference-data/OPEN/InterpolationMethod.1.0.0.json) [71]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |KDirectionType:1.0.0|FIXED|Published|3|`285303df`|Committed|&rarr; [KDirectionType.1.0.0.xlsx](../Published/KDirectionType.1.0.0.xlsx)|&rarr; [KDirectionType.1.0.0.json](reference-data/FIXED/KDirectionType.1.0.0.json) [72]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
