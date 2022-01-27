@@ -66,7 +66,7 @@ The definitions of the reference values expand on these definitions.
 
 <summary markdown="span">The following schema fragment definition provides some additional explanation:</summary>
 
-<OsduImportJSON>[AbstractWorkProductComponent, Full record](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json#only.properties.LineageAssertions)</OsduImportJSON>
+<OsduImportJSON>[AbstractWorkProductComponent, Full](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json#only.properties.LineageAssertions)</OsduImportJSON>
 
 ```json
 {
