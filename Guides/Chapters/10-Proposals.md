@@ -35,33 +35,91 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
 ![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
 
 <details>
+
 <summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which is a facility) containing <code>AbstractFacility</code> schema fragment:</summary>
+
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "FacilityID": "L15-FA-103",
-  "FacilityTypeID": "partition_id:reference-data--FacilityType:Well:",
-  "FacilityOperators": [
-    {
-      "FacilityOperatorOrganisationID": "partition_id:master-data--Organisation:NAM:"
-    }
-  ],
-  "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
-  "FacilityStates": [
-    {
-      "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
-    }
-  ],
-  "FacilityEvents": [
-    {
-      "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:SPUD:",
-      "EffectiveDateTime": "1992-10-04T00:00:00"
+  "data": {
+    "Source": "TNO",
+    "NameAliases": [
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:WELL_NAME:"
+      },
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:Netherlands:",
+        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:Country:"
+      },
+      {
+        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+      }
+    ],
+    "SpatialLocation": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                622011.96,
+                5910706.37
+              ]
+            }
+          }
+        ]
+      }
     },
-    {
-      "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:DRILLING%20FINISH:",
-      "EffectiveDateTime": "1992-11-06T00:00:00"
-    }
-  ]
+    "FacilityID": "L15-FA-103",
+    "FacilityTypeID": "partition_id:reference-data--FacilityType:Well:",
+    "FacilityOperators": [
+      {
+        "FacilityOperatorOrganisationID": "partition_id:master-data--Organisation:NAM:"
+      }
+    ],
+    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:SPUD:",
+        "EffectiveDateTime": "1992-10-04T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:DRILLING%20FINISH:",
+        "EffectiveDateTime": "1992-11-06T00:00:00"
+      }
+    ],
+    "DefaultVerticalMeasurementID": "Rotary Table",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "Rotary Table",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+      }
+    ]
+  }
 }
 ```
 
@@ -469,7 +527,8 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
 </details>
 
 A complete list of `osdu:wks:AbstractWorkProductComponent:1.0.0` Properties (Version 1.0.0) can be found
-at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abstractworkproductcomponent-properties-version-100).
+at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abstractworkproductcomponent-properties-version-100)
+.
 
 <details>
 <summary markdown="span">Example of .json schema record of WellboreTrajectory (which Group Type is work-product-component) containing <code>AbstractWPCGroupType</code> schema fragment:</summary>
