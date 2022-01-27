@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# DrillingActivityClassType [Status: NOT APPROVED!]
+# DrillingActivityClassType [Status: Accepted]
 The type of drilling activity classes
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DrillingActivityClassType:1.0.0`
 * Governance Authorities: osdu

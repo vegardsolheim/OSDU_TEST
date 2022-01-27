@@ -458,6 +458,10 @@ class ValidateInternalLinks(object):
     def __init__(self):
         self.outgoings = {}
         self.anchors = {}
+
+    def __reload(self):
+        self.outgoings = {}
+        self.anchors = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
             with open(md_path, encoding=Constants.UTF8) as f:
@@ -489,6 +493,7 @@ class ValidateInternalLinks(object):
                 self.anchors[md_path] = anchors
 
     def validate(self):
+        self.__reload()
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:
                 if text == 'Text' and link in [
@@ -532,7 +537,7 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|`', '', anchor)
 
 
 if __name__ == '__main__':

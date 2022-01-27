@@ -85,6 +85,7 @@ class IndexerHintsReport(object):
                     r = r.replace(k, link)
                     lines.append(r)
             else:
+                et_to_md.set_re_run_flag()
                 Logger.log_error_or_warning('Warning: md-file for {} does not yet exist. Re-run.'.format(k))
         lines.extend(['', Constants.BACK_TO_TOC])
         return lines

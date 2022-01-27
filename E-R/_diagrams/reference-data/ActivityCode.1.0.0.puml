@@ -99,6 +99,7 @@ class "ActivityCode" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ActivityCode" *-- "1" "AbstractReferenceType" : "allOf"
    class "ActivityLevel" <<reference-data>>
    "ActivityCode" --> "1" "ActivityLevel" : "ActivityLevelID"
