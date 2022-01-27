@@ -447,35 +447,25 @@ for `DateTimes`. Time zones are encoded as follows:
 - With UTC offset; this is “UTC” or the serialized Windows `TimeZoneInfo`
 
 <details>
-<summary markdown="span">An example looks like this:</summary>
+
+<summary markdown="span">WellboreTrajectory schema fragment example addressing the <code>kind</code> <code>DateTime</code> looks like this:</summary>
+
+<OsduImportJSON>[WellboreTrajectory, Full record](../../Examples/WorkedExamples/WellPlanning/work-product-component/WellboreTrajectory.json#only.meta[5])</OsduImportJSON>
 
 ```json
 {
-  "kind": "DateTime",
-  "name": "UTC",
-  "persistableReference": "{\"format\":\"yyyy-MM-dd HH:mm\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
-  "propertyNames": [
-    " MarkerDate"
+  "meta": [
+    {
+      "kind": "DateTime",
+      "name": "UTC",
+      "persistableReference": "",
+      "propertyNames": [
+        "dTimeGeoMagCalc"
+      ]
+    }
   ]
 }
 ```
-
-</details>
-
-<details>
-<summary markdown="span">If the resolution is reduced to a date, the meta item would look like this:</summary>
-
-```json
-{
-  "kind": "DateTime",
-  "name": "Date",
-  "persistableReference": "{\"format\":\"yyyy-MM-dd\",\"type\":\"DAT\"}",
-  "propertyNames": [
-    " Markers.MarkerDate"
-  ]
-}
-```
-
 </details>
 
 #### 4.2.2.4 Azimuth Reference as meta Element
