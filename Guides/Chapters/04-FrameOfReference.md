@@ -255,15 +255,26 @@ As mentioned earlier, JSON Schema only marks properties as date-time by format. 
 as "`x-osdu-frame-of-reference`": "`DateTime`";
 
 <details>
-<summary markdown="span">for example:</summary>
+
+<summary markdown="span">In WellboreMarkerOffshoreStandaloneVR schema fragment for example:</summary>
+
+<OsduImportJSON>[WellboreMarkerOffshoreStandaloneVR, Full record](../../Examples/WorkedExamples/VerticalReferenceUsage/Records/WellboreMarkerOffshoreStandaloneVR.json#only.data.Markers)</OsduImportJSON>
 
 ```json
 {
-  "MarkerDate": {
-    "description": "Timestamp of the date and time when the when the Marker was interpreted.",
-    "type": "string",
-    "format": "date-time",
-    "x-osdu-frame-of-reference": "DateTime"
+  "data": {
+    "Markers": [
+      {
+        "MarkerName": "MarkerName",
+        "MarkerMeasuredDepth": 1237.1,
+        "MarkerDate": "2020-02-13T09:13:15.55Z",
+        "MarkerObservationNumber": 1,
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:LITHOSTRATIGRAPHY:",
+        "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
+        "FeatureName": "FeatureName",
+        "GeologicalAge": "Cretaceous"
+      }
+    ]
   }
 }
 ```
@@ -302,16 +313,29 @@ and `CoordinateReferenceSystem`. The following contexts are described:
 The `meta` array item `kind` is Unit.
 
 <details>
-<summary markdown="span">An example element addressing the data property <code>ShotpointIncrementDistance</code> would look like:</summary>
+
+<summary markdown="span">A schema fragment example addressing the data property <code>ShotpointIncrementDistance</code> would look like:</summary>
+
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.0.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.0.0.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
-  "kind": "Unit",
-  "name": "ft",
-  "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-  "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-  "propertyNames": [
-    "ShotpointIncrementDistance"
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
+        "ShotpointIncrementDistance",
+        "SourceArraySeparationDistance",
+        "CableLength",
+        "CableSpacingDistance",
+        "MinOffsetDistance",
+        "MaxOffsetDistance"
+      ]
+    }
   ]
 }
 ```
