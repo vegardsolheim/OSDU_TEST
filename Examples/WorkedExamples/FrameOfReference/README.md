@@ -324,15 +324,20 @@ to a transformation to WGS 84. The CRS
 is based on ED50 and requires a transformation to WGS 84. The bound
 CT EPSG:1613 is available for this operation.
 
-The Geodetic API response contains the following audit log:
+<summary markdown="span">The Geodetic API response contains the following audit log:</summary>
+
+<OsduImportJSON>[wrp_23031001_to_4326_response, Full record](../../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_response.json#only.operationsApplied)</OsduImportJSON>
+
 ```json
 {
   "operationsApplied": [
     "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-    "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
+    "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 1 points successfully transformed"
   ]
 }
 ```
+</details>
+
 
 
 # Future Optimizations
