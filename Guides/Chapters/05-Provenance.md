@@ -105,6 +105,7 @@ The definitions of the reference values expand on these definitions.
   }
 }
 ```
+
 </details>
 
 ## 5.4 Activity
