@@ -89,7 +89,7 @@ used for a pick as long as it maps to the geometry.
   it is just an optional bundling concept that allows a set of Seismic Line Geometries to be tied together because they
   relate to the same conceptual line, or transect along the earth’s surface
 
-This is more useful as a data management concept, such as for cleaning up many descriptions of the same line. 
+This is more useful as a data management concept, such as for cleaning up many descriptions of the same line.
 [Figure 2](#figure-2) explains this further. Each orange and gray segment denotes a
 separate [line geometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md). These may have come from
 different suppliers or different national entities, but may refer to the same acquisition event or have some other
@@ -111,7 +111,6 @@ Assertion. <a name="figure-2"></a>
 ![Figure2NotionalLine.png](Illustrations/09/Figure2NotionalLine.png)
 
 **Figure 2: Seismic Line Geometry, Notional Line**
-
 
 ## 9.6 Seismic Project Locations and Related Objects
 
@@ -142,8 +141,7 @@ processing. An extent or bounding box is often sufficient precision.
 
 The geography for processing is defined by the bin grid. As a work product component, the `SpatialLocation` property in
 the Seismic Bin Grid is available to contain the outline of the bin grid. Since the precise details of the bin grid are
-contained in the bin grid file and the International Association of Oil & Gas Producers (IOGP) P6/11 (
-see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
+contained in the bin grid file and the International Association of Oil & Gas Producers (IOGP) P6/11 (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
 metadata properties, the `SpatialLocation` should be the extent. Since the Seismic Bin Grid serves as the description
 for any processed trace dataset from a processing job, this extent should be the full range of the bin grid as defined
 for the Processing project. Consequently, the spatial coverage provided by an individual seismic trace dataset should
