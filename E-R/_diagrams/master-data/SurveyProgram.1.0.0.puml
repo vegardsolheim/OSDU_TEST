@@ -91,6 +91,7 @@ class "SurveyProgram" <<master-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    abstract class "AbstractGeoBasinContext" <<abstract>>

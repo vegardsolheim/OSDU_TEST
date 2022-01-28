@@ -1,5 +1,5 @@
 import os
-
+from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 
@@ -14,6 +14,22 @@ class ReferenceValueExamples(object):
         pass  # static
 
     @staticmethod
+    def __controlled_value(ref_value_type: str) -> Union[str, None]:
+        look_up = {'AzimuthReferenceType': 'TrueNorth'}
+        return look_up.get(ref_value_type)
+
+    @staticmethod
+    def __extract_sample_id(ref_value_type: str, values: list) -> Union[str, None]:
+        if not values:
+            return None
+        deterministic = ReferenceValueExamples.__controlled_value(ref_value_type)
+        if deterministic is not None:
+            for item in values:
+                if item.get(Constants.SYS_DATA, {}).get('Code', '') == deterministic:
+                    return ReferenceValueExamples.__treat_id(item)
+        return ReferenceValueExamples.__treat_id(values[0])  # take the first
+
+    @staticmethod
     def initialize():
         if not ReferenceValueExamples.INITIALIZED and Constants.REFERENCE_VALUES_REPO:
             folder = 'Manifests/reference-data'.split('/')
@@ -22,6 +38,10 @@ class ReferenceValueExamples(object):
             for file in files:
                 ReferenceValueExamples.__parse_one_file(file)
         ReferenceValueExamples.INITIALIZED = True
+
+    @staticmethod
+    def reset():
+        ReferenceValueExamples.INITIALIZED = False
 
     @staticmethod
     def __find_manifest_files(path: str) -> list:
@@ -37,20 +57,26 @@ class ReferenceValueExamples(object):
         return files
 
     @staticmethod
+    def __treat_id(item: dict) -> str:
+        return item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
+                                                  Constants.SRN_NAMESPACE_PREFIX)
+
+    @staticmethod
     def __parse_one_file(file: str):
         et = os.path.basename(file).split('.')[0]
         manifest = Utility.load_json(file)
         if manifest and Constants.MANIFEST_REF_DATA in manifest:
             items = manifest.get(Constants.MANIFEST_REF_DATA)
             for item in items:
-                iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
-                                                         Constants.SRN_NAMESPACE_PREFIX)
                 if et not in ReferenceValueExamples.EXAMPLE:
                     ReferenceValueExamples.EXAMPLE[et] = {}
                 if et not in ['UnitOfMeasure', 'UnitQuantity']:
-                    ReferenceValueExamples.EXAMPLE[et]['default'] = iid
+                    iid = ReferenceValueExamples.__extract_sample_id(et, items)
+                    if iid is not None:
+                        ReferenceValueExamples.EXAMPLE[et]['default'] = iid
                     break
                 elif et == 'UnitQuantity':
+                    iid = ReferenceValueExamples.__treat_id(item)
                     ReferenceValueExamples.__built_uq_references(et, item, iid)
             if et == 'UnitOfMeasure':
                 ReferenceValueExamples.__built_uom_references(items)

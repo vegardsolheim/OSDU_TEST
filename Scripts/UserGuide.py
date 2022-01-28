@@ -537,7 +537,7 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|`', '', anchor)
 
 
 if __name__ == '__main__':

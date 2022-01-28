@@ -138,7 +138,8 @@ class ReferenceValueManifestReader(object):
                     else:
                         value = '-'
                     elements.append(value)
-                ref_records.append(self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP)
+                line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
+                ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
                 last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
                        'truncated. See the reference-values repository for the complete list._**\n'

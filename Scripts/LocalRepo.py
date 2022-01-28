@@ -1,10 +1,132 @@
 import os
 import datetime
+import csv
 from typing import Tuple, Union
 from git import Repo
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.Logger import Logger
+
+
+class CsvReader(object):
+    def __init__(self):
+        self.__path = None
+        self.__header = None
+        self.__data = None
+
+    def read(self, file_name: str, keys: list) -> dict:
+        result = {}
+        path = os.path.join(Constants.SCHEMA_ROOT, *['_doc', 'GitLabBranches', file_name])
+        self.__path = path
+        with open(path, newline='', encoding="latin-1", errors="surrogateescape") as csvfile:
+            csv_reader = csv.reader(csvfile)
+            header = []
+            for row in csv_reader:
+                if not header:
+                    header = row
+                    self.__header = row
+                else:
+                    record = {header[i]: v for i, v in enumerate(row)}
+                    kvs = [record.get(key) for key in keys]
+                    key = '.'.join(kvs)
+                    result[key] = record
+        self.__data = result
+        return result
+
+    def get_report_date(self) -> str:
+        return os.path.splitext(os.path.basename(self.__path))[0][-10:]
+
+    def save(self):
+        path = self.__path
+        with open(path, 'w', newline='') as csv_file:
+            writer = csv.writer(csv_file, delimiter=',',
+                                quotechar='"', quoting=csv.QUOTE_MINIMAL)
+            writer.writerow(self.__header)
+            for row in self.__data.values():
+                writer.writerow(row.values())
+
+    def set_value(self, row_key: str, key: str, value: str):
+        if row_key in self.__data and key in self.__data[row_key]:
+            self.__data[row_key][key] = value
+
+    def add_row(self, row_key: str) -> dict:
+        keys = row_key.split('.')
+        default = 'Protected Branch' if keys[-1] == 'master' else '-'
+        record = {key: default for key in self.__header}
+        for i, value in enumerate(keys):
+            record[self.__header[i]] = value
+        return record
+
+
+class IssuesReport(CsvReader):
+    def __init__(self, rep_name: str):
+        super().__init__()
+        search = 'osdu-subcommittees-data-def-work-products-{}_issues_*.csv'.format(rep_name)
+        files = Utility.find_files(['_doc', 'GitLabBranches'], Constants.SCHEMA_ROOT, search)
+        if not files:
+            Logger.error_abort('No issue reports found.\n'
+                               'Create the reports via the web interface "All, Export as csv".')
+            return
+        files = sorted(files)
+        path = files[-1]
+        self.issues = self.read(path, ['Issue ID'])
+
+    def get_info(self, issue_no: str) -> Tuple[str, str, str]:
+        issue = self.issues.get(issue_no)
+        if issue is None:
+            return '-', '-', '-'
+        status = issue.get('State', '-')
+        author = issue.get('Author', '-')
+        title = issue.get('Title', '-')
+        return title, status, author
+
+
+class BranchResponsibilities(CsvReader):
+    def __init__(self):
+        super().__init__()
+        path = os.path.join(Constants.SCHEMA_ROOT, *['_doc', 'GitLabBranches', 'BranchResponsibilities.csv'])
+        if os.path.isfile(path):
+            self.responsibilities = self.read(path, ['Repo', 'Branch'])
+        else:
+            Logger.error_abort('Expected BranchResponsibilities.csv is missing: {}'.format(path))
+
+    def get_info(self, repo_name: str, branch: str):
+        key = '.'.join([repo_name, branch])
+        info = self.responsibilities.get(key)
+        if info is None:
+            info = self.add_row(key)
+            self.responsibilities[key] = info
+        return info.get('Owner', '-'), info.get('Purpose', '-'), info.get('Action', '-')
+
+    def set_branch_deleted_state(self, repo_name: str, branch: str, state: str):
+        row_key = '.'.join([repo_name, branch])
+        key = 'Deleted?'
+        self.set_value(row_key, key, state)
+
+
+class ProgressInterface(object):
+    WIDGET = None
+    COUNT = 0
+
+    @staticmethod
+    def set_widget(progress, max_count: int):
+        ProgressInterface.WIDGET = progress
+        ProgressInterface.WIDGET.SetRange(max_count)
+
+    @staticmethod
+    def increment() -> bool:
+        ProgressInterface.COUNT += 1
+        ProgressInterface.WIDGET.Update(ProgressInterface.COUNT)
+        return ProgressInterface.WIDGET.WasCancelled()
+
+    @staticmethod
+    def was_cancelled():
+        return ProgressInterface.WIDGET.WasCancelled()
 
 
 class LocalRepo(object):
+    QUICK = False
+
     def __init__(self, path=None):
         if path is None:
             path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -43,3 +165,139 @@ class LocalRepo(object):
         except ValueError:
             pass
         return None, None
+
+    @staticmethod
+    def __get_issue(issues: IssuesReport, repo_name: str, branch_name: str) -> Tuple[str, str, str, str]:
+        prefix = branch_name.split('-')[0]
+        if prefix.isnumeric() and prefix in issues.issues:
+            a, b, c = issues.get_info(prefix)
+            return prefix, a, b, c
+        return '-', '-', '-', '-'
+
+    @staticmethod
+    def report_columns() -> list:
+        return ['Repo', 'Branch', 'Branch Status', 'Last Author', 'Last Commit', 'Issue', 'Issue Status',
+                'Issue Author', 'Owner', 'Purpose', 'Action']
+
+    def remote_branch_count(self) -> int:
+        n = 0
+        for remote in self.repo.remotes:
+            master_commit = None
+            for branch in remote.refs:
+                if branch.name.split('/')[-1] == 'master':
+                    master_commit = branch.commit
+            for branch in remote.refs:
+                n += self.__compute_number_of_commits_to_test(branch.commit, master_commit)
+        return n
+
+    def report_remote_branches(self, responsibilities: BranchResponsibilities, issues: IssuesReport):
+        columns = self.report_columns()
+        all_branches = {}
+        repo_name = self.remote_url.split('/')[-1].split('.')[0]
+        for remote in self.repo.remotes:
+            master_commit = None
+            for branch in remote.refs:
+                if branch.name.split('/')[-1] == 'master':
+                    master_commit = branch.commit
+            for branch in remote.refs:
+                name = branch.name.split('/')[-1]
+                if name == 'HEAD':
+                    continue
+                commit_date = branch.commit.committed_datetime.isoformat()
+                committer = str(branch.commit.committer)
+                issue_no, title, status, author = self.__get_issue(issues, repo_name, name)
+                owner, purpose, action = responsibilities.get_info(repo_name, name)
+                responsibilities.set_branch_deleted_state(repo_name, name, 'Existing')
+                stl = self.__compute_staleness(branch.commit, master_commit, name)
+                all_branches[name] = {columns[0]: repo_name,
+                                      columns[1]: self.__branch_link(repo_name, name),
+                                      columns[2]: stl, columns[3]: committer, columns[4]: commit_date,
+                                      columns[5]: self.__issue_link(repo_name, issue_no),
+                                      columns[6]: status, columns[7]: author, columns[8]: owner, columns[9]: purpose,
+                                      columns[10]: action}
+        for row_key, value in responsibilities.responsibilities.items():
+            branch = row_key.split('.')[-1]
+            if branch not in all_branches.keys():
+                responsibilities.set_branch_deleted_state(repo_name, branch, 'Deleted')
+        lines = ['# "{}" Repository Branch Status'.format(repo_name), '',
+                 '* Issues Report date {}'.format(issues.get_report_date()),
+                 '* Branch Report date {}'.format(datetime.datetime.utcnow().isoformat()), '',
+                 self.__format_row(columns),
+                 self.__format_row(['---' for i in range(len(columns))])]
+        for key in sorted(all_branches.keys(), key=str.casefold):
+            branch = all_branches[key]
+            elements = [branch.get(key) for key in columns]
+            lines.append(self.__format_row(elements))
+        responsibilities.save()
+        return lines
+
+    @staticmethod
+    def __branch_link(repo_name: str, branch_name) -> str:
+        url = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{}/-/tree/{}'.format(
+            repo_name, branch_name
+        )
+        return LocalRepo.__link_fmt().format(branch_name, url)
+
+    @staticmethod
+    def __issue_link(repo_name: str, issue) -> str:
+        if issue == '-':
+            return issue
+        url = 'https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/{}/-/issues/{}'.format(
+            repo_name, issue
+        )
+        return LocalRepo.__link_fmt().format(issue, url)
+
+    @staticmethod
+    def __link_fmt() -> str:
+        return '[{}]({})'
+
+    def __compute_number_of_commits_to_test(self, b_commit, m_commit) -> int:
+        commit_range = f"{b_commit}...{m_commit}"
+        return len(list(self.repo.iter_commits(commit_range)))
+
+    def __compute_staleness(self, b_commit, m_commit, branch_name):
+        commit_range = f"{b_commit}...{m_commit}"
+        results = list(self.repo.iter_commits(commit_range))
+        ahead = 0
+        behind = 0
+        print('Branch {} has {} commits differences'.format(branch_name, str(len(results))))
+        if LocalRepo.QUICK:
+            return str(len(results))
+        for commit in results:
+            nrv = str(commit.name_rev).split(' ')[-1].split('/')[-1].split('~')[0]
+            if ProgressInterface.increment():
+                break
+            if branch_name == nrv:
+                ahead += 1
+            else:
+                behind += 1
+        return '-{} +{}'.format(behind, ahead)
+
+    @staticmethod
+    def __format_row(elements: list) -> str:
+        return '| {} |'.format(' | '.join(elements))
+
+
+class BranchStatusReport(object):
+    def __init__(self, schema_repo_path: Union[str, None], ref_values_repo_path: str):
+        self.schema_repo_path = schema_repo_path
+        self.ref_values_repo_path = ref_values_repo_path
+
+    def report(self, progress):
+        responsibilities = BranchResponsibilities()
+        issues = IssuesReport('schema')
+        schema_repo = LocalRepo(self.schema_repo_path)
+        ref_values_repo = LocalRepo(self.ref_values_repo_path)
+        max_branches = schema_repo.remote_branch_count() + ref_values_repo.remote_branch_count()
+        ProgressInterface.set_widget(progress, max_branches)
+        lines = schema_repo.report_remote_branches(responsibilities, issues)
+        lines.extend(['', ''])
+        issues = IssuesReport('schema')
+        lines.extend(ref_values_repo.report_remote_branches(responsibilities, issues))
+        md_path = os.path.join(Constants.SCHEMA_ROOT, '_doc', 'GitLabBranches', 'README.md')
+        Utility.save_md(lines, md_path)
+
+
+if __name__ == '__main__':
+    bsr = BranchStatusReport(None, '/Users/admin/Public/PyCharm/osdu-ref-values')
+    bsr.report()

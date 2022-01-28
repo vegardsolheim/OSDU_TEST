@@ -6,7 +6,7 @@ from tzlocal import get_localzone
 from git import GitCommandError
 from typing import Tuple, Union
 from Scripts.Constants import Constants
-from Scripts.LocalRepo import LocalRepo
+from Scripts.LocalRepo import LocalRepo, BranchStatusReport
 from Scripts.OsduSchemaComposer import OsduSchemaComposer
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
@@ -84,6 +84,7 @@ class OsduApp(wx.Frame):
         self.panel = wx.Panel(self)
         self.v_sizer = wx.BoxSizer(wx.VERTICAL)
         self.panel.SetSizer(self.v_sizer)
+        self.schema_repo = LocalRepo()
         self.__set_up_menubar()
         self.__schema_repo()
         try_again = Constants.REFERENCE_VALUES_REPO is None
@@ -188,6 +189,11 @@ class OsduApp(wx.Frame):
                                                     'reference-data Schemas')
         self.__populate_widget_function_lookup(m_widget, self.__create_missing_reference_value_workbooks,
                                                'Creating missing Excel workbooks in the reference-values repos.\n')
+        functions_menu.AppendSeparator()
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Create Remote Branch Report',
+                                         'Create Remote Branch Report.\n')
+        self.__populate_widget_function_lookup(m_widget, self.__branch_report,
+                                               'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
         self.SetMenuBar(menu_bar)
 
@@ -196,7 +202,6 @@ class OsduApp(wx.Frame):
         self.Bind(wx.EVT_MENU, self.__on_menu_bar_callback, widget)
 
     def __schema_repo(self):
-        self.schema_repo = LocalRepo()
         bs = wx.BoxSizer(wx.HORIZONTAL)
         label = wx.StaticText(self.panel, label="Schema Repo Branch:", style=wx.ALIGN_RIGHT)
         combo = self.__create_combo(bs, label, self.schema_repo)
@@ -344,12 +349,16 @@ class OsduApp(wx.Frame):
     def __on_menu_bar_callback(self, event):
         mid = event.GetId()
         if mid in self.widget_to_function:
-            function, message = self.widget_to_function[mid]
-            Logger.reset()
-            self.__start_and_finish_logging(start=True, message=message)
-            function()
-            Logger.report(report_spelling=False)
-            self.__start_and_finish_logging(start=False)
+            try:
+                function, message = self.widget_to_function[mid]
+                Logger.reset()
+                self.__start_and_finish_logging(start=True, message=message)
+                function()
+                Logger.report(report_spelling=False)
+                self.__start_and_finish_logging(start=False)
+            except FatalOsduComposerException as err:
+                with wx.GenericMessageDialog(self, 'Fatal Error\n{}'.format(str(err)), style=wx.OK) as message:
+                    message.ShowModal()
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
@@ -428,6 +437,12 @@ class OsduApp(wx.Frame):
                                                              datetime.datetime.now(tz=get_localzone()).isoformat()))
         else:
             Logger.WIDGET.AppendText('\n\nFinished {}\n'.format(datetime.datetime.now(tz=get_localzone()).isoformat()))
+
+    def __branch_report(self):
+        bsr = BranchStatusReport(None, Constants.REFERENCE_VALUES_REPO)
+        with wx.ProgressDialog('Branch Report Progress', 'Computing Branch Status...', parent=self,
+                               style=wx.PD_AUTO_HIDE | wx.PD_APP_MODAL | wx.CANCEL) as progress:
+            bsr.report(progress)
 
     @staticmethod
     def launch_app(arguments=None):
