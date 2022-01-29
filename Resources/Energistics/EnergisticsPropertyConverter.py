@@ -529,6 +529,75 @@ class LisSymbolMapBuilder(object):
                 print(Constants.XLS_ERROR.format(xls_path))
 
 
+class Utility(object):
+    def __init__(self):
+        pass  # nothing to do here
+
+    @staticmethod
+    def load_json(path):
+        """Load a JSON file given as path"""
+        try:
+            with open(path, "r", encoding='utf-8') as text_file:
+                j_obj = json.load(text_file)
+            return j_obj
+        except json.decoder.JSONDecodeError as err:
+            print('Error loading JSON {}: {}.'.format(path, str(err)))
+            exit(-1)
+
+    @staticmethod
+    def get_repo_root() -> str:
+        file_path = os.path.abspath(__file__)
+        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
+
+    @staticmethod
+    def get_current_root() -> str:
+        return os.path.dirname(os.path.abspath(__file__))
+
+
+class Constants(object):
+    POSC = 'Energistics.POSC'
+    OPEN_SPIRIT = 'Energistics.OpenSpirit'
+    EPSG = 'Energistics.EPSG'
+    RP66_V1 = 'Energistics.RP66_V1'
+    RP66_V2 = 'Energistics.RP66_V2'
+    REPO_ROOT = Utility.get_repo_root()
+    ENERGISTICS_ROOT = Utility.get_current_root()
+    STD_TRANSLATE = {'Name': 'Name',
+                     'Description': 'Description',
+                     'Code': 'Code',
+                     'Source': 'Publication',
+                     'AliasName_1': 'AliasName_1',
+                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
+                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
+                     }
+    SUCCESS = 'Reference value workbook {} was created successfully.'
+
+
+class GeneratorOptions(object):
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Convert Energistics resources into OSDU reference-value workbooks.")
+        parser.add_argument('-c',
+                            help='LogCurveType parsing (PWLS 3), default false',
+                            action='store_true', default=False)
+        parser.add_argument('-f', help='MainFamilies and Families',
+                            action='store_true', default=False)
+        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
+                            action='store_true', default=False)
+        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
+                            action='store_true', default=False)
+        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
+                            action='store_true', default=False)
+        arguments = parser.parse_args()
+        self.property_type = arguments.p
+        self.families = arguments.f
+        self.curve_type = arguments.c
+        self.unit_quantity = arguments.uq
+        self.unit_of_measure = arguments.uom
+
+
 class LogCurvesConverter(object):
     LOGS_XLSX = 'PWLS v3.0 Logs.xlsx'
     PROPERTY_KEY = 'UniqueKey'
@@ -985,7 +1054,7 @@ class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
         self.catalog_item_records = []
-        self.catalog_items = dict()
+        self.catalog_items = {}
         self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
         self.past_header = False
         self.look_up = {}

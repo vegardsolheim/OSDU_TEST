@@ -1,0 +1,2671 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--UnitOfMeasureConfiguration:Shell-ShellUoMConfig",
+      "kind": "osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx",
+        "AttributionRevision": "1.0",
+        "Configurations": [
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dAPI:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dAPI:",
+            "Name": "API Oil Gravity",
+            "PropertyType": {
+              "Name": "api gravity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4836a794-1d21-44e3-9363-9d1e5c15adde:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:API%20gravity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs2:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs2:",
+            "Name": "Acceleration",
+            "PropertyType": {
+              "Name": "acceleration",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:ca5a4057-f4c9-4efb-8168-7924d2b18a18:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:linear%20acceleration:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:A:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:A:",
+            "Name": "Amps",
+            "PropertyType": {
+              "Name": "electric current",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:b55f43ed-f752-47b0-b94b-a80183e0e056:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20current:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Angles",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fmin:",
+            "Name": "Annular Velocity",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft2:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft2:",
+            "Name": "Area, Medium",
+            "PropertyType": {
+              "Name": "area",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9202511e-5250-4716-b1d5-6fc13307b59d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm2:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in2:",
+            "Name": "Area, TFA",
+            "PropertyType": {
+              "Name": "area",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9202511e-5250-4716-b1d5-6fc13307b59d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Azimuth, Vertical Section Angle, Bearing",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:inHg%5B32degF%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mbar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+            "Name": "Barometric Pressure",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Bit Diameter",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Bulk Density",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Cation Concentration",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Cement (Solid) Density, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Cement (Solid) Density, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kpsi:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Cement Compressive Strength",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Cement Slurry Density, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Cement Slurry Density, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fsack%5B94lbm%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Ft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fsack%5B94lbm%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fsack%5B94lbm%5D:",
+            "Name": "Cement Yield",
+            "PropertyType": {
+              "Name": "volume per mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:be088a89-8fd8-4cc2-83c5-bb3fd494e865:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Coefficient of Friction",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:",
+            "Name": "Component Length",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Concentration",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Concentration (Carbonates)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Concentration (Chlorides)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Concentration (Gas)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Concentration (Percent)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fbbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Concentration (Product)",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mS%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mS%2Fm:",
+            "Name": "Conductance/Distance",
+            "PropertyType": {
+              "Name": "conductivity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fabb3302-7132-4f32-91f3-c052cf3bb05a:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20conductivity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:degC:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:degC:",
+            "Name": "Critical Temperature",
+            "PropertyType": {
+              "Name": "temperature",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08260920-c22a-4000-af25-60a8f28e19f7:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fd:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fd:",
+            "Name": "Daily Rate of Penetration",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:d:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:a:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+            "Name": "Days",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Density",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+            "Name": "Depth, Distances, Heights",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+            "Name": "Diameter (Choke Size)",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+            "Name": "Diameters",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20dega%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2F30%20dega%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20dega%2Fft:",
+            "Name": "Dogleg Severity",
+            "PropertyType": {
+              "Name": "curvature",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:18466756-11b0-47ef-bb68-4f95f2c24286:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angle%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ohm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ohm:",
+            "Name": "Electrical Resistance",
+            "PropertyType": {
+              "Name": "impedance",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f841904d-2dbd-4915-9208-f4ee0443bc09:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20resistance:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D:",
+            "Name": "Electricity Consumption",
+            "PropertyType": {
+              "Name": "energy",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f2000e7d-522c-46af-bed5-b2386cfe69b3:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ%2Fkg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2Flbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kW.h%2Fkg:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2Flbm:",
+            "Name": "Enthalpy",
+            "PropertyType": {
+              "Name": "energy per mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:389d01be-f2e2-4d91-ba2c-c353fb8b3875:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy%20per%20mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Equivalent Mud Weight, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Equivalent Mud Weight, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Fann Readings",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:",
+            "Name": "Filter Cake Thickness",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:um:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:um:",
+            "Name": "Filter Press Rating",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft2:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft2:",
+            "Name": "Filter Press Size",
+            "PropertyType": {
+              "Name": "area",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:9202511e-5250-4716-b1d5-6fc13307b59d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:area:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Flow Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Flow Rate (Cement)",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Flow Rate (Gas)",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Flow Rate (Gas) @ STP",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Flow Rate (Mud)",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:um:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:um:",
+            "Name": "Fluid Filter Size",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm3:",
+            "Name": "Foam Gas Volume",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:10%20kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kgf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:tonf%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+            "Name": "Force",
+            "PropertyType": {
+              "Name": "force",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a5789b56-72a3-4561-b906-b5ba13852c23:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:",
+            "Name": "Force/Length",
+            "PropertyType": {
+              "Name": "force per length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e75d460c-12d3-4610-b580-a2e95c0002f1:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+            "Name": "Formation Density",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mL:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mL:",
+            "Name": "Free Water (Cement)",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s%2FL:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s%2Fqt%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:s%2Fqt%5BUS%5D:",
+            "Name": "Funnel Viscosity",
+            "PropertyType": {
+              "Name": "time per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4d8e8c08-cb23-4e99-85d0-5dd7594b6511:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ppm:",
+            "Name": "Gas Concentration",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1E6%20ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Gas Flow (Slow)",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:MPa%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Gas Gradient, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+            "Name": "Gas Gradient, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+            "Name": "Gas Influx Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1000%20m3%2Fd:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+            "Name": "Gas Production Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+            "Name": "Gas Production Rate (Large)",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm3:",
+            "Name": "Gas Volumes",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1000%20m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+            "Name": "Gas injection rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fbbl:",
+            "Name": "Gas-Liquid Ratio",
+            "PropertyType": {
+              "Name": "co2 concentration",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fbbl:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fbbl:",
+            "Name": "Gas-Oil Ratio",
+            "PropertyType": {
+              "Name": "co2 concentration",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+            "Name": "Gel Load Strength",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2Flbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kW.h%2Fkg:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2Flbm:",
+            "Name": "Heat of fusion",
+            "PropertyType": {
+              "Name": "energy per mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:389d01be-f2e2-4d91-ba2c-c353fb8b3875:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy%20per%20mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Hz:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Hz:",
+            "Name": "Hertz",
+            "PropertyType": {
+              "Name": "frequency",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4bd591ae-f4dc-4de8-8843-49e640d63959:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:frequency:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Inclination",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2Fft:",
+            "Name": "Inverse Length",
+            "PropertyType": {
+              "Name": "reciprocal length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:63f88150-7183-4122-911e-d8b2beac9f69:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:reciprocal%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm3:",
+            "Name": "Jet Diameter",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:",
+            "Name": "Jet Velocity",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:",
+            "Name": "Large Flow Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:10%20kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kgf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+            "Name": "Large Force",
+            "PropertyType": {
+              "Name": "force",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a5789b56-72a3-4561-b906-b5ba13852c23:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:",
+            "Name": "Large Percent",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:10%20kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kgf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+            "Name": "Large force (klbs)",
+            "PropertyType": {
+              "Name": "force",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a5789b56-72a3-4561-b906-b5ba13852c23:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN.m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N.m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf.ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf.ft:",
+            "Name": "Large torque (ft-kip)",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:moment%20of%20force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Latitude",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Latitude/Longitude",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1000%20ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:1000%20ft:",
+            "Name": "Length interval",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Liquid Circulation Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fbbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fbbl:",
+            "Name": "Liquid Concentration (vol/vol)",
+            "PropertyType": {
+              "Name": "co2 concentration",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Liquid Injection Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Liquid Production Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:km:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mi:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+            "Name": "Long Distance",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Longitude",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+            "Name": "Map Coordinates",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fmin:",
+            "Name": "Mass Flow Rate",
+            "PropertyType": {
+              "Name": "mass per time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7a056d0b-e8fc-43c1-9235-b61bb1fa6764:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fmin:",
+            "Name": "Mass Mixing Capacity",
+            "PropertyType": {
+              "Name": "mass per time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7a056d0b-e8fc-43c1-9235-b61bb1fa6764:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUK%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:t:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:sack%5B94lbm%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+            "Name": "Mass:  Cement",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUK%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:t:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:sack%5B94lbm%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+            "Name": "Mass: CO2",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUK%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:t:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+            "Name": "Mass: Proppant",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+            "Name": "Mass: Small",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fsack%5B94lbm%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Ft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fsack%5B94lbm%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fsack%5B94lbm%5D:",
+            "Name": "Mix Water (Cement)",
+            "PropertyType": {
+              "Name": "volume per mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:be088a89-8fd8-4cc2-83c5-bb3fd494e865:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kpsi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Modulus of Elasticity",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Mud Weight (Small), Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Mud Weight (Small), Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Mud Weight, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Mud Weight, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Nominal Diameter",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:",
+            "Name": "Nominal Weight",
+            "PropertyType": {
+              "Name": "linear weight",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1a3ec3b7-432e-4ef0-a8de-ce82412d4c41:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20h%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20h%2Fft:",
+            "Name": "Operation Time: Large",
+            "PropertyType": {
+              "Name": "reciprocal velocity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7b2127a2-ec23-432e-9ad4-1173bca03dd2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:",
+            "Name": "Percent",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+            "Name": "Period, Time (Usually Seconds)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mD:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mD:",
+            "Name": "Permeability",
+            "PropertyType": {
+              "Name": "permeability",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a403d622-68b1-48d7-8b84-1d4e3f54e9ba:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:permeability%20rock:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:",
+            "Name": "Pipe Speed",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:",
+            "Name": "Pipe Speed (Surge)",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kW:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:hp:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:hp:",
+            "Name": "Power",
+            "PropertyType": {
+              "Name": "power",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:6e97defa-c26e-4cb4-99e8-ffdccf76723a:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kW%2Fcm2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:hp%2Fin2:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:hp%2Fin2:",
+            "Name": "Power/Area",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:power%20per%20area:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+            "Name": "Precipitation",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+            "Name": "Precise Simulation Time",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%5BUS%5D:",
+            "Name": "Precise lengths",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mbar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Pressure",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Pressure Gradient, Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2FL:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2FL:",
+            "Name": "Pressure Gradient, Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Pressure change",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mbar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Pressure: Well Control",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft:",
+            "Name": "Radial distance",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Bq:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Ci:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Bq:",
+            "Name": "Radiation",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:activity%20%5Bof%20radioactivity%5D:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fh:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fh:",
+            "Name": "Rate of Penetration",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ohm.m:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ohm.m:",
+            "Name": "Resistivity",
+            "PropertyType": {
+              "Name": "impedance factor",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1645187e-6a33-48b2-82aa-028e8962c37f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electrical%20resistivity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rev:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:dega:",
+            "Name": "Revolutions",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rpm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:rpm:",
+            "Name": "Revolutions/Minute",
+            "PropertyType": {
+              "Name": "angular velocity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c1cc24f5-db8c-4bf2-be5c-f086b5d232f0:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:angular%20velocity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Rod Diameter",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:rad:",
+            "Name": "Rotation",
+            "PropertyType": {
+              "Name": "plane angle",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:fd8e6e77-0e94-4882-9275-402f3722e88b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:plane%20angle:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Roughness",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2Fs:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2Fs:",
+            "Name": "Shear Rate",
+            "PropertyType": {
+              "Name": "reciprocal time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a35e8a11-c705-4eb3-9143-f44f33e92e6f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:reciprocal%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fmin:",
+            "Name": "Slurry Pump Rate",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kgf:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+            "Name": "Small Force",
+            "PropertyType": {
+              "Name": "force",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a5789b56-72a3-4561-b906-b5ba13852c23:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Small Lengths (Core Length)",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Small Lengths (Stroke Length)",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:%25:",
+            "Name": "Small Percent",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:d:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+            "Name": "Small Time units (Usually Minutes)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Soil Displacement",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:us%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:us%2Fm:",
+            "Name": "Sonic Travel Time",
+            "PropertyType": {
+              "Name": "reciprocal velocity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7b2127a2-ec23-432e-9ad4-1173bca03dd2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2F%28lbm.deltaF%29:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2F%28lbm.deltaF%29:",
+            "Name": "Specific Heat Capacity",
+            "PropertyType": {
+              "Name": "specific heat capacity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c7184041-63eb-4dc5-89e3-120fc9e224c6:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:specific%20heat%20capacity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2F%28lbm.deltaF%29:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2F%28lbm.deltaF%29:",
+            "Name": "Specific Heat Capacity (Small)",
+            "PropertyType": {
+              "Name": "specific heat capacity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:c7184041-63eb-4dc5-89e3-120fc9e224c6:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:specific%20heat%20capacity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mi%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:knot:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:km%2Fh:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:km%2Fh:",
+            "Name": "Speed",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kpsi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Stress",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:",
+            "Name": "Surface Tension",
+            "PropertyType": {
+              "Name": "force per length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e75d460c-12d3-4610-b580-a2e95c0002f1:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft:",
+            "Name": "Surface Tension (Small)",
+            "PropertyType": {
+              "Name": "force per length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e75d460c-12d3-4610-b580-a2e95c0002f1:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:K:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:degC:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:degF:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:degC:",
+            "Name": "Temperature",
+            "PropertyType": {
+              "Name": "temperature",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:08260920-c22a-4000-af25-60a8f28e19f7:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermodynamic%20temperature:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:deltaC%2Fhm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:deltaC%2Fhm:",
+            "Name": "Temperature Gradient",
+            "PropertyType": {
+              "Name": "thermal gradient",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1df1e272-1501-4fb4-94b4-4f4b0e0123c6:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:temperature%20interval%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D%2F%28h.ft.deltaF%29:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ.m%2F%28h.m2.deltaK%29:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ.m%2F%28h.m2.deltaK%29:",
+            "Name": "Thermal Conductivity",
+            "PropertyType": {
+              "Name": "thermal conductivity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3180e392-9cd1-491a-8edf-994fabb69ef7:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:thermal%20conductivity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Btu%5BIT%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kJ:",
+            "Name": "Thermal Output",
+            "PropertyType": {
+              "Name": "energy",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f2000e7d-522c-46af-bed5-b2386cfe69b3:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:in:",
+            "Name": "Thickness (small)",
+            "PropertyType": {
+              "Name": "length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:4a305182-221e-4205-9e7c-a36b06fa5b3d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:d:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:a:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+            "Name": "Time (Cement)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:d:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:a:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+            "Name": "Time (General)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:d:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+            "Name": "Time (Hours)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h:",
+            "Name": "Time (Min)",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.001%20h%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:h%2Fkm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:h%2Fkm:",
+            "Name": "Time/Distance (Trip Time)",
+            "PropertyType": {
+              "Name": "reciprocal velocity",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:7b2127a2-ec23-432e-9ad4-1173bca03dd2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:MJ:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:MJ:",
+            "Name": "Ton Mile",
+            "PropertyType": {
+              "Name": "energy",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:f2000e7d-522c-46af-bed5-b2386cfe69b3:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:energy:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN.m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N.m:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf.ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf.ft:",
+            "Name": "Torque",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:moment%20of%20force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:min:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:s:",
+            "Name": "Trip Time/Stand",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Tubing Density",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (0 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (1 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (2 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (3 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (4 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (5 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (6 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:Euc:",
+            "Name": "Unitless (8 decimal)",
+            "PropertyType": {
+              "Name": "dimensionless",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:13a742f9-296e-4b96-b3af-49eb373f0f87:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dimensionless:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mi%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:knot:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fmin:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fd:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:km%2Fh:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft%2Fs:",
+            "Name": "Velocity",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUK%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:t:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+            "Name": "Vessel Displacement",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cP:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mPa.s:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:cP:",
+            "Name": "Viscosity",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dynamic%20viscosity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cP:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mPa.s:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:cP:",
+            "Name": "Viscosity (Small)",
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:dynamic%20viscosity:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:V:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:V:",
+            "Name": "Volts",
+            "PropertyType": {
+              "Name": "electric potential",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:953ff2be-41d4-4b3a-bc6c-21f5ed6cd1cd:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:electric%20potential%20difference:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:",
+            "Name": "Volume",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft3:",
+            "Name": "Volume Ratio",
+            "PropertyType": {
+              "Name": "co2 concentration",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:53309a7e-0a76-4dfd-8a68-47d52a9e870f:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3%2Fft:",
+            "Name": "Volume/Length",
+            "PropertyType": {
+              "Name": "volume per length",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:0af66240-0174-4bd8-a129-abc8c0cf792a:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Cement",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Large (Hole, Pits)",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Medium (Fuel Usage)",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Medium (Sample)",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mL:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:cm3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Small (Mud Properties)",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:L:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Volume: Stimulation",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2F30%20cm3%2Fmin:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:1%2F30%20cm3%2Fmin:",
+            "Name": "Water Loss",
+            "PropertyType": {
+              "Name": "flowrate",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:954570a3-d587-454c-8481-bf21657625e2:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ton%5BUK%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:t:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm:",
+            "Name": "Weight",
+            "PropertyType": {
+              "Name": "mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e770fed8-43e3-4bda-a94e-6bdcdafb43dc:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:ft3:",
+            "Name": "Weight Up Material",
+            "PropertyType": {
+              "Name": "volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:2dc6dc83-e1f9-48f6-87f2-57bcdd42738b:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:",
+            "Name": "Weight/Length",
+            "PropertyType": {
+              "Name": "linear weight",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1a3ec3b7-432e-4ef0-a8de-ce82412d4c41:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft:",
+            "Name": "Weight/Length (Tubulars)",
+            "PropertyType": {
+              "Name": "linear weight",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:1a3ec3b7-432e-4ef0-a8de-ce82412d4c41:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20length:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:bar%2Fm:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa%2Fm:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi%2Fft:",
+            "Name": "Weight/Volume: Large (Mud Solids), Force",
+            "PropertyType": {
+              "Name": "force per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:bc55d697-6d06-412b-866e-fc862f4fdf0c:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:g%2Fcm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fbbl:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kg%2Fm3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Weight/Volume: Large (Mud Solids), Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mg%2FL:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbm%2Fft3:",
+            "Name": "Weight/Volume: Small (Mud Chlorides), Mass",
+            "PropertyType": {
+              "Name": "mass per volume",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:71647283-b176-43bd-8e01-506a1989170d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:mass%20per%20volume:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:mi%2Fh:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:knot:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:km%2Fh:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m%2Fs:",
+            "Name": "Wind Speed",
+            "PropertyType": {
+              "Name": "acoustic dispersion",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:5bd8a92b-78dc-499d-be4e-1e3a5980cf2d:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length%20per%20time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:a:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:a:",
+            "Name": "Years",
+            "PropertyType": {
+              "Name": "time",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:3a72f130-4ebf-4ea9-a330-a610a4e4ed0e:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:time:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:gal%5BUS%5D%2Fsack%5B94lbm%5D:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Ft:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m3%2Ft:",
+            "Name": "Yield",
+            "PropertyType": {
+              "Name": "volume per mass",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:be088a89-8fd8-4cc2-83c5-bb3fd494e865:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:volume%20per%20mass:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:0.01%20lbf%2Fft2:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Yield Point",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:N:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:klbf:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kN:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kgf:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:lbf:",
+            "Name": "Yield Strength",
+            "PropertyType": {
+              "Name": "force",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:a5789b56-72a3-4561-b906-b5ba13852c23:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:force:"
+          },
+          {
+            "PreferredUnitIDs": [
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kPa:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:kpsi:",
+              "{{NAMESPACE}}:reference-data--UnitOfMeasure:Pa:"
+            ],
+            "DefaultUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:psi:",
+            "Name": "Youngs Modulus",
+            "PropertyType": {
+              "Name": "pressure",
+              "PropertyTypeID": "{{NAMESPACE}}:reference-data--PropertyType:e703be06-9568-4bc6-ab1c-db15dd012e77:"
+            },
+            "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:pressure:"
+          }
+        ],
+        "Name": "Shell UoM Config",
+        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/Shell.xlsx; commit SHA 83d12194.",
+        "CommitDate": "2022-01-29T06:59:47+01:00"
+      }
+    }
+  ]
+}
