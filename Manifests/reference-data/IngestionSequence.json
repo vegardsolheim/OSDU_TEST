@@ -225,7 +225,7 @@
     "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",
     "Key": "UnitOfMeasureConfiguration.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.0.0.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2022-01-29T06:59:47+01:00"
   },
   {
     "kind": "CRS_CT",
