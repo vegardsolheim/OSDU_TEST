@@ -44,9 +44,8 @@ class ReferenceValueManifestReader(object):
                 self.manifest_records = manifest.get(Constants.MANIFEST_REF_DATA)
                 n = 0
                 for manifest_record in self.manifest_records:
-                    record = {}
                     id_code = manifest_record.get(Constants.SYS_ID).split(':', 2)[-1]
-                    record[id_name] = id_code
+                    record = {id_name: id_code}
                     if self.entity_name == 'UnitOfMeasureConfiguration':
                         n = self.__uom_configuration_reference_value(manifest_record, record, n)
                     else:
@@ -70,13 +69,17 @@ class ReferenceValueManifestReader(object):
             if k != config:
                 self.__flatten_manifest_record(record, k, v)
         proto_record = copy.deepcopy(record)
+        i = 0
         for item in manifest_record.get(Constants.SYS_DATA, dict()).get(config):
             i_record = copy.deepcopy(proto_record)
             self.__flatten_manifest_record(i_record, config, item)
             self.table.append(i_record)
             n += 1
+            i += 1
             if n > 100:
                 self.truncated = True
+                break
+            if i > 20:
                 break
         return n
 
@@ -102,6 +105,17 @@ class ReferenceValueManifestReader(object):
     def is_ok(self) -> bool:
         return len(self.headers) > 0 and len(self.table) > 0
 
+    def __not_about_table(self) -> str:
+        n_all = len(self.manifest_records)
+        if self.entity.startswith('UnitOfMeasureConfiguration'):
+            return '* The table below shows _flattened_ configuration elements ' \
+                   'of the first few configurations of in total {} configurations.'.format(n_all)
+        n_shw = min(100, len(self.manifest_records))
+        wrn = '' if n_shw == n_all else '**is truncated** and shows only '
+        alr = 'shows all' if n_shw == n_all else '{} of total'.format(n_shw)
+        return '* The table below {}{} {} values in the ' \
+               'reference-values repository\'s manifest.'.format(wrn, alr, n_all)
+
     def create_markdown(self) -> list:
         lines = []
         if self.is_ok():
@@ -112,12 +126,7 @@ class ReferenceValueManifestReader(object):
             lines.append('* Status: {}'.format(self.state))
             lines.append('* Governance: {}'.format(self.governance))
             if self.manifest_records:
-                n_all = len(self.manifest_records)
-                n_shw = min(100, len(self.manifest_records))
-                wrn = '' if n_shw == n_all else '**is truncated** and shows only '
-                alr = 'shows all' if n_shw == n_all else '{} of total'.format(n_shw)
-                lines.append('* The table below {}{} {} '
-                             'values in the reference-values repository\'s manifest.'.format(wrn, alr, n_all))
+                lines.append(self.__not_about_table())
             lines.extend(self.__add_table_header())
             ref_records = []
             for item in self.table:
