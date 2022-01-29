@@ -1274,6 +1274,20 @@ class GitScanner(object):
                     self.untracked_or_uncommitted = True
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
+            elif folder and workbook and workbook == Constants.UOM_CONFIG:
+                l_cdt = UoMConfigurations.get_commit_date()
+                l_sha = '-'
+                for sha, cdt in self.commit_lut.items():
+                    if cdt ==  l_cdt:
+                        l_sha = sha
+                        break
+                data = self.data.get(workbook, dict())
+                data[folder] = dict()
+                data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
+                data[folder][Constants.SHA] = l_sha
+                data[folder][Constants.COMMIT] = 'Multiple input workbooks'
+                data[folder][Constants.PATH] = _path
+                self.data[workbook] = data
             elif folder and workbook and workbook in Constants.EXCEPTION_WORKBOOKS:
                 data = self.data.get(workbook, dict())
                 data[folder] = dict()

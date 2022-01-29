@@ -1,5 +1,6 @@
 import copy
 import datetime
+import pytz
 import urllib.parse
 
 import openpyxl
@@ -197,6 +198,11 @@ class AllEnergisticsMaps(object):
 
 
 class RootConfiguration(object):
+    REFERENCE_DATA = 'ReferenceData'
+    MANIFEST = {
+        "kind": "osdu:wks:Manifest:1.0.0",
+        REFERENCE_DATA: []
+    }
     SYS_ID = 'id'
     DATA_SOURCE = 'Source'
     DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
@@ -223,11 +229,12 @@ class RootConfiguration(object):
         return False
 
     def _save_manifest(self, records: list):
-        manifest = {
-            "kind": "osdu:wks:Manifest:1.0.0",
-            "ReferenceData": records
-        }
-        Utility.save_json(self.path.replace('.xlsx', '.json'), manifest, sort_keys=False)
+        manifest = copy.deepcopy(self.MANIFEST)
+        manifest[self.REFERENCE_DATA] = records
+        Utility.save_json(self.get_path(), manifest, sort_keys=False)
+
+    def get_path(self) -> str:
+        return self.path.replace('.xlsx', '.json')
 
     @staticmethod
     def _read_table(ws: Worksheet, c_names: list) -> list:
@@ -510,10 +517,29 @@ class ExxonMobilConfiguration(RootConfiguration):
 
 
 class UoMConfigurations(object):
+    PATH = ['Manifests', 'reference-data', 'LOCAL', 'UnitOfMeasureConfiguration.1.0.0.json']
+
     def __init__(self):
         uom = UoM()
-        ShellConfiguration(uom)
-        ExxonMobilConfiguration(uom)
+        shl_cfg = ShellConfiguration(uom)
+        xom_cfg = ExxonMobilConfiguration(uom)
+        records = Utility.load_json(shl_cfg.get_path()).get(RootConfiguration.REFERENCE_DATA, [])
+        records.extend(Utility.load_json(xom_cfg.get_path()).get(RootConfiguration.REFERENCE_DATA, []))
+        manifest = copy.deepcopy(RootConfiguration.MANIFEST)
+        manifest[RootConfiguration.REFERENCE_DATA] = records
+        path = os.path.join(Utility.ROOT, *self.PATH)
+        Utility.save_json(path, manifest)
+
+    @staticmethod
+    def get_commit_date() -> datetime:
+        path = os.path.join(Utility.ROOT, *UoMConfigurations.PATH)
+        min_dt = datetime.datetime.min.replace(tzinfo=pytz.UTC)
+        ref_dt = min_dt
+        for record in Utility.load_json(path).get(RootConfiguration.REFERENCE_DATA, []):
+            cd = datetime.datetime.fromisoformat(record.get('data', {}).get('CommitDate', min_dt))
+            if cd > ref_dt:
+                ref_dt = cd
+        return ref_dt
 
 
 if __name__ == '__main__':
