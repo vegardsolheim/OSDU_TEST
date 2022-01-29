@@ -7,6 +7,7 @@ import copy
 from typing import Union, Tuple, List
 import sys
 import openpyxl
+import pytz
 from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
@@ -144,6 +145,7 @@ class DesiredCatalog(object):
     C_HEADERS = ['CODESPACE', 'CODE', 'NAME', 'TYPE', 'KIND', 'OSDU "Id"']
     B_HEADERS = ['CRS', 'CODE', 'CT', 'CODE', 'CRS NAME (LOOKED UP)', 'CT NAME (LOOKED UP)', 'TYPE', 'KIND',
                  'OSDU "Id"', 'LOOKUP STATUS']
+    LAST_MODIFIED = datetime.datetime.min.replace(tzinfo= pytz.UTC)
 
     def __init__(self, path: Union[str, None], wkt_look_up: EsriWkt.EsriWkt):
         self.ok = path is not None
@@ -155,6 +157,7 @@ class DesiredCatalog(object):
         if self.ok:
             print('...Reading desired catalog {}'.format(path))
             self.wb = openpyxl.load_workbook(filename=path, data_only=True)
+            DesiredCatalog.LAST_MODIFIED = self.wb.properties.modified.astimezone(pytz.UTC)
             self.__parse()
             self.__augment_with_wkt()
             print('Finished reading the desired catalog.')
@@ -242,10 +245,10 @@ class DesiredCatalogItem(object):
         return self.__properties.get(self.__KIND)
 
     def count(self) -> int:
-        count = 0
         if self.ok:
-            count = 3 if self.__properties.get(self.__TYPE, '') == 'Bound CRS' else 1
-        return count
+            return 3 if self.__properties.get(self.__TYPE, '') == 'Bound CRS' else 1
+        else:
+            return 0
 
     def code(self) -> Union[str, None]:
         return str(self.__properties.get(self.__CODE))
@@ -281,9 +284,7 @@ class DesiredCatalogItem(object):
             self.__properties[EsriWkt.EsriWkt.WKT] = wkt
 
     def wkt(self) -> Union[str, None]:
-        if not self.ok:
-            return None
-        return self.__properties.get(EsriWkt.EsriWkt.WKT)
+        return None if not self.ok else self.__properties.get(EsriWkt.EsriWkt.WKT)
 
 
 class GeoRepository(object):
@@ -494,6 +495,7 @@ class EpsgManifestGenerator(object):
     NAME_KEY = 'Name'
     CODE_KEY = 'Code'
     LATEST_VERSION_ID = '{}:'
+    LAST_MODIFIED = datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -541,6 +543,7 @@ class EpsgManifestGenerator(object):
             if arguments.check:
                 self.__check_against_desired_catalog()
             else:
+                self.LAST_MODIFIED = DesiredCatalog.LAST_MODIFIED
                 self.__process_desired_catalog()
         else:
             self.crs = arguments.crs
@@ -837,7 +840,7 @@ class EpsgManifestGenerator(object):
         data.base_crs = crs.base_crs
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
         data.persistable_reference = self.__create_eb_pr(data)
-        data.revision_date = datetime.datetime.today().replace(hour=0, minute=0, second=0, microsecond=0)
+        data.revision_date = self.LAST_MODIFIED
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
         self.crs_catalog[data.id] = record
@@ -939,12 +942,19 @@ class EpsgManifestGenerator(object):
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
             data.persistable_reference = self.__create_lb_pr(code)
-            if crs.get('Deprecations'):
+            if crs.get('Deprecations') and self.__check_deprecation(code, crs.get('Deprecations')):
                 data.inactive_indicator = True
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
             item_id = record.get('id')
         return item_id
+
+    @staticmethod
+    def __check_deprecation(code: str, deprecations:list) -> bool:
+        return all(
+            str(dep.get('ReplacedBy', {}).get('Code', -1)) != code
+            for dep in deprecations
+        )
 
     def __create_trf(self, code: str) -> str:
         item_id = ''
@@ -974,7 +984,7 @@ class EpsgManifestGenerator(object):
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
             data.persistable_reference = self.__create_s_trf_pr(code, data)
-            if trf.get('Deprecations'):
+            if trf.get('Deprecations') and self.__check_deprecation(code, trf.get('Deprecations')):
                 data.inactive_indicator = True
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record

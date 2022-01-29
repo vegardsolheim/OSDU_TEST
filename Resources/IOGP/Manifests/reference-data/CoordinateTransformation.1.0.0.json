@@ -4317,6 +4317,7 @@
         "CodeSpace": "EPSG",
         "CoordTfmVersion": "DMA-Idn Sumatra",
         "ID": "EPSG::1123",
+        "InactiveIndicator": true,
         "Method": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -27065,6 +27066,7 @@
         "CodeSpace": "EPSG",
         "CoordTfmVersion": "IGN-Irq",
         "ID": "EPSG::15871",
+        "InactiveIndicator": true,
         "Method": {
           "AuthorityCode": {
             "Authority": "EPSG",
