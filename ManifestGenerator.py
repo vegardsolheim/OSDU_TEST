@@ -9,6 +9,7 @@ import pathlib
 import urllib
 import fnmatch
 import argparse
+from Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
 from typing import Union, Tuple
 
 from git import Repo
@@ -74,7 +75,9 @@ class Constants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx']
+    EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
+    UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -910,9 +913,14 @@ class ManifestGenerator(object):
 
     def process(self):
         for key, data in self.data.items():
-            if not self.__process_this_one(key):
-                continue
             d, folder = self.__get_folder_and_record(data)
+            if not self.__process_this_one(key):
+                if d is None or folder is None:
+                    continue
+                self.__handle_exceptions(key, d, folder)
+                m_file = self.__determine_manifest_path(key)
+                d[Constants.MANIFEST] = m_file
+                continue
             if d and Constants.PATH in d:
                 print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
                 path = d[Constants.PATH]
@@ -922,11 +930,7 @@ class ManifestGenerator(object):
                     self.entity = reader.entity
                     Constants.CURRENT_ENTITY = reader.entity
                     Constants.SPELL.context = reader.entity
-                    fn = '{}{}'.format(reader.entity, Constants.JSON)
-                    versioned_type = self.__kind_fragment_from_file_name(reader.entity)
-                    full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
-                    gov = self.type_catalog.governance_model(full_type)
-                    m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+                    m_file = self.__determine_manifest_path(reader.entity)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
                     d[Constants.MANIFEST] = m_file
@@ -937,11 +941,25 @@ class ManifestGenerator(object):
         self.__order_manifests()
         self.__save_change_log()
 
+    def __determine_manifest_path(self, versioned_entity: str) -> str:
+        fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
+        versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
+        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        gov = self.type_catalog.governance_model(full_type)
+        return os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+
+    @staticmethod
+    def __handle_exceptions(ref_value_workbook: str, d: Union[dict, None], folder: Union[str, None]):
+        if ref_value_workbook == Constants.UOM_CONFIG:
+            UoMConfigurations()  # (d, folder)
+
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
-            return True
-        t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
-        return t in self.to_process
+            return ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS
+        if ref_value_workbook not in Constants.EXCEPTION_WORKBOOKS:
+            t = ref_value_workbook.replace(self.XLSX_EXTENSION, '')
+            return t in self.to_process
+        return False
 
     def __create_manifest_records(self, reader: WorkbookReader, file_path: str, sha: str):
         look_up, previous_records = self.__read_previous_manifest_records(file_path)
@@ -1280,7 +1298,7 @@ class ManifestGenerator(object):
         return pathlib.Path(rel_path).as_posix()
 
     @staticmethod
-    def __get_folder_and_record(data):
+    def __get_folder_and_record(data) -> Tuple[Union[dict, None], Union[str, None]]:
         if Constants.PUBLISHED in data:
             d = data[Constants.PUBLISHED]
             folder = Constants.PUBLISHED
@@ -1559,6 +1577,29 @@ class GitScanner(object):
                     self.untracked_or_uncommitted = True
                 data[folder][Constants.PATH] = _path
                 self.data[workbook] = data
+            elif folder and workbook and workbook == Constants.UOM_CONFIG:
+                l_cdt = UoMConfigurations.get_commit_date()
+                l_sha = '-'
+                for sha, cdt in self.commit_lut.items():
+                    if cdt ==  l_cdt:
+                        l_sha = sha
+                        break
+                data = self.data.get(workbook, dict())
+                data[folder] = dict()
+                data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
+                data[folder][Constants.SHA] = l_sha
+                data[folder][Constants.COMMIT] = 'Multiple input workbooks'
+                data[folder][Constants.PATH] = _path
+                self.data[workbook] = data
+            elif folder and workbook and workbook in Constants.EXCEPTION_WORKBOOKS:
+                data = self.data.get(workbook, dict())
+                data[folder] = dict()
+                data[folder][Constants.DATE] = '-'
+                data[folder][Constants.SHA] = 'No content in workbook'
+                data[folder][Constants.COMMIT] = 'Content only in manifest'
+                data[folder][Constants.PATH] = _path
+                self.data[workbook] = data
+
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
 
