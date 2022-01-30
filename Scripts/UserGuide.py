@@ -47,8 +47,9 @@ class Header(object):
 
 
 class UsageGuide(object):
-    USAGE_GUIDE = os.path.join(Constants.SCHEMA_ROOT, 'Guides', 'Chapters')
-    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, 'Guides', 'README.md')
+    GUIDE_CHAPTERS = ['Guides', 'Chapters']
+    USAGE_GUIDE = os.path.join(Constants.SCHEMA_ROOT, *GUIDE_CHAPTERS)
+    GUIDE_TOC = os.path.join(Constants.SCHEMA_ROOT, GUIDE_CHAPTERS[0], 'README.md')
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
     TOC_ANCHOR = '<a name="TOC"></a>'
     GUIDE_TOC_TITLE = 'Schema Usage Guide Table of Contents'
@@ -457,6 +458,10 @@ class ValidateInternalLinks(object):
     def __init__(self):
         self.outgoings = {}
         self.anchors = {}
+
+    def __reload(self):
+        self.outgoings = {}
+        self.anchors = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
             with open(md_path, encoding=Constants.UTF8) as f:
@@ -488,6 +493,7 @@ class ValidateInternalLinks(object):
                 self.anchors[md_path] = anchors
 
     def validate(self):
+        self.__reload()
         for md_path, out_specs in self.outgoings.items():
             for text, link in out_specs:
                 if text == 'Text' and link in [
@@ -501,7 +507,6 @@ class ValidateInternalLinks(object):
                     self.__validate_markdown_link(md_path, text, link)
                 else:
                     self.__validate_file_reference(md_path, text, link.replace('//tree/master', '/'))
-        Logger.report()
 
     def __validate_internal_link(self, md_path, text, link) -> bool:
         if link not in self.anchors.get(md_path, []):
@@ -532,7 +537,7 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|`', '', anchor)
 
 
 if __name__ == '__main__':

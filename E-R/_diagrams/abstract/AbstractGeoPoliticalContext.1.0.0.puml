@@ -125,6 +125,7 @@ abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"

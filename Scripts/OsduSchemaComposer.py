@@ -57,7 +57,7 @@ class OsduSchemaComposer(object):
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        Progress.SCHEMA_RANGE = len(all_files)
+        Progress.SCHEMA_RANGE = len(all_files) if arguments.speculative else 2 * len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
@@ -79,7 +79,6 @@ class OsduSchemaComposer(object):
             all_files = [
                 Utility.get_authoring_path(item) for item in arguments.e.split(',')
             ]
-
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__add_super_classes()
@@ -131,6 +130,8 @@ class OsduSchemaComposer(object):
         if arguments.orphans:
             self.__check_for_orphans()
         ChangeReport(self.entity_dependencies)
+        if not arguments.speculative:
+            EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
         self.spell.export()
 
@@ -222,10 +223,10 @@ class OsduSchemaComposer(object):
         if natural_keys:
             data_record['NaturalKeys'] = natural_keys
         if governance_model != '' and (
-            (
-                Constants.is_schema_a_reference_data_type(schema)
-                or governance_model != 'LOCAL'
-            )
+                (
+                        Constants.is_schema_a_reference_data_type(schema)
+                        or governance_model != 'LOCAL'
+                )
         ):
             data_record['GovernanceModel'] = governance_model
 
@@ -1139,9 +1140,9 @@ class OsduSchemaComposer(object):
                 related_types = self.__get_reference_value_relations(key)
                 for dep in related_types:
                     if (
-                        dep not in ref_value_types[:i]
-                        and dep not in n_done
-                        and key != dep
+                            dep not in ref_value_types[:i]
+                            and dep not in n_done
+                            and key != dep
                     ):
                         n_done.append(dep)
                         recursive_types.append([key, dep])
@@ -1273,44 +1274,4 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __check_for_orphans():
-        to_skip = [Constants.DATASET_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED,  # no explicitly usage
-                   Constants.MANIFEST_KIND,  # not used by schemas
-                   Constants.TYPE + Constants.SEPARATOR_UNESCAPED,  # type--Type
-                   'OSDUJsonExtensions',  # declaration of custom OSDU JSON schema tags
-                   'LegalStatus', 'LicenseState',  # enumerations hard-coded in Storage
-                   Constants.SEPARATOR_UNESCAPED + 'Generic',  # all Generic (not real schemas)
-                   Constants.DATA_COLLECTION_KIND,
-                   'AbstractPersistableReference',  # this is the schema for the serialized JSON in persistableReference
-                   'schema-namespace:source-context:entity-type']
-        dependencies = EntityDependencies()
-        kinds_not_orphaned = []
-        kinds_to_test = []
-        for values in dependencies.ENTITY_DEPENDENCIES.values():
-            kind = values.get(Constants.SYS_KIND)
-            if kind is not None:
-                skip = any(try_this in kind for try_this in to_skip)
-                if not skip:
-                    kinds_to_test.append(kind)
-        used_by = dependencies.find_orphaned_types()
-        to_match = used_by.keys()
-        for kind in kinds_to_test:
-            for pattern in to_match:
-                match = re.compile(pattern)
-                matches = match.search(kind)
-                if matches:
-                    kinds_not_orphaned.append(kind)
-                    break
-        print('\nOrphan survey:')
-        hot_candidates = []
-        candidates = []
-
-        for kind in kinds_to_test:
-            if kind not in kinds_not_orphaned:
-                if ':work-product' in kind or ':master-data' in kind:
-                    candidates.append(kind)
-                else:
-                    hot_candidates.append(kind)
-        for one in sorted(candidates):
-            print('Unreferenced type: {}'.format(one))
-        for one in sorted(hot_candidates):
-            print('Orphaned type? {}'.format(one))
+        EntityDependencies.report_orphans()

@@ -28,13 +28,12 @@ Proposals/*/ProposalTest.xlsx
 /*/*/Proposals_Template.1.0.0.md
 /Proposals/Proposals_Template.1.0.0.xlsx
 
-# inventory with absolute file paths, only relevant for reporting
-/Examples/WorkedExamples/WorkedExamplesInventory.json
-
 # SelfContainedSchemas folders not to be uploaded
 /SelfContainedSchemas/
 # Schema Service bootstrap loading files not to be uploaded
 /SchemaServiceBootstrap/
+# GitLab Report folder content should not be checked in
+/_doc/GitLabBranches/
 
 .PairedRepositories.json
 

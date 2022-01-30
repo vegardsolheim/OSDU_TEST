@@ -81,6 +81,7 @@ Properties shared with all master-data schema instances.
 | Included by | [ModelFeature.1.0.0](../master-data/ModelFeature.1.0.0.md) | allOf | one |  |
 | Included by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | allOf | one |  |
 | Included by | [Organisation.1.0.0](../master-data/Organisation.1.0.0.md) | allOf | one |  |
+| Included by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | allOf | one |  |
 | Included by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | allOf | one |  |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | allOf | one |  |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | allOf | one |  |

@@ -20,7 +20,7 @@
   },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
-    "FacilityName": "Jorge_Well-01",
+    "Name": "Jorge_Well-01",
     "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454815323",
     "TimeZone": "+00:00",
     "ExtensionProperties": {
