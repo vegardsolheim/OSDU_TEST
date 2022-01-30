@@ -10290,20 +10290,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "DepthUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SampleAmountUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "SampleStorageLocations[]",
         "targetEntity": "AbstractRockStorageLocation.1.0.0",

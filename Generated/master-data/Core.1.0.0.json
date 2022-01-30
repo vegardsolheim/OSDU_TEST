@@ -282,6 +282,11 @@
                   "EntityType": "WellLog"
                 }
               ]
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of the core."
             }
           },
           "title": "IndividualProperties"

@@ -96,6 +96,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
@@ -199,8 +200,6 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Core" : "CoreID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
-   "RockSample" --> "1" "UnitOfMeasure" : "DepthUOM"
-   "RockSample" --> "1" "UnitOfMeasure" : "SampleAmountUOM"
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    "RockSampleAnalysis" --> "1" "UnitOfMeasure" : "DepthUOM"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "Analyses[].AnalysisSpecifications[].UnitOfMeasureID"

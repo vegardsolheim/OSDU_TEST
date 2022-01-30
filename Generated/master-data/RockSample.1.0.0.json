@@ -169,17 +169,6 @@
                 }
               ]
             },
-            "DepthUOM": {
-              "type": "string",
-              "description": "The unit of measure for both top and bottom depths of the rock sample.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "UnitOfMeasure"
-                }
-              ]
-            },
             "TopDepth": {
               "type": "number",
               "description": "The depth of the top of the rock sample.",
@@ -198,17 +187,6 @@
               "type": "number",
               "description": "The measured amount of rock sample.",
               "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "SampleAmountUOM": {
-              "type": "string",
-              "description": "Unit of measure for SampleAmount.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "UnitOfMeasure"
-                }
-              ]
             },
             "SampleAcquiredDate": {
               "type": "string",
@@ -249,6 +227,11 @@
                   }
                 }
               }
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of this RockSample."
             }
           },
           "title": "IndividualProperties"

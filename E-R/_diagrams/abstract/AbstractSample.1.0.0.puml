@@ -132,6 +132,7 @@ abstract class "AbstractSample" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractFacility" <<abstract>>
    "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    class "FacilityType" <<reference-data>>
@@ -310,8 +311,6 @@ abstract class "AbstractSample" <<abstract>>
    class "RockSampleType" <<reference-data>>
    "RockSample" --> "1" "RockSampleType" : "SampleTypeID"
    "RockSampleType" *-- "1" "AbstractReferenceType" : "allOf"
-   "RockSample" --> "1" "UnitOfMeasure" : "DepthUOM"
-   "RockSample" --> "1" "UnitOfMeasure" : "SampleAmountUOM"
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    "AbstractSample" --> "1" "Organisation" : "CollectedByOrganisationID"
    "AbstractSample" --> "1" "Organisation" : "CollectedForOrganisationID"

@@ -117,11 +117,11 @@
         "GeoTypeID": "namespace:reference-data--BasinType:PassiveMargin:"
       },
       {
-        "GeoPoliticalEntityTypeID": "namespace:master-data--GeoPoliticalEntityType:Area:",
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntityType:Area:",
         "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Area:"
       },
       {
-        "GeoPoliticalEntityTypeID": "namespace:master-data--GeoPoliticalEntityType:Block-8:",
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntityType:Block-8:",
         "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:LicenseBlock:"
       },
       {

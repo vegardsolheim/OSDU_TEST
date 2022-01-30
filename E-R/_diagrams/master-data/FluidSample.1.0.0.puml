@@ -89,6 +89,7 @@ class "FluidSample" <<master-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractGeoContext" <<abstract>>
    abstract class "AbstractGeoPoliticalContext" <<abstract>>
    abstract class "AbstractGeoBasinContext" <<abstract>>
@@ -205,8 +206,6 @@ class "FluidSample" <<master-data>>
    "RockSample" --> "1" "Core" : "CoreID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
-   "RockSample" --> "1" "UnitOfMeasure" : "DepthUOM"
-   "RockSample" --> "1" "UnitOfMeasure" : "SampleAmountUOM"
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    "AbstractSample" --> "1" "Organisation" : "CollectedByOrganisationID"
    "AbstractSample" --> "1" "Organisation" : "CollectedForOrganisationID"

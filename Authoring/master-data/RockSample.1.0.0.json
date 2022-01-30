@@ -5,6 +5,24 @@
   "title": "RockSample",
   "description": "A rock sample retrieved from a Well.  It can be core, sample cut from core, cutting, outcrop, etc.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
@@ -58,11 +76,6 @@
           "description": "Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "DepthUOM": {
-          "type": "string",
-          "description": "The unit of measure for both top and bottom depths of the rock sample.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "TopDepth": {
           "type": "number",
           "description": "The depth of the top of the rock sample.",
@@ -81,11 +94,6 @@
           "type": "number",
           "description": "The measured amount of rock sample.",
           "x-osdu-frame-of-reference": "UOM:length"
-        },
-        "SampleAmountUOM": {
-          "type": "string",
-          "description": "Unit of measure for SampleAmount.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SampleAcquiredDate": {
           "type": "string",
@@ -126,6 +134,11 @@
               }
             }
           }
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this RockSample."
         }
       }
     }

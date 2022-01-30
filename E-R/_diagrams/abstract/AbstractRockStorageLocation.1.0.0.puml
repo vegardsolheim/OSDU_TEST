@@ -131,6 +131,7 @@ abstract class "AbstractRockStorageLocation" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractFacility" <<abstract>>
    "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    class "FacilityType" <<reference-data>>
