@@ -14,6 +14,13 @@ The values are now sourced from PPDM, see
 [AzimuthReferenceType.1.0.0.xlsx](../../Published/AzimuthReferenceType.1.0.0.xlsx). The workbook format follows PPDM
 standard.
 
+## OperatingEnvironment
+
+The values are now sourced from PPDM, see
+[OperatingEnvironment.1.0.0.xlsx](../../Published/OperatingEnvironment.1.0.0.xlsx). The workbook format follows PPDM
+standard. The reference values are organized hierarchically, but the hierarchy is not expressed in the schema (no
+self-reference). This is per design and agreement with PPDM.
+
 ## UnitOfMeasureConfiguration
 
 The contributions from [ExxonMobil (Excel workbook)](../../Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx)

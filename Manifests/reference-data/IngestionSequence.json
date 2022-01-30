@@ -555,7 +555,7 @@
     "kind": "reference-data--OperatingEnvironment:1.0.0",
     "Key": "OperatingEnvironment.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2022-01-30T16:04:24+01:00"
   },
   {
     "kind": "reference-data--OrderingCriteriaType:1.0.0",
