@@ -4397,6 +4397,7 @@
         "CodeSpace": "EPSG",
         "CoordTfmVersion": "DMA-Idn Sumatra",
         "ID": "EPSG::1123",
+        "InactiveIndicator": true,
         "Method": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -4476,8 +4477,8 @@
           }
         ],
         "Variant": 1,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 2d956fa7.",
+        "CommitDate": "2022-01-29T17:13:55+01:00"
       }
     },
     {
@@ -27569,6 +27570,7 @@
         "CodeSpace": "EPSG",
         "CoordTfmVersion": "IGN-Irq",
         "ID": "EPSG::15871",
+        "InactiveIndicator": true,
         "Method": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -27648,8 +27650,8 @@
           }
         ],
         "Variant": 6,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 2d956fa7.",
+        "CommitDate": "2022-01-29T17:13:55+01:00"
       }
     },
     {
