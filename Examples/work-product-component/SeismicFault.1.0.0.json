@@ -305,7 +305,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--AquiferInterpretation:AquiferInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "InterpretationName": "My Interpretation",
     "TimeSeries": {
       "TimeIndex": 3,
