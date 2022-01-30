@@ -427,3 +427,5 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 4. **Reference Values**
    1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+   2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md): Adjusted
+      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.

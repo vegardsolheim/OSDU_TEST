@@ -15,7 +15,8 @@ class ReferenceValueExamples(object):
 
     @staticmethod
     def __controlled_value(ref_value_type: str) -> Union[str, None]:
-        look_up = {'AzimuthReferenceType': 'TrueNorth'}
+        look_up = {'AzimuthReferenceType': 'TrueNorth',
+                   'OperatingEnvironment': 'Onshore'}
         return look_up.get(ref_value_type)
 
     @staticmethod
