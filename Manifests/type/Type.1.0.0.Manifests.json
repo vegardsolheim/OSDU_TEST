@@ -5195,7 +5195,7 @@
       },
       "data": {
         "Name": "OperatingEnvironment",
-        "Description": "Used to describe the operating environments, e.g. for well facilities or seismic acquisition.",
+        "Description": "The geographic environment in which operations occur or data is collected.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/OperatingEnvironment.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--OperatingEnvironment:1.0.0",

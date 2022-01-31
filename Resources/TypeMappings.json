@@ -3,6 +3,18 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AzimuthReferenceType"
   },
+  "Environment": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "OperatingEnvironment"
+  },
+  "Operating Environment": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "OperatingEnvironment"
+  },
+  "R_ENVIRONMENT": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "OperatingEnvironment"
+  },
   "R_NORTH": {
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"

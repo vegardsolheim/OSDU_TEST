@@ -158,6 +158,8 @@ class UoM(object):
 
 
 class AllEnergisticsMaps(object):
+    PRINT_OUTS = False
+
     def __init__(self):
         self.__simple_mappings = {}
         self.__all_mappings = {}
@@ -181,13 +183,14 @@ class AllEnergisticsMaps(object):
                         self.__simple_mappings[m_from] = m_to
                     elif m_to != self.__simple_mappings[m_from] and m_from not in warnings:
                         warnings.append(m_from)
-        if warnings:
+        if warnings and AllEnergisticsMaps.PRINT_OUTS:
             print('{} ambiguous mappings:'.format(len(warnings)))
             for warning in warnings:
                 for mapping in self.__all_mappings[warning]:
                     print('"{}" --> "{}" {} {}'.format(warning, mapping['mapsTo'], mapping['namespace'],
                                                        mapping['state']))
-        print('{}{}'.format('Accepted mapping qualities: ', ', '.join(all_states)))
+        if AllEnergisticsMaps.PRINT_OUTS:
+            print('{}{}'.format('Accepted mapping qualities: ', ', '.join(all_states)))
 
     def look_up(self, symbol: str, namespace: str) -> Union[str, None]:
         if symbol in self.__simple_mappings:
@@ -277,6 +280,7 @@ class ShellConfiguration(RootConfiguration):
     C_DEFAULT = TBL_NAMES[2]
     C_P_UOM = TBL_NAMES[3]
     SHEET_NAME = 'Shell UoM Config'
+    PRINT_OUTS = False
 
     def __init__(self, uom: UoM):
         self.publication = os.path.join(*Utility.REL_PATH, 'Shell.xlsx')
@@ -317,7 +321,7 @@ class ShellConfiguration(RootConfiguration):
         self.__report_warnings(warnings)
 
     def __report_warnings(self, warnings: dict):
-        if len(warnings) <= 0:
+        if len(warnings) <= 0 or not ShellConfiguration.PRINT_OUTS:
             return
         n_warnings = sum(len(values) for values in warnings.values())
         print('\n{} out of total {} configurations did not succeed.\n'.format(n_warnings, len(self.specification)))
@@ -378,6 +382,7 @@ class ExxonMobilConfiguration(RootConfiguration):
     UNIT_ID = 'UnitID'
     MATCH_STATUS = 'MatchStatus'
     MATCHED_SYM = 'MatchedSymbol'
+    PRINT_OUTS = False
 
     def __init__(self, uom: UoM):
         path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobil.xlsx')
@@ -453,10 +458,11 @@ class ExxonMobilConfiguration(RootConfiguration):
             if (uni_id is None and uni_msg not in unit_issues) or \
                     (uni_id is not None and msg != '' and uni_msg not in unit_issues):
                 unit_issues.append(uni_msg)
-        print('\nThe following {} unit collections did not match an energistics code:'
-              '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
-        print('\nThe following {} unit units did not resolve to an energistics unit:'
-              '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
+        if ExxonMobilConfiguration.PRINT_OUTS:
+            print('\nThe following {} unit collections did not match an energistics code:'
+                  '\n  {}'.format(len(skipped_uc), '\n  '.join(skipped_uc)))
+            print('\nThe following {} unit units did not resolve to an energistics unit:'
+                  '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
         unit_issues.insert(0, '"ExxonMobil Unit Symbol","Problem Description"')
         path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobilUnitIssues.csv')
         with open(path, "w", encoding='utf-8') as text_file:

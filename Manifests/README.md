@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-01-29T05:59:47+00:00 UTC**
+**Youngest commit date for all manifests: 2022-01-30T15:04:24+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -97,7 +97,7 @@ There are some interdependencies between different reference value types, which 
 |OSDURegion:1.0.0|LOCAL|Published|4|`c1d72417`|Committed|&rarr; [OSDURegion.1.0.0.xlsx](../Published/OSDURegion.1.0.0.xlsx)|&rarr; [OSDURegion.1.0.0.json](reference-data/LOCAL/OSDURegion.1.0.0.json) [91]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |ObjectiveType:1.0.0|OPEN|Published|4|`38615b34`|Committed|&rarr; [ObjectiveType.1.0.0.xlsx](../Published/ObjectiveType.1.0.0.xlsx)|&rarr; [ObjectiveType.1.0.0.json](reference-data/OPEN/ObjectiveType.1.0.0.json) [92]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |ObligationType:1.0.0|LOCAL|Published|20|`c1d72417`|Committed|&rarr; [ObligationType.1.0.0.xlsx](../Published/ObligationType.1.0.0.xlsx)|&rarr; [ObligationType.1.0.0.json](reference-data/LOCAL/ObligationType.1.0.0.json) [93]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|OperatingEnvironment:1.0.0|OPEN|Published|3|`38615b34`|Committed|&rarr; [OperatingEnvironment.1.0.0.xlsx](../Published/OperatingEnvironment.1.0.0.xlsx)|&rarr; [OperatingEnvironment.1.0.0.json](reference-data/OPEN/OperatingEnvironment.1.0.0.json) [94]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
+|OperatingEnvironment:1.0.0|OPEN|Published|12|`d14af85f`|Committed|&rarr; [OperatingEnvironment.1.0.0.xlsx](../Published/OperatingEnvironment.1.0.0.xlsx)|&rarr; [OperatingEnvironment.1.0.0.json](reference-data/OPEN/OperatingEnvironment.1.0.0.json) [94]|<tt>2022&#8209;01&#8209;30T15:04:24</tt>|
 |OrderingCriteriaType:1.0.0|FIXED|Published|3|`285303df`|Committed|&rarr; [OrderingCriteriaType.1.0.0.xlsx](../Published/OrderingCriteriaType.1.0.0.xlsx)|&rarr; [OrderingCriteriaType.1.0.0.json](reference-data/FIXED/OrderingCriteriaType.1.0.0.json) [95]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |OrganisationType:1.0.0|OPEN|Published|5|`38615b34`|Committed|&rarr; [OrganisationType.1.0.0.xlsx](../Published/OrganisationType.1.0.0.xlsx)|&rarr; [OrganisationType.1.0.0.json](reference-data/OPEN/OrganisationType.1.0.0.json)<br>merged into<br>&rarr; [ANT_ANTC_OT_SO.json](reference-data/OPEN/ANT_ANTC_OT_SO.json) [0]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |PPFGContextType:1.0.0|LOCAL|Published|8|`c1d72417`|Committed|&rarr; [PPFGContextType.1.0.0.xlsx](../Published/PPFGContextType.1.0.0.xlsx)|&rarr; [PPFGContextType.1.0.0.json](reference-data/LOCAL/PPFGContextType.1.0.0.json) [96]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
