@@ -424,3 +424,8 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
           1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
 3. **Drilling Execution**
    1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.0.0.md).
+4. **Reference Values**
+   1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
+      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+   2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md): Adjusted
+      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
