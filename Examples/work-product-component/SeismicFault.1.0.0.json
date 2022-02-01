@@ -305,7 +305,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "InterpretationID": "namespace:work-product-component--FaultInterpretation:FaultInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "InterpretationID": "namespace:work-product-component--AquiferInterpretation:AquiferInterpretation-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "InterpretationName": "My Interpretation",
     "TimeSeries": {
       "TimeIndex": 3,
@@ -332,8 +332,6 @@
     "VerticalDatumOffset": 12345.6,
     "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
     "ReplacementVelocity": 12345.6,
-    "Role": "namespace:reference-data--RepresentationRole:FaultSticks:",
-    "Type": "namespace:reference-data--RepresentationType:PolylineSet:",
     "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Thrust:",
     "SeismicFaultLength": 12345.6,
     "SeismicFaultSurfaceArea": 12345.6,
@@ -342,6 +340,8 @@
     "FaultNetSlipNumber": 12345.6,
     "StratigraphicFaultOffset": 12345.6,
     "Interpreter": "Example Interpreter",
+    "Role": "namespace:reference-data--RepresentationRole:FaultSticks:",
+    "Type": "namespace:reference-data--RepresentationType:PolylineSet:",
     "ExtensionProperties": {}
   }
 }

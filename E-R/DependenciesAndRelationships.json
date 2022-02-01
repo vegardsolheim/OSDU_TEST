@@ -10554,6 +10554,13 @@
       },
       {
         "cardinality": "1",
+        "name": "SeismicFaultTypeID",
+        "targetEntity": "SeismicFaultType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "Role",
         "targetEntity": "RepresentationRole",
         "targetGroup": "reference-data",
@@ -10563,13 +10570,6 @@
         "cardinality": "1",
         "name": "Type",
         "targetEntity": "RepresentationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SeismicFaultTypeID",
-        "targetEntity": "SeismicFaultType",
         "targetGroup": "reference-data",
         "type": "relation"
       }

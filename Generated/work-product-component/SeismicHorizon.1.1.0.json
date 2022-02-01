@@ -349,7 +349,7 @@
             "Role": {
               "type": "string",
               "title": "Representation Role",
-              "description": "The RepresentationRole assigned to this SeismicHorizon.",
+              "description": "The RepresentationRole assigned to this SeismicHorizon. Examples: Pick, Map.",
               "format": "uri-reference",
               "example": "namespace:reference-data--RepresentationRole:Pick:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -363,7 +363,7 @@
             "Type": {
               "type": "string",
               "title": "Representation Type",
-              "description": "The RepresentationType for this SeismicHorizon.",
+              "description": "The RepresentationType for this SeismicHorizon. Examples: PointSet, PolylineSet, Regular2DGrid, Irregular2DGrid, TriangulatedSurface.",
               "format": "uri-reference",
               "example": "namespace:reference-data--RepresentationType:Regular2DGrid:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",

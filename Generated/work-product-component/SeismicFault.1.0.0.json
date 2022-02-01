@@ -193,34 +193,6 @@
               "description": "Value used to produce vertical static shifts in data.",
               "x-osdu-frame-of-reference": "UOM:length per time"
             },
-            "Role": {
-              "type": "string",
-              "title": "Representation Role",
-              "description": "The RepresentationRole assigned to this SeismicFault.",
-              "format": "uri-reference",
-              "example": "namespace:reference-data--RepresentationRole:FaultSticks:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "RepresentationRole"
-                }
-              ]
-            },
-            "Type": {
-              "type": "string",
-              "title": "Representation Type",
-              "description": "The FaultSystem RepresentationType assigned to this SeismicFault.",
-              "format": "uri-reference",
-              "example": "namespace:reference-data--RepresentationType:PolylineSet:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "RepresentationType"
-                }
-              ]
-            },
             "SeismicFaultTypeID": {
               "type": "string",
               "title": "Seismic Fault Type ID",
@@ -273,6 +245,34 @@
               "type": "string",
               "title": "Interpreter",
               "description": "The person or team who interpreted the fault data."
+            },
+            "Role": {
+              "type": "string",
+              "title": "Representation Role",
+              "description": "The RepresentationRole assigned to this SeismicFault. Examples: FaultSticks, Pick, FaultCenterLine.",
+              "format": "uri-reference",
+              "example": "namespace:reference-data--RepresentationRole:FaultSticks:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "RepresentationRole"
+                }
+              ]
+            },
+            "Type": {
+              "type": "string",
+              "title": "Representation Type",
+              "description": "The FaultSystem RepresentationType assigned to this SeismicFault. Examples: PolylineSet, TriangulatedSurface.",
+              "format": "uri-reference",
+              "example": "namespace:reference-data--RepresentationType:PolylineSet:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "RepresentationType"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"
