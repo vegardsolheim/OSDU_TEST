@@ -913,6 +913,29 @@
       }
     ]
   },
+  "AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractIjkGridFlowSimulationBoundaryConnection",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "GridID",
+        "targetEntity": "IjkGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Face",
+        "targetEntity": "IjkCellFace",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractIjkGridPatch.1.0.0": {
     "dependencies": [
       "AbstractColumnLayerGridPatch.1.0.0"
@@ -1398,6 +1421,13 @@
         "cardinality": "1",
         "name": "InterpretationID",
         "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "AquiferInterpretation",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
@@ -2294,6 +2324,52 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "AquiferInterpretation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractInterpretation.1.0.0"
+    ],
+    "entity_name": "AquiferInterpretation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--AquiferInterpretation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractInterpretation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },
@@ -6614,6 +6690,90 @@
       }
     ]
   },
+  "IjkCellFace.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IjkCellFace",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IjkCellFace:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "IjkGridNumericalAquiferRepresentation.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractRepresentation.1.0.0",
+      "AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0"
+    ],
+    "entity_name": "IjkGridNumericalAquiferRepresentation",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractRepresentation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterpretationID",
+        "targetEntity": "AquiferInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SingleCellAquiferSet[].SupportingGridID",
+        "targetEntity": "IjkGridRepresentation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ConnectionSet[]",
+        "targetEntity": "AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "IjkGridRepresentation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -7806,7 +7966,50 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Organisation.1.1.0"
+  },
+  "Organisation.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractAliasNames.1.0.0"
+    ],
+    "entity_name": "Organisation",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Organisation:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "OrganisationNameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OrganisationTypeID",
+        "targetEntity": "OrganisationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "Organisation.1.1.0"
   },
   "OrganisationType.1.0.0": {
     "dependencies": [

@@ -49,7 +49,7 @@
           "items": {
             "type": "object",
             "title": "Fluid",
-            "description": "Information regarding an individual activity that is part of the Drilling Report",
+            "description": "Information regarding an individual fluid that is part of the Drilling Report.",
             "properties": {
               "Type": {
                 "type": "string",

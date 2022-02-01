@@ -99,6 +99,7 @@ class "LogCurveType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractPropertyType" <<abstract>>
    "LogCurveType" *-- "1" "AbstractReferenceType" : "allOf"
    "LogCurveType" *-- "1" "AbstractPropertyType" : "PropertyType"

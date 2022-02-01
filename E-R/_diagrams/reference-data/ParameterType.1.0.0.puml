@@ -99,6 +99,7 @@ class "ParameterType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ParameterType" *-- "1" "AbstractReferenceType" : "allOf"
    "ParameterType" --> "1" "UnitQuantity" : "QuantityTypeID"
    "ParameterType" --> "1" "UnitOfMeasure" : "DefaultUnitOfMeasureID"

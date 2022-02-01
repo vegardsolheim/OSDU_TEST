@@ -126,6 +126,7 @@ abstract class "AbstractGeoProspectContext" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Prospect" --> "1" "ProspectType" : "ProspectTypeID"
 }

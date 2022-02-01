@@ -124,7 +124,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 
 |`id` with prefix `namespace:reference-data--ColumnBasedTableType:`|Code|Name|Description|AttributionAuthority|Columns[].PropertyType.Name|Columns[].PropertyType.PropertyTypeID|Columns[].UnitQuantityID|Columns[].ValueCount|Columns[].ValueType|KeyColumns[].PropertyType.Name|KeyColumns[].PropertyType.PropertyTypeID|KeyColumns[].UnitQuantityID|KeyColumns[].ValueCount|KeyColumns[].ValueType|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Facies|Facies|Facies|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|facies type|{{NAMESPACE}}:reference-data--PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|string|ordinal number|{{NAMESPACE}}:reference-data--PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:|{{NAMESPACE}}:reference-data--UnitQuantity:non-dimensional:|1|integer|Workbook Published/ColumnBasedTableType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Facies|Facies|Facies|A table consisting of a lookup between an integer code and a facies|OSDU Data Definitions subcommittee|facies type|PropertyType:838b1a9b-2fca-4e2e-aae3-323ef1bc59c7:|UnitQuantity:non-dimensional:|1|string|ordinal number|PropertyType:323df361-784e-4062-a346-ff4ba80a78f0:|UnitQuantity:non-dimensional:|1|integer|Workbook Published/ColumnBasedTableType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
