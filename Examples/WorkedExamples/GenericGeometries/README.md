@@ -37,7 +37,7 @@ using the File Service or Dataset Service.
 
 <details>
 
-<summary markdown="span">GeoJSON file</summary>
+<summary markdown="span">GeoJSON file example.</summary>
 
 <OsduImportJSON>[GeoJSON file](./GeoJSON/CircleInFra.json)</OsduImportJSON>
 
@@ -156,43 +156,12 @@ service).
 
 <details>
 
-<summary markdown="span">following record</summary>
+<summary markdown="span">A <code>dataset--File.GeoJSON</code> record (fragment).</summary>
 
-<OsduImportJSON>[following record](./datasets/File.GeoJSON.json)</OsduImportJSON>
+<OsduImportJSON>[Complete GeoJSON record](./datasets/File.GeoJSON.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:dataset--File.GeoJSON:f68577a3-3657-5932-86de-618e4321536a",
-  "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "Source": "Liberated from Petrel",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
@@ -227,45 +196,16 @@ The ensemble of files for a given shape - same as in the GeoJSON example above -
 found [in this folder](./ShapeFileCollection).
 
 The shapefile ensemble is ingested/uploaded by the File service or Dataset service. The existence of the available
-content is advertised via the
-[following record](./datasets/Esri.Shape.ExampleRecord.json).
+content is advertised via the following record:
 
 <details>
 
-<summary markdown="span">following record</summary>
+<summary markdown="span">A <code>dataset--FileCollection.Esri.Shape</code> record (fragment).</summary>
 
-<OsduImportJSON>[following record](./datasets/Esri.Shape.ExampleRecord.json)</OsduImportJSON>
+<OsduImportJSON>[Open complete example record](./datasets/Esri.Shape.ExampleRecord.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:dataset--FileCollection.Esri.Shape:a47838f2-3373-542b-8a73-426a09fc0017",
-  "kind": "osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "Source": "Liberated from Petrel",
     "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
@@ -324,7 +264,7 @@ a placement of the data on a world map. Therefore, the dataset can be augmented 
 
 <details>
 
-<summary markdown="span">dataset record</summary>
+<summary markdown="span">SpatialReference in dataset record (fragment).</summary>
 
 <OsduImportJSON>[dataset record](./datasets/Esri.Shape.ExampleRecord.json#only.data.SpatialReference)</OsduImportJSON>
 
