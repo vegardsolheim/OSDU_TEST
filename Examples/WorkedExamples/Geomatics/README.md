@@ -167,7 +167,7 @@ ESRI WKT, e.g. `AUTHORITY[\"EPSG\",1613]]`
 The worked examples for [WellboreTrajectory.1.1.0](../WellboreTrajectory.1.1.0/README.md)
 represents a realistic use case. there are worked our examples for request/response payloads for the CRS Converter.
 
-* ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; WGS 84
+### ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; WGS 84
 
 <details>
 
@@ -242,7 +242,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 </details>
 
-* ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; ED50 / TM 5 NE * DMA-mean [23095,1133]
+### ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; ED50 / TM 5 NE * DMA-mean [23095,1133]
 
 <details>
 
@@ -316,9 +316,10 @@ represents a realistic use case. there are worked our examples for request/respo
 
 </details>
 
-* Trajectory Computation
-    * [request](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_request.json)
-      `/convertTrajectory`
-    * [response](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_response.json)
+### Trajectory Computation
+
+* [`/convertTrajectory` request](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_request.json)
+* [`/convertTrajectory` response](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_response.json)
+
 
 [&rarr; Back to Table of Contents](#TOC)
