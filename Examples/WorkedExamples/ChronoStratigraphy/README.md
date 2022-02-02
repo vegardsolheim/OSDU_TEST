@@ -39,30 +39,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Moscovian Record</summary>
+<summary markdown="span">Moscovian Record (fragment)</summary>
 
-<OsduImportJSON>[Moscovian Record](./records/Moscovian.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Moscovian Record](./records/Moscovian.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian.Moscovian",
-  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "Moscovian",
     "NameAlias": [
@@ -87,7 +69,6 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
     "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA 4aad0c73."
   }
 }
-
 ```
 </details>
 
@@ -104,30 +85,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Middle Pennsylvanian Record</summary>
+<summary markdown="span">Middle Pennsylvanian Record (fragment)</summary>
 
-<OsduImportJSON>[Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Middle Pennsylvanian Record](./records/MiddlePennsylvanian.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--ChronoStratigraphy:Phanerozoic.Paleozoic.Carboniferous.Pennsylvanian.MiddlePennsylvanian",
-  "kind": "osdu:wks:reference-data--ChronoStratigraphy:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "Middle Pennsylvanian",
     "NameAlias": [
@@ -154,7 +117,6 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
     "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA 4aad0c73."
   }
 }
-
 ```
 </details>
 
@@ -171,30 +133,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Pennsylvanian Record</summary>
+<summary markdown="span">Pennsylvanian Record (fragment)</summary>
 
-<OsduImportJSON>[Pennsylvanian Record](./records/C.3.Series.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Pennsylvanian Record](./records/C.3.Series.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Series",
-  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "Series",
     "NameAlias": [
@@ -224,30 +168,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Carboniferous Record</summary>
+<summary markdown="span">Carboniferous Record (fragment)</summary>
 
-<OsduImportJSON>[Carboniferous Record](./records/C.2.System.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Carboniferous Record](./records/C.2.System.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.System",
-  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "System",
     "NameAlias": [
@@ -277,30 +203,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Paleozoic Record</summary>
+<summary markdown="span">Paleozoic Record (fragment)</summary>
 
-<OsduImportJSON>[Paleozoic Record](./records/C.1.Erathem.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Paleozoic Record](./records/C.1.Erathem.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Erathem",
-  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "Erathem",
     "NameAlias": [
@@ -330,30 +238,12 @@ context of the chart. The column rank is given via the `StratigraphicColumnRankU
 
 <details>
 
-<summary markdown="span">Phanerozoic Record</summary>
+<summary markdown="span">Phanerozoic Record (fragment)</summary>
 
-<OsduImportJSON>[Phanerozoic Record](./records/C.0.Eonothem.json)</OsduImportJSON>
+<OsduImportJSON>[Complete Phanerozoic Record](./records/C.0.Eonothem.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem",
-  "kind": "osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0",
-  "acl": {
-    "owners": [
-      "{{DATA_OWNERS_GROUP}}"
-    ],
-    "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "{{LEGAL_TAG}}"
-    ],
-    "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
-  },
   "data": {
     "Name": "Eonothem",
     "NameAlias": [

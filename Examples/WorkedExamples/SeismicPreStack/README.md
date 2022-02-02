@@ -94,9 +94,9 @@ arrays:
         },
         {
           "kind": "Unit",
-          "name": "M",
+          "name": "m",
           "persistableReference": "{\\\"abcd\\\":{\\\"a\\\":0.0,\\\"b\\\":1.0,\\\"c\\\":1.0,\\\"d\\\":0.0},\\\"symbol\\\":\\\"m\\\",\\\"baseMeasurement\\\":{\\\"ancestry\\\":\\\"L\\\",\\\"type\\\":\\\"UM\\\"},\\\"type\\\":\\\"UAD\\\"}",
-          "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:M:",
+          "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
           "propertyNames": [
             "ShotpointIncrementDistance",
             "CableLength",

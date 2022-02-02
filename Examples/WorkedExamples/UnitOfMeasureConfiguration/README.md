@@ -77,7 +77,7 @@ and even user specific configurations.
 {
   "data": {
     "Name": "Imperial AppABC John",
-    "Description": "Customized for AppABC and personalized bo John.",
+    "Description": "Customized for AppABC and personalized by John.",
     "Code": "Imperial-AppABC-John",
     "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Imperial-OperatorABC:",
     "Configurations": [
@@ -207,7 +207,7 @@ values, which are much more scoped than [UnitQuantity](../../../E-R/reference-da
 {
   "data": {
     "Name": "Imperial AppABC John",
-    "Description": "Customized for AppABC and personalized bo John.",
+    "Description": "Customized for AppABC and personalized by John.",
     "Code": "Imperial-AppABC-John",
     "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Imperial-OperatorABC:",
     "Configurations": [
