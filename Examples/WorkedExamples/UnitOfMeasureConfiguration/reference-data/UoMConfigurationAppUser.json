@@ -32,7 +32,7 @@
   "meta": [],
   "data": {
     "Name": "Imperial AppABC John",
-    "Description": "Customized for AppABC and personalized bo John.",
+    "Description": "Customized for AppABC and personalized by John.",
     "Code": "Imperial-AppABC-John",
     "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Imperial-OperatorABC:",
     "Configurations": [

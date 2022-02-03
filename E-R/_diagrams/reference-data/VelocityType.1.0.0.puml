@@ -99,6 +99,7 @@ class "VelocityType" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "VelocityType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

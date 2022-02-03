@@ -13,6 +13,7 @@ anisotropy
 annulus
 annums
 aou
+asar
 asg
 auth
 autotracked
@@ -39,6 +40,7 @@ bwoc
 bwow
 c
 cc
+ccs
 cdpx
 cec
 cementer
@@ -112,6 +114,7 @@ energistics
 enum
 enumerations
 env
+envisat
 epsg
 erathem
 erosional
@@ -133,10 +136,12 @@ geobody
 geochronologic
 geochronological
 geoco
+geocontext
 geodetic
 geoid
 geojson
 geomechanical
+geomorphology
 geosteering
 gp
 gr
@@ -161,6 +166,7 @@ hse
 hthp
 hti
 https
+hv
 iadc
 iana
 iaxis
@@ -236,6 +242,7 @@ monotonically
 mph
 msl
 mudline
+multilook
 mutualizing
 mwd
 mx
@@ -286,6 +293,7 @@ plugback
 pm
 png
 pob
+polarimetric
 polyhedra
 polyline
 poststack
@@ -304,6 +312,7 @@ prototyped
 pv
 pvt
 pwls
+radarsat
 raster
 ravinement
 regex
@@ -326,6 +335,7 @@ rs
 rulebase
 ruleset
 s
+sarid
 schemas
 schlumberger
 segy
@@ -358,6 +368,7 @@ stratigraphic
 stratigraphically
 stratigraphy
 stringified
+stripmap
 subcode
 submitter
 subnodes
@@ -386,6 +397,7 @@ totco
 tr
 traceability
 transect
+transmissibility
 trilinear
 truncations
 tti
@@ -418,6 +430,7 @@ v0
 vds
 versioning
 vertexes
+vh
 vibroseis
 visco
 viscosifier
@@ -427,6 +440,7 @@ volcanics
 vp
 vs
 vti
+vv
 w
 watergun
 wats

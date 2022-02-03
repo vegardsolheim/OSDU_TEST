@@ -49,9 +49,6 @@
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 28800.0,
         "NonProductiveTimeDuration": 1440.0,
-        "ObjectReferencesID": [
-          "42375243-a23b-4323-93e5-5b0f34021732"
-        ],
         "ActivityID": "53b0201a-1f5d-4f29-b068-e00b385e643e"
       },
       {
@@ -111,9 +108,6 @@
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 115590.27358263466,
         "NonProductiveTimeDuration": 5779.5136791317345,
-        "ObjectReferencesID": [
-          "341b6f97-8dc9-42bc-b825-0049d8753b51"
-        ],
         "ActivityID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b"
       },
       {
@@ -308,9 +302,6 @@
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 335619.1719899368,
         "NonProductiveTimeDuration": 16780.958599496837,
-        "ObjectReferencesID": [
-          "494566fd-8058-4f59-bae2-03953ac2707c"
-        ],
         "ActivityID": "9b83be09-b5c2-4a49-80e3-87e07453f613"
       },
       {
@@ -505,9 +496,6 @@
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L3:",
         "ProductiveTimeDuration": 1098306.8857695216,
         "NonProductiveTimeDuration": 54915.34428847607,
-        "ObjectReferencesID": [
-          "da97410e-b8fb-447e-848b-dbe88ca442b3"
-        ],
         "ActivityID": "f996ded3-7149-4b32-85bc-79a3d48e26fb"
       },
       {

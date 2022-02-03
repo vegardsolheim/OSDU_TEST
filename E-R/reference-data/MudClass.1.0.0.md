@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# MudClass [Status: NOT APPROVED!]
+# MudClass [Status: Accepted]
 The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudClass:1.0.0`
 * Governance Authorities: osdu
@@ -89,6 +89,26 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for MudClass.1.0.0
+
+* Status: Published
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--MudClass:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|oil%20based|oil based|oil based|A drilling fluid in which oil is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|other|other|other|A drilling fluid in which neither water nor oil is the continous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|pneumatic|pneumatic|pneumatic|A drilling fluid which is gas-based.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate value. Use of this value may result in rejection in some situations.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+|water%20based|water based|water based|A drilling fluid in which water is the continuous phase.|WITSML|Workbook Published/MudClass.1.0.0.xlsx; commit SHA 3cedce91.|2022-01-13T17:47:11+01:00|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

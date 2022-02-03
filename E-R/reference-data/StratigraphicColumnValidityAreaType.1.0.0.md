@@ -102,11 +102,11 @@ Member where the custom stratigraphic column has been produced.
 
 |`id` with prefix `namespace:reference-data--StratigraphicColumnValidityAreaType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|basin|basin|basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a basin.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|field-segment|field-segment|field-segment|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field-segment.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|field|field|field|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|global|global|global|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid globally, for example the international chronostratigraphic column.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|sub-basin|sub-basin|sub-basin|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a sub-basin.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|basin|basin|basin|StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a basin.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|field-segment|field-segment|field-segment|StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field-segment.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|field|field|field|StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a field.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|global|global|global|StandardsOrganisation:EQN:|Stratigraphic Column which is valid globally, for example the international chronostratigraphic column.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|sub-basin|sub-basin|sub-basin|StandardsOrganisation:EQN:|Stratigraphic Column which is valid within a sub-basin.|1|EQN|Workbook Published/StratigraphicColumnValidityAreaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

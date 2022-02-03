@@ -17,6 +17,9 @@ from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedRefe
 from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.ProposalInventory import ProposalInventory
+from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.WorkedExamples import WorkedExamples
 
 
 class ErAnalyzerArguments(object):
@@ -65,8 +68,11 @@ class ErAnalyzer(object):
             arguments = in_app
         else:
             arguments = ErAnalyzerArguments()
-        self.entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
-        self.dependency_file = EntityDependencies().ENTITY_DEPENDENCIES_PATH
+        ProposalInventory.reset()
+        EntityDependencies.reset()  # force Re-load
+        e_dep = EntityDependencies()
+        self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
+        self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
         self.generate_review_proposal = arguments.review_template
         self.suppressed_items = arguments.suppress.split(',')
         self.skip_filter = None
@@ -100,17 +106,28 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
-        IndexerHintsReport.reset()
-        Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
-        workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
-        for entity in entities:
-            if not Constants.skip_this(entity):
-                print('Working on markdown for {}'.format(entity))
-                dependencies = self.entity_dependencies.get(entity, None)
-                Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
-            Progress.increment_documentations()
-        IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
-        VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
+        WorkedExamples.reset()  # reset, re-create inventory
+        do_reporting = True
+        count = 0
+        while do_reporting:
+            IndexerHintsReport.reset()
+            VirtualPropertiesReport.reset()
+            MigrationGuideInventory.reset()
+            Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
+            workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
+            for entity in entities:
+                if not Constants.skip_this(entity):
+                    print('Working on markdown for {}'.format(entity))
+                    dependencies = self.entity_dependencies.get(entity, None)
+                    Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+                Progress.increment_documentations()
+            IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
+            VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
+            do_reporting = Report.ENTITY_TYPE_TO_MD.re_run_flag and count < 2
+            if do_reporting:
+                Logger.report(report_spelling=False)
+                Progress.DOCUMENTATION_RANGE += len(entities)
+                count += 1  # emergency break
         Report.create_e_r_readme()
 
     @staticmethod

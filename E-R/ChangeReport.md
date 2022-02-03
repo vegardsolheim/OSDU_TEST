@@ -394,3 +394,38 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
        26. [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](./work-product-component/UnsealedSurfaceFramework.1.0.0.md)
        27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
        28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
+
+
+# Snapshot 2022-01-14
+Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
+
+1. **Earth Modeling/Reservoir**
+   1. Minor changes to property descriptions of [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
+   2. **Schema Change for Earth Modeling/Reservoir**<br>
+      Allow a representation to reference an AquiferInterpretation which is important in case of
+      IjkGridNumericalAquiferRepresentation. The change has no impact on existing representations because the newly
+      permitted type sis not exist in M10.
+       1. `abstract`
+          1. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
+   3. **New Schemas for Earth Modeling/Reservoir**<br> 
+      Adds support for aquifer. For now, it only allows aquifer to be defined as a numerical one on an IJK Grid Representation.
+       1. `abstract`
+          1. [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](./abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)
+       2. `reference-data`
+          1. [`osdu:wks:reference-data--IjkCellFace:1.0.0`](./reference-data/IjkCellFace.1.0.0.md)
+       3. `work-product-component`
+          1. [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](./work-product-component/AquiferInterpretation.1.0.0.md)
+          2. [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](./work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)
+2. **Organisation**
+   1. A new minor version of Organisation is created to support hierarchical organisation. `Organisation:1.0.0` only
+      supports flat organisations. With the self-reference `ParentOrganisationID` in `Organisation:1.1.0` it becomes
+      possible to express multi-level hierarchical organisation structures.
+      1. `master-data`
+          1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
+3. **Drilling Execution**
+   1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.0.0.md).
+4. **Reference Values**
+   1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
+      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+   2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md): Adjusted
+      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.

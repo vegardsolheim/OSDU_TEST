@@ -62,6 +62,8 @@ class Logger(object):
                 print('\n'.join(Logger.ERRORS))
         else:
             print('Success: No Errors or Warnings.')
+            if Logger.WIDGET is not None:
+                Logger.WIDGET.AppendText('\nSuccess: No Errors or Warnings.\n')
         # Reset
         Logger.ERRORS = []
         Logger.SPELLING = []

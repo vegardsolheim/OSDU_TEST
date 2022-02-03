@@ -102,10 +102,10 @@ Phase of the value chain where the custom stratigraphic column has been produced
 
 |`id` with prefix `namespace:reference-data--ValueChainStatusType:`|Code|Name|NameAlias[].DefinitionOrganisationID|Description|AttributionRevision|(COMPANY: insert comment)|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Exploration|Exploration|Exploration|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in exploration phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|FieldDevelopment|FieldDevelopment|FieldDevelopment|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field development phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|LateLife|LateLife|LateLife|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field late life phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|Production|Production|Production|{{NAMESPACE}}:reference-data--StandardsOrganisation:EQN:|Stratigraphic Column used in field production phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Exploration|Exploration|Exploration|StandardsOrganisation:EQN:|Stratigraphic Column used in exploration phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|FieldDevelopment|FieldDevelopment|FieldDevelopment|StandardsOrganisation:EQN:|Stratigraphic Column used in field development phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|LateLife|LateLife|LateLife|StandardsOrganisation:EQN:|Stratigraphic Column used in field late life phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Production|Production|Production|StandardsOrganisation:EQN:|Stratigraphic Column used in field production phase|1|EQN|Workbook Published/ValueChainStatusType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  
