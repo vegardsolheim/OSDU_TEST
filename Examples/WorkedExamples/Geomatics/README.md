@@ -139,7 +139,7 @@ see [Coupling to Geodetic API](#coupling-to-geodetic-api).
 
 ## Capabilities
 
-The [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/transform/openapi_spec.json)
+The [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/api_spec/crs_converter_openapi.json)
 API offers
 
 1. point conversion `/convert`
@@ -171,7 +171,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <details>
 
-<summary markdown="span">request</summary>
+<summary markdown="span"><code>/convertGeoJson</code> request</summary>
 
 <OsduImportJSON>[request](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_request.json)</OsduImportJSON>
 
@@ -203,7 +203,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <details>
 
-<summary markdown="span">response</summary>
+<summary markdown="span"><code>/convertGeoJson</code> response</summary>
 
 <OsduImportJSON>[response](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_response.json)</OsduImportJSON>
 
@@ -246,7 +246,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <details>
 
-<summary markdown="span">request</summary>
+<summary markdown="span"><code>/convertGeoJson</code> request</summary>
 
 <OsduImportJSON>[request](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_23095001_request.json)</OsduImportJSON>
 
@@ -277,7 +277,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <details>
 
-<summary markdown="span">response</summary>
+<summary markdown="span"><code>/convertGeoJson</code> response</summary>
 
 <OsduImportJSON>[response](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_23095001_response.json)</OsduImportJSON>
 
