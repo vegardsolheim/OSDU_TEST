@@ -178,7 +178,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference VerticalMeasurementID</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference VerticalMeasurementID.</summary>
 
 <OsduImportJSON>[Wellbore offshore example, full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
 
@@ -202,7 +202,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>DF 25 m</code> as the drill floor VerticalMeasurementID</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>DF 25 m</code> as the drill floor VerticalMeasurementID.</summary>
 
 <OsduImportJSON>[Wellbore offshore example, full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[1])</OsduImportJSON>
 
@@ -226,7 +226,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>SF 76.5 m</code> as the seafloor VerticalMeasurementID</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>SF 76.5 m</code> as the seafloor VerticalMeasurementID.</summary>
 
 <OsduImportJSON>[Wellbore offshore example, Full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[2])</OsduImportJSON>
 
@@ -251,7 +251,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>TD TVDVRS</code> as VerticalMeasurementID</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>TD TVDVRS</code> as VerticalMeasurementID.</summary>
 
 <OsduImportJSON>[Wellbore offshore example, full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[3])</OsduImportJSON>
 
@@ -276,7 +276,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>TD TVDZDP</code> as VerticalMeasurementID</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>TD TVDZDP</code> as VerticalMeasurementID.</summary>
 
 <OsduImportJSON>[Wellbore offshore example, full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[4])</OsduImportJSON>
 
@@ -301,7 +301,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>WellboreMarkerSet</code> example fragment, which refers through the parent <code>Wellbore</code> to the to the <code>DF 25 m</code> element in the <code>VerticalMeasurements</code> array</summary>
+<summary markdown="span">Offshore <code>WellboreMarkerSet</code> example fragment, which refers through the parent <code>Wellbore</code> to the <code>DF 25 m</code> element in the <code>VerticalMeasurements</code> array.</summary>
 
 <OsduImportJSON>[WellboreMarkerSet offshore example, full record](Records/WellboreMarkerOffshoreReferencingWellboreVR.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
