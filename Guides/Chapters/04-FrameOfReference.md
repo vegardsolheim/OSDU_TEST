@@ -42,14 +42,14 @@ consumers of normalization is the indexer for search, which requires comparable 
 data. Other consumers require similar transformations into an application FoR context.
 
 > **Note**<br>
-> The normalization is performed by the Storage Service's 
-> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records) 
-> API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property. 
-> Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are 
+> The normalization is performed by the Storage Service's
+> [_"Fetch Records"_](https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md#fetch-records)
+> API. The normalization is currently **_only_** processing the frame of reference information in the `meta[]` property.
+> Traditionally, relationships to reference-data--UnitOfMeasure were embedded in the record. These definitions are
 > **_not_** processed.
 
 The frame of reference definition via `meta[]` supports an inhomogeneous context with different units associated to
-different properties and in the example below, where `SamplingInterval`, `StartTime` and `EndTime`, and `TraceLength` 
+different properties and in the example below, where `SamplingInterval`, `StartTime` and `EndTime`, and `TraceLength`
 are represented in three different units, `us`, `ms` and `s`.
 
 <details>
@@ -91,15 +91,16 @@ are represented in three different units, `us`, `ms` and `s`.
   ]
 }
 ```
+
 </details>
 
 > **Recommendation 1**<br>
 > This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
-> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_ 
+> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_
 > record.
 
 > **Recommendation 2**<br>
-> If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the 
+> If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the
 > record - in the example the `TraceDomainUOM` is not present. This avoids confusion.
 
 ### 4.1.2 Data Consistency and Validation
@@ -135,14 +136,21 @@ the sensitivity to the normalizer. A given data record will contain a unit of me
 providing the detailed context. The schema can further constrain the context by adding a `UnitQuantity`;
 
 <details>
-<summary markdown="span">for example:</summary>
+
+<summary markdown="span">In WellboreTrajectory.8816.completed schema fragment for example:</summary>
+
+<OsduImportJSON>[WellboreTrajectory.8816.completed, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/work-product-component/WellboreTrajectory.8816.completed.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
 ```json
 {
-  "ShotpointIncrementDistance": {
-    "type": "number",
-    "description": "Horizontal distance between shotpoint locations",
-    "x-osdu-frame-of-reference": "UOM:length"
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalMeasurement": 42.51,
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+    }
   }
 }
 ```
@@ -153,19 +161,26 @@ providing the detailed context. The schema can further constrain the context by 
 context may be shared across multiple properties, which may vary across array elements.
 
 <details>
-<summary markdown="span">This example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
+
+<summary markdown="span">This schema fragment example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
+
+<OsduImportJSON>[WellLog:1.1.0, Full record](../../Examples/WorkedExamples/WellLog.1.1.0/WellLog.in-depth.json#only.data.Curves[3])</OsduImportJSON>
 
 ```json
 {
-  "TopDepth": {
-    "type": "number",
-    "description": "Top Depth",
-    "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
-  },
-  "BaseDepth": {
-    "type": "number",
-    "description": "Base Depth",
-    "x-osdu-frame-of-reference": "UOM_via_property:DepthUnit"
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "Density",
+        "Mnemonic": "RHOB",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
+        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
+        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
+      }
+    ]
   }
 }
 ```
@@ -240,15 +255,26 @@ As mentioned earlier, JSON Schema only marks properties as date-time by format. 
 as "`x-osdu-frame-of-reference`": "`DateTime`";
 
 <details>
-<summary markdown="span">for example:</summary>
+
+<summary markdown="span">In WellboreMarkerOffshoreStandaloneVR schema fragment for example:</summary>
+
+<OsduImportJSON>[WellboreMarkerOffshoreStandaloneVR, Full record](../../Examples/WorkedExamples/VerticalReferenceUsage/Records/WellboreMarkerOffshoreStandaloneVR.json#only.data.Markers)</OsduImportJSON>
 
 ```json
 {
-  "MarkerDate": {
-    "description": "Timestamp of the date and time when the when the Marker was interpreted.",
-    "type": "string",
-    "format": "date-time",
-    "x-osdu-frame-of-reference": "DateTime"
+  "data": {
+    "Markers": [
+      {
+        "MarkerName": "MarkerName",
+        "MarkerMeasuredDepth": 1237.1,
+        "MarkerDate": "2020-02-13T09:13:15.55Z",
+        "MarkerObservationNumber": 1,
+        "MarkerTypeID": "partition-id:reference-data--MarkerType:LITHOSTRATIGRAPHY:",
+        "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
+        "FeatureName": "FeatureName",
+        "GeologicalAge": "Cretaceous"
+      }
+    ]
   }
 }
 ```
@@ -287,16 +313,29 @@ and `CoordinateReferenceSystem`. The following contexts are described:
 The `meta` array item `kind` is Unit.
 
 <details>
-<summary markdown="span">An example element addressing the data property <code>ShotpointIncrementDistance</code> would look like:</summary>
+
+<summary markdown="span">A schema fragment example addressing the data property <code>ShotpointIncrementDistance</code> would look like:</summary>
+
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.0.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.0.0.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
-  "kind": "Unit",
-  "name": "ft",
-  "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-  "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-  "propertyNames": [
-    "ShotpointIncrementDistance"
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
+        "ShotpointIncrementDistance",
+        "SourceArraySeparationDistance",
+        "CableLength",
+        "CableSpacingDistance",
+        "MinOffsetDistance",
+        "MaxOffsetDistance"
+      ]
+    }
   ]
 }
 ```
@@ -308,30 +347,38 @@ case `ShotpointIncrementDistance`. References to properties in nested data struc
 skipping the default “data”;
 
 <details>
-<summary markdown="span">for example:</summary>
+
+<summary markdown="span">Nested <code>data.ReceiverConfigurations</code> in SeismicAcquisitionSurvey:1.1.0 schema fragment for example:</summary>
+
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.data.ReceiverConfigurations[0].CableLength)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Level1": {
-      "Level2": {
-        "Property": 2417.0
-      }
+    "ReceiverConfigurations": {
+      "CableLength": 12345.6
     }
   }
 }
 ```
+</details>
 
-The propertyNames reference would then be:
+
+<details>
+
+<summary markdown="span">The <code>propertyNames</code> reference would then be:</summary>
+
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.meta[0].propertyNames[7])</OsduImportJSON>
 
 ```json
 {
-  "propertyNames": [
-    "Level1.Level2.Property"
-  ]
+  "meta": {
+    "propertyNames": [
+      "ReceiverConfigurations[].CableLength"
+    ]
+  }
 }
 ```
-
 </details>
 
 The `persistableReference` carries self-contained conversion instructions; for example, for the normalizer or
@@ -350,38 +397,33 @@ in `unitOfMeasureID` and the one named in `persistableReference`. Note that the 
 The `meta` array item `kind` is CRS.
 
 <details>
-<summary markdown="span">An example element addressing the data property <code>ShotpointIncrementDistance</code> would look like this:</summary>
+
+<summary markdown="span">Manifest schema fragment example addressing the <code>propertyNames</code> <code>KickOffPosition.X</code> would look like this:</summary>
+
+<OsduImportJSON>[Manifest, Full record](../../Examples/manifest/Manifest.1.0.0.json#only.ReferenceData[0].meta)</OsduImportJSON>
 
 ```json
-[
-  {
-    "kind": "CRS",
-    "name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
-    "persistableReference": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_UTM_Zone_31N\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_24\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"23031024\"},\"type\":\"EBC\"}",
-    "coordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
-    "propertyNames": [
-      "X",
-      "Y"
-    ]
-  },
-  {
-    "kind": "CRS",
-    "name": "ED50 * EPSG-Nor S62 2001 [4230,1613]",
-    "persistableReference": "{\"lateBoundCRS\":{\"wkt\":\"GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",4230]]\",\"ver\":\"PE_10_3_1\",\"name\":\"GCS_European_1950\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"4230\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\",\"ver\":\"PE_10_3_1\",\"name\":\"ED_1950_To_WGS_1984_24\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 [4230,1613]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"4230024\"},\"type\":\"EBC\"}",
-    "coordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
-    "propertyNames": [
-      "Longitude",
-      "Latitude",
-      "Height"
+{
+  "ReferenceData": {
+    "meta": [
+      {
+        "kind": "CRS",
+        "name": "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]",
+        "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"WGS_1984_UTM_Zone_15N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-93.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32615]]\"}",
+        "coordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:EPSG.32615:",
+        "propertyNames": [
+          "KickOffPosition.X",
+          "KickOffPosition.Y"
+        ]
+      }
     ]
   }
-]
+}
 ```
-
 </details>
 
 `propertyNames` connects this definition to the property names, which are put into context by this element – in this
-case `X`, `Y`, and `Longitude`, `Latitude`, `Height`. The `persistableReference` carries the self-contained,
+case `KickOffPosition.X` and `KickOffPosition.Y`. The `persistableReference` carries the self-contained,
 machine-consumable CRS definitions. For example, this data can be used by the normalizer or applications, which want to
 present the data in its own context.
 
@@ -405,35 +447,25 @@ for `DateTimes`. Time zones are encoded as follows:
 - With UTC offset; this is “UTC” or the serialized Windows `TimeZoneInfo`
 
 <details>
-<summary markdown="span">An example looks like this:</summary>
+
+<summary markdown="span">WellboreTrajectory schema fragment example addressing the <code>kind</code> <code>DateTime</code> looks like this:</summary>
+
+<OsduImportJSON>[WellboreTrajectory, Full record](../../Examples/WorkedExamples/WellPlanning/work-product-component/WellboreTrajectory.json#only.meta[5])</OsduImportJSON>
 
 ```json
 {
-  "kind": "DateTime",
-  "name": "UTC",
-  "persistableReference": "{\"format\":\"yyyy-MM-dd HH:mm\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}",
-  "propertyNames": [
-    " MarkerDate"
+  "meta": [
+    {
+      "kind": "DateTime",
+      "name": "UTC",
+      "persistableReference": "",
+      "propertyNames": [
+        "dTimeGeoMagCalc"
+      ]
+    }
   ]
 }
 ```
-
-</details>
-
-<details>
-<summary markdown="span">If the resolution is reduced to a date, the meta item would look like this:</summary>
-
-```json
-{
-  "kind": "DateTime",
-  "name": "Date",
-  "persistableReference": "{\"format\":\"yyyy-MM-dd\",\"type\":\"DAT\"}",
-  "propertyNames": [
-    " Markers.MarkerDate"
-  ]
-}
-```
-
 </details>
 
 #### 4.2.2.4 Azimuth Reference as meta Element

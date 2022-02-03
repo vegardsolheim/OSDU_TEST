@@ -151,13 +151,11 @@ class MarkdownJsonFragmentMerger(object):
             details[0] = inside
             parts[1] = MarkdownJsonFragmentMerger.DETAILS_END.join(details)
             return search.join(parts)
+        else:
+            Logger.log_error_or_warning('Error: Duplicate OsduImportJSON instructions: {}'.format(search))
         return content  # unchanged
 
 
 if __name__ == '__main__':
     MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/WellLog.1.1.0/README.md')
-    MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/ChronoStratigraphy/README.md')
-    MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/GenericGeometries/README.md')
+        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/VerticalReferenceUsage/README.md')

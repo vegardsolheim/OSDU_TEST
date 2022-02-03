@@ -370,6 +370,12 @@ class OsduApp(wx.Frame):
         else:
             Logger.log_error_or_warning('Error: Could not figure out which function to execute.')
 
+    def __on_report_orphans(self, event):
+        Logger.reset()
+        self.__start_and_finish_logging(start=True, message='Entity Types, which are not referred to by other types: ')
+        EntityDependencies.report_orphans()
+        self.__start_and_finish_logging(start=False)
+
     def __on_community_select(self, event):
         with wx.DirDialog(self, "Select Path to Community Mirror Repository") as fileDialog:
             if fileDialog.ShowModal() == wx.ID_CANCEL:
