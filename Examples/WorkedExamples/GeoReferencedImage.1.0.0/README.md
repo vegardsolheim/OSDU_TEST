@@ -42,23 +42,32 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 2. [`dataset--File.Image.WorldFile`](dataset/File.Image.WorldFile-Example.json) referring to content as
    in [this file](dataset/o41078a1.lgo.txt).
 
-The world file provides the exact context to set up the BinGrid:
+<details>
+
+<summary markdown="span">The world file provides the exact context to set up the <code>BinGrid</code> (expand here).</summary>
+
+<OsduImportJSON>[Complete exact map example record](./work-product-component/ExactMap.json#only.data.EmbeddedBinGrid.P6TransformationMethod|P6BinGridOriginI|P6BinGridOriginJ|P6BinGridOriginEasting|P6BinGridOriginNorthing|P6ScaleFactorOfBinGrid|P6BinWidthOnIaxis|P6BinWidthOnJaxis|P6MapGridBearingOfBinGridJaxis|P6BinNodeIncrementOnIaxis|P6BinNodeIncrementOnJaxis)</OsduImportJSON>
 
 ```json
 {
-  "P6TransformationMethod": 1049,
-  "P6BinGridOriginI": 0,
-  "P6BinGridOriginJ": 0,
-  "P6BinGridOriginEasting": 740726.437,
-  "P6BinGridOriginNorthing": 4557390.415,
-  "P6ScaleFactorOfBinGrid": 1.0,
-  "P6BinWidthOnIaxis": 2.4384,
-  "P6BinWidthOnJaxis": 2.4384,
-  "P6MapGridBearingOfBinGridJaxis": 180.0,
-  "P6BinNodeIncrementOnIaxis": 1.0,
-  "P6BinNodeIncrementOnJaxis": 1.0
+  "data": {
+    "EmbeddedBinGrid": {
+      "P6TransformationMethod": 1049,
+      "P6BinGridOriginI": 0,
+      "P6BinGridOriginJ": 0,
+      "P6BinGridOriginEasting": 740726.437,
+      "P6BinGridOriginNorthing": 4557390.415,
+      "P6ScaleFactorOfBinGrid": 1.0,
+      "P6BinWidthOnIaxis": 2.4384,
+      "P6BinWidthOnJaxis": 2.4384,
+      "P6MapGridBearingOfBinGridJaxis": 180.0,
+      "P6BinNodeIncrementOnIaxis": 1.0,
+      "P6BinNodeIncrementOnJaxis": 1.0
+    }
+  }
 }
 ```
+</details>
 
 The CoordinateReferenceSystem definition is given by `PCS = 32617 (WGS 84 / UTM zone 17N)`, with
 [this matching reference data record](reference-data/EPSG-32617.json). The image size is 5032 pixels in horizontal and
