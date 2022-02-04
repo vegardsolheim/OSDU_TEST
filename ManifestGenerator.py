@@ -615,6 +615,7 @@ class PPDMWorkbook(object):
         self.entity_type_name = ''
         self.entity_description = ''
         self.parent_property = ''
+        self.parent_property_set = False
         self.list_authority = ''
         self.look_up = {}
         if self.ok:
@@ -668,6 +669,7 @@ class PPDMWorkbook(object):
                             self.entity_type_name = value
                         elif key == self.PARENT_PROPERTY_KEY:
                             self.parent_property = value
+                            self.parent_property_set = True
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
                             mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
                         break
@@ -700,7 +702,7 @@ class PPDMWorkbook(object):
                 self.__add_alias_name(value, 'IndustryName', record)
             elif self.look_up[cell.column] == self.NAME4:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.CODE]] = value
-            elif self.look_up[cell.column] == self.PARENT:
+            elif self.look_up[cell.column] == self.PARENT and self.parent_property_set:
                 record[self.parent_property] = value
             elif self.look_up[cell.column] in [self.DESCRIPTION, self.DEFINITION]:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.DESCRIPTION]] = value
