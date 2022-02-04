@@ -5,7 +5,7 @@ import requests
 import argparse
 import copy
 from typing import Union, Tuple, List
-import sys
+import re
 import openpyxl
 import pytz
 from EPSG import CoordinateReferenceSystem
@@ -14,9 +14,134 @@ from EPSG import PersistableReference
 from EPSG import EsriWkt
 from SphericalBox import SphericalBox2, Point2
 
-# this is needed because we borrow the Constants from the general ManifestGenerator
-sys.path.append(os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
-from ManifestGenerator import Constants
+
+class Constants(object):
+    COMMIT = 'commit'
+    DATE = 'date'
+    DATA_SOURCE = 'Source'
+    DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
+    COMMIT_DATE = 'CommitDate'
+    SHA = 'sha'
+    PATH = 'path'
+    MANIFEST = 'manifest'
+    NO_OF_RECORDS = 'numberOfRecords'
+    # relevant folders
+    AUTHORING = 'Authoring'
+    PUBLISHED = 'Published'
+    MANIFESTS = 'Manifests'
+    RESOURCES = 'Resources'
+    COMPARE_TO_AREA = 'CompareToArea'
+    ROOT = os.path.abspath(os.path.dirname(__file__))
+    MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
+    REFERENCE_DATA = 'ReferenceData'
+    REF_DATA = 'reference-data'
+    README = 'README.md'
+    JSON = '.json'
+    DEPENDENCIES = 'ReferenceValueTypeDependencies'
+    INGESTION = 'IngestionSequence'
+    TO_ORDER = 'ManifestsToBeInternallyOrdered'
+    # dictionary
+    DICTIONARY_EXT = '.dictionary'
+    DICTIONARY = 'osdu-spelling' + DICTIONARY_EXT
+    DICTIONARY_NEW_WORDS_EXT = '.new' + DICTIONARY_EXT
+    SPELLING_ERROR_REPORT = 'osdu-spelling-error-report.txt'
+    # schema symbols
+    ARRAY = '[]'
+    NESTED = '.'
+    GROUP_TYPE_SEPARATOR = '--'
+    ARRAY_LIST_SEPARATOR = '|'
+    GOV_CODES = ['FIXED', 'OPEN', 'LOCAL']
+    # constants to be replaced
+    SRN_NAMESPACE_PREFIX = '{{NAMESPACE}}'
+    SRN_NAMESPACE_PREFIX_VALUE = SRN_NAMESPACE_PREFIX
+    SCHEMA_AUTHORITY_SOURCE = 'osdu:wks'
+    SCHEMA_AUTHORITY_SOURCE_VALUE = SCHEMA_AUTHORITY_SOURCE
+    DATA_OWNERS_GROUP = '{{DATA_OWNERS_GROUP}}'
+    DATA_OWNERS_GROUP_VALUE = DATA_OWNERS_GROUP
+    DATA_VIEWERS_GROUP = '{{DATA_VIEWERS_GROUP}}'
+    DATA_VIEWERS_GROUP_VALUE = DATA_VIEWERS_GROUP
+    ISO_3166_ALPHA_2_CODE = '{{ISO_3166_ALPHA_2_CODE}}'
+    ISO_3166_ALPHA_2_CODE_VALUE = ISO_3166_ALPHA_2_CODE
+    LEGAL_TAG = '{{LEGAL_TAG}}'
+    LEGAL_TAG_VALUE = LEGAL_TAG
+    TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
+                    ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
+    VALUES_FOR_TAGS = []
+    # composed, fixed values
+    ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
+    LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
+    UTF8 = 'utf-8'
+    # exclusions
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
+    EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
+    UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
+    ACTION = EXCLUDED_COLUMNS[0]
+    STATE = EXCLUDED_COLUMNS[2]
+    DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
+    #
+    CODE = 'Code'
+    NAME = 'Name'
+    UNIT = 'Unit'
+    ID = 'ID'
+    SYS_ID = 'id'
+    SYS_KIND = 'kind'
+    SYS_DATA = 'data'
+    ARROW_LINK = '&rarr; [{}]({})'
+    SYMBOLS = [',', ';', '[', ']', '{', '}', '(', ')', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '~']
+    RX = '[' + re.escape(''.join(SYMBOLS)) + ']'
+    OSDU_R3_DATE = datetime.datetime(year=2020, month=9, day=1, hour=12, minute=0, second=0, tzinfo=pytz.UTC)
+    KEEP_ORIGINAL_ID = True
+    FANCY_ID = False
+    ADD_ENERGISTICS_PREFIX = False
+    # context
+    CURRENT_ENTITY = ''
+    SPELL = None
+    TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    CHANGE_LOG = 'ChangeLog'
+    SYS_LAST_UPDATED = 'LastUpdated'
+    SYS_UPDATE_MESSAGE = 'UpdateMessage'
+    CHANGES_SINCE = 'Changes since:'
+
+    def __init__(self):
+        value = os.getenv('SRN_NAMESPACE')
+        if value is not None:
+            Constants.SRN_NAMESPACE_PREFIX_VALUE = value
+        value = os.getenv('SCHEMA_AUTHORITY_SOURCE')
+        if value is not None:
+            Constants.SCHEMA_AUTHORITY_SOURCE_VALUE = value
+        value = os.getenv('DATA_OWNERS_GROUP')
+        if value is not None:
+            Constants.DATA_OWNERS_GROUP_VALUE = value
+        value = os.getenv('DATA_VIEWERS_GROUP')
+        if value is not None:
+            Constants.DATA_VIEWERS_GROUP_VALUE = value
+        value = os.getenv('ISO_3166_ALPHA_2_CODE')
+        if value is not None:
+            Constants.ISO_3166_ALPHA_2_CODE_VALUE = value
+        value = os.getenv('LEGAL_TAG')
+        if value is not None:
+            Constants.LEGAL_TAG_VALUE = value
+        Constants.VALUES_FOR_TAGS = [Constants.SRN_NAMESPACE_PREFIX_VALUE, Constants.SCHEMA_AUTHORITY_SOURCE_VALUE,
+                                     Constants.DATA_OWNERS_GROUP_VALUE, Constants.DATA_VIEWERS_GROUP_VALUE,
+                                     Constants.ISO_3166_ALPHA_2_CODE_VALUE, Constants.LEGAL_TAG_VALUE]
+
+    @staticmethod
+    def load_json(file_path: str):
+        result = None
+        if os.path.isfile(file_path):
+            with open(file_path, "r", encoding=Constants.UTF8) as text_file:
+                result = json.load(text_file)
+        return result
+
+    @staticmethod
+    def save_json(path, records, sort_keys=False):
+        """Save a JSON schema to a file given as path"""
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
 
 class Logger(object):
