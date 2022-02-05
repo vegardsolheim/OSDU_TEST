@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ExternalCatalogNamespace [Status: Pending]
+# ExternalCatalogNamespace [Status: Accepted]
 A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`
 * Governance Authorities: OSDU
@@ -96,15 +96,15 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 
 # Reference Values for ExternalCatalogNamespace.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: LOCAL
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|LIS-LAS|LIS-LAS|LIS-LAS|LIS, <br>LAS|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:, <br>{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Schlumberger:, <br>{{NAMESPACE}}:reference-data--StandardsOrganisation:CWLS:|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.|
-|SLB-OSDD|SLB-OSDD|SLB-OSDD|None|None|None|A namespace for Schlumberger Oilfield Services Dictionary content.|Schlumberger|Oilfield Services Data Dictionary|Extraction October 8, 2021|Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 03f4a56b.|
+|`id` with prefix `namespace:reference-data--ExternalCatalogNamespace:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|LIS-LAS|LIS-LAS|LIS-LAS|LIS, <br>LAS|AliasNameType:IndustryCode:, <br>AliasNameType:IndustryCode:|StandardsOrganisation:Schlumberger:, <br>StandardsOrganisation:CWLS:|A namespace for legacy unit of measure symbols frequently used in conjunction with LIS and LAS datasets.|Schlumberger|Oilfield Services Data Dictionary|Extraction September 2021|Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
+|SLB-OSDD|SLB-OSDD|SLB-OSDD|None|None|None|A namespace for Schlumberger Oilfield Services Dictionary content.|Schlumberger|Oilfield Services Data Dictionary|Extraction October 8, 2021|Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.|2022-02-05T15:50:17+01:00|
 
 
  

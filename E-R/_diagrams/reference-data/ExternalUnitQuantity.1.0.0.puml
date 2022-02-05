@@ -99,6 +99,7 @@ class "ExternalUnitQuantity" <<reference-data>>
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "ExternalUnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
    class "ExternalCatalogNamespace" <<reference-data>>
    "ExternalUnitQuantity" --> "1" "ExternalCatalogNamespace" : "NamespaceID"
