@@ -270,7 +270,7 @@ class DesiredCatalog(object):
     C_HEADERS = ['CODESPACE', 'CODE', 'NAME', 'TYPE', 'KIND', 'OSDU "Id"']
     B_HEADERS = ['CRS', 'CODE', 'CT', 'CODE', 'CRS NAME (LOOKED UP)', 'CT NAME (LOOKED UP)', 'TYPE', 'KIND',
                  'OSDU "Id"', 'LOOKUP STATUS']
-    LAST_MODIFIED = datetime.datetime.min.replace(tzinfo= pytz.UTC)
+    LAST_MODIFIED = datetime.datetime.min.replace(tzinfo=pytz.UTC)
 
     def __init__(self, path: Union[str, None], wkt_look_up: EsriWkt.EsriWkt):
         self.ok = path is not None
@@ -484,6 +484,9 @@ class GeoRepository(object):
 
     @staticmethod
     def __get_last_change_record() -> dict:
+        path = GeoRepository.create_path('LastChange', 'LastChange')
+        if os.path.isfile(path):
+            return Constants.load_json(path)
         # get first one to get the number of pages, pagesize=1
         # https://apps.epsg.org/api/v1/Change/?page=0&pageSize=1
         url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page=0&pageSize=1')
@@ -493,7 +496,9 @@ class GeoRepository(object):
         url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page={}&pageSize=1'.format(last_page))
         last_change = GeoRepository.__make_request(url, None)
         records = last_change.get('Results', [])
-        return records[0] if records else {}
+        record = records[0] if records else {}
+        Constants.save_json(path, record)
+        return record
 
     @staticmethod
     def get_item(geo_repository_type: str, code: str) -> Union[dict, list, None]:
@@ -1041,7 +1046,7 @@ class EpsgManifestGenerator(object):
             data = CoordinateReferenceSystem.coordinate_reference_system_from_dict(dict())
             data.code = code
             data.code_as_number = int(code)
-            data.code_space = self.CODE_SPACE
+            data.code_space = crs.get('DataSource', self.CODE_SPACE)
             t = GeoRepository.ENUM_LOOKUP[crs['Kind']]
             id_part = self.__kind_to_id(crs['Kind'])
             data.coordinate_reference_system_type = t
@@ -1067,7 +1072,7 @@ class EpsgManifestGenerator(object):
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
             data.persistable_reference = self.__create_lb_pr(code)
-            if crs.get('Deprecations') and self.__check_deprecation(code, crs.get('Deprecations')):
+            if self.__is_this_item_deprecated(code, crs.get('Deprecations'), GeoRepository.CRS):
                 data.inactive_indicator = True
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
             self.crs_catalog[data.id] = record
@@ -1075,8 +1080,13 @@ class EpsgManifestGenerator(object):
         return item_id
 
     @staticmethod
-    def __check_deprecation(code: str, deprecations:list) -> bool:
-        return all(
+    def __is_this_item_deprecated(code: str, deprecations: list, item_type: Union[str, None]) -> bool:
+        """CRSs have a common query (via item_type==CoordRefSystem)
+        while Transformation and ConcatenatedOperation have not."""
+        if item_type is not None:  # The CoordRefSystem case
+            generic = GeoRepository.get_item(item_type, code).get('Results', [{'Deprecated': True}])[0]
+            return generic.get('Deprecated', True)
+        return len(deprecations) > 0 and all(
             str(dep.get('ReplacedBy', {}).get('Code', -1)) != code
             for dep in deprecations
         )
@@ -1090,7 +1100,7 @@ class EpsgManifestGenerator(object):
             data.code = code
             data.code_as_number = int(code)
             data.variant = trf.get('Variant')
-            data.code_space = self.CODE_SPACE
+            data.code_space = trf.get('DataSource', self.CODE_SPACE)
             data.concatenated_transformations = self.__extract_concatenated_transformations(
                 trf.get('CoordOperations'))
             data.method = self.__extract_trf_method(trf.get('TransformationMethod'))
@@ -1109,7 +1119,7 @@ class EpsgManifestGenerator(object):
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')
             data.persistable_reference = self.__create_s_trf_pr(code, data)
-            if trf.get('Deprecations') and self.__check_deprecation(code, trf.get('Deprecations')):
+            if self.__is_this_item_deprecated(code, trf.get('Deprecations'), None):
                 data.inactive_indicator = True
             record = self.__create_manifest_record(self.TRF_KIND, data.trf_id, data)
             self.trf_catalog[str(data.trf_id)] = record
