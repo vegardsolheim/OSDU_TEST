@@ -39,8 +39,8 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "Oilfield Services Data Dictionary",
         "AttributionRevision": "Extraction September 2021",
-        "Source": "Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 09ef5955.",
-        "CommitDate": "2021-10-08T18:24:25+02:00"
+        "Source": "Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.",
+        "CommitDate": "2022-02-05T15:50:17+01:00"
       }
     },
     {
@@ -69,8 +69,8 @@
         "AttributionAuthority": "Schlumberger",
         "AttributionPublication": "Oilfield Services Data Dictionary",
         "AttributionRevision": "Extraction October 8, 2021",
-        "Source": "Workbook Authoring/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 03f4a56b.",
-        "CommitDate": "2021-10-10T12:23:24+02:00"
+        "Source": "Workbook Published/ExternalCatalogNamespace.1.0.0.xlsx; commit SHA 54e89405.",
+        "CommitDate": "2022-02-05T15:50:17+01:00"
       }
     }
   ]

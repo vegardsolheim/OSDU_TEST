@@ -31,6 +31,19 @@ display formats populated - this is expected for more scoped configurations crea
 The donations contain a number of unit symbols, which are not directly mappable to OSDU's standard UnitOfMeasure
 records. Among others, all standard volumes do not appear in the UnitOfMeasureConfiguration.
 
+## ExternalUnitOfMeasure, etc.
+
+To support unit symbol mappings into the Energistics platform standard UnitOfMeasure the following example 'catalogs'
+have been added:
+
+|Type|Governance Mode|Workbook|Manifest|
+|---|---|---|---|
+|CatalogMapStateType:1.0.0|FIXED|&rarr; [CatalogMapStateType.1.0.0.xlsx](../../Published/CatalogMapStateType.1.0.0.xlsx)|&rarr; [CatalogMapStateType.1.0.0.json](../../Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json) |
+|ExternalCatalogNamespace:1.0.0|LOCAL|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) |
+|ExternalUnitOfMeasure:1.0.0|LOCAL|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) |
+|ExternalUnitQuantity:1.0.0|LOCAL|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) |
+
+
 ## Clean-up
 
 The following manifest files were found orphaned, i.e. there reference lists are not in use **_and_** there are no
