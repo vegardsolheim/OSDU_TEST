@@ -32,6 +32,7 @@
     "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
     "PersistableReference": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"F\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
     "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-    "Source": "Workbook Authoring/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 193451bb."
+    "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
+    "CommitDate": "2022-02-05T15:50:17+01:00"
   }
 }

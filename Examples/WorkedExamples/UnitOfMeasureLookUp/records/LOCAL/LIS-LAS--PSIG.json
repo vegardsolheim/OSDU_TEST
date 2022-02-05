@@ -32,6 +32,7 @@
     "MapStateID": "partition-id:reference-data--CatalogMapStateType:conversion:",
     "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
     "PersistableReference": "{\"scaleOffset\":{\"scale\":6894.75729316836,\"offset\":-14.6959},\"symbol\":\"PSIG\",\"baseMeasurement\":{\"ancestry\":\"Pressure\",\"type\":\"UM\"},\"type\":\"USO\"}",
-    "Source": "Workbook Authoring/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA c00bcde6."
+    "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
+    "CommitDate": "2022-02-05T15:50:17+01:00"
   }
 }

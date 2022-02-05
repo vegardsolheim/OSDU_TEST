@@ -70,6 +70,7 @@ with [MapStateID identical](./records/FIXED/MapState-identical.json):
 In other words, the symbol `F` matches exactly the UnitOfMeasure record
 with `"id": "partition-id:reference-data--UnitOfMeasure:ft"`; the Energistics platform standard unit can be assigned
 without any further effort. The diagram below shows the instance diagram with the codes:
+
 ![InstanceDiagram-LIS-LAS--F.png](Illustrations/InstanceDiagram-LIS-LAS--F.png)
 
 [Back to TOC](#TOC)
@@ -147,5 +148,8 @@ units.
 
 It is recommended to use a namespace prefix to separate the definitions from future Energistics standard updates, which
 may add a conflicting definition. This mitigates the risk of data corruption.
+
+See also the Schema Usage Guide section [4.3 Ingestion, Mapping to Platform Unit of Measure Standard](../../../Guides/Chapters/04-FrameOfReference.md#43-ingestion-mapping-to-platform-unit-of-measure-standard).
+
 
 [Back to TOC](#TOC)
