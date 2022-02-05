@@ -989,7 +989,7 @@ class Catalog(object):
     def __init__(self, work_sheet: Worksheet, key: str):
         self.ws = work_sheet
         self.catalog_item_records = []
-        self.catalog_items = dict()
+        self.catalog_items = {}
         self.freeze_row = coordinate_from_string(self.ws.freeze_panes)[1]
         self.past_header = False
         self.look_up = {}

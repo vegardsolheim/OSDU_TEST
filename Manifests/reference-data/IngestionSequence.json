@@ -75,7 +75,7 @@
     "kind": "reference-data--AzimuthReferenceType:1.0.0",
     "Key": "AzimuthReferenceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/AzimuthReferenceType.1.0.0.json",
-    "LastCommitDate": "2021-09-15T12:10:44+02:00"
+    "LastCommitDate": "2022-01-27T17:38:29+01:00"
   },
   {
     "kind": "reference-data--BasinType:1.0.0",
@@ -165,7 +165,7 @@
     "kind": "reference-data--CollectionPurpose:1.0.0",
     "Key": "CollectionPurpose.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CollectionPurpose.1.0.0.json",
-    "LastCommitDate": "2020-09-01T12:00:00+00:00"
+    "LastCommitDate": "2021-07-06T16:02:04+00:00"
   },
   {
     "kind": "reference-data--FacetRole:1.0.0",
@@ -226,6 +226,12 @@
     "Key": "UnitOfMeasure.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json",
     "LastCommitDate": "2021-10-30T16:40:06+02:00"
+  },
+  {
+    "kind": "reference-data--UnitOfMeasureConfiguration:1.0.0",
+    "Key": "UnitOfMeasureConfiguration.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/UnitOfMeasureConfiguration.1.0.0.json",
+    "LastCommitDate": "2022-01-29T06:59:47+01:00"
   },
   {
     "kind": "CRS_CT",
@@ -432,6 +438,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--IjkCellFace:1.0.0",
+    "Key": "IjkCellFace.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/IjkCellFace.1.0.0.json",
+    "LastCommitDate": "2022-01-25T11:50:16+01:00"
+  },
+  {
     "kind": "reference-data--IndexableElement:1.0.0",
     "Key": "IndexableElement.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/IndexableElement.1.0.0.json",
@@ -567,7 +579,7 @@
     "kind": "reference-data--OperatingEnvironment:1.0.0",
     "Key": "OperatingEnvironment.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "LastCommitDate": "2022-01-30T16:04:24+01:00"
   },
   {
     "kind": "reference-data--OrderingCriteriaType:1.0.0",
