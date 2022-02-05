@@ -677,12 +677,15 @@ class PPDMWorkbook(object):
 
     def __add_record(self, row: tuple, table: list):
         record = {}
+        hierarchy_parent = None
+        name1 = None
         for cell in row:
             if cell.value is None:
                 continue
             value = cell.value.strip() if isinstance(cell.value, str) else cell.value
             if self.look_up[cell.column] == self.NAME1:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value
+                name1 =value
             elif self.look_up[cell.column] == self.NAME2:
                 self.__add_alias_name(record.get(WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]), 'ShortName', record)
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value  # use long name instead
@@ -692,8 +695,10 @@ class PPDMWorkbook(object):
                 self.__add_alias_name(value, 'IndustryName', record)
             elif self.look_up[cell.column] == self.NAME4:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.CODE]] = value
-            elif self.look_up[cell.column] == self.PARENT and self.parent_property_set:
-                record[self.parent_property] = value
+            elif self.look_up[cell.column] == self.PARENT:
+                hierarchy_parent = value
+                if self.parent_property_set:
+                    record[self.parent_property] = value
             elif self.look_up[cell.column] in [self.DESCRIPTION, self.DEFINITION]:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.DESCRIPTION]] = value
             elif self.look_up[cell.column] == self.VALUE_STATUS:
@@ -712,6 +717,8 @@ class PPDMWorkbook(object):
             elif self.look_up[cell.column] == self.UPDATED_NOTE:
                 self.__add_change_log(value, Constants.SYS_UPDATE_MESSAGE, record)
         if record:
+            if hierarchy_parent is not None:
+                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = '{}.{}'.format(hierarchy_parent, name1)
             table.append(record)
 
     @staticmethod
