@@ -78,7 +78,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
    
 
-# Snapshot 2021-07-29
+# Snapshot 2021-07-29 (towards M09)
 Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
 
 1. **Anonymous object fragments** 
@@ -150,7 +150,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
       is not incremented.
 
 
-# Snapshot 2021-11-09
+# Snapshot 2021-11-09 (towards M10)
 Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-2021-11-09.md).
 
 1. **VirtualProperties**<br>
@@ -396,7 +396,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
        28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
 
-# Snapshot 2022-01-14
+# Snapshot 2022-01-14 (towards M11)
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
 1. **Earth Modeling/Reservoir**
@@ -404,7 +404,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
    2. **Schema Change for Earth Modeling/Reservoir**<br>
       Allow a representation to reference an AquiferInterpretation which is important in case of
       IjkGridNumericalAquiferRepresentation. The change has no impact on existing representations because the newly
-      permitted type sis not exist in M10.
+      permitted type does not exist in M10.
        1. `abstract`
           1. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
    3. **New Schemas for Earth Modeling/Reservoir**<br> 
@@ -429,3 +429,14 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
    2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md): Adjusted
       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+5. **Unit Mapping for Ingestion**<br>
+   The following types are added to support selective unit symbol mappings to the Energistics UnitOfMeasure platform
+   standard. More details in the [worked examples](../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md) section.
+   1. &rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](./reference-data/CatalogMapStateType.1.0.0.md) new
+      FIXED reference data catalog for mapping quality states. 
+   2. &rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](./reference-data/ExternalCatalogNamespace.1.0.0.md)
+      bounded catalog context for the following two catalogs.
+   3. &rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](./reference-data/ExternalUnitOfMeasure.1.0.0.md)
+      mappings to platform standard UnitOfMeasure.
+   4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](../reference-data/ExternalUnitQuantity.1.0.0.md)
+      mappings to platform standard UnitQuantity.

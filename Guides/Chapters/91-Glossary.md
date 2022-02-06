@@ -415,6 +415,14 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
   the object.
   * Business processes operate on the object over time and may change its properties. This means that the object is versioned while its identity remains the same.
   * The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition).
+<a name="Measurement"></a>
+* **Measurement**
+  * **Measurement**<br>
+    (UnitQuantity) The definition of a kind of measurement, known as UnitQuantity, part of the Energistics Unit of Measure standard.<br>
+      &rarr; _OSDU types/schemas:_ [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
+  * **Measurement**<br>
+    (PropertyType) The definition of a specialised kind of measurement, known as PropertyType, which is following the Energistics PWLS 3 standard.<br>
+      &rarr; _OSDU types/schemas:_ [reference-data--PropertyType](../../E-R/reference-data/PropertyType.1.0.0.md)
 <a name="Measurement-Class"></a>
 * **Measurement Class**<br>
   (PPDM) A Measurement Class is a list of the units of measure that are appropriate to use when measuring a particular property.<br>
@@ -769,6 +777,22 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 * **Unconformity**<br>
   (ProspectType) Reservoir rock is overlain by non-porous sediments deposited after a major gap in the geological time record. Unconformity is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.0.0.md)
+<a name="Unit"></a>
+* **Unit**
+  * **Unit**<br>
+    (UnitOfMeasure) The Energistics derived Unit of Measure Standard, the platform standard for units and unit quantities.<br>
+      &rarr; _OSDU types/schemas:_ [reference-data--UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md), [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
+  * **Unit**<br>
+    (StratigraphicUnitInterpretation; RockFluidInterpretation; GeobodyInterpretation) Short term for geologic or structural unit, a volume.<br>
+      &rarr; _OSDU types/schemas:_ [AbstractGeologicUnitInterpretation](../../E-R/abstract/AbstractGeologicUnitInterpretation.1.0.0.md), [work-product-component--StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md), [work-product-component--RockFluidUnitInterpretation](../../E-R/work-product-component/RockFluidUnitInterpretation.1.0.0.md), [work-product-component--GeobodyInterpretation](../../E-R/work-product-component/GeobodyInterpretation.1.0.0.md)
+<a name="Unit-Alias"></a>
+* **Unit Alias**<br>
+  (ExternalUnitOfMeasure) Alias unit symbols are mapped via ExternalUnitOfMeasure and related entities to the platform standard UnitOfMeasure. <br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ExternalUnitOfMeasure](../../E-R/reference-data/ExternalUnitOfMeasure.1.0.0.md), [reference-data--ExternalUnitQuantity](../../E-R/reference-data/ExternalUnitQuantity.1.0.0.md), [reference-data--ExternalCatalogNamespace](../../E-R/reference-data/ExternalCatalogNamespace.1.0.0.md)
+<a name="Unit-Symbol"></a>
+* **Unit Symbol**<br>
+  (UnitOfMeasure; ExternalUnitOfMeasure) Unit symbols must be looked up against the platform standard catalog UnitOfMeasure, for incoming external symbols, a look-up in the ExternalUnitOfMeasure is required to disambiguate symbols.<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ExternalUnitOfMeasure](../../E-R/reference-data/ExternalUnitOfMeasure.1.0.0.md), [reference-data--ExternalUnitQuantity](../../E-R/reference-data/ExternalUnitQuantity.1.0.0.md)
 <a name="Urban-area"></a>
 * **Urban area**<br>
   (GeoPoliticalEntityType) Area governed by a Urban area-like related system. Urban Area is represented as GeoPoliticalEntityType in OSDU.<br>

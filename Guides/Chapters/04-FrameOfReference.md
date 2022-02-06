@@ -361,6 +361,7 @@ skipping the default “data”;
   }
 }
 ```
+
 </details>
 
 
@@ -379,6 +380,7 @@ skipping the default “data”;
   }
 }
 ```
+
 </details>
 
 The `persistableReference` carries self-contained conversion instructions; for example, for the normalizer or
@@ -420,6 +422,7 @@ The `meta` array item `kind` is CRS.
   }
 }
 ```
+
 </details>
 
 `propertyNames` connects this definition to the property names, which are put into context by this element – in this
@@ -466,6 +469,7 @@ for `DateTimes`. Time zones are encoded as follows:
   ]
 }
 ```
+
 </details>
 
 #### 4.2.2.4 Azimuth Reference as meta Element
@@ -491,6 +495,70 @@ follows the same pattern as for the other `meta` specializations.
 
 The code `GridNorth` will eventually require a CRS reference, and `MagneticNorth` would require the model reference and
 the measurement epoch.
+
+## 4.3 Ingestion, Mapping to Platform Unit of Measure Standard
+
+The OSDU platform standard for _Unit of Measure_ is based on Energistics. Unit quantities and unit of measure
+definitions are unambiguous. The level of correctness is higher than previous standards. Data loading, however, is often
+exposed to previous, legacy standards. The OSDU platform content must be protected against ambiguous contradicting unit
+definitions.
+
+The following system of types specifically designed to describe platform external unit quantity and unit definitions is
+designed to assist in mapping the incoming unit of measure context to the platform Energistics standard:
+
+1. [`ExternalCatalogNamespace`](../../E-R/reference-data/ExternalCatalogNamespace.1.0.0.md) defining "bounded contexts"
+   of unique symbol look-up and mappings to the platform standard.
+2. [`ExternalUnitQuantity`](../../E-R/reference-data/ExternalUnitQuantity.1.0.0.md)
+   containing `ExternalCatalogNamespace`
+   specific external unit quantity definitions and their mappings to the platform standard `UnitQuantity`.
+3. [`ExternalUnitOfMeasure`](../../E-R/reference-data/ExternalUnitOfMeasure.1.0.0.md)
+   containing `ExternalCatalogNamespace` specific external unit symbol definitions and their mappings to the platform
+   standard 'UnitOfMeasure'.
+
+All reference values are under LOCAL governance, meaning that platform operators and users are requested to provide and
+curate the content. OSDU ships an example namespace `LIS-LAS` as example and assistance to the most common ingestion
+cases for well logs based on legacy unit definitions.
+
+![Overview-E-R.png](../../Examples/WorkedExamples/UnitOfMeasureLookUp/Illustrations/Overview-E-R.png)
+
+The [worked example](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md) illustrates in detail how direct
+mappings and conversions prior to ingestion are preformed. Simple, mapped external unit quantities or unit of measures
+can simply adopt the mapped relationship to the platform standard.
+
+<details>
+<summary markdown="span">Example <code>ExternalUnitOfMeasure</code> record for LIS unit <code>F</code>.</summary>
+
+<OsduImportJSON>[ExternalUnitOfMeasure, complete record](../../Examples/WorkedExamples/UnitOfMeasureLookUp/records/LOCAL/LIS-LAS--F.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "foot",
+    "ID": "F",
+    "Code": "LIS-LAS::F",
+    "AttributionAuthority": "Schlumberger",
+    "AttributionRevision": "2021-10-08T12:00:00Z",
+    "CoefficientA": 0,
+    "CoefficientB": 0.3048,
+    "CoefficientC": 1,
+    "CoefficientD": 0,
+    "ExternalUnitQuantityID": "partition-id:reference-data--ExternalUnitQuantity:SLB-OSDD::Length:",
+    "MapStateID": "partition-id:reference-data--CatalogMapStateType:identical:",
+    "NamespaceID": "partition-id:reference-data--ExternalCatalogNamespace:LIS-LAS:",
+    "PersistableReference": "{\"scaleOffset\":{\"scale\":0.3048,\"offset\":0.0},\"symbol\":\"F\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+    "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
+    "Source": "Workbook Published/ExternalUnitOfMeasure.1.0.0.xlsx; commit SHA 54e89405.",
+    "CommitDate": "2022-02-05T15:50:17+01:00"
+  }
+}
+```
+
+</details>
+
+The symbol `F` is mapped as `reference-data--CatalogMapStateType:identical` to the platform standard `ft`. The instance
+diagram looks like this:
+
+![Overview-E-R.png](../../Examples/WorkedExamples/UnitOfMeasureLookUp/Illustrations/InstanceDiagram-LIS-LAS--F.png)
 
 ---
 
