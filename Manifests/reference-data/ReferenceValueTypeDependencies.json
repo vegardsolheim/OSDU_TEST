@@ -74,6 +74,7 @@
     "BitType.1.0.0",
     "BoundaryRelationType.1.0.0",
     "CalculationMethodType.1.0.0",
+    "CatalogMapStateType.1.0.0",
     "CellShapeType.1.0.0",
     "CementJobType.1.0.0",
     "StratigraphicRoleType.1.0.0",
@@ -104,6 +105,9 @@
     "DrillingReasonType.1.0.0",
     "EncodingFormatType.1.0.0",
     "ExistenceKind.1.0.0",
+    "ExternalCatalogNamespace.1.0.0",
+    "ExternalUnitQuantity.1.0.0",
+    "ExternalUnitOfMeasure.1.0.0",
     "FacilityEventType.1.0.0",
     "FacilityStateType.1.0.0",
     "FacilityType.1.0.0",
@@ -255,6 +259,7 @@
     "PropertyType.1.0.0",
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
+    "ExternalUnitOfMeasure.1.0.0",
     "SeismicGeometryType.1.0.0"
   ]
 }

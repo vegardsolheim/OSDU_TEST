@@ -170,6 +170,7 @@ class UnitQuantityEssence(object):
 class LisSymbolMapBuilder(object):
     EPS = 1e-15
     STANDARD_FORM = 'Standard Form'
+    OVERRIDE_LIST = ['dB', 'dB/m', 'dB.W', 'V/dB']
     REL_PATH = ['EnergisticsMappings', 'OSDU']
     UOM_ID = ':reference-data--UnitOfMeasure:{}:'
     DIM_ID = ':reference-data--UnitQuantity:{}:'
@@ -399,6 +400,9 @@ class LisSymbolMapBuilder(object):
 
     @staticmethod
     def __compare_lis_to_energistics(lis: dict, e_uom: dict) -> bool:
+        if lis.get(LisSymbolMapBuilder.STANDARD_FORM, '') in LisSymbolMapBuilder.OVERRIDE_LIST:  # exception
+            # - the mapping is identical, but base of conversion is different
+            return True
         sc = lis.get('Scale')
         of = lis.get('Offset')
         e_sc, e_of = LisSymbolMapBuilder.__energistics_scale_offset(e_uom)
@@ -527,75 +531,6 @@ class LisSymbolMapBuilder(object):
                 wb.save(xls_path)
             except PermissionError:
                 print(Constants.XLS_ERROR.format(xls_path))
-
-
-class Utility(object):
-    def __init__(self):
-        pass  # nothing to do here
-
-    @staticmethod
-    def load_json(path):
-        """Load a JSON file given as path"""
-        try:
-            with open(path, "r", encoding='utf-8') as text_file:
-                j_obj = json.load(text_file)
-            return j_obj
-        except json.decoder.JSONDecodeError as err:
-            print('Error loading JSON {}: {}.'.format(path, str(err)))
-            exit(-1)
-
-    @staticmethod
-    def get_repo_root() -> str:
-        file_path = os.path.abspath(__file__)
-        return os.path.dirname(os.path.dirname(os.path.dirname(file_path)))
-
-    @staticmethod
-    def get_current_root() -> str:
-        return os.path.dirname(os.path.abspath(__file__))
-
-
-class Constants(object):
-    POSC = 'Energistics.POSC'
-    OPEN_SPIRIT = 'Energistics.OpenSpirit'
-    EPSG = 'Energistics.EPSG'
-    RP66_V1 = 'Energistics.RP66_V1'
-    RP66_V2 = 'Energistics.RP66_V2'
-    REPO_ROOT = Utility.get_repo_root()
-    ENERGISTICS_ROOT = Utility.get_current_root()
-    STD_TRANSLATE = {'Name': 'Name',
-                     'Description': 'Description',
-                     'Code': 'Code',
-                     'Source': 'Publication',
-                     'AliasName_1': 'AliasName_1',
-                     'AliasNameTypeID_1': 'AliasNameTypeID_1',
-                     'DefinitionOrganisationID_1': 'DefinitionOrganisationID_1'
-                     }
-    SUCCESS = 'Reference value workbook {} was created successfully.'
-
-
-class GeneratorOptions(object):
-    def __init__(self):
-        parser = argparse.ArgumentParser(
-            description="Convert Energistics resources into OSDU reference-value workbooks.")
-        parser.add_argument('-c',
-                            help='LogCurveType parsing (PWLS 3), default false',
-                            action='store_true', default=False)
-        parser.add_argument('-f', help='MainFamilies and Families',
-                            action='store_true', default=False)
-        parser.add_argument('-p', help='PropertyType parsing (PWLS 3)',
-                            action='store_true', default=False)
-        parser.add_argument('-uq', help='UnitQuantity V1 parsing and workbook generation',
-                            action='store_true', default=False)
-        parser.add_argument('-uom', help='UnitOfMeasure V1 parsing and workbook generation',
-                            action='store_true', default=False)
-        parser.add_argument('-workbook', help='Transfer definitions to the workbook, default False.',
-                            action='store_true', default=False)
-        arguments = parser.parse_args()
-        self.property_type = arguments.p
-        self.families = arguments.f
-        self.curve_type = arguments.c
-        self.unit_quantity = arguments.uq
-        self.unit_of_measure = arguments.uom
 
 
 class LogCurvesConverter(object):
