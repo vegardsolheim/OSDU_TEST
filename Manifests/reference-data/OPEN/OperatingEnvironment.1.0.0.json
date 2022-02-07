@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Desert",
+        "Name": "Onshore.Desert",
         "Code": "Onshore.Desert",
         "Description": "A barren landscape of very little precipitation and vegetation.",
         "AttributionAuthority": "PPDM",
@@ -49,7 +49,7 @@
         ]
       },
       "data": {
-        "Name": "Flowing Water",
+        "Name": "Onshore.Flowing Water",
         "NameAlias": [
           {
             "AliasName": "River, Creek, Stream",
@@ -84,7 +84,7 @@
         ]
       },
       "data": {
-        "Name": "Forest",
+        "Name": "Onshore.Forest",
         "NameAlias": [
           {
             "AliasName": "Jungle, Rainforest, Boreal",
@@ -119,7 +119,7 @@
         ]
       },
       "data": {
-        "Name": "Grassland",
+        "Name": "Onshore.Grassland",
         "NameAlias": [
           {
             "AliasName": "Prairie, Savannah, Steppe",
@@ -154,7 +154,7 @@
         ]
       },
       "data": {
-        "Name": "Lake",
+        "Name": "Onshore.Lake",
         "NameAlias": [
           {
             "AliasName": "Pond",
@@ -189,7 +189,7 @@
         ]
       },
       "data": {
-        "Name": "Marsh",
+        "Name": "Onshore.Marsh",
         "NameAlias": [
           {
             "AliasName": "Bog, Wetland, Swamp, Taiga",
@@ -322,7 +322,7 @@
         ]
       },
       "data": {
-        "Name": "Permafrost",
+        "Name": "Onshore.Permafrost",
         "Code": "Onshore.Permafrost",
         "Description": "An area where a thick subsurface layer of soil and other materials remains frozen all year.",
         "AttributionAuthority": "PPDM",
@@ -350,7 +350,7 @@
         ]
       },
       "data": {
-        "Name": "Transition",
+        "Name": "Midshore.Transition",
         "NameAlias": [
           {
             "AliasName": "Tidal waters, Delta, Estuary, shallow water",
@@ -385,7 +385,7 @@
         ]
       },
       "data": {
-        "Name": "Tundra",
+        "Name": "Onshore.Tundra",
         "Code": "Onshore.Tundra",
         "Description": "A region where tree growth is hindered by cold climate.",
         "AttributionAuthority": "PPDM",
