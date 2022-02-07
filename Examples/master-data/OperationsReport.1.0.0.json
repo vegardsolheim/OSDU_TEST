@@ -444,7 +444,7 @@
         "Phase": "Example Phase",
         "ActivityCodeID": "namespace:reference-data--ActivityCode:root:",
         "DetailActivity": "Example Detail Activity",
-        "TypeActivityClassID": "namespace:reference-data--DrillingActivityClassType:planned:",
+        "TypeActivityClassID": "namespace:reference-data--DrillingActivityClassType:SomeUniqueDrillingActivityClassTypeID:",
         "ActivityMDTop": 12345.6,
         "ActivityMDBase": 12345.6,
         "ActivityTVDTop": 12345.6,

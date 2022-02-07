@@ -780,7 +780,7 @@
         "MinimumBitFlowrate": 12345.6,
         "MaximumBitFlowrate": 12345.6,
         "AverageBitFlowrate": 12345.6,
-        "MudClass": "namespace:reference-data--MudClass:water%20based:",
+        "MudClass": "namespace:reference-data--MudClass:SomeUniqueMudClassID:",
         "Comments": "Example Comments"
       }
     ],
