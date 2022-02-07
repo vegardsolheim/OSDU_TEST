@@ -4606,20 +4606,6 @@
         "targetEntity": "RepresentationType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "Role",
-        "targetEntity": "RepresentationRole",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "Type",
-        "targetEntity": "RepresentationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ],
     "superseded_by": "FaultSystem.1.1.0"
@@ -13368,6 +13354,13 @@
         "cardinality": "*",
         "name": "SeismicFaultIDs[]",
         "targetEntity": "SeismicFault",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FaultSystemID",
+        "targetEntity": "FaultSystem",
         "targetGroup": "work-product-component",
         "type": "relation"
       },

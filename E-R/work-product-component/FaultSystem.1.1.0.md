@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # FaultSystem [Status: Pending]
-A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation items.
+A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
@@ -161,8 +161,6 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 |data.Faults[].Interpreter| |string|optional|Interpreter|The person or team who interpreted the fault data.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Faults[].Role &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)| |string|optional|Representation Role|RepresentationRole for this Fault element if more than one role is in use for this FaultSystem.|<code>^[\w\-\.]+:reference-data\-\-RepresentationRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationRole:FaultSticks:|
 |data.Faults[].Type &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)| |string|optional|Representation Type|RepresentationType for this Fault element if more than one type is in use for this FaultSystem.|<code>^[\w\-\.]+:reference-data\-\-RepresentationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationType:PolylineSet:|
-|data.Role &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)| |string|optional|Representation Role|The FaultSystem  RepresentationRole if only one role is used in the entire FaultSystem. Examples: FaultSticks, Pick, FaultCenterLine.|<code>^[\w\-\.]+:reference-data\-\-RepresentationRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationRole](../reference-data/RepresentationRole.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationRole:FaultSticks:|
-|data.Type &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)| |string|optional|Representation Type|The FaultSystem RepresentationType if only one type is used in the entire FaultSystem. Examples: PolylineSet, TriangulatedSurface.|<code>^[\w\-\.]+:reference-data\-\-RepresentationType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RepresentationType](../reference-data/RepresentationType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--RepresentationType:PolylineSet:|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -185,6 +183,7 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | FaultSystemID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

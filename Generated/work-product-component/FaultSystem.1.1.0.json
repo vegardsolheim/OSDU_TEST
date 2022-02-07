@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--FaultSystem:1.1.0",
   "title": "FaultSystem",
-  "description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation items.",
+  "description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
   "type": "object",
   "properties": {
     "id": {
@@ -379,34 +379,6 @@
                   }
                 }
               }
-            },
-            "Role": {
-              "type": "string",
-              "title": "Representation Role",
-              "description": "The FaultSystem  RepresentationRole if only one role is used in the entire FaultSystem. Examples: FaultSticks, Pick, FaultCenterLine.",
-              "format": "uri-reference",
-              "example": "namespace:reference-data--RepresentationRole:FaultSticks:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "RepresentationRole"
-                }
-              ]
-            },
-            "Type": {
-              "type": "string",
-              "title": "Representation Type",
-              "description": "The FaultSystem RepresentationType if only one type is used in the entire FaultSystem. Examples: PolylineSet, TriangulatedSurface.",
-              "format": "uri-reference",
-              "example": "namespace:reference-data--RepresentationType:PolylineSet:",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RepresentationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "RepresentationType"
-                }
-              ]
             }
           },
           "title": "IndividualProperties"

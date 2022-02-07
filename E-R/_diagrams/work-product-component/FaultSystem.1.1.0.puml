@@ -240,7 +240,6 @@ class "FaultSystem" <<work-product-component>>
    "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].StratigraphicFaultOffsetUOM"
    class "RepresentationRole" <<reference-data>>
    "FaultSystem" --> "*" "RepresentationRole" : "Faults[].Role"
-   "FaultSystem" --> "1" "RepresentationRole" : "Role"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

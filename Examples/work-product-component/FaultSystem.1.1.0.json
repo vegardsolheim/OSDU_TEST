@@ -333,8 +333,6 @@
         "Type": "namespace:reference-data--RepresentationType:PolylineSet:"
       }
     ],
-    "Role": "namespace:reference-data--RepresentationRole:FaultSticks:",
-    "Type": "namespace:reference-data--RepresentationType:PolylineSet:",
     "ExtensionProperties": {}
   }
 }

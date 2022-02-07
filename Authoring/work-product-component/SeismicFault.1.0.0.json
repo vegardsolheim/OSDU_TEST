@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/SeismicFault.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "SeismicFault",
-  "description": "A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of a fault system, an UnsealedSurfaceFramework.",
+  "description": "A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

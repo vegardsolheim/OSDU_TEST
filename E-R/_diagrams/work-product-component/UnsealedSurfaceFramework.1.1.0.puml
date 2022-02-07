@@ -378,6 +378,22 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "SeismicFault" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
    "SeismicFault" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicFault" --> "1" "RepresentationRole" : "Role"
+   class "FaultSystem" <<work-product-component>>
+   "UnsealedSurfaceFramework" --> "1" "FaultSystem" : "FaultSystemID"
+   "FaultSystem" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "FaultSystem" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "FaultSystem" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
+   "FaultSystem" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
+   "FaultSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "FaultSystem" --> "1" "SeismicBinGrid" : "BinGridID"
+   "FaultSystem" --> "*" "FaultInterpretation" : "Faults[].FaultInterpretationID"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].SeismicFaultLengthUOM"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].SeismicFaultSurfaceAreaUOM"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].VerticalFaultDipAngleUOM"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].FaultHeaveNumberUOM"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].FaultNetSlipNumberUOM"
+   "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].StratigraphicFaultOffsetUOM"
+   "FaultSystem" --> "*" "RepresentationRole" : "Faults[].Role"
    "UnsealedSurfaceFramework" --> "1" "PersistedCollection" : "MarkerSetCollectionID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

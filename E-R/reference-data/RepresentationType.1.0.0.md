@@ -124,7 +124,6 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].Type | many (as array) |  |
-| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Type | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | Type | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

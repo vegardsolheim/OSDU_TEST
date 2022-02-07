@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/UnsealedSurfaceFramework.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "UnsealedSurfaceFramework",
@@ -66,11 +66,17 @@
         "SeismicFaultIDs": {
           "type": "array",
           "title": "Seismic Fault IDs",
-          "description": "List of SeismicFault representations contributing to this structural model.",
+          "description": "List of individual SeismicFault representations contributing to this structural model. Alternatively FaultSystem can be used as single coherent set of fault representation. Only one property is expected to be populated, either SeismicFaultIDs or FaultSystem.",
           "items": {
             "type": "string",
             "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicFault:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
+        },
+        "FaultSystemID": {
+          "type": "string",
+          "title": "Fault System ID",
+          "description": "An alternative, coherent set of fault representations under one work-product-component. Only one property is expected to be populated, either FaultSystem or SeismicFaultIDs.",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "MarkerSetCollectionID": {
           "type": "string",

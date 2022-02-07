@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SeismicHorizon [Status: Pending]
+# SeismicHorizon [Status: Accepted]
 A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicHorizon:1.1.0`
 * Governance Authorities: OSDU

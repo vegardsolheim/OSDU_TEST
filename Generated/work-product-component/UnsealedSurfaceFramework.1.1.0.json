@@ -150,7 +150,7 @@
             "SeismicFaultIDs": {
               "type": "array",
               "title": "Seismic Fault IDs",
-              "description": "List of SeismicFault representations contributing to this structural model.",
+              "description": "List of individual SeismicFault representations contributing to this structural model. Alternatively FaultSystem can be used as single coherent set of fault representation. Only one property is expected to be populated, either SeismicFaultIDs or FaultSystem.",
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicFault:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -161,6 +161,18 @@
                   }
                 ]
               }
+            },
+            "FaultSystemID": {
+              "type": "string",
+              "title": "Fault System ID",
+              "description": "An alternative, coherent set of fault representations under one work-product-component. Only one property is expected to be populated, either FaultSystem or SeismicFaultIDs.",
+              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-FaultSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "work-product-component",
+                  "EntityType": "FaultSystem"
+                }
+              ]
             },
             "MarkerSetCollectionID": {
               "type": "string",
@@ -195,7 +207,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

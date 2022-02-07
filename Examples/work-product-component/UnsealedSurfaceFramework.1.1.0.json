@@ -279,6 +279,7 @@
     "SeismicFaultIDs": [
       "namespace:work-product-component--SeismicFault:SeismicFault-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
+    "FaultSystemID": "namespace:work-product-component--FaultSystem:FaultSystem-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "MarkerSetCollectionID": "namespace:work-product-component--PersistedCollection:PersistedCollection-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
