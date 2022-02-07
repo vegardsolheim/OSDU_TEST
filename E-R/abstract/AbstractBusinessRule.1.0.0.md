@@ -3,9 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractBusinessRule 
+# AbstractBusinessRule [Status: Pending]
 The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBusinessRule:1.0.0`
+* Link to &rarr; [Proposal workbook AbstractBusinessRule.1.0.0.xlsx](../../Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0.json](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0.json](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)
  
@@ -15,12 +16,12 @@ The business rule is a collection of one or more data rule sets with their run s
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_DataRuleSets[]_| |_object_|_optional_|_Data Rule Sets_|_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|Data Rule Set Id|The relationship to the QualityDataRuleSet.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|DataRuleSets[].DataRuleSetRunStatus| |boolean|optional|Data Rule Set Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_DataRules[]_| |_object_|_optional_|_Data Rules_|_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|The relationship to the individual QualityDataRule.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|DataRules[].DataRuleRunStatus| |boolean|optional|Data Rule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_DataRuleSets[]_| |_object_|_optional_|_DataRuleSets_|_The list of data rule sets that is relevant for this business process. Each data rule set reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|DataRuleSets[].DataRuleSetID &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)| |string|optional|DataRuleSet ID|The relationship to the QualityDataRuleSet.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRuleSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRuleSet](../reference-data/QualityDataRuleSet.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|DataRuleSets[].DataRuleSetRunStatus| |boolean|optional|DataRuleSet Run Status|True if data ruleset rule has passed, False if data ruleset rule dit not pass.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_DataRules[]_| |_object_|_optional_|_DataRules_|_The list of individual data rules that is relevant for this business process. Each data rule reference is associated with a run-status._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|DataRules[].DataRuleID &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)| |string|optional|DataRule ID|The relationship to the individual QualityDataRule.|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](../reference-data/QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|DataRules[].DataRuleRunStatus| |boolean|optional|DataRule Run Status|True if data rule has passed, False if data rule did not pass.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
