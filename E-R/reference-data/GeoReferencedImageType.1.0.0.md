@@ -12,7 +12,7 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Link to &rarr; [Authoring Schema GeoReferencedImageType.1.0.0.json](../../Authoring/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImageType.1.0.0.json](../../Generated/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Example Record GeoReferencedImageType.1.0.0.json](../../Examples/reference-data/GeoReferencedImageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

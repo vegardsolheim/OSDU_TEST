@@ -3,55 +3,751 @@
 # Seismic Manifest Loading
 
 ## Ingestion Use Case
+
 The use case is the following:
-1. A SEG-Y revision 0 bulk file is uploaded to the cloud. 
-1. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the
-   manifest schema as define in 
-   [this DD schema repo branch](../../../Generated/manifest/Manifest.1.0.0.json)
+
+1. A SEG-Y revision 0 bulk file is uploaded to the cloud.
+2. A [manifest](Examples/Manifests/seismic-manifest.json) is prepared. This manifest conforms to the manifest schema as
+   defined and documented 
+   [Manifest:1.0.0](../../../E-R/manifest/Manifest.1.0.0.md)
    .
-1. The manifest is passed as payload to the ingestion service (API to be defined), 
-   the body of the POST message is likely to refer to the manifest schema, which is 
-   flexible enough to carry any type of metadata record bound for ingestion
-1. The ingestion service receives the request, including 
-   [manifest](Examples/Manifests/seismic-manifest.json) payload. 
-   1. Validate the payload contents, 
-      1. Validate the manifest against the 
-         [manifest schema](../../../Generated/manifest/Manifest.1.0.0.json).
-      1. Iterate over the items in the manifest, for each item
-         1. Resolve the item `kind` with the Schema Service to obtain the item schema.
-         1. Validate the item against the item resolved schema.
-   1. Iterate over the items in the manifest, for each item
-      1. Determine whether a specific workflow has been registered with
-         the `kind`.
-         * if yes, invoke the workflow with the item in context
-         * else, invoke a default workflow, which simply sends the item to the Storage Service.  
-1. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0` 
+3. The manifest is passed as payload to the ingestion service (API to be defined), the body of the POST message is
+   likely to refer to the manifest schema, which is flexible enough to carry any type of metadata record bound for
+   ingestion.
+4. The ingestion service receives the request, including
+   [manifest](Examples/Manifests/seismic-manifest.json) payload.
+   1. Validate the payload contents,
+      1. Resolve the item `kind` with the Schema Service to obtain the item schema. </br>
+      2. Validate the item against the item resolved schema.
+
+   2. Iterate over the items in the manifest, for each item (see [Items in Manifest below](#items-in-manifest))
+      1. Determine whether a specific workflow has been registered with the `kind`.
+          * if yes, invoke the workflow with the item in context
+          * else, invoke a default workflow, which simply sends the item to the Storage Service.
+   
+5. Assume there is a workflow registered for the combination `osdu:wks:work-product-component.SeismicTraceData:1.0.0`
    and `osdu:wks:dataset--.FileCollection.SEGY:1.0.0`. Then this workflow
-   1. Creates the `FileCollection.SEGY` dataset metadata records in Storage.
-   1. Augments the `SeismicTraceData` work-product-component and replaces `
-      surrogate-key:file-1` with the `id`
-      received from the dataset metadata creation in i).
-   1. Creates the `SeismicTraceData` work-product-component metadata in Storage.
-   1. Augments the `WorkProduct` and replaces `surrogate-key:wpc-1` with the `id` received
-      from Storage during the `SeismicTraceData` metadata creation in iii.
-   1. Creates the `WorkProduct` metadata in storage.
-   1. Invokes sub-workflow to create the OVDS dataset (Artefact creation).
-   1. The artefact is registered as `FileCollection.Bluware.OVDS` dataset with the Storage service.
-   1. Augments the `SeismicTraceData` work-product-component and adds the artefact 
-      dataset id to the Artefacts array received from the previous workflow in vii.
-   1. Invokes enrichment to compute live-trace outline, statistics, header extraction, etc.
-   1. Augments the `SeismicTraceData` work-product-component with the results from the 
-      enrichment in ix.
-      
+    1. Creates the `FileCollection.SEGY` dataset metadata records in Storage.
+    2. Augments the `SeismicTraceData` work-product-component and replaces `
+       surrogate-key:file-1` with the `id`
+       received from the dataset metadata creation in i).
+    3. Creates the `SeismicTraceData` work-product-component metadata in Storage.
+    4. Augments the `WorkProduct` and replaces `surrogate-key:wpc-1` with the `id` received from Storage during
+       the `SeismicTraceData` metadata creation in iii.
+    5. Creates the `WorkProduct` metadata in storage.
+    6. Invokes sub-workflow to create the OVDS dataset (Artefact creation).
+    7. The artefact is registered as `FileCollection.Bluware.OVDS` dataset with the Storage service.
+    8. Augments the `SeismicTraceData` work-product-component and adds the artefact dataset id to the Artefacts array
+       received from the previous workflow in vii.
+    9. Invokes enrichment to compute live-trace outline, statistics, header extraction, etc.
+    10. Augments the `SeismicTraceData` work-product-component with the results from the enrichment in ix.
+
+## Items in Manifest
+
+<details>
+
+<summary markdown="span">Manifest fragment with Dataset and <code>surrogate-key:file-1</code></summary>
+
+<OsduImportJSON>[Full manifest record](Examples/Manifests/seismic-manifest.json#only.Data.Datasets[0])</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "Datasets": [
+      {
+        "id": "surrogate-key:file-1",
+        "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+        "acl": {
+          "owners": [
+            "someone@company.com"
+          ],
+          "viewers": [
+            "someone@company.com"
+          ]
+        },
+        "legal": {
+          "legaltags": [
+            "Example legaltags"
+          ],
+          "otherRelevantDataCountries": [
+            "US"
+          ]
+        },
+        "data": {
+          "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+          "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+          "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+          "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "Source": "Example Data Source",
+          "Name": "Dataset X221/15",
+          "Description": "As originally delivered by ACME.com.",
+          "TotalSize": "13245217273",
+          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+          "Endian": "BIG",
+          "DatasetProperties": {
+            "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
+            "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
+            "FileSourceInfos": [
+              {
+                "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+                "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+                "Name": "vds-file-1",
+                "FileSize": "439452464"
+              },
+              {
+                "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-2",
+                "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-2",
+                "Name": "vds-file-2",
+                "FileSize": "433645463"
+              }
+            ],
+            "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+          },
+          "VectorHeaderMapping": [
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+              "WordWidth": 4,
+              "Position": 189,
+              "ScalarIndicator": "NOSCALE"
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+              "WordWidth": 4,
+              "Position": 193,
+              "ScalarIndicator": "NOSCALE"
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+              "WordWidth": 4,
+              "Position": 181
+            },
+            {
+              "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+              "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+              "WordWidth": 4,
+              "Position": 185
+            }
+          ],
+          "ExtensionProperties": {}
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Manifest fragment with <code>work-product-component--SeismicTraceData</code> and <code>surrogate-key:wpc-1</code></summary>
+
+<OsduImportJSON>[Full manifest record](Examples/Manifests/seismic-manifest.json#only.Data.WorkProductComponents[0])</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "WorkProductComponents": [
+      {
+        "id": "surrogate-key:wpc-1",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "acl": {
+          "owners": [
+            "someone@company.com"
+          ],
+          "viewers": [
+            "someone@company.com"
+          ]
+        },
+        "legal": {
+          "legaltags": [
+            "Example legaltags"
+          ],
+          "otherRelevantDataCountries": [
+            "US"
+          ]
+        },
+        "meta": [
+          {
+            "kind": "Unit",
+            "name": "m",
+            "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "propertyNames": [
+              "StartDepth",
+              "EndDepth",
+              "TraceLength"
+            ]
+          },
+          {
+            "kind": "Unit",
+            "name": "ms",
+            "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+            "propertyNames": [
+              "StartTime",
+              "EndTime"
+            ]
+          },
+          {
+            "kind": "Unit",
+            "name": "m/s",
+            "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
+            "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+            "propertyNames": [
+              "ReplacementVelocity"
+            ]
+          }
+        ],
+        "data": {
+          "Source": "Example Data Source",
+          "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+          "Datasets": [
+            "surrogate-key:file-1"
+          ],
+          "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+          "HorizontalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024:",
+          "Preferred3DInterpretationSetID": "partition-id:master-data--Seismic3DInterpretationSet:ExampleSeismic3DInterpretationSurvey:",
+          "Preferred2DInterpretationSetID": "partition-id:master-data--Seismic2DInterpretationSet:ExampleSeismic2DInterpretationSurvey:",
+          "SeismicAttributeTypeID": "partition-id:reference-data--SeismicAttributeType:ExampleSeismicAttributeType:",
+          "SeismicProcessingStageTypeID": "partition-id:reference-data--SeismicProcessingStageType:ExampleSeismicProcessingStageType:",
+          "PrincipalAcquisitionProjectID": "partition-id:master-data--SeismicAcquisitionSurvey:ST0202R08:",
+          "ProcessingProjectID": "partition-id:master-data--SeismicProcessingProject:ST0202R08:",
+          "SeismicTraceDataDimensionalityTypeID": "partition-id:reference-data--SeismicTraceDataDimensionalityType:3D:",
+          "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
+          "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
+          "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
+          "Phase": "0",
+          "Polarity": "Normal",
+          "Difference": false,
+          "StartTime": 0.0,
+          "EndTime": 10200.0,
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "ReplacementVelocity": 12345.6,
+          "ShiftApplied": 12345.6,
+          "Precision": {
+            "WordFormat": "partition-id:reference-data--WordFormatType:IEEE_FLOAT:",
+            "WordWidth": 4
+          },
+          "ProcessingParameters": [
+            {
+              "ProcessingParameterTypeID": "partition-id:reference-data--ProcessingParameterType:ExampleProcessingParameterType:",
+              "ProcessingParameterValue": "Example ProcessingParameterValue"
+            }
+          ],
+          "SeismicWaveTypeID": "partition-id:reference-data--SeismicWaveType:ExampleSeismicWaveType:",
+          "ExtensionProperties": {}
+        }
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Manifest fragment with <code>work-product--WorkProduct</code> without <code>id</code> specified </summary>
+
+<OsduImportJSON>[Full manifest record](Examples/Manifests/seismic-manifest.json#only.Data.WorkProduct)</OsduImportJSON>
+
+```json
+{
+  "Data": {
+    "WorkProduct": {
+      "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
+      "acl": {
+        "owners": [
+          "someone@company.com"
+        ],
+        "viewers": [
+          "someone@company.com"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "Example legaltags"
+        ],
+        "otherRelevantDataCountries": [
+          "US"
+        ]
+      },
+      "meta": [],
+      "data": {
+        "Source": "Equinor",
+        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+        "Components": [
+          "surrogate-key:wpc-1"
+        ],
+        "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+        "Description": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH.MIG_FIN.POST_STACK.3D.JS-017534.segy"
+      }
+    }
+  }
+}
+```
+</details>
+
 ## Outcome
+
 Outcome (WorkProduct instance is omitted):
-1. SeismicTraceData wpc [record, enriched](Examples/Records/seismic/seismic-wpc.json)
-1. Original SEG-Y file [record](Examples/Records/seismic/seismic-segy-file.json)
-1. Artefact OVDS dataset [record](Examples/Records/seismic/seismic-ovds-file.json)
-       
+
+<details>
+
+<summary markdown="span">1. SeismicTraceData wpc record, enriched</summary>
+
+<OsduImportJSON>[SeismicTraceData work-product-component record](Examples/Records/seismic/seismic-wpc.json)</OsduImportJSON>
+
+```json
+{
+  "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+  "version": 1605873241000221,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"USO\"}",
+      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "StartDepth",
+        "EndDepth",
+        "TraceLength"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "ms",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"ms\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:ms:",
+      "propertyNames": [
+        "StartTime",
+        "EndTime"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"USO\"}",
+      "coordinateReferenceSystemID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
+      "propertyNames": [
+        "ReplacementVelocity"
+      ]
+    }
+  ],
+  "data": {
+    "Source": "Example Data Source",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+    "Datasets": [
+      "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "partition-id:reference-data--ArtefactRole:OpenVDSDataSet:",
+        "ResourceKind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+        "ResourceID": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034:"
+      }
+    ],
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+    "Description": "Example Description",
+    "CreationDateTime": "2020-02-13T09:13:15.55Z",
+    "Tags": [
+      "Example Tags"
+    ],
+    "SpatialPoint": {},
+    "SpatialArea": {
+      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
+      "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:ExampleQuantitativeAccuracyBand:",
+      "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:ExampleQualitativeSpatialAccuracyType:",
+      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
+      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
+      "CoordinateQualityCheckRemarks": [
+        "Example CoordinateQualityCheckRemarks"
+      ],
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:ExampleSpatialParameterType:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:ExampleSpatialGeometryType:"
+    },
+    "GeoContexts": [
+      {
+        "BasinID": "partition-id:master-data--Basin:ExampleBasin:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:ExampleBasinType:"
+      }
+    ],
+    "SubmitterName": "Example SubmitterName",
+    "BusinessActivities": [
+      "Example BusinessActivities"
+    ],
+    "AuthorIDs": [
+      "Example AuthorIDs"
+    ],
+    "LineageAssertions": [
+      {
+        "ID": "partition-id:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
+    "LiveTraceOutline": {
+      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
+      "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:ExampleQuantitativeAccuracyBand:",
+      "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:ExampleQualitativeSpatialAccuracyType:",
+      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
+      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
+      "CoordinateQualityCheckRemarks": [
+        "Example CoordinateQualityCheckRemarks"
+      ],
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\",\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"ED50 / UTM zone 31N\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"name\":\"ED50 to WGS 84 (24)\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],AUTHORITY[\\\"EPSG\\\",1613]]\"}}",
+        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5773\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"EGM96_Geoid\",\"wkt\":\"VERTCS[\\\"EGM96_Geoid\\\",VDATUM[\\\"EGM96_Geoid\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5773]]\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPolygon",
+              "coordinates": [[
+                [
+                  438727.0,
+                  6475514.4
+                ],
+                [
+                  431401.3,
+                  6477341.0
+                ],
+                [
+                  432562.5,
+                  6481998.4
+                ],
+                [
+                  439888.3,
+                  6480171.9
+                ],
+                [
+                  438727.0,
+                  6475514.4
+                ]
+              ]]
+            }
+          }
+        ],
+        "bbox": [
+          431401.3,
+          6475514.4,
+          439888.3,
+          6481998.4
+        ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    1.823767236,
+                    58.42946998
+                  ],
+                  [
+                    1.949673713,
+                    58.4141567
+                  ],
+                  [
+                    1.968324105,
+                    58.45614207
+                  ],
+                  [
+                    1.84227351,
+                    58.47147214
+                  ],
+                  [
+                    1.823767236,
+                    58.42946998
+                  ]
+                ]
+              ]
+            }
+          }
+        ],
+        "bbox": [
+          1.823767236,
+          58.4141567,
+          1.968324105,
+          58.45614207
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 5 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 5 points successfully transformed"
+      ],
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Polygon:"
+    },
+    "BinGridID": "partition-id:work-product-component--SeismicBinGrid:ExampleSeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "HorizontalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031024:",
+    "Preferred3DInterpretationSetID": "partition-id:master-data--Seismic3DInterpretationSet:ExampleSeismic3DInterpretationSurvey:",
+    "Preferred2DInterpretationSetID": "partition-id:master-data--Seismic2DInterpretationSet:ExampleSeismic2DInterpretationSurvey:",
+    "Seismic2DName": "",
+    "SeismicAttributeTypeID": "partition-id:reference-data--SeismicAttributeType:ExampleSeismicAttributeType:",
+    "SeismicProcessingStageTypeID": "partition-id:reference-data--SeismicProcessingStageType:ExampleSeismicProcessingStageType:",
+    "PrincipalAcquisitionProjectID": "partition-id:master-data--SeismicAcquisitionSurvey:ST0202R08:",
+    "ProcessingProjectID": "partition-id:master-data--SeismicProcessingProject:ST0202R08:",
+    "SeismicTraceDataDimensionalityTypeID": "partition-id:reference-data--SeismicTraceDataDimensionalityType:3D:",
+    "SeismicDomainTypeID": "partition-id:reference-data--SeismicDomainType:Depth:",
+    "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
+    "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
+    "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
+    "Phase": "0",
+    "Polarity": "Normal",
+    "SampleInterval": 5.0,
+    "SampleCount": 901,
+    "Difference": false,
+    "StartTime": 0.0,
+    "EndTime": 10200.0,
+    "StartDepth": 0.0,
+    "EndDepth": 4500.0,
+    "TraceCount": 232925,
+    "TraceLength": 4500.0,
+    "TraceDomainUOM": "partition-id:reference-data--UnitOfMeasure:m:",
+    "InlineMin": 9985.0,
+    "InlineMax": 10369.0,
+    "CrosslineMin": 1932.0,
+    "CrosslineMax": 2536.0,
+    "InlineIncrement": 1.0,
+    "CrosslineIncrement": 1.0,
+    "FirstShotPoint": 12345.6,
+    "LastShotPoint": 12345.6,
+    "FirstCMP": 12345.6,
+    "LastCMP": 12345.6,
+    "VerticalDatumOffset": 0,
+    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+    "ReplacementVelocity": 1480.0,
+    "ShiftApplied": 0,
+    "Precision": {
+      "WordFormat": "partition-id:reference-data--WordFormatType:IEEE_FLOAT:",
+      "WordWidth": 4
+    },
+    "ProcessingParameters": [
+      {
+        "ProcessingParameterTypeID": "partition-id:reference-data--ProcessingParameterType:ExampleProcessingParameterType:",
+        "ProcessingParameterValue": "Example ProcessingParameterValue"
+      }
+    ],
+    "CoveragePercent": 12345.6,
+    "TextualFileHeader": [
+      "C35 HEADER WORD POSITIONS:C36 INLINE: 189-192             ;  X-LINE: 193-196;C37 BINX (CDPX): 181-184,        BINY (CDPY): 185-188,C38 MERID.: 3.0E,SPHEROID: INT.;  ROTATION (AMS): 1245600000"
+    ],
+    "RangeAmplitudeMax": 12345.6,
+    "RangeAmplitudeMin": 12345.6,
+    "StackAngleRangeMax": 12345.6,
+    "StackAngleRangeMin": 12345.6,
+    "StackAzimuthRangeMax": 12345.6,
+    "StackAzimuthRangeMin": 12345.6,
+    "StackOffsetRangeMax": 12345.6,
+    "StackOffsetRangeMin": 12345.6,
+    "SeismicWaveTypeID": "partition-id:reference-data--SeismicWaveType:ExampleSeismicWaveType:",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>   
+
+<details>
+
+<summary markdown="span">2. Original SEG-Y file record</summary>
+
+<OsduImportJSON>[Original SEG-Y file record](Examples/Records/seismic/seismic-segy-file.json)</OsduImportJSON>
+
+```json
+{
+  "id": "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd",
+  "kind": "osdu:wks:dataset--FileCollection.SEGY:1.0.0",
+  "version": 1605860768554777,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "ancestry": {
+    "parents": []
+  },
+  "meta": [],
+  "data": {
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "13245217273",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
+      "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
+      "FileSourceInfos": [
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+          "Name": "vds-file-1",
+          "FileSize": "439452464"
+        },
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-2",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-2",
+          "Name": "vds-file-2",
+          "FileSize": "433645463"
+        }
+      ],
+      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "VectorHeaderMapping": [
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:INLINE:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+        "WordWidth": 4,
+        "Position": 189,
+        "ScalarIndicator": "NOSCALE"
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:XLINE:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:INT32:",
+        "WordWidth": 4,
+        "Position": 193,
+        "ScalarIndicator": "NOSCALE"
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CDPY:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+        "WordWidth": 4,
+        "Position": 181
+      },
+      {
+        "KeyName": "partition-id:reference-data--HeaderKeyName:CDPX:",
+        "WordFormat": "partition-id:reference-data--WordFormatType:UINT:",
+        "WordWidth": 4,
+        "Position": 185
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>   
+
+<details>
+
+<summary markdown="span">3. Artefact OVDS dataset record</summary>
+
+<OsduImportJSON>[Artefact OVDS dataset record](Examples/Records/seismic/seismic-ovds-file.json)</OsduImportJSON>
+
+```json
+{
+  "id": "partition-id:dataset--FileCollection.Bluware.OpenVDS:c7b49f00-e6de-4992-9614-326a06876034",
+  "kind": "osdu:wks:dataset--FileCollection.Bluware.OpenVDS:1.0.0",
+  "version": 1605832053000,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "ancestry": {
+    "parents": [
+      "partition-id:dataset--FileCollection.SEGY:eba9adc4-f274-4cea-9df8-abc9916bb4fd:1605860768554777"
+    ]
+  },
+  "meta": [],
+  "data": {
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:ExampleSchemaFormatType:",
+    "TotalSize": "3859233985032",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ExampleEncodingFormatType:",
+    "Endian": "BIG",
+    "VectorHeaderMapping": [],
+    "DatasetProperties": {
+      "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
+      "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
+      "FileSourceInfos": [
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+          "Name": "vds-file-1",
+          "FileSize": "3859233985032",
+          "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+          "ChecksumAlgorithm": "MD5"
+        }
+      ],
+      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>   
+
 ## Schemas
+
 Here the schemas involved in this exercise:
-1. [Manifest](../../../Generated/manifest/Manifest.1.0.0.json)
-1. [SeismicTraceData](../../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
-1. [FileCollection.SEGY](../../../Generated/dataset/FileCollection.SEGY.1.0.0.json)
-1. [FileCollection.Bluware.OVDS](../../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
+* [Manifest](../../../E-R/manifest/Manifest.1.0.0.md)
+* [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.1.0.md)
+* [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
+* [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+* [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)

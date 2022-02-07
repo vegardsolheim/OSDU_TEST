@@ -46,8 +46,8 @@ some characteristics:
   This means that the object is versioned while its identity remains the same.
 
 - The objects tend to be physical (e.g., wellbore, oil field) or business activities (e.g., seismic acquisition); refer
-  to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a
-  list of current entities
+  to Section 4.3.2 of the *OSDU Technical Standard* (
+  see [1.4 Available Resources](01-Introduction.md#14-available-resources)) for a list of current entities
 
 ## 2.2 Reference Data
 
@@ -59,7 +59,8 @@ exist outside a company’s business processes. They have the following characte
 - The catalog of objects grows very slowly
 - They are often “type” concepts
 - Their names and identities are often dictated by entities outside the company, such as standards organizations
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
+- Refer to Section 4.3.2 of the *OSDU Technical Standard* (
+  see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
@@ -92,20 +93,21 @@ computer system; for example, it has properties like `Filesize`, the number of b
 a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. Key characteristics about datasets are:
 
 - They are immutable; the underlying binary file is not updated or replaced, and only new dataset objects are created
-- There are two entities defined in this group type, which is meant to cover all kinds of files, and 
-  specialized schemas for specific file types will be developed. For example:
-  - File.GeoJSON: a dataset schema for a circular shape position on earth.
-  - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
-    (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
-    will be useful to include the specialized properties needed for reading non-standard variants.
+- There are two entities defined in this group type, which is meant to cover all kinds of files, and specialized schemas
+  for specific file types will be developed. For example:
+    - File.GeoJSON: a dataset schema for a circular shape position on earth.
+    - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
+      (
+      see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
+      will be useful to include the specialized properties needed for reading non-standard variants.
 
 ## 2.4 Work Product Component
 
 Work product components are metadata about the logical concept. Unlike the `dataset` group type, work product components
-describe the business content of a File or FileCollection entity. A work product component may describe a set of files when the
-individual files are not meant to stand on their own but have information about a single logical concept spread across
-more than one file. An example would be a seismic trace dataset that separates its headers from the traces into two or
-more separate files. These are some characteristics of work product components:
+describe the business content of a File or FileCollection entity. A work product component may describe a set of files
+when the individual files are not meant to stand on their own but have information about a single logical concept spread
+across more than one file. An example would be a seismic trace dataset that separates its headers from the traces into
+two or more separate files. These are some characteristics of work product components:
 
 - They are typically the output of a business object which is master data; for example, they may be measurements or
   observations from that business object, or derivatives and interpretations of those original outputs
@@ -140,7 +142,7 @@ more separate files. These are some characteristics of work product components:
   original, leaving their status and identity ambiguous. The well-known entity, then, does not designate the
   authoritative record, but it designates a work product component that is preferred over similar objects. This is the
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
-  purpose of the `technicalAssurance` property (see [Chapter 4]()).
+  purpose of the `technicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
 
 - Work product components have artifacts
 
@@ -200,55 +202,29 @@ necessarily drawn from the OSDU Forum-approved value lists.
   the format of the file.
 
 <details>
-<summary markdown="span">master-data--Wellbore Example Record Fragment</summary>
+
+<summary markdown="span">master-data--Wellbore schema fragment example</summary>
+
+<OsduImportJSON>[master-data--Wellbore, Full record](../../Examples/master-data/Wellbore.1.0.0.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
-  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
   "data": {
-    "FacilityID": "Example External Facility Identifier",
-    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:"
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">work-product--WorkProduct Example Record Fragment</summary>
-
-```json
-{
-  "id": "partition-id:work-product--WorkProduct:43809ad8-f097-58b0-ba61-343d848a6047",
-  "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
-  "data": {
-    "Components": [
-      "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414:"
-    ]
-  }
-}
-```
-
-</details>
-
-<details>
-<summary markdown="span">work-product-component--WellLog Example Record Fragment</summary>
-
-```json
-{
-  "id": "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-  "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
-  "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9:",
-    "LineageAssertions": [
+    "VerticalMeasurements": [
       {
-        "ID": "partition-id:work-product-component--WellboreTrajectory:cdbb127d-2864-4913-af98-ac2d5a06d344:1621068020029332",
-        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Indirect:"
+        "VerticalMeasurementID": "Example VerticalMeasurementID",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "VerticalMeasurement": 12345.6,
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+        "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+        "VerticalReferenceID": "Example VerticalReferenceID",
+        "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
       }
-    ],
-    "Datasets": [
-        "partition-id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33:"
     ]
   }
 }
@@ -257,21 +233,110 @@ necessarily drawn from the OSDU Forum-approved value lists.
 </details>
 
 <details>
-<summary markdown="span">dataset--File.Generic.CSV Example Record Fragment</summary>
+
+<summary markdown="span">work-product--WorkProduct schema fragment example</summary>
+
+<OsduImportJSON>[work-product--WorkProduct, Full record](../../Examples/work-product/WorkProduct.1.0.0.json#only.data.BusinessActivities)</OsduImportJSON>
 
 ```json
 {
-  "id": "partition_id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33",
-  "kind": "osdu:wks:dataset--File.Generic.CSV:1.0.0",
   "data": {
+    "BusinessActivities": [
+      "Example BusinessActivities"
+    ]
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">work-product-component--WellLog schema fragment example</summary>
+
+<OsduImportJSON>[work-product-component--WellLog, Full record](../../Examples/work-product-component/WellLog.1.1.0.json#only.data.SpatialArea.AsIngestedCoordinates)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SpatialArea": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS.SLB.32021.15851:",
+        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
+        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.1833333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.4833333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",32021]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"32021079\"},\"type\":\"EBC\"}",
+        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5773\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"EGM96_Geoid\",\"wkt\":\"VERTCS[\\\"EGM96_Geoid\\\",VDATUM[\\\"EGM96_Geoid\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5773]]\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                12345.6,
+                12345.6
+              ],
+              "bbox": [
+                12345.6,
+                12345.6,
+                12345.6,
+                12345.6
+              ]
+            },
+            "bbox": [
+              12345.6,
+              12345.6,
+              12345.6,
+              12345.6
+            ]
+          }
+        ],
+        "bbox": [
+          12345.6,
+          12345.6,
+          12345.6,
+          12345.6
+        ]
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">dataset--File.Generic.CSV schema fragment example</summary>
+
+<OsduImportJSON>[dataset--File.Generic.CSV, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/datasets/File.Generic.CSV.8816.completed.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Name": "Dataset Trajectory 8816 completed",
+    "Description": "As computed.",
+    "TotalSize": "51793",
+    "EncodingFormatTypeID": "partition_id:reference-data--EncodingFormatType:text%2Fcsv:",
     "DatasetProperties": {
       "FileSourceInfo": {
-        "FileSource": "s3://default_bucket/r1/data/provided/documents/trajectories/8816.completed.csv"
-      }}}}
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/trajectories/8816.completed.csv",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "8816.completed.csv",
+        "FileSize": "51793"
+      }
+    },
+    "ExtensionProperties": {}
+  }
+}
 ```
 
 </details>
-
 
 ## Links
 

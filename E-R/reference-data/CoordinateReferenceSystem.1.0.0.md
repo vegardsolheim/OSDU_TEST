@@ -12,7 +12,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Link to &rarr; [Generated Schema CoordinateReferenceSystem.1.0.0.json](../../Generated/reference-data/CoordinateReferenceSystem.1.0.0.json)
 * Link to &rarr; [Example Record CoordinateReferenceSystem.1.0.0.json](../../Examples/reference-data/CoordinateReferenceSystem.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
-* Link to worked examples in context &rarr; [Topic: Geo-References Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)

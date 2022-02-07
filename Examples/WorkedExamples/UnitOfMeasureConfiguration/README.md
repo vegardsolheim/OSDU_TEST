@@ -29,7 +29,107 @@ and even user specific configurations.
   <br>from which one can derive
   * an app and/or [User specific Configuration record](./reference-data/UoMConfigurationAppUser.json).
     <br>This configuration distinguishes between depths and diameters
-    
+
+<details>
+
+<summary markdown="span">"Operator" default configuration record (fragment).</summary>
+
+<OsduImportJSON>[Complete operator Configuration record](./reference-data/UoMConfigurationOperator.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Imperial OperatorABC",
+    "Description": "Operator ABC default for length",
+    "Code": "Imperial-OperatorABC",
+    "Configurations": [
+      {
+        "Name": "Length",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyNames": [
+          "*"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:ft:",
+          "namespace:reference-data--UnitOfMeasure:m:",
+          "namespace:reference-data--UnitOfMeasure:in:",
+          "namespace:reference-data--UnitOfMeasure:cm:",
+          "namespace:reference-data--UnitOfMeasure:mm:"
+        ],
+        "NumericFormatType": "g",
+        "NumericPrecision": 7
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">User specific Configuration record (fragment).</summary>
+
+<OsduImportJSON>[User specific Configuration record](./reference-data/UoMConfigurationAppUser.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Imperial AppABC John",
+    "Description": "Customized for AppABC and personalized by John.",
+    "Code": "Imperial-AppABC-John",
+    "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Imperial-OperatorABC:",
+    "Configurations": [
+      {
+        "Name": "Depth",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
+          "Name": "depth"
+        },
+        "PropertyNames": [
+          "*Depth*",
+          "*MD",
+          "*TVD",
+          "VerticalDatumOffset",
+          "*VerticalDelta"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:ft:",
+          "namespace:reference-data--UnitOfMeasure:m:"
+        ],
+        "NumericFormatType": "f",
+        "NumericPrecision": 2
+      },
+      {
+        "Name": "Diameter",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:a391d150-5f9d-43ec-be44-b3e020e8e0b9:",
+          "Name": "inside diameter"
+        },
+        "PropertyNames": [
+          "TubularComponentNominalSize",
+          "*Diameter*"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:in:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:in:",
+          "namespace:reference-data--UnitOfMeasure:cm:",
+          "namespace:reference-data--UnitOfMeasure:mm:"
+        ],
+        "NumericFormatType": "f",
+        "NumericPrecision": 2
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
 The examples are deliberately short - and practically of limited use.
 
 ## Application Use Case
@@ -40,8 +140,44 @@ fall back to the SI base units, i.e., meter for length:
 ![img.png](Illustrations/GUI_in_SI.png)
     
 In some regions imperial or English units are preferred as default. Here 
-the operator can provide the proper default settings as in 
-[this example configuration](./reference-data/UoMConfigurationOperator.json). 
+the operator can provide the proper default settings as in this example configuration. 
+
+<details>
+
+<summary markdown="span">Example "operator" configuration (fragment).</summary>
+
+<OsduImportJSON>[example configuration](./reference-data/UoMConfigurationOperator.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Imperial OperatorABC",
+    "Description": "Operator ABC default for length",
+    "Code": "Imperial-OperatorABC",
+    "Configurations": [
+      {
+        "Name": "Length",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyNames": [
+          "*"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:ft:",
+          "namespace:reference-data--UnitOfMeasure:m:",
+          "namespace:reference-data--UnitOfMeasure:in:",
+          "namespace:reference-data--UnitOfMeasure:cm:",
+          "namespace:reference-data--UnitOfMeasure:mm:"
+        ],
+        "NumericFormatType": "g",
+        "NumericPrecision": 7
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
 
 The schema identifies TopDepth and Diameter as properties with the extension tag
 `"x-osdu-frame-of-reference": "UOM:length"`. The [configuration](./reference-data/UoMConfigurationOperator.json)
@@ -60,6 +196,69 @@ The [application or user configuration](./reference-data/UoMConfigurationAppUser
 defines two different settings, one for depths and one for diameters. This example also demonstrates
 the association with [PropertyType](../../../E-R/reference-data/PropertyType.1.0.0.md)
 values, which are much more scoped than [UnitQuantity](../../../E-R/reference-data/UnitQuantity.1.0.0.md).
+
+<details>
+
+<summary markdown="span">An application or user configuration referring to the "operator" configuration (fragment).</summary>
+
+<OsduImportJSON>[application or user configuration](./reference-data/UoMConfigurationAppUser.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Imperial AppABC John",
+    "Description": "Customized for AppABC and personalized by John.",
+    "Code": "Imperial-AppABC-John",
+    "ParentConfigurationID": "namespace:reference-data--UnitOfMeasureConfiguration:Imperial-OperatorABC:",
+    "Configurations": [
+      {
+        "Name": "Depth",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:4364b378-899a-403a-8401-b06abd4fc0cf:",
+          "Name": "depth"
+        },
+        "PropertyNames": [
+          "*Depth*",
+          "*MD",
+          "*TVD",
+          "VerticalDatumOffset",
+          "*VerticalDelta"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:ft:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:ft:",
+          "namespace:reference-data--UnitOfMeasure:m:"
+        ],
+        "NumericFormatType": "f",
+        "NumericPrecision": 2
+      },
+      {
+        "Name": "Diameter",
+        "UnitQuantityID": "namespace:reference-data--UnitQuantity:length:",
+        "PropertyType": {
+          "PropertyTypeID": "namespace:reference-data--PropertyType:a391d150-5f9d-43ec-be44-b3e020e8e0b9:",
+          "Name": "inside diameter"
+        },
+        "PropertyNames": [
+          "TubularComponentNominalSize",
+          "*Diameter*"
+        ],
+        "DefaultUnitID": "namespace:reference-data--UnitOfMeasure:in:",
+        "PreferredUnitIDs": [
+          "namespace:reference-data--UnitOfMeasure:in:",
+          "namespace:reference-data--UnitOfMeasure:cm:",
+          "namespace:reference-data--UnitOfMeasure:mm:"
+        ],
+        "NumericFormatType": "f",
+        "NumericPrecision": 2
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
 
 Depending on an available PropertyType context, it is possible to associate the 
 correct display unit with the correct property. If this context is not present, 
