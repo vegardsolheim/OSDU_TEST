@@ -440,3 +440,6 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       mappings to platform standard UnitOfMeasure.
    4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](../reference-data/ExternalUnitQuantity.1.0.0.md)
       mappings to platform standard UnitQuantity.
+6. **DataQuality**<br>The indexing behaviour of `DataQuality` is changed such that the
+   arrays `data.BusinessRules.DataRuleSets[]` and `data.BusinessRules.DataRules[]` are now indexed as nested to enable
+   queries with logical operators.
