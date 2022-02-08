@@ -438,5 +438,24 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       bounded catalog context for the following two catalogs.
    3. &rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](./reference-data/ExternalUnitOfMeasure.1.0.0.md)
       mappings to platform standard UnitOfMeasure.
-   4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](../reference-data/ExternalUnitQuantity.1.0.0.md)
+   4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](./reference-data/ExternalUnitQuantity.1.0.0.md)
       mappings to platform standard UnitQuantity.
+6. **Seismic to Earth Modelling Integration**<br>
+   After M10 with all the new Earth Modelling types it became necessary to review the domains and establish optional
+   relationships between the domains. See also [migration instructions for M11](../Guides/MigrationGuides/M11/README.md). The following changes were done:
+   1. Create a new version of
+      SeismicHorizon, [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](./work-product-component/SeismicHorizon.1.1.0.md)
+      which adds [AbstractRepresentation](./abstract/AbstractRepresentation.1.0.0.md) properties as well as
+      representation `Type` and `Role` properties to make the seismic horizon interpretation representation equivalent
+      to [GenericRepresentation](./work-product-component/GenericRepresentation.1.0.0.md).
+   2. Create a new version of
+      FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md).
+      This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
+      FaultInterpretation and declare representation `Type` and `Role`.
+   3. For full symmetry with SeismicHorizon a
+      new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
+      created.
+   4. The new version
+      of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
+      has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
+      populated. 
