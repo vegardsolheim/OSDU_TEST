@@ -87,6 +87,7 @@
     * [9.6.1 Acquisition Footprint](Chapters/09-SeismicProjectsAndRelatedData.md#961-acquisition-footprint)
     * [9.6.2 Processing Footprint](Chapters/09-SeismicProjectsAndRelatedData.md#962-processing-footprint)
     * [9.6.3 2D Differences](Chapters/09-SeismicProjectsAndRelatedData.md#963-2d-differences)
+  * [9.7 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#97-seismic-interpretation-representations)
 * [10 Proposals](Chapters/10-Proposals.md#10-proposals)
   * [10.1 Master Data (Facility)](Chapters/10-Proposals.md#101-master-data-facility)
   * [10.2 Master Data (Project)](Chapters/10-Proposals.md#102-master-data-project)
