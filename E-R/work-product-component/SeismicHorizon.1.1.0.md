@@ -8,6 +8,7 @@ A set of picks related to seismic processing geometry which define a surface.  T
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicHorizon:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
+* **Migration Guide** to schema kind [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)
 * Link to &rarr; [Proposal workbook SeismicHorizon.1.1.0.xlsx](../../Proposals/work-product-component/SeismicHorizon.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema SeismicHorizon.1.1.0.json](../../Authoring/work-product-component/SeismicHorizon.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicHorizon.1.1.0.json](../../Generated/work-product-component/SeismicHorizon.1.1.0.json)
