@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractBusinessRule [Status: Pending]
+# AbstractBusinessRule [Status: Accepted]
 The business rule is a collection of one or more data rule sets with their run status as well as a collection of individual rules with their run status.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractBusinessRule:1.0.0`
 * **Migration Guide** to schema kind [`osdu:wks:AbstractBusinessRule:1.0.0`](../../Guides/MigrationGuides/M11/AbstractBusinessRule.1.0.0.md)
