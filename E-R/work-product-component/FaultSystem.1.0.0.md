@@ -7,7 +7,7 @@
 A set of picked faults.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.0.0`
 * Governance Authorities: OSDU
-* Supported formats: `RESQML`, `csv`
+* Supported formats: 
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md)
 * **Migration Guide** from schema kind [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0.json](../../Authoring/work-product-component/FaultSystem.1.0.0.json)

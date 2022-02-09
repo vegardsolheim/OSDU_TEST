@@ -296,6 +296,10 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
+  "x-osdu-supported-file-formats": [
+    "RESQML",
+    "csv"
+  ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",
