@@ -334,7 +334,7 @@
         "KickToleranceVolume": 12345.6,
         "KickToleranceIntensity": 12345.6,
         "TemperatureFlowLine": 12345.6,
-        "MudClass": "namespace:reference-data--MudClass:SomeUniqueMudClassID:",
+        "MudClass": "namespace:reference-data--MudClass:water%20based:",
         "Density": 12345.6,
         "ViscosityFunnel": 12345.6,
         "TemperatureViscosity": 12345.6,
