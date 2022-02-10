@@ -5,6 +5,27 @@
   "title": "Activity Plan",
   "description": "Information about a series of planned activities.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.ProjectName"
+        },
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
