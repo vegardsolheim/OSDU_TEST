@@ -130,7 +130,7 @@
 |&rarr; [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](../master-data/GeometricTargetSet.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--HoleSection:1.0.0`](../master-data/HoleSection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--ModelFeature:1.0.0`](../master-data/ModelFeature.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|Changes: Differences: Name added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](../master-data/PlannedCementJob.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -440,7 +440,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 9**
+**Number of changed Schemas: 10**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -448,6 +448,7 @@
 |&rarr; [`osdu:wks:master-data--ActivityPlan:1.0.0`](../master-data/ActivityPlan.1.0.0.md)|Changes: Differences: Different array length; current schema 2, baseline 1; <br />Different values for priority.path|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--BHARun:1.0.0`](../master-data/BHARun.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.0.0`](../master-data/FluidsReport.1.0.0.md)|Changes: Differences: Different values for items.description; <br />Name added to baseline schema; <br />Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|Changes: Differences: Name added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](../reference-data/AzimuthReferenceType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|

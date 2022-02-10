@@ -49,7 +49,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--GeometricTargetSet:1.0.0](master-data/GeometricTargetSet.1.0.0.md) | 1: data.SpatialLocation<br>2: data.Targets[].Location<br>3: data.Targets[].Geometry.GeometrySections[].Location | data.Name | Spatial priority as per schema<br>Not in list<br>Not in list|
 |&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md) |  data.SpatialLocation |  | No name found|
-|&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md) |  data.SpatialLocation |  | No name found|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--PlannedCementJob:1.0.0](master-data/PlannedCementJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
