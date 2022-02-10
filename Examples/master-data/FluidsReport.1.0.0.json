@@ -426,6 +426,7 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

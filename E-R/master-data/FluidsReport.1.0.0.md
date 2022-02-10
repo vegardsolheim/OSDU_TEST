@@ -195,6 +195,7 @@ Used to capture an analysis of the drilling mud.
 |data.Fluid[].Rheometer[].RheometerViscosities[].Speed| |number|required|Speed|Rotational speed of the rheometer, typically in RPM.|(No pattern)|(No format)|UOM:angular velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Viscosity| |number|required|Viscosity|The raw reading from a rheometer. This could be, but is not necessarily, a viscosity.|(No pattern)|(No format)|UOM:dynamic viscosity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Fluids Report|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
