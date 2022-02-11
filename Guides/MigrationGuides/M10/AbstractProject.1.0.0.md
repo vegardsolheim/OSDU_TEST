@@ -4,7 +4,7 @@
 
 M10 changes the indexing hints for [`osdu:wks:AbstractProject:1.0.0`](../../../E-R/abstract/AbstractProject.1.0.0.md):
 
-* `data.Contractors[]` changes from `flattened` to `nested` for betters scoped search responses.
+* `data.Contractors[]` changes from `flattened` to `nested` for better scoped search responses.
 
 # Migration
 
