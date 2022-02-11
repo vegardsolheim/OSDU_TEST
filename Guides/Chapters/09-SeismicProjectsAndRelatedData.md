@@ -156,6 +156,38 @@ uses [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometr
 location. That work product component’s generic spatial location should be the low precision line position (“ends and
 bends”), while precise bin-by-bin coordinate information should be in the work product component’s file (CDP, X, Y, SP).
 
+
+## 9.7 Seismic Interpretation Representations
+
+Seismic Interpretation is tightly related to the seismic
+geometry, [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md) for 3D
+and [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md) for 2D seismic. This is
+reflected in the interpretation
+representations [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md)
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md).
+
+![SeismicHorizonInterpretations.png](Illustrations/09/SeismicHorizonInterpretations.png)
+
+The figures above and below show the seismic interpretation representations and their relationships to earth modelling
+entities. Please note that the term representation has a specific meaning in the Energistics RESQML Knowledge Hierarchy
+of _Feature_, _Interpretation_, _Representation_ and _Property_. In this
+definition [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md)
+and [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md) are representations. They include the
+properties of [AbstractRepresentation](../../E-R/abstract/AbstractRepresentation.1.0.0.md) The seismic interpretation
+representations can be aggregated in
+an [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.1.0.md).
+
+![SeismicFaultRepresentations.png](Illustrations/09/SeismicFaultRepresentations.png)
+
+For fault interpretation representations OSDU offers two ways of aggregation into a [UnsealedSurfaceFramework](../../E-R/work-product-component/UnsealedSurfaceFramework.1.1.0.md). 
+1. One alternative is the usage of a collection of faults in
+   a [FaultSystem](../../E-R/work-product-component/FaultSystem.1.1.0.md), which may contain different representations
+   of faults in one dataset. Each member of the `data.Faults[]` array is described by representation role and type.
+2. The reference of individual fault interpretation
+   representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md) is the other alternative,
+   which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md) are
+   referenced from the framework.
+
 ---
 
 ## Links
