@@ -7,7 +7,9 @@
 A set of picked faults.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.0.0`
 * Governance Authorities: OSDU
-* Supported formats: `RESQML`, `csv`
+* Supported formats: 
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0.json](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.0.0.json](../../Generated/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Example Record FaultSystem.1.0.0.json](../../Examples/work-product-component/FaultSystem.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -180,6 +182,7 @@ A set of picked faults.
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | FaultSystemID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
