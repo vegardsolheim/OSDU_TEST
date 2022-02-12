@@ -358,7 +358,7 @@ class DesiredCatalogItem(object):
             if cell.column in look_up and cell.value is not None:
                 self.__properties[look_up[cell.column]] = cell.value[1:-1] if \
                     look_up[cell.column] == self.__SYS_ID else cell.value
-        self.ok = len(self.__properties) >= len(look_up) / 2 -2
+        self.ok = len(self.__properties) >= len(look_up) / 2 - 2
 
     def __str__(self):
         if self.ok:
@@ -966,7 +966,8 @@ class EpsgManifestGenerator(object):
                                         data.source_crs.authority_code.code,
                                         data.transformation.authority_code.authority,
                                         data.transformation.authority_code.code)
-        data.name = override_name if override_name is not None else self.__create_eb_name(crs, trf)
+        data.name = override_name if override_name is not None and \
+                                     len(override_name.strip()) > 0 else self.__create_eb_name(crs, trf)
         record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
         # borrow from crs:
         data.coordinate_system = crs.coordinate_system
