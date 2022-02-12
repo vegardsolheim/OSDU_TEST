@@ -1452,7 +1452,7 @@ class ManifestGenerator(object):
         return json.loads(serialized)
 
     def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str,
-                                  sha: str) -> dict:
+                                  sha: str, always_set_source=False) -> dict:
         result = new_record
         rid = new_record.get('id')
         if rid in look_up:
