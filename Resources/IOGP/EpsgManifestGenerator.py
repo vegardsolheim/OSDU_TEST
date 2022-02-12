@@ -637,6 +637,9 @@ class EpsgManifestGenerator(object):
                             default=None)
         parser.add_argument('-trf', help='The EPSG Code of the Transformation',
                             default=None)
+        parser.add_argument('-ebcrsname', help='The name of the BoundCRS. Only meaningful if both -crs and -trf are '
+                                               'set. Default: BoundCRS name is set according to EPSG recommendation.',
+                            default=None)
         parser.add_argument('-code_space', help='The Code space for non-EPSG data',
                             default='OSDU')
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
@@ -660,6 +663,7 @@ class EpsgManifestGenerator(object):
         self.processed_rows = 0
         self.chunk_count = 0
         arguments = parser.parse_args()
+        self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
         self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
         self.units = UnitOfMeasures()
@@ -962,7 +966,7 @@ class EpsgManifestGenerator(object):
                                         data.source_crs.authority_code.code,
                                         data.transformation.authority_code.authority,
                                         data.transformation.authority_code.code)
-        data.name = self.__create_eb_name(crs, trf)
+        data.name = self.eb_crs_name if self.eb_crs_name is not None else self.__create_eb_name(crs, trf)
         record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
         # borrow from crs:
         data.coordinate_system = crs.coordinate_system
