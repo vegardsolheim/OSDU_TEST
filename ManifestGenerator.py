@@ -101,6 +101,7 @@ class Constants(object):
     CURRENT_ENTITY = ''
     SPELL = None
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
+    PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
@@ -160,6 +161,19 @@ class Constants(object):
             if key != 'No PPDM Table':
                 mappings[key] = value
         Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def add_url_mapping(mapping: dict):
+        path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.PPDM_URL_MAPPINGS_PATH)
+        mappings = Constants.load_json(path) if os.path.exists(path) else {}
+        for key, value in mapping.items():
+            mappings[key] = value
+        Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def get_url_mappings() -> dict:
+        path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.PPDM_URL_MAPPINGS_PATH)
+        return Constants.load_json(path) if os.path.exists(path) else {}
 
 
 class Logger(object):
@@ -503,7 +517,7 @@ class WorkbookReader(object):
         self.headers = []
         self.header_set = set()
         self.table = []
-        ppdm = PPDMWorkbook(self.wb, '.'.join(self.entity.split('.')[:-3]), self.entity_description)
+        ppdm = PPDMWorkbook(self.wb, self.entity, self.entity_description)
         if ppdm.is_ppdm():
             self.table = ppdm.parse_workbook()
         else:
@@ -598,9 +612,11 @@ class PPDMWorkbook(object):
     DEFINITION = HDR[13]
     COMMENT = HDR[14]
 
-    def __init__(self, wb: openpyxl.workbook.Workbook, osdu_entity_type_name: str, osdu_entity_description: str):
+    def __init__(self, wb: openpyxl.workbook.Workbook, osdu_entity_file_name: str, osdu_entity_description: str):
         self.wb = wb
         self.ok = self.is_ppdm()
+        self.osdu_entity_file_name = osdu_entity_file_name
+        osdu_entity_type_name = '.'.join(osdu_entity_file_name.split('.')[:-3])
         self.osdu_entity_type_name = osdu_entity_type_name
         self.entity_type_name = ''
         self.entity_description = ''
@@ -643,11 +659,14 @@ class PPDMWorkbook(object):
 
     def __read_metadata_sheet(self):
         mapping = {}
+        urls = []
         for row in self.wb[self.METADATA]:
             key = None
             for cell in row:
                 if isinstance(cell.value, str):
                     value = cell.value.strip()
+                    if value.startswith('https://'):
+                        urls.extend(value.split('\n'))
                     if value in self.META_KEYS:
                         key = value
                     elif key is not None and value != '':
@@ -665,6 +684,8 @@ class PPDMWorkbook(object):
                         break
         self.parent_property = self.entity_type_name + 'ID' if self.parent_property == '' else self.parent_property
         Constants.add_type_mapping(mapping)
+        if urls:
+            Constants.add_url_mapping({self.osdu_entity_file_name: urls})
 
     def parse_workbook(self) -> list:
         if not self.is_ppdm():
@@ -685,7 +706,7 @@ class PPDMWorkbook(object):
             value = cell.value.strip() if isinstance(cell.value, str) else cell.value
             if self.look_up[cell.column] == self.NAME1:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value
-                name1 =value
+                name1 = value
             elif self.look_up[cell.column] == self.NAME2:
                 self.__add_alias_name(record.get(WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]), 'ShortName', record)
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = value  # use long name instead
@@ -1203,6 +1224,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        url_lookup = Constants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
@@ -1229,8 +1251,7 @@ class ManifestGenerator(object):
             if d is not None:
                 self.__augment_record_data_existing_manifest(d)
                 if Constants.PATH in d:
-                    r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
-                    wb_link = Constants.ARROW_LINK.format(key, r_p)
+                    wb_link = self.__get_workbook_link_and_urls(d, key, url_lookup)
                 else:
                     wb_link = 'Workbook path not found'
                 if Constants.MANIFEST in d:
@@ -1247,6 +1268,15 @@ class ManifestGenerator(object):
         path = os.path.join(Constants.MANIFESTS, Constants.README)
         self.__save_md(lines, path)
 
+    def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
+        r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
+        wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
+        key = wb_name.replace(self.XLSX_EXTENSION, '')
+        if key in url_lookup:
+            for link in url_lookup.get(key, []):
+                wb_link.append(Constants.ARROW_LINK.format('PPDM Association URL', link.replace(' ', '%20')))
+        return '<br>&nbsp;&nbsp;&nbsp;&nbsp;'.join(wb_link)
+
     def __get_json_manifests_links(self, d: dict) -> str:
         r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
         k = os.path.basename(d[Constants.MANIFEST])
@@ -1255,14 +1285,12 @@ class ManifestGenerator(object):
         sn = ' [{}]'.format(sn) if sn is not None else ''
         mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
         merged = self.dependencies.get_merged_manifest(bn)
-        if merged is not None:
-            found = ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)
-            if found:
-                sn = self.sequence_look_up.get(merged)
-                sn = ' [{}]'.format(sn) if sn is not None else ''
-                r_p = self.__get_relative_path(found[0])
-                mmf_link = '&rarr; [{}]({}){}'.format(merged + Constants.JSON, r_p, sn)
-                mf_link = '{}<br>merged into<br>{}'.format(mf_link, mmf_link)
+        if merged is not None and (found := ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)):
+            sn = self.sequence_look_up.get(merged)
+            sn = ' [{}]'.format(sn) if sn is not None else ''
+            r_p = self.__get_relative_path(found[0])
+            mmf_link = '&rarr; [{}]({}){}'.format(merged + Constants.JSON, r_p, sn)
+            mf_link = '{}<br>merged into<br>{}'.format(mf_link, mmf_link)
         return mf_link
 
     def __augment_record_data_existing_manifest(self, data: dict):
@@ -1334,14 +1362,13 @@ class ManifestGenerator(object):
                 serialized = serialized.replace(tag, swap)
         return json.loads(serialized)
 
-    def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str, sha: str) \
-            -> dict:
+    def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str,
+                                  sha: str) -> dict:
         result = new_record
         rid = new_record.get('id')
         if rid in look_up:
             record = previous_records[look_up[rid]]
-            same = ManifestGenerator.__compare_records(new_record, record)
-            if same:
+            if ManifestGenerator.__compare_records(new_record, record):
                 result = record
         self.__patch_commit_date(result, path, sha)
         return result
@@ -1401,8 +1428,7 @@ class ManifestGenerator(object):
         lcd = Constants.OSDU_R3_DATE
         for i, key in enumerate(self.dependencies.ingestion_sequence()):
             kind = self.scanner.json_manifests.file_name_to_kind(key)
-            fn = self.scanner.json_manifests.all.get(key)
-            if fn:
+            if fn := self.scanner.json_manifests.all.get(key):
                 last_commit_date = self.__get_last_commit_from_manifest(fn)
                 lcd = last_commit_date if last_commit_date > lcd else lcd
                 result.append({Constants.SYS_KIND: kind, 'Key': key, 'FileName': fn,
@@ -1418,8 +1444,7 @@ class ManifestGenerator(object):
         last_commit = Constants.OSDU_R3_DATE
         records = Constants.load_json(path).get(Constants.REFERENCE_DATA, [])
         for record in records:
-            cdt_string = record.get(Constants.SYS_DATA, {}).get(Constants.COMMIT_DATE)
-            if cdt_string:
+            if cdt_string := record.get(Constants.SYS_DATA, {}).get(Constants.COMMIT_DATE):
                 cdt = datetime.datetime.fromisoformat(cdt_string)
                 if cdt > last_commit:
                     last_commit = cdt
@@ -1555,59 +1580,59 @@ class GitScanner(object):
         self.commit_lut = self.__make_sha_look_up()
         print('Scanning repository', end='')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
-        self.active_branch = self.repo.active_branch
-        self.uncommitted = []
         self.untracked_or_uncommitted = False
-        for item in self.repo.index.diff(None):
-            self.uncommitted.append(item.a_path)
-
+        self.active_branch = self.repo.active_branch
+        self.uncommitted = [item.a_path for item in self.repo.index.diff(None)]
         for (_path, _stage), entry in self.repo.index.entries.items():
             folder, workbook = self.__get_folder_and_workbook(_path)
-            if folder and workbook and workbook not in Constants.EXCLUDED_WORKBOOKS:
-                print('.', end='')
-                data = self.data.get(workbook, dict())
-                data[folder] = {}
-                status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
-                data[folder][Constants.COMMIT] = status
-                log = self.repo.git.log(_path)
-                if len(log) > 0:
-                    commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
-                    commit = self.repo.commit(commit_id)
-                    data[folder][Constants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
-                    if status == self.UNCOMMITTED_CHANGES:
-                        sha = self.NO_SHA
+            if folder and workbook:
+                if workbook not in Constants.EXCLUDED_WORKBOOKS:
+                    print('.', end='')
+                    data = self.data.get(workbook, dict())
+                    data[folder] = {}
+                    status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
+                    data[folder][Constants.COMMIT] = status
+                    log = self.repo.git.log(_path)
+                    if len(log) > 0:
+                        commit_id = self.repo.git.log(_path).splitlines()[0].split(' ')[-1]
+                        commit = self.repo.commit(commit_id)
+                        data[folder][Constants.DATE] = commit.committed_datetime.astimezone(pytz.UTC).isoformat()
+                        if status == self.UNCOMMITTED_CHANGES:
+                            sha = self.NO_SHA
+                            self.untracked_or_uncommitted = True
+                        else:
+                            sha = self.repo.git.rev_parse(commit_id, short=8)
+                        data[folder][Constants.SHA] = sha
+                    else:  # new or renamed
+                        data[folder][Constants.DATE] = '-'
+                        data[folder][Constants.SHA] = self.NO_SHA
                         self.untracked_or_uncommitted = True
-                    else:
-                        sha = self.repo.git.rev_parse(commit_id, short=8)
-                    data[folder][Constants.SHA] = sha
-                else:  # new or renamed
-                    data[folder][Constants.DATE] = '-'
-                    data[folder][Constants.SHA] = self.NO_SHA
-                    self.untracked_or_uncommitted = True
-                data[folder][Constants.PATH] = _path
-                self.data[workbook] = data
-            elif folder and workbook and workbook == Constants.UOM_CONFIG:
-                l_cdt = UoMConfigurations.get_commit_date()
-                l_sha = '-'
-                for sha, cdt in self.commit_lut.items():
-                    if cdt ==  l_cdt:
-                        l_sha = sha
-                        break
-                data = self.data.get(workbook, dict())
-                data[folder] = dict()
-                data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
-                data[folder][Constants.SHA] = l_sha
-                data[folder][Constants.COMMIT] = 'Multiple input workbooks'
-                data[folder][Constants.PATH] = _path
-                self.data[workbook] = data
-            elif folder and workbook and workbook in Constants.EXCEPTION_WORKBOOKS:
-                data = self.data.get(workbook, dict())
-                data[folder] = dict()
-                data[folder][Constants.DATE] = '-'
-                data[folder][Constants.SHA] = 'No content in workbook'
-                data[folder][Constants.COMMIT] = 'Content only in manifest'
-                data[folder][Constants.PATH] = _path
-                self.data[workbook] = data
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+                elif workbook == Constants.UOM_CONFIG:
+                    l_cdt = UoMConfigurations.get_commit_date()
+                    l_sha = '-'
+                    for sha, cdt in self.commit_lut.items():
+                        if cdt == l_cdt:
+                            l_sha = sha
+                            break
+                    data = self.data.get(workbook, dict())
+                    data[folder] = {}
+                    data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
+                    data[folder][Constants.SHA] = l_sha
+                    data[folder][Constants.COMMIT] = 'Multiple input workbooks'
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
+                elif workbook in Constants.EXCEPTION_WORKBOOKS:
+                    data = self.data.get(workbook, dict())
+                    data[folder] = {
+                        Constants.DATE: '-',
+                        Constants.SHA: 'No content in workbook',
+                        Constants.COMMIT: 'Content only in manifest',
+                    }
+
+                    data[folder][Constants.PATH] = _path
+                    self.data[workbook] = data
 
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
