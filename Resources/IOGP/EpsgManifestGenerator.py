@@ -269,7 +269,7 @@ class WorkbookReaderWriter(object):
 class DesiredCatalog(object):
     C_HEADERS = ['CODESPACE', 'CODE', 'NAME', 'TYPE', 'KIND', 'OSDU "Id"']
     B_HEADERS = ['CRS', 'CODE', 'CT', 'CODE', 'CRS NAME (LOOKED UP)', 'CT NAME (LOOKED UP)', 'TYPE', 'KIND',
-                 'OSDU "Id"', 'LOOKUP STATUS']
+                 'OSDU "Id"', 'LOOKUP STATUS', 'EB CRS NAME (optional)']
     LAST_MODIFIED = datetime.datetime.min.replace(tzinfo=pytz.UTC)
 
     def __init__(self, path: Union[str, None], wkt_look_up: EsriWkt.EsriWkt):
@@ -349,8 +349,8 @@ class DesiredCatalogItem(object):
     __TYPE = DesiredCatalog.C_HEADERS[3]
     __KIND = DesiredCatalog.C_HEADERS[4]
     __SYS_ID = DesiredCatalog.C_HEADERS[5]
-    __CRS_NAME = DesiredCatalog.B_HEADERS[4]
     __TRF_NAME = DesiredCatalog.B_HEADERS[5]
+    __EB_CRS_NAME = DesiredCatalog.B_HEADERS[10]
 
     def __init__(self, row: tuple, look_up: dict):
         self.__properties = {}
@@ -358,7 +358,7 @@ class DesiredCatalogItem(object):
             if cell.column in look_up and cell.value is not None:
                 self.__properties[look_up[cell.column]] = cell.value[1:-1] if \
                     look_up[cell.column] == self.__SYS_ID else cell.value
-        self.ok = len(self.__properties) == len(look_up) / 2
+        self.ok = len(self.__properties) >= len(look_up) / 2 - 2
 
     def __str__(self):
         if self.ok:
@@ -382,7 +382,7 @@ class DesiredCatalogItem(object):
         return str(self.__properties.get(self.__CRS_CODE))
 
     def eb_crs_name(self) -> Union[str, None]:
-        return self.__properties.get(self.__CRS_NAME)
+        return self.__properties.get(self.__EB_CRS_NAME)
 
     def eb_trf_code(self) -> Union[str, None]:
         return str(self.__properties.get(self.__TRF_CODE))
@@ -637,6 +637,9 @@ class EpsgManifestGenerator(object):
                             default=None)
         parser.add_argument('-trf', help='The EPSG Code of the Transformation',
                             default=None)
+        parser.add_argument('-ebcrsname', help='The name of the BoundCRS. Only meaningful if both -crs and -trf are '
+                                               'set. Default: BoundCRS name is set according to EPSG recommendation.',
+                            default=None)
         parser.add_argument('-code_space', help='The Code space for non-EPSG data',
                             default='OSDU')
         parser.add_argument('-url', help='The url to the GeoRepository API (including a trailing "/").',
@@ -660,6 +663,7 @@ class EpsgManifestGenerator(object):
         self.processed_rows = 0
         self.chunk_count = 0
         arguments = parser.parse_args()
+        self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
         self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
         self.units = UnitOfMeasures()
@@ -684,7 +688,7 @@ class EpsgManifestGenerator(object):
                 self.total += 1
             if self.crs and self.trf:
                 self.total += 1
-            self.__process_one_crs_or_ct()
+            self.__process_one_crs_or_ct(self.eb_crs_name)
             self.__save_crs_manifest()  # save any unsaved changes
             self.__save_trf_manifest()  # save any unsaved changes
         if arguments.workbook:
@@ -729,7 +733,7 @@ class EpsgManifestGenerator(object):
             if item.eb_crs_code() is not None and item.eb_trf_code() is not None:
                 self.crs = item.eb_crs_code()
                 self.trf = item.eb_trf_code()
-                self.__process_one_crs_or_ct()
+                self.__process_one_crs_or_ct(item.eb_crs_name())
 
     def __is_crs_based_on_wgs_84(self) -> bool:
         crs, crs_id = self.__look_up_crs(self.crs)
@@ -741,7 +745,7 @@ class EpsgManifestGenerator(object):
         self.processed_rows += 1
         return self.processed_rows <= self.start_from
 
-    def __process_one_crs_or_ct(self):
+    def __process_one_crs_or_ct(self, override_name=None):
         lb_crs = ''
         if self.crs is not None:
             lb_crs = self.__create_lb_crs(self.crs)
@@ -753,7 +757,7 @@ class EpsgManifestGenerator(object):
             print('Created TRF {} of {}: "{}"'.format(self.count, self.total, self.__get_catalog_item_name(trf)))
         if self.crs is not None and self.trf is not None:
             self.count += 1
-            eb = self.__create_bound_crs()
+            eb = self.__create_bound_crs(override_name)
             print('Created BoundCRS {} of {}: "{}'.format(self.count, self.total, self.__get_catalog_item_name(eb)))
         if self.crs is not None or self.trf is not None:
             self.chunk_count += 1
@@ -943,7 +947,7 @@ class EpsgManifestGenerator(object):
             'data': data
         }
 
-    def __create_bound_crs(self):
+    def __create_bound_crs(self, override_name: str):
         crs, crs_id = self.__look_up_crs(self.crs)
         trf, trf_id = self.__look_up_trf(self.trf)
         if crs is None or trf is None:
@@ -962,7 +966,8 @@ class EpsgManifestGenerator(object):
                                         data.source_crs.authority_code.code,
                                         data.transformation.authority_code.authority,
                                         data.transformation.authority_code.code)
-        data.name = self.__create_eb_name(crs, trf)
+        data.name = override_name if override_name is not None and \
+                                     len(override_name.strip()) > 0 else self.__create_eb_name(crs, trf)
         record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
         # borrow from crs:
         data.coordinate_system = crs.coordinate_system
