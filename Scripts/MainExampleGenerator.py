@@ -3,7 +3,7 @@ import os
 import fnmatch
 import json
 import copy
-from typing import Union
+from typing import Union, Tuple
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
@@ -125,8 +125,9 @@ class MainExampleGenerator(object):
                 Logger.log_error_or_warning('Error: kind not found in record.')
                 continue
             try:
-                entity = MainExampleGenerator.__extract_entity_name(arguments, kind)
-                paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, entity + '.*')
+                entity, version = MainExampleGenerator.__extract_entity_name(arguments, kind)
+                search = '{}.{}.*'.format(entity, version)
+                paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search)
                 if len(paths) > 0:
                     MainExampleGenerator.__validate_one(paths[0], record)
                 else:
@@ -162,8 +163,7 @@ class MainExampleGenerator(object):
         record = MainExampleGenerator.__replace_curly_variables(record)
         MainExampleGenerator.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record)
-        is_ok = validator.validate()
-        if is_ok:
+        if validator.validate():
             if 'wks:Manifest' in record.get(Constants.SYS_KIND):
                 print('Manifest schema validation passed, analysing manifest components.')
                 MainExampleGenerator.__validate_manifest(record)
@@ -242,12 +242,14 @@ class MainExampleGenerator(object):
         return None
 
     @staticmethod
-    def __extract_entity_name(arguments, kind):
-        return (
-            arguments.e.split('.')[0]
-            if arguments.e is not None
-            else kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-        )
+    def __extract_entity_name(arguments, kind: str) -> Tuple[str, str]:
+        if arguments.e is not None:
+            en = '.'.join(arguments.e.split('.')[:-3])
+            sv = '.'.join(arguments.e.split('.')[-3:])
+        else:
+            en = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+            sv = kind.split(':')[-1]
+        return en, sv
 
     def __validate_reference_manifests(self, entity, schema, arguments: argparse.Namespace):
         if arguments.q:
