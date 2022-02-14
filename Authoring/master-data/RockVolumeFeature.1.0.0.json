@@ -5,13 +5,37 @@
   "title": "RockVolumeFeature",
   "description": "A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the rock volume feature."
+        }
+      }
     }
   ]
 }
