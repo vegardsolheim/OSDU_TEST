@@ -187,6 +187,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [Seismic2DInterpretationSet.1.0.0](../master-data/Seismic2DInterpretationSet.1.0.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | many (as array) |  |
 | Referred to by | [Seismic2DInterpretationSet.1.1.0](../master-data/Seismic2DInterpretationSet.1.1.0.md) | SeismicLineGeometries[].SeismicLineGeometryID | many (as array) |  |
 | Referred to by | [SeismicHorizon.1.0.0](SeismicHorizon.1.0.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
+| Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicLineGeometryIDs[] | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

@@ -4,8 +4,8 @@
 
 M10 changes the indexing hints for [`osdu:wks:AbstractMaster:1.0.0`](../../../E-R/abstract/AbstractMaster.1.0.0.md):
 
-* `data.NameAliases[]` changes from `flattened` to `nested` for betters scoped search responses.
-* `data.GeoContexts[]` changes from `flattened` to `nested` for betters scoped search responses.
+* `data.NameAliases[]` changes from `flattened` to `nested` for better scoped search responses.
+* `data.GeoContexts[]` changes from `flattened` to `nested` for better scoped search responses.
 
 # Migration
 
