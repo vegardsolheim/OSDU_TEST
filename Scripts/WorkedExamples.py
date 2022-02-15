@@ -104,7 +104,7 @@ class WorkedExamples(object):
             readmes = WorkedExamples.INVENTORY[kind].get(WorkedExamples.READMES)
             for r in readmes:
                 title = WorkedExamples.__get_readme_title(r)
-                to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix()
+                to_wex = pathlib.Path(os.path.relpath(r, os.path.dirname(ref_path))).as_posix().replace(' ', '%20')
                 lnk = '* Link to worked examples in context &rarr; [Topic: {}]({})'.format(title, to_wex)
                 result.append(lnk)
         return result
