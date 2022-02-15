@@ -17,7 +17,7 @@
         "VerticalMeasurementID": "DF 25 m",
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
