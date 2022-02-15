@@ -146,6 +146,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }
