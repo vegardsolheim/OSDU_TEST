@@ -22,8 +22,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|features[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0](abstract/AbstractAnyCrsFeatureCollection.1.0.0.md)|features[].geometry.geometries[]|object (default)|FeatureCollection-like structure indexed as GeoJSON|
 |&rarr; [osdu:wks:AbstractBinGrid:1.0.0](abstract/AbstractBinGrid.1.0.0.md)|ABCDBinGridLocalCoordinates[]|object (default)|-|
-|&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRuleSets[]|object (default)|-|
-|&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRules[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRuleSets[]|nested|-|
+|&rarr; [osdu:wks:AbstractBusinessRule:1.0.0](abstract/AbstractBusinessRule.1.0.0.md)|DataRules[]|nested|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityOperators[]|nested|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityStates[]|nested|-|
@@ -453,6 +453,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--BitType:1.0.0](reference-data/BitType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--BoundaryRelationType:1.0.0](reference-data/BoundaryRelationType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CalculationMethodType:1.0.0](reference-data/CalculationMethodType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CatalogMapStateType:1.0.0](reference-data/CatalogMapStateType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CellShapeType:1.0.0](reference-data/CellShapeType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CementJobType:1.0.0](reference-data/CementJobType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ChronoStratigraphy:1.0.0](reference-data/ChronoStratigraphy.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -489,6 +490,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--DrillingReasonType:1.0.0](reference-data/DrillingReasonType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--EncodingFormatType:1.0.0](reference-data/EncodingFormatType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ExistenceKind:1.0.0](reference-data/ExistenceKind.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0](reference-data/ExternalCatalogNamespace.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0](reference-data/ExternalUnitOfMeasure.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--ExternalUnitQuantity:1.0.0](reference-data/ExternalUnitQuantity.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FacetRole:1.0.0](reference-data/FacetRole.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FacetType:1.0.0](reference-data/FacetType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--FacilityEventType:1.0.0](reference-data/FacilityEventType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -565,7 +569,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--PumpOpType:1.0.0](reference-data/PumpOpType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--QualityDataRule:1.0.0](reference-data/QualityDataRule.1.0.0.md)|data.NameAlias[]|nested|-|
-|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)|data.DataRules[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--QualityDataRuleSet:1.0.0](reference-data/QualityDataRuleSet.1.0.0.md)|data.DataRules[]|flattened|-|
 |&rarr; [osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--ReasonTripType:1.0.0](reference-data/ReasonTripType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--RepresentationRole:1.0.0](reference-data/RepresentationRole.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -688,8 +692,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.LineageAssertions[]|flattened|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.BusinessRules.DataRuleSets[]|object (default)|-|
-|&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.BusinessRules.DataRules[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.BusinessRules.DataRuleSets[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](work-product-component/DataQuality.1.0.0.md)|data.BusinessRules.DataRules[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--Document:1.0.0](work-product-component/Document.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -704,6 +708,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--FaultSystem:1.0.0](work-product-component/FaultSystem.1.0.0.md)|data.Faults[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--FaultSystem:1.1.0](work-product-component/FaultSystem.1.1.0.md)|data.Faults[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](work-product-component/GenericImage.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](work-product-component/GenericImage.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--GenericImage:1.0.0](work-product-component/GenericImage.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -798,10 +806,19 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicBinGrid:1.0.0](work-product-component/SeismicBinGrid.1.0.0.md)|data.ABCDBinGridLocalCoordinates[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicFault:1.0.0](work-product-component/SeismicFault.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.0.0](work-product-component/SeismicHorizon.1.0.0.md)|data.SeismicAttributes[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md)|data.IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--SeismicHorizon:1.1.0](work-product-component/SeismicHorizon.1.1.0.md)|data.SeismicAttributes[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicLineGeometry:1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--SeismicLineGeometry:1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--SeismicLineGeometry:1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md)|data.LineageAssertions[]|flattened|-|
@@ -848,6 +865,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0](work-product-component/UnsealedSurfaceFramework.1.0.0.md)|data.IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0](work-product-component/UnsealedSurfaceFramework.1.1.0.md)|data.IndexableElementCount[]|object (default)|-|
 |&rarr; [osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0](work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)|data.LineageAssertions[]|flattened|-|

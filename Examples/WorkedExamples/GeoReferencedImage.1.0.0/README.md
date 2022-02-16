@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-# Geo-References Images
+# Geo-Referenced Images
 
 For background see the [Wikipedia article about Geo-referencing](https://en.wikipedia.org/wiki/Georeferencing). It deals
 mainly with map references, i.e. images, which can be placed on a map (projection).
@@ -42,23 +42,32 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 2. [`dataset--File.Image.WorldFile`](dataset/File.Image.WorldFile-Example.json) referring to content as
    in [this file](dataset/o41078a1.lgo.txt).
 
-The world file provides the exact context to set up the BinGrid:
+<details>
+
+<summary markdown="span">The world file provides the exact context to set up the <code>BinGrid</code> (expand here).</summary>
+
+<OsduImportJSON>[Complete exact map example record](./work-product-component/ExactMap.json#only.data.EmbeddedBinGrid.P6TransformationMethod|P6BinGridOriginI|P6BinGridOriginJ|P6BinGridOriginEasting|P6BinGridOriginNorthing|P6ScaleFactorOfBinGrid|P6BinWidthOnIaxis|P6BinWidthOnJaxis|P6MapGridBearingOfBinGridJaxis|P6BinNodeIncrementOnIaxis|P6BinNodeIncrementOnJaxis)</OsduImportJSON>
 
 ```json
 {
-  "P6TransformationMethod": 1049,
-  "P6BinGridOriginI": 0,
-  "P6BinGridOriginJ": 0,
-  "P6BinGridOriginEasting": 740726.437,
-  "P6BinGridOriginNorthing": 4557390.415,
-  "P6ScaleFactorOfBinGrid": 1.0,
-  "P6BinWidthOnIaxis": 2.4384,
-  "P6BinWidthOnJaxis": 2.4384,
-  "P6MapGridBearingOfBinGridJaxis": 180.0,
-  "P6BinNodeIncrementOnIaxis": 1.0,
-  "P6BinNodeIncrementOnJaxis": 1.0
+  "data": {
+    "EmbeddedBinGrid": {
+      "P6TransformationMethod": 1049,
+      "P6BinGridOriginI": 0,
+      "P6BinGridOriginJ": 0,
+      "P6BinGridOriginEasting": 740726.437,
+      "P6BinGridOriginNorthing": 4557390.415,
+      "P6ScaleFactorOfBinGrid": 1.0,
+      "P6BinWidthOnIaxis": 2.4384,
+      "P6BinWidthOnJaxis": 2.4384,
+      "P6MapGridBearingOfBinGridJaxis": 180.0,
+      "P6BinNodeIncrementOnIaxis": 1.0,
+      "P6BinNodeIncrementOnJaxis": 1.0
+    }
+  }
 }
 ```
+</details>
 
 The CoordinateReferenceSystem definition is given by `PCS = 32617 (WGS 84 / UTM zone 17N)`, with
 [this matching reference data record](reference-data/EPSG-32617.json). The image size is 5032 pixels in horizontal and
@@ -75,31 +84,117 @@ The outline on the world map looks like this:
 
 This [example record](./work-product-component/SeismicImage-Example-embeddedSRD.json) demonstrates a horizontal seismic
 slice as geo-referenced image with embedded vertical reference, i.e., the time/depth zero reference level. This is
-conveniently used for ad-hoc references. The reference description looks like:
+conveniently used for ad-hoc references.
+
+<details>
+
+<summary markdown="span">Embedded Vertical Reference Level Definition.</summary>
+
+The reference description looks like:
+
+<OsduImportJSON>[Complete example record](./work-product-component/SeismicImage-Example-embeddedSRD.json#only.data.EmbeddedReferenceLevel)</OsduImportJSON>
 
 ```json
 {
-  "EmbeddedReferenceLevel": {
-    "SeismicDatumName": "MSL",
-    "SeismicDatumDescription": "Mean Sea Level height 0",
-    "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
-    "SeismicDatumOffset": 0,
-    "SeismicReplacementVelocity": 1480.0
+  "data": {
+    "EmbeddedReferenceLevel": {
+      "Height": 0.0,
+      "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalUncertainty": 0.3,
+      "SeismicReplacementVelocity": 1480.0
+    }
   }
 }
 ```
 
+</details>
+
+
 Alternatively, it is possible to create a
 reusable `master-data--ReferenceLevel` [record](master-data/ReferenceLevel-SharedSRD.json) - like in this case a generic
-seismic reference datum (SRD) aligned with Mean Sea Level. In
-the `GeoReferencedImage` [example record](work-product-component/SeismicImage-Example-sharedSRD.json) this will look
-like this:
+seismic reference datum (SRD) aligned with Mean Sea Level.
+
+<details>
+
+<summary markdown="span">External <code>master-data--ReferenceLevel</code> record (fragment).</summary>
+
+<OsduImportJSON>[Complete example `master-data--ReferenceLevel` record](master-data/ReferenceLevel-SharedSRD.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:"
+  "data": {
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+    "SpatialLocation": {
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -180.0,
+                    -90.0
+                  ],
+                  [
+                    180.0,
+                    -90.0
+                  ],
+                  [
+                    180.0,
+                    90.0
+                  ],
+                  [
+                    -180.0,
+                    90.0
+                  ],
+                  [
+                    -180.0,
+                    -90.0
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Polygon:"
+    },
+    "Name": "SRD at MSL",
+    "Description": "The seismic reference datum at Mean Sea Level.",
+    "Height": 0.0,
+    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+    "WellboreTVDTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "VerticalUncertainty": 0.3,
+    "SeismicReplacementVelocity": 1480.0,
+    "ExtensionProperties": {}
+  }
 }
 ```
+
+</details>
+
+<details>
+
+<summary markdown="span">A <code>GeoReferencedImage</code> record referencing an external <code>master-data--ReferenceLevel</code> (fragment).</summary>
+
+<OsduImportJSON>[Complete example record](work-product-component/SeismicImage-Example-sharedSRD.json#only.data.SharedReferenceLevelID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SharedReferenceLevelID": "partition-id:master-data--ReferenceLevel:SRD-at-MSL:"
+  }
+}
+```
+</details>
 
 The following figure summarises the horizontal and vertica references in the `GeoReferencedImage` - it can carry the
 full definition if ad-hoc reference are used: `AbstractBinGrid` and `AbstractReferenceLevel` - or relationships to
@@ -118,6 +213,155 @@ polyline path on the map. The image example is [available here](./dataset/NPD-Li
 dataset record referring to the image is available here as [File.Image.PNG](./dataset/File.Image.PNG-Example.json). This
 dataset, in turn, is referred to by
 the [work-product-component--GeoReferencedImage record](./work-product-component/Curtain-Example.json)
+
+<details>
+
+<summary markdown="span">A <code>dataset--File.Image.PNG</code> record (fragment).</summary>
+
+<OsduImportJSON>[Complete example `dataset--File.Image.PNG` record](./dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+    "Name": "NPD-LithoChartNorthSea",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "13245217273",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:Image.PNG:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/geo-referenced-curtains/NPD-LithoChartNorthSea.png",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/geo-referenced-curtains/NPD-LithoChartNorthSea.png",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "NPD-LithoChartNorthSea.png",
+        "FileSize": "95463",
+        "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
+        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+        "ChecksumAlgorithm": "SHA-256"
+      }
+    },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">A <code>work-product-component--GeoReferencedImage</code> NPD Lithostratigraphic Chart Norwegian North Sea example (fragment).</summary>
+
+<OsduImportJSON>[Complete `work-product-component--GeoReferencedImage` record](./work-product-component/Curtain-Example.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Source": "Example Data Source",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
+    "Datasets": [
+      "partition-id:dataset--File.GenericImage.PNG:22dca0b5-943d-52cb-9312-8e6c6fb9b25d:"
+    ],
+    "Artefacts": [],
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "Name": "NPD Lithostratigraphic Chart Norwegian North Sea",
+    "Description": "Example Description",
+    "CreationDateTime": "2020-02-13T09:13:15.55Z",
+    "Tags": [
+      "Example Tags"
+    ],
+    "SpatialArea": {
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {
+              "CurtainHorizontalPixelPositions": [
+                0,
+                122,
+                212,
+                303,
+                396,
+                483,
+                574,
+                642
+              ]
+            },
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  6.13037109375,
+                  57.27904276497778
+                ],
+                [
+                  6.13037109375,
+                  57.27904276497778
+                ],
+                [
+                  2.79052734375,
+                  57.71588512774503
+                ],
+                [
+                  2.1752929687499996,
+                  59.02924933736396
+                ],
+                [
+                  2.5927734375,
+                  59.833775202184206
+                ],
+                [
+                  2.7685546874999996,
+                  61.19621314083867
+                ],
+                [
+                  3.44970703125,
+                  60.909073282636484
+                ],
+                [
+                  3.44970703125,
+                  60.909073282636484
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:LineString:"
+    },
+    "GeoContexts": [
+      {
+        "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+      }
+    ],
+    "SubmitterName": "Example SubmitterName",
+    "BusinessActivities": [
+      "Example Business Activity"
+    ],
+    "AuthorIDs": [
+      "NPD"
+    ],
+    "LineageAssertions": [
+      {
+        "ID": "partition-id:work-product-component--Document:NPD-NorthSea-Stratigraphy-1f855537-dea8-5b2a-a6d6-63fc9a0bbac1:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
+    "AssociatedObjectID": "partition-id:work-product--AnyWorkProduct:AnyWorkProduct-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ImageTypeID": "partition-id:reference-data--GeoReferencedImageType:HorizontalMap:",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)
 

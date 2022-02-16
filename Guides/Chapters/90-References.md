@@ -7,6 +7,7 @@
 The following documents are referenced in this Guide.
 (Please note that the links below are good at the time of writing but cannot be guaranteed for the future.)
 
+- Energistics RESQML Knowledge Hierarchy; refer to http://docs.energistics.org/#RESQML/RESQML_TOPICS/RESQML-000-133-0-C-sv2010.html.
 - IOGP P6/11 Seismic Bin Grid Format; refer
   to: https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/
 - SEGY Rev 0 Digital Tape Format; refer
