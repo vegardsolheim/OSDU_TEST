@@ -14,6 +14,13 @@ The values are now sourced from PPDM, see
 [AzimuthReferenceType.1.0.0.xlsx](../../Published/AzimuthReferenceType.1.0.0.xlsx). The workbook format follows PPDM
 standard.
 
+## OperatingEnvironment
+
+The values are now sourced from PPDM, see
+[OperatingEnvironment.1.0.0.xlsx](../../Published/OperatingEnvironment.1.0.0.xlsx). The workbook format follows PPDM
+standard. The reference values are organized hierarchically, but the hierarchy is not expressed in the schema (no
+self-reference). This is per design and agreement with PPDM.
+
 ## UnitOfMeasureConfiguration
 
 The contributions from [ExxonMobil (Excel workbook)](../../Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx)
@@ -23,6 +30,19 @@ display formats populated - this is expected for more scoped configurations crea
 
 The donations contain a number of unit symbols, which are not directly mappable to OSDU's standard UnitOfMeasure
 records. Among others, all standard volumes do not appear in the UnitOfMeasureConfiguration.
+
+## ExternalUnitOfMeasure, etc.
+
+To support unit symbol mappings into the Energistics platform standard UnitOfMeasure the following example 'catalogs'
+have been added:
+
+|Type|Governance Mode|Workbook|Manifest|
+|---|---|---|---|
+|CatalogMapStateType:1.0.0|FIXED|&rarr; [CatalogMapStateType.1.0.0.xlsx](../../Published/CatalogMapStateType.1.0.0.xlsx)|&rarr; [CatalogMapStateType.1.0.0.json](../../Manifests/reference-data/FIXED/CatalogMapStateType.1.0.0.json) |
+|ExternalCatalogNamespace:1.0.0|LOCAL|&rarr; [ExternalCatalogNamespace.1.0.0.xlsx](../../Published/ExternalCatalogNamespace.1.0.0.xlsx)|&rarr; [ExternalCatalogNamespace.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalCatalogNamespace.1.0.0.json) |
+|ExternalUnitOfMeasure:1.0.0|LOCAL|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) |
+|ExternalUnitQuantity:1.0.0|LOCAL|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) |
+
 
 ## Clean-up
 
