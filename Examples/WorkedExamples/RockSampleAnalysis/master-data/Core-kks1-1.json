@@ -1,0 +1,257 @@
+{
+  "id": "partition-id:master-data--Core:KKS1-Core-1",
+  "kind": "osdu:wks:master-data--Core:1.0.0",
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m/m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fm:",
+      "propertyNames": [
+        "CoreSections[].RecoveredAmount"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "TopDepth",
+        "BottomDepth",
+        "CoreSections[].TopDepth",
+        "CoreSections[].BottomDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "in",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
+      "propertyNames": [
+        "CoreDiameter",
+        "CoreBarrelSize"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "CoreSections[].TopDepth",
+        "CoreSections[].BottomDepth"
+      ]
+    }
+  ],
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "CoreIdentifier": "KKS1-Core-1",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "Name": "KKS1 Core #1",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+    },
+    "DataSource": "Example DataSource",
+    "DesignatedSource": "Example DesignatedSource",
+    "CoreTypeID": "partition-id:reference-data--CoreType:CONV:",
+    "TopDepth": 2413.0,
+    "BottomDepth": 2431.0,
+    "RunNumber": 1,
+    "CoreDiameter": 5.125,
+    "ReportedCoreNo": "Example ReportedCoreNo",
+    "DigitAvailableIndicator": true,
+    "CoreOrientedIndicator": true,
+    "CoringFluidTypeID": "partition-id:reference-data--CoringFluidType:OilBased:",
+    "CoreBarrelSize": 6.25,
+    "CorePreservationTypeID": "partition-id:reference-data--CorePreservationType:Standard:",
+    "CoreSlabFlag": false,
+    "CoreStorageLocations": [
+      {
+        "StorageLocationDescription": "Example StorageLocationDescription",
+        "StorageDate": "2020-02-13T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+      }
+    ],
+    "CoreRemarks": [
+      {
+        "RemarkObservationNo": 1,
+        "Remark": "Core difficult to start. Initial dip with stick indicated that top of core was 1.32 m from top of barrel. - Core GR was started from that point.... More in the report.",
+        "DataSource": "Kentish Knock South 1 Completion Report"
+      }
+    ],
+    "CoreSections": [
+      {
+        "CoreSectionID": "1A",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2413.0,
+        "BottomDepth": 2414.0
+      },
+      {
+        "CoreSectionID": "1B",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2414.0,
+        "BottomDepth": 2414.5
+      },
+      {
+        "CoreSectionID": "1C",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2414.5,
+        "BottomDepth": 2415.11
+      },
+      {
+        "CoreSectionID": "2A",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2415.11,
+        "BottomDepth": 2416.0
+      },
+      {
+        "CoreSectionID": "2B",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2416.0,
+        "BottomDepth": 2417.0
+      },
+      {
+        "CoreSectionID": "2C",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2417.0,
+        "BottomDepth": 2418.0
+      },
+      {
+        "CoreSectionID": "2D",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2418.0,
+        "BottomDepth": 2419.0
+      },
+      {
+        "CoreSectionID": "2E",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2419.0,
+        "BottomDepth": 2420.0
+      },
+      {
+        "CoreSectionID": "2F",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2420.0,
+        "BottomDepth": 2421.0
+      },
+      {
+        "CoreSectionID": "2G",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2421.0,
+        "BottomDepth": 2422.0
+      },
+      {
+        "CoreSectionID": "3A",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2422.0,
+        "BottomDepth": 2423.0
+      },
+      {
+        "CoreSectionID": "3B",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2423.0,
+        "BottomDepth": 2424.0
+      },
+      {
+        "CoreSectionID": "3C",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2424.0,
+        "BottomDepth": 2424.23
+      },
+      {
+        "CoreSectionID": "4A",
+        "RecoveredAmount": 0.6783,
+        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+        "TopDepth": 2424.23,
+        "BottomDepth": 2425.21
+      }
+    ],
+    "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ExtensionProperties": {}
+  },
+  "version": 1562066009929332,
+  "acl": {
+    "owners": [
+      "someone@company.com"
+    ],
+    "viewers": [
+      "someone@company.com"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ],
+    "status": "compliant"
+  },
+  "tags": {
+    "NameOfKey": "String value"
+  },
+  "createTime": "2022-02-16T14:56:34+00:00",
+  "createUser": "some-user@some-company-cloud.com",
+  "modifyTime": "2022-02-16T14:56:34+00:00",
+  "modifyUser": "some-user@some-company-cloud.com",
+  "ancestry": {
+    "parents": []
+  }
+}

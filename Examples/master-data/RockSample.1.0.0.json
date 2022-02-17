@@ -36,6 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
         "SampleAmount"
@@ -162,6 +163,20 @@
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoreID": "namespace:master-data--Core:SomeUniqueCoreID:",
     "ParentSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
+    "Name": "Example Name",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
     "SampleNo": "Example SampleNo",
     "SampleAliases": [
       {
@@ -195,7 +210,6 @@
         "DataSource": "Example DataSource"
       }
     ],
-    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }

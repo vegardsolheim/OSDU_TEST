@@ -2,9 +2,14 @@
 
 # Core and Rock Sample Analysis
 
+**This set of worked examples is superseded by the [Kentish Knock South 1](../RockSampleAnalysis/README.md).**
+
+---
+---
+
 ## Status 2021-10-07
 
-![E-R Status 2021-10-07](_Illustrations/e-r-2021-10-07.png)
+![E-R Status 2021-10-07](../RockSampleAnalysis/Illustrations/e-r-2021-10-07.png)
 
 * **master-data**
   * [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
@@ -19,7 +24,7 @@
   * [reference-data--RockSampleAnalysisType](../../../E-R/reference-data/RockSampleAnalysisType.1.0.0.md) new
   * [reference-data--CoreType](../../../E-R/reference-data/CoreType.1.0.0.md) unchanged
   * [reference-data--CorePreservationType](../../../E-R/reference-data/CorePreservationType.1.0.0.md) unchanged
-  * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md ) unchanged
+  * [reference-data--CoringFluidType](../../../E-R/reference-data/CoringFluidType.1.0.0.md) unchanged
   * [reference-data--RockSampleType](../../../E-R/reference-data/RockSampleType.1.0.0.md) unchanged
 
 # Reference Value Overview

@@ -32,21 +32,26 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "VerticalMeasurement.VerticalMeasurement",
+        "TopDepth",
+        "BottomDepth",
+        "CoreDiameter",
+        "CoreBarrelSize",
+        "CoreSections[].TopDepth",
+        "CoreSections[].BottomDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "m/m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fm:",
       "propertyNames": [
         "CoreSections[].RecoveredAmount"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "CoreSections[].TopDepth",
-        "CoreSections[].BottomDepth"
       ]
     }
   ],
@@ -168,12 +173,26 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "CoreIdentifier": "421112222200-Core1",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "Name": "Example Name",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
     "DataSource": "Example DataSource",
     "DesignatedSource": "Example DesignatedSource",
     "CoreTypeID": "namespace:reference-data--CoreType:CONV:",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
-    "RunNumber": 12345.6,
+    "RunNumber": 2,
     "CoreDiameter": 12345.6,
     "ReportedCoreNo": "Example ReportedCoreNo",
     "DigitAvailableIndicator": true,
@@ -207,7 +226,6 @@
       }
     ],
     "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }
