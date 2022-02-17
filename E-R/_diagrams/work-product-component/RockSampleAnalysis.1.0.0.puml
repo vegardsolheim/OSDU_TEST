@@ -168,6 +168,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSampleAnalysis" --> "*" "Core" : "CoreIDs[]"
    "Core" *-- "1" "AbstractMaster" : "allOf"
    "Core" --> "1" "Wellbore" : "WellboreID"
+   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    abstract class "AbstractRockStorageLocation" <<abstract>>
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "RockStorageFacility" <<master-data>>
@@ -199,6 +200,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Wellbore" : "WellboreID"
    "RockSample" --> "1" "Core" : "CoreID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
+   "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    "RockSampleAnalysis" --> "1" "UnitOfMeasure" : "DepthUOM"

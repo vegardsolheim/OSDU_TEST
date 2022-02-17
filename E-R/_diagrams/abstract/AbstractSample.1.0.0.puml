@@ -252,6 +252,7 @@ abstract class "AbstractSample" <<abstract>>
    class "WellInterestType" <<reference-data>>
    "Well" --> "1" "WellInterestType" : "InterestTypeID"
    "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "CoreType" <<reference-data>>
    "Core" --> "1" "CoreType" : "CoreTypeID"
    "CoreType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -307,6 +308,7 @@ abstract class "AbstractSample" <<abstract>>
    "RockSample" --> "1" "Wellbore" : "WellboreID"
    "RockSample" --> "1" "Core" : "CoreID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
+   "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    class "RockSampleType" <<reference-data>>
    "RockSample" --> "1" "RockSampleType" : "SampleTypeID"

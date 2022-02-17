@@ -99,41 +99,7 @@ class "Core" <<master-data>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
-   abstract class "AbstractRockStorageLocation" <<abstract>>
-   class "RockStorageFacility" <<master-data>>
-   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractFacility" <<abstract>>
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   abstract class "AbstractFacilityOperator" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
-   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
-   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
-   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
-   class "OperatingEnvironment" <<reference-data>>
-   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
-   abstract class "AbstractFacilityState" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
-   abstract class "AbstractFacilityEvent" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
-   abstract class "AbstractFacilitySpecification" <<abstract>>
-   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
-   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
-   "Core" *-- "1" "AbstractMaster" : "allOf"
-   class "Wellbore" <<master-data>>
-   "Core" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
-   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
-   class "Well" <<master-data>>
-   "Wellbore" --> "1" "Well" : "WellID"
-   "Well" *-- "1" "AbstractMaster" : "allOf"
-   "Well" *-- "1" "AbstractFacility" : "allOf"
-   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
-   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
    class "VerticalMeasurementSource" <<reference-data>>
@@ -155,10 +121,36 @@ class "Core" <<master-data>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
+   class "Wellbore" <<master-data>>
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "Wellbore" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractFacility" <<abstract>>
+   "Wellbore" *-- "1" "AbstractFacility" : "allOf"
+   abstract class "AbstractFacilityOperator" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityOperator" : "FacilityOperators[]"
+   "AbstractFacilityOperator" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+   "AbstractFacility" --> "1" "Organisation" : "InitialOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID"
+   "AbstractFacility" --> "1" "Organisation" : "DataSourceOrganisationID"
+   class "OperatingEnvironment" <<reference-data>>
+   "AbstractFacility" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   "AbstractFacility" *-- "*" "AbstractAliasNames" : "FacilityNameAliases[]"
+   abstract class "AbstractFacilityState" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
+   abstract class "AbstractFacilityEvent" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
+   abstract class "AbstractFacilitySpecification" <<abstract>>
+   "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
+   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "Well" <<master-data>>
+   "Wellbore" --> "1" "Well" : "WellID"
+   "Well" *-- "1" "AbstractMaster" : "allOf"
+   "Well" *-- "1" "AbstractFacility" : "allOf"
+   "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -172,6 +164,15 @@ class "Core" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   abstract class "AbstractRockStorageLocation" <<abstract>>
+   class "RockStorageFacility" <<master-data>>
+   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   "Core" *-- "1" "AbstractMaster" : "allOf"
+   "Core" --> "1" "Wellbore" : "WellboreID"
+   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "WellLog" <<work-product-component>>
    "Core" --> "1" "WellLog" : "PreferredDepthShifts"

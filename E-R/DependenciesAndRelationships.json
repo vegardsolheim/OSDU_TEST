@@ -3579,6 +3579,7 @@
   "Core.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractRockStorageLocation.1.0.0"
     ],
     "entity_name": "Core",
@@ -3599,6 +3600,13 @@
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "1",
@@ -10553,6 +10561,7 @@
   "RockSample.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractAliasNames.1.0.0",
       "AbstractRockStorageLocation.1.0.0"
     ],
@@ -10588,6 +10597,13 @@
         "targetEntity": "RockSample",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       },
       {
         "cardinality": "*",

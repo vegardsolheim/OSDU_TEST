@@ -172,6 +172,7 @@ class "CoreAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Core" : "CoreID"
    "Core" *-- "1" "AbstractMaster" : "allOf"
    "Core" --> "1" "Wellbore" : "WellboreID"
+   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    abstract class "AbstractRockStorageLocation" <<abstract>>
    "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "RockStorageFacility" <<master-data>>
@@ -198,6 +199,7 @@ class "CoreAnalysis" <<work-product-component>>
    "WellLog" --> "1" "Organisation" : "CompanyID"
    "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
+   "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
    class "CoreInterval" <<master-data>>

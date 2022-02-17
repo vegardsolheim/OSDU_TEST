@@ -136,6 +136,16 @@
                 }
               ]
             },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "The name of this RockSample."
+            },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "title": "Vertical Measurement",
+              "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the RockSample record."
+            },
             "SampleNo": {
               "type": "string",
               "description": "The data vendor assigned sample number."
@@ -227,11 +237,6 @@
                   }
                 }
               }
-            },
-            "Name": {
-              "type": "string",
-              "title": "Name",
-              "description": "The name of this RockSample."
             }
           },
           "title": "IndividualProperties"

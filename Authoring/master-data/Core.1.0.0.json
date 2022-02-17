@@ -40,6 +40,16 @@
           "description": "Unique wellbore identifier.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of the core."
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement",
+          "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Core record."
+        },
         "DataSource": {
           "type": "string",
           "description": "The name company that extracted the well core."
@@ -55,19 +65,22 @@
         },
         "TopDepth": {
           "type": "number",
-          "description": "The depth of the top of the well core."
+          "description": "The depth of the top of the well core.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomDepth": {
           "type": "number",
-          "description": "The depth of the base of the well core."
+          "description": "The depth of the base of the well core.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "RunNumber": {
-          "type": "number",
+          "type": "integer",
           "description": "The sidewall core run number."
         },
         "CoreDiameter": {
           "type": "number",
-          "description": "The diameter of the well core."
+          "description": "The diameter of the well core.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "ReportedCoreNo": {
           "type": "string",
@@ -88,7 +101,8 @@
         },
         "CoreBarrelSize": {
           "type": "number",
-          "description": "The diameter of the core barrel used during the coring operation."
+          "description": "The diameter of the core barrel used during the coring operation.",
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "CorePreservationTypeID": {
           "type": "string",
@@ -183,11 +197,6 @@
           "type": "string",
           "description": "The WellLog representation carrying the preferred core-depth to logging-depth correction or mapping.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "Name": {
-          "type": "string",
-          "title": "Name",
-          "description": "The name of the core."
         }
       }
     }
