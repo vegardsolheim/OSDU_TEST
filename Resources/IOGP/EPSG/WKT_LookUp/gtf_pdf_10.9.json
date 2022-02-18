@@ -1916,13 +1916,13 @@
   },
   {
     "code": "1578",
-    "name": "American_Samoa_1962_To_HARN_American_Samoa_",
-    "wkt": "WestGEOGTRAN[\"American_Samoa_1962_To_HARN_American_Samoa_West\",GEOGCS[\"GCS_American_Samoa_1962\",DATUM[\"D_American_Samoa_1962\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"HARN\"],PARAMETER[\"Dataset_wshpgn\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",1578]]"
+    "name": "American_Samoa_1962_To_HARN_American_Samoa_West",
+    "wkt": "GEOGTRAN[\"American_Samoa_1962_To_HARN_American_Samoa_West\",GEOGCS[\"GCS_American_Samoa_1962\",DATUM[\"D_American_Samoa_1962\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"HARN\"],PARAMETER[\"Dataset_wshpgn\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",1578]]"
   },
   {
     "code": "1579",
-    "name": "American_Samoa_1962_To_HARN_American_Samoa_E",
-    "wkt": "astGEOGTRAN[\"American_Samoa_1962_To_HARN_American_Samoa_East\",GEOGCS[\"GCS_American_Samoa_1962\",DATUM[\"D_American_Samoa_1962\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"HARN\"],PARAMETER[\"Dataset_eshpgn\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",1579]]"
+    "name": "American_Samoa_1962_To_HARN_American_Samoa_East",
+    "wkt": "GEOGTRAN[\"American_Samoa_1962_To_HARN_American_Samoa_East\",GEOGCS[\"GCS_American_Samoa_1962\",DATUM[\"D_American_Samoa_1962\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"HARN\"],PARAMETER[\"Dataset_eshpgn\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\"EPSG\",1579]]"
   },
   {
     "code": "1580",
@@ -1991,8 +1991,8 @@
   },
   {
     "code": "1596",
-    "name": "AGD_1966_To_GDA_1994_10_NTv2_New_South_Wale",
-    "wkt": "s_and_VictoriaGEOGTRAN[\"AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria\",GEOGCS[\"GCS_Australian_1966\",DATUM[\"D_Australian_1966\",SPHEROID[\"Australian\",6378160.0,298.25]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/SEAust_21_06_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",1596]]"
+    "name": "AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria",
+    "wkt": "GEOGTRAN[\"AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria\",GEOGCS[\"GCS_Australian_1966\",DATUM[\"D_Australian_1966\",SPHEROID[\"Australian\",6378160.0,298.25]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/SEAust_21_06_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",1596]]"
   },
   {
     "code": "1597",
@@ -2006,8 +2006,8 @@
   },
   {
     "code": "1599",
-    "name": "ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edwar",
-    "wkt": "d_IsGEOGTRAN[\"ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is\",GEOGCS[\"GCS_ATS_1977\",DATUM[\"D_ATS_1977\",SPHEROID[\"ATS_1977\",6378135.0,298.257]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/PE7783v2\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",1599]]"
+    "name": "ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is",
+    "wkt": "GEOGTRAN[\"ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is\",GEOGCS[\"GCS_ATS_1977\",DATUM[\"D_ATS_1977\",SPHEROID[\"ATS_1977\",6378135.0,298.257]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/PE7783v2\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",1599]]"
   },
   {
     "code": "1600",
@@ -3121,8 +3121,8 @@
   },
   {
     "code": "1846",
-    "name": "ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edwar",
-    "wkt": "d_IsGEOGTRAN[\"ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is\",GEOGCS[\"GCS_ATS_1977\",DATUM[\"D_ATS_1977\",SPHEROID[\"ATS_1977\",6378135.0,298.257]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/PE7783v2\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",1846]]"
+    "name": "ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is",
+    "wkt": "GEOGTRAN[\"ATS_1977_To_NAD_1983_CSRS_2_NTv2_Prince_Edward_Is\",GEOGCS[\"GCS_ATS_1977\",DATUM[\"D_ATS_1977\",SPHEROID[\"ATS_1977\",6378135.0,298.257]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/PE7783v2\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",1846]]"
   },
   {
     "code": "1847",
@@ -6466,8 +6466,8 @@
   },
   {
     "code": "8270",
-    "name": "Saint_Pierre_et_Miquelon_1950_To_WGS_1984_(G115",
-    "wkt": "0)GEOGTRAN[\"Saint_Pierre_et_Miquelon_1950_To_WGS_1984_(G1150)\",GEOGCS[\"GCS_Saint_Pierre_et_Miquelon_1950\",DATUM[\"D_Saint_Pierre_et_Miquelon_1950\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"WGS_1984_(G1150)\",DATUM[\"World_Geodetic_System_1984_(G1150)\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",11.363],PARAMETER[\"Y_Axis_Translation\",424.148],PARAMETER[\"Z_Axis_Translation\",373.13],OPERATIONACCURACY[1.0],AUTHORITY[\"EPSG\",8270]]"
+    "name": "Saint_Pierre_et_Miquelon_1950_To_WGS_1984_(G1150)",
+    "wkt": "GEOGTRAN[\"Saint_Pierre_et_Miquelon_1950_To_WGS_1984_(G1150)\",GEOGCS[\"GCS_Saint_Pierre_et_Miquelon_1950\",DATUM[\"D_Saint_Pierre_et_Miquelon_1950\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"WGS_1984_(G1150)\",DATUM[\"World_Geodetic_System_1984_(G1150)\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",11.363],PARAMETER[\"Y_Axis_Translation\",424.148],PARAMETER[\"Z_Axis_Translation\",373.13],OPERATIONACCURACY[1.0],AUTHORITY[\"EPSG\",8270]]"
   },
   {
     "code": "8278",
@@ -6901,8 +6901,8 @@
   },
   {
     "code": "8559",
-    "name": "NAD_1983_NSRS2007_To_2011_NADCON5_3D_CONU",
-    "wkt": "S_1GEOGTRAN[\"NAD_1983_NSRS2007_To_2011_NADCON5_3D_CONUS_1\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2007.nad83_2011.conus.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8559]]"
+    "name": "NAD_1983_NSRS2007_To_2011_NADCON5_3D_CONUS_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_NSRS2007_To_2011_NADCON5_3D_CONUS_1\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2007.nad83_2011.conus.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8559]]"
   },
   {
     "code": "8561",
@@ -6956,8 +6956,8 @@
   },
   {
     "code": "8673",
-    "name": "NAD_1983_NSRS2007_To_2011_NADCON5_3D_PRVI_3 GEOGTRAN[\"NAD_1983_NSRS2007_To_2011_NADCON5_3D_PRVI_",
-    "wkt": "3\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2007.nad83_2011.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8673]]"
+    "name": "NAD_1983_NSRS2007_To_2011_NADCON5_3D_PRVI_3",
+    "wkt": "GEOGTRAN[\"NAD_1983_NSRS2007_To_2011_NADCON5_3D_PRVI_3\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2007.nad83_2011.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8673]]"
   },
   {
     "code": "8674",
@@ -7121,33 +7121,33 @@
   },
   {
     "code": "8862",
-    "name": "NAD_1983_FBN_To_NSRS2007_NADCON5_3D_CONUS",
-    "wkt": "_1GEOGTRAN[\"NAD_1983_FBN_To_NSRS2007_NADCON5_3D_CONUS_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_fbn.nad83_2007.conus.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8862]]"
+    "name": "NAD_1983_FBN_To_NSRS2007_NADCON5_3D_CONUS_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_FBN_To_NSRS2007_NADCON5_3D_CONUS_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_fbn.nad83_2007.conus.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8862]]"
   },
   {
     "code": "8863",
-    "name": "NAD_1983_HARN_To_FBN_NADCON5_3D_American_S",
-    "wkt": "amoa_2GEOGTRAN[\"NAD_1983_HARN_To_FBN_NADCON5_3D_American_Samoa_2\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_2002.as.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8863]]"
+    "name": "NAD_1983_HARN_To_FBN_NADCON5_3D_American_Samoa_2",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_To_FBN_NADCON5_3D_American_Samoa_2\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_2002.as.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8863]]"
   },
   {
     "code": "8864",
-    "name": "NAD_1983_FBN_To_PA11_NADCON5_3D_American_S",
-    "wkt": "amoa_1GEOGTRAN[\"NAD_1983_FBN_To_PA11_NADCON5_3D_American_Samoa_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2002.nad83_pa11.as.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8864]]"
+    "name": "NAD_1983_FBN_To_PA11_NADCON5_3D_American_Samoa_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_FBN_To_PA11_NADCON5_3D_American_Samoa_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2002.nad83_pa11.as.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8864]]"
   },
   {
     "code": "8865",
-    "name": "NAD_1983_HARN_To_FBN_NADCON5_3D_Guam_CNM",
-    "wkt": "I_3GEOGTRAN[\"NAD_1983_HARN_To_FBN_NADCON5_3D_Guam_CNMI_3\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_2002.guamcnmi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8865]]"
+    "name": "NAD_1983_HARN_To_FBN_NADCON5_3D_Guam_CNMI_3",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_To_FBN_NADCON5_3D_Guam_CNMI_3\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_2002.guamcnmi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8865]]"
   },
   {
     "code": "8866",
-    "name": "NAD_1983_FBN_To_MA11_NADCON5_3D_Guam_CNM",
-    "wkt": "I_1GEOGTRAN[\"NAD_1983_FBN_To_MA11_NADCON5_3D_Guam_CNMI_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_MA11\",DATUM[\"D_NAD_1983_MA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2002.nad83_ma11.guamcnmi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8866]]"
+    "name": "NAD_1983_FBN_To_MA11_NADCON5_3D_Guam_CNMI_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_FBN_To_MA11_NADCON5_3D_Guam_CNMI_1\",GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_MA11\",DATUM[\"D_NAD_1983_MA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_2002.nad83_ma11.guamcnmi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8866]]"
   },
   {
     "code": "8867",
-    "name": "NAD_1983_HARN_Corrected_To_FBN_NADCON5_3D_",
-    "wkt": "PRVI_1GEOGTRAN[\"NAD_1983_HARN_Corrected_To_FBN_NADCON5_3D_PRVI_1\",GEOGCS[\"NAD_1983_(HARN_Corrected)\",DATUM[\"NAD_1983_(High_Accuracy_Reference_Network-Corrected)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1997.nad83_2002.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8867]]"
+    "name": "NAD_1983_HARN_Corrected_To_FBN_NADCON5_3D_PRVI_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_Corrected_To_FBN_NADCON5_3D_PRVI_1\",GEOGCS[\"NAD_1983_(HARN_Corrected)\",DATUM[\"NAD_1983_(High_Accuracy_Reference_Network-Corrected)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(FBN)\",DATUM[\"NAD_1983_(Federal_Base_Network)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1997.nad83_2002.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",8867]]"
   },
   {
     "code": "8868",
@@ -7256,8 +7256,8 @@
   },
   {
     "code": "9112",
-    "name": "NAD_1927_To_NAD_1983_CSRS_v2_7_British_Columbi",
-    "wkt": "aGEOGTRAN[\"NAD_1927_To_NAD_1983_CSRS_v2_7_British_Columbia\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_BC_27_98\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",9112]]"
+    "name": "NAD_1927_To_NAD_1983_CSRS_v2_7_British_Columbia",
+    "wkt": "GEOGTRAN[\"NAD_1927_To_NAD_1983_CSRS_v2_7_British_Columbia\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_BC_27_98\",0.0],OPERATIONACCURACY[1.5],AUTHORITY[\"EPSG\",9112]]"
   },
   {
     "code": "9113",
@@ -7296,18 +7296,18 @@
   },
   {
     "code": "9120",
-    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_1_BC_C",
-    "wkt": "RDGEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_1_BC_CRD\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_CRD98_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9120]]"
+    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_1_BC_CRD",
+    "wkt": "GEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_1_BC_CRD\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_CRD98_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9120]]"
   },
   {
     "code": "9121",
-    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_2_BC_N",
-    "wkt": "VIGEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_2_BC_NVI\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_NVI98_05\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9121]]"
+    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_2_BC_NVI",
+    "wkt": "GEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v3_2_BC_NVI\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_NVI98_05\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9121]]"
   },
   {
     "code": "9122",
-    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v4_1_BC_m",
-    "wkt": "ainlandGEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v4_1_BC_mainland\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_BC_98_05\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9122]]"
+    "name": "NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v4_1_BC_mainland",
+    "wkt": "GEOGTRAN[\"NAD_1983_CSRS_v2_To_NAD_1983_CSRS_v4_1_BC_mainland\",GEOGCS[\"NAD83(CSRS)v2\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_2\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD83(CSRS)v3\",DATUM[\"North_American_Datum_of_1983_(CSRS)_version_3\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_BC_98_05\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"EPSG\",9122]]"
   },
   {
     "code": "9142",
@@ -7326,8 +7326,8 @@
   },
   {
     "code": "9181",
-    "name": "NAD_1983_HARN_To_HARN_Corrected_NADCON5_3D",
-    "wkt": "_PRVI_1GEOGTRAN[\"NAD_1983_HARN_To_HARN_Corrected_NADCON5_3D_PRVI_1\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(HARN_Corrected)\",DATUM[\"NAD_1983_(High_Accuracy_Reference_Network-Corrected)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_1997.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",9181]]"
+    "name": "NAD_1983_HARN_To_HARN_Corrected_NADCON5_3D_PRVI_1",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_To_HARN_Corrected_NADCON5_3D_PRVI_1\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"NAD_1983_(HARN_Corrected)\",DATUM[\"NAD_1983_(High_Accuracy_Reference_Network-Corrected)\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NADCON5\"],PARAMETER[\"Dataset_nadcon5.nad83_1993.nad83_1997.prvi.lat.trn.20160901\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"EPSG\",9181]]"
   },
   {
     "code": "9185",
@@ -9006,8 +9006,8 @@
   },
   {
     "code": "108040",
-    "name": "NAD_1927_To_NAD_1983_CSRS_NTv2_New_Brunswic",
-    "wkt": "kGEOGTRAN[\"NAD_1927_To_NAD_1983_CSRS_NTv2_New_Brunswick\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/NB2783v2\",0.0],OPERATIONACCURACY[0.5],AUTHORITY[\"ESRI\",108040]]"
+    "name": "NAD_1927_To_NAD_1983_CSRS_NTv2_New_Brunswick",
+    "wkt": "GEOGTRAN[\"NAD_1927_To_NAD_1983_CSRS_NTv2_New_Brunswick\",GEOGCS[\"GCS_North_American_1927\",DATUM[\"D_North_American_1927\",SPHEROID[\"Clarke_1866\",6378206.4,294.9786982]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_North_American_1983_CSRS\",DATUM[\"D_North_American_1983_CSRS\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_canada/NB2783v2\",0.0],OPERATIONACCURACY[0.5],AUTHORITY[\"ESRI\",108040]]"
   },
   {
     "code": "108041",
@@ -9036,8 +9036,8 @@
   },
   {
     "code": "108046",
-    "name": "NAD_1983_HARN_To_NSRS2007_GEOCON_Puerto_Ric",
-    "wkt": "o_Virgin_IslandsGEOGTRAN[\"NAD_1983_HARN_To_NSRS2007_GEOCON_Puerto_Rico_Virgin_Islands\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"GEOCON\"],PARAMETER[\"Dataset_gc_nad83_harn_2007_prvi_shifts\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108046]]"
+    "name": "NAD_1983_HARN_To_NSRS2007_GEOCON_Puerto_Rico_Virgin_Islands",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_To_NSRS2007_GEOCON_Puerto_Rico_Virgin_Islands\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"GEOCON\"],PARAMETER[\"Dataset_gc_nad83_harn_2007_prvi_shifts\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108046]]"
   },
   {
     "code": "108047",
@@ -9051,8 +9051,8 @@
   },
   {
     "code": "108049",
-    "name": "NAD_1983_NSRS2007_To_2011_GEOCON11_Puerto_Ri",
-    "wkt": "co_Virgin_IslandsGEOGTRAN[\"NAD_1983_NSRS2007_To_2011_GEOCON11_Puerto_Rico_Virgin_Islands\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"GEOCON\"],PARAMETER[\"Dataset_gc_nad83_2007_2011_prvi_shifts\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108049]]"
+    "name": "NAD_1983_NSRS2007_To_2011_GEOCON11_Puerto_Rico_Virgin_Islands",
+    "wkt": "GEOGTRAN[\"NAD_1983_NSRS2007_To_2011_GEOCON11_Puerto_Rico_Virgin_Islands\",GEOGCS[\"GCS_NAD_1983_NSRS2007\",DATUM[\"D_NAD_1983_NSRS2007\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"GEOCON\"],PARAMETER[\"Dataset_gc_nad83_2007_2011_prvi_shifts\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108049]]"
   },
   {
     "code": "108050",
@@ -9121,8 +9121,8 @@
   },
   {
     "code": "108063",
-    "name": "NAD_1983_HARN_To_HARN_Adjusted_WCCS_Chippew",
-    "wkt": "aGEOGTRAN[\"NAD_1983_HARN_To_HARN_Adjusted_WCCS_Chippewa\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_HARN_Adj_WI_Chippewa\",DATUM[\"D_NAD_1983_HARN_Adj_WI_CP\",SPHEROID[\"GRS_1980_Adj_WI_CP\",6378412.542,298.270107115315]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Null\"],OPERATIONACCURACY[0.0],AUTHORITY[\"ESRI\",108063]]"
+    "name": "NAD_1983_HARN_To_HARN_Adjusted_WCCS_Chippewa",
+    "wkt": "GEOGTRAN[\"NAD_1983_HARN_To_HARN_Adjusted_WCCS_Chippewa\",GEOGCS[\"GCS_North_American_1983_HARN\",DATUM[\"D_North_American_1983_HARN\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_NAD_1983_HARN_Adj_WI_Chippewa\",DATUM[\"D_NAD_1983_HARN_Adj_WI_CP\",SPHEROID[\"GRS_1980_Adj_WI_CP\",6378412.542,298.270107115315]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Null\"],OPERATIONACCURACY[0.0],AUTHORITY[\"ESRI\",108063]]"
   },
   {
     "code": "108064",
@@ -10396,63 +10396,63 @@
   },
   {
     "code": "108341",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_1_7pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_1_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-487.978],PARAMETER[\"Y_Axis_Translation\",-226.275],PARAMETER[\"Z_Axis_Translation\",102.787],PARAMETER[\"X_Axis_Rotation\",-0.743],PARAMETER[\"Y_Axis_Rotation\",1.677],PARAMETER[\"Z_Axis_Rotation\",2.087],PARAMETER[\"Scale_Difference\",1.485],OPERATIONACCURACY[0.03],AUTHORITY[\"ESRI\",108341]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_1_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_1_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-487.978],PARAMETER[\"Y_Axis_Translation\",-226.275],PARAMETER[\"Z_Axis_Translation\",102.787],PARAMETER[\"X_Axis_Rotation\",-0.743],PARAMETER[\"Y_Axis_Rotation\",1.677],PARAMETER[\"Z_Axis_Rotation\",2.087],PARAMETER[\"Scale_Difference\",1.485],OPERATIONACCURACY[0.03],AUTHORITY[\"ESRI\",108341]]"
   },
   {
     "code": "108342",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_2_7pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_2_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-511.151],PARAMETER[\"Y_Axis_Translation\",-181.269],PARAMETER[\"Z_Axis_Translation\",139.609],PARAMETER[\"X_Axis_Rotation\",1.05],PARAMETER[\"Y_Axis_Rotation\",2.703],PARAMETER[\"Z_Axis_Rotation\",1.798],PARAMETER[\"Scale_Difference\",3.071],OPERATIONACCURACY[0.02],AUTHORITY[\"ESRI\",108342]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_2_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_2_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-511.151],PARAMETER[\"Y_Axis_Translation\",-181.269],PARAMETER[\"Z_Axis_Translation\",139.609],PARAMETER[\"X_Axis_Rotation\",1.05],PARAMETER[\"Y_Axis_Rotation\",2.703],PARAMETER[\"Z_Axis_Rotation\",1.798],PARAMETER[\"Scale_Difference\",3.071],OPERATIONACCURACY[0.02],AUTHORITY[\"ESRI\",108342]]"
   },
   {
     "code": "108343",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_3_7pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_3_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-1333.976],PARAMETER[\"Y_Axis_Translation\",-487.235],PARAMETER[\"Z_Axis_Translation\",945.031],PARAMETER[\"X_Axis_Rotation\",6.674],PARAMETER[\"Y_Axis_Rotation\",35.963],PARAMETER[\"Z_Axis_Rotation\",20.438],PARAMETER[\"Scale_Difference\",-11.187],OPERATIONACCURACY[0.07],AUTHORITY[\"ESRI\",108343]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_3_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_3_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-1333.976],PARAMETER[\"Y_Axis_Translation\",-487.235],PARAMETER[\"Z_Axis_Translation\",945.031],PARAMETER[\"X_Axis_Rotation\",6.674],PARAMETER[\"Y_Axis_Rotation\",35.963],PARAMETER[\"Z_Axis_Rotation\",20.438],PARAMETER[\"Scale_Difference\",-11.187],OPERATIONACCURACY[0.07],AUTHORITY[\"ESRI\",108343]]"
   },
   {
     "code": "108344",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_1_3pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_1_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.058],PARAMETER[\"Y_Axis_Translation\",-172.868],PARAMETER[\"Z_Axis_Translation\",83.772],OPERATIONACCURACY[0.06],AUTHORITY[\"ESRI\",108344]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_1_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_1_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.058],PARAMETER[\"Y_Axis_Translation\",-172.868],PARAMETER[\"Z_Axis_Translation\",83.772],OPERATIONACCURACY[0.06],AUTHORITY[\"ESRI\",108344]]"
   },
   {
     "code": "108345",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_2_3pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_2_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.053],PARAMETER[\"Y_Axis_Translation\",-172.871],PARAMETER[\"Z_Axis_Translation\",83.771],OPERATIONACCURACY[0.056],AUTHORITY[\"ESRI\",108345]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_2_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_2_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.053],PARAMETER[\"Y_Axis_Translation\",-172.871],PARAMETER[\"Z_Axis_Translation\",83.771],OPERATIONACCURACY[0.056],AUTHORITY[\"ESRI\",108345]]"
   },
   {
     "code": "108346",
-    "name": "Observatorio_Meteorologico_1939_To_PTRA08_3_3pa",
-    "wkt": "rGEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_3_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.024],PARAMETER[\"Y_Axis_Translation\",-172.923],PARAMETER[\"Z_Axis_Translation\",83.83],OPERATIONACCURACY[0.064],AUTHORITY[\"ESRI\",108346]]"
+    "name": "Observatorio_Meteorologico_1939_To_PTRA08_3_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_PTRA08_3_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_PTRA08\",DATUM[\"D_PTRA08\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.024],PARAMETER[\"Y_Axis_Translation\",-172.923],PARAMETER[\"Z_Axis_Translation\",83.83],OPERATIONACCURACY[0.064],AUTHORITY[\"ESRI\",108346]]"
   },
   {
     "code": "108347",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_1_",
-    "wkt": "7parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_1_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-487.978],PARAMETER[\"Y_Axis_Translation\",-226.275],PARAMETER[\"Z_Axis_Translation\",102.787],PARAMETER[\"X_Axis_Rotation\",-0.743],PARAMETER[\"Y_Axis_Rotation\",1.677],PARAMETER[\"Z_Axis_Rotation\",2.087],PARAMETER[\"Scale_Difference\",1.485],OPERATIONACCURACY[0.06],AUTHORITY[\"ESRI\",108347]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_1_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_1_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-487.978],PARAMETER[\"Y_Axis_Translation\",-226.275],PARAMETER[\"Z_Axis_Translation\",102.787],PARAMETER[\"X_Axis_Rotation\",-0.743],PARAMETER[\"Y_Axis_Rotation\",1.677],PARAMETER[\"Z_Axis_Rotation\",2.087],PARAMETER[\"Scale_Difference\",1.485],OPERATIONACCURACY[0.06],AUTHORITY[\"ESRI\",108347]]"
   },
   {
     "code": "108348",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_2_",
-    "wkt": "7parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_2_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-511.151],PARAMETER[\"Y_Axis_Translation\",-181.269],PARAMETER[\"Z_Axis_Translation\",139.609],PARAMETER[\"X_Axis_Rotation\",1.05],PARAMETER[\"Y_Axis_Rotation\",2.703],PARAMETER[\"Z_Axis_Rotation\",1.798],PARAMETER[\"Scale_Difference\",3.071],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108348]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_2_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_2_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-511.151],PARAMETER[\"Y_Axis_Translation\",-181.269],PARAMETER[\"Z_Axis_Translation\",139.609],PARAMETER[\"X_Axis_Rotation\",1.05],PARAMETER[\"Y_Axis_Rotation\",2.703],PARAMETER[\"Z_Axis_Rotation\",1.798],PARAMETER[\"Scale_Difference\",3.071],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108348]]"
   },
   {
     "code": "108349",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_3_",
-    "wkt": "7parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_3_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-1333.976],PARAMETER[\"Y_Axis_Translation\",-487.235],PARAMETER[\"Z_Axis_Translation\",945.031],PARAMETER[\"X_Axis_Rotation\",6.674],PARAMETER[\"Y_Axis_Rotation\",35.963],PARAMETER[\"Z_Axis_Rotation\",20.438],PARAMETER[\"Scale_Difference\",-11.187],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108349]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_3_7par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_3_7par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Position_Vector\"],PARAMETER[\"X_Axis_Translation\",-1333.976],PARAMETER[\"Y_Axis_Translation\",-487.235],PARAMETER[\"Z_Axis_Translation\",945.031],PARAMETER[\"X_Axis_Rotation\",6.674],PARAMETER[\"Y_Axis_Rotation\",35.963],PARAMETER[\"Z_Axis_Rotation\",20.438],PARAMETER[\"Scale_Difference\",-11.187],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108349]]"
   },
   {
     "code": "108350",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_1_",
-    "wkt": "3parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_1_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.058],PARAMETER[\"Y_Axis_Translation\",-172.868],PARAMETER[\"Z_Axis_Translation\",83.772],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108350]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_1_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_1_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.058],PARAMETER[\"Y_Axis_Translation\",-172.868],PARAMETER[\"Z_Axis_Translation\",83.772],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108350]]"
   },
   {
     "code": "108351",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_2_",
-    "wkt": "3parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_2_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.053],PARAMETER[\"Y_Axis_Translation\",-172.871],PARAMETER[\"Z_Axis_Translation\",83.771],OPERATIONACCURACY[0.08],AUTHORITY[\"ESRI\",108351]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_2_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_2_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.053],PARAMETER[\"Y_Axis_Translation\",-172.871],PARAMETER[\"Z_Axis_Translation\",83.771],OPERATIONACCURACY[0.08],AUTHORITY[\"ESRI\",108351]]"
   },
   {
     "code": "108352",
-    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_3_",
-    "wkt": "3parGEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_3_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.024],PARAMETER[\"Y_Axis_Translation\",-172.923],PARAMETER[\"Z_Axis_Translation\",83.83],OPERATIONACCURACY[0.085],AUTHORITY[\"ESRI\",108352]]"
+    "name": "Observatorio_Meteorologico_1939_To_WGS_1984_3_3par",
+    "wkt": "GEOGTRAN[\"Observatorio_Meteorologico_1939_To_WGS_1984_3_3par\",GEOGCS[\"GCS_Observatorio_Meteorologico_1939\",DATUM[\"D_Observatorio_Meteorologico_1939\",SPHEROID[\"International_1924\",6378388.0,297.0]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"Geocentric_Translation\"],PARAMETER[\"X_Axis_Translation\",-423.024],PARAMETER[\"Y_Axis_Translation\",-172.923],PARAMETER[\"Z_Axis_Translation\",83.83],OPERATIONACCURACY[0.085],AUTHORITY[\"ESRI\",108352]]"
   },
   {
     "code": "108353",
@@ -10596,8 +10596,8 @@
   },
   {
     "code": "108447",
-    "name": "GDA_1994_To_GDA2020_NTv2_2_Conformal_and_Dist",
-    "wkt": "ortionGEOGTRAN[\"GDA_1994_To_GDA2020_NTv2_2_Conformal_and_Distortion\",GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GDA2020\",DATUM[\"GDA2020\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/GDA94_GDA2020_conformal_and_distortion\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108447]]"
+    "name": "GDA_1994_To_GDA2020_NTv2_2_Conformal_and_Distortion",
+    "wkt": "GEOGTRAN[\"GDA_1994_To_GDA2020_NTv2_2_Conformal_and_Distortion\",GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GDA2020\",DATUM[\"GDA2020\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/GDA94_GDA2020_conformal_and_distortion\",0.0],OPERATIONACCURACY[0.05],AUTHORITY[\"ESRI\",108447]]"
   },
   {
     "code": "108448",
@@ -10636,8 +10636,8 @@
   },
   {
     "code": "108455",
-    "name": "AGD_1966_To_GDA_1994_10_NTv2_New_South_Wale",
-    "wkt": "s_and_VictoriaGEOGTRAN[\"AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria\",GEOGCS[\"GCS_Australian_1966\",DATUM[\"D_Australian_1966\",SPHEROID[\"Australian\",6378160.0,298.25]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/SEAust_21_06_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108455]]"
+    "name": "AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria",
+    "wkt": "GEOGTRAN[\"AGD_1966_To_GDA_1994_10_NTv2_New_South_Wales_and_Victoria\",GEOGCS[\"GCS_Australian_1966\",DATUM[\"D_Australian_1966\",SPHEROID[\"Australian\",6378160.0,298.25]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],METHOD[\"NTv2\"],PARAMETER[\"Dataset_australia/SEAust_21_06_00\",0.0],OPERATIONACCURACY[0.1],AUTHORITY[\"ESRI\",108455]]"
   },
   {
     "code": "108456",

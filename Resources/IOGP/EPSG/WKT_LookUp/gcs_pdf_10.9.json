@@ -4941,13 +4941,13 @@
   },
   {
     "code": "104737",
-    "name": "GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woo",
-    "wkt": "ds_NorthGEOGCS[\"GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_North\",DATUM[\"D_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_North\",SPHEROID[\"S_GRS_1980_Adj_MN_Lake_of_the_Woods_North\",6378466.185,298.2572221008827]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"ESRI\",104737]]"
+    "name": "GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_North",
+    "wkt": "GEOGCS[\"GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_North\",DATUM[\"D_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_North\",SPHEROID[\"S_GRS_1980_Adj_MN_Lake_of_the_Woods_North\",6378466.185,298.2572221008827]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"ESRI\",104737]]"
   },
   {
     "code": "104738",
-    "name": "GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woo",
-    "wkt": "ds_SouthGEOGCS[\"GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_South\",DATUM[\"D_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_South\",SPHEROID[\"S_GRS_1980_Adj_MN_Lake_of_the_Woods_South\",6378496.665,298.2572221008827]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"ESRI\",104738]]"
+    "name": "GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_South",
+    "wkt": "GEOGCS[\"GCS_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_South\",DATUM[\"D_NAD_1983_HARN_Adj_MN_Lake_of_the_Woods_South\",SPHEROID[\"S_GRS_1980_Adj_MN_Lake_of_the_Woods_South\",6378496.665,298.2572221008827]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"ESRI\",104738]]"
   },
   {
     "code": "104739",
