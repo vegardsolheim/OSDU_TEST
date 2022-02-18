@@ -529,7 +529,7 @@ class ValidateInternalLinks(object):
     @staticmethod
     def __validate_file_reference(md_path, text, link) -> bool:
         base_path = os.path.dirname(md_path)
-        path = os.path.join(base_path, link.split('#')[0])
+        path = os.path.join(base_path, link.split('#')[0]).replace('%20', ' ')
         if not os.path.exists(path):
             Logger.log_error_or_warning('File does not exist      {} Text: "{}" Link:"{}"'.format(md_path, text, link))
             return False
