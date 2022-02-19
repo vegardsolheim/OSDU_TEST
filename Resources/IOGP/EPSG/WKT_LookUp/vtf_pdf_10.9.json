@@ -386,8 +386,8 @@
   },
   {
     "code": "6699",
-    "name": "JGD2000_vertical_(height)_to_JGD2011_(vertical)_heigh",
-    "wkt": "t_1VERTTRAN[\"JGD2000_vertical_(height)_to_JGD2011_(vertical)_height_1\",VERTCS[\"JGD2000_vertical_height\",VDATUM[\"Japanese_Geodetic_Datum_2000_vertical\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"JGD2011_vertical_height\",VDATUM[\"Japanese_Geodetic_Datum_2011_vertical\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"Vertical_Offset\"],PARAMETER[\"Vertical_Offset\",0.0],AUTHORITY[\"EPSG\",6699]]"
+    "name": "JGD2000_vertical_(height)_to_JGD2011_(vertical)_height_1",
+    "wkt": "VERTTRAN[\"JGD2000_vertical_(height)_to_JGD2011_(vertical)_height_1\",VERTCS[\"JGD2000_vertical_height\",VDATUM[\"Japanese_Geodetic_Datum_2000_vertical\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"JGD2011_vertical_height\",VDATUM[\"Japanese_Geodetic_Datum_2011_vertical\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"Vertical_Offset\"],PARAMETER[\"Vertical_Offset\",0.0],AUTHORITY[\"EPSG\",6699]]"
   },
   {
     "code": "7653",
@@ -486,18 +486,18 @@
   },
   {
     "code": "110000",
-    "name": "NAD_1983_2011_To_NAVD88_CONUS_GEOID12B_Heig",
-    "wkt": "htVERTTRAN[\"NAD_1983_2011_To_NAVD88_CONUS_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012bu0\",0.0],AUTHORITY[\"ESRI\",110000]]"
+    "name": "NAD_1983_2011_To_NAVD88_CONUS_GEOID12B_Height",
+    "wkt": "VERTTRAN[\"NAD_1983_2011_To_NAVD88_CONUS_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012bu0\",0.0],AUTHORITY[\"ESRI\",110000]]"
   },
   {
     "code": "110001",
-    "name": "NAD_1983_2011_To_NAVD88_Alaska_GEOID12B_Heigh",
-    "wkt": "tVERTTRAN[\"NAD_1983_2011_To_NAVD88_Alaska_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012ba0\",0.0],AUTHORITY[\"ESRI\",110001]]"
+    "name": "NAD_1983_2011_To_NAVD88_Alaska_GEOID12B_Height",
+    "wkt": "VERTTRAN[\"NAD_1983_2011_To_NAVD88_Alaska_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_2011\",DATUM[\"D_NAD_1983_2011\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012ba0\",0.0],AUTHORITY[\"ESRI\",110001]]"
   },
   {
     "code": "110002",
-    "name": "NAD_1983_PA11_To_NAVD88_Hawaii_GEOID12B_Heig",
-    "wkt": "htVERTTRAN[\"NAD_1983_PA11_To_NAVD88_Hawaii_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012bh0\",0.0],AUTHORITY[\"ESRI\",110002]]"
+    "name": "NAD_1983_PA11_To_NAVD88_Hawaii_GEOID12B_Height",
+    "wkt": "VERTTRAN[\"NAD_1983_PA11_To_NAVD88_Hawaii_GEOID12B_Height\",GEOGCS[\"GCS_NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],VERTCS[\"NAD_1983_PA11\",DATUM[\"D_NAD_1983_PA11\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VERTCS[\"NAVD_1988\",VDATUM[\"North_American_Vertical_Datum_1988\"],PARAMETER[\"Vertical_Shift\",0.0],PARAMETER[\"Direction\",1.0],UNIT[\"Meter\",1.0]],VTMETHOD[\"GEOID\"],PARAMETER[\"Dataset_g2012bh0\",0.0],AUTHORITY[\"ESRI\",110002]]"
   },
   {
     "code": "110003",

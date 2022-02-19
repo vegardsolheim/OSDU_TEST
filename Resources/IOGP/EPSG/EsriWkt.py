@@ -17,13 +17,10 @@ class EsriWkt(object):
     def look_up_trf(self, code: str) -> dict:
         return self.LOOKUP_TRF.get(code, dict())
 
-    def __load(self, old_version=False):
+    def __load(self):
         wkt_resources = os.path.join(os.path.dirname(__file__), 'WKT_LookUp')
         lut_array = [{},{}]
-        if old_version:
-            fns_set = [['geogcs.json', 'projcs.json', 'vertcs.json'], ['geogtran.json']]
-        else:
-            fns_set = [['gcs_pdf_10.9.json', 'pcs_pdf_10.9.json', 'vertcs.json'], ['gtf_pdf_10.9.json']]
+        fns_set = [['gcs_pdf_10.9.json', 'pcs_pdf_10.9.json', 'vcs_pdf_10.9.json'], ['gtf_pdf_10.9.json']]
         for i, fns in enumerate(fns_set):
             for fn in fns:
                 path = os.path.join(wkt_resources, fn)
