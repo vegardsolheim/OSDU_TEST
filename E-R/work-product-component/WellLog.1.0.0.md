@@ -8,7 +8,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellLog:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](WellLog.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](WellLog.1.2.0.md)
 * **Migration Guide** from schema kind [`osdu:wks:work-product-component--WellLog:1.0.0`](../../Guides/MigrationGuides/M07/WellLog.1.0.0.md)
 * Link to &rarr; [Authoring Schema WellLog.1.0.0.json](../../Authoring/work-product-component/WellLog.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.0.0.json](../../Generated/work-product-component/WellLog.1.0.0.json)
