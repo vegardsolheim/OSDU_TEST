@@ -703,6 +703,7 @@ class EpsgManifestGenerator(object):
         self.__report_last_change()
 
     def __create_validation_dataset(self):
+        r_path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'ExpectedResults.json')
         path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.json')
         validation_info = []
         epsg_wkts = {}
@@ -718,6 +719,7 @@ class EpsgManifestGenerator(object):
         records = Constants.load_json(path).get(Constants.REFERENCE_DATA)
         path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.0.0.json')
         records.extend(Constants.load_json(path).get(Constants.REFERENCE_DATA))
+        results = Constants.load_json(r_path)
         for record in records:
             data = record['data']
             item_type = data.get('CoordinateReferenceSystemType', 'Transformation')
@@ -729,9 +731,19 @@ class EpsgManifestGenerator(object):
             longitude, latitude = self.__center_point(data['PreferredUsage']['Extent'])
             epsg_wkt = epsg_wkts[code]
             esri_wkt = self.__get_esri_wkt(item_type, code)
-            validation_info.append({'code': code, 'name': name,
-                                    'epsg_wkt': epsg_wkt['wkt'], 'esri_wkt': esri_wkt,
-                                    'longitude': longitude, 'latitude': latitude})
+            one = {'code': code, 'name': name,
+                   'epsg_wkt': epsg_wkt['wkt'], 'esri_wkt': esri_wkt,
+                   'longitude': longitude, 'latitude': latitude}
+            if code in results:
+                x = results[code][0]
+                y = results[code][1]
+                if esri_wkt.startswith('GEOGTRAN'):
+                    one['to_longitude'] = x
+                    one['to_latitude'] = y
+                else:
+                    one['to_x'] = x
+                    one['to_y'] = y
+            validation_info.append(one)
         Constants.save_json(os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'Validation.json'), validation_info)
 
     def __get_esri_wkt(self, item_type: str, code: str) -> Union[str, None]:
