@@ -13,8 +13,7 @@ The purpose of the changes were
 ## 1. CurveSampleTypes
 
 This is necessary for application development to be able to clearly distinguish if the measurement is text string or
-integer number for example. As mentioned
-in [LAS 3.0 File Structure Specifications - p. 23](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)
+integer number for example. As mentioned in [LAS 3.0 File Structure Specifications - p. 23](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)
 , LAS version 3.0 then allows multiple format types. The OSDU Wellbore DDMS supports these values accordingly (OSDU
 Schema Definitions
 Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/302)).
