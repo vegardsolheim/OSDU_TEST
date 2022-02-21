@@ -1,20 +1,50 @@
 [[_TOC_]]
 
-# Usage of `work-product-component--WellLog:1.1.0`
+# Usage of `work-product-component--WellLog:1.2.0`
 
-The example data sets are inspired by a TNO WellLog manifest content taken from
-[here](https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json)
-. the list of curves has been augmented by hypothetical elapsed time and seismic travel time channels to demonstrate the
-new capabilities in WellLog:1.1.0.
+The example datasets are based on
+the [Volve field data village](https://www.equinor.com/en/what-we-do/digitalisation-in-our-dna/volve-field-data-village-download.html) **
+is this the correct URL reference to use? ** (courtesy of Equinor) to demonstrate the new capabilities in WellLog:1.2.0.
 
-# Changes compared to `work-product-component--WellLog:1.0.0`
+# Changes compared to `work-product-component--WellLog:1.1.0`
 
 The purpose of the changes were
 
-## 1. Multi-Frame Datasets
-Clarify dataset versus frame, and the relationship to a WellLog record.
+## 1. CurveSampleTypes
 
-   ![Dataset vs WellLog](WellLogUsage.png)
+This is necessary for application development to be able to clearly distinguish if the measurement is text string or
+integer number for example. As mentioned
+in [LAS 3.0 File Structure Specifications - p. 23](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)
+, LAS version 3.0 then allows multiple format types. The OSDU Wellbore DDMS supports these values accordingly (OSDU
+Schema Definitions
+Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/302)).
+
+![LAS 3.0 Data Formats](Illustrations/LAS30DataFormats.png)
+
+## 2. Curve Description
+
+The ~C (Curve information) section of a LAS file would, as an absolute minimum, contain the following:
+
+- Mnemonic
+- CurveUnit
+- CurveDescription
+
+A curve description is technically not a requirement, but generally as the curve mnemonic or the curve's "variable name"
+sometimes is truncated into a non-unique or generic name. The additional curve description would often provide that
+crucial information needed to resolve the curve or measurement linage.
+
+- What is the origin of that measurement?
+- What sort of calibration, transformation, corrections, processing assumptions, filtering, rescaling etc. has been
+  applied?
+
+From a raw file, CurveDescription would hence as default be the curve's long name, describing the internal factors
+related to the signal and data processing flow.
+
+
+
+
+
+
 
 A dataset may contain multiple sets of curves. Each set of curves shares a reference, or an index. Such a multi-frame
 dataset causes the creation of multiple `work-product-component--WellLog`  instances. Each has a common reference
@@ -40,7 +70,6 @@ the `FrameIdentifier` is omitted.
 ```
 
 </details>
-
 
 ## 2. ReferenceCurveID
 
@@ -153,6 +182,7 @@ Support multiple indexing domains. This is achieved by the **new**
 </details>
 
 ## 4. Sampling
+
 Replace the depth coding by the new flag `IsRegular`.
 
 Given a strict, regular sampling, the following properties have been added:
@@ -335,7 +365,8 @@ Special, extra reference points for index values are clarified.
 
 Vertical references for depth measurements are continued to be defined via the `VerticalMeasurement` referring to
 [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
-(unchanged). The example below uses an absolute reference from NAP (_VerticalCRS::EPSG::5709_) as used in the TNO dataset.
+(unchanged). The example below uses an absolute reference from NAP (_VerticalCRS::EPSG::5709_) as used in the TNO
+dataset.
 
 <details>
 
@@ -375,10 +406,11 @@ time string.
 </details>
 
 ### 6.2 Time References
+
 For elapsed times with absolute reference, the `ZeroTime` is omitted. The absolute reference is implied by
 the `WellLogSamplingDomainType`, e.g.
-`"SamplingDomainTypeID": "...WellLogSamplingDomainType:TimePast-1970-01-01:"`.
-The unit context is provided in both cases via `meta[]`:
+`"SamplingDomainTypeID": "...WellLogSamplingDomainType:TimePast-1970-01-01:"`. The unit context is provided in both
+cases via `meta[]`:
 
 <details>
 
@@ -405,6 +437,7 @@ The unit context is provided in both cases via `meta[]`:
   ]
 }
 ```
+
 </details>
 
 ### 6.3. Seismic Travel Time References
@@ -441,8 +474,8 @@ the [example SRD](WellLog.in-seismic-time.json#L74), which places SRD at NAP (_V
 ## 7. Multichannel Curves
 
 Support multichannel curves like images or value series. The **new**
-Curve property `NumberOfColumns` can carry e.g. the number of columns in an FMI image.
-See `NumberOfColumns` in context of the auto-generated example record:
+Curve property `NumberOfColumns` can carry e.g. the number of columns in an FMI image. See `NumberOfColumns` in context
+of the auto-generated example record:
 
 <details>
 
@@ -461,7 +494,6 @@ See `NumberOfColumns` in context of the auto-generated example record:
 ```
 
 </details>   
-
 
 ## 8. CompanyID
 
