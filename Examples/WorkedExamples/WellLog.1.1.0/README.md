@@ -2,9 +2,11 @@
 
 # Usage of `work-product-component--WellLog:1.2.0`
 
-The example dataset is based on
-the [Volve field data village](https://www.equinor.com/en/what-we-do/digitalisation-in-our-dna/volve-field-data-village-download.html) 
-** @Bjarne to confirm the correct URL reference to use? ** (courtesy of Equinor) to demonstrate the new capabilities in WellLog:1.2.0.
+The example datasets (no_15!9-f-11_b_LWD85section_LAS2.LAS and no_15!9-f-11_b_LWD85section_LAS3.LAS) used in this
+documentation are based on
+the [Volve field data village](https://www.equinor.com/en/what-we-do/digitalisation-in-our-dna/volve-field-data-village-download.html)
+** @Bjarne to confirm the correct URL reference to use? ** (courtesy of Equinor) to demonstrate the new capabilities in
+WellLog:1.2.0.
 
 # Changes compared to `work-product-component--WellLog:1.1.0`
 
@@ -29,6 +31,12 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - datetime
 - boolean
 
+In no_15!9-f-11_b_LWD85section_LAS3.LAS (LAS 3.0) dataset example, the below Curves are indicated as `float` (**F** inside a matched set of {} braces). 
+
+![In LAS 3.0 Curves with Floating point ](./LAS30~CurveSectionFloat.png)
+
+**TO DO - add schema fragment of .json example record with CurveSampleType = Float**
+
 **TO DO - for @Vincent Rondot - need to provide guidance on how to handle types intended to be boolean.**
 
 Additional notes:
@@ -40,9 +48,9 @@ Additional notes:
 - The LAS parser understands the format and parses it as a decimal degree/grad `double` value, or
 - The LAS parser does not understand it and takes it as `string`.
 
-## 2. Curve Description
+## 2. CurveDescription
 
-The **~C** (Curve information) section of a LAS file would, as an absolute minimum, contain the following:
+The **~C** (**Curve** information) section of a LAS file would, as an absolute minimum, contain the following:
 
 - Mnemonic
 - Curve Unit
@@ -62,4 +70,4 @@ related to the signal and data processing flow.
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 ![In LAS 2.0](LAS20~CurveSection.png)
 
-![In LAS 3.0](LAS30~CurveSection.png)
+![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
