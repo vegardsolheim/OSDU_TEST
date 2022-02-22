@@ -32,7 +32,6 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - boolean
 
 In no_15!9-f-11_b_LWD85section_LAS3.LAS (LAS 3.0) dataset example, the below Curves are indicated as `float` (**F** inside a matched set of {} braces). 
-
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
 **TO DO - add schema fragment of .json example record with CurveSampleType = Float**
