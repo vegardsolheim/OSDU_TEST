@@ -92,20 +92,20 @@ In total 113 plugs were cut from the core slabs (see page 26 of the report).
 
 Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md). 
 
-Currently, there is only one example created, an arbitrary "plug" taken out of the inventory of plugs, see page 467 in
-the report. The report does not identify a top and a bottom depth, neither a plug size. The `TopDepth` and `BottomDepth`
-are set as reported depth +/- 0.5 * `SampleAmount`.
+Currently, there is only one RockSample created, an arbitrary "plug" taken out of the inventory of plugs, see page 467
+in the report. The report does not identify a top and a bottom depth, neither a plug size. The `TopDepth`
+and `BottomDepth` are set to the same value.
 
 <details>
 
-<summary markdown="span">Core 1 Plug Sample 8A data section</summary>
+<summary markdown="span">Core 1, Plug Sample 10A data section</summary>
 
 <OsduImportJSON>[Core 1, plug 10A, Full record](./master-data/RockSample-kks1-Core1-10A.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "GeoContexts": [
       {
         "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
@@ -156,11 +156,11 @@ are set as reported depth +/- 0.5 * `SampleAmount`.
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
     },
     "SampleNo": "10A",
-    "DataSource": "Example DataSource",
+    "DataSource": "Kentish Knock South 1 Completion Report",
     "DesignatedSource": "Example DesignatedSource",
-    "SampleTypeID": "namespace:reference-data--RockSampleType:CORE:",
-    "TopDepth": 2423.24,
-    "BottomDepth": 2423.28,
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
+    "TopDepth": 2423.26,
+    "BottomDepth": 2423.26,
     "DigitAvailableIndicator": true,
     "SampleAmount": 1.5,
     "SampleAcquiredDate": "2012-12-19T12:00:00.00+08:00",
@@ -168,8 +168,8 @@ are set as reported depth +/- 0.5 * `SampleAmount`.
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageDate": "2020-02-13T09:13:15.55Z",
-        "StorageFacilityID": "namespace:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
-        "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"
+        "StorageFacilityID": "partition-id:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
       }
     ],
     "SampleRemarks": [
