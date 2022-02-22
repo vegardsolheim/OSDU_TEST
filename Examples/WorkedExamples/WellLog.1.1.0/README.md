@@ -68,6 +68,7 @@ related to the signal and data processing flow.
 
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 - In LAS 2.0
+
 ![In LAS 2.0](Illustrations/LAS20~CurveSection.png)
 
 - In LAS 3.0  
