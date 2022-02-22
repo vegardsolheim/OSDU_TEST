@@ -31,7 +31,9 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - datetime
 - boolean
 
-In no_15!9-f-11_b_LWD85section_LAS3.LAS (LAS 3.0) dataset example, the below Curves are indicated as `float` (**F** inside a matched set of {} braces). 
+In no_15!9-f-11_b_LWD85section_LAS3.LAS (LAS 3.0) dataset example, the below Curves are indicated as `float` (**F**
+inside a matched set of {} braces).
+
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
 **TO DO - add schema fragment of .json example record with CurveSampleType = Float**
@@ -67,10 +69,27 @@ From a raw file, CurveDescription would hence as default be the curve's long nam
 related to the signal and data processing flow.
 
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
+
 - In LAS 2.0
 
 ![In LAS 2.0](Illustrations/LAS20~CurveSection.png)
 
-- In LAS 3.0  
+- In LAS 3.0
 
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
+
+## 3. LogRemark
+
+Log remarks are also sometimes provided in the raw formats, typically as a "Parameter Information" in the ~P section, or
+possibly as free text in the ~O "Other Information" in a LAS file. Log remarks are however not required in a log format
+file.
+
+- In LAS 2.0
+
+![In LAS 2.0 Log Remark](Illustrations/LAS20~OtherInformationSection.png)
+
+LogRemarks are commonly used to describe the external factors affecting the response, resolution, quality, accuracy and
+precision of one or several log curves or measurements, typically over a specified well interval.
+
+Both CurveDescription and LogRemark are hence needed but the terms should not be mixed up.
+
