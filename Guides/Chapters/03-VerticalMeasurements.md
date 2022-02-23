@@ -387,10 +387,18 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 
 > **Recommendation**
 >
->* When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
->* Avoid chained vertical references where possible. Processing chained vertical references by all consumers is error-prone.
->* Use the same vertical units, if possible.
->* Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`), also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
+> * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
+  reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
+> * Avoid chained vertical references where possible. Processing chained vertical references by all consumers is
+  error-prone.
+> * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
+  the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
+  work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
+  Wellbore's `data.DefinitiveTrajectoryID` is assumed.
+> * Use the same vertical units, if possible.
+> * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),
+  also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
+  unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
 
 ---
 
