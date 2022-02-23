@@ -38,8 +38,6 @@ inside a matched set of {} braces).
 
 **TO DO - add schema fragment of .json example record with CurveSampleType = Float**
 
-**TO DO - for @Vincent Rondot - need to provide guidance on how to handle types intended to be boolean.**
-
 Additional notes:
 
 1. With respect to LAS 3.0's Exponential data format, the OSDU Wellbore DDMS LAS parser handles this and ends in
@@ -70,11 +68,11 @@ related to the signal and data processing flow.
 
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 
-- In LAS 2.0
+- In [no_15!9-f-11_b_LWD85section_LAS2 (LAS 2.0, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS2_truncated.las) dataset example
 
 ![In LAS 2.0](Illustrations/LAS20~CurveSection.png)
 
-- In LAS 3.0
+- In [no_15!9-f-11_b_LWD85section_LAS3 (LAS 3.0, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example
 
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
 
