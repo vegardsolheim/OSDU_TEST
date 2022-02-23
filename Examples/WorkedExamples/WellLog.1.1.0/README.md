@@ -2,7 +2,7 @@
 
 # Usage of `work-product-component--WellLog:1.2.0`
 
-The example datasets (no_15!9-f-11_b_LWD85section_LAS2.LAS and no_15!9-f-11_b_LWD85section_LAS3.LAS) used in this
+The example datasets (no_15!9-f-11_b_LWD85section_LAS2 and no_15!9-f-11_b_LWD85section_LAS3 LAS files) used in this
 documentation are based on
 the [Volve field data village](https://www.equinor.com/en/what-we-do/digitalisation-in-our-dna/volve-field-data-village-download.html)
 ** @Bjarne to confirm the correct URL reference to use? ** (courtesy of Equinor) to demonstrate the new capabilities in
@@ -31,7 +31,7 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - datetime
 - boolean
 
-In no_15!9-f-11_b_LWD85section_LAS3.LAS (LAS 3.0) dataset example, the below Curves are indicated as `float` (**F**
+In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example, the below Curves are indicated as `float` (**F**
 inside a matched set of {} braces).
 
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
