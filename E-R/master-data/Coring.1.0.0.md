@@ -3,25 +3,24 @@
 
 [[_TOC_]]
 
-# Core [Status: Pending]
+# Coring [Status: Pending]
 A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Core:1.0.0`
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Coring:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook Core.1.0.0.xlsx](../../Proposals/master-data/Core.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema Core.1.0.0.json](../../Authoring/master-data/Core.1.0.0.json)
-* Link to &rarr; [Generated Schema Core.1.0.0.json](../../Generated/master-data/Core.1.0.0.json)
-* Link to &rarr; [Example Record Core.1.0.0.json](../../Examples/master-data/Core.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
+* Link to &rarr; [Proposal workbook Coring.1.0.0.xlsx](../../Proposals/master-data/Coring.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema Coring.1.0.0.json](../../Authoring/master-data/Coring.1.0.0.json)
+* Link to &rarr; [Generated Schema Coring.1.0.0.json](../../Generated/master-data/Coring.1.0.0.json)
+* Link to &rarr; [Example Record Coring.1.0.0.json](../../Examples/master-data/Coring.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of Core System Properties (Version 1.0.0)
+## 1. Table of Coring System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-Core:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Core:67f9dfd2-5dbf-58e6-a713-29a2a2f874e3|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Core:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-Coring:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Coring:22300d5b-9a54-5a4b-a40a-0d242a064894|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--Coring:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -43,7 +42,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of Core Data Properties, Section AbstractCommonResources
+## 2. Table of Coring Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -52,7 +51,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of Core Data Properties, Section AbstractMaster
+## 3. Table of Coring Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,15 +94,15 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of Core Data Properties, Section IndividualProperties
+## 4. Table of Coring Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.CoreIdentifier| |string|optional|Core Identifier|Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|421112222200-Core1|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|optional|Wellbore Id|Unique wellbore identifier.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Name| |string|optional|Name|The name of the core.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Core record. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.CoreIdentifier| |string|optional|Core Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system. i.e. this item is optional|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|421112222200-Core1|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|optional|Wellbore Id|The relationship to the wellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Wellbore:421112222200:|
+|data.Name| |string|optional|Name|The name of the core. For example ACME 1 Core 1|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|ACME 1 Core 1|
+|_data.VerticalMeasurement_|_[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)_|_object_|_optional_|_AbstractFacilityVerticalMeasurement_|_References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Coring record. Fragment Description: A location along a wellbore, _usually_ associated with some aspect of the drilling of the wellbore, but not with any intersecting _subsurface_ natural surfaces._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.VerticalMeasurement.EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.TerminationDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Termination Date Time|The date and time at which a vertical measurement instance is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -115,7 +114,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 |data.VerticalMeasurement.VerticalCRSID &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Crsid|A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.|<code>^[\w\-\.]+:reference-data\-\-CoordinateReferenceSystem:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoordinateReferenceSystem](../reference-data/CoordinateReferenceSystem.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalReferenceID|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Reference Id|The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array element in this resource or its parent facility, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurement.VerticalMeasurementDescription|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Description|Text which describes a vertical measurement in detail.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.DataSource| |string|optional|Data Source|The name company that extracted the well core.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ServiceCompanyID &rarr; [Organisation](Organisation.1.1.0.md)| |string|optional|Service Company Id|The coring company that extracted the well core. For Example: ACME Limited PLC|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--Organisation:ACME-Limited-PLC:|
 |data.DesignatedSource| |string|optional|Designated Source|The individual, company, state, or government agency designated as the source of information for this row.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CoreTypeID &rarr; [CoreType](../reference-data/CoreType.1.0.0.md)| |string|optional|Core Type Id|The name identifying the type of coring procedure used to extract the core.|<code>^[\w\-\.]+:reference-data\-\-CoreType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CoreType](../reference-data/CoreType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepth| |number|optional|Top Depth|The depth of the top of the well core.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -149,7 +148,7 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of Core Data Properties, Section ExtensionProperties
+## 5. Table of Coring Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -158,25 +157,16 @@ A cylindrical sample of rock. A core bit is used to collect this, in conjunction
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Core.1.0.0 Usage
+# Coring.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractSample.1.0.0](../abstract/AbstractSample.1.0.0.md) | CoreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoreID | one |  |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoreIDs[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
-# E-R Diagram Core
- 
-![Core.1.0.0](../_diagrams/master-data/Core.1.0.0.png)
- 
+| Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringIDs[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

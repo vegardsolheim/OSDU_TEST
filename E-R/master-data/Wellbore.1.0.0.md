@@ -224,10 +224,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
-| Referred to by | [Core.1.0.0](Core.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CoreInterval.1.0.0](CoreInterval.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CoreSample.1.0.0](CoreSample.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [EvaluationPlan.1.0.0](EvaluationPlan.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [FluidsProgram.1.0.0](FluidsProgram.1.0.0.md) | WellboreID | one |  |

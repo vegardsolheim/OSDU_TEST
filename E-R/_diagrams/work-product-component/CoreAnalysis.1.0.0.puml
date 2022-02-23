@@ -168,20 +168,21 @@ class "CoreAnalysis" <<work-product-component>>
    "CoreAnalysis" --> "1" "RockSample" : "CoreSampleID"
    "RockSample" *-- "1" "AbstractMaster" : "allOf"
    "RockSample" --> "1" "Wellbore" : "WellboreID"
-   class "Core" <<master-data>>
-   "RockSample" --> "1" "Core" : "CoreID"
-   "Core" *-- "1" "AbstractMaster" : "allOf"
-   "Core" --> "1" "Wellbore" : "WellboreID"
-   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   class "Coring" <<master-data>>
+   "RockSample" --> "1" "Coring" : "CoringID"
+   "Coring" *-- "1" "AbstractMaster" : "allOf"
+   "Coring" --> "1" "Wellbore" : "WellboreID"
+   "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "Coring" --> "1" "Organisation" : "ServiceCompanyID"
    abstract class "AbstractRockStorageLocation" <<abstract>>
-   "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   "Coring" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "RockStorageFacility" <<master-data>>
    "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
    "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
    "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    class "WellLog" <<work-product-component>>
-   "Core" --> "1" "WellLog" : "PreferredDepthShifts"
+   "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"

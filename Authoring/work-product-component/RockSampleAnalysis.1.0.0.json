@@ -42,13 +42,13 @@
           "description": "Unique wellbore identifier. Required\u00a0when\u00a0RockSampleAnalysis does not have relationship with master-data Core.  E.g. analysis for sidewall core.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "CoreIDs": {
+        "CoringIDs": {
           "type": "array",
-          "title": "Core IDs",
+          "title": "Coring IDs",
           "description": "Identifies the Core(s) on which this batch of analysis was performed.",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "RockSampleIDs": {

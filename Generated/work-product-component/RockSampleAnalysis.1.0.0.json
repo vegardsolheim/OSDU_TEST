@@ -114,17 +114,17 @@
                 }
               ]
             },
-            "CoreIDs": {
+            "CoringIDs": {
               "type": "array",
-              "title": "Core IDs",
+              "title": "Coring IDs",
               "description": "Identifies the Core(s) on which this batch of analysis was performed.",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data",
-                    "EntityType": "Core"
+                    "EntityType": "Coring"
                   }
                 ]
               }

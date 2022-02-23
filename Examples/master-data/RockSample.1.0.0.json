@@ -161,7 +161,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "RockSampleIdentifier": "Example RockSampleIdentifier",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "CoreID": "namespace:master-data--Core:SomeUniqueCoreID:",
+    "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "ParentSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
     "Name": "Example Name",
     "VerticalMeasurement": {

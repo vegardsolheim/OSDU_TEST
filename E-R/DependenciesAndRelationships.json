@@ -1477,59 +1477,6 @@
       }
     ]
   },
-  "AbstractSample.1.0.0": {
-    "dependencies": [
-      "AbstractSampleStorageLocation.1.0.0"
-    ],
-    "entity_name": "AbstractSample",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractSample:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "CoreID",
-        "targetEntity": "Core",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "ParentSampleID",
-        "targetEntity": "RockSample",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CollectedByOrganisationID",
-        "targetEntity": "Organisation",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CollectedForOrganisationID",
-        "targetEntity": "Organisation",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "SampleTypeID",
-        "targetEntity": "RockSampleType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "SampleStorageLocations[]",
-        "targetEntity": "AbstractSampleStorageLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "AbstractSampleStorageLocation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractSampleStorageLocation",
@@ -3576,75 +3523,6 @@
       }
     ]
   },
-  "Core.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractRockStorageLocation.1.0.0"
-    ],
-    "entity_name": "Core",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--Core:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "VerticalMeasurement",
-        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoreTypeID",
-        "targetEntity": "CoreType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoringFluidTypeID",
-        "targetEntity": "CoringFluidType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CorePreservationTypeID",
-        "targetEntity": "CorePreservationType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "CoreStorageLocations[]",
-        "targetEntity": "AbstractRockStorageLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "PreferredDepthShifts",
-        "targetEntity": "WellLog",
-        "targetGroup": "work-product-component",
-        "type": "relation"
-      }
-    ]
-  },
   "CoreAnalysis.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -3936,6 +3814,82 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "Coring.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractRockStorageLocation.1.0.0"
+    ],
+    "entity_name": "Coring",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Coring:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreTypeID",
+        "targetEntity": "CoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoringFluidTypeID",
+        "targetEntity": "CoringFluidType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CorePreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "CoreStorageLocations[]",
+        "targetEntity": "AbstractRockStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreferredDepthShifts",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
       }
     ]
   },
@@ -5815,32 +5769,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "FluidSample.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractSample.1.0.0"
-    ],
-    "entity_name": "FluidSample",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--FluidSample:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractSample.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -10586,8 +10514,8 @@
       },
       {
         "cardinality": "1",
-        "name": "CoreID",
-        "targetEntity": "Core",
+        "name": "CoringID",
+        "targetEntity": "Coring",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -10666,8 +10594,8 @@
       },
       {
         "cardinality": "*",
-        "name": "CoreIDs[]",
-        "targetEntity": "Core",
+        "name": "CoringIDs[]",
+        "targetEntity": "Coring",
         "targetGroup": "master-data",
         "type": "relation"
       },

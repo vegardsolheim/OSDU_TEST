@@ -1,9 +1,9 @@
 {
   "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/Core.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:master-data--Core:1.0.0",
-  "title": "Core",
+  "x-osdu-schema-source": "osdu:wks:master-data--Coring:1.0.0",
+  "title": "Coring",
   "description": "A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.",
   "type": "object",
   "properties": {
@@ -11,15 +11,15 @@
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:master-data--Core:67f9dfd2-5dbf-58e6-a713-29a2a2f874e3"
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:master-data--Coring:22300d5b-9a54-5a4b-a40a-0d242a064894"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:master-data--Core:1.0.0"
+      "example": "osdu:wks:master-data--Coring:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -101,12 +101,13 @@
           "properties": {
             "CoreIdentifier": {
               "type": "string",
-              "description": "Business key that identifies this Core. E.g. 421112222200-Core1 with format: <uwbi>-'Core'<sequence number>",
+              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional",
               "example": "421112222200-Core1"
             },
             "WellboreID": {
               "type": "string",
-              "description": "Unique wellbore identifier.",
+              "description": "The relationship to the wellbore.",
+              "example": "namespace:master-data--Wellbore:421112222200:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -118,16 +119,29 @@
             "Name": {
               "type": "string",
               "title": "Name",
-              "description": "The name of the core."
+              "description": "The name of the core. For example ACME 1 Core 1",
+              "example": "ACME 1 Core 1"
             },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "Vertical Measurement",
-              "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Core record."
+              "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Coring record.",
+              "example": {
+                "VerticalReferenceID": "ZDP",
+                "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+              }
             },
-            "DataSource": {
+            "ServiceCompanyID": {
               "type": "string",
-              "description": "The name company that extracted the well core."
+              "description": "The coring company that extracted the well core. For Example: ACME Limited PLC",
+              "example": "namespace:master-data--Organisation:ACME-Limited-PLC:",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Organisation"
+                }
+              ]
             },
             "DesignatedSource": {
               "type": "string",

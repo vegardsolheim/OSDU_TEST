@@ -1,6 +1,6 @@
 {
-  "id": "partition-id:master-data--Core:KKS1-Core-1",
-  "kind": "osdu:wks:master-data--Core:1.0.0",
+  "id": "partition-id:master-data--Coring:KKS1-Core-1",
+  "kind": "osdu:wks:master-data--Coring:1.0.0",
   "meta": [
     {
       "kind": "Unit",
@@ -84,7 +84,7 @@
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
     },
-    "DataSource": "Kentish Knock South 1 Completion Report",
+    "ServiceCompanyID": "partition-id:master-data--Organisation:Baker_Hughes_Inteq_BHI:",
     "DesignatedSource": "Example DesignatedSource",
     "CoreTypeID": "partition-id:reference-data--CoreType:CONV:",
     "TopDepth": 2413.0,

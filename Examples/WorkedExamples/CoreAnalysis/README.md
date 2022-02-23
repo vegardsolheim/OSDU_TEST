@@ -12,7 +12,7 @@
 ![E-R Status 2021-10-07](../RockSampleAnalysis/Illustrations/e-r-2021-10-07.png)
 
 * **master-data**
-  * [master-data--Core](../../../E-R/master-data/Core.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
+  * [master-data--Core](../../../E-R/master-data/Coring.1.0.0.md)  updated, DepthShifts[] swapped for WellLog relationship
   * [master-data--RockSample](../../../E-R/master-data/RockSample.1.0.0.md) unchanged
 * **work-product-component**
   * [work-product-component--RockSampleAnalysis](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) new

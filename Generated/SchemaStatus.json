@@ -87,6 +87,7 @@
   "osdu:wks:master-data--Core:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--CoreInterval:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--CoreSample:1.0.0": "DEVELOPMENT",
+  "osdu:wks:master-data--Coring:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--EvaluationPlan:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Field:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--FluidSample:1.0.0": "DEVELOPMENT",

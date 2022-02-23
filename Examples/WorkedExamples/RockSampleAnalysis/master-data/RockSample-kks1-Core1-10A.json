@@ -67,7 +67,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "RockSampleIdentifier": "10A",
     "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
-    "CoreID": "partition-id:master-data--Core:KKS1-Core-1:",
+    "CoringID": "partition-id:master-data--Coring:KKS1-Core-1:",
     "Name": "KKS1 Core #1, Sample 10A",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",

@@ -21,11 +21,11 @@ located int the Petrophysics work-stream repository in the OSDU Member GitLab.
 
 ### Cores
 
-Please refer to the Core schema [documentation master-data--Core:1.0.0](../../../E-R/master-data/Core.1.0.0.md). 
+Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md). 
 
 #### Core 1
 
-&rarr; [`master-data--Core` Core 1](./master-data/Core-kks1-1.json) report page 182 with sections from core inventory page 466.
+&rarr; [`master-data--Coring` Core 1](./master-data/Core-kks1-1.json) report page 182 with sections from core inventory page 466.
 
 <details>
 
@@ -52,11 +52,11 @@ Please refer to the Core schema [documentation master-data--Core:1.0.0](../../..
 
 #### Core 2
 
-&rarr; [`master-data--Core` Core 2](./master-data/Core-kks1-2.json) report page 193 with sections from core inventory page 465.
+&rarr; [`master-data--Coring` Core 2](./master-data/Core-kks1-2.json) report page 193 with sections from core inventory page 465.
 
 #### Core 3
 
-&rarr; [`master-data--Core` Core 3](./master-data/Core-kks1-3.json) report page 204 with sections from core inventory page 465, 466.
+&rarr; [`master-data--Coring` Core 3](./master-data/Core-kks1-3.json) report page 204 with sections from core inventory page 465, 466.
 
 <details>
 
@@ -149,7 +149,7 @@ and `BottomDepth` are set to the same value.
     "VersionCreationReason": "Example VersionCreationReason",
     "RockSampleIdentifier": "10A",
     "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
-    "CoreID": "partition-id:master-data--Core:KKS1-Core-1:",
+    "CoringID": "partition-id:master-data--Coring:KKS1-Core-1:",
     "Name": "KKS1 Core #1, Sample 10A",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",

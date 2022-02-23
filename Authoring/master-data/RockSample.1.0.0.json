@@ -39,10 +39,10 @@
           "description": "Unique wellbore identifier. Required when RockSample is not from a Core, e.g. cutting, outcrop.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "CoreID": {
+        "CoringID": {
           "type": "string",
           "description": "Identifies the Core from which this sample is created from it directly. Not populated for outcrops and cuttings.",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Core:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ParentSampleID": {
           "type": "string",

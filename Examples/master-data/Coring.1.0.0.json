@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--Core:67f9dfd2-5dbf-58e6-a713-29a2a2f874e3",
-  "kind": "osdu:wks:master-data--Core:1.0.0",
+  "id": "namespace:master-data--Coring:22300d5b-9a54-5a4b-a40a-0d242a064894",
+  "kind": "osdu:wks:master-data--Coring:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -36,7 +36,6 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
         "CoreDiameter",
@@ -172,22 +171,13 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "CoreIdentifier": "421112222200-Core1",
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "Name": "Example Name",
+    "WellboreID": "namespace:master-data--Wellbore:421112222200:",
+    "Name": "ACME 1 Core 1",
     "VerticalMeasurement": {
-      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurement": 12345.6,
-      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-      "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
     },
-    "DataSource": "Example DataSource",
+    "ServiceCompanyID": "namespace:master-data--Organisation:ACME-Limited-PLC:",
     "DesignatedSource": "Example DesignatedSource",
     "CoreTypeID": "namespace:reference-data--CoreType:CONV:",
     "TopDepth": 12345.6,

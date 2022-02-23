@@ -267,8 +267,8 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "CoreIDs": [
-      "namespace:master-data--Core:SomeUniqueCoreID:"
+    "CoringIDs": [
+      "namespace:master-data--Coring:SomeUniqueCoringID:"
     ],
     "RockSampleIDs": [
       "namespace:master-data--RockSample:SomeUniqueRockSampleID:"

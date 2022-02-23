@@ -16,10 +16,10 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "Core.1.0.0 Entity" <<rectangle>>
+package "Coring.1.0.0 Entity" <<rectangle>>
 {
-class "Core" <<master-data>>
-   note top of "Core" : Class evaluated\nin this E-R diagram
+class "Coring" <<master-data>>
+   note top of "Coring" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -170,12 +170,13 @@ class "Core" <<master-data>>
    "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
    "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
-   "Core" *-- "1" "AbstractMaster" : "allOf"
-   "Core" --> "1" "Wellbore" : "WellboreID"
-   "Core" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "Core" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
+   "Coring" *-- "1" "AbstractMaster" : "allOf"
+   "Coring" --> "1" "Wellbore" : "WellboreID"
+   "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "Coring" --> "1" "Organisation" : "ServiceCompanyID"
+   "Coring" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "WellLog" <<work-product-component>>
-   "Core" --> "1" "WellLog" : "PreferredDepthShifts"
+   "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"
