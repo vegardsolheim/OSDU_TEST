@@ -68,11 +68,11 @@ related to the signal and data processing flow.
 
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 
-- In [no_15!9-f-11_b_LWD85section_LAS2 (LAS 2.0, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS2_truncated.las) dataset example
+- In [no_15!9-f-11_b_LWD85section_LAS2 (**LAS 2.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS2_truncated.las) dataset example
 
 ![In LAS 2.0](Illustrations/LAS20~CurveSection.png)
 
-- In [no_15!9-f-11_b_LWD85section_LAS3 (LAS 3.0, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example
+- In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example
 
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
 
