@@ -2,14 +2,15 @@ import copy
 import datetime
 import pytz
 import urllib.parse
-
+import pathlib
 import openpyxl
 import os
 import json
 from git import Repo
 from typing import Union, Tuple
 from openpyxl.worksheet.worksheet import Worksheet
-from UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, Configuration, AbstractPropertyType
+from Resources.OSDU.UnitOfMeasureConfiguration.UnitOfMeasureConfigurationData import UnitOfMeasureConfigurationData, \
+    Configuration, AbstractPropertyType
 
 
 class Utility(object):
@@ -218,7 +219,7 @@ class RootConfiguration(object):
         self.uom = uom
         self.wb = openpyxl.load_workbook(filename=path, data_only=True)
         fn = os.path.basename(path)
-        self.publication = os.path.join(*Utility.REL_PATH, fn)
+        self.publication = pathlib.Path(os.path.join(*Utility.REL_PATH, fn)).as_posix()
         sha, self.commit = self.repo.last_commit(self.publication)
         self.source = self.DATA_SOURCE_FMT.format(self.publication, sha)
 
