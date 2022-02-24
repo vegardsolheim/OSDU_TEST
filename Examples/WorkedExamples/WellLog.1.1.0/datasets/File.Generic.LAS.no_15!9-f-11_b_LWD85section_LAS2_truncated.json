@@ -1,6 +1,6 @@
 {
-  "id": "namespace:dataset--File.Generic.LAS:7c6c0a0d-9e6d-5087-bed9-106233ba57ea",
-  "kind": "osdu:wks:dataset--File.Generic.LAS:1.0.0",
+  "id": "namespace:dataset--File.Generic:7c6c0a0d-9e6d-5087-bed9-106233ba57ea",
+  "kind": "osdu:wks:dataset--File.Generic:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -36,7 +36,6 @@
     "Name": "Dataset no_15!9-f-11_b_LWD85section_LAS2",
     "Description": "Equinor Volve Field Data Village LAS 2.0 example truncated",
     "TotalSize": "17408",
-    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
     "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS2:",
     "DatasetProperties": {
       "FileSourceInfo": {
@@ -47,8 +46,7 @@
         "PreloadFileModifyUser": "somebody.else@acme.org",
         "PreloadFileModifyDate": "2022-02-23T17:20:05.356Z",
         "Name": "no_15!9-f-11_b_LWD85section_LAS2_truncated.las",
-        "FileSize": "17408",
-        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:"
+        "FileSize": "17408"
       }
     },
     "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
