@@ -22,7 +22,7 @@
       },
       "data": {
         "AttributionAuthority": "ExxonMobil",
-        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx",
+        "AttributionPublication": "Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx",
         "AttributionRevision": "1.0",
         "Configurations": [
           {
@@ -3957,7 +3957,7 @@
           }
         ],
         "Name": "SI",
-        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx; commit SHA 83d12194.",
+        "Source": "Workbook Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx; commit SHA 83d12194.",
         "CommitDate": "2022-01-29T06:59:47+01:00"
       }
     },
@@ -3982,7 +3982,7 @@
       },
       "data": {
         "AttributionAuthority": "ExxonMobil",
-        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx",
+        "AttributionPublication": "Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx",
         "AttributionRevision": "1.0",
         "Configurations": [
           {
@@ -7911,7 +7911,7 @@
           }
         ],
         "Name": "OilfieldStandard",
-        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx; commit SHA 83d12194.",
+        "Source": "Workbook Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx; commit SHA 83d12194.",
         "CommitDate": "2022-01-29T06:59:47+01:00"
       }
     },
@@ -7936,7 +7936,7 @@
       },
       "data": {
         "AttributionAuthority": "ExxonMobil",
-        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx",
+        "AttributionPublication": "Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx",
         "AttributionRevision": "1.0",
         "Configurations": [
           {
@@ -11869,7 +11869,7 @@
           }
         ],
         "Name": "MetricStandard",
-        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx; commit SHA 83d12194.",
+        "Source": "Workbook Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx; commit SHA 83d12194.",
         "CommitDate": "2022-01-29T06:59:47+01:00"
       }
     },
@@ -11894,7 +11894,7 @@
       },
       "data": {
         "AttributionAuthority": "ExxonMobil",
-        "AttributionPublication": "Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx",
+        "AttributionPublication": "Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx",
         "AttributionRevision": "1.0",
         "Configurations": [
           {
@@ -15828,7 +15828,7 @@
           }
         ],
         "Name": "EuropeanStandard",
-        "Source": "Workbook Resources/OSDU/UnitOfMeasureConfiguration/ExxonMobil.xlsx; commit SHA 83d12194.",
+        "Source": "Workbook Resources\\OSDU\\UnitOfMeasureConfiguration\\ExxonMobil.xlsx; commit SHA 83d12194.",
         "CommitDate": "2022-01-29T06:59:47+01:00"
       }
     }
