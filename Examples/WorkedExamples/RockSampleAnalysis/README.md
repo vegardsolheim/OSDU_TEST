@@ -23,6 +23,43 @@ located int the Petrophysics work-stream repository in the OSDU Member GitLab.
 
 Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md). 
 
+#### Vertical References and Depths
+
+The schema does not qualify the kind of depth in the property names, e.g. `TopDepth`, `BottomDepth`. The details are
+defined with the `data.VerticalMeasurement` property. In this structure the `VerticalMeasurementPathID` (typically `MD`
+and assumed if absent) and `VerticalMeasurementSourceID` are defined to provide the required context to the depth
+values. This pattern is used throughout the subdomain of Core, RockSample and RockSampleAnalysis. An example is
+provided with this Core record fragment:
+
+<details>
+
+<summary markdown="span">Core, <code>VerticalMeasurement</code> example.</summary>
+
+<OsduImportJSON>[Core 1, Full record](./master-data/Core-kks1-1.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    }
+  }
+}
+```
+</details>
+
+Translated this means:
+
+1. The depth values are referring to the Wellbore's vertical measurement "ZDP" (`"VerticalReferenceID": "ZDP"`).
+2. There is no shift (`"VerticalMeasurement": 0.0`), the depth values directly refer to "ZDP"
+3. The depth values are in Driller's
+   depth (`"VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:"`)
+4. It is good practice summarising this in the `VerticalMeasurementDescription` for human consumption.
+
 #### Core 1
 
 &rarr; [`master-data--Coring` Core 1](./master-data/Core-kks1-1.json) report page 182 with sections from core inventory page 466.
@@ -153,7 +190,10 @@ and `BottomDepth` are set to the same value.
     "Name": "KKS1 Core #1, Sample 10A",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "SampleNo": "10A",
     "DataSource": "Kentish Knock South 1 Completion Report",

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--Coring:1.0.0",
   "title": "Coring",
-  "description": "A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.",
+  "description": "The activity of taking a core from within a wellbore. The two predominant types are by deepening, or by sidewall. In deepening a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling",
   "type": "object",
   "properties": {
     "id": {
@@ -101,11 +101,13 @@
           "properties": {
             "CoreIdentifier": {
               "type": "string",
+              "title": "Core Identifier",
               "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional",
               "example": "421112222200-Core1"
             },
             "WellboreID": {
               "type": "string",
+              "title": "Wellbore ID",
               "description": "The relationship to the wellbore.",
               "example": "namespace:master-data--Wellbore:421112222200:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -128,11 +130,15 @@
               "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the Coring record.",
               "example": {
                 "VerticalReferenceID": "ZDP",
-                "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+                "VerticalMeasurement": 0.0,
+                "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+                "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+                "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
               }
             },
             "ServiceCompanyID": {
               "type": "string",
+              "title": "Service Company ID",
               "description": "The coring company that extracted the well core. For Example: ACME Limited PLC",
               "example": "namespace:master-data--Organisation:ACME-Limited-PLC:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -145,11 +151,14 @@
             },
             "DesignatedSource": {
               "type": "string",
-              "description": "The individual, company, state, or government agency designated as the source of information for this row."
+              "title": "Designated Source",
+              "description": "The individual company, state, or government agency designated as the source of information."
             },
             "CoreTypeID": {
               "type": "string",
-              "description": "The name identifying the type of coring procedure used to extract the core.",
+              "title": "Core Type ID",
+              "description": "The name identifying the type of coring procedure used to extract the core, e.g., Conventional Core, Mechanical Sidewall Core, Rotary Sidewall Core, Drop Cores, Oriented Core, Percussion Sidewall Core.",
+              "example": "namespace:reference-data--CoreType:CONV:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -160,12 +169,14 @@
             },
             "TopDepth": {
               "type": "number",
-              "description": "The depth of the top of the well core.",
+              "title": "Top Depth",
+              "description": "The depth of the top of the well core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "BottomDepth": {
               "type": "number",
-              "description": "The depth of the base of the well core.",
+              "title": "Bottom Depth",
+              "description": "The depth of the base of the well core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "RunNumber": {

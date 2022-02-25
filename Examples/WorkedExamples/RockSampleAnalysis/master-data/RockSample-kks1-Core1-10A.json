@@ -71,7 +71,10 @@
     "Name": "KKS1 Core #1, Sample 10A",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "SampleNo": "10A",
     "DataSource": "Kentish Knock South 1 Completion Report",

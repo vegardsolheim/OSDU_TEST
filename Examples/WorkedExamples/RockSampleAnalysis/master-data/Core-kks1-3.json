@@ -82,7 +82,10 @@
     "Name": "KKS1 Core #3",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "ServiceCompanyID": "partition-id:master-data--Organisation:Baker_Hughes_Inteq_BHI:",
     "DesignatedSource": "Example DesignatedSource",

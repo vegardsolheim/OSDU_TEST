@@ -175,10 +175,13 @@
     "Name": "ACME 1 Core 1",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
-      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP."
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "ServiceCompanyID": "namespace:master-data--Organisation:ACME-Limited-PLC:",
-    "DesignatedSource": "Example DesignatedSource",
+    "DesignatedSource": "Example Designated Source",
     "CoreTypeID": "namespace:reference-data--CoreType:CONV:",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
