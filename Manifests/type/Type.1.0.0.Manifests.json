@@ -1010,7 +1010,7 @@
       },
       "data": {
         "Name": "Coring",
-        "Description": "A cylindrical sample of rock. A core bit is used to collect this, in conjunction with a core barrel and core catcher. The bit is usually a drag bit fitted with either polycrystalline diamond compact or natural diamond cutting structures, but the core bit is unusual in that it has a hole in its center. This allows the bit to drill around a central cylinder of rock, which is taken in through the bit and into the core barrel. The core barrel itself may be thought of as a special storage chamber for holding the rock core. The core catcher serves to grip the bottom of the core and, as tension is applied to the drillstring, the rock under the core breaks away from the undrilled formation below it. The core catcher also retains the core so that it does not fall out the bottom of the drillstring, which is open in the middle at that point.",
+        "Description": "The activity of taking a core from within a wellbore. The two predominant types are by deepening, or by sidewall. In deepening a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Coring:1.0.0",
