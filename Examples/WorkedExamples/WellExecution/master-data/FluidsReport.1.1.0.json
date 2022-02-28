@@ -1,7 +1,7 @@
 {
 
   "id": "osdu:master-data--FluidsReport:d9aea771-5221-4269-9a36-3dcba5480281",
-  "kind": "osdu:wks:master-data--FluidsReport:1.0.0",
+  "kind": "osdu:wks:master-data--FluidsReport:1.1.0",
   "version": 1643651241535,
   "legal": {
     "legaltags": [
@@ -27,6 +27,7 @@
       {
         "Type": "namespace:reference-data--FluidType:OBM:",
         "SampleLocation": "Suction",
+        "BrandName": "Supply Company Magic Mud",
         "SampleDateTime": "2021-03-30T21:00:00+00:00",
         "MeasuredDepth": 6403.860807721615,
         "TVD": 2172.9235458470916,
