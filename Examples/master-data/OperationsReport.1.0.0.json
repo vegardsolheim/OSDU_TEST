@@ -112,8 +112,8 @@
         "StatusInfo[].ElapsedTimeReam",
         "StatusInfo[].ElapsedTimeHold",
         "StatusInfo[].ElapsedTimeSteering",
-        "TotalDays",
         "TargetDays",
+        "TotalDays",
         "TotalNPT"
       ]
     },
@@ -571,11 +571,6 @@
     "CustomerId": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "StewardingCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "StewardingCompanyTeamID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "TotalCost": 12345.6,
-    "TargetCost": 12345.6,
-    "TotalDays": 12345.6,
-    "TargetDays": 12345.6,
-    "TotalNPT": 12345.6,
     "Weather": [
       {
         "Agency": "Example Agency",
@@ -808,6 +803,12 @@
     "Customer": "Example Customer",
     "StewardingCompany": "Example Stewarding Company",
     "StewardingCompanyTeam": "Example Stewarding Company Team",
+    "TotalCost": 12345.6,
+    "TargetCost": 12345.6,
+    "TargetDays": 12345.6,
+    "TotalDays": 12345.6,
+    "TotalNPT": 12345.6,
+    "Name": "Example Name",
     "ExtensionProperties": {}
   }
 }
