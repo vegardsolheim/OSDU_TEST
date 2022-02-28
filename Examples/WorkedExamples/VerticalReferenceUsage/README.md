@@ -1,6 +1,8 @@
-# Vertical References Usage
+<a name="TOC"></a>
 
 [[_TOC_]]
+
+# Vertical References Usage
 
 ## Usage
 
@@ -22,6 +24,8 @@ Below the Wellbore `VerticalMeasurements[]` array. Each array object can have th
 | data.VerticalMeasurements[].VerticalCRSID &rarr; [CoordinateReferenceSystem](../../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md)               | string     | A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.                                                                                                                                                                                                                                                      |
 | data.VerticalMeasurements[].VerticalReferenceID                                                                                                            | string     | The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array object in this resource, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both. |
 | data.VerticalMeasurements[].VerticalMeasurementDescription                                                                                                 | string     | Text which describes a vertical measurement in detail.                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+
+[Back to TOC](#TOC)
 
 ### `osdu:wks:work-product-component--WellboreMarkerSet:1.0.0` (as WPC Example)
 
@@ -51,6 +55,8 @@ possible via data.`VerticalMeasurement.VerticalMeasurementID`.
 | data.VerticalMeasurement.VerticalReferenceID                                                                                                            | string      | The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array object in this resource, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both. |             |
 | data.VerticalMeasurement.VerticalMeasurementDescription                                                                                                 | string      | Text which describes a vertical measurement in detail.                                                                                                                                                                                                                                                                                                                                                                                                                                       |             |
 
+[Back to TOC](#TOC)
+
 ### Scope of `VerticalMeasurementPathID`
 
 The `VerticalMeasurementPathID` property carries the notion of a direction. Examples:
@@ -67,6 +73,8 @@ The examples are based on the appendix C in
 [Geomatics Conceptual Technical Solutions Architecture draft](https://gitlab.opengroup.org/osdu/subcommittees/ea/projects/geomatics/docs/-/blob/master/Design%20Documents/TechnicalSolutionArchitecture/Geomatics_Conceptual_Technical_Solution_Architecture_DRAFT.docx0)
 . Courtesy Bert Kampes.
 
+[Back to TOC](#TOC)
+
 ## Offshore Example
 
 ![Offshore Example](pics/OffshoreExample.png)
@@ -77,14 +85,17 @@ The examples are based on the appendix C in
   ID is `MSL EPSG:5714`
   The [`VerticalCRS::EPSG::5714`](Records/WellOffshore.json#L12) id refers to a CoordinateReferenceSystem record
   describing Mean Sea Level Height reference surface.
-* [Wellbore](Records/WellboreOffshore.json)
-  contains a list of vertical depths, some of them reusable by work-product-components.
-    1. The root element is
-       [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10), which represents the Mean Sea Level height reference.
-    1. Drill floor is represented with [`DF 25 m`](Records/WellboreOffshore.json#L17).
-    1. Seafloor is represented with [`SF 76.5 m`](Records/WellboreOffshore.json#L25).
-    1. TVDSS is represented with [`TD TVDVRS`](Records/WellboreOffshore.json#L33).
-    1. TD from DF is represented with [`TD TVDZDP`](Records/WellboreOffshore.json#L41).
+* The [Wellbore](Records/WellboreOffshore.json) contains a list of vertical depths, some of them reusable by other
+  work-product-components. Members of the list are identified by `VerticalMeasurementID`. The value
+  of `VerticalMeasurementID` **_must not be changed_** unless an error is corrected. The examples use human-friendly
+  values. When the list of `data.VerticalMeasurements[]` is augmented, it must be ensured that no duplicate value
+  for `VerticalMeasurementID` is added.
+    1. The root element is [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10), which represents the Mean Sea Level
+       height reference. The `VerticalCRS::EPSG::5714`  represents the Vertical Reference Surface (VRS).
+    2. Drill floor is represented with [`DF 25 m`](Records/WellboreOffshore.json#L17).
+    3. Seafloor is represented with [`SF 76.5 m`](Records/WellboreOffshore.json#L25).
+    4. TVDSS is represented with [`TD TVDVRS`](Records/WellboreOffshore.json#L33).
+    5. TD from DF is represented with [`TD TVDZDP`](Records/WellboreOffshore.json#L41).
 * [WellboreMarkerSet](Records/WellboreMarkerOffshoreReferencingWellboreVR.json#L7)
   a well marker set, which refers through the parent `Wellbore` to the
   [`DF 25 m`](Records/WellboreOffshore.json#L17)
@@ -98,7 +109,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Well</code> example record fragment with one MSL reference.</summary>
+<summary markdown="span">Offshore <code>Well</code> example record fragment with one MSL reference, representing the Vertical Reference Surface (VRS).</summary>
 
 <OsduImportJSON>[Complete Well offshore example record](Records/WellOffshore.json#only.data.VerticalMeasurements)</OsduImportJSON>
 
@@ -141,7 +152,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "DF 25 m",
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -178,7 +189,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>Wellbore</code> example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference VerticalMeasurementID.</summary>
+<summary markdown="span">Offshore <code>Wellbore</code> example with <code>MSL EPSG:5714</code> as the Mean Sea Level height reference VerticalMeasurementID representing the Vertical Reference Surface (VRS).</summary>
 
 <OsduImportJSON>[Wellbore offshore example, full record](Records/WellboreOffshore.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
 
@@ -214,7 +225,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "DF 25 m",
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceID": "MSL EPSG:5714"
       }
@@ -319,7 +330,7 @@ Below, please find extracted record fragments from an example well record:
 
 <details>
 
-<summary markdown="span">Offshore <code>WellboreMarkerSet</code> example fragment with different vertical reference point, independent of the Wellbore.</summary>
+<summary markdown="span">Offshore <code>WellboreMarkerSet</code> example fragment with a different vertical reference point, independent of the Wellbore, referenced from the Vertical Reference Surface (VRS), VerticalCRS::EPSG::5714.</summary>
 
 <OsduImportJSON>[WellboreMarkerSet offshore example, full record](Records/WellboreMarkerOffshoreStandaloneVR.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
@@ -339,9 +350,12 @@ Below, please find extracted record fragments from an example well record:
 
 </details>
 
+[Back to TOC](#TOC)
+
 ### Vertical Reference Chains
 
-The following chains are constructed:
+The following chains are constructed, all eventually referring to the Vertical Reference Surface (VRS) given by the 
+Mean Sea Level VerticalCRS::EPSG::5714:
 
 1. [`DF 25 m`](Records/WellboreOffshore.json#L18) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10)
 1. [`SF 76.5 m`](Records/WellboreOffshore.json#L26) &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - this
@@ -352,6 +366,8 @@ The following chains are constructed:
    &rarr; [`MSL EPSG:5714`](Records/WellboreOffshore.json#L10) - Total Depth TVD below DF
 
 The links open the example records, the expandable sections above show the fragments.
+
+[Back to TOC](#TOC)
 
 ## Onshore Example
 
@@ -372,6 +388,8 @@ The links open the example records, the expandable sections above show the fragm
     1. Rotary Table [`RT 10 m`](Records/WellboreOnshore.json#L27) (ZDP in the figure above).
     1. TD from VRS [`TD TVDVRS`](Records/WellboreOnshore.json#L35).
     1. TD from RT [`TD TVDZDP`](Records/WellboreOnshore.json#L43).
+
+[Back to TOC](#TOC)
 
 <details>
 
@@ -408,7 +426,7 @@ The links open the example records, the expandable sections above show the fragm
 
 <details>
 
-<summary markdown="span">Onshore <code>Wellbore</code> record fragment with <code>NAVD88 EPSG:5703</code> NADV88 height reference as VerticalMeasurementID.</summary>
+<summary markdown="span">Onshore <code>Wellbore</code> record fragment with <code>NAVD88 EPSG:5703</code> NAVD88 height reference as VerticalMeasurementID, representing the Vertical Reference Surface (VRS).</summary>
 
 <OsduImportJSON>[Onshore Wellbore example, full record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[0])</OsduImportJSON>
 
@@ -433,7 +451,7 @@ The links open the example records, the expandable sections above show the fragm
 
 <details>
 
-<summary markdown="span">Onshore <code>Wellbore</code> record fragment with <code>GL 300 m</code> Ground Level as VerticalMeasurementID.</summary>
+<summary markdown="span">Onshore <code>Wellbore</code> record fragment with <code>GL 300 m</code> Ground Level as VerticalMeasurementID above VRS.</summary>
 
 <OsduImportJSON>[Onshore Wellbore example, full record](Records/WellboreOnshore.json#only.data.VerticalMeasurements[1])</OsduImportJSON>
 
@@ -531,7 +549,12 @@ The links open the example records, the expandable sections above show the fragm
 
 </details>
 
+[Back to TOC](#TOC)
+
 ### Vertical Reference Chains
+
+The following chains are constructed, all eventually referring to the Vertical Reference Surface (VRS) given by the
+NAVD88 VerticalCRS::EPSG::5703:
 
 1. [`RT 10 m`](Records/WellboreOnshore.json#L27) &rarr; [`GL 300 m`](Records/WellboreOnshore.json#L19)
    &rarr; absolutely referencing CRS `EPSG:5703`
@@ -540,3 +563,5 @@ The links open the example records, the expandable sections above show the fragm
    [`NAVD88 EPSG:5703`](Records/WellboreOnshore.json#L11) - Total Depth TVD below RT
 
 The links open the example records, the expandable sections above show the fragments.
+
+[Back to TOC](#TOC)
