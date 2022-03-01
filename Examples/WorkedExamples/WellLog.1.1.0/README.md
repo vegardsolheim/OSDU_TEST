@@ -263,5 +263,5 @@ Below is .JSON schema fragment example having `LogRemark` in the Volve LAS datas
 
 </details>
 
-Both CurveDescription and LogRemark are hence needed but the terms should not be mixed up.
+Both CurveDescription and LogRemark are hence needed, but the terms should not be mixed up.
 
