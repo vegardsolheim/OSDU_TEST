@@ -245,7 +245,7 @@ section of a LAS file. Log remarks are however not required in a log format file
 LogRemarks are commonly used to describe the external factors affecting the response, resolution, quality, accuracy and
 precision of one or several log curves or measurements, typically over a specified well interval.
 
-Below is .JSON schema fragment example having `LogRemark` in the Volve LAS dataset example.
+Below is .JSON schema fragment example having `LogRemark` in the Volve LAS 2.0 dataset example.
 
 <details>
 
