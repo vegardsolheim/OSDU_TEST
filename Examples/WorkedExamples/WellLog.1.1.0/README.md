@@ -30,18 +30,112 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - datetime
 - boolean
 
-In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example, the below Curves are indicated as `float` (**F**
+In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) Volve dataset example, the below Curves are indicated as `float` (**F**
 inside a matched set of {} braces).
 
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
-**TO DO - add schema fragment of .json example record with CurveSampleType = Float**
+For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset example, please find below highlighting, for each Curve example, the corresponding .JSON schema fragment with `CurveSampleTypeID` = `float`.
+
+<details>
+
+<summary markdown="span"><code>CurveID</code> = ABDC10M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+
+<OsduImportJSON>[WellLog Volve JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "ABDC10M",
+        "NullValue": true,
+        "Interpolate": true,
+        "TopDepth": 3227.8,
+        "BaseDepth": 4747.5,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "Mnemonic": "ABDC10M",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC10M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Density:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:Bulk%20Density:",
+        "NumberOfColumns": 1,
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
+        "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 10"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>CurveID</code> = ABDC11M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+
+<OsduImportJSON>[WellLog Volve JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "ABDC11M",
+        "NullValue": true,
+        "Interpolate": true,
+        "TopDepth": 3227.8,
+        "BaseDepth": 4747.5,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "Mnemonic": "ABDC11M",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC11M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Density:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:Bulk%20Density:",
+        "NumberOfColumns": 1,
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
+        "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 11"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+
+<OsduImportJSON>[WellLog Volve JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Curves": [
+      {
+        "CurveID": "ABDC12M",
+        "NullValue": true,
+        "Interpolate": true,
+        "TopDepth": 3227.8,
+        "BaseDepth": 4747.5,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
+        "Mnemonic": "ABDC12M",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC12M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Density:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:Bulk%20Density:",
+        "NumberOfColumns": 192,
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
+        "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 12"
+      }
+    ]
+  }
+}
+```
+</details>
 
 Additional notes:
 
-1. With respect to LAS 3.0's Exponential data format, the OSDU Wellbore DDMS LAS parser handles this and ends in
+1. With respect to LAS 3.0's `Exponential` data format, the OSDU Wellbore DDMS LAS parser handles this and ends in
    a `float`.
-2. As for LAS 3.0's deg/min/sec data format, assuming this is a coordinate representation, there are two options:
+2. As for LAS 3.0's `deg/min/sec` data format, assuming this is a coordinate representation, there are two options:
 
 - The LAS parser understands the format and parses it as a decimal degree/grad `double` value, or
 - The LAS parser does not understand it and takes it as `string`.
