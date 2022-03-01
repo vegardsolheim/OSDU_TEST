@@ -15,6 +15,37 @@ what conditions the sample was taken.
 
 # Worked Examples
 For examples of how these objects are represented within OSDU, here are some populated examples:
-- [BHARun:1.0.0 with relationship to HoleSection](./master-data/BHARun-with-HoleSection.json) 
-- [FluidsReport:1.1.0 with `BrandName` Property added](./master-data/FluidsReport.1.1.0.json)
+  
+<details>
+
+<summary markdown="span"><code>master-data--BHARun:1.0.0</code> with relationship to <code>HoleSection</code> Example Record</summary>
+
+<OsduImportJSON>[`master-data--BHARun:1.0.0` with relationship to `HoleSection`, Full](./master-data/BHARun-with-HoleSection.json#only.data.HoleSectionID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "HoleSectionID": "namespace:master-data--HoleSection:da97410e-b8fb-447e-848b-dbe88ca442b3:1646080410496"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>master-data--FluidsReport:1.0.0</code> with <code>BrandName</code> Property Example Record</summary>
+
+<OsduImportJSON>[`master-data--FluidsReport:1.1.0` with `BrandName` Property, Full](./master-data/FluidsReport.1.1.0.json#only.data.Fluid[0].BrandName)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Fluid": {
+      "BrandName": "Supply Company Magic Mud"
+    }
+  }
+}
+```
+</details>
+
 - OperationsReport:1.0.0 - [(will be provided in a later milestone)](./master-data/OperationsReport.1.0.0.json)
