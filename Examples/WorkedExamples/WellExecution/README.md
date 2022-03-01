@@ -15,7 +15,6 @@ what conditions the sample was taken.
 
 # Worked Examples
 For examples of how these objects are represented within OSDU here are some populated examples
-
-Drilling Report       - [(will be provided in a later milestone)](./master-data/OperationsReport.1.0.0.json)
-
-Fluids Report           - [(will be provided in a later milestone)](./master-data/BHARun.1.0.0.json)
+- [BHARun:1.0.0 with relationship to HoleSection](./master-data/BHARun-with-HoleSection.json) 
+- [FluidsReport:1.1.0 with `BrandName` Property added](./master-data/FluidsReport.1.1.0.json)
+- Drilling Report - [(will be provided in a later milestone)](./master-data/OperationsReport.1.0.0.json)
