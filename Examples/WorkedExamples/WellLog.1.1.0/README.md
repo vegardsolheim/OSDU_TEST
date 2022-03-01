@@ -3,8 +3,8 @@
 # Usage of `work-product-component--WellLog:1.2.0`
 
 The example datasets (no_15!9-f-11_b_LWD85section_LAS2 and no_15!9-f-11_b_LWD85section_LAS3 LAS files) used in this
-documentation are based on
-the [Volve field data village](https://data.equinor.com/) (courtesy of Equinor) to demonstrate the new capabilities in
+documentation are based on the [Volve field data village](https://data.equinor.com/) (courtesy of Equinor) to
+demonstrate the new capabilities in
 [WellLog:1.2.0](../../../E-R/work-product-component/WellLog.1.2.0.md).
 
 # Changes compared to `work-product-component--WellLog:1.1.0`
@@ -30,12 +30,14 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - datetime
 - boolean
 
-In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) Volve dataset example, the below Curves are indicated as `float` (**F**
+In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las)
+Volve dataset example, the below Curves are indicated as `float` (**F**
 inside a matched set of {} braces).
 
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
-For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset example, please find below highlighting, for each Curve example, the corresponding .JSON schema fragment with `CurveSampleTypeID` = `float`.
+For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset example, please find below highlighting,
+for each Curve example, the corresponding .JSON schema fragment with `CurveSampleTypeID` = `float`.
 
 <details>
 
@@ -67,6 +69,7 @@ For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset e
   }
 }
 ```
+
 </details>
 
 <details>
@@ -99,7 +102,10 @@ For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset e
   }
 }
 ```
+
 </details>
+
+<details>
 
 <summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
 
@@ -129,6 +135,7 @@ For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve dataset e
   }
 }
 ```
+
 </details>
 
 Additional notes:
@@ -161,18 +168,20 @@ related to the signal and data processing flow.
 
 Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 
-- In [no_15!9-f-11_b_LWD85section_LAS2 (**LAS 2.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS2_truncated.las) dataset example
+- In [no_15!9-f-11_b_LWD85section_LAS2 (**LAS
+  2.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS2_truncated.las) dataset example
 
 ![In LAS 2.0](Illustrations/LAS20~CurveSection.png)
 
-- In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example
+- In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS
+  3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las) dataset example
 
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
 
 ## 3. LogRemark
 
-Log remarks are also sometimes provided in the raw formats, typically as free text in the **~O** "**Other** Information" in a LAS file. Log remarks are however not required in a log format
-file.
+Log remarks are also sometimes provided in the raw formats, typically as free text in the **~O** "**Other** Information"
+in a LAS file. Log remarks are however not required in a log format file.
 
 - In LAS 2.0
 
