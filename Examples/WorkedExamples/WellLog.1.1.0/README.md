@@ -77,8 +77,7 @@ Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 
 ## 3. LogRemark
 
-Log remarks are also sometimes provided in the raw formats, typically as a "Parameter Information" in the ~P section, or
-possibly as free text in the ~O "Other Information" in a LAS file. Log remarks are however not required in a log format
+Log remarks are also sometimes provided in the raw formats, typically as free text in the **~O** "**Other** Information" in a LAS file. Log remarks are however not required in a log format
 file.
 
 - In LAS 2.0

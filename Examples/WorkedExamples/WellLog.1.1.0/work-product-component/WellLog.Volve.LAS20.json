@@ -1,5 +1,5 @@
 {
-  "id": "namespace:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
+  "id": "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
   "kind": "osdu:wks:work-product-component--WellLog:1.2.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopMeasuredDepth",
         "BottomMeasuredDepth",
@@ -46,7 +46,7 @@
     }
   ],
   "data": {
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Equinor",
     "Datasets": [
       "partition-id:dataset--File.Generic:7c6c0a0d-9e6d-5087-bed9-106233ba57ea:"
@@ -54,8 +54,8 @@
     "Name": "no_15!9-f-11_b_LWD85section_LAS2_truncated.las",
     "Description": "Equinor Volve Field Data Village LAS 2.0 example truncated",
     "CreationDateTime": "2022-02-23T09:13:15.55Z",
-    "WellboreID": "namespace:master-data--Wellbore:NO%2015%2F9-F-11%20B:",
-    "WellLogTypeID": "namespace:reference-data--LogType:Raw:",
+    "WellboreID": "partition-id:master-data--Wellbore:NO%2015%2F9-F-11%20B:",
+    "WellLogTypeID": "partition-id:reference-data--LogType:Raw:",
     "TopMeasuredDepth": 3146.10,
     "BottomMeasuredDepth": 4770.50,
     "LogSource": "Equinor Volve Field Data Village",
@@ -71,7 +71,7 @@
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
       "VerticalMeasurementDescription": "Distance from Mean Sea Level to Drill Floor for the Maersk Inspirer vessel."
     },
     "Curves": [
@@ -79,37 +79,33 @@
         "CurveID": "ABDC10M",
         "NullValue": true,
         "Interpolate": true,
-        "TopDepth": 3146.10,
-        "BaseDepth": 4770.50,
-**        continue with Bjarne on Tuesday, March 1st @ 1:30 PM - 3 PM Norway **
-        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
-        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "TopDepth": 3227.80,
+        "BaseDepth": 4747.50,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g/cm3:",
         "Mnemonic": "ABDC10M",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:ABDC10M:",
-        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:CheckWithBjarne:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:CheckWithBjarne:",
-        "NumberOfColumns": 192,
-        "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC10M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Density:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:Bulk%20Density:",
+        "NumberOfColumns": 1,
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
         "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 10"
       },
       {
-        "CurveID": "Example CurveID - CheckWithBjarne",
-        "DateStamp": "2020-02-13T09:13:15.55Z",
-        "CurveVersion": "Example CurveVersion",
-        "CurveQuality": "Example CurveQuality",
-        "InterpreterName": "Example InterpreterName",
+        "CurveID": "ABDC11M",
+**        continue with Bjarne on Tuesday, March 1st @ 1:30 PM - 3 PM Norway **
         "NullValue": true,
         "Interpolate": true,
-        "TopDepth": 12345.6,
-        "BaseDepth": 12345.6,
-        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
-        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "TopDepth": 3146.20,
+        "BaseDepth": 4770.50,
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
         "Mnemonic": "ABDC11M",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:ABDC11M:",
-        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:CheckWithBjarne:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:CheckWithBjarne:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC11M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:CheckWithBjarne:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:CheckWithBjarne:",
         "NumberOfColumns": 192,
-        "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
         "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 11"
       },
       {
@@ -122,43 +118,24 @@
         "Interpolate": true,
         "TopDepth": 12345.6,
         "BaseDepth": 12345.6,
-        "DepthUnit": "namespace:reference-data--UnitOfMeasure:m:",
-        "CurveUnit": "namespace:reference-data--UnitOfMeasure:m:",
+        "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
         "Mnemonic": "ABDC12M",
-        "LogCurveTypeID": "namespace:reference-data--LogCurveType:BakerHughesInteq:ABDC12M:",
-        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:CheckWithBjarne:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:CheckWithBjarne:",
+        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:BakerHughesInteq:ABDC12M:",
+        "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:CheckWithBjarne:",
+        "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:CheckWithBjarne:",
         "NumberOfColumns": 192,
-        "CurveSampleTypeID": "namespace:reference-data--CurveSampleType:float:",
+        "CurveSampleTypeID": "partition-id:reference-data--CurveSampleType:float:",
         "CurveDescription": "Azimuthal Bulk Density - Compensated - Sector 12"
       }
     ],
-    "FrameIdentifier": "0",
-    "SamplingInterval": 0.0254,
-    "ReferenceCurveID": "MD ElapsedTime MeasuredDepth",
-    "SamplingStart": 2500.0,
-    "SamplingStop": 7500.0,
-    "SamplingDomainTypeID": "namespace:reference-data--WellLogSamplingDomainType:Depth CheckWithBjarne:",
-    "CompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CandidateReferenceCurveIDs": [
-      "Example CandidateReferenceCurveIDs CheckWithBjarne"
-    ],
-    "ZeroTime": "2020-02-13T09:13:15.55Z",
-    "SeismicReferenceElevation": {
-      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurement": 12345.6,
-      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
-      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
-      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-      "VerticalReferenceID": "Example VerticalReferenceID",
-      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
-    },
+    "SamplingInterval": 0.10,
+    "ReferenceCurveID": "Depth",
+    "SamplingStart": 3146.10,
+    "SamplingStop": 4770.50,
+    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:Depth:",
     "IsRegular": true,
-    "LogRemark": "tool failure, bad weather",
+    "LogRemark": "Set comment test. Poor data quality expected from depth interval xxx0 to xxx6 mMD, as indicated by large caliper overgauge.",
     "ExtensionProperties": {}
   }
 }
