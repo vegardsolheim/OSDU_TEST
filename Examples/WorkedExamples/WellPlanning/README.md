@@ -36,29 +36,10 @@ into 1 phase which has 4 BHARuns planned.
 
 <summary markdown="span">WellActivityProgram Example Record</summary>
 
-<OsduImportJSON>[WellActivityProgram Example Record](./master-data/WellActivityProgram.json)</OsduImportJSON>
+<OsduImportJSON>[WellActivityProgram Example Record, Full](./master-data/WellActivityProgram.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:master-data--WellActivityProgram:d928d59e-c58a-452e-9c2b-e1743ff7a517",
-  "kind": "osdu:wks:master-data--WellActivityProgram:1.0.0",
-  "version": 1646080456132,
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "someone@company.com"
-    ],
-    "owners": [
-      "someone@company.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "RigID": "namespace:master-data--Rig:3eb7eadb-439e-f0ed-918f-b8fbf091c75e:1646080400945",
@@ -103,29 +84,10 @@ this phase and the order in which they should be performed.
 
 <summary markdown="span">ActivityPlan Example Record</summary>
 
-<OsduImportJSON>[ActivityPlan Example Record](./master-data/ActivityPlan.json)</OsduImportJSON>
+<OsduImportJSON>[ActivityPlan Example Record, Full](./master-data/ActivityPlan.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--ActivityPlan:1ab94d56-12c1-4406-bdd4-911be2ce21ac",
-  "kind": "osdu:wks:master-data--ActivityPlan:1.0.0",
-  "version": 1635454835338,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -203,7 +165,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "74b523ea-5f0a-4192-936b-65b11b64662e"
       },
       {
-        "Name": "Construct section | 17.5 in",
+        "Name": "Construct section |\u00a017.5\u00a0in",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -219,7 +181,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "e930edeb-9cb7-4b0b-9d23-8a0e1d35de8b"
       },
       {
-        "Name": "Drill section | 30–900 ft",
+        "Name": "Drill section\u00a0|\u00a030\u2013900\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -234,7 +196,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "8377e344-ab4f-411a-b736-e865005132ff"
       },
       {
-        "Name": "Drilling run | 30–900 ft",
+        "Name": "Drilling run\u00a0|\u00a030\u2013900\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 9.144,
           "HoleDepthEnd": 274.32,
@@ -249,7 +211,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "8edbb259-e01e-4c25-afe9-b99ed1d2d376"
       },
       {
-        "Name": "Make up BHA | 0–30 ft",
+        "Name": "Make up BHA\u00a0|\u00a00\u201330\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 9.144,
           "HoleDepthEnd": 9.144,
@@ -262,7 +224,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "429ff43b-0156-4fc4-863a-b09c62149e69"
       },
       {
-        "Name": "Drill to depth | 17.5 in | 30–900 ft",
+        "Name": "Drill to depth |\u00a017.5\u00a0in\u00a0|\u00a030\u2013900\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 9.144,
           "HoleDepthEnd": 274.32,
@@ -288,7 +250,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "a77b187b-7a64-47d3-b6d0-a59320f167d0"
       },
       {
-        "Name": "Trip out to depth | 900–463.42 ft",
+        "Name": "Trip out to depth\u00a0|\u00a0900\u2013463.42\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 274.32,
@@ -301,7 +263,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "80057aa9-5800-4a86-9c04-02212c524eb1"
       },
       {
-        "Name": "Lay down BHA | 463.42–0 ft",
+        "Name": "Lay down BHA\u00a0|\u00a0463.42\u20130\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 274.32,
@@ -358,7 +320,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "c9bbf4c1-15b4-4319-a1ce-b9a808d93d35"
       },
       {
-        "Name": "Run in casing to depth | 13.625 in | 0–900 ft",
+        "Name": "Run in casing to depth | 13.625\u00a0in\u00a0|\u00a00\u2013900\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 274.32,
@@ -397,7 +359,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "bfe6944b-9a36-48d7-846c-6cde2714381a"
       },
       {
-        "Name": "Construct section | 12.25 in",
+        "Name": "Construct section |\u00a012.25\u00a0in",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -413,7 +375,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "9b83be09-b5c2-4a49-80e3-87e07453f613"
       },
       {
-        "Name": "Drill section | 900–3500 ft",
+        "Name": "Drill section\u00a0|\u00a0900\u20133500\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -428,7 +390,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "9d85ac3d-c3c9-40cf-a6fc-6fa106aa3784"
       },
       {
-        "Name": "Drilling run | 900–3500 ft",
+        "Name": "Drilling run\u00a0|\u00a0900\u20133500\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 1066.8,
@@ -443,7 +405,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "efb3865e-da7b-4c75-ba62-edd7b95c81ed"
       },
       {
-        "Name": "Make up BHA | 0–900 ft",
+        "Name": "Make up BHA\u00a0|\u00a00\u2013900\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 274.32,
@@ -456,7 +418,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "4d24df33-8da2-4af1-a0e0-add24b4d5486"
       },
       {
-        "Name": "Drill to depth | 12.25 in | 900–3500 ft",
+        "Name": "Drill to depth |\u00a012.25\u00a0in\u00a0|\u00a0900\u20133500\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 274.32,
           "HoleDepthEnd": 1066.8,
@@ -482,7 +444,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "28a68147-c5b9-480d-8bd2-e24fc7bfb6a1"
       },
       {
-        "Name": "Trip out to depth | 3500–954.49 ft",
+        "Name": "Trip out to depth\u00a0|\u00a03500\u2013954.49\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 1066.8,
@@ -495,7 +457,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "b67299e2-ccb5-409f-a93b-f4c98fead111"
       },
       {
-        "Name": "Lay down BHA | 954.49–0 ft",
+        "Name": "Lay down BHA\u00a0|\u00a0954.49\u20130\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 1066.8,
@@ -552,7 +514,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "470dc680-71e8-41cf-b092-6f579e18bed7"
       },
       {
-        "Name": "Run in casing to depth | 9.625 in | 0–3500 ft",
+        "Name": "Run in casing to depth | 9.625\u00a0in\u00a0|\u00a00\u20133500\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 1066.8,
@@ -591,7 +553,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "8468940f-b99e-4b8d-a838-63f645562d59"
       },
       {
-        "Name": "Construct section | 8.5 in",
+        "Name": "Construct section |\u00a08.5\u00a0in",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -607,7 +569,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "f996ded3-7149-4b32-85bc-79a3d48e26fb"
       },
       {
-        "Name": "Drill section | 3500–10841.12 ft",
+        "Name": "Drill section\u00a0|\u00a03500\u201310841.12\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 0.0,
           "HoleDepthEnd": 0.0,
@@ -622,7 +584,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "edffa8ae-44a3-42f7-9b37-add4eae957d6"
       },
       {
-        "Name": "Drilling run | 3500–7600 ft",
+        "Name": "Drilling run\u00a0|\u00a03500\u20137600\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 2316.48,
@@ -637,7 +599,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "4ca984f6-dd40-473d-bd78-42494c8f948e"
       },
       {
-        "Name": "Make up BHA | 0–1458.3 ft",
+        "Name": "Make up BHA\u00a0|\u00a00\u20131458.3\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 1066.8,
@@ -650,7 +612,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "10ad4145-9e34-42a6-9ed6-5e396ed51249"
       },
       {
-        "Name": "Trip in to depth | 1458.3–3500 ft",
+        "Name": "Trip in to depth\u00a0|\u00a01458.3\u20133500\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 1066.8,
@@ -663,7 +625,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "6bb8a829-ef67-4ca7-aae2-5a0149d53a37"
       },
       {
-        "Name": "Drill to depth | 8.5 in | 3500–7600 ft",
+        "Name": "Drill to depth |\u00a08.5\u00a0in\u00a0|\u00a03500\u20137600\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 1066.8,
           "HoleDepthEnd": 2316.48,
@@ -689,7 +651,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "5251a192-2550-4179-b3bd-5b1214920f61"
       },
       {
-        "Name": "Trip out to depth | 7600–1458.3 ft",
+        "Name": "Trip out to depth\u00a0|\u00a07600\u20131458.3\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 2316.48,
@@ -702,7 +664,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "ba53ac71-f2ee-411c-a357-debc1aff412d"
       },
       {
-        "Name": "Lay down BHA | 1458.3–0 ft",
+        "Name": "Lay down BHA\u00a0|\u00a01458.3\u20130\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 2316.48,
@@ -715,7 +677,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "e21d228b-ea1e-4fd0-bd75-088d6304709a"
       },
       {
-        "Name": "Drilling run | 7600–10841.12 ft",
+        "Name": "Drilling run\u00a0|\u00a07600\u201310841.12\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 3304.3748975616,
@@ -731,7 +693,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "74c7e8ac-e8ab-4a0f-ba24-39ac0f59596c"
       },
       {
-        "Name": "Make up BHA | 0–158.53 ft",
+        "Name": "Make up BHA\u00a0|\u00a00\u2013158.53\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 2316.48,
@@ -744,7 +706,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "9fcb9308-a5ac-46ed-9f42-0aca3be590ba"
       },
       {
-        "Name": "Trip in to depth | 158.53–7600 ft",
+        "Name": "Trip in to depth\u00a0|\u00a0158.53\u20137600\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 2316.48,
@@ -757,7 +719,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "ba4da7ad-308c-450f-87aa-35c1501637e6"
       },
       {
-        "Name": "Drill to depth | 8.5 in | 7600–10841.12 ft",
+        "Name": "Drill to depth |\u00a08.5\u00a0in\u00a0|\u00a07600\u201310841.12\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 2316.48,
           "HoleDepthEnd": 3304.3748975616,
@@ -783,7 +745,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "6d08451b-54df-4fca-abb8-cac405ca760c"
       },
       {
-        "Name": "Trip out to depth | 10841.12–158.53 ft",
+        "Name": "Trip out to depth\u00a0|\u00a010841.12\u2013158.53\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 3304.3748975616,
           "HoleDepthEnd": 3304.3748975616,
@@ -796,7 +758,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "82421316-1dac-42c7-b690-1cca60b2713d"
       },
       {
-        "Name": "Lay down BHA | 158.53–0 ft",
+        "Name": "Lay down BHA\u00a0|\u00a0158.53\u20130\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 3304.3748975616,
           "HoleDepthEnd": 3304.3748975616,
@@ -853,7 +815,7 @@ this phase and the order in which they should be performed.
         "ActivityID": "f3bbd347-2c12-4716-8145-0e913e29d246"
       },
       {
-        "Name": "Run in casing to depth | 7 in | 0–10841.12 ft",
+        "Name": "Run in casing to depth | 7\u00a0in\u00a0|\u00a00\u201310841.12\u00a0ft",
         "DepthRange": {
           "HoleDepthStart": 3304.3748975616,
           "HoleDepthEnd": 3304.3748975616,
@@ -896,29 +858,7 @@ this phase and the order in which they should be performed.
       "Name": "Activity Plan",
       "GenerateTime": "2021-10-28T12:54:45.2931043Z"
     }
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "HoleDepthStart",
-        "HoleDepthEnd",
-        "ActivityDepthStart",
-        "ActivityDepthEnd"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "s",
-      "persistableReference": "",
-      "propertyNames": [
-        "ProductiveTimeDuration",
-        "NonProductiveTimeDuration"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -932,29 +872,10 @@ which can be seen below.
 
 <summary markdown="span">HoleSection Example Record</summary>
 
-<OsduImportJSON>[HoleSection Example Record](./master-data/HoleSection1.json)</OsduImportJSON>
+<OsduImportJSON>[HoleSection Example Record, Full](./master-data/HoleSection1.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--HoleSection:341b6f97-8dc9-42bc-b825-0049d8753b51",
-  "kind": "osdu:wks:master-data--HoleSection:1.0.0",
-  "version": 1635454818831,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -963,17 +884,7 @@ which can be seen below.
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
     "MeasuredDepthBase": 274.32
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "Size"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -994,29 +905,10 @@ how the planned parameters are defined.
 
 <summary markdown="span">BHARun Example Record</summary>
 
-<OsduImportJSON>[BHARun Example Record](./master-data/BHARun1.json)</OsduImportJSON>
+<OsduImportJSON>[BHARun Example Record, Full](./master-data/BHARun1.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--BHARun:4ca984f6-dd40-473d-bd78-42494c8f948e",
-  "kind": "osdu:wks:master-data--BHARun:1.0.0",
-  "version": 1635454824301,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -1232,12 +1124,12 @@ how the planned parameters are defined.
               "Point": [
                 {
                   "ObservationMeasuredDepth": 1066.8,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -1245,12 +1137,12 @@ how the planned parameters are defined.
                 },
                 {
                   "ObservationMeasuredDepth": 2316.48,
-                  "Value": 8.466666666666668E-4,
+                  "Value": 0.0008466666666666668,
                   "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                   "PointsSources": [
                     {
                       "Name": "Manual Input",
-                      "Value": 8.466666666666668E-4,
+                      "Value": 0.0008466666666666668,
                       "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
                       "Description": "Batch Input"
                     }
@@ -1513,59 +1405,7 @@ how the planned parameters are defined.
       }
     ],
     "HoleSectionID": "namespace:master-data--HoleSection:da97410e-b8fb-447e-848b-dbe88ca442b3:1635454823310"
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "RunStartHoleMeasuredDepth",
-        "RunEndHoleMeasuredDepth",
-        "ObservationMeasuredDepth"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "J",
-      "persistableReference": "",
-      "propertyNames": [
-        "Value"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "rad/s",
-      "persistableReference": "",
-      "propertyNames": [
-        "Value"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m/s",
-      "persistableReference": "",
-      "propertyNames": [
-        "Value"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "N",
-      "persistableReference": "",
-      "propertyNames": [
-        "Value"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m3/s",
-      "persistableReference": "",
-      "propertyNames": [
-        "Value"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -1584,29 +1424,10 @@ found below.
 
 <summary markdown="span">FluidsProgram Example Record</summary>
 
-<OsduImportJSON>[FluidsProgram Example Record](./master-data/FluidsProgram1.json)</OsduImportJSON>
+<OsduImportJSON>[FluidsProgram Example Record, Full](./master-data/FluidsProgram1.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--FluidsProgram:5e053ae4-f03b-438e-bcfd-2a57d7665932",
-  "kind": "osdu:wks:master-data--FluidsProgram:1.0.0",
-  "version": 1635454822815,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -1656,8 +1477,8 @@ found below.
                 "max": 80.0
               },
               "hthpFluidLoss": {
-                "min": 2.222222222222224E-9,
-                "max": 3.8888888888888926E-9
+                "min": 2.222222222222224e-09,
+                "max": 3.8888888888888926e-09
               },
               "electricalStability": {
                 "min": 500.0,
@@ -1788,98 +1609,7 @@ found below.
         }
       ]
     }
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "IntervalTopMeasuredDepth",
-        "IntervalBaseMeasuredDepth",
-        "startMd",
-        "endMd",
-        "md"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "K",
-      "persistableReference": "",
-      "propertyNames": [
-        "suctionTemperature",
-        "weightReferenceTemperature"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "kg/m3",
-      "persistableReference": "",
-      "propertyNames": [
-        "recommendation",
-        "min",
-        "max",
-        "minConcentration",
-        "maxConcentration"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "%",
-      "persistableReference": "",
-      "propertyNames": [
-        "recommendation",
-        "min",
-        "max",
-        "solidsControlEfficiencyPc",
-        "washoutCoefficientPc",
-        "targetDrilledSolidsPc",
-        "drilledSolidsFromPlantPc",
-        "drilledSolidsFromPreviousSectionPc"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m3/s",
-      "persistableReference": "",
-      "propertyNames": [
-        "min",
-        "max"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "V",
-      "persistableReference": "",
-      "propertyNames": [
-        "min",
-        "max"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "Euc",
-      "persistableReference": "",
-      "propertyNames": [
-        "cuttingsDensity"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m3",
-      "persistableReference": "",
-      "propertyNames": [
-        "surfaceActiveVolume",
-        "fluidVolumeFromPlant",
-        "fluidVolumeFromPreviousSection",
-        "contingencyVolume",
-        "sandTraps",
-        "surfaceLinesVolume",
-        "dilutionVolume",
-        "fluidLosses"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -1894,29 +1624,10 @@ can be found below.
 
 <summary markdown="span">GeometricTargetSet Example Record</summary>
 
-<OsduImportJSON>[GeometricTargetSet Example Record](./master-data/GeometricTargetSet.json)</OsduImportJSON>
+<OsduImportJSON>[GeometricTargetSet Example Record, Full](./master-data/GeometricTargetSet.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a",
-  "kind": "osdu:wks:master-data--GeometricTargetSet:1.0.0",
-  "version": 1635454828841,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -2096,29 +1807,10 @@ has been performed by one rig and the rig object can be found below.
 
 <summary markdown="span">Rig Example Record</summary>
 
-<OsduImportJSON>[Rig Example Record](./master-data/Rig.json)</OsduImportJSON>
+<OsduImportJSON>[Rig Example Record, Full](./master-data/Rig.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--Rig:3eb7eadb-439e-f0ed-918f-b8fbf091c75e",
-  "kind": "osdu:wks:master-data--Rig:1.0.0",
-  "version": 1635454817766,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "TypeRig": "namespace:reference-data--RigType:land:",
@@ -2144,34 +1836,7 @@ has been performed by one rig and the rig object can be found below.
       "NumThrusters": 0.0,
       "Azimuthing": false
     }
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "HTDerrick"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "N",
-      "persistableReference": "",
-      "propertyNames": [
-        "RatingHkld",
-        "WTBlock"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "J",
-      "persistableReference": "",
-      "propertyNames": [
-        "RatingTqRotSys"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -2187,29 +1852,10 @@ found below.
 
 <summary markdown="span">Risk Example Record</summary>
 
-<OsduImportJSON>[Risk Example Record](./master-data/Risk.json)</OsduImportJSON>
+<OsduImportJSON>[Risk Example Record, Full](./master-data/Risk.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:master-data--Risk:537ec368-cef4-454b-a735-29ea839b0a75",
-  "kind": "osdu:wks:master-data--Risk:1.0.0",
-  "version": 1646080452191,
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "someone@company.com"
-    ],
-    "owners": [
-      "someone@company.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1646080398012",
@@ -2228,27 +1874,7 @@ found below.
     "Name": "Top drive failure",
     "RiskStartDepth": 0.0,
     "RiskEndDepth": 0.0
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "dimensionless",
-      "persistableReference": "",
-      "propertyNames": [
-        "ResidualSeverity",
-        "ResidualProbability"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "RiskStartDepth",
-        "RiskEndDepth"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -2263,29 +1889,10 @@ sections, Start and End depths, Survey Company, Tool Type etc. can be seen at th
 
 <summary markdown="span">SurveyProgram Example Record</summary>
 
-<OsduImportJSON>[SurveyProgram Example Record](./master-data/SurveyProgram.json)</OsduImportJSON>
+<OsduImportJSON>[SurveyProgram Example Record, Full](./master-data/SurveyProgram.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--SurveyProgram:sp_4b44b41a-6373-5373-8971-e16c99ec34f0",
-  "kind": "osdu:wks:master-data--SurveyProgram:1.0.0",
-  "version": 1635454828206,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -2302,19 +1909,7 @@ sections, Start and End depths, Survey Company, Tool Type etc. can be seen at th
         "SurveySectionExistenceKind": "actual"
       }
     ]
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "StartMeasuredDepth",
-        "EndMeasuredDepth",
-        "FrequencyMx"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -2328,29 +1923,10 @@ place. An example WellboreArchitecture file can be found below.
 
 <summary markdown="span">WellboreArchitecture Example Record</summary>
 
-<OsduImportJSON>[WellboreArchitecture Example Record](./master-data/WellboreArchitecture.json)</OsduImportJSON>
+<OsduImportJSON>[WellboreArchitecture Example Record, Full](./master-data/WellboreArchitecture.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--WellboreArchitecture:wa_bfa6c73d-4b12-4980-be91-80ce7cdb3291",
-  "kind": "osdu:wks:master-data--WellboreArchitecture:1.0.0",
-  "version": 1635454826101,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -2375,29 +1951,10 @@ An example WellboreMarkerSet can be found below.
 
 <summary markdown="span">WellboreMarkerSet Example Record</summary>
 
-<OsduImportJSON>[WellboreMarkerSet Example Record](./work-product-component/WellboreMarkerSet.json)</OsduImportJSON>
+<OsduImportJSON>[WellboreMarkerSet Example Record, Full](./work-product-component/WellboreMarkerSet.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
-  "version": 1635454827754,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
@@ -2451,17 +2008,7 @@ An example WellboreMarkerSet can be found below.
         "MarkerSubSeaVerticalDepth": 2111.3496
       }
     ]
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "MarkerSubSeaVerticalDepth"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -2486,29 +2033,10 @@ worked example of this class can be found below.
 
 <summary markdown="span">WellPlanningWell Example Record</summary>
 
-<OsduImportJSON>[WellPlanningWell Example Record](./master-data/WellPlanningWell.json)</OsduImportJSON>
+<OsduImportJSON>[WellPlanningWell Example Record, Full](./master-data/WellPlanningWell.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57",
-  "kind": "osdu:wks:master-data--WellPlanningWell:1.0.0",
-  "version": 1635454816060,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "Name": "Jorge_Well-01",
@@ -2572,18 +2100,7 @@ worked example of this class can be found below.
         }
       ]
     }
-  },
-  "meta": [
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "",
-      "propertyNames": [
-        "GroundElevation",
-        "VerticalMeasurement"
-      ]
-    }
-  ]
+  }
 }
 ```
 </details>
@@ -2599,29 +2116,10 @@ below.
 
 <summary markdown="span">WellPlanningWellbore Example Record</summary>
 
-<OsduImportJSON>[WellPlanningWellbore Example Record](./master-data/WellPlanningWellbore.json)</OsduImportJSON>
+<OsduImportJSON>[WellPlanningWellbore Example Record, Full](./master-data/WellPlanningWellbore.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "osdu:master-data--WellPlanningWellbore:wp_wellbore_bfa6c73d-4b12-4980-be91-80ce7cdb3291",
-  "kind": "osdu:wks:master-data--WellPlanningWellbore:1.0.0",
-  "version": 1635454817166,
-  "legal": {
-    "legaltags": [
-      "slb-osdu-dev-sis-internal-hq-public-usa-dataset-1"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ]
-  },
-  "acl": {
-    "viewers": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ],
-    "owners": [
-      "data.default.viewers@slb-osdu-dev-sis-internal-hq.enterprisedata.cloud.slb-ds.com"
-    ]
-  },
   "data": {
     "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
     "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
