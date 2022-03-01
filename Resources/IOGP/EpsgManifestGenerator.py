@@ -329,14 +329,16 @@ class DesiredCatalog(object):
         for crs in self.crs_s:
             cid = crs.code()
             if cid is not None:
-                wkt = self.wkt_look_up.look_up_crs(cid).get(EsriWkt.EsriWkt.WKT)
-                if wkt:
+                if wkt := self.wkt_look_up.look_up_crs(cid).get(
+                        EsriWkt.EsriWkt.WKT
+                ):
                     crs.set_wkt(wkt)
         for trf in self.trf_s:
             cid = trf.code()
             if cid is not None:
-                wkt = self.wkt_look_up.look_up_trf(cid).get(EsriWkt.EsriWkt.WKT)
-                if wkt:
+                if wkt := self.wkt_look_up.look_up_trf(cid).get(
+                        EsriWkt.EsriWkt.WKT
+                ):
                     trf.set_wkt(wkt)
 
 
@@ -425,17 +427,17 @@ class GeoRepository(object):
         'Accept': 'application/json'
     }
     GEO_CRS_2D = 'geographic 2D'
+    GEO_CRS_3D = 'geographic 3D'
     TYPE_LOOKUP = {'projected': 'ProjectedCoordRefSystem',
                    GEO_CRS_2D: 'GeodeticCoordRefSystem',
-                   'geographic 3D': 'GeodeticCoordRefSystem',
+                   GEO_CRS_3D: 'GeodeticCoordRefSystem',
                    'geocentric': 'GeodeticCoordRefSystem',
                    'vertical': 'VerticalCoordRefSystem'}
     ENUM_LOOKUP = {'projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
                    'dynamic projected': CoordinateReferenceSystem.CRSType.PROJECTED_CRS,
-                   GEO_CRS_2D
-                   : CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   GEO_CRS_2D: CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'dynamic geographic 2D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
-                   'geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
+                   GEO_CRS_3D: CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'dynamic geographic 3D': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'dynamic geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
@@ -613,6 +615,7 @@ class EpsgManifestGenerator(object):
     CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
     TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.0.0.xlsx']
     TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.0.0.json']
+    WKT_LOOKUP = [ROOT, 'EPSG', 'WKT_LookUp']
     CODE_SPACE = 'EPSG'
     CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
@@ -665,6 +668,9 @@ class EpsgManifestGenerator(object):
         arguments = parser.parse_args()
         self.eb_crs_name = arguments.ebcrsname
         self.esri = EsriWkt.EsriWkt()
+        if arguments.check:
+            self.__parse_epsg_wkt_workbook()
+            self.__create_validation_dataset()
         self.desired_catalog = DesiredCatalog(self.__set_crs_list(arguments.source), self.esri)
         self.units = UnitOfMeasures()
         GeoRepository.set_url(arguments.url)
@@ -696,13 +702,94 @@ class EpsgManifestGenerator(object):
             self.__transfer_to_trf_workbook()
         self.__report_last_change()
 
+    def __create_validation_dataset(self):
+        r_path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'ExpectedResults.json')
+        path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.json')
+        validation_info = []
+        epsg_wkts = {}
+        for item in Constants.load_json(path):
+            code = item['code']
+            if code not in epsg_wkts:
+                epsg_wkts[code] = item
+            else:
+                print('ooops')
+        internal_manifest_path = [EpsgManifestGenerator.ROOT, Constants.MANIFESTS,
+                                  Constants.REF_DATA]
+        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.0.0.json')
+        records = Constants.load_json(path).get(Constants.REFERENCE_DATA)
+        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.0.0.json')
+        records.extend(Constants.load_json(path).get(Constants.REFERENCE_DATA))
+        results = Constants.load_json(r_path)
+        for record in records:
+            data = record['data']
+            item_type = data.get('CoordinateReferenceSystemType', 'Transformation')
+            code = data['Code']
+            kind = data.get('Kind', '')
+            name = data['Name']
+            if item_type == 'BoundCRS' or code not in epsg_wkts or kind in ['geocentric', 'geographic 3D']:
+                continue
+            longitude, latitude = self.__center_point(data['PreferredUsage']['Extent'])
+            epsg_wkt = epsg_wkts[code]
+            esri_wkt = self.__get_esri_wkt(item_type, code)
+            one = {'code': code, 'name': name,
+                   'epsg_wkt': epsg_wkt['wkt'], 'esri_wkt': esri_wkt,
+                   'longitude': longitude, 'latitude': latitude}
+            if code in results:
+                x = results[code][0]
+                y = results[code][1]
+                if esri_wkt.startswith('GEOGTRAN'):
+                    one['to_longitude'] = x
+                    one['to_latitude'] = y
+                else:
+                    one['to_x'] = x
+                    one['to_y'] = y
+            validation_info.append(one)
+        Constants.save_json(os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'Validation.json'), validation_info)
+
+    def __get_esri_wkt(self, item_type: str, code: str) -> Union[str, None]:
+        if item_type == 'Transformation':
+            return self.esri.LOOKUP_TRF.get(code, {}).get('wkt')
+        return self.esri.LOOKUP_CRS.get(code, {}).get('wkt')
+
+    @staticmethod
+    def __center_point(extent: dict) -> Tuple[float, float]:
+        longitude = 0.5 * (extent['BoundingBoxEastBoundLongitude'] + extent['BoundingBoxWestBoundLongitude'])
+        latitude = 0.5 * (extent['BoundingBoxNorthBoundLatitude'] + extent['BoundingBoxSouthBoundLatitude'])
+        if extent['BoundingBoxEastBoundLongitude'] < extent['BoundingBoxWestBoundLongitude']:
+            print('Anti-meridian box found for {}'.format(extent.get('Name', '?')))
+            longitude = 0.5 * (extent['BoundingBoxEastBoundLongitude'] + 360 + extent['BoundingBoxWestBoundLongitude'])
+            if longitude >= 360:
+                longitude -= 360
+        return longitude, latitude
+
+    def __parse_epsg_wkt_workbook(self):
+        path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.xlsx')
+        items = []
+        wb = openpyxl.load_workbook(filename=path, data_only=True)
+        for sheet_name in wb.sheetnames:
+            sheet = wb[sheet_name]
+            for row in sheet:
+                code = ''
+                wkt = ''
+                for i, cell in enumerate(row):
+                    v = str(str(cell.value).strip())
+                    if i == 0:
+                        code = v
+                    elif i == 1:
+                        wkt = v
+                    else:
+                        break
+                if wkt != '' and code != '':
+                    items.append({'code': code, 'wkt': wkt})
+        Constants.save_json(os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'CRS_CT_list.json'), items)
+
     def __process_desired_catalog(self):
         self.total = self.desired_catalog.total_count
         self.__create_desired_crs_s(GeoRepository.GEO_CRS_2D)
         self.__create_desired_crs_s()
         self.__create_desired_trf_s()
         self.__create_desired_eb_crs_s()
-        self.__save_crs_manifest()  # save any cached changes
+        self.__save_crs_manifest()  # save any cached changes'
         self.__save_trf_manifest()  # save any cached changes
 
     def __create_desired_crs_s(self, kind=''):
@@ -712,7 +799,7 @@ class EpsgManifestGenerator(object):
                 continue
             if item.kind() is not None and item.code() is not None:
                 self.crs = None
-                if item.kind() == kind or item.kind() != kind and kind == '':
+                if item.kind() == kind or item.kind() != kind == '':
                     self.crs = item.code()
                     self.__process_one_crs_or_ct()
 
@@ -800,7 +887,7 @@ class EpsgManifestGenerator(object):
             for key, value in data.items():
                 ctx = copy.deepcopy(context)
                 if isinstance(value, list):
-                    ctx.append(key + '[]')
+                    ctx.append(f'{key}[]')
                 else:
                     ctx.append(key)
                 EpsgManifestGenerator.__fill_one_record(ctx, value, record)
@@ -822,10 +909,7 @@ class EpsgManifestGenerator(object):
             record[key] = value
 
     def __get_catalog_item_name(self, cat_id: str) -> str:
-        record = self.__catalog_look_up(cat_id)
-        if record:
-            return record.name
-        return 'error'
+        return record.name if (record := self.__catalog_look_up(cat_id)) else 'error'
 
     @staticmethod
     def __load_crs_manifest() -> dict:
@@ -1436,13 +1520,11 @@ class EpsgManifestGenerator(object):
             return item_id
         return None
 
-    def __catalog_look_up(self, cat_id: str) -> \
-            Union[CoordinateReferenceSystem.CoordinateReferenceSystem,
-                  CoordinateTransformation.CoordinateTransformation,
-                  CoordinateTransformation.ConcatenatedTransformation, None]:
+    def __catalog_look_up(self, cat_id: str) -> Union[CoordinateReferenceSystem.CoordinateReferenceSystem,
+                                                      CoordinateTransformation.CoordinateTransformation,
+                                                      CoordinateTransformation.ConcatenatedTransformation, None]:
         result = None
-        if cat_id.endswith(':'):
-            cat_id = cat_id[:-1]  # strip the colon
+        cat_id = cat_id.removesuffix(':')
         if cat_id.startswith(Constants.SRN_NAMESPACE_PREFIX):
             if 'CoordinateReferenceSystem' in cat_id:
                 cat_id = cat_id.split('reference-data--CoordinateReferenceSystem:')[-1]
@@ -1522,7 +1604,7 @@ class UnitOfMeasures(object):
         if code is not None:
             try_me = self.unit_catalog.get(code)
             if try_me is None:
-                try_me = self.unit_catalog.get(code + 'a')
+                try_me = self.unit_catalog.get(f'{code}a')
             if try_me is not None:
                 return try_me.get('id')
         return None

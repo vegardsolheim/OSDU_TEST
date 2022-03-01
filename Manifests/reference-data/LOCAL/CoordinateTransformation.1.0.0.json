@@ -4372,116 +4372,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EPSG::1123",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Accuracy": 6.0,
-        "Code": "1123",
-        "CodeAsNumber": 1123,
-        "CodeSpace": "EPSG",
-        "CoordTfmVersion": "DMA-Idn Sumatra",
-        "ID": "EPSG::1123",
-        "InactiveIndicator": true,
-        "Method": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 9603
-          },
-          "Name": "Geocentric translations (geog2D domain)"
-        },
-        "Name": "Batavia to WGS 84 (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1123\"},\"name\":\"Batavia_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Batavia_To_WGS_1984\\\",GEOGCS[\\\"GCS_Batavia\\\",DATUM[\\\"D_Batavia\\\",SPHEROID[\\\"Bessel_1841\\\",6377397.155,299.1528128]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-377.0],PARAMETER[\\\"Y_Axis_Translation\\\",681.0],PARAMETER[\\\"Z_Axis_Translation\\\",-50.0],OPERATIONACCURACY[6.0],AUTHORITY[\\\"EPSG\\\",1123]]\"}",
-        "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 8044
-          },
-          "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1355
-            },
-            "BoundingBoxEastBoundLongitude": 106.13,
-            "BoundingBoxNorthBoundLatitude": 5.97,
-            "BoundingBoxSouthBoundLatitude": -5.99,
-            "BoundingBoxWestBoundLongitude": 95.16,
-            "Name": "Indonesia - Sumatra"
-          },
-          "Name": "Indonesia - Sumatra",
-          "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1160
-            },
-            "Name": "Military survey."
-          }
-        },
-        "RevisionDate": "2014-11-19T00:00:00+00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4211
-          },
-          "Name": "Batavia",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4211:"
-        },
-        "TargetCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4326
-          },
-          "Name": "WGS 84",
-          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
-        },
-        "Usages": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 8044
-            },
-            "Extent": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1355
-              },
-              "BoundingBoxEastBoundLongitude": 106.13,
-              "BoundingBoxNorthBoundLatitude": 5.97,
-              "BoundingBoxSouthBoundLatitude": -5.99,
-              "BoundingBoxWestBoundLongitude": 95.16,
-              "Name": "Indonesia - Sumatra"
-            },
-            "Name": "Indonesia - Sumatra",
-            "Scope": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1160
-              },
-              "Name": "Military survey."
-            }
-          }
-        ],
-        "Variant": 1,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 2d956fa7.",
-        "CommitDate": "2022-01-29T17:13:55+01:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EPSG::1813",
       "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
       "acl": {
@@ -14150,7 +14040,7 @@
           "Name": "Coordinate Frame rotation (geog2D domain)"
         },
         "Name": "GDA94 to GDA2020 (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8048\"},\"name\":\"Egypt_1907_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Egypt_1907_To_WGS_1984\\\",GEOGCS[\\\"GCS_Egypt_1907\\\",DATUM[\\\"D_Egypt_1907\\\",SPHEROID[\\\"Helmert_1906\\\",6378200.0,298.3]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-130.0],PARAMETER[\\\"Y_Axis_Translation\\\",110.0],PARAMETER[\\\"Z_Axis_Translation\\\",-13.0],OPERATIONACCURACY[11.0],AUTHORITY[\\\"EPSG\\\",8048]]\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8048\"},\"name\":\"GDA94 to GDA2020 (1)\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"GDA94 to GDA2020 (1)\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6283\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4283\\\"]],GEOGCS[\\\"GDA2020\\\",DATUM[\\\"GDA2020\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433],AUTHORITY[\\\"EPSG\\\",7844]],METHOD[\\\"Coordinate_Frame\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.06155],PARAMETER[\\\"Y_Axis_Translation\\\",-0.01087],PARAMETER[\\\"Z_Axis_Translation\\\",-0.04019],PARAMETER[\\\"X_Axis_Rotation\\\",-0.0394924],PARAMETER[\\\"Y_Axis_Rotation\\\",-0.0327221],PARAMETER[\\\"Z_Axis_Rotation\\\",-0.0328979],PARAMETER[\\\"Scale_Difference\\\",-9.994],AUTHORITY[\\\"EPSG\\\",\\\"8048\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -14221,8 +14111,8 @@
           }
         ],
         "Variant": 1,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9f75abb5.",
+        "CommitDate": "2022-02-20T14:36:20+01:00"
       }
     },
     {
@@ -15671,9 +15561,9 @@
         "Method": {
           "AuthorityCode": {
             "Authority": "EPSG",
-            "Code": 9606
+            "Code": 9607
           },
-          "Name": "Position Vector transformation (geog2D domain)"
+          "Name": "Coordinate Frame rotation (geog2D domain)"
         },
         "Name": "Hong Kong 1980 to WGS 84 (1)",
         "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1825\"},\"name\":\"Hong_Kong_1980_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Hong_Kong_1980_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_Hong_Kong_1980\\\",DATUM[\\\"D_Hong_Kong_1980\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-162.619],PARAMETER[\\\"Y_Axis_Translation\\\",-276.959],PARAMETER[\\\"Z_Axis_Translation\\\",-161.764],PARAMETER[\\\"X_Axis_Rotation\\\",0.067753],PARAMETER[\\\"Y_Axis_Rotation\\\",-2.243649],PARAMETER[\\\"Z_Axis_Rotation\\\",-1.158827],PARAMETER[\\\"Scale_Difference\\\",-1.094246],OPERATIONACCURACY[1.0],AUTHORITY[\\\"EPSG\\\",1825]]\"}",
@@ -15702,7 +15592,7 @@
             "Name": "(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences."
           }
         },
-        "RevisionDate": "2020-03-14T00:00:00+00:00",
+        "RevisionDate": "2022-01-21T00:00:00+00:00",
         "SourceCRS": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -15747,8 +15637,8 @@
           }
         ],
         "Variant": 1,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 0c236022.",
+        "CommitDate": "2022-02-16T12:45:27+01:00"
       }
     },
     {
@@ -21039,7 +20929,7 @@
           "Name": "Geocentric translations (geog2D domain)"
         },
         "Name": "Merchich to WGS 84 (1)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1166\"},\"name\":\"Merchich_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Merchich_To_WGS_1984\\\",GEOGCS[\\\"GCS_Merchich\\\",DATUM[\\\"D_Merchich\\\",SPHEROID[\\\"Clarke_1880_IGN\\\",6378249.2,293.4660212936265]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Grad\\\",0.01570796326794897]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",31.0],PARAMETER[\\\"Y_Axis_Translation\\\",146.0],PARAMETER[\\\"Z_Axis_Translation\\\",47.0],OPERATIONACCURACY[7.0],AUTHORITY[\\\"EPSG\\\",1166]]\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1166\"},\"name\":\"Merchich_To_WGS_1984-OSDU\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Merchich_To_WGS_1984-OSDU\\\",GEOGCS[\\\"GCS_Merchich_Degree\\\",DATUM[\\\"D_Merchich\\\",SPHEROID[\\\"Clarke_1880_IGN\\\",6378249.2,293.4660212936265]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",31.0],PARAMETER[\\\"Y_Axis_Translation\\\",146.0],PARAMETER[\\\"Z_Axis_Translation\\\",47.0],OPERATIONACCURACY[7.0],AUTHORITY[\\\"EPSG\\\",1166]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -21110,8 +21000,8 @@
           }
         ],
         "Variant": 1,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 0c236022.",
+        "CommitDate": "2022-02-16T12:45:27+01:00"
       }
     },
     {
@@ -27542,116 +27432,6 @@
         "Variant": 5,
         "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
         "CommitDate": "2021-12-13T13:08:21+01:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--CoordinateTransformation:EPSG::15871",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Accuracy": 5.0,
-        "Code": "15871",
-        "CodeAsNumber": 15871,
-        "CodeSpace": "EPSG",
-        "CoordTfmVersion": "IGN-Irq",
-        "ID": "EPSG::15871",
-        "InactiveIndicator": true,
-        "Method": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 9603
-          },
-          "Name": "Geocentric translations (geog2D domain)"
-        },
-        "Name": "Nahrwan 1967 to WGS 84 (6)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15871\"},\"name\":\"Nahrwan_1967_To_WGS_1984_6\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Nahrwan_1967_To_WGS_1984_6\\\",GEOGCS[\\\"GCS_Nahrwan_1967\\\",DATUM[\\\"D_Nahrwan_1967\\\",SPHEROID[\\\"Clarke_1880_RGS\\\",6378249.145,293.465]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-242.2],PARAMETER[\\\"Y_Axis_Translation\\\",-144.9],PARAMETER[\\\"Z_Axis_Translation\\\",370.3],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15871]]\"}",
-        "PreferredUsage": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 11882
-          },
-          "Extent": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 3625
-            },
-            "BoundingBoxEastBoundLongitude": 48.61,
-            "BoundingBoxNorthBoundLatitude": 37.39,
-            "BoundingBoxSouthBoundLatitude": 29.06,
-            "BoundingBoxWestBoundLongitude": 38.79,
-            "Name": "Iraq - onshore"
-          },
-          "Name": "Iraq - onshore",
-          "Scope": {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 1136
-            },
-            "Name": "Oil and gas exploration and production."
-          }
-        },
-        "RevisionDate": "2012-01-21T00:00:00+00:00",
-        "SourceCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4270
-          },
-          "Name": "Nahrwan 1967",
-          "SourceCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4270:"
-        },
-        "TargetCRS": {
-          "AuthorityCode": {
-            "Authority": "EPSG",
-            "Code": 4326
-          },
-          "Name": "WGS 84",
-          "TargetCRSID": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
-        },
-        "Usages": [
-          {
-            "AuthorityCode": {
-              "Authority": "EPSG",
-              "Code": 11882
-            },
-            "Extent": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 3625
-              },
-              "BoundingBoxEastBoundLongitude": 48.61,
-              "BoundingBoxNorthBoundLatitude": 37.39,
-              "BoundingBoxSouthBoundLatitude": 29.06,
-              "BoundingBoxWestBoundLongitude": 38.79,
-              "Name": "Iraq - onshore"
-            },
-            "Name": "Iraq - onshore",
-            "Scope": {
-              "AuthorityCode": {
-                "Authority": "EPSG",
-                "Code": 1136
-              },
-              "Name": "Oil and gas exploration and production."
-            }
-          }
-        ],
-        "Variant": 6,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 2d956fa7.",
-        "CommitDate": "2022-01-29T17:13:55+01:00"
       }
     },
     {
