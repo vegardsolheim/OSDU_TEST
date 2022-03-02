@@ -2,7 +2,7 @@
 
 # Usage of `work-product-component--WellLog:1.2.0`
 
-The example datasets (no_15!9-f-11_b_LWD85section_LAS2 and no_15!9-f-11_b_LWD85section_LAS3 LAS files) used in this
+The dataset examples (no_15!9-f-11_b_LWD85section_LAS2 and no_15!9-f-11_b_LWD85section_LAS3 LAS files) used in this
 documentation are based on the [Volve field data village](https://data.equinor.com/) (courtesy of Equinor) to
 demonstrate the new capabilities in
 [WellLog:1.2.0](../../../E-R/work-product-component/WellLog.1.2.0.md).
@@ -16,8 +16,8 @@ There could be different types of measurements in a WellLog dataset, such as in 
 
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
-For simplification purpose, we use the Continuous Set measurements type, which are exemplified in Curves **ABDC10M**, **
-ABDC11M**, and **ABDC12M** out of Well **NO_15/9-F-11_B** in the Volve LAS WellLog dataset example.
+For simplification purpose, we use the Continuous Set measurements type, which are exemplified in ~Curves **ABDC10M**, 
+**ABDC11M**, and **ABDC12M** out of the Well **NO_15/9-F-11_B** in the Volve LAS dataset examples.
 
 ![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
 
