@@ -427,7 +427,9 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
    2. A new minor version of FluidsReport is created to add optional property `data.Fluid[].BrandName`, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
       1. `master-data`
           1. [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md)
-   3. WorkedExample records update for `osdu:wks:master-data--BHARun:1.0.0`, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--Risk:1.0.0`, `osdu:wks:master-data--WellActivityProgram:1.0.0`. 
+   3. WorkedExample records update for `osdu:wks:master-data--BHARun:1.0.0` with `data.HoleSectionID` relationship, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--Risk:1.0.0`, `osdu:wks:master-data--WellActivityProgram:1.0.0`. 
+   4. Mark numeric properties subject to Frame of Reference treatment with `x-osdu-frame-of-reference` for `osdu:wks:master-data--BHARun:1.0.0`.
+   5. Add data.VirtualProperties.DefaultName priority for `osdu:wks:master-data--FluidsReport:1.0.0`, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--OperationsReport:1.0.0`.
 4. **Reference Values**
    1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
