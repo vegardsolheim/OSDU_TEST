@@ -18,9 +18,9 @@ For examples of how these objects are represented within OSDU, here are some pop
   
 <details>
 
-<summary markdown="span"><code>master-data--BHARun:1.0.0</code> with relationship to <code>HoleSection</code> Example Record</summary>
+<summary markdown="span"><code>master-data--BHARun:1.0.0</code> with <code>data.HoleSectionID</code> relationship Example Record</summary>
 
-<OsduImportJSON>[`master-data--BHARun:1.0.0` with relationship to `HoleSection`, Full](./master-data/BHARun-with-HoleSection.json#only.data.HoleSectionID)</OsduImportJSON>
+<OsduImportJSON>[`master-data--BHARun:1.0.0` with `data.HoleSectionID` relationship, Full](./master-data/BHARun-with-HoleSection.json#only.data.HoleSectionID)</OsduImportJSON>
 
 ```json
 {
@@ -33,9 +33,9 @@ For examples of how these objects are represented within OSDU, here are some pop
 
 <details>
 
-<summary markdown="span"><code>master-data--FluidsReport:1.0.0</code> with <code>BrandName</code> Property Example Record</summary>
+<summary markdown="span"><code>master-data--FluidsReport:1.0.0</code> with <code>data.Fluid[].BrandName</code> Property Example Record</summary>
 
-<OsduImportJSON>[`master-data--FluidsReport:1.1.0` with `BrandName` Property, Full](./master-data/FluidsReport.1.1.0.json#only.data.Fluid[0].BrandName)</OsduImportJSON>
+<OsduImportJSON>[`master-data--FluidsReport:1.1.0` with `data.Fluid[].BrandName` Property, Full](./master-data/FluidsReport.1.1.0.json#only.data.Fluid[0].BrandName)</OsduImportJSON>
 
 ```json
 {
