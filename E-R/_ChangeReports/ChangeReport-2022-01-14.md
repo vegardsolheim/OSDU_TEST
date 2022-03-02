@@ -433,6 +433,7 @@
 |&rarr; [`osdu:wks:work-product-component--VelocityModeling:1.0.0`](../work-product-component/VelocityModeling.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.0.0`](../work-product-component/WellLog.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellLog:1.1.0`](../work-product-component/WellLog.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](../work-product-component/WellLog.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0`](../work-product-component/WellboreMarkerSet.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../work-product-component/WellboreMarkerSet.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0`](../work-product-component/WellboreTrajectory.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -471,7 +472,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: Different array length; current schema 0, baseline 2|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 14**
+**Number of new Schemas: 15**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -489,3 +490,4 @@
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.0.0`](../work-product-component/SeismicFault.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../work-product-component/SeismicHorizon.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](../work-product-component/UnsealedSurfaceFramework.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](../work-product-component/WellLog.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
