@@ -12,7 +12,7 @@ There could be different types of Sampling / Interpolation Method in a WellLog d
 - **Continuous Logs** (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
 - **Point Sets** (teal-colored callout in picture), e.g. Core Grain Density, Core Permeability, Core Porosity, Formation
   Pressure, Formation Pressure Mobility.
-- **Interval** (red-colored callout in picture), e.g. Core Section Intervals, Zonation.
+- **Interval Sets** (red-colored callout in picture), e.g. Core Section Intervals, Zonation.
 
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
