@@ -17,7 +17,7 @@ There could be different types of measurements in a WellLog dataset, such as fro
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
 For simplification purpose, we use the Continuous Set measurements type, which are exemplified in ~Curves **ABDC10M**, 
-**ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve LAS dataset examples.
+**ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset examples.
 
 ![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
 
@@ -45,12 +45,12 @@ Issue [# 302](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-prod
 - boolean
 
 In [no_15!9-f-11_b_LWD85section_LAS3 (**LAS 3.0**, truncated)](datasets/no_15!9-f-11_b_LWD85section_LAS3_truncated.las)
-Volve LAS dataset example, the below Curves are indicated as `float` (**F**
+Volve field LAS dataset example, the below Curves are indicated as `float` (**F**
 inside a matched set of {} braces).
 
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
-For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** with `float` data format indicator in the Volve LAS 3.0
+For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** with `float` data format indicator in the Volve field LAS 3.0
 dataset example, please find below highlighting, for each Curve example, the corresponding JSON schema fragment
 with `CurveSampleTypeID` = `float`.
 
@@ -148,7 +148,7 @@ Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
 
-For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve LAS 3.0 dataset example, please find below
+For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve field LAS 3.0 dataset example, please find below
 highlighting, for each Curve example, the corresponding JSON schema fragment with `CurveDescription` and `CurveUnit`
 information as well.
 
@@ -263,7 +263,7 @@ section of a LAS file. Log remarks are however not required in a log format file
 LogRemarks are commonly used to describe the external factors affecting the response, resolution, quality, accuracy and
 precision of one or several log curves or measurements, typically over a specified well interval.
 
-Below is JSON schema fragment example having `LogRemark` in the Volve LAS 2.0 dataset example.
+Below is JSON schema fragment example having `LogRemark` in the Volve field LAS 2.0 dataset example.
 
 <details>
 
