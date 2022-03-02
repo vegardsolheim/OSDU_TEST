@@ -4,7 +4,7 @@
 
 Migrating  [`osdu:wks:master-data--FluidsReport:1.0.0`](../../../E-R/master-data/FluidsReport.1.0.0.md)
 to [`osdu:wks:master-data--FluidsReport:1.1.0`](../../../E-R/master-data/FluidsReport.1.1.0.md)
-means adding new property only. No migration effort expected.
+means adding new optional property only. No migration effort expected.
 
 ## New Property
 
