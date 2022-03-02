@@ -7,7 +7,7 @@ documentation are based on the [Volve field data village](https://data.equinor.c
 demonstrate the new capabilities in
 [WellLog:1.2.0](../../../E-R/work-product-component/WellLog.1.2.0.md).
 
-There could be different types of measurements in a WellLog dataset, such as in Well **NO_15/9-19_BT2**:
+There could be different types of measurements in a WellLog dataset, such as from the Well **NO_15/9-19_BT2**:
 
 - Continuous Sets (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
 - Point Sets (teal-colored callout in picture), e.g. Core Grain Density, Core Permeability, Core Porosity, Formation
@@ -17,7 +17,7 @@ There could be different types of measurements in a WellLog dataset, such as in 
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
 For simplification purpose, we use the Continuous Set measurements type, which are exemplified in ~Curves **ABDC10M**, 
-**ABDC11M**, and **ABDC12M** out of the Well **NO_15/9-F-11_B** in the Volve LAS dataset examples.
+**ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve LAS dataset examples.
 
 ![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
 
