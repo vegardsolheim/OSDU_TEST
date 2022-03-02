@@ -71,6 +71,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |  |
 | Included by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | allOf | one |  |
 | Included by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | allOf | one |  |
+| Included by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |  |
 | Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.0.0](../master-data/HoleSection.1.0.0.md) | allOf | one |  |

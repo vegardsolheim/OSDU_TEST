@@ -85,6 +85,7 @@
   "osdu:wks:master-data--Field:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--FluidsProgram:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--FluidsReport:1.0.0": "DEVELOPMENT",
+  "osdu:wks:master-data--FluidsReport:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--GenericMasterData:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--GeometricTargetSet:1.0.0": "DEVELOPMENT",

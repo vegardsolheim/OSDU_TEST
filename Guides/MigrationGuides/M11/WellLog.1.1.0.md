@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--WellLog:1.2.0`
+# Migration to `osdu:wks:work-product-component--WellLog:1.2.0`
 
 Migrating  [`osdu:wks:work-product-component--WellLog:1.1.0`](../../../E-R/work-product-component/WellLog.1.1.0.md)
 to [`osdu:wks:work-product-component--WellLog:1.2.0`](../../../E-R/work-product-component/WellLog.1.2.0.md)
