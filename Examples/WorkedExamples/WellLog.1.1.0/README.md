@@ -37,11 +37,11 @@ inside a matched set of {} braces).
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
 For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** with `float` data format indicator in the Volve LAS 3.0 dataset example, please find below
-highlighting, for each Curve example, the corresponding .JSON schema fragment with `CurveSampleTypeID` = `float`.
+highlighting, for each Curve example, the corresponding JSON schema fragment with `CurveSampleTypeID` = `float`.
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC10M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC10M with <code>CurveSampleTypeID</code> = <code>float</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[0].CurveSampleTypeID)</OsduImportJSON>
 
@@ -59,7 +59,7 @@ highlighting, for each Curve example, the corresponding .JSON schema fragment wi
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC11M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC11M with <code>CurveSampleTypeID</code> = <code>float</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[1].CurveSampleTypeID)</OsduImportJSON>
 
@@ -77,7 +77,7 @@ highlighting, for each Curve example, the corresponding .JSON schema fragment wi
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveSampleTypeID</code> = <code>float</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveSampleTypeID</code> = <code>float</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[2].CurveSampleTypeID)</OsduImportJSON>
 
@@ -134,12 +134,12 @@ Mnemonic, Curve Unit and Curve Description as seen in LAS dataset files:
 ![In LAS 3.0](Illustrations/LAS30~CurveSection.png)
 
 For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** in the Volve LAS 3.0 dataset example, please find below
-highlighting, for each Curve example, the corresponding .JSON schema fragment with `CurveDescription` and `CurveUnit`
+highlighting, for each Curve example, the corresponding JSON schema fragment with `CurveDescription` and `CurveUnit`
 information as well.
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC10M with <code>CurveDescription</code> and <code>CurveUnit</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC10M with <code>CurveDescription</code> and <code>CurveUnit</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[0])</OsduImportJSON>
 
@@ -171,7 +171,7 @@ information as well.
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC11M with <code>CurveDescription</code> and <code>CurveUnit</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC11M with <code>CurveDescription</code> and <code>CurveUnit</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[1])</OsduImportJSON>
 
@@ -203,7 +203,7 @@ information as well.
 
 <details>
 
-<summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveDescription</code> and <code>CurveUnit</code> .JSON schema fragment example</summary>
+<summary markdown="span"><code>CurveID</code> = ABDC12M with <code>CurveDescription</code> and <code>CurveUnit</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.Curves[2])</OsduImportJSON>
 
@@ -245,11 +245,11 @@ section of a LAS file. Log remarks are however not required in a log format file
 LogRemarks are commonly used to describe the external factors affecting the response, resolution, quality, accuracy and
 precision of one or several log curves or measurements, typically over a specified well interval.
 
-Below is .JSON schema fragment example having `LogRemark` in the Volve LAS 2.0 dataset example.
+Below is JSON schema fragment example having `LogRemark` in the Volve LAS 2.0 dataset example.
 
 <details>
 
-<summary markdown="span"><code>LogRemark</code> in .JSON schema fragment example</summary>
+<summary markdown="span"><code>LogRemark</code> in JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellLog Volve LAS dataset JSON, Full](work-product-component/WellLog.Volve.LAS20.json#only.data.LogRemark)</OsduImportJSON>
 
