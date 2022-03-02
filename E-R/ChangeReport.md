@@ -422,11 +422,12 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       possible to express multi-level hierarchical organisation structures.
       1. `master-data`
           1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
-3. **Drilling Execution**
+3. **Drilling Execution + Well Planning**
    1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md). 
    2. A new minor version of FluidsReport is created to add optional property `data.Fluid[].BrandName`, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
       1. `master-data`
           1. [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md)
+   3. WorkedExample records update for `osdu:wks:master-data--BHARun:1.0.0`, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--Risk:1.0.0`, `osdu:wks:master-data--WellActivityProgram:1.0.0`. 
 4. **Reference Values**
    1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
