@@ -252,6 +252,12 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
+    "kind": "reference-data--CurveSampleType:1.0.0",
+    "Key": "CurveSampleType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json",
+    "LastCommitDate": "2022-02-21T09:58:25-06:00"
+  },
+  {
     "kind": "reference-data--DataRulePurposeType:1.0.0",
     "Key": "DataRulePurposeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json",

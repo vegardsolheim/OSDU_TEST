@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-02-05T14:50:17+00:00 UTC**
+**Youngest commit date for all manifests: 2022-02-21T15:58:25+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -45,7 +45,7 @@ There are some interdependencies between different reference value types, which 
 |CoordinateTransformation:1.0.0|LOCAL|Published|8|`5b3f32b3`|Committed|&rarr; [CoordinateTransformation.1.0.0.xlsx](../Published/CoordinateTransformation.1.0.0.xlsx)|&rarr; [CoordinateTransformation.1.0.0.json](reference-data/LOCAL/CoordinateTransformation.1.0.0.json)<br>merged into<br>&rarr; [CRS_CT.json](reference-data/LOCAL/CRS_CT.json) [39]|<tt>2021&#8209;09&#8209;23T10:27:40</tt>|
 |Currency:1.0.0|OPEN|Published|179|`c1d72417`|Committed|&rarr; [Currency.1.0.0.xlsx](../Published/Currency.1.0.0.xlsx)|&rarr; [Currency.1.0.0.json](reference-data/OPEN/Currency.1.0.0.json) [40]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |CurveIndexDimensionType:1.0.0|LOCAL|Published|3|`c1d72417`|Committed|&rarr; [CurveIndexDimensionType.1.0.0.xlsx](../Published/CurveIndexDimensionType.1.0.0.xlsx)|&rarr; [CurveIndexDimensionType.1.0.0.json](reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json) [41]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|CurveSampleType:1.0.0|FIXED|Authoring|6|`26c1d549`|Committed|&rarr; [CurveSampleType.1.0.0.xlsx](../Authoring/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](reference-data/FIXED/CurveSampleType.1.0.0.json)|<tt>2022&#8209;02&#8209;21T15:58:25</tt>|
+|CurveSampleType:1.0.0|FIXED|Authoring|6|`26c1d549`|Committed|&rarr; [CurveSampleType.1.0.0.xlsx](../Authoring/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](reference-data/FIXED/CurveSampleType.1.0.0.json) [42]|<tt>2022&#8209;02&#8209;21T15:58:25</tt>|
 |DataRulePurposeType:1.0.0|FIXED|Published|3|`c1d72417`|Committed|&rarr; [DataRulePurposeType.1.0.0.xlsx](../Published/DataRulePurposeType.1.0.0.xlsx)|&rarr; [DataRulePurposeType.1.0.0.json](reference-data/FIXED/DataRulePurposeType.1.0.0.json) [43]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |DepositionGeometryType:1.0.0|OPEN|Published|4|`285303df`|Committed|&rarr; [DepositionGeometryType.1.0.0.xlsx](../Published/DepositionGeometryType.1.0.0.xlsx)|&rarr; [DepositionGeometryType.1.0.0.json](reference-data/OPEN/DepositionGeometryType.1.0.0.json) [44]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |DimensionType:1.0.0|OPEN|Published|6|`38615b34`|Committed|&rarr; [DimensionType.1.0.0.xlsx](../Published/DimensionType.1.0.0.xlsx)|&rarr; [DimensionType.1.0.0.json](reference-data/OPEN/DimensionType.1.0.0.json) [45]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
