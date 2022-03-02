@@ -7,6 +7,20 @@ documentation are based on the [Volve field data village](https://data.equinor.c
 demonstrate the new capabilities in
 [WellLog:1.2.0](../../../E-R/work-product-component/WellLog.1.2.0.md).
 
+There could be different types of measurements in a WellLog dataset, such as in Well **NO_15/9-19_BT2**:
+
+- Continuous Sets (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
+- Point Sets (teal-colored callout in picture), e.g. Core Grain Density, Core Permeability, Core Porosity, Formation
+  Pressure, Formation Pressure Mobility.
+- Interval Sets (red-colored callout in picture), e.g. Core Section Intervals, Zonation.
+
+![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
+
+For simplification purpose, we use the Continuous Set measurements type, which are exemplified in Curves **ABDC10M**, **
+ABDC11M**, and **ABDC12M** out of Well **NO_15/9-F-11_B** in the Volve LAS WellLog dataset example.
+
+![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
+
 # Changes compared to `work-product-component--WellLog:1.1.0`
 
 The purpose of the new changes were
@@ -36,8 +50,9 @@ inside a matched set of {} braces).
 
 ![In LAS 3.0 Curves with Floating point](Illustrations/LAS30~CurveSectionFloat.png)
 
-For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** with `float` data format indicator in the Volve LAS 3.0 dataset example, please find below
-highlighting, for each Curve example, the corresponding JSON schema fragment with `CurveSampleTypeID` = `float`.
+For `CurveID` = **ABDC10M**, **ABDC11M**, and **ABDC12M** with `float` data format indicator in the Volve LAS 3.0
+dataset example, please find below highlighting, for each Curve example, the corresponding JSON schema fragment
+with `CurveSampleTypeID` = `float`.
 
 <details>
 
@@ -167,6 +182,7 @@ information as well.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -199,6 +215,7 @@ information as well.
   }
 }
 ```
+
 </details>
 
 <details>
@@ -231,6 +248,7 @@ information as well.
   }
 }
 ```
+
 </details>
 
 ## 3. LogRemark
