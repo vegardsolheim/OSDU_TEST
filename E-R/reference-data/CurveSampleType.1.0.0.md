@@ -93,6 +93,27 @@ The value type of well log curve samples, e.g. Float, double, string.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for CurveSampleType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 6 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--CurveSampleType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|boolean|boolean|Boolean|Curve samples are represented as boolean values.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+|datetime|datetime|Date-Time|Curve samples are represented as date-time values.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+|double|double|Double Precision Floating Point|Curve samples are represented as double precision numbers.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+|float|float|Floating Point|Curve samples are represented as floating point numbers.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+|int|int|Integer|Curve samples are represented as integer numbers.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+|string|string|String|Curve samples are represented as text strings.|Workbook Authoring/CurveSampleType.1.0.0.xlsx; commit SHA 26c1d549.|2022-02-21T09:58:25-06:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # CurveSampleType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
