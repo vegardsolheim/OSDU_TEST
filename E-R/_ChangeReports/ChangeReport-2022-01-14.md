@@ -125,7 +125,6 @@
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](../master-data/BoundaryFeature.1.0.0.md)|Changes: Differences: Name added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--CoreInterval:1.0.0`](../master-data/CoreInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--CoreSample:1.0.0`](../master-data/CoreSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Coring:1.0.0`](../master-data/Coring.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -488,7 +487,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: Different array length; current schema 0, baseline 2|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 34**
+**Number of new Schemas: 33**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -496,7 +495,6 @@
 |&rarr; [`osdu:wks:AbstractRockStorageLocation:1.0.0`](../abstract/AbstractRockStorageLocation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractSampleStorageLocation:1.0.0`](../abstract/AbstractSampleStorageLocation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--CoreInterval:1.0.0`](../master-data/CoreInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--CoreSample:1.0.0`](../master-data/CoreSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Coring:1.0.0`](../master-data/Coring.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--RockSample:1.0.0`](../master-data/RockSample.1.0.0.md)|**New schema**|DEVELOPMENT|-|
