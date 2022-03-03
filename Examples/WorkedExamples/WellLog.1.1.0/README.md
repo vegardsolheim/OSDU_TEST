@@ -9,7 +9,7 @@ demonstrate the new capabilities in
 
 There could be different types of Sampling / Interpolation Method in a WellLog dataset, such as from the Well **NO_15/9-19_BT2**:
 
-- **Continuous Logs** (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
+- **Continuous Sets (Logs)** (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
 - **Point Sets** (teal-colored callout in picture), e.g. Core Grain Density, Core Permeability, Core Porosity, Formation
   Pressure, Formation Pressure Mobility.
 - **Interval Sets** (red-colored callout in picture), e.g. Core Section Intervals, Zonation.
