@@ -222,6 +222,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--ConventionalCoreType:1.0.0",
+    "Key": "ConventionalCoreType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json",
+    "LastCommitDate": "2022-03-03T18:46:05+01:00"
+  },
+  {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
     "Key": "UnitOfMeasure.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/UnitOfMeasure.1.0.0.json",
@@ -1024,6 +1030,12 @@
     "Key": "SequenceStratigraphySurfaceType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SequenceStratigraphySurfaceType.1.0.0.json",
     "LastCommitDate": "2022-01-14T08:00:22+01:00"
+  },
+  {
+    "kind": "reference-data--SidewallCoreType:1.0.0",
+    "Key": "SidewallCoreType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json",
+    "LastCommitDate": "2022-03-04T11:33:45+01:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",

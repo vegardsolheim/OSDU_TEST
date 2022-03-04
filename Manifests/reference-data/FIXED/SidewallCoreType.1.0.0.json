@@ -60,7 +60,10 @@
         "Name": "Rotary Sidewall Core",
         "NameAlias": [
           {
-            "AliasName": "Mechanical Sidewall CoreRSWC"
+            "AliasName": "Mechanical Sidewall Core"
+          },
+          {
+            "AliasName": "RSWC"
           },
           {
             "AliasName": "MSCT"
@@ -72,8 +75,8 @@
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
-        "CommitDate": "2022-03-03T18:46:05+01:00"
+        "Source": "Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 3968db1d.",
+        "CommitDate": "2022-03-04T11:33:45+01:00"
       }
     }
   ]
