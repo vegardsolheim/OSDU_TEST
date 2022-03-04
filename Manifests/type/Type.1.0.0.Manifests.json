@@ -926,70 +926,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:CoreInterval",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CoreInterval",
-        "Description": "The CoreInterval collects a number of CoreSegments and CoreSamples in a depth interval.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/CoreInterval.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--CoreInterval:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CoreSample",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CoreSample",
-        "Description": "A CoreSample, which may be representing an entire core, sub-samples, plugs, cuttings or a mud log.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/CoreSample.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--CoreSample:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:Coring",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -1010,7 +946,7 @@
       },
       "data": {
         "Name": "Coring",
-        "Description": "The activity of taking a core from within a wellbore. The two predominant types are by deepening, or by sidewall. In deepening a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling",
+        "Description": "The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--Coring:1.0.0",
@@ -1018,6 +954,9 @@
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
           "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
         ]
       }
     },
@@ -1660,38 +1599,6 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/RockVolumeFeature.1.0.0.json",
         "SchemaKind": "osdu:wks:master-data--RockVolumeFeature:1.0.0",
-        "GroupType": "master-data",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:Sample",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Sample",
-        "Description": "The sample table is used to store the physical properties and the most primary information about the sample. A row in this table may be a complete initial sample or a portion of that sample that is used for analysis. A sample may be collected during onshore or offshore well drilling operations, from a stratigraphic field station (i.e., outcrop), measured section or from any other location. These samples are used in a variety of technical analysis, including chemical, biostratigraphic, geochemical and radiometric.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/Sample.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--Sample:1.0.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -3321,6 +3228,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:ConventionalCoreType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ConventionalCoreType",
+        "Description": "A reference value type for Conventional Cores.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ConventionalCoreType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:CoordinateReferenceSystem",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -3493,80 +3437,6 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CorePreservationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CoreSampleType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CoreSampleType",
-        "Description": "The type of CoreSample, e.g. Core, Cutting, MudLog.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoreSampleType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoreSampleType:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "SomeAuthority"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "OPEN"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CoreType",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CoreType",
-        "Description": "The classification of the core, such as  Conventional Core, Mechanical Sidewall Core, Rotary Sidewall Core, Drop Core, Oriented Core, etc.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoreType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoreType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -8502,6 +8372,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:SidewallCoreType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SidewallCoreType",
+        "Description": "A reference value type for Sidewall Cores.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SidewallCoreType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SidewallCoreType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "FIXED"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:SpatialGeometryType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -10142,38 +10049,6 @@
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/ColumnBasedTable.1.0.0.json",
         "SchemaKind": "osdu:wks:work-product-component--ColumnBasedTable:1.0.0",
-        "GroupType": "work-product-component",
-        "IsReferenceValueType": false,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ]
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:CoreAnalysis",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "CoreAnalysis",
-        "Description": "Enter a meaningful description for CoreAnalysis.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/CoreAnalysis.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--CoreAnalysis:1.0.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

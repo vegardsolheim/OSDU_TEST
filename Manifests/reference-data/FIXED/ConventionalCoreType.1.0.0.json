@@ -1,0 +1,77 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:CONV",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Conventional Core",
+        "NameAlias": [
+          {
+            "AliasName": "CONV"
+          }
+        ],
+        "ID": "CONV",
+        "Description": "Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
+        "Code": "Conventional Core",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
+        "CommitDate": "2022-03-03T18:46:05+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:DROP",
+      "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drop Cores",
+        "NameAlias": [
+          {
+            "AliasName": "DROP"
+          }
+        ],
+        "ID": "DROP",
+        "Description": "Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
+        "Code": "DropCores",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
+        "CommitDate": "2022-03-03T18:46:05+01:00"
+      }
+    }
+  ]
+}

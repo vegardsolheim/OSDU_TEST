@@ -1,0 +1,80 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:PSWC",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Percussion Sidewall Core",
+        "NameAlias": [
+          {
+            "AliasName": "PSWC"
+          }
+        ],
+        "ID": "PSWC",
+        "Description": "Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.",
+        "Code": "PercussionSidewallCore",
+        "AttributionAuthority": "OSDU",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
+        "CommitDate": "2022-03-03T18:46:05+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SidewallCoreType:RSWC",
+      "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary Sidewall Core",
+        "NameAlias": [
+          {
+            "AliasName": "Mechanical Sidewall CoreRSWC"
+          },
+          {
+            "AliasName": "MSCT"
+          }
+        ],
+        "ID": "RSWC",
+        "Description": "Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.",
+        "Code": "RotarySidewallCore",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
+        "CommitDate": "2022-03-03T18:46:05+01:00"
+      }
+    }
+  ]
+}

@@ -258,18 +258,6 @@
     "LastCommitDate": "2021-08-15T14:31:32+02:00"
   },
   {
-    "kind": "reference-data--CoreSampleType:1.0.0",
-    "Key": "CoreSampleType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/CoreSampleType.1.0.0.json",
-    "LastCommitDate": "2021-03-14T16:10:19+01:00"
-  },
-  {
-    "kind": "reference-data--CoreType:1.0.0",
-    "Key": "CoreType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/CoreType.1.0.0.json",
-    "LastCommitDate": "2021-08-15T14:34:14+02:00"
-  },
-  {
     "kind": "reference-data--CoringFluidType:1.0.0",
     "Key": "CoringFluidType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CoringFluidType.1.0.0.json",
