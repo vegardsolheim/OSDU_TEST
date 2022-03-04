@@ -45,7 +45,7 @@ have been added:
 
 ## CurveSampleType
 
-A new reference value type was added to be able to clearly distinguish and support the different Curve Data Formats (
+A new reference value type was added to be able to clearly distinguish and support different Curve Data Formats (
 from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)) inside the well log.
 
 |Type|Governance Mode|Workbook|Manifest|
