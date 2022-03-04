@@ -465,7 +465,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
    2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
       searchable (`flattened` indexing).
-8. **WelLog** 
+8. **WelLog**<br> 
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and Curve Data Formats (from LAS 3.0) inside the well log.    
    1. `work-product-component`
       1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md)
