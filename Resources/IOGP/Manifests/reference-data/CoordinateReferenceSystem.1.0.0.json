@@ -45278,6 +45278,7 @@
           "HorizontalAxisUnitID": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:"
         },
         "Datum": {},
+        "Description": "Note: For Dataset releases from 2012-01 to 2014-02 (v7.9.4 to v8.3.3) status of this record status was shown as deprecated as area is outside the EEZ. Reinstated to valid after ratification of extensions of limit of Australian continental shelf.",
         "ID": "Projected:EPSG::28348",
         "Kind": "projected",
         "Name": "GDA94 / MGA zone 48",
@@ -45314,7 +45315,7 @@
           },
           "Name": "Map Grid of Australia zone 48"
         },
-        "RevisionDate": "2017-09-22T00:00:00+00:00",
+        "RevisionDate": "2022-02-11T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
@@ -133983,7 +133984,7 @@
             "Name": "Pan-European spatial positioning."
           }
         },
-        "RevisionDate": "2020-01-16T00:00:00+00:00",
+        "RevisionDate": "2022-03-02T00:00:00+00:00",
         "Usages": [
           {
             "AuthorityCode": {
