@@ -106,12 +106,6 @@
           "description": "Identifies the type of drilling fluid used during coring.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoringFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "CoreBarrelSize": {
-          "type": "number",
-          "title": "Core Barrel Size",
-          "description": "The diameter of the core barrel used during the coring operation.",
-          "x-osdu-frame-of-reference": "UOM:length"
-        },
         "CoreStorageLocations": {
           "type": "array",
           "title": "Core Storage Locations",
