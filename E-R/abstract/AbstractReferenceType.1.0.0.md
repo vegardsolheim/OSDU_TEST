@@ -72,6 +72,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |  |
 | Included by | [CoreAnalysisType.1.0.0](../reference-data/CoreAnalysisType.1.0.0.md) | allOf | one |  |
@@ -213,6 +214,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphicSchemaType.1.0.0](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
+| Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |

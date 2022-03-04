@@ -200,6 +200,7 @@
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../reference-data/CompressionMethodType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](../reference-data/ContactRoleType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](../reference-data/ContractorType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../reference-data/ConventionalCoreType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](../reference-data/CoordinateReferenceSystem.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../reference-data/CoordinateTransformation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoreAnalysisType:1.0.0`](../reference-data/CoreAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -342,6 +343,7 @@
 |&rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.0`](../reference-data/SeismicWaveType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../reference-data/SidewallCoreType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SpatialGeometryType:1.0.0`](../reference-data/SpatialGeometryType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--SpatialParameterType:1.0.0`](../reference-data/SpatialParameterType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--StandardsOrganisation:1.0.0`](../reference-data/StandardsOrganisation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -485,7 +487,7 @@
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: Different array length; current schema 0, baseline 2|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 31**
+**Number of new Schemas: 33**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -498,6 +500,7 @@
 |&rarr; [`osdu:wks:master-data--RockStorageFacility:1.0.0`](../master-data/RockStorageFacility.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--SampleStorageFacility:1.0.0`](../master-data/SampleStorageFacility.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../reference-data/ConventionalCoreType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CoreAnalysisType:1.0.0`](../reference-data/CoreAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CorePlugType:1.0.0`](../reference-data/CorePlugType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CorePreservationType:1.0.0`](../reference-data/CorePreservationType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -513,6 +516,7 @@
 |&rarr; [`osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0`](../reference-data/RockSampleAnalysisMethodType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--RockSampleType:1.0.0`](../reference-data/RockSampleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../reference-data/SidewallCoreType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](../work-product-component/AquiferInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](../work-product-component/FaultSystem.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)|**New schema**|DEVELOPMENT|-|

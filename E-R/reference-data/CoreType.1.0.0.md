@@ -12,7 +12,6 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 * Link to &rarr; [Authoring Schema CoreType.1.0.0.json](../../Authoring/reference-data/CoreType.1.0.0.json)
 * Link to &rarr; [Generated Schema CoreType.1.0.0.json](../../Generated/reference-data/CoreType.1.0.0.json)
 * Link to &rarr; [Example Record CoreType.1.0.0.json](../../Examples/reference-data/CoreType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -118,7 +117,6 @@ The classification of the core, such as  Conventional Core, Mechanical Sidewall 
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | CoreTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

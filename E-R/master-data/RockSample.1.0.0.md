@@ -11,7 +11,6 @@ A rock sample retrieved from a Well.  It can be core, sample cut from core, cutt
 * Link to &rarr; [Authoring Schema RockSample.1.0.0.json](../../Authoring/master-data/RockSample.1.0.0.json)
 * Link to &rarr; [Generated Schema RockSample.1.0.0.json](../../Generated/master-data/RockSample.1.0.0.json)
 * Link to &rarr; [Example Record RockSample.1.0.0.json](../../Examples/master-data/RockSample.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -158,7 +157,6 @@ A rock sample retrieved from a Well.  It can be core, sample cut from core, cutt
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [CoreAnalysis.1.0.0](../work-product-component/CoreAnalysis.1.0.0.md) | CoreSampleID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

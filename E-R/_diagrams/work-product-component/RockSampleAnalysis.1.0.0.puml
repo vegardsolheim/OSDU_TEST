@@ -167,6 +167,23 @@ class "RockSampleAnalysis" <<work-product-component>>
    class "Coring" <<master-data>>
    "RockSampleAnalysis" --> "*" "Coring" : "CoringIDs[]"
    "Coring" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractProject" <<abstract>>
+   "Coring" *-- "1" "AbstractProject" : "allOf"
+   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
+   class "Currency" <<reference-data>>
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
+   class "Agreement" <<master-data>>
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
+   "Agreement" *-- "1" "AbstractMaster" : "allOf"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties[]"
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "AbstractProject" --> "1" "Organisation" : "Operator"
+   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
+   class "ProjectRole" <<reference-data>>
+   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
    "Coring" --> "1" "Wellbore" : "WellboreID"
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"

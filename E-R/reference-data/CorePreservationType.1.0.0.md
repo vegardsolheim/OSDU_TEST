@@ -12,7 +12,6 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 * Link to &rarr; [Authoring Schema CorePreservationType.1.0.0.json](../../Authoring/reference-data/CorePreservationType.1.0.0.json)
 * Link to &rarr; [Generated Schema CorePreservationType.1.0.0.json](../../Generated/reference-data/CorePreservationType.1.0.0.json)
 * Link to &rarr; [Example Record CorePreservationType.1.0.0.json](../../Examples/reference-data/CorePreservationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Core and Rock Sample Analysis](../../Examples/WorkedExamples/CoreAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -119,7 +118,6 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | CorePreservationTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

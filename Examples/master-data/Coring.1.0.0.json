@@ -36,12 +36,13 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "ProjectSpecifications[0].ProjectSpecificationQuantity",
         "TopDepth",
         "BottomDepth",
         "CoreDiameter",
-        "CoreBarrelSize",
-        "CoreSections[].TopDepth",
-        "CoreSections[].BottomDepth"
+        "ConventionalCoring.CoreBarrelSize",
+        "ConventionalCoring.CoreSections[].TopDepth",
+        "ConventionalCoring.CoreSections[].BottomDepth"
       ]
     },
     {
@@ -50,7 +51,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fm:",
       "propertyNames": [
-        "CoreSections[].RecoveredAmount"
+        "ConventionalCoring.CoreSections[].RecoveredAmount"
       ]
     }
   ],
@@ -170,6 +171,56 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "ProjectID": "Example External Project Identifier",
+    "ProjectName": "Example ProjectName",
+    "Purpose": "Example Purpose",
+    "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
+    "ProjectEndDate": "2020-02-13T09:13:15.55Z",
+    "FundsAuthorizations": [
+      {
+        "AuthorizationID": "Example AuthorizationID",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "FundsAmount": 12345.6,
+        "CurrencyID": "namespace:reference-data--Currency:AFN:"
+      }
+    ],
+    "ContractIDs": [
+      "namespace:master-data--Agreement:SomeUniqueAgreementID:"
+    ],
+    "Operator": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "Contractors": [
+      {
+        "ContractorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ContractorCrew": "Example ContractorCrew",
+        "ContractorTypeID": "namespace:reference-data--ContractorType:Record:"
+      }
+    ],
+    "Personnel": [
+      {
+        "PersonName": "Example PersonName",
+        "CompanyOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ProjectRoleID": "namespace:reference-data--ProjectRole:ProjMgr:"
+      }
+    ],
+    "ProjectSpecifications": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectSpecificationQuantity": 12345.6,
+        "ProjectSpecificationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectSpecificationIndicator": true,
+        "ProjectSpecificationText": "Example ProjectSpecificationText",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
+      }
+    ],
+    "ProjectStates": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
+      }
+    ],
     "CoreIdentifier": "421112222200-Core1",
     "WellboreID": "namespace:master-data--Wellbore:421112222200:",
     "Name": "ACME 1 Core 1",
@@ -181,19 +232,12 @@
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "ServiceCompanyID": "namespace:master-data--Organisation:ACME-Limited-PLC:",
-    "DesignatedSource": "Example Designated Source",
-    "CoreTypeID": "namespace:reference-data--CoreType:CONV:",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
     "RunNumber": 2,
     "CoreDiameter": 12345.6,
-    "ReportedCoreNo": "Example ReportedCoreNo",
-    "DigitAvailableIndicator": true,
-    "CoreOrientedIndicator": true,
+    "CoreNumber": "Example Core Number",
     "CoringFluidTypeID": "namespace:reference-data--CoringFluidType:OilBased:",
-    "CoreBarrelSize": 12345.6,
-    "CorePreservationTypeID": "namespace:reference-data--CorePreservationType:Standard:",
-    "CoreSlabFlag": true,
     "CoreStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
@@ -209,16 +253,22 @@
         "DataSource": "Example DataSource"
       }
     ],
-    "CoreSections": [
-      {
-        "CoreSectionID": "2B",
-        "RecoveredAmount": 12345.6,
-        "RecoveryDate": "2020-02-13T09:13:15.55Z",
-        "TopDepth": 12345.6,
-        "BottomDepth": 12345.6
-      }
-    ],
     "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "HasTrippingSchedule": true,
+    "ConventionalCoring": {
+      "CoreTypeID": "namespace:reference-data--ConventionalCoreType:CONV:",
+      "IsOriented": false,
+      "CoreBarrelSize": 12345.6,
+      "CoreSections": [
+        {
+          "CoreSectionID": "2B",
+          "RecoveredAmount": 12345.6,
+          "RecoveryDate": "2020-02-13T09:13:15.55Z",
+          "TopDepth": 12345.6,
+          "BottomDepth": 12345.6
+        }
+      ]
+    },
     "ExtensionProperties": {}
   }
 }
