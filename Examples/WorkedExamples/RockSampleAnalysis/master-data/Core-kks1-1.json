@@ -8,7 +8,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fm:",
       "propertyNames": [
-        "CoreSections[].RecoveredAmount"
+        "ConventionalCoring.CoreSections[].RecoveredAmount"
       ]
     },
     {
@@ -19,8 +19,8 @@
       "propertyNames": [
         "TopDepth",
         "BottomDepth",
-        "CoreSections[].TopDepth",
-        "CoreSections[].BottomDepth"
+        "ConventionalCoring.CoreSections[].TopDepth",
+        "ConventionalCoring.CoreSections[].BottomDepth"
       ]
     },
     {
@@ -30,7 +30,7 @@
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
         "CoreDiameter",
-        "CoreBarrelSize"
+        "ConventionalCoring.CoreBarrelSize"
       ]
     }
   ],
@@ -88,19 +88,11 @@
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
     "ServiceCompanyID": "partition-id:master-data--Organisation:Baker_Hughes_Inteq_BHI:",
-    "DesignatedSource": "Example DesignatedSource",
-    "CoreTypeID": "partition-id:reference-data--CoreType:CONV:",
     "TopDepth": 2413.0,
     "BottomDepth": 2431.0,
     "RunNumber": 1,
     "CoreDiameter": 5.125,
-    "ReportedCoreNo": "Example ReportedCoreNo",
-    "DigitAvailableIndicator": true,
-    "CoreOrientedIndicator": true,
     "CoringFluidTypeID": "partition-id:reference-data--CoringFluidType:OilBased:",
-    "CoreBarrelSize": 6.25,
-    "CorePreservationTypeID": "partition-id:reference-data--CorePreservationType:Standard:",
-    "CoreSlabFlag": false,
     "CoreStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
@@ -116,107 +108,112 @@
         "DataSource": "Kentish Knock South 1 Completion Report"
       }
     ],
-    "CoreSections": [
-      {
-        "CoreSectionID": "1A",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2413.0,
-        "BottomDepth": 2414.0
-      },
-      {
-        "CoreSectionID": "1B",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2414.0,
-        "BottomDepth": 2414.5
-      },
-      {
-        "CoreSectionID": "1C",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2414.5,
-        "BottomDepth": 2415.11
-      },
-      {
-        "CoreSectionID": "2A",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2415.11,
-        "BottomDepth": 2416.0
-      },
-      {
-        "CoreSectionID": "2B",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2416.0,
-        "BottomDepth": 2417.0
-      },
-      {
-        "CoreSectionID": "2C",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2417.0,
-        "BottomDepth": 2418.0
-      },
-      {
-        "CoreSectionID": "2D",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2418.0,
-        "BottomDepth": 2419.0
-      },
-      {
-        "CoreSectionID": "2E",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2419.0,
-        "BottomDepth": 2420.0
-      },
-      {
-        "CoreSectionID": "2F",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2420.0,
-        "BottomDepth": 2421.0
-      },
-      {
-        "CoreSectionID": "2G",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2421.0,
-        "BottomDepth": 2422.0
-      },
-      {
-        "CoreSectionID": "3A",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2422.0,
-        "BottomDepth": 2423.0
-      },
-      {
-        "CoreSectionID": "3B",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2423.0,
-        "BottomDepth": 2424.0
-      },
-      {
-        "CoreSectionID": "3C",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2424.0,
-        "BottomDepth": 2424.23
-      },
-      {
-        "CoreSectionID": "4A",
-        "RecoveredAmount": 0.6783,
-        "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
-        "TopDepth": 2424.23,
-        "BottomDepth": 2425.21
-      }
-    ],
     "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ConventionalCoring": {
+      "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
+      "IsOriented": false,
+      "CoreBarrelSize": 6.25,
+      "CoreSections": [
+        {
+          "CoreSectionID": "1A",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2413.0,
+          "BottomDepth": 2414.0
+        },
+        {
+          "CoreSectionID": "1B",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2414.0,
+          "BottomDepth": 2414.5
+        },
+        {
+          "CoreSectionID": "1C",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2414.5,
+          "BottomDepth": 2415.11
+        },
+        {
+          "CoreSectionID": "2A",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2415.11,
+          "BottomDepth": 2416.0
+        },
+        {
+          "CoreSectionID": "2B",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2416.0,
+          "BottomDepth": 2417.0
+        },
+        {
+          "CoreSectionID": "2C",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2417.0,
+          "BottomDepth": 2418.0
+        },
+        {
+          "CoreSectionID": "2D",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2418.0,
+          "BottomDepth": 2419.0
+        },
+        {
+          "CoreSectionID": "2E",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2419.0,
+          "BottomDepth": 2420.0
+        },
+        {
+          "CoreSectionID": "2F",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2420.0,
+          "BottomDepth": 2421.0
+        },
+        {
+          "CoreSectionID": "2G",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2421.0,
+          "BottomDepth": 2422.0
+        },
+        {
+          "CoreSectionID": "3A",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2422.0,
+          "BottomDepth": 2423.0
+        },
+        {
+          "CoreSectionID": "3B",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2423.0,
+          "BottomDepth": 2424.0
+        },
+        {
+          "CoreSectionID": "3C",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2424.0,
+          "BottomDepth": 2424.23
+        },
+        {
+          "CoreSectionID": "4A",
+          "RecoveredAmount": 0.6783,
+          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "TopDepth": 2424.23,
+          "BottomDepth": 2425.21
+        }
+      ]
+    },
     "ExtensionProperties": {}
   },
   "version": 1562066009929332,
