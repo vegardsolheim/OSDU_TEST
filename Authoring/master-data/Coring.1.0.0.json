@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/Coring.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Coring",
-  "description": "The activity of taking a core from within a wellbore. The two predominant types are by deepening, or by sidewall. In deepening a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling",
+  "description": "The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
@@ -28,7 +28,11 @@
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
     {
-      "type": "object",
+      "$ref": "../abstract/AbstractProject.1.0.0.json"
+    },
+    {
+      "title": "Coring",
+      "description": "Common properties for all coring types.",
       "properties": {
         "CoreIdentifier": {
           "type": "string",
@@ -68,72 +72,49 @@
           "example": "namespace:master-data--Organisation:ACME-Limited-PLC:",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "DesignatedSource": {
-          "type": "string",
-          "title": "Designated Source",
-          "description": "The individual company, state, or government agency designated as the source of information."
-        },
-        "CoreTypeID": {
-          "type": "string",
-          "title": "Core Type ID",
-          "description": "The name identifying the type of coring procedure used to extract the core, e.g., Conventional Core, Mechanical Sidewall Core, Rotary Sidewall Core, Drop Cores, Oriented Core, Percussion Sidewall Core.",
-          "example": "namespace:reference-data--CoreType:CONV:",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
         "TopDepth": {
           "type": "number",
           "title": "Top Depth",
-          "description": "The depth of the top of the well core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
+          "description": "The depth of the top of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "BottomDepth": {
           "type": "number",
           "title": "Bottom Depth",
-          "description": "The depth of the base of the well core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
+          "description": "The depth of the base of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "RunNumber": {
           "type": "integer",
-          "description": "The sidewall core run number."
+          "title": "Run Number",
+          "description": "The coring run number."
         },
         "CoreDiameter": {
           "type": "number",
-          "description": "The diameter of the well core.",
+          "title": "Core Diameter",
+          "description": "The diameter of the core.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "ReportedCoreNo": {
+        "CoreNumber": {
           "type": "string",
-          "description": "The data vendor assigned core number -usually internal."
-        },
-        "DigitAvailableIndicator": {
-          "type": "boolean",
-          "description": "Indicates if the core is available in digital form (Y or N)."
-        },
-        "CoreOrientedIndicator": {
-          "type": "boolean",
-          "description": "Indicates if the core was oriented."
+          "title": "Core Number",
+          "description": "The vendor assigned core number."
         },
         "CoringFluidTypeID": {
           "type": "string",
+          "title": "Coring Fluid Type ID",
           "description": "Identifies the type of drilling fluid used during coring.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoringFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "CoreBarrelSize": {
           "type": "number",
+          "title": "Core Barrel Size",
           "description": "The diameter of the core barrel used during the coring operation.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
-        "CorePreservationTypeID": {
-          "type": "string",
-          "description": "Is a code describing the core packaging and preservation used to prevent residual fluid loss between time of recovery and analysis.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePreservationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-        },
-        "CoreSlabFlag": {
-          "type": "boolean",
-          "description": "A flag to denote whether a particular core has been slabbed or not."
-        },
         "CoreStorageLocations": {
           "type": "array",
+          "title": "Core Storage Locations",
           "description": "An array contains the name of the locations where the material sample is stored. It can be stored in more than one location over time.",
           "x-osdu-indexing": {
             "type": "flattened"
@@ -144,6 +125,7 @@
         },
         "CoreRemarks": {
           "type": "array",
+          "title": "Core Remarks",
           "description": "An array contains narrative remarks pertaining to a core.",
           "x-osdu-indexing": {
             "type": "flattened"
@@ -168,56 +150,176 @@
             }
           }
         },
-        "CoreSections": {
-          "type": "array",
-          "description": "An array of core sections.",
-          "x-osdu-indexing": {
-            "type": "flattened"
-          },
-          "items": {
-            "type": "object",
-            "title": "CoreSection",
-            "description": "An array of core sections.",
-            "properties": {
-              "CoreSectionID": {
-                "type": "string",
-                "title": "Core Section ID",
-                "description": "A sequential number to the core section.",
-                "example": "2B"
-              },
-              "RecoveredAmount": {
-                "type": "number",
-                "title": "Recovered Amount",
-                "description": "The measured amount of core recovered.",
-                "x-osdu-frame-of-reference": "UOM:length per length"
-              },
-              "RecoveryDate": {
-                "type": "string",
-                "title": "Recovery Date",
-                "description": "The date of the coring operation.",
-                "format": "date-time"
-              },
-              "TopDepth": {
-                "type": "number",
-                "title": "Top Depth",
-                "description": "The measured depth at the top of this section, typically in driller's depth.",
-                "x-osdu-frame-of-reference": "UOM:length"
-              },
-              "BottomDepth": {
-                "type": "number",
-                "title": "Bottom Depth",
-                "description": "The measured depth at the base of this section, typically driller's depth.",
-                "x-osdu-frame-of-reference": "UOM:length"
-              }
-            }
-          }
-        },
         "PreferredDepthShifts": {
           "type": "string",
+          "title": "Preferred Depth Shifts",
           "description": "The WellLog representation carrying the preferred core-depth to logging-depth correction or mapping.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "HasTrippingSchedule": {
+          "type": "boolean",
+          "description": "Flag indicating whether a detailed tripping schedule is available. Available tripping schedules are usually a sign of controlled coring sample quality.",
+          "example": true
         }
       }
+    },
+    {
+      "title": "ConventionalOrSidewall",
+      "description": "Switchboard for conventional or sidewall coring structures.",
+      "oneOf": [
+        {
+          "title": "SidewallCoring",
+          "description": "Properties relevant to sidewall coring.",
+          "properties": {
+            "SidewallCoring": {
+              "type": "string",
+              "title": "Core Type ID",
+              "description": "The Sidewall Coring specific sub-structure.",
+              "properties": {
+                "CoreTypeID": {
+                  "type": "string",
+                  "title": "Core Type ID",
+                  "description": "The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary sidewall core.",
+                  "example": "namespace:reference-data--SidewallCoreType:RSWC:",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SidewallCoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                },
+                "Depth": {
+                  "type": "number",
+                  "title": "Depth",
+                  "description": "The depth of the sidewall core. The reference and kind of depth is described in data.VerticalMeasurement, default is logger's depth.",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "SidewallCores": {
+                  "type": "array",
+                  "title": "Sidewall Cores",
+                  "description": "The array of sidewall core samples, their depth and description.",
+                  "x-osdu-indexing": {
+                    "type": "flattened"
+                  },
+                  "items": {
+                    "type": "object",
+                    "title": "SidewallCoreSample",
+                    "description": "A sample taken during sidewall coring.",
+                    "properties": {
+                      "SampleID": {
+                        "type": "string",
+                        "title": "Sample ID",
+                        "description": "Typically a sequential number identifying the sidewall core sample.",
+                        "example": 3
+                      },
+                      "RecoveredAmount": {
+                        "type": "number",
+                        "title": "Recovered Amount",
+                        "description": "The measured amount of core recovered.",
+                        "x-osdu-frame-of-reference": "UOM:length per length"
+                      },
+                      "Depth": {
+                        "type": "number",
+                        "title": "Depth",
+                        "description": "The measured depth at position the sidewall core was taken, typically in logger's depth.",
+                        "x-osdu-frame-of-reference": "UOM:length"
+                      },
+                      "Description": {
+                        "type": "string",
+                        "title": "Description",
+                        "description": "The sidewall core sample description, if available.",
+                        "example": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "SidewallCoring"
+          ]
+        },
+        {
+          "title": "ConventionalCoring",
+          "description": "Properties relevant to conventional coring.",
+          "properties": {
+            "ConventionalCoring": {
+              "type": "object",
+              "title": "Conventional Coring",
+              "description": "The Conventional Coring specific sub-structure.",
+              "properties": {
+                "CoreTypeID": {
+                  "type": "string",
+                  "title": "Core Type ID",
+                  "description": "The name identifying the type of coring procedure used to extract the core, e.g., Conventional Core,  Drop Cores.",
+                  "example": "namespace:reference-data--ConventionalCoreType:CONV:",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConventionalCoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                },
+                "IsOriented": {
+                  "type": "boolean",
+                  "title": "Is Core Oriented",
+                  "description": "Indicates if the core was oriented.",
+                  "example": false
+                },
+                "CoreBarrelSize": {
+                  "type": "number",
+                  "title": "Core Barrel Size",
+                  "description": "The diameter of the core barrel used during the coring operation.",
+                  "x-osdu-frame-of-reference": "UOM:length"
+                },
+                "CoreSections": {
+                  "type": "array",
+                  "title": "Core Sections",
+                  "description": "An array of core sections.",
+                  "x-osdu-indexing": {
+                    "type": "flattened"
+                  },
+                  "items": {
+                    "type": "object",
+                    "title": "CoreSection",
+                    "description": "An array of core sections.",
+                    "properties": {
+                      "CoreSectionID": {
+                        "type": "string",
+                        "title": "Core Section ID",
+                        "description": "A sequential number to the core section.",
+                        "example": "2B"
+                      },
+                      "RecoveredAmount": {
+                        "type": "number",
+                        "title": "Recovered Amount",
+                        "description": "The measured amount of core recovered.",
+                        "x-osdu-frame-of-reference": "UOM:length per length"
+                      },
+                      "RecoveryDate": {
+                        "type": "string",
+                        "title": "Recovery Date",
+                        "description": "The date of the coring operation.",
+                        "format": "date-time"
+                      },
+                      "TopDepth": {
+                        "type": "number",
+                        "title": "Top Depth",
+                        "description": "The measured depth at the top of this section, typically in driller's depth.",
+                        "x-osdu-frame-of-reference": "UOM:length"
+                      },
+                      "BottomDepth": {
+                        "type": "number",
+                        "title": "Bottom Depth",
+                        "description": "The measured depth at the base of this section, typically driller's depth.",
+                        "x-osdu-frame-of-reference": "UOM:length"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "required": [
+            "ConventionalCoring"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {}
     }
   ]
 }
