@@ -29,7 +29,7 @@ The purpose of the new changes were
 
 This is necessary for application development to be able to clearly distinguish if the measurement is text string or
 integer number for example. As mentioned
-in [LAS 3.0 File Structure Specifications - p. 23](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)
+in [LAS 3.0 File Structure Specifications, p. 23](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)
 , LAS version 3.0 then allows multiple format types.
 
 ![LAS 3.0 Data Formats](Illustrations/LAS30DataFormats.png)
