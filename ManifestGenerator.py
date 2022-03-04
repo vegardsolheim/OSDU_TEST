@@ -76,10 +76,10 @@ class Constants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
-    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -1288,6 +1288,8 @@ class ManifestGenerator(object):
         lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
+            if key in Constants.EXCLUDED_WORKBOOKS:
+                continue
             data = self.data.get(key)
             versioned_type = self.__kind_fragment_from_file_name(key)
             full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
