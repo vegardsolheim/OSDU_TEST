@@ -179,8 +179,6 @@
 * [CoreAnalysisType.1.0.0](reference-data/CoreAnalysisType.1.0.0.md) &mdash; _The classification of a CoreAnalysis._
 * [CorePlugType.1.0.0](reference-data/CorePlugType.1.0.0.md) &mdash; _The reference catalog member schema for core plug types._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
-* [CoreSampleType.1.0.0](reference-data/CoreSampleType.1.0.0.md) &mdash; _The type of CoreSample, e.g. Core, Cutting, MudLog._
-* [CoreType.1.0.0](reference-data/CoreType.1.0.0.md) &mdash; _The classification of the core, such as  Conventional Core, Mechanical Sidewall Core, Rotary Sidewall Core, Drop Core, Oriented Core, etc._
 * [CoringFluidType.1.0.0](reference-data/CoringFluidType.1.0.0.md) &mdash; _The CoreFluid classification, such as Oil Based or Water Based._
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,..._

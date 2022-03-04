@@ -78,8 +78,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CoreAnalysisType.1.0.0](../reference-data/CoreAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [CorePlugType.1.0.0](../reference-data/CorePlugType.1.0.0.md) | allOf | one |  |
 | Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |  |
-| Included by | [CoreSampleType.1.0.0](../reference-data/CoreSampleType.1.0.0.md) | allOf | one |  |
-| Included by | [CoreType.1.0.0](../reference-data/CoreType.1.0.0.md) | allOf | one |  |
 | Included by | [CoringFluidType.1.0.0](../reference-data/CoringFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one |  |

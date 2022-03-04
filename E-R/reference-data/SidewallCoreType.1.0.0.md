@@ -93,6 +93,23 @@ A reference value type for Sidewall Cores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SidewallCoreType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|PSWC|PercussionSidewallCore|Percussion Sidewall Core|PSWC|PSWC|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|OSDU|OSDU Model Donation|DD-2022|Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.|2022-03-03T18:46:05+01:00|
+|RSWC|RotarySidewallCore|Rotary Sidewall Core|Mechanical Sidewall Core, <br>RSWC, <br>MSCT|RSWC|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA 3968db1d.|2022-03-04T11:33:45+01:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SidewallCoreType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

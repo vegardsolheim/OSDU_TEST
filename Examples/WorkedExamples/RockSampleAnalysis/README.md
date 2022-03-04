@@ -68,7 +68,7 @@ Translated this means:
 
 <summary markdown="span">Core 1 with 18 m section parameters.</summary>
 
-<OsduImportJSON>[Core 3, Full record](./master-data/Core-kks1-1.json#only.data.ServiceCompanyID|Name|TopDepth|BottomDepth|RunNumber|CoreDiameter|CoringFluidTypeID|ConventionalCoring)</OsduImportJSON>
+<OsduImportJSON>[Core 1, Full record](./master-data/Core-kks1-1.json#only.data.ServiceCompanyID|Name|TopDepth|BottomDepth|RunNumber|CoreDiameter|CoringFluidTypeID|ConventionalCoring)</OsduImportJSON>
 
 ```json
 {

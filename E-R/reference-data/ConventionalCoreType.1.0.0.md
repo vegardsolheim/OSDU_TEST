@@ -93,6 +93,23 @@ A reference value type for Conventional Cores.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for ConventionalCoreType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CONV|Conventional Core|Conventional Core|CONV|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.|2022-03-03T18:46:05+01:00|
+|DROP|DropCores|Drop Cores|DROP|DROP|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.|2022-03-03T18:46:05+01:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # ConventionalCoreType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
