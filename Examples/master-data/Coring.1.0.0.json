@@ -40,9 +40,8 @@
         "TopDepth",
         "BottomDepth",
         "CoreDiameter",
-        "ConventionalCoring.CoreBarrelSize",
-        "ConventionalCoring.CoreSections[].TopDepth",
-        "ConventionalCoring.CoreSections[].BottomDepth"
+        "SidewallCoring.Depth",
+        "SidewallCoring.SidewallCores[].Depth"
       ]
     },
     {
@@ -51,7 +50,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fm:",
       "propertyNames": [
-        "ConventionalCoring.CoreSections[].RecoveredAmount"
+        "SidewallCoring.SidewallCores[].RecoveredAmount"
       ]
     }
   ],
@@ -255,19 +254,18 @@
     ],
     "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "HasTrippingSchedule": true,
-    "ConventionalCoring": {
-      "CoreTypeID": "namespace:reference-data--ConventionalCoreType:CONV:",
-      "IsOriented": false,
-      "CoreBarrelSize": 12345.6,
-      "CoreSections": [
+    "SidewallCoring": {
+      "SidewallCoreTypeID": "namespace:reference-data--SidewallCoreType:RSWC:",
+      "Depth": 12345.6,
+      "SidewallCores": [
         {
-          "CoreSectionID": "2B",
+          "SampleID": "3",
           "RecoveredAmount": 12345.6,
-          "RecoveryDate": "2020-02-13T09:13:15.55Z",
-          "TopDepth": 12345.6,
-          "BottomDepth": 12345.6
+          "Depth": 12345.6,
+          "Description": "#REF!"
         }
-      ]
+      ],
+      "Key": "SidewallCore"
     },
     "ExtensionProperties": {}
   }

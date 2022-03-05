@@ -3698,14 +3698,14 @@
       {
         "cardinality": "1",
         "name": "CoreTypeID",
-        "targetEntity": "SidewallCoreType",
+        "targetEntity": "ConventionalCoreType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "CoreTypeID",
-        "targetEntity": "ConventionalCoreType",
+        "name": "SidewallCoreTypeID",
+        "targetEntity": "SidewallCoreType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
