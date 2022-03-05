@@ -104,11 +104,18 @@
     "CoreRemarks": [
       {
         "RemarkObservationNo": 1,
-        "Remark": "Clam shell catcher activated - no chip sample from bottom of core. Top of core appears to be thin - partially washed out at the top of the core.",
-        "DataSource": "Kentish Knock South 1 Completion Report"
+        "Remark": "Clam shell catcher activated - no chip sample from bottom of core.\nTop of core appears to be thin - partially washed out at the top of the core.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+      },
+      {
+        "RemarkObservationNo": 2,
+        "Remark": "1. 2458.1 m SILTY SANDSTONE:   100%  medium grey, friable, very fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, 20% light grey silty matrix, 2% micro-mica (biotite and muscovite), trace carbonaceous detritus, poor visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       }
     ],
     "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "HasTrippingSchedule": true,
+    "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
     "ConventionalCoring": {
       "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
       "IsOriented": false,

@@ -21,7 +21,9 @@ located int the Petrophysics work-stream repository in the OSDU Member GitLab.
 
 ### Cores
 
-Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md). 
+Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md).
+**_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
+by the root property name `ConventionalCoring` versus `SidewallCoring`.
 
 #### Vertical References and Depths
 
@@ -60,7 +62,8 @@ Translated this means:
    depth (`"VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:"`)
 4. It is good practice summarising this in the `VerticalMeasurementDescription` for human consumption.
 
-#### Core 1
+#### Conventional Cores
+##### Core 1
 
 &rarr; [`master-data--Coring` Core 1](./master-data/Core-kks1-1.json) report page 182 with sections from core inventory page 466.
 
@@ -191,11 +194,85 @@ Translated this means:
 
 </details>
 
-#### Core 2
+<details>
+
+<summary markdown="span">Core 1 <code>CoreRemarks</code> from report page 441.</summary>
+
+<OsduImportJSON>[Core 1, Full record](./master-data/Core-kks1-1.json#only.data.CoreRemarks)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CoreRemarks": [
+      {
+        "RemarkObservationNo": 1,
+        "Remark": "Core difficult to start.  Initial dip with stick indicated that top of core was 1.32 m from top of barrel 1 - Core GR was started from that point. Subsequent measurement showed that the top of the core was actually 5.8 m from the top of barrel 1 - therefore the first 4.48 m (5.8 - 1.32 m) of core GR should be dicarded.  Subsequent inspection of the core indicated that the annulus of the core deteriotated towards the base.  The core catcher was removed - core appeared to be jammed.  The core was removed and packed into a PVC pipe.  Note some junk (from the shoe) was subsequently found on the top of core 2.  This junk probably was the cause of the poor start to core 1 and to the poor recovery.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+      },
+      {
+        "RemarkObservationNo": 2,
+        "Remark": "1. 2415.1 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular, moderate sphericity, well sorted, weak siliceous cement, trace pyritic cement, trace dark grey claystone lithics, trace carbonaceous detritus,  trace mica (muscovite and trace biotite?), trace chlorite, good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      },
+      {
+        "RemarkObservationNo": 3,
+        "Remark": "2. 2424.2 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, trace dark grey claystone lithics, trace carbonaceous detritus,  trace mica (muscovite and trace biotite?), trace chlorite, good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      },
+      {
+        "RemarkObservationNo": 4,
+        "Remark": "3. 2425.2 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, trace carbonaceous detritus, trace chlorite, good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+##### Core 2
 
 &rarr; [`master-data--Coring` Core 2](./master-data/Core-kks1-2.json) report page 193 with sections from core inventory page 465.
 
-#### Core 3
+<details>
+
+<summary markdown="span">Core 2 <code>CoreRemarks</code> from report page 442.</summary>
+
+<OsduImportJSON>[Core 2, Full record](./master-data/Core-kks1-2.json#only.data.CoreRemarks)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CoreRemarks": [
+      {
+        "RemarkObservationNo": 1,
+        "Remark": "None",
+        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+      },
+      {
+        "RemarkObservationNo": 2,
+        "Remark": "1. 2431.0 m SANDSTONE:   100%  light grey to medium light grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey quartz, trace micro micas (biotite and muscovite), fair to good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      },
+      {
+        "RemarkObservationNo": 3,
+        "Remark": "2. 2439.8 m SANDSTONE:   100%  light grey, friable, very fine to minor fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey and yellowish grey quartz, trace micro micas, trace chlorite, good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      },
+      {
+        "RemarkObservationNo": 4,
+        "Remark": "3. 2449.9 m SANDSTONE:   100%  medium light grey to medium grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace orange grey quartz, trace micro micas, good visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+##### Core 3
 
 &rarr; [`master-data--Coring` Core 3](./master-data/Core-kks1-3.json) report page 204 with sections from core inventory page 465, 466.
 
@@ -224,6 +301,172 @@ Translated this means:
 ```
 
 </details>
+
+<details>
+
+<summary markdown="span">Core 3 <code>CoreRemarks</code> from report page 443.</summary>
+
+<OsduImportJSON>[Core 3, Full record](./master-data/Core-kks1-3.json#only.data.CoreRemarks)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CoreRemarks": [
+      {
+        "RemarkObservationNo": 1,
+        "Remark": "Clam shell catcher activated - no chip sample from bottom of core.\nTop of core appears to be thin - partially washed out at the top of the core.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+      },
+      {
+        "RemarkObservationNo": 2,
+        "Remark": "1. 2458.1 m SILTY SANDSTONE:   100%  medium grey, friable, very fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, 20% light grey silty matrix, 2% micro-mica (biotite and muscovite), trace carbonaceous detritus, poor visual porosity.",
+        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+[Back to TOC](#TOC)
+
+#### Sidewall Cores
+
+Sidewall cores have a distinctly different detailed structure. Instead of `data.ConventionalCoring.CoreSections[]`,
+`data.SidewallCoring.SidewallCores[]` are used. In the following example we use the sidewall core descriptions, page
+595-597 of the report. 
+
+<details>
+
+<summary markdown="span">Sidewall Coring, <code>VerticalMeasurement</code> this time Logger's depth.</summary>
+
+<OsduImportJSON>[Sidewall Core, full record](./master-data/SidewallCoring-kks1.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Logger's Depth."
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Sidewall Coring, <code>CoreRemarks</code> from report page 16.</summary>
+
+<OsduImportJSON>[Sidewall Core, full record](./master-data/SidewallCoring-kks1.json#only.data.CoreRemarks)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "CoreRemarks": [
+      {
+        "RemarkObservationNo": 1,
+        "Remark": "Suite 1, Run 5. Twenty-six cores were cut and twenty-six were recovered (100% recovery) over the interval 2958.3 m to 2361.3 m.",
+        "DataSource": "Kentish Knock South 1 Completion Report"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Sidewall Coring, <code>SidewallCores[]</code> sample #3 from report page 595.</summary>
+
+<OsduImportJSON>[Sidewall Core, full record](./master-data/SidewallCoring-kks1.json#only.data.SidewallCoring.SidewallCores[2])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "SidewallCoring": {
+      "SidewallCores": [
+        {
+          "SampleID": "3",
+          "RecoveredAmount": 1.0,
+          "Depth": 2958.3,
+          "Description": "SANDSTONE: (100%) light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Sidewall Coring, Activity <code>Parameters[]</code> example.</summary>
+
+<OsduImportJSON>[Sidewall Core, full record](./master-data/SidewallCoring-kks1.json#only.data.ActivityTemplateID|Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SidewallCoringActivity:",
+    "Parameters": [
+      {
+        "Title": "Geologists",
+        "StringParameter": "M. Bilek, S. Broun, D. Hartney, D. van der Aa",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:"
+      },
+      {
+        "Title": "ToolString",
+        "DataObjectParameter": "partition-id:master-data--SidewallCoringToolString:MSCT-GR-ECRD:",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Control:"
+      }
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">Sidewall Coring, TemplateActivity <code>Parameters[]</code> example.</summary>
+
+<OsduImportJSON>[Sidewall Coring TemplateActivity, full record](./master-data/SidewallCoringActivityTemplate.json#only.data.Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Parameters": [
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:DataObject:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "ToolString",
+        "DataObjectContentType": [
+          "master-data--SidewallCoringToolString"
+        ],
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      },
+      {
+        "AllowedParameterKind": "namespace:reference-data--ParameterKind:String:",
+        "IsInput": true,
+        "IsOutput": false,
+        "Title": "Geologists",
+        "MaxOccurs": 1,
+        "MinOccurs": 1
+      }
+    ]
+  }
+}
+```
+</details>
+
+
 
 [Back to TOC](#TOC)
 
