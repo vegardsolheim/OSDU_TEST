@@ -28,7 +28,7 @@
       "$ref": "../abstract/AbstractMaster.1.0.0.json"
     },
     {
-      "$ref": "../abstract/AbstractProject.1.0.0.json"
+      "$ref": "../abstract/AbstractProjectActivity.1.0.0.json"
     },
     {
       "title": "Coring",
@@ -154,6 +154,12 @@
           "type": "boolean",
           "description": "Flag indicating whether a detailed tripping schedule is available. Available tripping schedules are usually a sign of controlled coring sample quality.",
           "example": true
+        },
+        "RecoveryDate": {
+          "type": "string",
+          "title": "Recovery Date",
+          "description": "The date of the coring operation.",
+          "format": "date-time"
         }
       }
     },
@@ -250,18 +256,12 @@
               "title": "Sidewall Coring",
               "description": "The Sidewall Coring specific sub-structure.",
               "properties": {
-                "SidewallCoreTypeID": {
+                "CoreTypeID": {
                   "type": "string",
                   "title": "Core Type ID",
                   "description": "The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary sidewall core.",
                   "example": "namespace:reference-data--SidewallCoreType:RSWC:",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SidewallCoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                },
-                "Depth": {
-                  "type": "number",
-                  "title": "Depth",
-                  "description": "The depth of the sidewall core. The reference and kind of depth is described in data.VerticalMeasurement, default is logger's depth.",
-                  "x-osdu-frame-of-reference": "UOM:length"
                 },
                 "SidewallCores": {
                   "type": "array",
@@ -285,26 +285,24 @@
                         "type": "number",
                         "title": "Recovered Amount",
                         "description": "The measured amount of core recovered.",
+                        "example": 1,
                         "x-osdu-frame-of-reference": "UOM:length per length"
                       },
                       "Depth": {
                         "type": "number",
                         "title": "Depth",
                         "description": "The measured depth at position the sidewall core was taken, typically in logger's depth.",
+                        "example": 2958.3,
                         "x-osdu-frame-of-reference": "UOM:length"
                       },
                       "Description": {
                         "type": "string",
                         "title": "Description",
                         "description": "The sidewall core sample description, if available.",
-                        "example": "#REF!"
+                        "example": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
                       }
                     }
                   }
-                },
-                "Key": {
-                  "const": "SidewallCore",
-                  "description": "Key"
                 }
               }
             }

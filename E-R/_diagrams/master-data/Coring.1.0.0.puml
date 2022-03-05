@@ -18,8 +18,8 @@ skinparam class {
 }
 package "Coring.1.0.0 Entity" <<rectangle>>
 {
-abstract class "Abstraction of Project" <<Project>>
-"Abstraction of Project" <|-- "Coring"
+abstract class "Abstraction of Activity" <<Activity>>
+"Abstraction of Activity" <|-- "Coring"
 class "Coring" <<master-data>>
    note top of "Coring" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
@@ -101,24 +101,27 @@ class "Coring" <<master-data>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
    abstract class "AbstractFeatureCollection" <<abstract>>
-   abstract class "AbstractProject" <<abstract>>
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
-   class "Currency" <<reference-data>>
-   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
-   class "Agreement" <<master-data>>
-   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
-   "Agreement" *-- "1" "AbstractMaster" : "allOf"
-   "Agreement" --> "1" "Agreement" : "AgreementParentID"
-   "Agreement" --> "*" "Organisation" : "Counterparties[]"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   abstract class "AbstractActivityParameter" <<abstract>>
    class "any-group-type/AnyObject" <<any-group-type>>
-   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
-   "AbstractProject" --> "1" "Organisation" : "Operator"
-   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
-   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
-   class "ProjectRole" <<reference-data>>
-   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
-   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   class "ParameterKind" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
@@ -190,7 +193,7 @@ class "Coring" <<master-data>>
    "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "Coring" *-- "1" "AbstractMaster" : "allOf"
-   "Coring" *-- "1" "AbstractProject" : "allOf"
+   "Coring" *-- "1" "AbstractProjectActivity" : "allOf"
    "Coring" --> "1" "Wellbore" : "WellboreID"
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"

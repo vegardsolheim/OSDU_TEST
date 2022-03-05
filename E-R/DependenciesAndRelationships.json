@@ -3625,7 +3625,7 @@
   "Coring.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0",
-      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractRockStorageLocation.1.0.0"
     ],
@@ -3633,8 +3633,8 @@
     "group": "master-data",
     "inherited_from": [
       {
-        "kind": "osdu:wks:AbstractProject:1.0.0",
-        "name": "Project"
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
       }
     ],
     "kind": "osdu:wks:master-data--Coring:1.0.0",
@@ -3649,7 +3649,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractProject.1.0.0",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -3704,7 +3704,7 @@
       },
       {
         "cardinality": "1",
-        "name": "SidewallCoreTypeID",
+        "name": "CoreTypeID",
         "targetEntity": "SidewallCoreType",
         "targetGroup": "reference-data",
         "type": "relation"
