@@ -1477,22 +1477,6 @@
       }
     ]
   },
-  "AbstractSampleStorageLocation.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractSampleStorageLocation",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractSampleStorageLocation:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "SampleStorageFacilityID",
-        "targetEntity": "SampleStorageFacility",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ]
-  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -10620,32 +10604,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "SampleStorageFacility.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractFacility.1.0.0"
-    ],
-    "entity_name": "SampleStorageFacility",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--SampleStorageFacility:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
