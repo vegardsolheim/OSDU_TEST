@@ -588,13 +588,15 @@ class PPDMWorkbook(object):
     TYPE_DESCRIPTION = ['Description', 'Definition']
     OSDU_TYPE_NAME = 'OSDU Name'
     OSDU_RESOURCE_NAME = 'OSDU Resource'
+    OSDU_OBJECT_NAME = 'OSDU Object'
     PPDM_TBL_NAME = 'PPDM Table Name'
     LIST_AUTHORITY_INFO = 'List Authority'
     PARENT_PROPERTY_KEY = 'OSDU Parent Property Name'
     META_KEYS = [*TYPE_DESCRIPTION, OSDU_TYPE_NAME, LIST_AUTHORITY_INFO, PARENT_PROPERTY_KEY, PPDM_NAME, PPDM_TBL_NAME,
-                 ALTERNATE_NAME, OSDU_RESOURCE_NAME]
+                 ALTERNATE_NAME, OSDU_RESOURCE_NAME, OSDU_OBJECT_NAME]
     PPDM_CONTEXT = {PPDM_NAME: 'PPDM ' + PPDM_NAME, PPDM_TBL_NAME: PPDM_TBL_NAME,
                     ALTERNATE_NAME: 'PPDM ' + ALTERNATE_NAME}
+    ADMIN_ONLY = 'ADMIN ONLY'
     VST_REJECTED = 'Rejected'
     VST_DEPRECATED = 'Deprecated'
     NAME1 = HDR[0]
@@ -665,6 +667,8 @@ class PPDMWorkbook(object):
             for cell in row:
                 if isinstance(cell.value, str):
                     value = cell.value.strip()
+                    if value == self.ADMIN_ONLY:
+                        break
                     if value.startswith('https://'):
                         urls.extend(value.split('\n'))
                     if value in self.META_KEYS:
@@ -674,7 +678,7 @@ class PPDMWorkbook(object):
                             self.entity_description = value
                         elif key == self.LIST_AUTHORITY_INFO:
                             self.list_authority = value
-                        elif key in [self.OSDU_TYPE_NAME, self.OSDU_RESOURCE_NAME]:
+                        elif key in [self.OSDU_TYPE_NAME, self.OSDU_RESOURCE_NAME, self.OSDU_OBJECT_NAME]:
                             self.entity_type_name = value
                         elif key == self.PARENT_PROPERTY_KEY:
                             self.parent_property = value
@@ -855,7 +859,7 @@ class ReferenceCatalogs(object):
                 identifier = 'ID' if ct == 'PropertyType' else 'Code'
                 identity = ReferenceCatalogs.__look_up(ReferenceCatalogs.OTHER_CATALOGS[ct], value, identifier)
                 if identity != '':
-                    result = identity + ':'  # this will be used as relationship: need a trailing : for last version
+                    result = f'{identity}:'
         return result
 
     @staticmethod
@@ -879,15 +883,18 @@ class ReferenceCatalogs(object):
     @staticmethod
     def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
         """Find all JSON files in optional sub-path components and root"""
-        found = list()
+        found = []
         if directory_parts is None:
             directory_parts = []
         path = os.path.abspath(root)
         for part in directory_parts:
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
-            for one_file in fnmatch.filter(files, search_expression):
-                found.append(os.path.join(root, one_file))
+            found.extend(
+                os.path.join(root, one_file)
+                for one_file in fnmatch.filter(files, search_expression)
+            )
+
         return found
 
 
@@ -995,7 +1002,7 @@ class ManifestGenerator(object):
         look_up, previous_records = self.__read_previous_manifest_records(file_path)
         previous_count = len(previous_records)
         records = []
-        ids = list()
+        ids = []
         n = 2
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
@@ -1066,7 +1073,7 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __add_array_structure(result: dict, key: str, values: list):
-        parts = key.split(Constants.ARRAY + '.')
+        parts = key.split(f'{Constants.ARRAY}.')
         part = parts[0]
         if len(parts) > 1:
             part1 = parts[1]
@@ -1149,7 +1156,7 @@ class ManifestGenerator(object):
         # date is not used - Storage will record the actual record creation/version dates
         parts = entity.split('.')
         version = '.'.join(parts[-3:])
-        kind = entity.replace('.' + version, '') + ':' + version
+        kind = entity.replace(f'.{version}', '') + ':' + version
         data_block = copy.deepcopy(data)
         if Constants.CHANGE_LOG in data_block:
             del data_block[Constants.CHANGE_LOG]
@@ -1273,8 +1280,13 @@ class ManifestGenerator(object):
         wb_link = [Constants.ARROW_LINK.format(wb_name, r_p)]
         key = wb_name.replace(self.XLSX_EXTENSION, '')
         if key in url_lookup:
-            for link in url_lookup.get(key, []):
-                wb_link.append(Constants.ARROW_LINK.format('PPDM Association URL', link.replace(' ', '%20')))
+            wb_link.extend(
+                Constants.ARROW_LINK.format(
+                    'PPDM Association URL', link.replace(' ', '%20')
+                )
+                for link in url_lookup.get(key, [])
+            )
+
         return '<br>&nbsp;&nbsp;&nbsp;&nbsp;'.join(wb_link)
 
     def __get_json_manifests_links(self, d: dict) -> str:
@@ -1325,7 +1337,7 @@ class ManifestGenerator(object):
         parts = name.split('.')
         if len(parts) > 3:
             version = '.'.join(parts[-3:])
-            name = name.replace('.' + version, '') + ':' + version
+            name = name.replace(f'.{version}', '') + ':' + version
         return name
 
     @staticmethod

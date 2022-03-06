@@ -4,5 +4,8 @@
   ],
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
+  ],
+  "QuantitativeAccuracyBand.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
   ]
 }
