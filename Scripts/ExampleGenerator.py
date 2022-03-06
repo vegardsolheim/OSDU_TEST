@@ -344,7 +344,7 @@ class ExampleGenerator(object):
                 self.__generate_recursive(example, key, part)
         elif 'oneOf' in schema_fragment or 'anyOf' in schema_fragment:
             what = 'oneOf' if 'oneOf' in schema_fragment else 'anyOf'
-            idx = min(len(schema_fragment[what]), 1)
+            idx = min(len(schema_fragment[what]) - 1, 1)
             self.__generate_recursive(example, key, schema_fragment[what][idx])
 
     def __try_extract_example(self, example: dict, key: str, schema_fragment):
