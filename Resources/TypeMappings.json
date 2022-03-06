@@ -11,6 +11,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "OperatingEnvironment"
   },
+  "Quantitative Accuracy Band": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "QuantitativeAccuracyBand"
+  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
@@ -18,6 +22,10 @@
   "R_NORTH": {
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
+  },
+  "R_PPDM_QC_QUALITY, PPDM_QUALITY_CONTROL": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "QuantitativeAccuracyBand"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",
