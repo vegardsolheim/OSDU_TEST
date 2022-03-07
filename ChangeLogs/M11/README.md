@@ -43,6 +43,29 @@ have been added:
 |ExternalUnitOfMeasure:1.0.0|LOCAL|&rarr; [ExternalUnitOfMeasure.1.0.0.xlsx](../../Published/ExternalUnitOfMeasure.1.0.0.xlsx)|&rarr; [ExternalUnitOfMeasure.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitOfMeasure.1.0.0.json) |
 |ExternalUnitQuantity:1.0.0|LOCAL|&rarr; [ExternalUnitQuantity.1.0.0.xlsx](../../Published/ExternalUnitQuantity.1.0.0.xlsx)|&rarr; [ExternalUnitQuantity.1.0.0.json](../../Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json) |
 
+[Back to TOC](#TOC)
+
+## Default CRS Catalog
+
+With support from the OSDU Geomatics community, a default CRS catalog has been compiled. The content is based on the
+EPSG GeoRepository. Version/Change:
+
+```
+IOGP Revision status as per last Change record:
+  Change Code: 2022.027
+  Change Name: Correct info source typographic errors.
+  Change Date: 2022-02-28T00:00:00
+  Change URL : https://apps.epsg.org/api/v1/Change/2022.027/
+```
+
+|Type|Governance Mode|Workbook|Manifest|
+|---|---|---|---|
+|Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU|LOCAL|[CRS_CT_EBCRS_list_OSDU.xlsx](../../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)| [CRS_CT.json](../../Manifests/reference-data/LOCAL/CRS_CT.json)|
+
+As before, the records of CoordinateReferenceSystem and CoordinateTransformation are merged due to the interdependencies
+between the types.
+
+[Back to TOC](#TOC)
 
 ## Clean-up
 
@@ -57,3 +80,5 @@ corresponding schema definitions in the schema repository. The following manifes
 The removed manifests did not appear in the overview report [README.md](../../Manifests/README.md)
 
 In addition, an unused workbook `Validation.1.0.0.xlsx` located in `/Published/Validation.1.0.0.xlsx` was deleted.
+
+[Back to TOC](#TOC)

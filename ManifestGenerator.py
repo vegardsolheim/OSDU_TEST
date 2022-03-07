@@ -1,4 +1,5 @@
 import copy
+import sys
 import datetime
 import pytz
 import json
@@ -75,9 +76,10 @@ class Constants(object):
     UTF8 = 'utf-8'
     # exclusions
     EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
+    OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
-    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', *EXCEPTION_WORKBOOKS]
+    EXCLUDED_WORKBOOKS = ['Validation.1.0.0.xlsx', 'Issues-' + OSDU_CRS_CT_CATALOG_XLS, *EXCEPTION_WORKBOOKS]
     ACTION = EXCLUDED_COLUMNS[0]
     STATE = EXCLUDED_COLUMNS[2]
     DO_NOT_ADD = ['Rejected', 'Deferred', 'Skip', 'Remove']
@@ -466,7 +468,15 @@ class TypeCatalog(object):
         return result
 
     def governance_model(self, kind: str) -> str:
-        return self.__extract_type_property(kind, 'GovernanceModel')
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
+            t = self.__types.get(Constants.REF_DATA + Constants.GROUP_TYPE_SEPARATOR + 'CoordinateReferenceSystem')
+        else:
+            t = self.__types.get(kind)
+        if t:
+            return t.get('GovernanceModel', 'Missing')
+        un_versioned_kind = ':'.join(kind.split(':')[:-1])
+        t = self.__types.get(un_versioned_kind)
+        return 'Missing' if t is None else t.get('GovernanceModel', 'Missing')
 
     def entity_description(self, kind: str) -> str:
         return self.__extract_type_property(kind, 'EntityDescription', '')
@@ -954,7 +964,7 @@ class ManifestGenerator(object):
             if not self.__process_this_one(key):
                 if d is None or folder is None:
                     continue
-                self.__handle_exceptions(key, d, folder)
+                self.__handle_exceptions(key)
                 m_file = self.__determine_manifest_path(key)
                 d[Constants.MANIFEST] = m_file
                 continue
@@ -970,13 +980,17 @@ class ManifestGenerator(object):
                     m_file = self.__determine_manifest_path(reader.entity)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
                     print('Generated {}.'.format(os.path.basename(m_file)))
-                    d[Constants.MANIFEST] = m_file
+                elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+                    self.entity = key.replace(self.XLSX_EXTENSION, '')
+                    m_file = self.__set_up_manifest_file_path(data)
+                    self.__copy_from_iogp_resources(m_file)
+                    print('Copied {}.'.format(os.path.basename(m_file)))
                 else:
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
-        self.__order_manifests()
-        self.__save_change_log()
+            self.__order_manifests()
+            self.__save_change_log()
 
     def __determine_manifest_path(self, versioned_entity: str) -> str:
         fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
@@ -986,9 +1000,39 @@ class ManifestGenerator(object):
         return os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
 
     @staticmethod
-    def __handle_exceptions(ref_value_workbook: str, d: Union[dict, None], folder: Union[str, None]):
+    def __handle_exceptions(ref_value_workbook: str):
         if ref_value_workbook == Constants.UOM_CONFIG:
-            UoMConfigurations()  # (d, folder)
+            UoMConfigurations()
+
+    def __set_up_manifest_file_path(self, d: dict):
+        Constants.CURRENT_ENTITY = self.entity
+        Constants.SPELL.context = self.entity
+        fn = '{}{}'.format(self.entity, Constants.JSON)
+        versioned_type = self.__kind_fragment_from_file_name(self.entity)
+        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        gov = self.type_catalog.governance_model(full_type)
+        m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
+        d[Constants.MANIFEST] = m_file
+        return m_file
+
+    def __copy_from_iogp_resources(self, path: str):
+        if Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
+            return
+        fn = os.path.basename(path)
+        src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
+        trg = os.path.join(Constants.ROOT, path)
+        self.__copy_and_update_crs_manifests(src, trg)
+
+    def __copy_and_update_crs_manifests(self, src: str, trg: str):
+        all_records = []
+        src_sha, src_ctd = GitScanner.last_commit(src)
+        look_up, previous_records = self.__read_previous_manifest_records(trg)
+        src_m = Constants.load_json(src)
+        for item in src_m.get(Constants.REFERENCE_DATA):
+            record = self.__check_record_for_change(look_up, previous_records, item, src, src_sha, True)
+            all_records.append(record)
+        manifest = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: all_records}
+        Constants.save_json(trg, manifest)
 
     def __process_this_one(self, ref_value_workbook: str) -> bool:
         if self.to_process is None:
@@ -1152,7 +1196,8 @@ class ManifestGenerator(object):
         else:
             return value.split(Constants.ARRAY_LIST_SEPARATOR)
 
-    def __create_manifest_record(self, entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
+    @staticmethod
+    def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
         # date is not used - Storage will record the actual record creation/version dates
         parts = entity.split('.')
         version = '.'.join(parts[-3:])
@@ -1250,6 +1295,8 @@ class ManifestGenerator(object):
         lines.append(tbl.format('|'.join('-----' for _ in range(len(header)))))
         sorted_keys = sorted(self.data.keys())
         for key in sorted_keys:
+            if key in Constants.EXCLUDED_WORKBOOKS:
+                continue
             data = self.data.get(key)
             versioned_type = self.__kind_fragment_from_file_name(key)
             full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
@@ -1291,11 +1338,15 @@ class ManifestGenerator(object):
 
     def __get_json_manifests_links(self, d: dict) -> str:
         r_p = self.__get_relative_path(os.path.abspath(d[Constants.MANIFEST]))
+        make_link = os.path.isfile(d[Constants.MANIFEST])
         k = os.path.basename(d[Constants.MANIFEST])
         bn = os.path.splitext(os.path.basename(d[Constants.MANIFEST]))[0]
         sn = self.sequence_look_up.get(bn)
         sn = ' [{}]'.format(sn) if sn is not None else ''
-        mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
+        if make_link:
+            mf_link = '&rarr; [{}]({}){}'.format(k, r_p, sn)
+        else:
+            mf_link = d[Constants.MANIFEST]
         merged = self.dependencies.get_merged_manifest(bn)
         if merged is not None and (found := ReferenceCatalogs.find_files(search_expression=merged + Constants.JSON)):
             sn = self.sequence_look_up.get(merged)
@@ -1321,6 +1372,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __find_manifest(search: str) -> list:
         found = []
+        if Constants.OSDU_CRS_CT_CATALOG_XLS in search:
+            return ['See CoordinateReferenceSystem,<br>see CoordinateTransformation']
         path = os.path.join(Constants.ROOT, Constants.MANIFESTS)
         search_for = os.path.basename(search)
         search_for = search_for.rsplit(ManifestGenerator.XLSX_EXTENSION, 1)[0] + Constants.JSON
@@ -1341,23 +1394,61 @@ class ManifestGenerator(object):
         return name
 
     @staticmethod
-    def __get_relative_path(path: str) -> str:
-        base_path = os.path.abspath(Constants.MANIFESTS)
+    def __get_relative_path(path: str, root=None) -> str:
+        root = Constants.MANIFESTS if root is None else root
+        base_path = os.path.abspath(root)
         rel_path = os.path.relpath(path, base_path)
         return pathlib.Path(rel_path).as_posix()
 
-    @staticmethod
-    def __get_folder_and_record(data) -> Tuple[Union[dict, None], Union[str, None]]:
+    def __get_folder_and_record(self, data) -> Tuple[Union[dict, None], Union[str, None]]:
+        exceptional, d, folder = self.__check_exceptional_types(data)
+        if exceptional:
+            return d, folder
         if Constants.PUBLISHED in data:
             d = data[Constants.PUBLISHED]
             folder = Constants.PUBLISHED
         elif Constants.AUTHORING in data:
             d = data[Constants.AUTHORING]
             folder = Constants.AUTHORING
-        else:
-            d = None
-            folder = None
         return d, folder
+
+    def __check_exceptional_types(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = False
+        folder = Constants.PUBLISHED
+        d = data.get(folder)
+        if not d:
+            folder = Constants.AUTHORING
+            d = data.get(folder)
+        if not d:
+            return self.__desired_osdu_crs_catalog_exception(data)
+        if 'Coordinate' in d.get(Constants.PATH, ''):
+            return self.__coordinate_catalog_exceptions(d, folder)
+        folder = d.get(Constants.PATH)
+        return exceptional, d, folder
+
+    @staticmethod
+    def __desired_osdu_crs_catalog_exception(data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        exceptional = True
+        d = None
+        folder = None
+        for k, v in data.items():
+            if Constants.OSDU_CRS_CT_CATALOG_XLS in v.get(Constants.PATH, ''):
+                d = v
+                folder = k
+                break
+        return exceptional, d, folder
+
+    def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+        path = d.get(Constants.PATH, '')
+        exceptional = True
+        for k, v in self.data.get(Constants.OSDU_CRS_CT_CATALOG_XLS, {}).items():
+            d = copy.deepcopy(v)
+            folder = k
+            manifests = self.__find_manifest(path)
+            if manifests:
+                d[Constants.MANIFEST] = manifests[0]
+            break
+        return exceptional, d, folder
 
     @staticmethod
     def __save_md(lines, path):
@@ -1375,25 +1466,33 @@ class ManifestGenerator(object):
         return json.loads(serialized)
 
     def __check_record_for_change(self, look_up: dict, previous_records: list, new_record: dict, path: str,
-                                  sha: str) -> dict:
+                                  sha: str, always_set_source=False) -> dict:
         result = new_record
         rid = new_record.get('id')
         if rid in look_up:
             record = previous_records[look_up[rid]]
             if ManifestGenerator.__compare_records(new_record, record):
                 result = record
-        self.__patch_commit_date(result, path, sha)
+                always_set_source = False
+        self.__patch_commit_date(result, path, sha, always_set_source)
         return result
 
-    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str):
+    def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str, always_set_source: bool):
         src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
+        if src.startswith(GitScanner.NO_SHA):
+            always_set_source = True
         committed_path = src.split(';')[0].split(' ')[-1]
         cdt = None
-        if not src[:-1].endswith(GitScanner.NO_SHA):
+        if not src[:-1].endswith(GitScanner.NO_SHA) or always_set_source:
             if committed_path != current_path and committed_path.startswith('Authoring'):  # Authoring > Published
                 sha = workbook_sha  # take workbook sha, update 'Source'
                 record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(current_path,
                                                                                                      workbook_sha)
+            elif always_set_source:
+                rel_path = self.__get_relative_path(current_path, Constants.ROOT)
+                record[Constants.SYS_DATA][Constants.DATA_SOURCE] = Constants.DATA_SOURCE_FMT.format(rel_path,
+                                                                                                     workbook_sha)
+                sha = workbook_sha
             else:
                 sha = src[:-1].split(' ')[-1]
             cdt = self.scanner.commit_lut.get(sha)
@@ -1600,6 +1699,7 @@ class GitScanner(object):
             if folder and workbook:
                 if workbook not in Constants.EXCLUDED_WORKBOOKS:
                     print('.', end='')
+                    sys.stdout.flush()
                     data = self.data.get(workbook, dict())
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
@@ -1642,10 +1742,8 @@ class GitScanner(object):
                         Constants.SHA: 'No content in workbook',
                         Constants.COMMIT: 'Content only in manifest',
                     }
-
                     data[folder][Constants.PATH] = _path
                     self.data[workbook] = data
-
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
 
@@ -1672,6 +1770,17 @@ class GitScanner(object):
             folder = os.path.dirname(rel_path)
             workbook = os.path.basename(rel_path)
         return folder, workbook
+
+    @staticmethod
+    def last_commit(path: str) -> Tuple[Union[str, None], Union[datetime.datetime, None]]:
+        try:
+            repo = Repo()
+            commits = repo.iter_commits(paths=path)
+            for commit in commits:
+                return repo.git.rev_parse(commit, short=8), commit.committed_datetime
+        except ValueError:
+            pass
+        return None, None
 
 
 if __name__ == '__main__':
