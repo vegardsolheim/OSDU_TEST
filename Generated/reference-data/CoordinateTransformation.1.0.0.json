@@ -411,13 +411,13 @@
                       },
                       "BoundingBoxWestBoundLongitude": {
                         "title": "West Longitude",
-                        "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                        "description": "Western longitude limit of the bounding box in degrees based on WGS 84",
                         "type": "number",
                         "example": 1.37
                       },
                       "BoundingBoxEastBoundLongitude": {
                         "title": "East Longitude",
-                        "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                        "description": "Eastern longitude limit of the bounding box in degrees based on WGS 84",
                         "type": "number",
                         "example": 11.14
                       },
@@ -541,13 +541,13 @@
                     },
                     "BoundingBoxWestBoundLongitude": {
                       "title": "Preferred Extent West Longitude",
-                      "description": "Western latitude limit of the bounding box in degrees based on WGS 84",
+                      "description": "Western longitude limit of the bounding box in degrees based on WGS 84",
                       "type": "number",
                       "example": 1.37
                     },
                     "BoundingBoxEastBoundLongitude": {
                       "title": "Preferred Extent East Longitude",
-                      "description": "Eastern latitude limit of the bounding box in degrees based on WGS 84",
+                      "description": "Eastern longitude limit of the bounding box in degrees based on WGS 84",
                       "type": "number",
                       "example": 11.14
                     },
