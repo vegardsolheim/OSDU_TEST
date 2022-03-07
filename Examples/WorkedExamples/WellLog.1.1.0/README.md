@@ -7,7 +7,8 @@ documentation are based on the [Volve field data village](https://data.equinor.c
 demonstrate the new capabilities in
 [`work-product-component--WellLog:1.2.0`](../../../E-R/work-product-component/WellLog.1.2.0.md).
 
-There could be different types of Sampling / Interpolation Method in a WellLog dataset, such as from the Well **NO_15/9-19_BT2**:
+There could be different types of Sampling / Interpolation Method in a WellLog dataset, such as from the Well **
+NO_15/9-19_BT2**:
 
 - **Continuous Sets (Logs)** (blue-colored callout in picture), e.g. Gamma Ray, Resistivity, Total Porosity.
 - **Point Sets** (teal-colored callout in picture), e.g. Core Grain Density, Core Permeability, Core Porosity, Formation
@@ -16,8 +17,12 @@ There could be different types of Sampling / Interpolation Method in a WellLog d
 
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
-For simplification purpose, we use the Continuous Logs type of Sampling / Interpolation Method, which are exemplified in ~Curves **ABDC10M**, 
-**ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset examples in this documentation.
+**TODO with Thomas - Note: Advanced representations are also available in the [WellboreMarkerSet]() and [WellboreIntervalSet]() entity types
+documentation.**
+
+For simplification purpose, we use the Continuous Logs type of Sampling / Interpolation Method, which are exemplified
+in ~Curves **ABDC10M**, **ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset examples in this
+documentation.
 
 ![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
 
