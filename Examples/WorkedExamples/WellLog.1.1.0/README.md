@@ -17,12 +17,12 @@ NO_15/9-19_BT2**:
 
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
-**TODO with Thomas - Note: Advanced representations are also available in the [WellboreMarkerSet]() and [WellboreIntervalSet]() entity types
-documentation.**
+**TODO with Thomas - Note: Advanced representations are also available in
+the [WellboreMarkerSet](../WellboreMarkerSet.1.1.0/README.md) and [WellboreIntervalSet]() entity types documentation.**
 
 For simplification purpose, we use the Continuous Logs type of Sampling / Interpolation Method, which are exemplified
-in ~Curves **ABDC10M**, **ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset examples in this
-documentation.
+in ~Curves **ABDC10M**, **ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset
+examples in this documentation.
 
 ![Well NO_15/9-F-11_B](Illustrations/Well_NO_15_9-F-11_B.png)
 
