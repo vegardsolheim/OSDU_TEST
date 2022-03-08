@@ -19,7 +19,7 @@ NO_15/9-19_BT2**:
 
 **TODO Thomas will add links - Note: Advanced representations are also available
 in [WellboreMarkerSet](../Reservoir%20Data/Stratigraphy/README.md#wellboremarkerset)
-and [WellboreIntervalSet](../Reservoir%20Data/Stratigraphy/README.md##wellboreintervalset) entity types' examples
+and [WellboreIntervalSet](../Reservoir%20Data/Stratigraphy/README.md#wellboreintervalset) entity types' examples
 documentation.**
 
 For simplification purpose, we use the Continuous Logs type of Sampling / Interpolation Method, which are exemplified
