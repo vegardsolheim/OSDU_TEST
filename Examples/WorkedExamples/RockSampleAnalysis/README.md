@@ -381,7 +381,7 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
 
 <details>
 
-<summary markdown="span">Sidewall Coring, <code>SidewallCores[]</code> sample #3 from report page 595.</summary>
+<summary markdown="span">Sidewall Coring, <code>SidewallCores[]</code> sample No. 3 from report page 595.</summary>
 
 <OsduImportJSON>[Sidewall Core, full record](./master-data/SidewallCoring-kks1.json#only.data.SidewallCoring.SidewallCores[2])</OsduImportJSON>
 
