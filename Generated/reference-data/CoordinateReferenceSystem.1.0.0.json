@@ -147,7 +147,7 @@
               "properties": {
                 "AuthorityCode": {
                   "title": "Horizontal CRS Authority Code",
-                  "description": "The HorizontalCrs authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "description": "The HorizontalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                   "type": "object",
                   "properties": {
                     "Authority": {
@@ -193,7 +193,7 @@
               "properties": {
                 "AuthorityCode": {
                   "title": "Vertical CRS Authority Code",
-                  "description": "The VerticalCrs authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "description": "The VerticalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                   "type": "object",
                   "properties": {
                     "Authority": {
@@ -350,7 +350,7 @@
               "properties": {
                 "AuthorityCode": {
                   "title": "Projection Operation Authority Code",
-                  "description": "The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "description": "The Projection Operation authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                   "type": "object",
                   "properties": {
                     "Authority": {
@@ -649,7 +649,7 @@
               "properties": {
                 "AuthorityCode": {
                   "title": "CoordinateSystem Authority Code",
-                  "description": "The CoordSys authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "description": "The CoordinateSystem authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                   "type": "object",
                   "properties": {
                     "Authority": {
@@ -706,7 +706,7 @@
               "properties": {
                 "AuthorityCode": {
                   "title": "Preferred Usage Authority Code",
-                  "description": "The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                  "description": "The PreferredUsage authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                   "type": "object",
                   "properties": {
                     "Authority": {
@@ -737,7 +737,7 @@
                   "properties": {
                     "AuthorityCode": {
                       "title": "Preferred Extent Authority Code",
-                      "description": "The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                      "description": "The Preferred Extent authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                       "type": "object",
                       "properties": {
                         "Authority": {
@@ -794,7 +794,7 @@
                   "properties": {
                     "AuthorityCode": {
                       "title": "Preferred Scope Authority Code",
-                      "description": "The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
+                      "description": "The Preferred Scope authority code, corresponding to the ISO19111 ID and 'projjson' id.",
                       "type": "object",
                       "properties": {
                         "Authority": {
