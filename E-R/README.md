@@ -172,6 +172,7 @@
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,..._
+* [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
@@ -261,7 +262,7 @@
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
-* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value. (Adapted from ISO)_
+* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._

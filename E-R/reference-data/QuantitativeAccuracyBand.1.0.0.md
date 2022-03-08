@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # QuantitativeAccuracyBand 
-A number to express the proximity of a measurement to the true value. (Adapted from ISO)
+A number to express the proximity of a measurement to the true value.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`
-* Governance Authorities: OSDU
+* Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantitativeAccuracyBand.1.0.0.json](../../Generated/reference-data/QuantitativeAccuracyBand.1.0.0.json)
