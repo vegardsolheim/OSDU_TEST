@@ -1,0 +1,4 @@
+GitPython
+openpyxl
+python-dateutil
+requests
