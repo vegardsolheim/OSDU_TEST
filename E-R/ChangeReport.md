@@ -430,14 +430,18 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
             1. [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](./work-product-component/AquiferInterpretation.1.0.0.md)
             2. [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](./work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)
 2. **Organisation**
-    1. A new minor version of Organisation is created to support hierarchical organisation. `Organisation:1.0.0` only
-       supports flat organisations. With the self-reference `ParentOrganisationID` in `Organisation:1.1.0` it becomes
-       possible to express multi-level hierarchical organisation structures.
-        1. `master-data`
-            1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
+   1. A new minor version of Organisation is created to support hierarchical organisation. `Organisation:1.0.0` only
+      supports flat organisations. With the self-reference `ParentOrganisationID` in `Organisation:1.1.0` it becomes
+      possible to express multi-level hierarchical organisation structures.
+      1. `master-data`
+          1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
 3. **Drilling Execution**
-    1. Minor correction to the `data.Fluid[]` object description,
-       see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.0.0.md).
+   1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md). 
+   2. A new minor version of FluidsReport is created to add optional property `data.Fluid[].BrandName`, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
+      1. `master-data`
+          1. [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md)
+   3. Mark numeric properties subject to Frame of Reference treatment with `x-osdu-frame-of-reference` for `osdu:wks:master-data--BHARun:1.0.0`.
+   4. Add data.VirtualProperties.DefaultName priority for `osdu:wks:master-data--FluidsReport:1.0.0`, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--OperationsReport:1.0.0`.
 4. **Reference Values**
     1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
        reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
