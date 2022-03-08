@@ -191,9 +191,9 @@ what facility operation resulted in the measurement. This is typically used in W
 from the Driller’s drill string estimate or the Logger’s wireline estimate. Note that most properties in the OSDU schema
 are optional.
 
-The measurement is identified by a `VerticalMeasurementID`. This is an arbitrary name, number, or other string that is
-unique among all the vertical measurements within that facility. Although this is a free text string, some guidelines
-for naming will help consistency and usability.
+The measurement is identified by a `VerticalMeasurementID`. This is an arbitrary name, number (as string), or other
+string that is unique among all the vertical measurements within that facility. Although this is a free text string,
+some guidelines for naming will help consistency and usability.
 
 The `VerticalMeasurementID` should:
 
@@ -275,7 +275,8 @@ Here is a scenario with an example following.
 
 ![BoreholeSketchVerticalMeasurements.png](Illustrations/03/BoreholeSketchVerticalMeasurements.png)
 
-There are four references recorded:
+There are four references recorded, all eventually referencing the VerticalCRS::5714 as the Vertical Reference Surface 
+(VRS) in the figure:
 
 1. **KB-Original**, an elevation (i.e. a height, positive upwards), 380.2 ft above the Mean Sea Level (MSL) represented
    as VerticalCRS::5714.
@@ -362,7 +363,7 @@ recorded within the marker:
 <details>
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
-<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing an explicit VerticalMeasurment](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceExplicit.json#only.data.VerticalMeasurement)</OsduImportJSON>
+<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing an explicit VerticalMeasurement](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceExplicit.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
 ```json
 {
@@ -386,10 +387,18 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 
 > **Recommendation**
 >
->* When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute reference, i.e., a populated  `VerticalCRSID`.
->* Avoid chained vertical references where possible. Processing chained vertical references by all consumers is error-prone.
->* Use the same vertical units, if possible.
->* Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`), also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
+> * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
+  reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
+> * Avoid chained vertical references where possible. Processing chained vertical references by all consumers is
+  error-prone.
+> * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
+  the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
+  work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
+  Wellbore's `data.DefinitiveTrajectoryID` is assumed.
+> * Use the same vertical units, if possible.
+> * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),
+  also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
+  unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
 
 ---
 

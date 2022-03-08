@@ -270,7 +270,7 @@
 * [QualitativeSpatialAccuracyType.1.0.0](reference-data/QualitativeSpatialAccuracyType.1.0.0.md) &mdash; _The level of confidence that the spatial feature is correctly located._
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
-* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value. (Adapted from ISO)_
+* [QuantitativeAccuracyBand.1.0.0](reference-data/QuantitativeAccuracyBand.1.0.0.md) &mdash; _A number to express the proximity of a measurement to the true value._
 * [ReasonTripType.1.0.0](reference-data/ReasonTripType.1.0.0.md) &mdash; _BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure_
 * [RepresentationRole.1.0.0](reference-data/RepresentationRole.1.0.0.md) &mdash; _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._
 * [RepresentationType.1.0.0](reference-data/RepresentationType.1.0.0.md) &mdash; _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._
