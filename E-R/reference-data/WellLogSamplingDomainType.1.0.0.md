@@ -12,7 +12,6 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 * Link to &rarr; [Authoring Schema WellLogSamplingDomainType.1.0.0.json](../../Authoring/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellLogSamplingDomainType.1.0.0.json](../../Generated/reference-data/WellLogSamplingDomainType.1.0.0.json)
 * Link to &rarr; [Example Record WellLogSamplingDomainType.1.0.0.json](../../Examples/reference-data/WellLogSamplingDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -123,6 +122,7 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |  |
+| Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SamplingDomainTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
