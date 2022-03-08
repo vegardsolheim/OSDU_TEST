@@ -122,7 +122,7 @@
             "NumReport": {
               "type": "number",
               "title": "Report Number",
-              "description": "Fluids report number.",
+              "description": "Fluids report number",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
@@ -130,6 +130,7 @@
             "Fluid": {
               "type": "array",
               "title": "Fluid",
+              "description": "The drilling fluids that are represented on this report",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",

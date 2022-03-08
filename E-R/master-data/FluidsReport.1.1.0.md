@@ -7,10 +7,12 @@
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.1.0`
 * Governance Authorities: OSDU
+* **Migration Guide** to schema kind [`osdu:wks:master-data--FluidsReport:1.1.0`](../../Guides/MigrationGuides/M11/FluidsReport.1.0.0.md)
 * Link to &rarr; [Proposal workbook FluidsReport.1.1.0.xlsx](../../Proposals/master-data/FluidsReport.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema FluidsReport.1.1.0.json](../../Authoring/master-data/FluidsReport.1.1.0.json)
 * Link to &rarr; [Generated Schema FluidsReport.1.1.0.json](../../Generated/master-data/FluidsReport.1.1.0.json)
 * Link to &rarr; [Example Record FluidsReport.1.1.0.json](../../Examples/master-data/FluidsReport.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Operations Report Worked Example](../../Examples/WorkedExamples/WellExecution/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -100,8 +102,8 @@ Used to capture an analysis of the drilling mud.
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.StartDateTime| |string|required|Report Date Time|Start DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndDateTime| |string|required|Report Date Time|End DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.NumReport| |number|optional|Report Number|Fluids report number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.Fluid[]_| |_object_|_optional_|_Fluid_|_Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.NumReport| |number|optional|Report Number|Fluids report number|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.Fluid[]_| |_object_|_optional_|_Fluid_|_The drilling fluids that are represented on this report Fragment Description: Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Fluid[].Type &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].BrandName| |string|optional|Brand Name|The name of the fluid as given by the supplier|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleLocation| |string|optional|Sample Location|Sample location.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
