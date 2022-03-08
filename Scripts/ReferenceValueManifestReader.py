@@ -57,8 +57,9 @@ class ReferenceValueManifestReader(object):
     def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
         for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
             self.__flatten_manifest_record(record, k, v)
-        self.table.append(record)
-        n += 1
+        if record.get('Kind', '') not in ['geocentric', 'geographic 3D']:  # don't show these, not relevant
+            self.table.append(record)
+            n += 1
         if n > 100:
             self.truncated = True
         return n
@@ -92,7 +93,7 @@ class ReferenceValueManifestReader(object):
                 self.__flatten_manifest_record(record, key + '[]', v)
         else:
             v = str(value) if not isinstance(value, str) else value
-            v = html.escape(v.replace('\n', ' ')).replace('\\&quot;', '&bsol;&quot;')
+            v = html.escape(v.replace('\n', ' ').replace('\r', ' ')).replace('\\&quot;', '&bsol;&quot;')
             if '[]' in key:
                 previous = record.get(key, [])
                 previous.append(v)
