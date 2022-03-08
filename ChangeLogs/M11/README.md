@@ -66,15 +66,25 @@ As before, the records of CoordinateReferenceSystem and CoordinateTransformation
 between the types.
 
 [Back to TOC](#TOC)
+## CurveSampleType
+
+A new reference value type was added to be able to clearly distinguish and support different Curve Data Formats (
+from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf)) inside the well log.
+
+|Type|Governance Mode|Workbook|Manifest|
+|---|---|---|---|
+|CurveSampleType:1.0.0|FIXED|&rarr; [CurveSampleType.1.0.0.xlsx](../../Published/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](../../Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json) |
 
 ## Clean-up
 
 The following manifest files were found orphaned, i.e. there reference lists are not in use **_and_** there are no
 corresponding schema definitions in the schema repository. The following manifest files were removed:
+
 1. `InterpretationType.1.0.0` located in `/Manifests/reference-data/LOCAL/InterpretationType.1.0.0.json`
 2. `StratigraphicUnitType.1.0.0` located in `/Manifests/reference-data/OPEN/StratigraphicUnitType.1.0.0.json`
 3. `FluidContactType.1.0.0` located in `/Manifests/reference-data/FIXED/FluidContactType.1.0.0.json`
-4. `HorizonStratigraphicRoleType.1.0.0` located in `/Manifests/reference-data/FIXED/HorizonStratigraphicRoleType.1.0.0.json`
+4. `HorizonStratigraphicRoleType.1.0.0` located
+   in `/Manifests/reference-data/FIXED/HorizonStratigraphicRoleType.1.0.0.json`
 5. `PropertyTableLookupType.1.0.0` located in `/Manifests/reference-data/FIXED/PropertyTableLookupType.1.0.0.json`
 
 The removed manifests did not appear in the overview report [README.md](../../Manifests/README.md)
