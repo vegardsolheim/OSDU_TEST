@@ -71,7 +71,7 @@ Translated this means:
 
 <summary markdown="span">Core 1 with 18 m section parameters.</summary>
 
-<OsduImportJSON>[Core 1, Full record](./master-data/Core-kks1-1.json#only.data.ServiceCompanyID|Name|TopDepth|BottomDepth|RunNumber|CoreDiameter|CoringFluidTypeID|ConventionalCoring)</OsduImportJSON>
+<OsduImportJSON>[Core 1, Full record](./master-data/Core-kks1-1.json#only.data.ServiceCompanyID|Name|TopDepth|BottomDepth|RunNumber|CoreDiameter|ConventionalCoring)</OsduImportJSON>
 
 ```json
 {
@@ -82,107 +82,90 @@ Translated this means:
     "BottomDepth": 2431.0,
     "RunNumber": 1,
     "CoreDiameter": 5.125,
-    "CoringFluidTypeID": "partition-id:reference-data--CoringFluidType:OilBased:",
     "ConventionalCoring": {
       "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
-      "IsOriented": false,
-      "CoreBarrelSize": 6.25,
       "CoreSections": [
         {
           "CoreSectionID": "1A",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2413.0,
           "BottomDepth": 2414.0
         },
         {
           "CoreSectionID": "1B",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 0.5,
           "TopDepth": 2414.0,
           "BottomDepth": 2414.5
         },
         {
           "CoreSectionID": "1C",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 0.61,
           "TopDepth": 2414.5,
           "BottomDepth": 2415.11
         },
         {
           "CoreSectionID": "2A",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 0.89,
           "TopDepth": 2415.11,
           "BottomDepth": 2416.0
         },
         {
           "CoreSectionID": "2B",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2416.0,
           "BottomDepth": 2417.0
         },
         {
           "CoreSectionID": "2C",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2417.0,
           "BottomDepth": 2418.0
         },
         {
           "CoreSectionID": "2D",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2418.0,
           "BottomDepth": 2419.0
         },
         {
           "CoreSectionID": "2E",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2419.0,
           "BottomDepth": 2420.0
         },
         {
           "CoreSectionID": "2F",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2420.0,
           "BottomDepth": 2421.0
         },
         {
           "CoreSectionID": "2G",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2421.0,
           "BottomDepth": 2422.0
         },
         {
           "CoreSectionID": "3A",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2422.0,
           "BottomDepth": 2423.0
         },
         {
           "CoreSectionID": "3B",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2423.0,
           "BottomDepth": 2424.0
         },
         {
           "CoreSectionID": "3C",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 0.23,
           "TopDepth": 2424.0,
           "BottomDepth": 2424.23
         },
         {
           "CoreSectionID": "4A",
-          "RecoveredAmount": 0.6783,
-          "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+          "RecoveredLength": 0.98,
           "TopDepth": 2424.23,
           "BottomDepth": 2425.21
         }
@@ -289,8 +272,7 @@ Translated this means:
       "CoreSections": [
         {
           "CoreSectionID": "1B",
-          "RecoveredAmount": 0.9516,
-          "RecoveryDate": "2012-12-22T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2451.0,
           "BottomDepth": 2452.0
         }
@@ -392,7 +374,7 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
       "SidewallCores": [
         {
           "SampleID": "3",
-          "RecoveredAmount": 1.0,
+          "RecoveredLength": 2.0,
           "Depth": 2958.3,
           "Description": "SANDSTONE: (100%) light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
         }

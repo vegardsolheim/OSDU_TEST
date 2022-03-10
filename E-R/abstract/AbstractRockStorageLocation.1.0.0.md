@@ -28,7 +28,6 @@ A record about the rock sample storage location, where (facility), by whom (orga
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | CoreStorageLocations[] | many (as array) |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -191,13 +191,6 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Coring" --> "1" "Wellbore" : "WellboreID"
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"
-   abstract class "AbstractRockStorageLocation" <<abstract>>
-   "Coring" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
-   class "RockStorageFacility" <<master-data>>
-   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    class "WellLog" <<work-product-component>>
    "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -224,7 +217,13 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
+   abstract class "AbstractRockStorageLocation" <<abstract>>
    "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
+   class "RockStorageFacility" <<master-data>>
+   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "RockSampleAnalysis" --> "1" "UnitOfMeasure" : "DepthUOM"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "Analyses[].AnalysisSpecifications[].UnitOfMeasureID"
    "RockSampleAnalysis" --> "1" "WellLog" : "DepthShifts"

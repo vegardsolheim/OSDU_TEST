@@ -156,13 +156,13 @@
             "TopDepth": {
               "type": "number",
               "title": "Top Depth",
-              "description": "The depth of the top of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
+              "description": "The depth of the top of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement. For SidewallCores this is the depth of the shallowest core.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "BottomDepth": {
               "type": "number",
               "title": "Bottom Depth",
-              "description": "The depth of the base of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement.",
+              "description": "The depth of the base of the core. The reference and kind of depth (e.g. driller's depth versus logger's depth) is described in data.VerticalMeasurement. For SidewallCores this is the depth of the deepest core.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "RunNumber": {
@@ -181,28 +181,10 @@
               "title": "Core Number",
               "description": "The vendor assigned core number."
             },
-            "CoringFluidTypeID": {
-              "type": "string",
-              "title": "Coring Fluid Type ID",
-              "description": "Identifies the type of drilling fluid used during coring.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoringFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "reference-data",
-                  "EntityType": "CoringFluidType"
-                }
-              ]
-            },
-            "CoreStorageLocations": {
-              "type": "array",
-              "title": "Core Storage Locations",
-              "description": "An array contains the name of the locations where the material sample is stored. It can be stored in more than one location over time.",
-              "x-osdu-indexing": {
-                "type": "flattened"
-              },
-              "items": {
-                "$ref": "../abstract/AbstractRockStorageLocation.1.0.0.json"
-              }
+            "IsOriented": {
+              "type": "boolean",
+              "title": "Core Oriented Indicator",
+              "description": "Indicates if the core was oriented."
             },
             "CoreRemarks": {
               "type": "array",
@@ -248,11 +230,16 @@
               "description": "Flag indicating whether a detailed tripping schedule is available. Available tripping schedules are usually a sign of controlled coring sample quality.",
               "example": true
             },
-            "RecoveryDate": {
+            "CoringOperationDate": {
               "type": "string",
               "title": "Recovery Date",
               "description": "The date of the coring operation.",
-              "format": "date-time"
+              "format": "date"
+            },
+            "CoreRecoveredDate": {
+              "type": "string",
+              "description": "The date the core returned to surface.",
+              "format": "date"
             }
           }
         },
@@ -282,18 +269,6 @@
                         }
                       ]
                     },
-                    "IsOriented": {
-                      "type": "boolean",
-                      "title": "Is Core Oriented",
-                      "description": "Indicates if the core was oriented.",
-                      "example": false
-                    },
-                    "CoreBarrelSize": {
-                      "type": "number",
-                      "title": "Core Barrel Size",
-                      "description": "The diameter of the core barrel used during the coring operation.",
-                      "x-osdu-frame-of-reference": "UOM:length"
-                    },
                     "CoreSections": {
                       "type": "array",
                       "title": "Core Sections",
@@ -312,17 +287,11 @@
                             "description": "A sequential number to the core section.",
                             "example": "2B"
                           },
-                          "RecoveredAmount": {
+                          "RecoveredLength": {
                             "type": "number",
                             "title": "Recovered Amount",
-                            "description": "The measured amount of core recovered.",
-                            "x-osdu-frame-of-reference": "UOM:length per length"
-                          },
-                          "RecoveryDate": {
-                            "type": "string",
-                            "title": "Recovery Date",
-                            "description": "The date of the coring operation.",
-                            "format": "date-time"
+                            "description": "The length of core section recovered.",
+                            "x-osdu-frame-of-reference": "UOM:length"
                           },
                           "TopDepth": {
                             "type": "number",
@@ -338,6 +307,12 @@
                           }
                         }
                       }
+                    },
+                    "RecoveredLength": {
+                      "type": "number",
+                      "title": "Recovered Amount",
+                      "description": "The length of core recovered in this run.",
+                      "x-osdu-frame-of-reference": "UOM:length"
                     }
                   }
                 }
@@ -378,20 +353,13 @@
                       "items": {
                         "type": "object",
                         "title": "SidewallCoreSample",
-                        "description": "A sample taken during sidewall coring.",
+                        "description": "A core taken during sidewall coring.",
                         "properties": {
                           "SampleID": {
                             "type": "string",
                             "title": "Sample ID",
                             "description": "Typically a sequential number identifying the sidewall core sample.",
                             "example": 3
-                          },
-                          "RecoveredAmount": {
-                            "type": "number",
-                            "title": "Recovered Amount",
-                            "description": "The measured amount of core recovered.",
-                            "example": 1,
-                            "x-osdu-frame-of-reference": "UOM:length per length"
                           },
                           "Depth": {
                             "type": "number",
@@ -405,9 +373,19 @@
                             "title": "Description",
                             "description": "The sidewall core sample description, if available.",
                             "example": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
+                          },
+                          "RecoveredLength": {
+                            "type": "number",
+                            "description": "The recovered length of the sidewall core.",
+                            "x-osdu-frame-of-reference": "UOM:length"
                           }
                         }
                       }
+                    },
+                    "Length": {
+                      "type": "number",
+                      "description": "The length of the sidewall core.",
+                      "x-osdu-frame-of-reference": "UOM:length"
                     }
                   }
                 }

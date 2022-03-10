@@ -186,18 +186,11 @@ class "Coring" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   abstract class "AbstractRockStorageLocation" <<abstract>>
-   class "RockStorageFacility" <<master-data>>
-   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "Coring" *-- "1" "AbstractMaster" : "allOf"
    "Coring" *-- "1" "AbstractProjectActivity" : "allOf"
    "Coring" --> "1" "Wellbore" : "WellboreID"
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"
-   "Coring" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "WellLog" <<work-product-component>>
    "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"

@@ -3610,8 +3610,7 @@
     "dependencies": [
       "AbstractMaster.1.0.0",
       "AbstractProjectActivity.1.0.0",
-      "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractRockStorageLocation.1.0.0"
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "Coring",
     "group": "master-data",
@@ -3657,20 +3656,6 @@
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "CoringFluidTypeID",
-        "targetEntity": "CoringFluidType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "CoreStorageLocations[]",
-        "targetEntity": "AbstractRockStorageLocation.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       },
       {
         "cardinality": "1",

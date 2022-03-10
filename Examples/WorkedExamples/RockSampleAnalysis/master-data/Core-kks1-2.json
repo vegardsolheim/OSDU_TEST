@@ -4,15 +4,6 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "m/m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fm:",
-      "propertyNames": [
-        "ConventionalCoring.CoreSections[].RecoveredAmount"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
@@ -20,7 +11,8 @@
         "TopDepth",
         "BottomDepth",
         "ConventionalCoring.CoreSections[].TopDepth",
-        "ConventionalCoring.CoreSections[].BottomDepth"
+        "ConventionalCoring.CoreSections[].BottomDepth",
+        "ConventionalCoring.CoreSections[].RecoveredLength"
       ]
     },
     {
@@ -29,18 +21,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
-        "CoreDiameter",
-        "ConventionalCoring.CoreBarrelSize"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "CoreSections[].TopDepth",
-        "CoreSections[].BottomDepth"
+        "CoreDiameter"
       ]
     }
   ],
@@ -102,15 +83,7 @@
     "BottomDepth": 2450.0,
     "RunNumber": 1,
     "CoreDiameter": 5.125,
-    "CoringFluidTypeID": "partition-id:reference-data--CoringFluidType:OilBased:",
-    "CoreStorageLocations": [
-      {
-        "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
-        "StorageFacilityID": "partition-id:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
-      }
-    ],
+    "IsOriented": false,
     "CoreRemarks": [
       {
         "RemarkObservationNo": 1,
@@ -135,149 +108,128 @@
     ],
     "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "HasTrippingSchedule": true,
-    "RecoveryDate": "2012-12-19T12:00:00.00+08:00",
+    "CoringOperationDate": "2012-12-19",
+    "CoreRecoveredDate": "2012-12-19",
     "ConventionalCoring": {
       "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
-      "IsOriented": false,
-      "CoreBarrelSize": 6.25,
       "CoreSections": [
         {
           "CoreSectionID": "1A",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2431.0,
           "BottomDepth": 2432.0
         },
         {
           "CoreSectionID": "1B",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2432.0,
           "BottomDepth": 2433.0
         },
         {
           "CoreSectionID": "1C",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2433.0,
           "BottomDepth": 2434.0
         },
         {
           "CoreSectionID": "1D",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2434.0,
           "BottomDepth": 2435.0
         },
         {
           "CoreSectionID": "1E",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2435.0,
           "BottomDepth": 2436.0
         },
         {
           "CoreSectionID": "1F",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2436.0,
           "BottomDepth": 2437.0
         },
         {
           "CoreSectionID": "1G",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2437.0,
           "BottomDepth": 2438.0
         },
         {
           "CoreSectionID": "1H",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2438.0,
           "BottomDepth": 2439.0
         },
         {
           "CoreSectionID": "1I",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 0.81,
           "TopDepth": 2439.0,
           "BottomDepth": 2439.81
         },
         {
           "CoreSectionID": "2A",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 0.24,
           "TopDepth": 2439.81,
           "BottomDepth": 2440.5
         },
         {
           "CoreSectionID": "2B",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 0.5,
           "TopDepth": 2440.5,
           "BottomDepth": 2441.0
         },
         {
           "CoreSectionID": "2C",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2441.0,
           "BottomDepth": 2442.0
         },
         {
           "CoreSectionID": "2D",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2442.0,
           "BottomDepth": 2443.0
         },
         {
           "CoreSectionID": "2E",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2443.0,
           "BottomDepth": 2444.0
         },
         {
           "CoreSectionID": "2F",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2444.0,
           "BottomDepth": 2445.0
         },
         {
           "CoreSectionID": "2G",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2445.0,
           "BottomDepth": 2446.0
         },
         {
           "CoreSectionID": "2H",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2446.0,
           "BottomDepth": 2447.0
         },
         {
           "CoreSectionID": "2I",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.0,
           "TopDepth": 2447.0,
           "BottomDepth": 2448.0
         },
         {
           "CoreSectionID": "2J",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 0.8,
           "TopDepth": 2448.0,
           "BottomDepth": 2448.8
         },
         {
           "CoreSectionID": "2K",
-          "RecoveredAmount": 0.9968,
-          "RecoveryDate": "2012-12-21T12:00:00.00+08:00",
+          "RecoveredLength": 1.14,
           "TopDepth": 2448.8,
           "BottomDepth": 2449.94
         }

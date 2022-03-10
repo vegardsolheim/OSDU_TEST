@@ -200,7 +200,6 @@ class "RockSample" <<master-data>>
    "Coring" --> "1" "Wellbore" : "WellboreID"
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"
-   "Coring" *-- "*" "AbstractRockStorageLocation" : "CoreStorageLocations[]"
    class "WellLog" <<work-product-component>>
    "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"

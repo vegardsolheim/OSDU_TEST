@@ -40,16 +40,9 @@
         "TopDepth",
         "BottomDepth",
         "CoreDiameter",
-        "SidewallCoring.SidewallCores[].Depth"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m/m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/m\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fm:",
-      "propertyNames": [
-        "SidewallCoring.SidewallCores[].RecoveredAmount"
+        "SidewallCoring.SidewallCores[].Depth",
+        "SidewallCoring.SidewallCores[].RecoveredLength",
+        "SidewallCoring.Length"
       ]
     }
   ],
@@ -209,15 +202,7 @@
     "RunNumber": 2,
     "CoreDiameter": 12345.6,
     "CoreNumber": "Example Core Number",
-    "CoringFluidTypeID": "namespace:reference-data--CoringFluidType:OilBased:",
-    "CoreStorageLocations": [
-      {
-        "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
-        "StorageFacilityID": "namespace:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
-        "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"
-      }
-    ],
+    "IsOriented": true,
     "CoreRemarks": [
       {
         "RemarkObservationNo": 2,
@@ -227,17 +212,19 @@
     ],
     "PreferredDepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "HasTrippingSchedule": true,
-    "RecoveryDate": "2020-02-13T09:13:15.55Z",
+    "CoringOperationDate": "2020-02-13",
+    "CoreRecoveredDate": "2020-02-13",
     "SidewallCoring": {
       "CoreTypeID": "namespace:reference-data--SidewallCoreType:RSWC:",
       "SidewallCores": [
         {
           "SampleID": "3",
-          "RecoveredAmount": 1.0,
           "Depth": 2958.3,
-          "Description": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity."
+          "Description": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity.",
+          "RecoveredLength": 12345.6
         }
-      ]
+      ],
+      "Length": 12345.6
     },
     "ExtensionProperties": {}
   }
