@@ -1,421 +1,434 @@
 [[_TOC_]]
 
-**Note:** Details as reported for each snapshot. The headlines and links to the 
-auto-generated change reports are auto-appended when the community
-schema mirror site changes (new snapshot). The community mirror site is located at 
-https://community.opengroup.org/osdu/data/data-definitions/-/tree/master.
-Additional comments can be added after the link to the auto-generated 
-change report.
+**Note:** Details as reported for each snapshot. The headlines and links to the auto-generated change reports are
+auto-appended when the community schema mirror site changes (new snapshot). The community mirror site is located at
+https://community.opengroup.org/osdu/data/data-definitions/-/tree/master. Additional comments can be added after the
+link to the auto-generated change report.
 
-# Snapshot 2021-04-01 
+# Snapshot 2021-04-01
+
 Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
-1. Addressing schema change requests implied by 
+
+1. Addressing schema change requests implied by
    [ADR #16 Array of Objects support by Indexer](https://community.opengroup.org/osdu/platform/system/indexer-service/-/issues/16)
 1. Removed reference value records with duplicate ids.
-   1. Update LogCurveType such that all PWLS values become available. 
-      The unique id was constructed by combining CompanyName:CurveMnemonic leaving 
-      392 records out because they were dropped. Now duplicate records with the same
-      CompanyName:CurveMnemonic are suffixed by a counter, e.g. CompanyName:CurveMnemonic:3
-      for the third occurrence of this CompanyName:CurveMnemonic in the incoming
-      raw "PWLS v3.0 Logs.xlsx" Curves sheet
-
+    1. Update LogCurveType such that all PWLS values become available. The unique id was constructed by combining
+       CompanyName:CurveMnemonic leaving 392 records out because they were dropped. Now duplicate records with the same
+       CompanyName:CurveMnemonic are suffixed by a counter, e.g. CompanyName:CurveMnemonic:3 for the third occurrence of
+       this CompanyName:CurveMnemonic in the incoming raw "PWLS v3.0 Logs.xlsx" Curves sheet
 
 # Snapshot 2021-04-29
+
 Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-2021-04-29.md).
+
 1. **WellLog** <br>
-   Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), 
-   which enables WellLogs to support sampling other than measured depth.
-   1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
-      classifying the WellLog sampling type.
-1. Correcting the 
-   [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md) 
+   Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), which
+   enables WellLogs to support sampling other than measured depth.
+    1.
+   Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+   , classifying the WellLog sampling type.
+1. Correcting the
+   [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md)
    review status to Accepted.
 1. **PWLS 3** <br>
-   Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md) 
-   representing the OPEN Energistics PWLS 3 property types. These reference data records are 
-   identified by UUIDs. To increase usability
-   via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md) 
+   Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md)
+   representing the OPEN Energistics PWLS 3 property types. These reference data records are identified by UUIDs. To
+   increase usability via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md)
    was added, which combines the `id` with the derived `Name` of the referenced record.
 1. **Activity Model** <br>
-   Major data model contribution informed by Energistics and extended to support workflows.
-   The capabilities are best understood via the [WorkedExamples](../Examples/WorkedExamples/Activity/README.md).
-   The main schemas are:
-   1. [`osdu:wks:work-product-component--Activity:1.0.0`](../E-R/work-product-component/Activity.1.0.0.md) for 
-      normal software processing activities,
-   1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
-   1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
-      the sequence of activity templates.
+   Major data model contribution informed by Energistics and extended to support workflows. The capabilities are best
+   understood via the [WorkedExamples](../Examples/WorkedExamples/Activity/README.md). The main schemas are:
+    1. [`osdu:wks:work-product-component--Activity:1.0.0`](../E-R/work-product-component/Activity.1.0.0.md) for normal
+       software processing activities,
+    1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
+    1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
+       the sequence of activity templates.
 1. **WellboreTrajectory** <br>
    Added [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../E-R/work-product-component/WellboreTrajectory.1.1.0.md)
-   to support better discoverability about what a trajectory can contribute. 
-   This is achieved by an additional array of `AvailableTrajectoryStationProperties`. 
-   <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions 
-   on how to use the system services to create spatially correct trajectories from raw data:
+   to support better discoverability about what a trajectory can contribute. This is achieved by an additional array
+   of `AvailableTrajectoryStationProperties`.
+   <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions on how to use the system services
+   to create spatially correct trajectories from raw data:
    [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md). <br>
-   The string property `SurveyToolTypeID` is changed to become a relationship 
-   to the reference values SurveyToolType populated by the _ISCWSA Set of Generic Tool Codes_. 
-   Here the supporting schemas in detail:
-   1. Schema fragment  [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md)
-      supporting 'columnar' property descriptors, like:
-   1.  [`osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0`](../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md),
-       which is referred to by WellboreTrajectory's `data.AvailableTrajectoryStationProperties`
-   1. [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../E-R/reference-data/SurveyToolType.1.0.0.md) 
-      holding the schema for SurveyToolType reference values.
+   The string property `SurveyToolTypeID` is changed to become a relationship to the reference values SurveyToolType
+   populated by the _ISCWSA Set of Generic Tool Codes_. Here the supporting schemas in detail:
+    1. Schema
+       fragment  [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md)
+       supporting 'columnar' property descriptors, like:
+    1. [`osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0`](../E-R/reference-data/TrajectoryStationPropertyType.1.0.0.md)
+       , which is referred to by WellboreTrajectory's `data.AvailableTrajectoryStationProperties`
+    1. [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../E-R/reference-data/SurveyToolType.1.0.0.md)
+       holding the schema for SurveyToolType reference values.
 1. **master-data `XxxID` and reference-data `ID`** <br>
-   Updated title and description of the ID properties in master-data and reference-data group-types. These are 
-   intended to refer to _external IDs_ in e.g., in external master data management systems.
+   Updated title and description of the ID properties in master-data and reference-data group-types. These are intended
+   to refer to _external IDs_ in e.g., in external master data management systems.
 1. ~~**Collection**~~ see PersistedCollection below<br>
-   1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
-      work-product-component group-type member. Collection is not to be confused with the transient 
-      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-      [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
-   1. ~~The collection purpose or intent is classified by a new reference value type
-      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
+    1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product
+       and/or work-product-component group-type member. Collection is not to be confused with the transient
+       [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+       [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
+    1. ~~The collection purpose or intent is classified by a new reference value type
+       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
 1. **UnitOfMeasureConfiguration** <br>
-   A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications.
-   It allows defaulting, customizations and personalization (this is driven by application logic of course) and
-   a common persistence mechanism.        See
-   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
-   
+   A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications. It
+   allows defaulting, customizations and personalization (this is driven by application logic of course) and a common
+   persistence mechanism. See
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md)
+   .
 
 # Snapshot 2021-07-29 (towards M09)
+
 Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-2021-07-29.md).
 
-1. **Anonymous object fragments** 
-   1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to assist 
-      the schema version validation. Objects will be identified via their `title` to perform matching and comparison for
-      schema validation.
-   1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
-   1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections by `allOf`
-      array members.
+1. **Anonymous object fragments**
+    1. The up to now anonymous object in the data `allOf` array is programmatically named `IndividualProperties` to
+       assist the schema version validation. Objects will be identified via their `title` to perform matching and
+       comparison for schema validation.
+    1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
+    1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections
+       by `allOf`
+       array members.
 2. **WellboreMarkerSet** <br>
-   Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data 
-   (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna, 
+   Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data
+   (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna,
    [see here](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/wikis/Principles-for-Creating-OSDU-CSV-Templates#approved-templates):
-   1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
-      to hold the well-known marker property types - or in context of CSV files column definitions. This type is based 
-      on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
-   1. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
-      to add 
-      1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available 
-         properties for this instance of WellboreMarkerSet
-      1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD converted to a Sub-Sea Vertical depth, i.e., 
-         below Mean Sea Level. Note that TVD values above MSL are negative. This is the same as true vertical 
-         depth referenced to the vertical CRS “MSL depth”.
+    1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
+       to hold the well-known marker property types - or in context of CSV files column definitions. This type is based
+       on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
+    1.
+   Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+   to add 1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available
+   properties for this instance of WellboreMarkerSet 1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD
+   converted to a Sub-Sea Vertical depth, i.e., below Mean Sea Level. Note that TVD values above MSL are negative. This
+   is the same as true vertical depth referenced to the vertical CRS “MSL depth”.
 3. **PersistedCollection** <br>
-   Moved `master-data--Collection` (created earlier above) to the work-product-component group-type as 
+   Moved `master-data--Collection` (created earlier above) to the work-product-component group-type as
    `osdu:wks:work-product-component--PersistedCollection:1.0.0`.
-   1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product and/or
-      work-product-component group-type member. PersistedCollection is not to be confused with the transient 
-      [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-      [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
-   2. The collection purpose or intent is classified by a new reference value type
-      [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
+    1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product
+       and/or work-product-component group-type member. PersistedCollection is not to be confused with the transient
+       [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
+       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md)
+       .
+    2. The collection purpose or intent is classified by a new reference value type
+       [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
 4. **Generic Geometry Datasets** <br>
-   In preparation of Generic Geometry Representations, we need content descriptions, which are specific enough 
-   to let consumers understand whether they can parse the data content or not.
-   1. [`osdu:wks:dataset--File.GeoJSON:1.0.0`](./dataset/File.GeoJSON.1.0.0.md) for WGS 84 vector geometries.
-   2. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](./dataset/FileCollection.Esri.Shape.1.0.0.md) for 
-      shapefiles. Shapefiles can refer to any coordinate reference system (CRS) but not necessarily to a complete 
-      spatial reference allowing the geometry to be placed on the world map. The full CRS specification is provided 
-      in the dataset via the schema fragment 
-      [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
-   3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
-   4. For further details and examples, please refer to the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
+   In preparation of Generic Geometry Representations, we need content descriptions, which are specific enough to let
+   consumers understand whether they can parse the data content or not.
+    1. [`osdu:wks:dataset--File.GeoJSON:1.0.0`](./dataset/File.GeoJSON.1.0.0.md) for WGS 84 vector geometries.
+    2. [`osdu:wks:dataset--FileCollection.Esri.Shape:1.0.0`](./dataset/FileCollection.Esri.Shape.1.0.0.md) for
+       shapefiles. Shapefiles can refer to any coordinate reference system (CRS) but not necessarily to a complete
+       spatial reference allowing the geometry to be placed on the world map. The full CRS specification is provided in
+       the dataset via the schema fragment
+       [`osdu:wks:AbstractSpatialReference:1.0.0`](./abstract/AbstractSpatialReference.1.0.0.md)
+    3. Reference values for EncodingFormatType and SchemaFormatType are delivered in parallel.
+    4. For further details and examples, please refer to
+       the [WorkedExamples](../Examples/WorkedExamples/GenericGeometries/README.md)
 5. **Governance Change** for `EncodingFormatType`, `SchemaFormatType` `AliasNameTypeClass` <br>
    New reference values have been added to support generic geometries and images.
-   1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from LOCAL to OPEN. 
-   2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from LOCAL to OPEN.
-   3. [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](./reference-data/AliasNameTypeClass.1.0.0.md) changed from LOCAL to OPEN 
-      to match the governance model for the related types being merged into `ANT_ANTC_OT_SO.json` manifest (reference values).
+    1. [`osdu:wks:reference-data--EncodingFormatType:1.0.0`](./reference-data/EncodingFormatType.1.0.0.md) changed from
+       LOCAL to OPEN.
+    2. [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](./reference-data/SchemaFormatType.1.0.0.md) changed from
+       LOCAL to OPEN.
+    3. [`osdu:wks:reference-data--AliasNameTypeClass:1.0.0`](./reference-data/AliasNameTypeClass.1.0.0.md) changed from
+       LOCAL to OPEN to match the governance model for the related types being merged into `ANT_ANTC_OT_SO.json`
+       manifest (reference values).
 6. **AbstractFacility** and **FacilityType**
-   1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
-   2. Update the description for `FacilityType` accordingly.
+    1. Add a description to `AbstractFacility` clarifying the term facility in OSDU.
+    2. Update the description for `FacilityType` accordingly.
 7. **WellLog:1.1.0 Corrections**<br>
-   Based on issue 
-   [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255) 
-   "Well Log Curve depths and units in WellLog_1.1.0", some 
-   deprecated properties (`data.Curves[].TopDepth`, `data.Curves[].BaseDepth`,
-   `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to 
-   avoid disruptions for consumers. The description have been updated to note that
-   the values may refer to other references than only depth.
+   Based on issue
+   [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255)
+   "Well Log Curve depths and units in WellLog_1.1.0", some deprecated properties (`data.Curves[].TopDepth`
+   , `data.Curves[].BaseDepth`,
+   `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid disruptions for consumers. The
+   description have been updated to note that the values may refer to other references than only depth.
 8. **ActivityTemplate**, **ActivityTemplateArc**
-   1. Added `data.Name` and `data.Description` to 
-      [`osdu:wks:master-data--ActivityTemplate:1.0.0`](./master-data/ActivityTemplate.1.0.0.md), 
-      which was an oversight during the definition phase. It is expected that this type is not 
-      in widespread use; therefore the minor version is not incremented.
-   2. Added `data.Description` to 
-      [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md).
-      It is expected that this type is not in widespread use; therefore the minor version 
-      is not incremented.
-
+    1. Added `data.Name` and `data.Description` to
+       [`osdu:wks:master-data--ActivityTemplate:1.0.0`](./master-data/ActivityTemplate.1.0.0.md), which was an oversight
+       during the definition phase. It is expected that this type is not in widespread use; therefore the minor version
+       is not incremented.
+    2. Added `data.Description` to
+       [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md). It is expected
+       that this type is not in widespread use; therefore the minor version is not incremented.
 
 # Snapshot 2021-11-09 (towards M10)
+
 Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-2021-11-09.md).
 
 1. **VirtualProperties**<br>
-   Based on the community [search-service ADR #69](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/69) 
-   the schemas for storable records were extended to carry a JSON extension tag defining
-   virtual properties to resolve the following two challenges:
-   1. Ambiguous Location information<br>
-      A number of schemas offer more than one property with map coordinates. The `data.VirtualProperties.DefaultLocation`
-      list disambiguates the locations by providing a priority. This way a deterministic map location be achieved.
-   2. Default Name<br>
-      There is no standard name property for all schemas. While `Name` is present in most of the OSDU schemas there are
-      notable exceptions, e.g. Well and Wellbore with `FacilityName` instead. The `data.VirtualProperties.DefaultName`
-      definition refers to where the default name property is to be derived from.
+   Based on the
+   community [search-service ADR #69](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/69)
+   the schemas for storable records were extended to carry a JSON extension tag defining virtual properties to resolve
+   the following two challenges:
+    1. Ambiguous Location information<br>
+       A number of schemas offer more than one property with map coordinates.
+       The `data.VirtualProperties.DefaultLocation`
+       list disambiguates the locations by providing a priority. This way a deterministic map location be achieved.
+    2. Default Name<br>
+       There is no standard name property for all schemas. While `Name` is present in most of the OSDU schemas there are
+       notable exceptions, e.g. Well and Wellbore with `FacilityName` instead. The `data.VirtualProperties.DefaultName`
+       definition refers to where the default name property is to be derived from.
 2. **VirtualProperties Support**<br>
-   1. The script to create new proposal workbooks or proposal workbooks from existing schemas has been modified
-      to populate a new fixed sheet 'VirtualPropertiesSpecification'.
-   2. The script to parse schema proposals to JSON schema definitions has been updated to create the  data block 
-      under the `x-osdu-virtual-properties` tag.
-   3. An overview report about the VirtualProperties has been provided in 
-      [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
+    1. The script to create new proposal workbooks or proposal workbooks from existing schemas has been modified to
+       populate a new fixed sheet 'VirtualPropertiesSpecification'.
+    2. The script to parse schema proposals to JSON schema definitions has been updated to create the data block under
+       the `x-osdu-virtual-properties` tag.
+    3. An overview report about the VirtualProperties has been provided in
+       [VirtualPropertiesReport.md](VirtualPropertiesReport.md).
 3. **Indexing Hint Changes**<br>
-   The following schema fragments were changed such that queries into arrays of objects frequently used return more 
-   scoped responses. This causes a massive re-indexing of existing records since virtually all storable osdu kinds 
+   The following schema fragments were changed such that queries into arrays of objects frequently used return more
+   scoped responses. This causes a massive re-indexing of existing records since virtually all storable osdu kinds
    include the following fragments - see more details in the following Migration Guides:
-   1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
-   2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
-   3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
-   4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md) - also 
-      adding a new property `CommitDate`, which does not require any migration effort. The population is taken care of 
-      by the reference-values repository. 
-   5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
-4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value 
-   manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br> 
-   1. `LogCurveType:1.1.0` records now relate to other reference-data types, such as:
-      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
-         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
-      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
-      3. &rarr; [`StandardsOrganisation`](reference-data/StandardsOrganisation.1.0.0.md) via `data.AcquisitionCompanyID`
-   2. `LogCurveFamily:1.1.0`
-      1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via 
-         [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID` and `data.PropertyType.Name`
-      2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+    1. [`osdu:wks:AbstractFacility:1.0.0`](../Guides/MigrationGuides/M10/AbstractFacility.1.0.0.md)
+    2. [`osdu:wks:AbstractMaster:1.0.0`](../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
+    3. [`osdu:wks:AbstractProject:1.0.0`](../Guides/MigrationGuides/M10/AbstractProject.1.0.0.md)
+    4. [`osdu:wks:AbstractReferenceType:1.0.0`](../Guides/MigrationGuides/M10/AbstractReferenceType.1.0.0.md) - also
+       adding a new property `CommitDate`, which does not require any migration effort. The population is taken care of
+       by the reference-values repository.
+    5. [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../Guides/MigrationGuides/M10/AbstractWorkProductComponent.1.0.0.md)
+4. **LogCurveType** and **LogCurveFamily** augmented with explicit relationships; the associated OSDU reference value
+   manifests for LogCurveType and LogCurveFamily are updated with the new relationships.<br>
+    1. `LogCurveType:1.1.0` records now relate to other reference-data types, such as:
+        1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via
+           [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID`
+           and `data.PropertyType.Name`
+        2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
+        3. &rarr; [`StandardsOrganisation`](reference-data/StandardsOrganisation.1.0.0.md)
+           via `data.AcquisitionCompanyID`
+    2. `LogCurveFamily:1.1.0`
+        1. &rarr; [`PropertyType`](reference-data/PropertyType.1.0.0.md), via
+           [AbstractPropertyType](abstract/AbstractPropertyType.1.0.0.md) `data.PropertyType.PropertyTypeID`
+           and `data.PropertyType.Name`
+        2. &rarr; [`UnitQuantity`](reference-data/UnitQuantity.1.0.0.md), via `data.UnitQuantityID`
 5. **New Schemas for Well Planning DDMS and Drilling Execution**
-   1. `abstract`
-      1. [`osdu:wks:AbstractContact:1.0.0`](./abstract/AbstractContact.1.0.0.md)
-   2. `master-data`
-      1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](./master-data/ActivityPlan.1.0.0.md)
-      2. [`osdu:wks:master-data--BHARun:1.0.0`](./master-data/BHARun.1.0.0.md)
-      3. [`osdu:wks:master-data--CasingDesign:1.0.0`](./master-data/CasingDesign.1.0.0.md)
-      4. [`osdu:wks:master-data--EvaluationPlan:1.0.0`](./master-data/EvaluationPlan.1.0.0.md)
-      5. [`osdu:wks:master-data--FluidsProgram:1.0.0`](./master-data/FluidsProgram.1.0.0.md)
-      6. [`osdu:wks:master-data--FluidsReport:1.0.0`](./master-data/FluidsReport.1.0.0.md) (Execution)
-      7. [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](./master-data/GeometricTargetSet.1.0.0.md)
-      8. [`osdu:wks:master-data--HoleSection:1.0.0`](./master-data/HoleSection.1.0.0.md)
-      9. [`osdu:wks:master-data--OperationsReport:1.0.0`](./master-data/OperationsReport.1.0.0.md) (Execution)
-      10. [`osdu:wks:master-data--PlannedCementJob:1.0.0`](./master-data/PlannedCementJob.1.0.0.md)
-      11. [`osdu:wks:master-data--Rig:1.0.0`](./master-data/Rig.1.0.0.md)
-      12. [`osdu:wks:master-data--RigUtilization:1.0.0`](./master-data/RigUtilization.1.0.0.md)
-      13. [`osdu:wks:master-data--Risk:1.0.0`](./master-data/Risk.1.0.0.md)
-      14. [`osdu:wks:master-data--SurveyProgram:1.0.0`](./master-data/SurveyProgram.1.0.0.md)
-      15. [`osdu:wks:master-data--WellActivityProgram:1.0.0`](./master-data/WellActivityProgram.1.0.0.md)
-      16. [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](./master-data/WellBarrierElementTest.1.0.0.md)
-      17. [`osdu:wks:master-data--WellPlanningWell:1.0.0`](./master-data/WellPlanningWell.1.0.0.md)
-      18. [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](./master-data/WellPlanningWellbore.1.0.0.md)
-      19. [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](./master-data/WellboreArchitecture.1.0.0.md)
-   3. `reference-data`
-      1. [`osdu:wks:reference-data--ActivityCode:1.0.0`](./reference-data/ActivityCode.1.0.0.md)
-      2. [`osdu:wks:reference-data--ActivityLevel:1.0.0`](./reference-data/ActivityLevel.1.0.0.md)
-      3. [`osdu:wks:reference-data--ActivityOutcome:1.0.0`](./reference-data/ActivityOutcome.1.0.0.md) (Execution)
-      4. [`osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0`](./reference-data/ActivityOutcomeDetail.1.0.0.md) (Execution)
-      5. [`osdu:wks:reference-data--AdditiveType:1.0.0`](./reference-data/AdditiveType.1.0.0.md)
-      6. [`osdu:wks:reference-data--BhaStatus:1.0.0`](./reference-data/BhaStatus.1.0.0.md)
-      7. [`osdu:wks:reference-data--BitDullCode:1.0.0`](./reference-data/BitDullCode.1.0.0.md) (Execution)
-      8. [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](./reference-data/BitReasonPulled.1.0.0.md) (Execution)
-      9. [`osdu:wks:reference-data--BitType:1.0.0`](./reference-data/BitType.1.0.0.md) (Execution)
-      10. [`osdu:wks:reference-data--CementJobType:1.0.0`](./reference-data/CementJobType.1.0.0.md)
-      11. [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](./reference-data/ChronoStratigraphy.1.0.0.md)
-      12. [`osdu:wks:reference-data--ContactRoleType:1.0.0`](./reference-data/ContactRoleType.1.0.0.md)
-      13. [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](./reference-data/DrillingActivityClassType.1.0.0.md) (Execution)
-      14. [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](./reference-data/FluidPropertyFacetName.1.0.0.md)
-      15. [`osdu:wks:reference-data--FluidPropertyName:1.0.0`](./reference-data/FluidPropertyName.1.0.0.md)
-      16. [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](./reference-data/FluidRheologicalModelType.1.0.0.md)
-      17. [`osdu:wks:reference-data--FluidRole:1.0.0`](./reference-data/FluidRole.1.0.0.md)
-      18. [`osdu:wks:reference-data--FluidType:1.0.0`](./reference-data/FluidType.1.0.0.md)
-      19. [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](./reference-data/FormationPressureTestType.1.0.0.md)
-      20. [`osdu:wks:reference-data--GasReadingType:1.0.0`](./reference-data/GasReadingType.1.0.0.md) (Execution)
-      21. [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](./reference-data/LithoStratigraphy.1.0.0.md)
-      22. [`osdu:wks:reference-data--LithologyType:1.0.0`](./reference-data/LithologyType.1.0.0.md)
-      23. [`osdu:wks:reference-data--MudClass:1.0.0`](./reference-data/MudClass.1.0.0.md) (Execution)
-      24. [`osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0`](./reference-data/PersonnelOrganisationRole.1.0.0.md) (Execution)
-      25. [`osdu:wks:reference-data--PersonnelServiceType:1.0.0`](./reference-data/PersonnelServiceType.1.0.0.md) (Execution)
-      26. [`osdu:wks:reference-data--PlugType:1.0.0`](./reference-data/PlugType.1.0.0.md)
-      27. [`osdu:wks:reference-data--PumpOpType:1.0.0`](./reference-data/PumpOpType.1.0.0.md) (Execution)
-      28. [`osdu:wks:reference-data--ReasonTripType:1.0.0`](./reference-data/ReasonTripType.1.0.0.md)
-      29. [`osdu:wks:reference-data--RigType:1.0.0`](./reference-data/RigType.1.0.0.md)
-      30. [`osdu:wks:reference-data--RiskCategory:1.0.0`](./reference-data/RiskCategory.1.0.0.md)
-      31. [`osdu:wks:reference-data--RiskConsequenceCategory:1.0.0`](./reference-data/RiskConsequenceCategory.1.0.0.md)
-      32. [`osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`](./reference-data/RiskConsequenceSubCategory.1.0.0.md)
-      33. [`osdu:wks:reference-data--RiskDiscipline:1.0.0`](./reference-data/RiskDiscipline.1.0.0.md)
-      34. [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`](./reference-data/RiskHierarchyLevel.1.0.0.md)
-      35. [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](./reference-data/RiskResponseStatus.1.0.0.md)
-      36. [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](./reference-data/RiskSubCategory.1.0.0.md)
-      37. [`osdu:wks:reference-data--RiskType:1.0.0`](./reference-data/RiskType.1.0.0.md)
-      38. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`](./reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
-      39. [`osdu:wks:reference-data--StratigraphicRoleType:1.0.0`](./reference-data/StratigraphicRoleType.1.0.0.md)
-      40. [`osdu:wks:reference-data--TargetShape:1.0.0`](./reference-data/TargetShape.1.0.0.md)
-      41. [`osdu:wks:reference-data--TargetType:1.0.0`](./reference-data/TargetType.1.0.0.md)
-      42. [`osdu:wks:reference-data--TestSubType:1.0.0`](./reference-data/TestSubType.1.0.0.md)
-      43. [`osdu:wks:reference-data--TestType:1.0.0`](./reference-data/TestType.1.0.0.md)
-      44. [`osdu:wks:reference-data--WeatherType:1.0.0`](./reference-data/WeatherType.1.0.0.md) (Execution)
-      45. [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](./reference-data/WellActivityPhaseType.1.0.0.md)
-      46. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
-      47. [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](./reference-data/WellSiteProductType.1.0.0.md) (Execution)
-   4. `work-product-component`
-      1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md) 
+    1. `abstract`
+        1. [`osdu:wks:AbstractContact:1.0.0`](./abstract/AbstractContact.1.0.0.md)
+    2. `master-data`
+        1. [`osdu:wks:master-data--ActivityPlan:1.0.0`](./master-data/ActivityPlan.1.0.0.md)
+        2. [`osdu:wks:master-data--BHARun:1.0.0`](./master-data/BHARun.1.0.0.md)
+        3. [`osdu:wks:master-data--CasingDesign:1.0.0`](./master-data/CasingDesign.1.0.0.md)
+        4. [`osdu:wks:master-data--EvaluationPlan:1.0.0`](./master-data/EvaluationPlan.1.0.0.md)
+        5. [`osdu:wks:master-data--FluidsProgram:1.0.0`](./master-data/FluidsProgram.1.0.0.md)
+        6. [`osdu:wks:master-data--FluidsReport:1.0.0`](./master-data/FluidsReport.1.0.0.md) (Execution)
+        7. [`osdu:wks:master-data--GeometricTargetSet:1.0.0`](./master-data/GeometricTargetSet.1.0.0.md)
+        8. [`osdu:wks:master-data--HoleSection:1.0.0`](./master-data/HoleSection.1.0.0.md)
+        9. [`osdu:wks:master-data--OperationsReport:1.0.0`](./master-data/OperationsReport.1.0.0.md) (Execution)
+        10. [`osdu:wks:master-data--PlannedCementJob:1.0.0`](./master-data/PlannedCementJob.1.0.0.md)
+        11. [`osdu:wks:master-data--Rig:1.0.0`](./master-data/Rig.1.0.0.md)
+        12. [`osdu:wks:master-data--RigUtilization:1.0.0`](./master-data/RigUtilization.1.0.0.md)
+        13. [`osdu:wks:master-data--Risk:1.0.0`](./master-data/Risk.1.0.0.md)
+        14. [`osdu:wks:master-data--SurveyProgram:1.0.0`](./master-data/SurveyProgram.1.0.0.md)
+        15. [`osdu:wks:master-data--WellActivityProgram:1.0.0`](./master-data/WellActivityProgram.1.0.0.md)
+        16. [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](./master-data/WellBarrierElementTest.1.0.0.md)
+        17. [`osdu:wks:master-data--WellPlanningWell:1.0.0`](./master-data/WellPlanningWell.1.0.0.md)
+        18. [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](./master-data/WellPlanningWellbore.1.0.0.md)
+        19. [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](./master-data/WellboreArchitecture.1.0.0.md)
+    3. `reference-data`
+        1. [`osdu:wks:reference-data--ActivityCode:1.0.0`](./reference-data/ActivityCode.1.0.0.md)
+        2. [`osdu:wks:reference-data--ActivityLevel:1.0.0`](./reference-data/ActivityLevel.1.0.0.md)
+        3. [`osdu:wks:reference-data--ActivityOutcome:1.0.0`](./reference-data/ActivityOutcome.1.0.0.md) (Execution)
+        4. [`osdu:wks:reference-data--ActivityOutcomeDetail:1.0.0`](./reference-data/ActivityOutcomeDetail.1.0.0.md) (
+           Execution)
+        5. [`osdu:wks:reference-data--AdditiveType:1.0.0`](./reference-data/AdditiveType.1.0.0.md)
+        6. [`osdu:wks:reference-data--BhaStatus:1.0.0`](./reference-data/BhaStatus.1.0.0.md)
+        7. [`osdu:wks:reference-data--BitDullCode:1.0.0`](./reference-data/BitDullCode.1.0.0.md) (Execution)
+        8. [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](./reference-data/BitReasonPulled.1.0.0.md) (Execution)
+        9. [`osdu:wks:reference-data--BitType:1.0.0`](./reference-data/BitType.1.0.0.md) (Execution)
+        10. [`osdu:wks:reference-data--CementJobType:1.0.0`](./reference-data/CementJobType.1.0.0.md)
+        11. [`osdu:wks:reference-data--ChronoStratigraphy:1.0.0`](./reference-data/ChronoStratigraphy.1.0.0.md)
+        12. [`osdu:wks:reference-data--ContactRoleType:1.0.0`](./reference-data/ContactRoleType.1.0.0.md)
+        13. [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](./reference-data/DrillingActivityClassType.1.0.0.md) (
+            Execution)
+        14. [`osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`](./reference-data/FluidPropertyFacetName.1.0.0.md)
+        15. [`osdu:wks:reference-data--FluidPropertyName:1.0.0`](./reference-data/FluidPropertyName.1.0.0.md)
+        16. [`osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`](./reference-data/FluidRheologicalModelType.1.0.0.md)
+        17. [`osdu:wks:reference-data--FluidRole:1.0.0`](./reference-data/FluidRole.1.0.0.md)
+        18. [`osdu:wks:reference-data--FluidType:1.0.0`](./reference-data/FluidType.1.0.0.md)
+        19. [`osdu:wks:reference-data--FormationPressureTestType:1.0.0`](./reference-data/FormationPressureTestType.1.0.0.md)
+        20. [`osdu:wks:reference-data--GasReadingType:1.0.0`](./reference-data/GasReadingType.1.0.0.md) (Execution)
+        21. [`osdu:wks:reference-data--LithoStratigraphy:1.0.0`](./reference-data/LithoStratigraphy.1.0.0.md)
+        22. [`osdu:wks:reference-data--LithologyType:1.0.0`](./reference-data/LithologyType.1.0.0.md)
+        23. [`osdu:wks:reference-data--MudClass:1.0.0`](./reference-data/MudClass.1.0.0.md) (Execution)
+        24. [`osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0`](./reference-data/PersonnelOrganisationRole.1.0.0.md) (
+            Execution)
+        25. [`osdu:wks:reference-data--PersonnelServiceType:1.0.0`](./reference-data/PersonnelServiceType.1.0.0.md) (
+            Execution)
+        26. [`osdu:wks:reference-data--PlugType:1.0.0`](./reference-data/PlugType.1.0.0.md)
+        27. [`osdu:wks:reference-data--PumpOpType:1.0.0`](./reference-data/PumpOpType.1.0.0.md) (Execution)
+        28. [`osdu:wks:reference-data--ReasonTripType:1.0.0`](./reference-data/ReasonTripType.1.0.0.md)
+        29. [`osdu:wks:reference-data--RigType:1.0.0`](./reference-data/RigType.1.0.0.md)
+        30. [`osdu:wks:reference-data--RiskCategory:1.0.0`](./reference-data/RiskCategory.1.0.0.md)
+        31. [`osdu:wks:reference-data--RiskConsequenceCategory:1.0.0`](./reference-data/RiskConsequenceCategory.1.0.0.md)
+        32. [`osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`](./reference-data/RiskConsequenceSubCategory.1.0.0.md)
+        33. [`osdu:wks:reference-data--RiskDiscipline:1.0.0`](./reference-data/RiskDiscipline.1.0.0.md)
+        34. [`osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`](./reference-data/RiskHierarchyLevel.1.0.0.md)
+        35. [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](./reference-data/RiskResponseStatus.1.0.0.md)
+        36. [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](./reference-data/RiskSubCategory.1.0.0.md)
+        37. [`osdu:wks:reference-data--RiskType:1.0.0`](./reference-data/RiskType.1.0.0.md)
+        38. [`osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`](./reference-data/StratigraphicColumnRankUnitType.1.0.0.md)
+        39. [`osdu:wks:reference-data--StratigraphicRoleType:1.0.0`](./reference-data/StratigraphicRoleType.1.0.0.md)
+        40. [`osdu:wks:reference-data--TargetShape:1.0.0`](./reference-data/TargetShape.1.0.0.md)
+        41. [`osdu:wks:reference-data--TargetType:1.0.0`](./reference-data/TargetType.1.0.0.md)
+        42. [`osdu:wks:reference-data--TestSubType:1.0.0`](./reference-data/TestSubType.1.0.0.md)
+        43. [`osdu:wks:reference-data--TestType:1.0.0`](./reference-data/TestType.1.0.0.md)
+        44. [`osdu:wks:reference-data--WeatherType:1.0.0`](./reference-data/WeatherType.1.0.0.md) (Execution)
+        45. [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](./reference-data/WellActivityPhaseType.1.0.0.md)
+        46. [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](./reference-data/WellActivityProgramType.1.0.0.md)
+        47. [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](./reference-data/WellSiteProductType.1.0.0.md) (
+            Execution)
+    4. `work-product-component`
+        1. [`osdu:wks:work-product-component--PlannedLithology:1.0.0`](./work-product-component/PlannedLithology.1.0.0.md)
 6. **Technical Assurance**
-   * The Schema Usage Guide promised the existence of such a property, which was however never included in the schemas. 
-     The community found it important enough to add such a governance property to all storable records via 
-     `AbstractCommonResources`. To avoid disruption it has been decided not to increment the minor version of this 
-     schema fragment, the usual procedure if schemas are augmented with new properties. There is no record migration 
-     required since absent values are meant to represent "Unevaluated" technical assurance.<br>
-     Changes:
-     1. [`osdu:wks:AbstractCommonResources:1.0.0`](./abstract/AbstractCommonResources.1.0.0.md) got `
-        referring to
-     2. [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](./reference-data/TechnicalAssuranceType.1.0.0.md) as
-        a new reference type.
+    * The Schema Usage Guide promised the existence of such a property, which was however never included in the schemas.
+      The community found it important enough to add such a governance property to all storable records via
+      `AbstractCommonResources`. To avoid disruption it has been decided not to increment the minor version of this
+      schema fragment, the usual procedure if schemas are augmented with new properties. There is no record migration
+      required since absent values are meant to represent "Unevaluated" technical assurance.<br>
+      Changes:
+        1. [`osdu:wks:AbstractCommonResources:1.0.0`](./abstract/AbstractCommonResources.1.0.0.md) got `
+           referring to
+        2. [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](./reference-data/TechnicalAssuranceType.1.0.0.md)
+           as a new reference type.
 7. **New Schemas related to GeoReferencedImage**<br>
-   This milestone adds support for image datasets, generic image and  geo-referenced image work-product-components. To 
-   provide vertical references embedded and shared reference levels are included. The 
-   following types are added:
-   1. **abstract**
-      1. [`osdu:wks:AbstractReferenceLevel:1.0.0`](./abstract/AbstractReferenceLevel.1.0.0.md)
-   2. **dataset** group-type:
-      1. [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](./dataset/File.Image.JPEG.1.0.0.md)
-      2. [`osdu:wks:dataset--File.Image.PNG:1.0.0`](./dataset/File.Image.PNG.1.0.0.md)
-      3. [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](./dataset/File.Image.TIFF.1.0.0.md)
-      4. [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](./dataset/File.Image.WorldFile.1.0.0.md)
-      5. [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](./dataset/File.OGC.GeoTIFF.1.0.0.md)
-   3. **master-data**
-      1. [`osdu:wks:master-data--ReferenceLevel:1.0.0`](./master-data/ReferenceLevel.1.0.0.md)
-   4. **reference-data**
-      1. [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](./reference-data/GeoReferencedImageType.1.0.0.md)
-   5. **work-product-component**
-      1. [`osdu:wks:work-product-component--GenericImage:1.0.0`](./work-product-component/GenericImage.1.0.0.md)
-      2. [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](./work-product-component/GeoReferencedImage.1.0.0.md)
+   This milestone adds support for image datasets, generic image and geo-referenced image work-product-components. To
+   provide vertical references embedded and shared reference levels are included. The following types are added:
+    1. **abstract**
+        1. [`osdu:wks:AbstractReferenceLevel:1.0.0`](./abstract/AbstractReferenceLevel.1.0.0.md)
+    2. **dataset** group-type:
+        1. [`osdu:wks:dataset--File.Image.JPEG:1.0.0`](./dataset/File.Image.JPEG.1.0.0.md)
+        2. [`osdu:wks:dataset--File.Image.PNG:1.0.0`](./dataset/File.Image.PNG.1.0.0.md)
+        3. [`osdu:wks:dataset--File.Image.TIFF:1.0.0`](./dataset/File.Image.TIFF.1.0.0.md)
+        4. [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](./dataset/File.Image.WorldFile.1.0.0.md)
+        5. [`osdu:wks:dataset--File.OGC.GeoTIFF:1.0.0`](./dataset/File.OGC.GeoTIFF.1.0.0.md)
+    3. **master-data**
+        1. [`osdu:wks:master-data--ReferenceLevel:1.0.0`](./master-data/ReferenceLevel.1.0.0.md)
+    4. **reference-data**
+        1. [`osdu:wks:reference-data--GeoReferencedImageType:1.0.0`](./reference-data/GeoReferencedImageType.1.0.0.md)
+    5. **work-product-component**
+        1. [`osdu:wks:work-product-component--GenericImage:1.0.0`](./work-product-component/GenericImage.1.0.0.md)
+        2. [`osdu:wks:work-product-component--GeoReferencedImage:1.0.0`](./work-product-component/GeoReferencedImage.1.0.0.md)
 8. **Seismic Model Enhancements**
-   1. **AbstractProjectActivity** <br> 
-      The following types include &rarr; `AbstractProjectActivity` enabling these seismic master-data to behave like 
-      activities:
-      1. [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](./master-data/Seismic2DInterpretationSet.1.1.0.md)
-      2. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md)
-      3. [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](./master-data/SeismicAcquisitionSurvey.1.1.0.md)
-      4. [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](./master-data/SeismicProcessingProject.1.1.0.md)
-   2. **Pre-Stack Support** <br>
-      Support pre-stack seismic data in acquisition surveys and trace data with reference values: 
-      1. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md) 
-         also contains additional properties to support pre-stack. In order to clarify the model, a number of 
-         properties were deprecated in favour of more detailed arrays of objects. This requires some **_attention_** 
-         for upgrades of `SeismicAcquisitionSurvey:1.0.0` records, which are described in a separate migration guide 
-         for [`SeismicAcquisitionSurvey:1.0.0`](../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md).  
-      2. [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](./work-product-component/SeismicTraceData.1.1.0.md)
-         now offers a number of new pre-stack related properties. Assuming no pre-stack data exist in the platform 
-         instances, no migration should be required, see 
-         [`SeismicTraceData:1.0.0` migration](../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md).
-      3. Pre-Stack related Reference Value Types/Catalogs<br>
-         Four new reference value types have been introduced, together with  
-         1. [`osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`](./reference-data/SeismicAcquisitionType.1.0.0.md)
-         2. [`osdu:wks:reference-data--SeismicGatherType:1.0.0`](./reference-data/SeismicGatherType.1.0.0.md)
-         3. [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](./reference-data/SeismicReceiverType.1.0.0.md)
-         4. [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](./reference-data/SeismicTraceSortOrder.1.0.0.md)
+    1. **AbstractProjectActivity** <br>
+       The following types include &rarr; `AbstractProjectActivity` enabling these seismic master-data to behave like
+       activities:
+        1. [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](./master-data/Seismic2DInterpretationSet.1.1.0.md)
+        2. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md)
+        3. [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](./master-data/SeismicAcquisitionSurvey.1.1.0.md)
+        4. [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](./master-data/SeismicProcessingProject.1.1.0.md)
+    2. **Pre-Stack Support** <br>
+       Support pre-stack seismic data in acquisition surveys and trace data with reference values:
+        1. [`osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0`](./master-data/Seismic3DInterpretationSet.1.1.0.md)
+           also contains additional properties to support pre-stack. In order to clarify the model, a number of
+           properties were deprecated in favour of more detailed arrays of objects. This requires some **_attention_**
+           for upgrades of `SeismicAcquisitionSurvey:1.0.0` records, which are described in a separate migration guide
+           for [`SeismicAcquisitionSurvey:1.0.0`](../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md).
+        2. [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](./work-product-component/SeismicTraceData.1.1.0.md)
+           now offers a number of new pre-stack related properties. Assuming no pre-stack data exist in the platform
+           instances, no migration should be required, see
+           [`SeismicTraceData:1.0.0` migration](../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md).
+        3. Pre-Stack related Reference Value Types/Catalogs<br>
+           Four new reference value types have been introduced, together with
+            1. [`osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`](./reference-data/SeismicAcquisitionType.1.0.0.md)
+            2. [`osdu:wks:reference-data--SeismicGatherType:1.0.0`](./reference-data/SeismicGatherType.1.0.0.md)
+            3. [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](./reference-data/SeismicReceiverType.1.0.0.md)
+            4. [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](./reference-data/SeismicTraceSortOrder.1.0.0.md)
 9. **'Live' Schema Usage Guide**
-   * The PDF version of
-     the [Schema Usage Guide](https://gitlab.opengroup.org/osdu/subcommittees/data-def/docs/-/blob/master/OSDU_Schema_Usage_Guide_V1.0.pdf)
-     has been updated to describe the current schema status. Coverage is not complete but more complete than the
-     original PDF version, which was written long before the March 24th 2021 R3 release materialised. The link to
-     the [Table of Contents of the Schema Usage Guide can be found here](../Guides/README.md).
+    * The PDF version of
+      the [Schema Usage Guide](https://gitlab.opengroup.org/osdu/subcommittees/data-def/docs/-/blob/master/OSDU_Schema_Usage_Guide_V1.0.pdf)
+      has been updated to describe the current schema status. Coverage is not complete but more complete than the
+      original PDF version, which was written long before the March 24th 2021 R3 release materialised. The link to
+      the [Table of Contents of the Schema Usage Guide can be found here](../Guides/README.md).
 10. **New Schemas for Earth Modeling/Reservoir**
     1. `abstract`
-       1. [`osdu:wks:AbstractColumnLayerGridPatch:1.0.0`](./abstract/AbstractColumnLayerGridPatch.1.0.0.md)
-       2. [`osdu:wks:AbstractFacet:1.0.0`](./abstract/AbstractFacet.1.0.0.md)
-       3. [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](./abstract/AbstractGeologicUnitInterpretation.1.0.0.md)
-       4. [`osdu:wks:AbstractGridRepresentation:1.0.0`](./abstract/AbstractGridRepresentation.1.0.0.md)
-       5. [`osdu:wks:AbstractIjkGridPatch:1.0.0`](./abstract/AbstractIjkGridPatch.1.0.0.md)
-       6. [`osdu:wks:AbstractInterpretation:1.0.0`](./abstract/AbstractInterpretation.1.0.0.md)
-       7. [`osdu:wks:AbstractReferencePropertyType:1.1.0`](./abstract/AbstractReferencePropertyType.1.1.0.md)
-       8. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
-       9. [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](./abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)
-       10. [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](./abstract/AbstractUnstructuredGridPatch.1.0.0.md)
+        1. [`osdu:wks:AbstractColumnLayerGridPatch:1.0.0`](./abstract/AbstractColumnLayerGridPatch.1.0.0.md)
+        2. [`osdu:wks:AbstractFacet:1.0.0`](./abstract/AbstractFacet.1.0.0.md)
+        3. [`osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`](./abstract/AbstractGeologicUnitInterpretation.1.0.0.md)
+        4. [`osdu:wks:AbstractGridRepresentation:1.0.0`](./abstract/AbstractGridRepresentation.1.0.0.md)
+        5. [`osdu:wks:AbstractIjkGridPatch:1.0.0`](./abstract/AbstractIjkGridPatch.1.0.0.md)
+        6. [`osdu:wks:AbstractInterpretation:1.0.0`](./abstract/AbstractInterpretation.1.0.0.md)
+        7. [`osdu:wks:AbstractReferencePropertyType:1.1.0`](./abstract/AbstractReferencePropertyType.1.1.0.md)
+        8. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
+        9. [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](./abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)
+        10. [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](./abstract/AbstractUnstructuredGridPatch.1.0.0.md)
     2. `master-data`
-       1. [`osdu:wks:master-data--BoundaryFeature:1.0.0`](./master-data/BoundaryFeature.1.0.0.md)
-       2. [`osdu:wks:master-data--ModelFeature:1.0.0`](./master-data/ModelFeature.1.0.0.md)
-       3. [`osdu:wks:master-data--RockVolumeFeature:1.0.0`](./master-data/RockVolumeFeature.1.0.0.md)
+        1. [`osdu:wks:master-data--BoundaryFeature:1.0.0`](./master-data/BoundaryFeature.1.0.0.md)
+        2. [`osdu:wks:master-data--ModelFeature:1.0.0`](./master-data/ModelFeature.1.0.0.md)
+        3. [`osdu:wks:master-data--RockVolumeFeature:1.0.0`](./master-data/RockVolumeFeature.1.0.0.md)
     3. `reference-data`
-       1. [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](./reference-data/BoundaryRelationType.1.0.0.md)
-       2. [`osdu:wks:reference-data--CellShapeType:1.0.0`](./reference-data/CellShapeType.1.0.0.md)
-       3. [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0`](./reference-data/ColumnBasedTableType.1.0.0.md)
-       4. [`osdu:wks:reference-data--ColumnShapeType:1.0.0`](./reference-data/ColumnShapeType.1.0.0.md)
-       5. [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](./reference-data/DepositionGeometryType.1.0.0.md) 
-       6. [`osdu:wks:reference-data--DomainType:1.0.0`](./reference-data/DomainType.1.0.0.md)
-       7. [`osdu:wks:reference-data--FacetRole:1.0.0`](./reference-data/FacetRole.1.0.0.md)
-       8. [`osdu:wks:reference-data--FacetType:1.0.0`](./reference-data/FacetType.1.0.0.md)
-       9. [`osdu:wks:reference-data--FaultThrowType:1.0.0`](./reference-data/FaultThrowType.1.0.0.md)
-       10. [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](./reference-data/FluidPhaseType.1.0.0.md)
-       11. [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](./reference-data/GeologicUnitShapeType.1.0.0.md)
-       12. [`osdu:wks:reference-data--IndexableElement:1.0.0`](./reference-data/IndexableElement.1.0.0.md)
-       13. [`osdu:wks:reference-data--KDirectionType:1.0.0`](./reference-data/KDirectionType.1.0.0.md)
-       14. [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](./reference-data/OrderingCriteriaType.1.0.0.md)
-       15. [`osdu:wks:reference-data--PillarShapeType:1.0.0`](./reference-data/PillarShapeType.1.0.0.md)
-       16. [`osdu:wks:reference-data--RepresentationRole:1.0.0`](./reference-data/RepresentationRole.1.0.0.md)
-       17. [`osdu:wks:reference-data--RepresentationType:1.0.0`](./reference-data/RepresentationType.1.0.0.md)
-       18. [`osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`](./reference-data/SequenceStratigraphicSchemaType.1.0.0.md)
-       19. [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](./reference-data/SequenceStratigraphySurfaceType.1.0.0.md)
-       20. [`osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0`](./reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)
-       21. [`osdu:wks:reference-data--ValueChainStatusType:1.0.0`](./reference-data/ValueChainStatusType.1.0.0.md)
+        1. [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](./reference-data/BoundaryRelationType.1.0.0.md)
+        2. [`osdu:wks:reference-data--CellShapeType:1.0.0`](./reference-data/CellShapeType.1.0.0.md)
+        3. [`osdu:wks:reference-data--ColumnBasedTableType:1.0.0`](./reference-data/ColumnBasedTableType.1.0.0.md)
+        4. [`osdu:wks:reference-data--ColumnShapeType:1.0.0`](./reference-data/ColumnShapeType.1.0.0.md)
+        5. [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](./reference-data/DepositionGeometryType.1.0.0.md)
+        6. [`osdu:wks:reference-data--DomainType:1.0.0`](./reference-data/DomainType.1.0.0.md)
+        7. [`osdu:wks:reference-data--FacetRole:1.0.0`](./reference-data/FacetRole.1.0.0.md)
+        8. [`osdu:wks:reference-data--FacetType:1.0.0`](./reference-data/FacetType.1.0.0.md)
+        9. [`osdu:wks:reference-data--FaultThrowType:1.0.0`](./reference-data/FaultThrowType.1.0.0.md)
+        10. [`osdu:wks:reference-data--FluidPhaseType:1.0.0`](./reference-data/FluidPhaseType.1.0.0.md)
+        11. [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](./reference-data/GeologicUnitShapeType.1.0.0.md)
+        12. [`osdu:wks:reference-data--IndexableElement:1.0.0`](./reference-data/IndexableElement.1.0.0.md)
+        13. [`osdu:wks:reference-data--KDirectionType:1.0.0`](./reference-data/KDirectionType.1.0.0.md)
+        14. [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](./reference-data/OrderingCriteriaType.1.0.0.md)
+        15. [`osdu:wks:reference-data--PillarShapeType:1.0.0`](./reference-data/PillarShapeType.1.0.0.md)
+        16. [`osdu:wks:reference-data--RepresentationRole:1.0.0`](./reference-data/RepresentationRole.1.0.0.md)
+        17. [`osdu:wks:reference-data--RepresentationType:1.0.0`](./reference-data/RepresentationType.1.0.0.md)
+        18. [`osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`](./reference-data/SequenceStratigraphicSchemaType.1.0.0.md)
+        19. [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](./reference-data/SequenceStratigraphySurfaceType.1.0.0.md)
+        20. [`osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0`](./reference-data/StratigraphicColumnValidityAreaType.1.0.0.md)
+        21. [`osdu:wks:reference-data--ValueChainStatusType:1.0.0`](./reference-data/ValueChainStatusType.1.0.0.md)
     4. `work-product-component`
-       1. [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
-       2. [`osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`](./work-product-component/EarthModelInterpretation.1.0.0.md)
-       3. [`osdu:wks:work-product-component--FaultInterpretation:1.0.0`](./work-product-component/FaultInterpretation.1.0.0.md)
-       4. [`osdu:wks:work-product-component--GenericProperty:1.0.0`](./work-product-component/GenericProperty.1.0.0.md)
-       5. [`osdu:wks:work-product-component--GenericRepresentation:1.0.0`](./work-product-component/GenericRepresentation.1.0.0.md)
-       6. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0`](./work-product-component/GeobodyBoundaryInterpretation.1.0.0.md)
-       7. [`osdu:wks:work-product-component--GeobodyInterpretation:1.0.0`](./work-product-component/GeobodyInterpretation.1.0.0.md)
-       8. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`](./work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md)
-       9. [`osdu:wks:work-product-component--GpGridRepresentation:1.0.0`](./work-product-component/GpGridRepresentation.1.0.0.md)
-       10. [`osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0`](./work-product-component/GridConnectionSetRepresentation.1.0.0.md)
-       11. [`osdu:wks:work-product-component--HorizonInterpretation:1.0.0`](./work-product-component/HorizonInterpretation.1.0.0.md)
-       12. [`osdu:wks:work-product-component--IjkGridRepresentation:1.0.0`](./work-product-component/IjkGridRepresentation.1.0.0.md)
-       13. [`osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`](./work-product-component/LocalBoundaryFeature.1.0.0.md)
-       14. [`osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0`](./work-product-component/LocalModelCompoundCrs.1.0.0.md)
-       15. [`osdu:wks:work-product-component--LocalModelFeature:1.0.0`](./work-product-component/LocalModelFeature.1.0.0.md)
-       16. [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`](./work-product-component/LocalRockVolumeFeature.1.0.0.md)
-       17. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](./work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)
-       18. [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](./work-product-component/RockFluidUnitInterpretation.1.0.0.md)
-       19. [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](./work-product-component/SealedSurfaceFramework.1.0.0.md)
-       20. [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](./work-product-component/StratigraphicColumn.1.0.0.md)
-       21. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md)
-       22. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`](./work-product-component/StratigraphicUnitInterpretation.1.0.0.md)
-       23. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`](./work-product-component/StructuralOrganizationInterpretation.1.0.0.md)
-       24. [`osdu:wks:work-product-component--SubRepresentation:1.0.0`](./work-product-component/SubRepresentation.1.0.0.md)
-       25. [`osdu:wks:work-product-component--TimeSeries:1.0.0`](./work-product-component/TimeSeries.1.0.0.md)
-       26. [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](./work-product-component/UnsealedSurfaceFramework.1.0.0.md)
-       27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
-       28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
-
+        1. [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
+        2. [`osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`](./work-product-component/EarthModelInterpretation.1.0.0.md)
+        3. [`osdu:wks:work-product-component--FaultInterpretation:1.0.0`](./work-product-component/FaultInterpretation.1.0.0.md)
+        4. [`osdu:wks:work-product-component--GenericProperty:1.0.0`](./work-product-component/GenericProperty.1.0.0.md)
+        5. [`osdu:wks:work-product-component--GenericRepresentation:1.0.0`](./work-product-component/GenericRepresentation.1.0.0.md)
+        6. [`osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0`](./work-product-component/GeobodyBoundaryInterpretation.1.0.0.md)
+        7. [`osdu:wks:work-product-component--GeobodyInterpretation:1.0.0`](./work-product-component/GeobodyInterpretation.1.0.0.md)
+        8. [`osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`](./work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md)
+        9. [`osdu:wks:work-product-component--GpGridRepresentation:1.0.0`](./work-product-component/GpGridRepresentation.1.0.0.md)
+        10. [`osdu:wks:work-product-component--GridConnectionSetRepresentation:1.0.0`](./work-product-component/GridConnectionSetRepresentation.1.0.0.md)
+        11. [`osdu:wks:work-product-component--HorizonInterpretation:1.0.0`](./work-product-component/HorizonInterpretation.1.0.0.md)
+        12. [`osdu:wks:work-product-component--IjkGridRepresentation:1.0.0`](./work-product-component/IjkGridRepresentation.1.0.0.md)
+        13. [`osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`](./work-product-component/LocalBoundaryFeature.1.0.0.md)
+        14. [`osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0`](./work-product-component/LocalModelCompoundCrs.1.0.0.md)
+        15. [`osdu:wks:work-product-component--LocalModelFeature:1.0.0`](./work-product-component/LocalModelFeature.1.0.0.md)
+        16. [`osdu:wks:work-product-component--LocalRockVolumeFeature:1.0.0`](./work-product-component/LocalRockVolumeFeature.1.0.0.md)
+        17. [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](./work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)
+        18. [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](./work-product-component/RockFluidUnitInterpretation.1.0.0.md)
+        19. [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](./work-product-component/SealedSurfaceFramework.1.0.0.md)
+        20. [`osdu:wks:work-product-component--StratigraphicColumn:1.0.0`](./work-product-component/StratigraphicColumn.1.0.0.md)
+        21. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md)
+        22. [`osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`](./work-product-component/StratigraphicUnitInterpretation.1.0.0.md)
+        23. [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`](./work-product-component/StructuralOrganizationInterpretation.1.0.0.md)
+        24. [`osdu:wks:work-product-component--SubRepresentation:1.0.0`](./work-product-component/SubRepresentation.1.0.0.md)
+        25. [`osdu:wks:work-product-component--TimeSeries:1.0.0`](./work-product-component/TimeSeries.1.0.0.md)
+        26. [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0`](./work-product-component/UnsealedSurfaceFramework.1.0.0.md)
+        27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
+        28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
 # Snapshot 2022-01-14 (towards M11)
+
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
 1. **Earth Modeling/Reservoir**
-   1. Minor changes to property descriptions of [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
-   2. **Schema Change for Earth Modeling/Reservoir**<br>
-      Allow a representation to reference an AquiferInterpretation which is important in case of
-      IjkGridNumericalAquiferRepresentation. The change has no impact on existing representations because the newly
-      permitted type does not exist in M10.
-       1. `abstract`
-          1. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
-   3. **New Schemas for Earth Modeling/Reservoir**<br> 
-      Adds support for aquifer. For now, it only allows aquifer to be defined as a numerical one on an IJK Grid Representation.
-       1. `abstract`
-          1. [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](./abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)
-       2. `reference-data`
-          1. [`osdu:wks:reference-data--IjkCellFace:1.0.0`](./reference-data/IjkCellFace.1.0.0.md)
-       3. `work-product-component`
-          1. [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](./work-product-component/AquiferInterpretation.1.0.0.md)
-          2. [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](./work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)
+    1. Minor changes to property descriptions
+       of [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](./work-product-component/ColumnBasedTable.1.0.0.md)
+    2. **Schema Change for Earth Modeling/Reservoir**<br>
+       Allow a representation to reference an AquiferInterpretation which is important in case of
+       IjkGridNumericalAquiferRepresentation. The change has no impact on existing representations because the newly
+       permitted type does not exist in M10.
+        1. `abstract`
+            1. [`osdu:wks:AbstractRepresentation:1.0.0`](./abstract/AbstractRepresentation.1.0.0.md)
+    3. **New Schemas for Earth Modeling/Reservoir**<br>
+       Adds support for aquifer. For now, it only allows aquifer to be defined as a numerical one on an IJK Grid
+       Representation.
+        1. `abstract`
+            1. [`osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`](./abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.md)
+        2. `reference-data`
+            1. [`osdu:wks:reference-data--IjkCellFace:1.0.0`](./reference-data/IjkCellFace.1.0.0.md)
+        3. `work-product-component`
+            1. [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](./work-product-component/AquiferInterpretation.1.0.0.md)
+            2. [`osdu:wks:work-product-component--IjkGridNumericalAquiferRepresentation:1.0.0`](./work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md)
 2. **Organisation**
    1. A new minor version of Organisation is created to support hierarchical organisation. `Organisation:1.0.0` only
       supports flat organisations. With the self-reference `ParentOrganisationID` in `Organisation:1.1.0` it becomes
@@ -423,45 +436,63 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
       1. `master-data`
           1. [`osdu:wks:master-data--Organisation:1.1.0`](./master-data/Organisation.1.1.0.md)
 3. **Drilling Execution**
-   1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.0.0.md).
+   1. Minor correction to the `data.Fluid[]` object description, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md). 
+   2. A new minor version of FluidsReport is created to add optional property `data.Fluid[].BrandName`, see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
+      1. `master-data`
+          1. [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md)
+   3. Mark numeric properties subject to Frame of Reference treatment with `x-osdu-frame-of-reference` for `osdu:wks:master-data--BHARun:1.0.0`.
+   4. Add data.VirtualProperties.DefaultName priority for `osdu:wks:master-data--FluidsReport:1.0.0`, `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--OperationsReport:1.0.0`.
 4. **Reference Values**
-   1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
-      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
-   2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md): Adjusted
-      reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+    1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
+       reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
+    2. [`osdu:wks.:reference-data--OperatingEnvironment:1.0.0`](./reference-data/OperatingEnvironment.1.0.0.md):
+       Adjusted reference value catalog description to the PPDM definition. This is related to the PPDM synchronized
+       content.
 5. **Unit Mapping for Ingestion**<br>
    The following types are added to support selective unit symbol mappings to the Energistics UnitOfMeasure platform
    standard. More details in the [worked examples](../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md) section.
-   1. &rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](./reference-data/CatalogMapStateType.1.0.0.md) new
-      FIXED reference data catalog for mapping quality states. 
-   2. &rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](./reference-data/ExternalCatalogNamespace.1.0.0.md)
-      bounded catalog context for the following two catalogs.
-   3. &rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](./reference-data/ExternalUnitOfMeasure.1.0.0.md)
-      mappings to platform standard UnitOfMeasure.
-   4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](./reference-data/ExternalUnitQuantity.1.0.0.md)
-      mappings to platform standard UnitQuantity.
+    1. &rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](./reference-data/CatalogMapStateType.1.0.0.md) new
+       FIXED reference data catalog for mapping quality states.
+    2.
+   &rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](./reference-data/ExternalCatalogNamespace.1.0.0.md)
+   bounded catalog context for the following two catalogs.
+    3. &rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](./reference-data/ExternalUnitOfMeasure.1.0.0.md)
+       mappings to platform standard UnitOfMeasure.
+    4. &rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](./reference-data/ExternalUnitQuantity.1.0.0.md)
+       mappings to platform standard UnitQuantity.
 6. **Seismic to Earth Modelling Integration**<br>
    After M10 with all the new Earth Modelling types it became necessary to review the domains and establish optional
-   relationships between the domains. See also [migration instructions for M11](../Guides/MigrationGuides/M11/README.md). The following changes were done:
-   1. Create a new version of
-      SeismicHorizon, [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](./work-product-component/SeismicHorizon.1.1.0.md)
-      which adds [AbstractRepresentation](./abstract/AbstractRepresentation.1.0.0.md) properties as well as
-      representation `Type` and `Role` properties to make the seismic horizon interpretation representation equivalent
-      to [GenericRepresentation](./work-product-component/GenericRepresentation.1.0.0.md).
-   2. Create a new version of
-      FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md).
-      This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
-      FaultInterpretation and declare representation `Type` and `Role`.
-   3. For full symmetry with SeismicHorizon a
-      new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
-      created.
-   4. The new version
-      of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
-      has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
-      populated. 
+   relationships between the domains. See also [migration instructions for M11](../Guides/MigrationGuides/M11/README.md)
+   . The following changes were done:
+    1. Create a new version of
+       SeismicHorizon, [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](./work-product-component/SeismicHorizon.1.1.0.md)
+       which adds [AbstractRepresentation](./abstract/AbstractRepresentation.1.0.0.md) properties as well as
+       representation `Type` and `Role` properties to make the seismic horizon interpretation representation equivalent
+       to [GenericRepresentation](./work-product-component/GenericRepresentation.1.0.0.md).
+    2. Create a new version of
+       FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md)
+       . This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
+       FaultInterpretation and declare representation `Type` and `Role`.
+    3. For full symmetry with SeismicHorizon a
+       new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
+       created.
+    4. The new version
+       of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
+       has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
+       populated.
 7. **DataQuality**<br>Indexing behavour changes:
-   1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
-      arrays `data.BusinessRules.DataRuleSets[]`
-      and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
-   2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
-      searchable (`flattened` indexing).
+    1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
+       arrays `data.BusinessRules.DataRuleSets[]`
+       and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
+    2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
+       searchable (`flattened` indexing).
+8. **WellLog**<br>
+   A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
+   Curve Data Formats (
+   from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
+   inside the well log.
+    1. `work-product-component`
+        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md)
+    2. `reference-data`
+        1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
+           

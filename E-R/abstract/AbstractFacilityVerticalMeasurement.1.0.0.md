@@ -9,7 +9,6 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 * Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog:1.1.0`](../../Examples/WorkedExamples/WellLog.1.1.0/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -43,6 +42,8 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |  |
+| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | VerticalMeasurement | one |  |
+| Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SeismicReferenceElevation | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |  |
