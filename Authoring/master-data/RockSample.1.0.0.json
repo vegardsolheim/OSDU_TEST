@@ -117,7 +117,7 @@
             "type": "flattened"
           },
           "items": {
-            "$ref": "../abstract/AbstractRockStorageLocation.1.0.0.json"
+            "$ref": "../abstract/AbstractSampleStorageLocation.1.0.0.json"
           }
         },
         "SampleRemarks": {

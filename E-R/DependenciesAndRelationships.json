@@ -1454,17 +1454,17 @@
       }
     ]
   },
-  "AbstractRockStorageLocation.1.0.0": {
+  "AbstractSampleStorageLocation.1.0.0": {
     "dependencies": [],
-    "entity_name": "AbstractRockStorageLocation",
+    "entity_name": "AbstractSampleStorageLocation",
     "group": "abstract",
     "inherited_from": [],
-    "kind": "osdu:wks:AbstractRockStorageLocation:1.0.0",
+    "kind": "osdu:wks:AbstractSampleStorageLocation:1.0.0",
     "relations": [
       {
         "cardinality": "1",
         "name": "StorageFacilityID",
-        "targetEntity": "RockStorageFacility",
+        "targetEntity": "SampleStorageFacility",
         "targetGroup": "master-data",
         "type": "relation"
       },
@@ -10349,7 +10349,7 @@
       "AbstractMaster.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractAliasNames.1.0.0",
-      "AbstractRockStorageLocation.1.0.0"
+      "AbstractSampleStorageLocation.1.0.0"
     ],
     "entity_name": "RockSample",
     "group": "master-data",
@@ -10408,7 +10408,7 @@
       {
         "cardinality": "*",
         "name": "SampleStorageLocations[]",
-        "targetEntity": "AbstractRockStorageLocation.1.0.0",
+        "targetEntity": "AbstractSampleStorageLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -10621,32 +10621,6 @@
       }
     ]
   },
-  "RockStorageFacility.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractFacility.1.0.0"
-    ],
-    "entity_name": "RockStorageFacility",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--RockStorageFacility:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "RockVolumeFeature.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0"
@@ -10660,6 +10634,32 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SampleStorageFacility.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "SampleStorageFacility",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--SampleStorageFacility:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

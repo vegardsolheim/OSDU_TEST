@@ -191,7 +191,7 @@
                       "CoreSectionID": {
                         "type": "string",
                         "title": "Core Section ID",
-                        "description": "A sequential number to the core section.",
+                        "description": "A unique core section identifier, typically for human consumption.",
                         "example": "2B"
                       },
                       "RecoveredLength": {

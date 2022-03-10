@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--RockStorageFacility:e25b6a28-7a29-5556-888d-d3254fe4cf61",
-  "kind": "osdu:wks:master-data--RockStorageFacility:1.0.0",
+  "id": "namespace:master-data--SampleStorageFacility:d61c8eaa-a451-570f-b416-b21ed4a2bf13",
+  "kind": "osdu:wks:master-data--SampleStorageFacility:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

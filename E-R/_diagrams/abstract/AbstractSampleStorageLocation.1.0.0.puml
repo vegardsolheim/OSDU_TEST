@@ -16,14 +16,14 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "AbstractRockStorageLocation.1.0.0 Entity" <<rectangle>>
+package "AbstractSampleStorageLocation.1.0.0 Entity" <<rectangle>>
 {
-abstract class "AbstractRockStorageLocation" <<abstract>>
-   note top of "AbstractRockStorageLocation" : Class evaluated\nin this E-R diagram
-   class "RockStorageFacility" <<master-data>>
-   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
+abstract class "AbstractSampleStorageLocation" <<abstract>>
+   note top of "AbstractSampleStorageLocation" : Class evaluated\nin this E-R diagram
+   class "SampleStorageFacility" <<master-data>>
+   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "StorageFacilityID"
    abstract class "AbstractMaster" <<abstract>>
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
    "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
    class "AliasNameType" <<reference-data>>
@@ -133,7 +133,7 @@ abstract class "AbstractRockStorageLocation" <<abstract>>
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    abstract class "AbstractFacility" <<abstract>>
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    class "FacilityType" <<reference-data>>
    "AbstractFacility" --> "1" "FacilityType" : "FacilityTypeID"
    "FacilityType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -163,7 +163,7 @@ abstract class "AbstractRockStorageLocation" <<abstract>>
    class "ParameterType" <<reference-data>>
    "AbstractFacilitySpecification" --> "1" "ParameterType" : "ParameterTypeID"
    "ParameterType" *-- "1" "AbstractReferenceType" : "allOf"
-   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   "AbstractSampleStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

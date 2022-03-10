@@ -539,7 +539,7 @@ and `BottomDepth` are set to the same value.
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageDate": "2020-02-13T09:13:15.55Z",
-        "StorageFacilityID": "partition-id:master-data--RockStorageFacility:SomeUniqueRockStorageFacilityID:",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
       }
     ],

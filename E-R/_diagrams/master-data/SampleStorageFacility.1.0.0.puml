@@ -16,10 +16,10 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "RockStorageFacility.1.0.0 Entity" <<rectangle>>
+package "SampleStorageFacility.1.0.0 Entity" <<rectangle>>
 {
-class "RockStorageFacility" <<master-data>>
-   note top of "RockStorageFacility" : Class evaluated\nin this E-R diagram
+class "SampleStorageFacility" <<master-data>>
+   note top of "SampleStorageFacility" : Class evaluated\nin this E-R diagram
    abstract class "AbstractMaster" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -117,8 +117,8 @@ class "RockStorageFacility" <<master-data>>
    "AbstractFacility" *-- "*" "AbstractFacilityState" : "FacilityStates[]"
    "AbstractFacility" *-- "*" "AbstractFacilityEvent" : "FacilityEvents[]"
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

@@ -165,12 +165,12 @@ class "RockSample" <<master-data>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    abstract class "AbstractAliasNames" <<abstract>>
-   abstract class "AbstractRockStorageLocation" <<abstract>>
-   class "RockStorageFacility" <<master-data>>
-   "AbstractRockStorageLocation" --> "1" "RockStorageFacility" : "StorageFacilityID"
-   "RockStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "RockStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "AbstractRockStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   abstract class "AbstractSampleStorageLocation" <<abstract>>
+   class "SampleStorageFacility" <<master-data>>
+   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "StorageFacilityID"
+   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractSampleStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "RockSample" *-- "1" "AbstractMaster" : "allOf"
    "RockSample" --> "1" "Wellbore" : "WellboreID"
    class "Coring" <<master-data>>
@@ -222,7 +222,7 @@ class "RockSample" <<master-data>>
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
-   "RockSample" *-- "*" "AbstractRockStorageLocation" : "SampleStorageLocations[]"
+   "RockSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
