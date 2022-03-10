@@ -407,7 +407,6 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
         28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
 # Snapshot 2022-01-14 (towards M11)
-
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
 1. **Earth Modeling/Reservoir**
