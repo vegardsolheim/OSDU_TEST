@@ -1,19 +1,107 @@
 {
+  "Agreement Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "AgreementType"
+  },
+  "Artefact Role": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ArtefactRole"
+  },
+  "Artefact Type. Artifact is the alternate spelling esp. N. America": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "ArtefactRole"
+  },
   "Azimuth Reference Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AzimuthReferenceType"
+  },
+  "Basin Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "BasinType"
+  },
+  "Calculation Method Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CalculationMethodType"
+  },
+  "Compression Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CompressionMethodType"
+  },
+  "Contract Clause Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "ObligationType"
+  },
+  "Contract Provision Condition": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ObligationType"
+  },
+  "Contract Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AgreementType"
+  },
+  "Data Compression, Bit-rate Reduction, Encoding Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "CompressionMethodType"
+  },
+  "Directional Survey Compute Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "CalculationMethodType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "OperatingEnvironment"
   },
+  "Geological basin type, Sedimentary basin type, Subsidence regime": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "BasinType"
+  },
+  "Logical Set": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "VerticalMeasurementType"
+  },
+  "No reference table in PPDM model. Used in WELL.": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "VerticalMeasurementPath"
+  },
   "Operating Environment": {
     "AliasName": "PPDM List Name",
     "OSDU": "OperatingEnvironment"
   },
+  "Processing Parameter Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ProcessingParameterType"
+  },
+  "Prospect Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "ProspectType"
+  },
+  "Qualitative Spatial Accuracy Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "QualitativeSpatialAccuracyType"
+  },
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
+  },
+  "R_CONT_PROVISION_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ObligationType"
+  },
+  "R_CONT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "AgreementType"
+  },
+  "R_COORD_QUALITY": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "QualitativeSpatialAccuracyType"
+  },
+  "R_DIR_SRVY_COMPUTE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CalculationMethodType"
+  },
+  "R_ENCODING_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "CompressionMethodType"
   },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
@@ -27,8 +115,40 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "QuantitativeAccuracyBand"
   },
+  "R_SEIS_PROC_PARM": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ProcessingParameterType"
+  },
+  "R_STRAT_NAME_SET_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "BasinType"
+  },
+  "R_VERTICAL_DATUM_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "VerticalMeasurementType"
+  },
   "Reference North": {
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
+  },
+  "Seismic Processing Parameter Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "ProcessingParameterType"
+  },
+  "Spatial error": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "QualitativeSpatialAccuracyType"
+  },
+  "Vertical datum type, Vertical measurement reference plane": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "VerticalMeasurementType"
+  },
+  "Well Datum Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VerticalMeasurementType"
+  },
+  "Well Depth Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VerticalMeasurementPath"
   }
 }

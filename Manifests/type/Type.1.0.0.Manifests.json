@@ -2710,14 +2710,14 @@
       },
       "data": {
         "Name": "CalculationMethodType",
-        "Description": "The algorithm to determine the positional coordinates along a wellbore path.",
+        "Description": "The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CalculationMethodType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CalculationMethodType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -5343,14 +5343,14 @@
       },
       "data": {
         "Name": "ObligationType",
-        "Description": "A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.",
+        "Description": "An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ObligationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ObligationType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -9038,14 +9038,14 @@
       },
       "data": {
         "Name": "VerticalMeasurementPath",
-        "Description": "Used to describe the vertical measurement paths.",
+        "Description": "The type of vertical distance of a point in a well relative to a defined reference point.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementPath.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -9112,14 +9112,14 @@
       },
       "data": {
         "Name": "VerticalMeasurementType",
-        "Description": "Used to describe the type of vertical measurements.",
+        "Description": "The horizontal plane of reference for depth measurement in a well, where the measured value is zero.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
