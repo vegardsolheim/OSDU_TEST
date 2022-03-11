@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 334-missing-worked-examples-from-well-execution-for-release-m11</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 340-adjust-type-descriptions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-01-14 10:33:27+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|f6208166f3ddb21b473f722dce3d27283946fee1|_To be updated manually when publishing to the community repository._|
@@ -184,7 +184,7 @@
 |&rarr; [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](../reference-data/BitReasonPulled.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BitType:1.0.0`](../reference-data/BitType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../reference-data/BoundaryRelationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CellShapeType:1.0.0`](../reference-data/CellShapeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CementJobType:1.0.0`](../reference-data/CementJobType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -195,10 +195,11 @@
 |&rarr; [`osdu:wks:reference-data--CompressionMethodType:1.0.0`](../reference-data/CompressionMethodType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ContactRoleType:1.0.0`](../reference-data/ContactRoleType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ContractorType:1.0.0`](../reference-data/ContractorType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](../reference-data/CoordinateReferenceSystem.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../reference-data/CoordinateTransformation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](../reference-data/CoordinateReferenceSystem.1.0.0.md)|Changes: Differences: Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for AuthorityCode.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../reference-data/CoordinateTransformation.1.0.0.md)|Changes: Differences: Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--Currency:1.0.0`](../reference-data/Currency.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`](../reference-data/CurveIndexDimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CurveSampleType:1.0.0`](../reference-data/CurveSampleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../reference-data/DataRulePurposeType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](../reference-data/DimensionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -256,7 +257,7 @@
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](../reference-data/OSDURegion.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](../reference-data/ObjectiveType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--ObligationType:1.0.0`](../reference-data/ObligationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ObligationType:1.0.0`](../reference-data/ObligationType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "None"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../reference-data/OperatingEnvironment.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OrderingCriteriaType:1.0.0`](../reference-data/OrderingCriteriaType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OrganisationType:1.0.0`](../reference-data/OrganisationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -288,7 +289,7 @@
 |&rarr; [`osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`](../reference-data/QualitativeSpatialAccuracyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.0.0`](../reference-data/QualityDataRule.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](../reference-data/QualityDataRuleSet.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ReasonTripType:1.0.0`](../reference-data/ReasonTripType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--RepresentationRole:1.0.0`](../reference-data/RepresentationRole.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--RepresentationType:1.0.0`](../reference-data/RepresentationType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -356,9 +357,9 @@
 |&rarr; [`osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0`](../reference-data/VelocityAnalysisMethod.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VelocityDirectionType:1.0.0`](../reference-data/VelocityDirectionType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VelocityType:1.0.0`](../reference-data/VelocityType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](../reference-data/VerticalMeasurementPath.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](../reference-data/VerticalMeasurementPath.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementSource:1.0.0`](../reference-data/VerticalMeasurementSource.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WeatherType:1.0.0`](../reference-data/WeatherType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](../reference-data/WellActivityPhaseType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](../reference-data/WellActivityProgramType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -446,7 +447,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 20**
+**Number of changed Schemas: 27**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -464,15 +465,22 @@
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](../master-data/SeismicAcquisitionSurvey.1.1.0.md)|Changes: Differences: Different values for priority.path; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../master-data/SeismicProcessingProject.1.1.0.md)|Changes: Differences: Different values for priority.path; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](../reference-data/AzimuthReferenceType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](../reference-data/CoordinateReferenceSystem.1.0.0.md)|Changes: Differences: Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for AuthorityCode.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for AuthorityCode.description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../reference-data/CoordinateTransformation.1.0.0.md)|Changes: Differences: Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description; <br />Different values for BoundingBoxWestBoundLongitude.description; <br />Different values for BoundingBoxEastBoundLongitude.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--DrillingActivityClassType:1.0.0`](../reference-data/DrillingActivityClassType.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|Changes: Differences: Different values for x-osdu-review-status|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--ObligationType:1.0.0`](../reference-data/ObligationType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "None"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--OperatingEnvironment:1.0.0`](../reference-data/OperatingEnvironment.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](../reference-data/QualityDataRuleSet.1.0.0.md)|Changes:  in `x-osdu` extensions tags|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`](../reference-data/QuantitativeAccuracyBand.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`](../reference-data/VerticalMeasurementPath.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different values for index 0: current "PPDM" versus baseline "OSDU"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md)|Changes: Differences: Different values for items.description; <br />Different values for BooleanColumn.description; <br />Different values for IntegerColumn.description; <br />Different values for NumberColumn.description; <br />Different values for StringColumn.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--FaultSystem:1.0.0`](../work-product-component/FaultSystem.1.0.0.md)|Changes: Differences: Different array length; current schema 0, baseline 2|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 15**
+**Number of new Schemas: 16**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -480,6 +488,7 @@
 |&rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](../master-data/FluidsReport.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--CurveSampleType:1.0.0`](../reference-data/CurveSampleType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](../reference-data/ExternalCatalogNamespace.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](../reference-data/ExternalUnitOfMeasure.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--ExternalUnitQuantity:1.0.0`](../reference-data/ExternalUnitQuantity.1.0.0.md)|**New schema**|DEVELOPMENT|-|
