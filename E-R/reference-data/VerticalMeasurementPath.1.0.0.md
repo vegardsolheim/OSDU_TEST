@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # VerticalMeasurementPath 
-Used to describe the vertical measurement paths.
+The type of vertical distance of a point in a well relative to a defined reference point.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`
-* Governance Authorities: OSDU
+* Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.0.json](../../Generated/reference-data/VerticalMeasurementPath.1.0.0.json)
