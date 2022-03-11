@@ -482,7 +482,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
        has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
        populated.
-7. **DataQuality**<br>Indexing behavour changes:
+7. **DataQuality**<br>Indexing behaviour changes:
     1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
        arrays `data.BusinessRules.DataRuleSets[]`
        and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
