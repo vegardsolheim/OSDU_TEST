@@ -644,8 +644,8 @@ class PPDMWorkbook(object):
                                                                                   self.entity_type_name))
             if osdu_entity_description != self.entity_description:
                 Logger.log_error_or_warning(
-                    'Warning: Mismatch in entity descriptions OSDU: {}, PPDM: {}'.format(osdu_entity_description,
-                                                                                         self.entity_description))
+                    'Warning: Mismatch in entity descriptions OSDU for {}: '
+                    '{}, PPDM: {}'.format(osdu_entity_type_name, osdu_entity_description, self.entity_description))
 
     def is_ppdm(self) -> bool:
         required = [self.METADATA, self.DATA_SHEET, 'OSDU Summary']
@@ -989,8 +989,8 @@ class ManifestGenerator(object):
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
-            self.__order_manifests()
-            self.__save_change_log()
+        self.__order_manifests()
+        self.__save_change_log()
 
     def __determine_manifest_path(self, versioned_entity: str) -> str:
         fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
@@ -1742,8 +1742,10 @@ class GitScanner(object):
                         Constants.SHA: 'No content in workbook',
                         Constants.COMMIT: 'Content only in manifest',
                     }
+
                     data[folder][Constants.PATH] = _path
                     self.data[workbook] = data
+
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
 
