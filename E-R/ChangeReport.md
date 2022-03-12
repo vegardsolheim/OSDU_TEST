@@ -24,18 +24,17 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
 1. **WellLog** <br>
    Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), which
    enables WellLogs to support sampling other than measured depth.
-    1.
-   Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
-   , classifying the WellLog sampling type.
-1. Correcting the
+    1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
+       classifying the WellLog sampling type.
+2. Correcting the
    [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md)
    review status to Accepted.
-1. **PWLS 3** <br>
+3. **PWLS 3** <br>
    Added [`osdu:wks:reference-data--PropertyType:1.0.0`](../E-R/reference-data/PropertyType.1.0.0.md)
    representing the OPEN Energistics PWLS 3 property types. These reference data records are identified by UUIDs. To
    increase usability via search, [`osdu:wks:AbstractPropertyType:1.0.0`](../E-R/abstract/AbstractPropertyType.1.0.0.md)
    was added, which combines the `id` with the derived `Name` of the referenced record.
-1. **Activity Model** <br>
+4. **Activity Model** <br>
    Major data model contribution informed by Energistics and extended to support workflows. The capabilities are best
    understood via the [WorkedExamples](../Examples/WorkedExamples/Activity/README.md). The main schemas are:
     1. [`osdu:wks:work-product-component--Activity:1.0.0`](../E-R/work-product-component/Activity.1.0.0.md) for normal
@@ -43,7 +42,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
     1. [`osdu:wks:master-data--ActivityTemplate:1.0.0`](../E-R/master-data/ActivityTemplate.1.0.0.md) for workflows, and
     1. [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](../E-R/master-data/ActivityTemplateArc.1.0.0.md) to control
        the sequence of activity templates.
-1. **WellboreTrajectory** <br>
+5. **WellboreTrajectory** <br>
    Added [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../E-R/work-product-component/WellboreTrajectory.1.1.0.md)
    to support better discoverability about what a trajectory can contribute. This is achieved by an additional array
    of `AvailableTrajectoryStationProperties`.
@@ -59,22 +58,21 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
        , which is referred to by WellboreTrajectory's `data.AvailableTrajectoryStationProperties`
     1. [`osdu:wks:reference-data--SurveyToolType:1.0.0`](../E-R/reference-data/SurveyToolType.1.0.0.md)
        holding the schema for SurveyToolType reference values.
-1. **master-data `XxxID` and reference-data `ID`** <br>
+6. **master-data `XxxID` and reference-data `ID`** <br>
    Updated title and description of the ID properties in master-data and reference-data group-types. These are intended
    to refer to _external IDs_ in e.g., in external master data management systems.
-1. ~~**Collection**~~ see PersistedCollection below<br>
+7. ~~**Collection**~~ see PersistedCollection below<br>
     1. ~~Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product
        and/or work-product-component group-type member. Collection is not to be confused with the transient
        [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
        [`osdu:wks:master-data--Collection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).~~
     1. ~~The collection purpose or intent is classified by a new reference value type
        [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).~~
-1. **UnitOfMeasureConfiguration** <br>
+8. **UnitOfMeasureConfiguration** <br>
    A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications. It
    allows defaulting, customizations and personalization (this is driven by application logic of course) and a common
    persistence mechanism. See
-   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md)
-   .
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
 
 # Snapshot 2021-07-29 (towards M09)
 
@@ -86,8 +84,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
        comparison for schema validation.
     1. Also added a `title` for Well and Wellbore's VerticalMeasurementID element.<br>
     1. Also improved: the large table describing the `data` properties in the E-R markdown are split into sections
-       by `allOf`
-       array members.
+       by `allOf` array members.
 2. **WellboreMarkerSet** <br>
    Similar modernization as for WellLog;1.1.0 and WellboreTrajectory:1.1.0. The content for the 'bulk' data
    (e.g., in the CSV file) ws worked out earlier by Chris Hough and Daniel Perna,
@@ -95,10 +92,11 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
     1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
        to hold the well-known marker property types - or in context of CSV files column definitions. This type is based
        on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
-    1.
-   Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
-   to add 1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available
-   properties for this instance of WellboreMarkerSet 1. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD
+    2. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+       to add
+         1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available
+            properties for this instance of WellboreMarkerSet
+         2. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD
    converted to a Sub-Sea Vertical depth, i.e., below Mean Sea Level. Note that TVD values above MSL are negative. This
    is the same as true vertical depth referenced to the vertical CRS “MSL depth”.
 3. **PersistedCollection** <br>
@@ -107,8 +105,7 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
     1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product
        and/or work-product-component group-type member. PersistedCollection is not to be confused with the transient
        [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md)
-       .
+       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
     2. The collection purpose or intent is classified by a new reference value type
        [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
 4. **Generic Geometry Datasets** <br>
@@ -138,10 +135,10 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
 7. **WellLog:1.1.0 Corrections**<br>
    Based on issue
    [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255)
-   "Well Log Curve depths and units in WellLog_1.1.0", some deprecated properties (`data.Curves[].TopDepth`
-   , `data.Curves[].BaseDepth`,
-   `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid disruptions for consumers. The
-   description have been updated to note that the values may refer to other references than only depth.
+   "Well Log Curve depths and units in WellLog:1.1.0", some deprecated properties (`data.Curves[].TopDepth`,
+   `data.Curves[].BaseDepth`, `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid 
+   disruptions for consumers. The description have been updated to note that the values may refer to other references 
+   than only depth.
 8. **ActivityTemplate**, **ActivityTemplateArc**
     1. Added `data.Name` and `data.Description` to
        [`osdu:wks:master-data--ActivityTemplate:1.0.0`](./master-data/ActivityTemplate.1.0.0.md), which was an oversight
@@ -439,12 +436,13 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
     2. A new minor version of FluidsReport is created to add optional property `data.Fluid[].BrandName`,
        see [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md).
+       [Migration Notes](../Guides/MigrationGuides/M11/FluidsReport.1.0.0.md).
         1. `master-data`
             1. [`osdu:wks:master-data--FluidsReport:1.1.0`](./master-data/FluidsReport.1.1.0.md)
-    3. Mark numeric properties subject to Frame of Reference treatment with `x-osdu-frame-of-reference`
+    4. Mark numeric properties subject to Frame of Reference treatment with `x-osdu-frame-of-reference`
        for `osdu:wks:master-data--BHARun:1.0.0`.
-    4. Add data.VirtualProperties.DefaultName priority for `osdu:wks:master-data--FluidsReport:1.0.0`
-       , `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--OperationsReport:1.0.0`.
+    5. Add data.VirtualProperties.DefaultName priority for `osdu:wks:master-data--FluidsReport:1.0.0`,
+       `osdu:wks:master-data--FluidsReport:1.1.0`, `osdu:wks:master-data--OperationsReport:1.0.0`.
 4. **Reference Values**
     1. [`osdu:wks:reference-data--AzimuthReferenceType:1.0.0`](./reference-data/AzimuthReferenceType.1.0.0.md): Adjusted
        reference value catalog description to the PPDM definition. This is related to the PPDM synchronized content.
@@ -471,29 +469,33 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        which adds [AbstractRepresentation](./abstract/AbstractRepresentation.1.0.0.md) properties as well as
        representation `Type` and `Role` properties to make the seismic horizon interpretation representation equivalent
        to [GenericRepresentation](./work-product-component/GenericRepresentation.1.0.0.md).
+       [Migration Notes](../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md).
     2. Create a new version of
-       FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md)
-       . This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
-       FaultInterpretation and declare representation `Type` and `Role`.
+       FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md).
+       This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
+       FaultInterpretation and declare representation `Type` and `Role`. 
+       [Migration Notes](../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md).
     3. For full symmetry with SeismicHorizon a
        new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
        created.
     4. The new version
        of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
        has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
-       populated.
+       populated. [Migration Notes](../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md).
 7. **DataQuality**<br>Indexing behaviour changes:
     1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
        arrays `data.BusinessRules.DataRuleSets[]`
        and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
     2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
        searchable (`flattened` indexing).
+    > **Attention:** Re-indexing required!
 8. **WellLog**<br>
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
    Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
     1. `work-product-component`
-        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md)
+        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with 
+           [migration instructions here](../Guides/MigrationGuides/M11/WellLog.1.1.0.md).
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
            
