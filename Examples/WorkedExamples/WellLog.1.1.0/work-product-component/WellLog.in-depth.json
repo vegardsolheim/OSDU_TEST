@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--WellLog:c2c79f1c-90ca-5c92-b8df-04dbe438f414",
-  "kind": "osdu:wks:work-product-component--WellLog:1.1.0",
+  "kind": "osdu:wks:work-product-component--WellLog:1.2.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -37,15 +37,7 @@
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopMeasuredDepth",
-        "BottomMeasuredDepth"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "us",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1e-06,\"c\":1.0,\"d\":0.0},\"symbol\":\"us\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:us:",
-      "propertyNames": [
+        "BottomMeasuredDepth",
         "SamplingInterval",
         "SamplingStart",
         "SamplingStop",
@@ -86,11 +78,11 @@
     "TopMeasuredDepth": 2182.0,
     "BottomMeasuredDepth": 2481.0088,
     "FrameIdentifier": "0",
-    "ReferenceCurveID": "ElapsedTime",
-    "SamplingInterval": 10.0,
-    "SamplingStart": 0.0,
-    "SamplingStop": 1200210016,
-    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:TimePast-1970-01-01:",
+    "ReferenceCurveID": "MeasuredDepth",
+    "SamplingInterval": 0.0254,
+    "SamplingStart": 2182.0,
+    "SamplingStop": 2481.0088,
+    "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:Depth:",
     "CompanyID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
     "CandidateReferenceCurveIDs": [
       "MeasuredDepth",
@@ -101,7 +93,7 @@
     "IsRegular": true,
     "Curves": [
       {
-        "CurveID": "MD",
+        "CurveID": "MeasuredDepth",
         "Mnemonic": "MD",
         "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:MD:",
@@ -130,8 +122,8 @@
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
         "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
         "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
-        "TopDepth": 106527391.0,
-        "BaseDepth": 1200180316.0
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
       },
       {
         "CurveID": "DensityCorrection",
@@ -140,8 +132,8 @@
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:DRHO:",
         "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density:",
         "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
-        "TopDepth": 1069385702.0,
-        "BaseDepth": 1200170516.0
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
       },
       {
         "CurveID": "NeutronPorosity",
@@ -150,8 +142,8 @@
         "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:NPHI:",
         "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Neutron%20Porosity:",
         "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Porosity:",
-        "TopDepth": 1065211244.0,
-        "BaseDepth": 1200192283.0
+        "TopDepth": 2282.0,
+        "BaseDepth": 2460.0
       },
       {
         "CurveID": "ElapsedLoggingTime",

@@ -85,8 +85,8 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
 
 # Reference Values for ObligationType.1.0.0
 
-* Status: Unknown
-* Governance: Unknown
+* Status: Published
+* Governance: LOCAL
 * The table below shows all 20 values in the reference-values repository's manifest.
 
 

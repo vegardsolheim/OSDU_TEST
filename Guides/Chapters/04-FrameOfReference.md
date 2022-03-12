@@ -164,7 +164,7 @@ context may be shared across multiple properties, which may vary across array el
 
 <summary markdown="span">This schema fragment example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
 
-<OsduImportJSON>[WellLog:1.1.0, Full record](../../Examples/WorkedExamples/WellLog.1.1.0/WellLog.in-depth.json#only.data.Curves[3])</OsduImportJSON>
+<OsduImportJSON>[WellLog:1.1.0, Full record](../../Examples/WorkedExamples/WellLog.1.1.0/work-product-component/WellLog.in-depth.json#only.data.Curves[3])</OsduImportJSON>
 
 ```json
 {
