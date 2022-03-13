@@ -590,7 +590,8 @@ class WorkbookReader(object):
 
 class PPDMWorkbook(object):
     HDR = ['NAME1', 'NAME2', 'NAME3', 'ALIAS', 'NAME4', 'PARENT REFERENCE LIST VALUE', 'HIERARCHY_PARENT', 'REMARK',
-           'SOURCE', 'RESOURCE', 'UPDATED ON\n(YYYYMMDD)', 'UPDATE TYPE', 'VALUE_STATUS', 'DEFINITION', 'COMMENT']
+           'SOURCE', 'RESOURCE', 'UPDATED ON\n(YYYYMMDD)', 'UPDATE TYPE', 'VALUE_STATUS', 'DEFINITION', 'COMMENT',
+           'SORT']
     METADATA = 'Metadata'
     DATA_SHEET = 'List values'
     PPDM_NAME = 'List Name'
@@ -661,6 +662,8 @@ class PPDMWorkbook(object):
             for cell in row:
                 if isinstance(cell.value, str):
                     value = cell.value.strip().replace('_x000D_', '\n')  # sometimes line breaks come like this
+                    if value.startswith(self.LAST_UPDATED[:9]):
+                        value = value.replace('-', '')  # this must match self.LAST_UPDATED
                     is_header = is_header and value in self.HDR
                     if is_header:
                         self.look_up[value] = cell.column
