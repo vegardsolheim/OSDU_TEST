@@ -94,7 +94,7 @@
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
+        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
