@@ -4,6 +4,17 @@
 
 # Reference Value Changes
 
+## `osdu:wks:reference-data--WellBusinessIntention:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Appraise|2022-02-11|New value|
+|Develop|2022-02-11|New value|
+|Explore|2022-02-11|New value|
+|Extend|2022-02-11|New value|
+
+[Back to TOC](#TOC)
+
 ## `osdu:wks:reference-data--AzimuthReferenceType:1.0.0`
 
 |Record `id` | Date | Change Note |

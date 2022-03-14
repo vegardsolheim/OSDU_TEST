@@ -711,6 +711,7 @@ aspep
 asphaltenes
 aspi
 aspt
+aspx
 asqabn
 asqri
 asqti
@@ -1015,6 +1016,7 @@ bakcground
 bakken
 bandpass
 barbuda
+bargefloor
 barh
 barite
 barremian
@@ -1023,6 +1025,7 @@ bartonian
 barycenter
 barytine
 basanite
+baseflange
 baselap
 baseplate
 baserho
@@ -1220,6 +1223,7 @@ bhv
 bhvol
 bhvt
 bhy
+biblio
 bibliography
 bicubic
 bidimensional
@@ -1362,6 +1366,7 @@ bqt
 br
 bradw
 brakepos
+brakish
 brax
 brc
 brcr
@@ -1549,7 +1554,10 @@ casedholewindowcuttingrunotheractivities
 caseid
 caseod
 casethink
+casingbowlflange
 casingdrillingrunotheractivities
+casingflange
+casingheadflange
 casingpatchrunotheractivities
 casp
 caspr
@@ -1597,6 +1605,7 @@ cbl
 cblf
 cblo
 cbltemp
+cbm
 cbp
 cbpg
 cbpo
@@ -2739,6 +2748,7 @@ cyba
 cyberdip
 cyca
 cycl
+cyclically
 cyco
 cycr
 cycu
@@ -3072,6 +3082,7 @@ deqf
 derc
 derd
 derr
+derrickfloor
 dervied
 desand
 desander
@@ -3208,6 +3219,7 @@ diametral
 diamictite
 diapir
 diastem
+diatomic
 diau
 dickite
 dier
@@ -3593,6 +3605,7 @@ dspr
 dspstat
 dsr
 dsrd
+dsrv
 dss
 dsst
 dst
@@ -5486,6 +5499,7 @@ gnvr
 gocf
 goci
 goetite
+gogn
 gohm
 golu
 gooseneck
@@ -5625,6 +5639,7 @@ grn
 grnd
 grnds
 groningen
+groundlevel
 grp
 grr
 grra
@@ -5692,6 +5707,7 @@ gtim
 gtom
 gtop
 gtot
+gtp
 gtpe
 gtq
 gtsh
@@ -6655,6 +6671,7 @@ ioni
 ipba
 ipd
 ipdp
+ipds
 iperm
 iphe
 ipip
@@ -6846,6 +6863,7 @@ jboxhorn
 jboxlight
 jd
 jdev
+jerrymahun
 jetsubrunotheractivities
 jfe
 jfehp
@@ -6908,6 +6926,7 @@ kdrf
 kdry
 kdyne
 kecho
+kellybushing
 kelvins
 kerogen
 keyseat
@@ -7393,6 +7412,7 @@ lotmaxph
 lottmap
 lowbound
 lowd
+lowestastronomicaltide
 lowfrq
 lowstand
 lowt
@@ -7405,6 +7425,7 @@ lpc
 lpc`
 lpe
 lpff
+lpg
 lphi
 lplt
 lpm
@@ -7731,6 +7752,7 @@ mdtmp
 mdtr
 mdtt
 mdum
+meansealevel
 measureandmarkuplocationforrigmove
 meb
 mebibyte
@@ -7759,6 +7781,7 @@ meghalayan
 megohm
 melilitic
 melke
+memorandumof
 mems
 meno
 meq
@@ -7929,6 +7952,7 @@ mincaliperx
 mincalorientx
 mindia
 mindw
+mineable
 minf
 minilog
 minima
@@ -8071,6 +8095,7 @@ moldova
 moldovan
 molm
 molodensky
+monatomic
 monazite
 monel
 monobore
@@ -8454,6 +8479,7 @@ nanotesla
 nanovolt
 nanowatt
 nanoweber
+naphtha
 napi
 nasir
 natn
@@ -8749,6 +8775,7 @@ normalizer
 norpentane
 northgrippian
 northing
+noticeof
 notionally
 novates
 novation
@@ -9101,8 +9128,10 @@ orientperforatingcharges
 orig
 orit
 oritentation
+orkustofnun
 ormn
 orms
+orogenic
 orosirian
 orpf
 orsn
@@ -9121,6 +9150,7 @@ osl
 ospf
 osps
 ossw
+osti
 ostm
 otho
 othr
@@ -9247,6 +9277,8 @@ paraconformable
 parf
 parh
 parq
+parties’
+party’s
 parx
 pasc
 pasf
@@ -9444,10 +9476,12 @@ permability
 permeabilities
 permeance
 permittee
+permitter
 permittivity
 permittor
 permx
 perr
+person’s
 pesa
 pesc
 pesd
@@ -9674,6 +9708,7 @@ plagioclase
 planarity
 planified
 plas
+platformdeck
 plb
 plc
 plcor
@@ -10268,6 +10303,7 @@ pumpoutconductor
 pumpslugsweeppillspacer
 pupgen
 pupstat
+purchaseand
 puu
 puxl
 puxu
@@ -11734,6 +11770,7 @@ rosl
 rosn
 rosr
 rosu
+rotarytable
 rotationally
 rotl
 rotpos
@@ -12206,6 +12243,7 @@ safetymeeting
 sakmarian
 salb
 salc
+saleand
 salesandpurchase
 salf
 sali
@@ -12427,6 +12465,7 @@ sdu
 sdum
 sdvw
 sealbore
+sealevel
 securewellothersurfaceactivities
 sedb
 sedco
@@ -12725,6 +12764,7 @@ shos
 shotdata
 shotpoint
 shotsequence
+showall
 shp
 shpd
 shpf
@@ -13483,6 +13523,7 @@ stt
 stta
 sttc
 sttim
+studyand
 stwave
 stwd
 stx
@@ -14182,6 +14223,7 @@ trads
 tradw
 traj
 trak
+transgressional
 transmissibility
 transmittal
 transmittance
@@ -14189,6 +14231,7 @@ transportloadstonewlocation
 transportrigtonewlocation
 transpressional
 transtensional
+trapezoidially
 trat
 traveltime
 traveltimes
@@ -14382,6 +14425,7 @@ ttx
 ttyp
 tubc
 tubext
+tubinghanger
 tubulars
 tuc
 tucc
@@ -14636,6 +14680,7 @@ umt
 umud
 umv
 umvl
+unachieved
 unaveraged
 unbedded
 unbinned
@@ -14681,6 +14726,7 @@ uniexponential
 uninvaded
 unipole
 unitization
+unitizationand
 unitizing
 unitless
 unlatching
@@ -15232,6 +15278,7 @@ wdsp
 wellbore
 wellbores
 welleye
+wellheadflange
 wellpath
 wellset
 wellsite
@@ -15871,6 +15918,7 @@ zł
 ฿
 ლ
 ៛
+‘third
 ₡
 ₦
 ₨

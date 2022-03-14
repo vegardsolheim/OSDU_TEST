@@ -40,5 +40,26 @@
   ],
   "VerticalMeasurementType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Datum Type"
+  ],
+  "WellBusinessIntention.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
+  ],
+  "WellBusinessIntentionOutcome.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Outcome"
+  ],
+  "WellCondition.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Condition"
+  ],
+  "WellFluidDirection.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Fluid Direction"
+  ],
+  "WellPlayType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play Type"
+  ],
+  "WellProductType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Product Type"
+  ],
+  "WellRole.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role"
   ]
 }
