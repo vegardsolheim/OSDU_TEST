@@ -49,6 +49,4 @@ class EsriWkt(object):
                 for v in j_obj:
                     k = v.get('code')
                     lut_array = self.LOOKUP_TRF if v.get('wkt').startswith('GEOGTRAN') else self.LOOKUP_CRS
-                    if k in lut_array:
-                        print('Overriding code: {} with {}'.format(k, v.get('wkt')))
                     lut_array[k] = v
