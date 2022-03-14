@@ -157,7 +157,7 @@ high level:
 - `modifyUser` – names the entity that updated the data object
 - `createTime` – shows when the data object first entered the system
 - `modifyTime` – shows when the data object was updated
-- `ancestry` - see [5.2 Ancestry](#52-ancestry) for details.
+- `ancestry` - see [5.2 Ancestry](#52-ancestry) and [6.1.8 Record `ancestry`](06-LifecycleProperties.md#618-record-ancestry) for details.
 
 However, rather than ancestry in the sense of derivation, this property shows the parentage for the purpose of cascading
 entitlement decisions. It may give a different perspective on provenance. Ideally, Lineage Assertions should be fully

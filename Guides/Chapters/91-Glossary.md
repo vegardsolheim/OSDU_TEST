@@ -856,5 +856,5 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. [Schema Usage Guide Table of Contents](../README.md)
+2. Next Chapter: [Appendix C Proposals](92-Proposals.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
