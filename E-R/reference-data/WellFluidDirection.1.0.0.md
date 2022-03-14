@@ -100,12 +100,12 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|DualFlow|DualFlow|Dual flow|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA No SHA yet.|
-|Inflow|Inflow|Inflow|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA No SHA yet.|
-|Outflow|Outflow|Outflow|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA No SHA yet.|
-|Static|Static|Static|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WellFluidDirection:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DualFlow|DualFlow|Dual flow|A Dual Flow Fluid Direction indicates that the well is capable of both inflow and outflow, either simultaneously or cyclically.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Inflow|Inflow|Inflow|The Inflow Fluid Direction indicates that fluids from the surface are moved downhole.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Outflow|Outflow|Outflow|The Outflow Fluid Direction indicates that fluids from downhole are moved to the surface.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Static|Static|Static|A Static Fluid Direction indicates that there is no movement of fluids.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellFluidDirection.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
 
 
  
@@ -119,6 +119,14 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellFluidDirection
+ 
+![WellFluidDirection.1.0.0](../_diagrams/reference-data/WellFluidDirection.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

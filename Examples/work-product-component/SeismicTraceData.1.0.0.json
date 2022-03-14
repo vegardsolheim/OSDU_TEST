@@ -104,7 +104,7 @@
     ],
     "Artefacts": [
       {
-        "RoleID": "namespace:reference-data--ArtefactRole:ConvertedContent:",
+        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
         "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
         "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
       }
@@ -119,7 +119,7 @@
     ],
     "SpatialPoint": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.150m:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
       "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
@@ -208,7 +208,7 @@
     },
     "SpatialArea": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.150m:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
       "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
@@ -316,7 +316,7 @@
     ],
     "LiveTraceOutline": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.150m:",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
       "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",

@@ -100,10 +100,10 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Achieved|Achieved|Achieved|An Outcome of Achieved means that the Business Intention was accomplished.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA No SHA yet.|
-|Unachieved|Unachieved|Unachieved|An Outcome of Unachieved means that the Business Intention was not accomplished.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WellBusinessIntentionOutcome:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Achieved|Achieved|Achieved|An Outcome of Achieved means that the Business Intention was accomplished.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Unachieved|Unachieved|Unachieved|An Outcome of Unachieved means that the Business Intention was not accomplished.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntentionOutcome.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
 
 
  
@@ -117,6 +117,14 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellBusinessIntentionOutcome
+ 
+![WellBusinessIntentionOutcome.1.0.0](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

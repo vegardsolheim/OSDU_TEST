@@ -100,12 +100,12 @@ Business Intention [Well Business Intention] is the general purpose for which re
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Appraise|Appraise|Appraise|A Business Intention of Appraise refers to a well drilled into a formation shown to be potentially productive by an earlier well and is used to obtain more information about the reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA No SHA yet.|
-|Develop|Develop|Develop|A Business Intention of Develop refers to a well drilled into an area or zone already proven to be productive, in order to assist in the recovery of hydrocarbons. This includes service wells.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA No SHA yet.|
-|Explore|Explore|Explore|A Business Intention of Explore refers to a well drilled to determine and evaluate the hydrocarbon potential of a previously undeveloped area or zone.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA No SHA yet.|
-|Extend|Extend|Extend|A Business Intention of Extend refers to a well drilled to determine the continuation of a known pool or to find a nearby pool in the same formation.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WellBusinessIntention:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Appraise|Appraise|Appraise|A Business Intention of Appraise refers to a well drilled into a formation shown to be potentially productive by an earlier well and is used to obtain more information about the reservoir.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Develop|Develop|Develop|A Business Intention of Develop refers to a well drilled into an area or zone already proven to be productive, in order to assist in the recovery of hydrocarbons. This includes service wells.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Explore|Explore|Explore|A Business Intention of Explore refers to a well drilled to determine and evaluate the hydrocarbon potential of a previously undeveloped area or zone.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Extend|Extend|Extend|A Business Intention of Extend refers to a well drilled to determine the continuation of a known pool or to find a nearby pool in the same formation.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellBusinessIntention.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
 
 
  
@@ -119,6 +119,14 @@ Business Intention [Well Business Intention] is the general purpose for which re
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellBusinessIntention
+ 
+![WellBusinessIntention.1.0.0](../_diagrams/reference-data/WellBusinessIntention.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

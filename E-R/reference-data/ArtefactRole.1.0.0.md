@@ -93,7 +93,7 @@ A representation of some or all of an original product adapted to a purpose.
 |`id` with prefix `namespace:reference-data--ArtefactRole:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |AdaptedContent|AdaptedContent|Adapted Content|Original content modified for a new purpose.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
-|AlternateFormat|AlternateFormat|Alternate Format|A full representation of the orginal content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA No SHA yet.|-|None|None|None|
+|AlternateFormat|AlternateFormat|Alternate Format|A full representation of the original content|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|None|None|None|
 |ContentMetadata|ContentMetadata|Content Metadata|Information about the content, e.g. format, date, storage location.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|
 |ContentOverview|ContentOverview|Content Overview|Used for preview of a map, core photograph, satellite image, etc.|OSDU Data Definitions subcommittee|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA b5174bd3.|2022-03-11T16:54:04+01:00|Thumbnail|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
 |ContentSummary|ContentSummary|Content Summary|Original content reduced to its essentials.|PPDM Members|Workbook Published/ArtefactRole.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|None|None|

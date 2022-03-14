@@ -100,13 +100,13 @@ Condition [Well Condition] is the operational state of a well component relative
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|
-|-----|-----|-----|-----|-----|-----|-----|
-|Active|Active|Active|The Active Condition describes a well or component that is fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA No SHA yet.|
-|Inactive.Abandoned|Inactive.Abandoned|Inactive.Abandoned|The well or component is permanently incapable of fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA No SHA yet.|
-|Inactive.Idle|Inactive.Idle|Inactive.Idle|Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA No SHA yet.|
-|Inactive.Shutin|Inactive.Shutin|Inactive.Shut in|Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA No SHA yet.|
-|Inactive|Inactive|Inactive|The Inactive Condition describes a well or component that is not fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WellCondition:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Active|Active|Active|The Active Condition describes a well or component that is fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Inactive.Abandoned|Inactive.Abandoned|Inactive.Abandoned|The well or component is permanently incapable of fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Inactive.Idle|Inactive.Idle|Inactive.Idle|Idle is an intentional pause in operation that requires regulatory notification. Idle involves closing valves or shutting off pumps that are required to accomplish the Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Inactive.Shutin|Inactive.Shutin|Inactive.Shut in|Shut In is an intentional pause in operation that does not require regulatory notification. Shutting in involves closing valves or shutting off pumps that are required to accomplish the Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Inactive|Inactive|Inactive|The Inactive Condition describes a well or component that is not fulfilling its Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellCondition.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
 
 
  
@@ -120,6 +120,14 @@ Condition [Well Condition] is the operational state of a well component relative
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellCondition
+ 
+![WellCondition.1.0.0](../_diagrams/reference-data/WellCondition.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
