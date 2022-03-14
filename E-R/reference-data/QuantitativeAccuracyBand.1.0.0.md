@@ -87,33 +87,26 @@ A number to express the proximity of a measurement to the true value.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 22 values in the reference-values repository's manifest.
+* The table below shows all 15 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|AttributionAuthority|
+|`id` with prefix `namespace:reference-data--QuantitativeAccuracyBand:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|AttributionAuthority|Source|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Length.GreaterThan500m|Length.GreaterThan500m|Greater than 500 m|&gt;500 m|Applicable to coordinates of which accuracy and quality cannot be verified.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan100m|Length.LessThan100m|Less than 100 m|&lt;100 m|Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan10m|Length.LessThan10m|Less than 10 m|&lt;10 m|Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan1m|Length.LessThan1m|Less than 1 m|&lt;1 m|Modern onshore wells, positioned with GPS; homogeneous geodetic control network.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan250m|Length.LessThan250m|Less than 250 m|&lt;250 m|Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan25m|Length.LessThan25m|Less than 25 m|&lt;25 m|Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan2m|Length.LessThan2m|Less than 2 m|&lt;2 m|Accurate offshore wells.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan500m|Length.LessThan500m|Less than 500 m|&lt;500 m|Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan50m|Length.LessThan50m|Less than 50 m|&lt;50 m|Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Length.LessThan5m|Length.LessThan5m|Less than 5 m|&lt;5 m|Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
-|Mass.10gr|Mass.10gr|10 Grams|10 g|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Mass.1g|Mass.1g|1 Gram|1 g|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Mass.1kg|Mass.1kg|1 Kilogram|1 kg|Quantitative accuracy for mass|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.10ms|Time.10ms|10 Milliseconds|10 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.10s|Time.10s|10 Seconds|10 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.1min|Time.1min|1 Minute|1 min|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.1ms|Time.1ms|1 Millisecond|1 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.1s|Time.1s|1 Second|1 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.2ms|Time.2ms|2 Milliseconds|2 ms|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.2s|Time.2s|2 Seconds|2 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.LessThan1min|Time.LessThan1min|Less than 1 Minute|&lt; 1 min|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
-|Time.LessThan1s|Time.LessThan1s|Less than 1 Second|&lt; 1 s|Quantitative accuracy for time|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|PPDM Members|
+|Length.150m|Length.150m|Length.150 M|150 M|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Length.200m|Length.200m|Length.200 M|200 M|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Length.GreaterThan200m|Length.GreaterThan200m|Length.&gt; 200 M|&gt; 200 M|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Mass.10grams|Mass.10grams|Mass.10 G|10 G|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|-|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Mass.1gram|Mass.1gram|Mass.1 G|1 G|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|-|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Mass.1kilogram|Mass.1kilogram|Mass.1 KG|1 KG|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|-|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.10millisecond|Time.10millisecond|Time.10 Ms|10 Ms|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.10second|Time.10second|Time.10 S|10 S|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.1millisecond|Time.1millisecond|Time.1 Ms|1 Ms|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.1minute|Time.1minute|Time.1 Min|1 Min|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.1second|Time.1second|Time.1 S|1 S|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.2millisecond|Time.2millisecond|Time.2 Ms|2 Ms|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.2second|Time.2second|Time.2 S|2 S|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.LessThan1minute|Time.LessThan1minute|Time.&lt; 1 Min|&lt; 1 Min|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
+|Time.LessThan1second|Time.LessThan1second|Time.&lt; 1 S|&lt; 1 S|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|PPDM Members|Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA No SHA yet.|
 
 
  

@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # WellboreTrajectoryType [Status: Accepted]
-The general path of a wellbore from surface to target or total depth in the vertical plane.
+Well Profile Type [Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria for Profile Type may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
