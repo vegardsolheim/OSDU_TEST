@@ -1,8 +1,8 @@
-<a name="TOC"></a> Previous Chapter: [9 Seismic Projects and Related Data](09-SeismicProjectsAndRelatedData.md)
+<a name="TOC"></a> Previous Chapter: [Appendix B Glossary of Terms](91-Glossary.md)
 
 [[_TOC_]]
 
-# 10 Proposals
+# Appendix C Proposals
 
 This is relevant for Data Definitions workstream(s) in OSDU who intend to create new data types (synonyms: data objects,
 entities). Use the Proposal Excel workbook template to define specific properties in the new data type, relationship to
@@ -19,7 +19,7 @@ This will create new `EntityType.1.0.0.xlsx` Excel workbook in `\Proposals\maste
 
 This document explains the use of different Group Types and what properties will be included.
 
-## 10.1 Master Data (Facility)
+## Appendix C.1 Master Data (Facility)
 
 **Master Data (Facility)** Group Type includes `AbstractFacility` schema fragment. A facility is a grouping of equipment
 that is located within a specific geographic boundary or site and that is used in the context of energy-related
@@ -128,7 +128,7 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
 A complete list of `osdu:wks:AbstractFacility:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractFacility.1.0.0.md#table-of-abstractfacility-properties-version-100).
 
-## 10.2 Master Data (Project)
+## Appendix C.2 Master Data (Project)
 
 **Master Data (Project)** Group Type includes `AbstractProject` schema fragment. A Project is a business activity that
 consumes financial and human resources and produces (digital) work products.`
@@ -324,7 +324,7 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
 A complete list of `osdu:wks:AbstractProject:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-properties-version-100).
 
-## 10.3 SideCar
+## Appendix C.3 SideCar
 
 - Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md).
 
@@ -353,7 +353,7 @@ The Well Planning donation to OSDU has a couple of side-car data types, which ar
 e.g., [`osdu:wks:WellPlanningWell:1.0.0`](../../E-R/master-data/WellPlanningWell.1.0.0.md)
 and [`osdu:wks:WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
 
-### 10.3.1 WellPlanningWell Side-Car Example
+### Appendix C.3.1 WellPlanningWell Side-Car Example
 
 This side-car data type contains the WellPlanning specific information for a Well. In this case, it is the additional
 data for the Well (Geopolitical information and operator information) that is not available from the main OSDU Well
@@ -436,7 +436,7 @@ master-data Group Type.
 
 </details>
 
-### 10.3.2 WellPlanningWellbore Side-Car Example
+### Appendix C.3.2 WellPlanningWellbore Side-Car Example
 
 This side-car data type contains the WellPlanning specific information for a Wellbore. In this case, it is the
 additional data for the Wellbore that is not available from the main OSDU Wellbore master-data Group Type. This includes
@@ -466,7 +466,7 @@ links to the Definitive Trajectory, SurveyProgram, Targets, WellboreGeometry and
 
 </details>
 
-## 10.4 Master Data
+## Appendix C.4 Master Data
 
 All **master-data** Group Type include `AbstractMaster` schema fragment.
 
@@ -588,7 +588,7 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
 A complete list of `osdu:wks:AbstractMaster:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractMaster.1.0.0.md#table-of-abstract-master-properties-version-100).
 
-## 10.5 Work Product Component
+## Appendix C.5 Work Product Component
 
 All **work-product-component** Group Type include `AbstractWorkProductComponent` and `AbstractWPCGroupType` schema
 fragments.
@@ -686,7 +686,7 @@ at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abst
 A complete list of `osdu:wks:AbstractWPCGroupType:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md#table-of-abstractwpcgrouptype-properties-version-100).
 
-### 10.5.1 work-product-component/Activity
+### Appendix C.5.1 work-product-component/Activity
 
 In a Proposal Excel workbook, select `work-product-component/Activity` in the Group Type pull down menu:
 
@@ -754,7 +754,7 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
 A complete list of `osdu:wks:AbstractWPCActivity:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractWPCActivity.1.0.0.md#table-of-abstractwpcactivity-properties-version-100).
 
-## 10.6 Reference Data
+## Appendix C.6 Reference Data
 
 All **reference-data** Group Type include `AbstractReferenceType` schema fragment.
 
@@ -803,7 +803,7 @@ In a Proposal Excel workbook, select `reference-data` in the Group Type pull dow
 A complete list of `osdu:wks:AbstractReferenceType:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractReferenceType.1.0.0.md#table-of-abstractreferencetype-properties-version-100).
 
-## 10.7 Dataset
+## Appendix C.7 Dataset
 
 All **dataset** Group Type include `AbstractDataset` schema fragment.
 
@@ -865,7 +865,7 @@ at [here](../../E-R/abstract/AbstractDataset.1.0.0.md#table-of-abstractdataset-p
 Depending on whether the dataset is a File or a FileCollection (set of files), properties from respective
 dataset-specific schema fragment will also be included, which are provided below as examples.
 
-### 10.7.1 dataset/File
+### Appendix C.7.1 dataset/File
 
 In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down menu:
 
@@ -913,7 +913,7 @@ In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down 
 A complete list of `osdu:wks:AbstractFile:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractFile.1.0.0.md#table-of-abstractfile-properties-version-100).
 
-### 10.7.2 dataset/FileCollection
+### Appendix C.7.2 dataset/FileCollection
 
 In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type pull down menu:
 
@@ -991,5 +991,5 @@ at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfi
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [Appendix A References](90-References.md)
+2. [Schema Usage Guide Table of Contents](../README.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
