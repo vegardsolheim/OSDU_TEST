@@ -8,10 +8,13 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](StratigraphicColumnRankInterpretation.1.1.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
 * Link to &rarr; [Proposal workbook StratigraphicColumnRankInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankInterpretation.1.0.0.json](../../Authoring/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankInterpretation.1.0.0.json](../../Generated/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record StratigraphicColumnRankInterpretation.1.0.0.json](../../Examples/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -173,6 +176,8 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumn.1.0.0](StratigraphicColumn.1.0.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

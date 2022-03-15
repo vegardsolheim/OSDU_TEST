@@ -25,8 +25,8 @@ NO_15/9-19_BT2**:
 ![Well NO_15/9-19_BT2](Illustrations/Well_NO_15_9-19_BT2.png)
 
 > **_Note:_ `WellLog` can only provide simplified representations of Interval Sets or Marker Sets. OSDU offers explicit type definitions for `WellboreMarkerSet` and `WellboreIntervalSet`, see examples for
-[WellboreMarkerSet](../Reservoir%20Data/Stratigraphy/README.md#wellboremarkerset)
-and [WellboreIntervalSet](../Reservoir%20Data/Stratigraphy/README.md#wellboreintervalset) usage with complete relationships to stratigraphy.**
+[WellboreMarkerSet](../Reservoir Data/Stratigraphy/README.md#wellboremarkerset)
+and [WellboreIntervalSet](../Reservoir Data/Stratigraphy/README.md#wellboreintervalset) usage with complete relationships to stratigraphy.**
 
 For simplification purpose, we use the Continuous Logs type of Sampling / Interpolation Method, which are exemplified
 in ~Curves **ABDC10M**, **ABDC11M**, and **ABDC12M** from the Well **NO_15/9-F-11_B** in the Volve field LAS dataset
@@ -304,18 +304,18 @@ Both CurveDescription and LogRemark are hence needed, but the terms should not b
 
 ----
 
-# `WellLog:1.1.0`
+## `WellLog:1.1.0`
 
 The example data sets are inspired by a TNO WellLog manifest content taken from
 [here](https://gitlab.opengroup.org/osdu/r3-data-loading/-/blob/master/4-instances/TNO/work-products/well%20logs/load_log_1013_akm11_1978_comp_las.json)
 . the list of curves has been augmented by hypothetical elapsed time and seismic travel time channels to demonstrate the
 new capabilities in WellLog:1.1.0.
 
-## Changes compared to `work-product-component--WellLog:1.0.0`
+### Changes compared to `work-product-component--WellLog:1.0.0`
 
 The purpose of the changes were
 
-### 1. Multi-Frame Datasets
+#### 1. Multi-Frame Datasets
 Clarify dataset versus frame, and the relationship to a WellLog record.
 
    ![Dataset vs WellLog](Illustrations/WellLogUsage.png)
@@ -347,7 +347,7 @@ the `FrameIdentifier` is omitted.
 
 [Back to TOC](#TOC)
 
-### 2. ReferenceCurveID
+#### 2. ReferenceCurveID
 
 **New:** Introduce a `ReferenceCurveID`, identifying the CurveID, which represents the 'index'. This is typically the MD
 curve.
@@ -403,7 +403,7 @@ curve.
 **TO DO - Check with Thomas if WellLog.in-seismic-time.json#L87 (original relative path), which is
 data.ReferenceCurveID, is meant for `"ReferenceCurveID": "TIME"` seismic time indexed log?**
 
-### 3. Indexing Domains other than Depth
+#### 3. Indexing Domains other than Depth
 
 Support multiple indexing domains. This is achieved by the **new**
 `SamplingDomainTypeID` property, which refers to
@@ -459,7 +459,7 @@ Support multiple indexing domains. This is achieved by the **new**
 
 [Back to TOC](#TOC)
 
-### 4. Sampling
+#### 4. Sampling
 Replace the depth coding by the new flag `IsRegular`.
 
 Given a strict, regular sampling, the following properties have been added:
@@ -608,7 +608,7 @@ The unit context is associated via the meta[] elements, which refer to the prope
 
 </details>
 
-### 5. Alternative Index Curves
+#### 5. Alternative Index Curves
 
 Indicate multiple index candidates via the new `CandidateReferenceCurveIDs` string array, which lists the `CurveID`s,
 which can act as alternative reference or index curves. The hypothetical example below lists all candidates. In simple,
@@ -636,11 +636,11 @@ single reference or index curve cases the array can be omitted.
 
 [Back to TOC](#TOC)
 
-### 6. Index Reference Points
+#### 6. Index Reference Points
 
 Special, extra reference points for index values are clarified.
 
-#### 6.1. Vertical References
+##### 6.1. Vertical References
 
 Vertical references for depth measurements are continued to be defined via the `VerticalMeasurement` referring to
 [AbstractFacilityVerticalMeasurement](../../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
@@ -683,7 +683,7 @@ time string.
 
 </details>
 
-#### 6.2 Time References
+##### 6.2 Time References
 For elapsed times with absolute reference, the `ZeroTime` is omitted. The absolute reference is implied by
 the `WellLogSamplingDomainType`, e.g.
 `"SamplingDomainTypeID": "...WellLogSamplingDomainType:TimePast-1970-01-01:"`.
@@ -716,7 +716,7 @@ The unit context is provided in both cases via `meta[]`:
 ```
 </details>
 
-#### 6.3. Seismic Travel Time References
+##### 6.3. Seismic Travel Time References
 
 Seismic travel-times require a separated reference where the travel time is zero. The
 **new** `SeismicReferenceDatum` takes this responsibility, represented by
@@ -749,7 +749,7 @@ the [example SRD](work-product-component/WellLog.in-seismic-time.json#L74), whic
 
 [Back to TOC](#TOC)
 
-### 7. Multichannel Curves
+#### 7. Multichannel Curves
 
 Support multichannel curves like images or value series. The **new**
 Curve property `NumberOfColumns` can carry e.g. the number of columns in an FMI image.
@@ -774,7 +774,7 @@ See `NumberOfColumns` in context of the auto-generated example record:
 </details>   
 
 
-### 8. CompanyID
+#### 8. CompanyID
 
 **New** decoration `CompanyID` to allow recording other relationships that those of the `ServiceCompanyID`.
 
@@ -797,7 +797,7 @@ See `NumberOfColumns` in context of the auto-generated example record:
 
 [Back to TOC](#TOC)
 
-## Deprecations
+### Deprecations
 
 1. `data.VerticalMeasurementID` duplicate of data.VerticalMeasurement.VerticalReferenceID
 1. `data.Curves[].DepthCoding` - moved out of Curves into boolean `data.IsRegular`
