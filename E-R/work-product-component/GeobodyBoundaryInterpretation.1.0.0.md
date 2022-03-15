@@ -11,6 +11,7 @@ Geologic information associated to geobody boundary-related objects  (marker, se
 * Link to &rarr; [Authoring Schema GeobodyBoundaryInterpretation.1.0.0.json](../../Authoring/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeobodyBoundaryInterpretation.1.0.0.json](../../Generated/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record GeobodyBoundaryInterpretation.1.0.0.json](../../Examples/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -169,6 +170,9 @@ Geologic information associated to geobody boundary-related objects  (marker, se
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | GeobodyBoundaryInterpretationIDs[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

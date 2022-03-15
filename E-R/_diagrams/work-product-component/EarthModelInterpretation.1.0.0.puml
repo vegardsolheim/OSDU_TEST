@@ -189,6 +189,9 @@ class "EarthModelInterpretation" <<work-product-component>>
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
+   class "ChronoStratigraphy" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "*" "ChronoStratigraphy" : "ChronoStratigraphySet[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
    class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "GeologicUnitOccurrenceInterpretation" : "GeologicUnitOccurrenceInterpretationIDs[]"
    "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"

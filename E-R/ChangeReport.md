@@ -482,7 +482,16 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
        has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
        populated. [Migration Notes](../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md).
-7. **DataQuality**<br>Indexing behaviour changes:
+7. **Wellbore to Earth Modelling Integration**<br>
+   Similar to the **_Seismic to Earth Modelling Integration_** above, here the result of the activity to link from the
+   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation. 
+    1. abstract schema fragment
+       1. [`osdu:wks:AbstractColumnBasedTable:1.0.0`](./abstract/AbstractColumnBasedTable.1.0.0.md) used by WellboreIntervalSet. Description: _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+    2. work-product-component
+       1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md) 
+       2. [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](./work-product-component/WellboreIntervalSet.1.0.0.md) entirely new type with relationships to earth modelling domain.
+       3. [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](./work-product-component/WellboreMarkerSet.1.2.0.md) new minor version with relationships to the earth modelling domain.
+8. **DataQuality**<br>Indexing behaviour changes:
     1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
        arrays `data.BusinessRules.DataRuleSets[]`
        and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
