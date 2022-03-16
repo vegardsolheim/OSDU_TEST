@@ -17,6 +17,9 @@
   "CompressionMethodType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression Method"
   ],
+  "FacilityStateType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
+  ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
   ],
@@ -53,6 +56,9 @@
   "WellFluidDirection.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Fluid Direction"
   ],
+  "WellInterestType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Interest"
+  ],
   "WellPlayType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play Type"
   ],
@@ -61,5 +67,8 @@
   ],
   "WellRole.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role"
+  ],
+  "WellboreTrajectoryType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Profile Type"
   ]
 }

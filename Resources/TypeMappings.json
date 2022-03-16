@@ -23,6 +23,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
   },
+  "Business Interest, Well Interest Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellInterestType"
+  },
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
@@ -71,6 +75,14 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
   },
+  "Life Cycle": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "FacilityStateType"
+  },
+  "Life Cycle Phases": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "FacilityStateType"
+  },
   "Logical Set": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
@@ -90,6 +102,10 @@
   "Processing Parameter Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "ProcessingParameterType"
+  },
+  "Profile Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreTrajectoryType"
   },
   "Prospect Type": {
     "AliasName": "PPDM List Name",
@@ -151,6 +167,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "WellRole"
   },
+  "R_WELL_STATUS, R_WELL_PROFILE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "WellboreTrajectoryType"
+  },
   "Reference North": {
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
@@ -183,6 +203,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntentionOutcome"
   },
+  "Well Business Interest": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellInterestType"
+  },
   "Well Condition": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellCondition"
@@ -210,5 +234,9 @@
   "Well Role": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellRole"
+  },
+  "Wellbore Trajectory Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellboreTrajectoryType"
   }
 }
