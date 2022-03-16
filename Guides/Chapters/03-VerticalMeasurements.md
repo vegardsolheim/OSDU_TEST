@@ -287,7 +287,7 @@ This scenario translates into the following record fragment:
 <summary markdown="span">master-data--Wellbore Example Record Fragment</summary>
 
 More complete examples are provided in context
-of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md).
+of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
 
 <OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements[1])</OsduImportJSON>
 
@@ -327,7 +327,7 @@ like this snippet:
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
 A more complete worked example record can
-be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md).
+be [found here](../../Examples/WorkedExamples/WellboreMarkerSet/README.md).
 
 <OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing a VerticalReferenceID "KB-Reentry"](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceByName.json#only.data.VerticalMeasurement)</OsduImportJSON>
 

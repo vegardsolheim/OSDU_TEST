@@ -318,7 +318,7 @@ is based on ED50 and requires a transformation to WGS 84. The bound CT EPSG:1613
 
 <summary markdown="span">The Geodetic API response contains the following audit log:</summary>
 
-<OsduImportJSON>[wrp_23031001_to_4326_response, Full record](../../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_response.json#only.operationsApplied)</OsduImportJSON>
+<OsduImportJSON>[wrp_23031001_to_4326_response, Full record](../WellboreTrajectory/crs_operations/wrp_23031001_to_4326_response.json#only.operationsApplied)</OsduImportJSON>
 
 ```json
 {

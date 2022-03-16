@@ -35,7 +35,7 @@ stratigraphy:
 
 The `osdu:wks:work-product-component--WellLog:1.1.0` schema has been augmented with new properties to fully support LAS
 and DLIS/LIS curves and descriptions. Details in the [specific migration page](WellLog.1.1.0.md) and in 
-[WorkedExamples](../../../Examples/WorkedExamples/WellLog.1.1.0/README.md).
+[WorkedExamples](../../../Examples/WorkedExamples/WellLog/README.md).
 
 # Links
 
