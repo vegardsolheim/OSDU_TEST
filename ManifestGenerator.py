@@ -590,7 +590,8 @@ class WorkbookReader(object):
 
 class PPDMWorkbook(object):
     HDR = ['NAME1', 'NAME2', 'NAME3', 'ALIAS', 'NAME4', 'PARENT REFERENCE LIST VALUE', 'HIERARCHY_PARENT', 'REMARK',
-           'SOURCE', 'RESOURCE', 'UPDATED ON\n(YYYYMMDD)', 'UPDATE TYPE', 'VALUE_STATUS', 'DEFINITION', 'COMMENT']
+           'SOURCE', 'RESOURCE', 'UPDATED ON\n(YYYYMMDD)', 'UPDATE TYPE', 'VALUE_STATUS', 'DEFINITION', 'COMMENT',
+           'SORT']
     METADATA = 'Metadata'
     DATA_SHEET = 'List values'
     PPDM_NAME = 'List Name'
@@ -644,8 +645,8 @@ class PPDMWorkbook(object):
                                                                                   self.entity_type_name))
             if osdu_entity_description != self.entity_description:
                 Logger.log_error_or_warning(
-                    'Warning: Mismatch in entity descriptions OSDU: {}, PPDM: {}'.format(osdu_entity_description,
-                                                                                         self.entity_description))
+                    'Warning: Mismatch in entity descriptions OSDU for {}: '
+                    '{}, PPDM: {}'.format(osdu_entity_type_name, osdu_entity_description, self.entity_description))
 
     def is_ppdm(self) -> bool:
         required = [self.METADATA, self.DATA_SHEET, 'OSDU Summary']
@@ -661,6 +662,8 @@ class PPDMWorkbook(object):
             for cell in row:
                 if isinstance(cell.value, str):
                     value = cell.value.strip().replace('_x000D_', '\n')  # sometimes line breaks come like this
+                    if value.startswith(self.LAST_UPDATED[:9]):
+                        value = value.replace('-', '')  # this must match self.LAST_UPDATED
                     is_header = is_header and value in self.HDR
                     if is_header:
                         self.look_up[value] = cell.column
@@ -989,8 +992,8 @@ class ManifestGenerator(object):
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
-            self.__order_manifests()
-            self.__save_change_log()
+        self.__order_manifests()
+        self.__save_change_log()
 
     def __determine_manifest_path(self, versioned_entity: str) -> str:
         fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
@@ -1742,8 +1745,10 @@ class GitScanner(object):
                         Constants.SHA: 'No content in workbook',
                         Constants.COMMIT: 'Content only in manifest',
                     }
+
                     data[folder][Constants.PATH] = _path
                     self.data[workbook] = data
+
         self.json_manifests = JsonManifests(self.repo)
         print('\nFinished scanning the repository.\n')
 

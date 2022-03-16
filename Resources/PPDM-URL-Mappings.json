@@ -1,11 +1,44 @@
 {
+  "AgreementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Type"
+  ],
+  "ArtefactRole.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Artefact Role"
+  ],
   "AzimuthReferenceType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Reference North"
+  ],
+  "BasinType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin Type"
+  ],
+  "CalculationMethodType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional Survey Compute Method"
+  ],
+  "CompressionMethodType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression Method"
+  ],
+  "ObligationType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
   ],
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
   ],
+  "ProcessingParameterType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing Parameter Type"
+  ],
+  "ProspectType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Prospect Type"
+  ],
+  "QualitativeSpatialAccuracyType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Qualitative Spatial Accuracy Type"
+  ],
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
+  ],
+  "VerticalMeasurementPath.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Depth Measurement Path"
+  ],
+  "VerticalMeasurementType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Datum Type"
   ]
 }
