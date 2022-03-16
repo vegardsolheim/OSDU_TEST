@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # ObligationType 
-A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.
+An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ObligationType:1.0.0`
-* Governance Authorities: None
+* Governance Authorities: PPDM
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ObligationType.1.0.0.json](../../Authoring/reference-data/ObligationType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObligationType.1.0.0.json](../../Generated/reference-data/ObligationType.1.0.0.json)

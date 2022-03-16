@@ -5,6 +5,7 @@
   "osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractBinGrid:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractBusinessRule:1.0.0": "DEVELOPMENT",
+  "osdu:wks:AbstractColumnBasedTable:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractColumnLayerGridPatch:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractCommonResources:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractCompressionInfo:1.0.0": "DEVELOPMENT",
@@ -385,6 +386,7 @@
   "osdu:wks:work-product-component--SeismicTraceData:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--StratigraphicColumn:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--SubRepresentation:1.0.0": "DEVELOPMENT",
@@ -400,8 +402,10 @@
   "osdu:wks:work-product-component--WellLog:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellLog:1.1.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellLog:1.2.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": "DEVELOPMENT",
+  "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": "DEVELOPMENT",
   "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": "DEVELOPMENT"
 }

@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [10 Proposals](10-Proposals.md)
+<a name="TOC"></a> Previous Chapter: [12 Earth Modelling](12-EarthModelling.md)
 
 # Appendix A References
 
@@ -12,6 +12,22 @@ The following documents are referenced in this Guide.
   to: https://www.iogp.org/bookstore/product/ogp-p611-seismic-bin-grid-data-exchange-format/
 - SEGY Rev 0 Digital Tape Format; refer
   to: https://seg.org/Portals/0/SEG/News%20and%20Resources/Technical%20Standards/seg_y_rev0.pdf
+- Semantic Versioning, https://semver.org
+
+## Appendix A.2 OSDU System Services
+
+- Compliance Service ("Legal
+  Tags") <br> https://community.opengroup.org/osdu/platform/security-and-compliance/legal/-/blob/master/docs/tutorial/ComplianceService.md
+- Schema Service
+  - API specification:<br>
+    https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml
+  - Tutorial:<br>
+    https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/SchemaService-OSDU.md
+- Search Service 
+  - Tutorial <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md
+  - About Searching in Arrays <br> https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md
+- Storage
+  Service <br> https://community.opengroup.org/osdu/platform/system/storage/-/blob/master/docs/tutorial/StorageService.md
 
 ---
 
