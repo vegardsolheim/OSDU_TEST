@@ -95,16 +95,19 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 
 # Reference Values for WellInterestType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Competitor|Competitor|Competitor|Competitor|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Non%20Operated%20Joint%20Venture|Non Operated Joint Venture|Non Operated Joint Venture|NonOperatedJointVenture|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Operated|Operated|Operated|Operated|OSDU|Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--WellInterestType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|No|No|No|A No Business Interest means that the company does not currently consider a well entity or its data to be a real or planned asset in which the company is interested.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Yes.FinancialNonOperated|Yes.FinancialNonOperated|Yes.Financial - Non-Operated|The Financial - Non-operated qualifier indicates that the well entity affects the business&#x27;s income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Yes.FinancialOperated|Yes.FinancialOperated|Yes.Financial - Operated|The Financial - Operated qualifier indicates that the business has primary accountability for all activities performed on the well entity. Financial - Operated well entities necessarily have Obligatory and Technical Interest.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Yes.Obligatory|Yes.Obligatory|Yes.Obligatory|The Obligatory qualifier indicates that the business has reason to monitor a well entity in order to ensure that the business fulfills any obligations. Obligatory Interest well entities necessarily have Technical Interest.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Yes.Technical|Yes.Technical|Yes.Technical|The Technical qualifier indicates that the business has an interest in monitoring a well entity and/or maintaining non-public data about a well entity.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
+|Yes|Yes|Yes|A Yes Business Interest means that the company currently considers a well entity or its data to be a real or planned asset in which the company is interested.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Authoring/WellInterestType.1.0.0.xlsx; commit SHA 45b10f9e.|2022-03-14T09:28:08+01:00|
 
 
  
