@@ -106,7 +106,7 @@
             "CoreIdentifier": {
               "type": "string",
               "title": "Core Identifier",
-              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional",
+              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional.",
               "example": "421112222200-Core1"
             },
             "WellboreID": {
@@ -198,24 +198,27 @@
                 "title": "CoreRemark",
                 "description": "An array contains narrative remarks pertaining to a core.",
                 "properties": {
-                  "RemarkObservationNo": {
-                    "type": "integer",
-                    "description": "A sequential counter of remark records."
+                  "RemarkID": {
+                    "type": "string",
+                    "title": "Remark ID",
+                    "description": "A unique identifier for each remark record."
                   },
                   "Remark": {
                     "type": "string",
-                    "description": "A descriptive comment for this remark"
+                    "title": "Remark",
+                    "description": "A descriptive comment for this remark."
                   },
-                  "DataSource": {
+                  "RemarkSource": {
                     "type": "string",
+                    "title": "Remark Source",
                     "description": "The person, vendor, interpreter or other provider of information."
                   }
                 }
               }
             },
-            "PreferredDepthShifts": {
+            "PreferredDepthShiftsID": {
               "type": "string",
-              "title": "Preferred Depth Shifts",
+              "title": "Preferred Depth Shifts ID",
               "description": "The WellLog representation carrying the preferred core-depth to logging-depth correction or mapping.",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -238,6 +241,7 @@
             },
             "CoreRecoveredDate": {
               "type": "string",
+              "title": "Core Recovered Date",
               "description": "The date the core returned to surface.",
               "format": "date"
             }
@@ -246,8 +250,9 @@
         {
           "title": "ConventionalOrSidewall",
           "description": "Switchboard for conventional or sidewall coring structures.",
-          "oneOf": [
-            {
+          "properties": {
+            "oneOf[0]": {
+              "type": "object",
               "title": "ConventionalCoring",
               "description": "Properties relevant to conventional coring.",
               "properties": {
@@ -289,7 +294,7 @@
                           },
                           "RecoveredLength": {
                             "type": "number",
-                            "title": "Recovered Amount",
+                            "title": "Recovered Length",
                             "description": "The length of core section recovered.",
                             "x-osdu-frame-of-reference": "UOM:length"
                           },
@@ -310,7 +315,7 @@
                     },
                     "RecoveredLength": {
                       "type": "number",
-                      "title": "Recovered Amount",
+                      "title": "Recovered Length",
                       "description": "The length of core recovered in this run.",
                       "x-osdu-frame-of-reference": "UOM:length"
                     }
@@ -321,7 +326,8 @@
                 "ConventionalCoring"
               ]
             },
-            {
+            "oneOf[1]": {
+              "type": "object",
               "title": "SidewallCoring",
               "description": "Properties relevant to sidewall coring.",
               "properties": {
@@ -333,7 +339,7 @@
                     "CoreTypeID": {
                       "type": "string",
                       "title": "Core Type ID",
-                      "description": "The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary sidewall core.",
+                      "description": "The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary (mechanical)  sidewall core.",
                       "example": "namespace:reference-data--SidewallCoreType:RSWC:",
                       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SidewallCoreType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                       "x-osdu-relationship": [
@@ -348,7 +354,7 @@
                       "title": "Sidewall Cores",
                       "description": "The array of sidewall core samples, their depth and description.",
                       "x-osdu-indexing": {
-                        "type": "flattened"
+                        "type": "nested"
                       },
                       "items": {
                         "type": "object",
@@ -376,16 +382,18 @@
                           },
                           "RecoveredLength": {
                             "type": "number",
+                            "title": "Recovered Length",
                             "description": "The recovered length of the sidewall core.",
                             "x-osdu-frame-of-reference": "UOM:length"
                           }
                         }
                       }
                     },
-                    "Length": {
+                    "PlannedVersusActual": {
                       "type": "number",
-                      "description": "The length of the sidewall core.",
-                      "x-osdu-frame-of-reference": "UOM:length"
+                      "title": "Planned versus Actual",
+                      "description": "The ratio between planned sidewall cores versus the actually retrieved sidewall cores.",
+                      "x-osdu-frame-of-reference": "UOM:dimensionless"
                     }
                   }
                 }
@@ -394,7 +402,7 @@
                 "SidewallCoring"
               ]
             }
-          ]
+          }
         },
         {
           "type": "object",
@@ -419,7 +427,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

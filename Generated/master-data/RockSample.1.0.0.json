@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--RockSample:1.0.0",
   "title": "RockSample",
-  "description": "A rock sample retrieved from a Well.  It can be core, sample cut from core, cutting, outcrop, etc.",
+  "description": "A rock sample retrieved from an outcrop or Well.  It can be core, sample cut from core, cutting, outcrop, slide etc.",
   "type": "object",
   "properties": {
     "id": {
@@ -101,11 +101,11 @@
           "properties": {
             "RockSampleIdentifier": {
               "type": "string",
-              "description": "Business key that identifies this RockSample. E.g. CoreLab-PLUG-1 with format: <Source>-<SampleType>-<SampleNo>"
+              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional."
             },
             "WellboreID": {
               "type": "string",
-              "description": "Unique wellbore identifier. Required when RockSample is not from a Core, e.g. cutting, outcrop.",
+              "description": "Unique wellbore identifier. Not required for outcrops.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -116,7 +116,7 @@
             },
             "CoringID": {
               "type": "string",
-              "description": "Identifies the Core from which this sample is created from it directly. Not populated for outcrops and cuttings.",
+              "description": "Identifies the Coring from which this sample is created from it directly. Not populated for outcrops and cuttings.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -144,33 +144,19 @@
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "Vertical Measurement",
-              "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the RockSample record."
+              "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the RockSample record. If this is not populated, the VerticalMeasurement is derived from the Coring."
             },
-            "SampleNo": {
+            "LabSampleIdentifier": {
               "type": "string",
-              "description": "The data vendor assigned sample number."
-            },
-            "SampleAliases": {
-              "type": "array",
-              "description": "An array of names, codes, and identifiers assigned to a sample, by a lab, agency, study, application, or other source.",
-              "x-osdu-indexing": {
-                "type": "flattened"
-              },
-              "items": {
-                "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
-              }
+              "description": "The data vendor assigned sample ID or number."
             },
             "DataSource": {
               "type": "string",
               "description": "The person, vendor or other provider of this information."
             },
-            "DesignatedSource": {
-              "type": "string",
-              "description": "The individual, company, state, or government agency designated as the source of information for this record."
-            },
             "SampleTypeID": {
               "type": "string",
-              "description": "Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides.",
+              "description": "Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides. Considered mandatory.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -181,12 +167,17 @@
             },
             "TopDepth": {
               "type": "number",
-              "description": "The depth of the top of the rock sample.",
+              "description": "The depth of the top of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "BottomDepth": {
               "type": "number",
-              "description": "The depth of the base of the rock sample.",
+              "description": "The depth of the base of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "SamplingInterval": {
+              "type": "number",
+              "description": "???",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "DigitAvailableIndicator": {
@@ -223,16 +214,19 @@
                 "type": "object",
                 "description": "An array containing narrative remarks pertaining to a rock sample.",
                 "properties": {
-                  "RemarkObservationNo": {
-                    "type": "integer",
-                    "description": "A sequential counter of remark records."
+                  "RemarkID": {
+                    "type": "string",
+                    "title": "Remark ID",
+                    "description": "A unique identifier for each remark record."
                   },
                   "Remark": {
                     "type": "string",
-                    "description": "A descriptive comment for this rock sample"
+                    "title": "Remark",
+                    "description": "A descriptive comment for this remark."
                   },
-                  "DataSource": {
+                  "RemarkSource": {
                     "type": "string",
+                    "title": "Remark Source",
                     "description": "The person, vendor, interpreter or other provider of information."
                   }
                 }

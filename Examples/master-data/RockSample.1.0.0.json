@@ -39,6 +39,7 @@
         "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
+        "SamplingInterval",
         "SampleAmount"
       ]
     }
@@ -177,21 +178,12 @@
       "VerticalReferenceID": "Example VerticalReferenceID",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "SampleNo": "Example SampleNo",
-    "SampleAliases": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
+    "LabSampleIdentifier": "Example LabSampleIdentifier",
     "DataSource": "Example DataSource",
-    "DesignatedSource": "Example DesignatedSource",
     "SampleTypeID": "namespace:reference-data--RockSampleType:CORE:",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
+    "SamplingInterval": 12345.6,
     "DigitAvailableIndicator": true,
     "SampleAmount": 12345.6,
     "SampleAcquiredDate": "2020-02-13T09:13:15.55Z",
@@ -205,9 +197,9 @@
     ],
     "SampleRemarks": [
       {
-        "RemarkObservationNo": 2,
+        "RemarkID": "Example Remark ID",
         "Remark": "Example Remark",
-        "DataSource": "Example DataSource"
+        "RemarkSource": "Example Remark Source"
       }
     ],
     "ExtensionProperties": {}

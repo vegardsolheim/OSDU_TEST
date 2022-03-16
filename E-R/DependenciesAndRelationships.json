@@ -3691,7 +3691,7 @@
       },
       {
         "cardinality": "1",
-        "name": "PreferredDepthShifts",
+        "name": "PreferredDepthShiftsID",
         "targetEntity": "WellLog",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -10380,7 +10380,6 @@
     "dependencies": [
       "AbstractMaster.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractAliasNames.1.0.0",
       "AbstractSampleStorageLocation.1.0.0"
     ],
     "entity_name": "RockSample",
@@ -10420,13 +10419,6 @@
         "cardinality": "1",
         "name": "VerticalMeasurement",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "SampleAliases[]",
-        "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
