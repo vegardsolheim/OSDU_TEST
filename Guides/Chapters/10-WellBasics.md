@@ -7,9 +7,9 @@
 This is a placeholder for a more detailed introduction into the Well and Wellbore related schemas. For the time being,
 please refer to the following worked examples:
 
-1. [Well, Wellbore, Trajectory](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0)
-2. [WellLog](../../Examples/WorkedExamples/WellLog.1.1.0)
-3. [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0)
+1. [Well, Wellbore, Trajectory](../../Examples/WorkedExamples/WellboreTrajectory)
+2. [WellLog](../../Examples/WorkedExamples/WellLog)
+3. [WellboreMarkerSet](../../Examples/WorkedExamples/WellboreMarkerSet)
 
 ---
 

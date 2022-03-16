@@ -38,7 +38,7 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
 
 <summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which is a facility) containing <code>AbstractFacility</code> schema fragment:</summary>
 
-<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -478,7 +478,7 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
 
 <summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which Group Type is master-data) containing <code>AbstractMaster</code> schema fragment:</summary>
 
-<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/master-data/Well.8816.2.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.2.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -634,7 +634,7 @@ at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abst
 
 <summary markdown="span">Example of .json schema record of WellboreTrajectory.8816.raw (which Group Type is work-product-component) containing <code>AbstractWPCGroupType</code> schema fragment:</summary>
 
-<OsduImportJSON>[WellboreTrajectory.8816.raw, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/work-product-component/WellboreTrajectory.8816.raw.1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[WellboreTrajectory.8816.raw, Full record](../../Examples/WorkedExamples/WellboreTrajectory/work-product-component/WellboreTrajectory.8816.raw.1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -875,7 +875,7 @@ In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down 
 
 <summary markdown="span">Example of .json schema record of "NPD-LithoChartNorthSea" PNG image file (which Group Type is dataset/File) containing <code>AbstractFile</code> schema fragment:</summary>
 
-<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
 
 ```json
 {

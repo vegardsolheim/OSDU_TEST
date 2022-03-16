@@ -164,7 +164,7 @@ ESRI WKT, e.g. `AUTHORITY[\"EPSG\",1613]]`
 
 ## Usage Examples
 
-The worked examples for [WellboreTrajectory.1.1.0](../WellboreTrajectory.1.1.0/README.md)
+The worked examples for [WellboreTrajectory.1.1.0](../WellboreTrajectory/README.md)
 represents a realistic use case. there are worked our examples for request/response payloads for the CRS Converter.
 
 ### ED50 / UTM zone 31N * DMA-mean [23031,1133] &rarr; WGS 84
@@ -173,7 +173,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <summary markdown="span"><code>/convertGeoJson</code> request</summary>
 
-<OsduImportJSON>[request](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_request.json)</OsduImportJSON>
+<OsduImportJSON>[request](../WellboreTrajectory/crs_operations/wrp_23031001_to_4326_request.json)</OsduImportJSON>
 
 ```json
 {
@@ -205,7 +205,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <summary markdown="span"><code>/convertGeoJson</code> response</summary>
 
-<OsduImportJSON>[response](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_4326_response.json)</OsduImportJSON>
+<OsduImportJSON>[response](../WellboreTrajectory/crs_operations/wrp_23031001_to_4326_response.json)</OsduImportJSON>
 
 ```json
 {
@@ -248,7 +248,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <summary markdown="span"><code>/convertGeoJson</code> request</summary>
 
-<OsduImportJSON>[request](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_23095001_request.json)</OsduImportJSON>
+<OsduImportJSON>[request](../WellboreTrajectory/crs_operations/wrp_23031001_to_23095001_request.json)</OsduImportJSON>
 
 ```json
 {
@@ -279,7 +279,7 @@ represents a realistic use case. there are worked our examples for request/respo
 
 <summary markdown="span"><code>/convertGeoJson</code> response</summary>
 
-<OsduImportJSON>[response](../WellboreTrajectory.1.1.0/crs_operations/wrp_23031001_to_23095001_response.json)</OsduImportJSON>
+<OsduImportJSON>[response](../WellboreTrajectory/crs_operations/wrp_23031001_to_23095001_response.json)</OsduImportJSON>
 
 ```json
 {
@@ -318,8 +318,8 @@ represents a realistic use case. there are worked our examples for request/respo
 
 ### Trajectory Computation
 
-* [`/convertTrajectory` request](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_request.json)
-* [`/convertTrajectory` response](../WellboreTrajectory.1.1.0/crs_operations/convert_trajectory_response.json)
+* [`/convertTrajectory` request](../WellboreTrajectory/crs_operations/convert_trajectory_request.json)
+* [`/convertTrajectory` response](../WellboreTrajectory/crs_operations/convert_trajectory_response.json)
 
 
 [&rarr; Back to Table of Contents](#TOC)

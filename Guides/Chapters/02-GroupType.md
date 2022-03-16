@@ -310,7 +310,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 <summary markdown="span">dataset--File.Generic.CSV schema fragment example</summary>
 
-<OsduImportJSON>[dataset--File.Generic.CSV, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/datasets/File.Generic.CSV.8816.completed.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[dataset--File.Generic.CSV, Full record](../../Examples/WorkedExamples/WellboreTrajectory/datasets/File.Generic.CSV.8816.completed.json#only.data)</OsduImportJSON>
 
 ```json
 {

@@ -13,7 +13,7 @@ from Scripts.ErAnalyzer import ErAnalyzer, ErAnalyzerArguments
 from Scripts.Progress import Progress
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.UserGuide import ValidateInternalLinks
+from Scripts.UserGuide import ValidateInternalLinks, Glossary, UsageGuide
 from Scripts.Utility import Utility
 from Scripts.MarkdownJsonFragmentMerger import MarkdownJsonFragmentMerger
 from Scripts.GenerateProposedReferenceValueWorkbooks import GenerateProposedReferenceValueWorkbooks
@@ -192,6 +192,11 @@ class OsduApp(wx.Frame):
                                          'Look for broken hyperlinks in the repository.\n')
         self.__populate_widget_function_lookup(m_widget, ValidateInternalLinks().validate,
                                                'Validate internal Hyperlinks: ')
+        m_widget = functions_menu.Append(wx.ID_ANY, 'Refresh Usage Guide and Glossary, validate Hyperlinks',
+                                         'Refresh Usage Guide chapter numbering, update Glossary and index, '
+                                         'look for broken hyperlinks in the repository.\n')
+        self.__populate_widget_function_lookup(m_widget, self.__usage_guide_glossary_validate_hyperlinks,
+                                               'Usage Guide, Glossary: ')
         functions_menu.AppendSeparator()
         m_widget = functions_menu.Append(wx.ID_ANY, 'Create Reference Value workbooks for new '
                                                     'reference-data Schemas')
@@ -204,6 +209,12 @@ class OsduApp(wx.Frame):
                                                'Creating a status report about the remote branches.\n')
         menu_bar.Append(functions_menu, "&Functions")
         self.SetMenuBar(menu_bar)
+
+    @staticmethod
+    def __usage_guide_glossary_validate_hyperlinks():
+        Glossary()
+        UsageGuide()
+        ValidateInternalLinks().validate()
 
     def __populate_widget_function_lookup(self, widget, function, message: str):
         self.widget_to_function[widget.GetId()] = (function, message)
