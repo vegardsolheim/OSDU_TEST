@@ -99,12 +99,12 @@
     "IsOriented": false,
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "Suite 1, Run 5. Twenty-six cores were cut and twenty-six were recovered (100% recovery) over the interval 2958.3 m to 2361.3 m.",
-        "DataSource": "Kentish Knock South 1 Completion Report"
+        "RemarkSource": "Kentish Knock South 1 Completion Report"
       }
     ],
-    "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-2ed1f203-82eb-43b9-9ca3-6e4043ab1b8d:",
+    "PreferredDepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-2ed1f203-82eb-43b9-9ca3-6e4043ab1b8d:",
     "CoringOperationDate": "2012-12-19",
     "CoreRecoveredDate": "2012-12-19",
     "SidewallCoring": {

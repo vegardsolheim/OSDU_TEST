@@ -76,9 +76,8 @@
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
-    "SampleNo": "10A",
+    "LabSampleIdentifier": "10A",
     "DataSource": "Kentish Knock South 1 Completion Report",
-    "DesignatedSource": "Example DesignatedSource",
     "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
     "TopDepth": 2423.26,
     "BottomDepth": 2423.26,
@@ -95,9 +94,9 @@
     ],
     "SampleRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "No remark",
-        "DataSource": "Kentish Knock South 1 Completion Report"
+        "RemarkSource": "Kentish Knock South 1 Completion Report"
       }
     ],
     "ExtensionProperties": {}

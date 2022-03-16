@@ -192,7 +192,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"
    class "WellLog" <<work-product-component>>
-   "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
+   "Coring" --> "1" "WellLog" : "PreferredDepthShiftsID"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"
@@ -216,7 +216,6 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Coring" : "CoringID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    abstract class "AbstractSampleStorageLocation" <<abstract>>
    "RockSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
    class "SampleStorageFacility" <<master-data>>

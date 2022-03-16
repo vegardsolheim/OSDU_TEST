@@ -86,27 +86,27 @@
     "IsOriented": false,
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "None",
-        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Comments"
       },
       {
-        "RemarkObservationNo": 2,
+        "RemarkID": "2",
         "Remark": "1. 2431.0 m SANDSTONE:   100%  light grey to medium light grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey quartz, trace micro micas (biotite and muscovite), fair to good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 3,
+        "RemarkID": "3",
         "Remark": "2. 2439.8 m SANDSTONE:   100%  light grey, friable, very fine to minor fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey and yellowish grey quartz, trace micro micas, trace chlorite, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 4,
+        "RemarkID": "4",
         "Remark": "3. 2449.9 m SANDSTONE:   100%  medium light grey to medium grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace orange grey quartz, trace micro micas, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       }
     ],
-    "PreferredDepthShifts": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "PreferredDepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "HasTrippingSchedule": true,
     "CoringOperationDate": "2012-12-19",
     "CoreRecoveredDate": "2012-12-19",

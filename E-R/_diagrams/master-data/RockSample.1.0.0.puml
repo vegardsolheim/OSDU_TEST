@@ -164,7 +164,6 @@ class "RockSample" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   abstract class "AbstractAliasNames" <<abstract>>
    abstract class "AbstractSampleStorageLocation" <<abstract>>
    class "SampleStorageFacility" <<master-data>>
    "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "StorageFacilityID"
@@ -201,7 +200,7 @@ class "RockSample" <<master-data>>
    "Coring" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "Coring" --> "1" "Organisation" : "ServiceCompanyID"
    class "WellLog" <<work-product-component>>
-   "Coring" --> "1" "WellLog" : "PreferredDepthShifts"
+   "Coring" --> "1" "WellLog" : "PreferredDepthShiftsID"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"
@@ -221,7 +220,6 @@ class "RockSample" <<master-data>>
    class "RockSample" <<master-data>>
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   "RockSample" *-- "*" "AbstractAliasNames" : "SampleAliases[]"
    "RockSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

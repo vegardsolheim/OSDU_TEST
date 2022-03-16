@@ -188,24 +188,24 @@ Translated this means:
   "data": {
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "Core difficult to start.  Initial dip with stick indicated that top of core was 1.32 m from top of barrel 1 - Core GR was started from that point. Subsequent measurement showed that the top of the core was actually 5.8 m from the top of barrel 1 - therefore the first 4.48 m (5.8 - 1.32 m) of core GR should be dicarded.  Subsequent inspection of the core indicated that the annulus of the core deteriotated towards the base.  The core catcher was removed - core appeared to be jammed.  The core was removed and packed into a PVC pipe.  Note some junk (from the shoe) was subsequently found on the top of core 2.  This junk probably was the cause of the poor start to core 1 and to the poor recovery.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Comments"
       },
       {
-        "RemarkObservationNo": 2,
+        "RemarkID": "2",
         "Remark": "1. 2415.1 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular, moderate sphericity, well sorted, weak siliceous cement, trace pyritic cement, trace dark grey claystone lithics, trace carbonaceous detritus,  trace mica (muscovite and trace biotite?), trace chlorite, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 3,
+        "RemarkID": "3",
         "Remark": "2. 2424.2 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, trace dark grey claystone lithics, trace carbonaceous detritus,  trace mica (muscovite and trace biotite?), trace chlorite, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 4,
+        "RemarkID": "4",
         "Remark": "3. 2425.2 m SANDSTONE:   100%  very light grey, friable, predominantly very fine minor fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, trace carbonaceous detritus, trace chlorite, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       }
     ]
   }
@@ -229,24 +229,24 @@ Translated this means:
   "data": {
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "None",
-        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Comments"
       },
       {
-        "RemarkObservationNo": 2,
+        "RemarkID": "2",
         "Remark": "1. 2431.0 m SANDSTONE:   100%  light grey to medium light grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey quartz, trace micro micas (biotite and muscovite), fair to good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 3,
+        "RemarkID": "3",
         "Remark": "2. 2439.8 m SANDSTONE:   100%  light grey, friable, very fine to minor fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace pinkish grey and yellowish grey quartz, trace micro micas, trace chlorite, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       },
       {
-        "RemarkObservationNo": 4,
+        "RemarkID": "4",
         "Remark": "3. 2449.9 m SANDSTONE:   100%  medium light grey to medium grey, friable, very fine to fine grained quartz, sub-angular, sub-spherical, well sorted, weak siliceous cement, trace carbonaceous detritus, trace orange grey quartz, trace micro micas, good visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       }
     ]
   }
@@ -295,14 +295,14 @@ Translated this means:
   "data": {
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "Clam shell catcher activated - no chip sample from bottom of core.\nTop of core appears to be thin - partially washed out at the top of the core.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Comments"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Comments"
       },
       {
-        "RemarkObservationNo": 2,
+        "RemarkID": "2",
         "Remark": "1. 2458.1 m SILTY SANDSTONE:   100%  medium grey, friable, very fine grained quartz, sub-angular to angular, moderate sphericity, well sorted, weak siliceous cement, 20% light grey silty matrix, 2% micro-mica (biotite and muscovite), trace carbonaceous detritus, poor visual porosity.",
-        "DataSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, Lithology/Shows"
       }
     ]
   }
@@ -351,9 +351,9 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
   "data": {
     "CoreRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "Suite 1, Run 5. Twenty-six cores were cut and twenty-six were recovered (100% recovery) over the interval 2958.3 m to 2361.3 m.",
-        "DataSource": "Kentish Knock South 1 Completion Report"
+        "RemarkSource": "Kentish Knock South 1 Completion Report"
       }
     ]
   }
@@ -526,9 +526,8 @@ and `BottomDepth` are set to the same value.
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
-    "SampleNo": "10A",
+    "LabSampleIdentifier": "10A",
     "DataSource": "Kentish Knock South 1 Completion Report",
-    "DesignatedSource": "Example DesignatedSource",
     "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
     "TopDepth": 2423.26,
     "BottomDepth": 2423.26,
@@ -545,9 +544,9 @@ and `BottomDepth` are set to the same value.
     ],
     "SampleRemarks": [
       {
-        "RemarkObservationNo": 1,
+        "RemarkID": "1",
         "Remark": "No remark",
-        "DataSource": "Kentish Knock South 1 Completion Report"
+        "RemarkSource": "Kentish Knock South 1 Completion Report"
       }
     ],
     "ExtensionProperties": {}
