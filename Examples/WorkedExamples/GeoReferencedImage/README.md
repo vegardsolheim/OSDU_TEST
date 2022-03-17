@@ -70,7 +70,7 @@ The [`work-product-component--GeoReferencedImage`](work-product-component/ExactM
 </details>
 
 The CoordinateReferenceSystem definition is given by `PCS = 32617 (WGS 84 / UTM zone 17N)`, with
-[this matching reference data record](reference-data/EPSG-32617.json). The image size is 5032 pixels in horizontal and
+[this matching reference data record](reference-data/Projected.EPSG..32617.json). The image size is 5032 pixels in horizontal and
 6793 pixels in vertical direction.
 
 With this the AsIngestedCoordinates can be computed and checked against the corner coordinates.  
@@ -99,7 +99,7 @@ The reference description looks like:
   "data": {
     "EmbeddedReferenceLevel": {
       "Height": 0.0,
-      "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+      "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
       "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
       "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalUncertainty": 0.3,
@@ -169,7 +169,7 @@ seismic reference datum (SRD) aligned with Mean Sea Level.
     "Name": "SRD at MSL",
     "Description": "The seismic reference datum at Mean Sea Level.",
     "Height": 0.0,
-    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
     "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
     "WellboreTVDTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalUncertainty": 0.3,

@@ -176,7 +176,7 @@
                   "type": "string",
                   "description": "The relationship to the HorizontalCrs.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:",
+                  "example": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -222,7 +222,7 @@
                   "type": "string",
                   "description": "The relationship to the VerticalCrs.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:",
+                  "example": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -268,7 +268,7 @@
                   "type": "string",
                   "description": "The relationship to the bound transformation.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateTransformation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateTransformation:Transformation.EPSG.1613:",
+                  "example": "namespace:reference-data--CoordinateTransformation:EPSG::1613:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -412,7 +412,7 @@
                   "type": "string",
                   "description": "The relationship to the BaseCRS.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:",
+                  "example": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG:4230:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -458,7 +458,7 @@
                   "type": "string",
                   "description": "The relationship to the source CoordinateRefSystem.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:",
+                  "example": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",
@@ -504,7 +504,7 @@
                   "type": "string",
                   "description": "The relationship to the TargetCRS.",
                   "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                  "example": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:",
+                  "example": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:",
                   "x-osdu-relationship": [
                     {
                       "GroupType": "reference-data",

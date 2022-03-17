@@ -1,5 +1,5 @@
 {
-  "id": "partition_id:dataset--File.GeoJSON:ed47e511-0150-441d-b21a-c7c3fdab33bc",
+  "id": "partition-id:dataset--File.GeoJSON:ed47e511-0150-441d-b21a-c7c3fdab33bc",
   "kind": "osdu:wks:dataset--File.GeoJSON:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -31,11 +31,11 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset GeoJSON Trajectory 8816 completed",
     "Description": "As computed.",
     "TotalSize": "10613",
-    "EncodingFormatTypeID": "partition_id:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
     "DatasetProperties": {
       "FileSourceInfo": {
         "FileSource": "s3://default_bucket/r1/data/provided/documents/trajectories/8816.completed.geojson.json",

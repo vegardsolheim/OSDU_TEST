@@ -24,11 +24,11 @@ The **Well** holds the surface position, which is used as the reference point. I
 version [Well.8816.1](./master-data/Well.8816.1.json) the `data.SpatialLocation`
 only holds the original projected coordinates as pseudo-GeoJSON in `AsIngestedCoordinates`. The original data only
 identified EPSG:23031, _"ED50 / UTM zone 31N"_, as projected CRS
-[ProjectedCRS::EPSG::23031](./geomatics/ProjectedCRS..EPSG..23031.json). For the purpose of placing the well on the
+[Projected:EPSG::23031](./geomatics/Projected.EPSG..23031.json). For the purpose of placing the well on the
 world map, EPSG:23031 is bound to
-[Transformation 1133](./geomatics/Transformation..EPSG..1133.json) to form
+[CoordinateTransformation:EPSG::1133](./geomatics/CoordinateTransformation.EPSG..1133.json) to form
 _"ED50 / UTM zone 31N * DMA-mean [23031,1133]"_ as
-[BoundCRS::OSDU::23031001](./geomatics/BoundCRS..OSDU..23031001.json).
+[BoundProjected:EPSG::23031_EPSG::1133](./geomatics/BoundProjected.EPSG..23031_EPSG..1133.json).
 
 ### Adding WGS 84 surface location
 
@@ -44,7 +44,7 @@ structure is _**almost**_ ready to be sent to
     * the `persistableReferenceCrs` is populated and
     * the relationship `CoordinateReferenceSystemID` is removed from the request payload.
     * Of course, the target CRS _"WGS 84"_
-      _[GeodeticCRS::EPSG::4326](./geomatics/GeodeticCRS..EPSG..4326.json) must be specified in `toCRS` as persistable
+      _[Geographic2D:EPSG::4326](./geomatics/Geographic2D.EPSG..4326.json) must be specified in `toCRS` as persistable
       reference string.
 
 Then
@@ -69,11 +69,11 @@ trajectory's `data.AzimuthReferenceType` and `data.ProjectedCRSID`:
   `data.ProjectedCRSID` defining the 'grid':
 * `data.ProjectedCRSID` is derived from CSV column `"HorizontalCRS"`, which carries the value `"EPSG:23095"`. EPSG:23095
   corresponds to _"ED50 / TM 5 NE"_ and is represented by
-  [ProjectedCRS::EPSG::23095](./geomatics/ProjectedCRS..EPSG..23095.json). In order to enable normalizations to _WGS 84_
+  [Projected:EPSG::23095](./geomatics/Projected.EPSG..23095.json). In order to enable normalizations to _WGS 84_
   , the _"ED50 / TM 5 NE"_ is bound to
-  [Transformation 1133](./geomatics/Transformation..EPSG..1133.json) to form
+  [CoordinateTransformation:EPSG::1133](./geomatics/CoordinateTransformation.EPSG..1133.json) to form
   _"ED50 / TM 5 NE * DMA-mean [23095,1133]"_,
-  [BoundCRS::OSDU::23095001](./geomatics/BoundCRS..OSDU..23095001.json)
+  [BoundProjected:EPSG::23095_EPSG::1133](./geomatics/BoundProjected.EPSG..23095_EPSG..1133.json)
 
 Applications want to know what the wellbore trajectory can deliver. This is achieved by the `data.AvailableTrajectoryStationProperties[]` array (
 re-using the naming pattern in WellLog)
@@ -114,8 +114,8 @@ demonstrated ([here](work-product-component/WellboreTrajectory.8816.raw.1.json#L
    `data.SpatialLocation.AsIngestedCoordinates` ([here](./master-data/Well.8816.2.json#L35)).
    The `toCRS` is derived from 
    [WellboreTrajectory](./work-product-component/WellboreTrajectory.8816.raw.2.json#L31), which leads to 
-   [BoundCRS::OSDU::23095001](./geomatics/BoundCRS..OSDU..23095001.json) to produce
-   the [persistable reference string](./geomatics/BoundCRS..OSDU..23095001.json#L43).
+   [BoundProjected:EPSG::23095_EPSG::1133](./geomatics/BoundProjected.EPSG..23095_EPSG..1133.json) to produce
+   the [persistable reference string](./geomatics/BoundProjected.EPSG..23095_EPSG..1133.json#L44).
    1. The request to the CRS converter can be found 
       [here](./crs_operations/wrp_23031001_to_23095001_request.json), conversion from EPSG:23031 to
       EPSG:23095.

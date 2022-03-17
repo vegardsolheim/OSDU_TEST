@@ -92,7 +92,7 @@
     "Name": "SRD at MSL",
     "Description": "The seismic reference datum at Mean Sea Level.",
     "Height": 0.0,
-    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:",
+    "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
     "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
     "WellboreTVDTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalUncertainty": 0.3,

@@ -11,7 +11,7 @@
         "VerticalMeasurement": 0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
       {
         "VerticalMeasurementID": "DF 25 m",
