@@ -656,7 +656,7 @@ Vertical references for depth measurements are continued to be defined via the `
 {
   "data": {
     "VerticalMeasurement": {
-      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:"
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:"
     }
   }
 }
@@ -738,7 +738,7 @@ the [example SRD](work-product-component/WellLog.in-seismic-time.json#L74), whic
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5709:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5709:",
       "VerticalMeasurementDescription": "Example for an absolute reference at Normaal Amsterdams Peil, EPSG 5709."
     }
   }

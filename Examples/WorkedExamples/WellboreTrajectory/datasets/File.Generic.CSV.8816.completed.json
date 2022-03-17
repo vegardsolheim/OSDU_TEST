@@ -1,5 +1,5 @@
 {
-  "id": "partition_id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33",
+  "id": "partition-id:dataset--File.Generic.CSV:77a75f58-ea1d-4f90-a4ba-e93004f81e33",
   "kind": "osdu:wks:dataset--File.Generic.CSV:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -31,11 +31,11 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "Dataset Trajectory 8816 completed",
     "Description": "As computed.",
     "TotalSize": "51793",
-    "EncodingFormatTypeID": "partition_id:reference-data--EncodingFormatType:text%2Fcsv:",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:text%2Fcsv:",
     "DatasetProperties": {
       "FileSourceInfo": {
         "FileSource": "s3://default_bucket/r1/data/provided/documents/trajectories/8816.completed.csv",

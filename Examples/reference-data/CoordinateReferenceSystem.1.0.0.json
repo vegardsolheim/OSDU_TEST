@@ -71,7 +71,7 @@
         "Code": 32615
       },
       "Name": "WGS 84 / UTM zone 15N",
-      "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.32615:"
+      "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:"
     },
     "VerticalCRS": {
       "AuthorityCode": {
@@ -79,7 +79,7 @@
         "Code": 5714
       },
       "Name": "Mean Sea Level",
-      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5714:"
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
     "Transformation": {
       "AuthorityCode": {
@@ -87,7 +87,7 @@
         "Code": 1613
       },
       "Name": "ED50 to WGS 84 (24)",
-      "TransformationID": "namespace:reference-data--CoordinateTransformation:Transformation.EPSG.1613:"
+      "TransformationID": "namespace:reference-data--CoordinateTransformation:EPSG::1613:"
     },
     "Datum": {
       "AuthorityCode": {
@@ -116,7 +116,7 @@
         "Code": 4230
       },
       "Name": "ED50",
-      "BaseCRSID": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4230:"
+      "BaseCRSID": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG:4230:"
     },
     "SourceCRS": {
       "AuthorityCode": {
@@ -124,7 +124,7 @@
         "Code": 23031
       },
       "Name": "ED50 / UTM zone 31N",
-      "SourceCRSID": "namespace:reference-data--CoordinateReferenceSystem:ProjectedCRS.EPSG.23031:"
+      "SourceCRSID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031:"
     },
     "TargetCRS": {
       "AuthorityCode": {
@@ -132,7 +132,7 @@
         "Code": 4326
       },
       "Name": "WGS 84",
-      "TargetCRSID": "namespace:reference-data--CoordinateReferenceSystem:GeodeticCRS.EPSG.4326:"
+      "TargetCRSID": "namespace:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4326:"
     },
     "Usages": [
       {

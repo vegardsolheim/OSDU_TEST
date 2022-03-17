@@ -31,10 +31,10 @@
   },
   "meta": [],
   "data": {
-    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "Components": [
-      "partition_id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b:1621076020029332"
+      "partition-id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b:1621076020029332"
     ],
     "IsExtendedLoad": false,
     "IsDiscoverable": true,

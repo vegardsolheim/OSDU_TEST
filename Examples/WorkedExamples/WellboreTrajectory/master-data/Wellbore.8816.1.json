@@ -15,7 +15,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "VerticalMeasurements[].VerticalMeasurement"
       ]
@@ -25,85 +25,85 @@
     "NameAliases": [
       {
         "AliasName": "8816",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
       },
       {
         "AliasName": "L15-FA-103",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole%20Code:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole%20Code:"
       },
       {
         "AliasName": "L15-FA-103",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:Borehole:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole:"
       }
     ],
     "GeoContexts": [
       {
-        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
-        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
       },
       {
-        "FieldID": "partition_id:master-data--Field:L15b-A:",
+        "FieldID": "partition-id:master-data--Field:L15b-A:",
         "GeoTypeID": "Field"
       }
     ],
-    "InitialOperatorID": "partition_id:master-data--Organisation:NAM:",
-    "CurrentOperatorID": "partition_id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
-    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "InitialOperatorID": "partition-id:master-data--Organisation:NAM:",
+    "CurrentOperatorID": "partition-id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
     "FacilityStates": [
       {
-        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
       }
     ],
     "FacilityEvents": [
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Start:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Start:",
         "EffectiveDateTime": "1992-04-10T00:00:00"
       },
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:Drilling%20Finish:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Finish:",
         "EffectiveDateTime": "1992-06-11T00:00:00"
       }
     ],
-    "WellID": "partition_id:master-data--Well:8816:",
-    "FacilityTypeID": "partition_id:reference-data--FacilityType:Wellbore:",
+    "WellID": "partition-id:master-data--Well:8816:",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Wellbore:",
     "SequenceNumber": 1,
     "VerticalMeasurements": [
       {
         "VerticalMeasurementID": "Measured_From",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
       {
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 2790.0,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:MD:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
       },
       {
         "VerticalMeasurementID": "TVD",
         "VerticalMeasurement": 2543.27,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:TD:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:TVD:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
       }
     ],
     "DefaultVerticalMeasurementID": "Measured_From",
     "DrillingReasons": [
       {
-        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:DEV-HC:"
+        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:DEV-HC:"
       },
       {
-        "DrillingReasonTypeID": "partition_id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
+        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
       }
     ],
-    "TrajectoryTypeID": "partition_id:reference-data--WellboreTrajectoryType:Gedevieerd:",
-    "PrimaryMaterialID": "partition_id:reference-data--MaterialType:FLR:"
+    "TrajectoryTypeID": "partition-id:reference-data--WellboreTrajectoryType:Gedevieerd:",
+    "PrimaryMaterialID": "partition-id:reference-data--MaterialType:FLR:"
   },
   "legal": {
     "legaltags": [],
