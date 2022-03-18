@@ -79,7 +79,7 @@ class VirtualPropertiesReport(object):
         e_r_path = os.path.dirname(VirtualPropertiesReport.path())
         for k in sorted(VirtualPropertiesReport.SPC_PRIORITY.keys()):
             gt_it = k.split(':')[2]
-            et = gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1] + '.' + k.split(':')[-1]
+            et = f'{gt_it.split(Constants.SEPARATOR_UNESCAPED)[-1]}.' + k.split(':')[-1]
             md = et_to_md.find_markdown_for_entity(et)
             if Constants.SEPARATOR_UNESCAPED in k:
                 gt = gt_it.split(Constants.SEPARATOR_UNESCAPED)[0]
@@ -138,7 +138,7 @@ class VirtualPropertiesReport(object):
         if len(nm_ac) != len(nm_sc):
             nm_cc = ['Inconsistent name definitions'] if nm_ac else [VirtualPropertiesReport.NO_NAM]
         else:
-            nm_cc = [] if len(nm_ac) == 1 and nm_ac[0] == nm_sc[0] else ['Incoherent names']
+            nm_cc = VirtualPropertiesReport.__check_default_names(nm_ac, nm_sc)
         if len(loc_cc) == 1:
             loc_pr[0] = loc_pr[0][2:]
             loc_cc = [] if loc_cc[0] != VirtualPropertiesReport.NO_LOC else loc_cc
@@ -147,6 +147,20 @@ class VirtualPropertiesReport(object):
         if lc_prefix not in ['', VirtualPropertiesReport.NO_LOC + sep]:
             Logger.log_error_or_warning('Error {} for kind {}'.format(lc_prefix, k))
         return loc_pr, [*loc_cc, *nm_cc], nm_ac
+
+    @staticmethod
+    def __check_default_names(nm_ac: list, nm_sc: list) -> list:
+        if len(nm_ac) == len(nm_sc):
+            if len(nm_ac) == 1 and nm_ac[0] == nm_sc[0]:
+                return []
+            else:
+                nm_ac_sorted = sorted(nm_ac)
+                nm_sc_sorted = sorted(nm_sc)
+                ok = True
+                for i, nma in enumerate(nm_ac_sorted):
+                    ok = ok and nma == nm_sc_sorted[i]
+                return [] if ok else ['Incoherent names']
+        return ['Incoherent names']
 
     @staticmethod
     def __all_equal_in_list(lst):
