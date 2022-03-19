@@ -6,9 +6,9 @@
 |Reference Information|Community Repository|Branch|
 |----|----|----|
 |Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2022-01-14 10:33:27+00:00|_To be updated manually when publishing to the community repository._|
-|Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
-|Commit SHA|f6208166f3ddb21b473f722dce3d27283946fee1|_To be updated manually when publishing to the community repository._|
+|Last updated|2022-01-14 10:33:27+00:00|2022-03-18 15:56:03+00:00|
+|Last changed by|Thomas Gehrmann [SLB]|Tartan Collier|
+|Commit SHA|f6208166f3ddb21b473f722dce3d27283946fee1|6d963eb0c9b4fb10304a18db99ebf0336f4799a5|
 
 
 
