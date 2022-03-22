@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:master-data--RockSample:KKS1-Core1-Sample-10A",
+  "id": "partition-id:master-data--RockSample:kks1-Cuttings-2415-2420-A",
   "kind": "osdu:wks:master-data--RockSample:1.0.0",
   "meta": [
     {
@@ -18,7 +18,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
-        "SampleAmount"
+        "SampleLength"
       ]
     }
   ],
@@ -65,9 +65,10 @@
       "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "RockSampleIdentifier": "2317 to 2410 m MDRT",
+    "RockSampleIdentifier": "KKS1-65-A",
     "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
-    "Name": "KKS1 Cuttings 2320 to 2410 m MDRT",
+    "Name": "KKS1 Cuttings 2415 to 2420 m MDRT, Set A",
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
@@ -78,11 +79,9 @@
     "LabSampleIdentifier": "10A",
     "DataSource": "Kentish Knock South 1 Completion Report, page 663",
     "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
-    "TopDepth": 2320.0,
-    "BottomDepth": 2410.0,
-    "DigitAvailableIndicator": true,
-    "SamplingInterval": 5,
-    "SampleAmount": 1.5,
+    "TopDepth": 2415.0,
+    "BottomDepth": 2420.0,
+    "SampleInterval": 5,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
     "SampleStorageLocations": [
       {
@@ -95,31 +94,8 @@
     "SampleRemarks": [
       {
         "RemarkID": "1",
-        "Remark": "CLAYSTONE with minor SILTSTONE\nCLAYSTONE 90%: medium grey to dark grey, dark olive grey, firm, sub-blocky, 5% siliceous silt, trace micro-mica, trace micrite, trace micro-pyrite, trace carbonaceous detritus, trace shell (?) fragments.\nSILTSTONE 10%: light grey to medium grey, soft to firm, sub-blocky, 5% calcareous, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 663",
-        "IntervalStart": 2317,
-        "IntervalEnd": 2352
-      },
-      {
-        "RemarkID": "2",
-        "Remark": "Interbedded CLAYSTONES and SILTSTONE\nCLAYSTONE (1) 60%: medium grey to dark grey, dark olive grey, firm, sub-blocky, 5% siliceous silt, trace micro- mica, trace micrite, trace micro-pyrite, trace carbonaceous detritus, trace shell (?) fragments.\nCLAYSTONE (2) 30%: light greenish grey, soft to firm, slightly sticky, trace micro-pyrite, trace glauconite, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.\nSILTSTONE 10%: light grey to medium grey, soft to firm, sub-blocky, 5% calcareous, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2352,
-        "IntervalEnd": 2364
-      },
-      {
-        "RemarkID": "3",
-        "Remark": "Interbedded CLAYSTONE and CALCILUTITE\nCLAYSTONE 70%: medium grey to dark grey, greenish grey minor light greenish grey, firm, sub-blocky, trace to 5% micrite, trace disseminated micro-pyrite, trace glauconite.\nCALCILUTITE 30%: white, very light grey, light grey brown, soft to moderately hard, rare brittle, microcrystalline, trace disseminated micro-pyrite.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2364,
-        "IntervalEnd": 2376
-      },
-      {
-        "RemarkID": "4",
-        "Remark": "Interbedded CALCAREOUS CLAYSTONE, CLAYSTONE with minor very fine grained SANDSTONE.\nCALCAREOUS CLAYSTONE 87%: medium dark grey to dark grey, soft to firm, sub-blocky, 20 to 25% micrite, trace silt, trace micro-pyrite, trace olive grey to brownish grey dolomitic fragments, grading to Claystone in parts.\nCLAYSTONE 10%: medium grey to dark grey, soft to minor firm, sub-blocky to sub-fissile in part, trace to 5% silt, 5 to 15% micrite, trace disseminated micro-pyrite, 5% carbonaceous detritus, grading to Calcareous Claystone in parts.\nSANDSTONE 3%: light olive grey to olive grey, brownish grey, friable to soft aggregates, very fine to rare fine grained, sub-angular, spherical to sub-spherical, very well sorted, trace very weak siliceous cement, trace calcareous cement, trace argillaceous material, poor visible porosity.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2376,
-        "IntervalEnd": 2412
+        "Remark": "Shaker not functioning properly for a short period of time.",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, made up, no evidence in report."
       }
     ],
     "ExtensionProperties": {}

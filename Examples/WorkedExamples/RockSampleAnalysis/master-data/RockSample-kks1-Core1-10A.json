@@ -18,7 +18,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
       "propertyNames": [
-        "SampleAmount"
+        "SampleLength",
+        "SampleDiameter"
       ]
     }
   ],
@@ -81,8 +82,9 @@
     "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
     "TopDepth": 2423.26,
     "BottomDepth": 2423.26,
-    "DigitAvailableIndicator": true,
-    "SampleAmount": 1.5,
+    "SampleLength": 1.5,
+    "SampleDiameter": 1.0,
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2012-12-19T12:00:00.00+08:00",
     "SampleStorageLocations": [
       {

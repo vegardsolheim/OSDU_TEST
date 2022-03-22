@@ -10435,6 +10435,13 @@
         "targetEntity": "AbstractSampleStorageLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOwnerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },

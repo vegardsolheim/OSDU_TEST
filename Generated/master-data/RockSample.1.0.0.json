@@ -101,10 +101,12 @@
           "properties": {
             "RockSampleIdentifier": {
               "type": "string",
+              "title": "Rock Sample Identifier",
               "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system. i.e. this item is optional."
             },
             "WellboreID": {
               "type": "string",
+              "title": "Wellbore ID",
               "description": "Unique wellbore identifier. Not required for outcrops.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -116,6 +118,7 @@
             },
             "CoringID": {
               "type": "string",
+              "title": "Coring ID",
               "description": "Identifies the Coring from which this sample is created from it directly. Not populated for outcrops and cuttings.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -127,6 +130,7 @@
             },
             "ParentSampleID": {
               "type": "string",
+              "title": "Parent Sample ID",
               "description": "Identifies the RockSample from which this sample is created from it directly.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -148,14 +152,17 @@
             },
             "LabSampleIdentifier": {
               "type": "string",
+              "title": "Laboratory Sample Identifier",
               "description": "The data vendor assigned sample ID or number."
             },
             "DataSource": {
               "type": "string",
+              "title": "Data Source",
               "description": "The person, vendor or other provider of this information."
             },
             "SampleTypeID": {
               "type": "string",
+              "title": "Sample Type ID",
               "description": "Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides. Considered mandatory.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockSampleType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -167,35 +174,31 @@
             },
             "TopDepth": {
               "type": "number",
+              "title": "Top Depth",
               "description": "The depth of the top of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "BottomDepth": {
               "type": "number",
+              "title": "Bottom Depth",
               "description": "The depth of the base of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "SamplingInterval": {
+            "SampleInterval": {
               "type": "number",
-              "description": "Applicable to cuttings: the interval at which cuttings samples are collected.",
-              "x-osdu-frame-of-reference": "UOM:length"
-            },
-            "DigitAvailableIndicator": {
-              "type": "boolean",
-              "description": "Indicates if the rock sample is available in digital form (Y or N)."
-            },
-            "SampleAmount": {
-              "type": "number",
-              "description": "The measured amount of rock sample.",
+              "title": "Sample Interval",
+              "description": "The interval between the top depth and bottom depth.",
               "x-osdu-frame-of-reference": "UOM:length"
             },
             "SampleAcquiredDate": {
               "type": "string",
+              "title": "Sample Acquired Date",
               "description": "The date that the sample was acquired.",
               "format": "date-time"
             },
             "SampleStorageLocations": {
               "type": "array",
+              "title": "Sample Storage Location",
               "description": "An array containing the name of the locations where the material sample is stored. It can be stored in more than one location over time.",
               "x-osdu-indexing": {
                 "type": "flattened"
@@ -206,7 +209,15 @@
             },
             "SampleRemarks": {
               "type": "array",
-              "description": "An array containing narrative remarks pertaining to a rock sample.",
+              "title": "Sample Remarks",
+              "description": "An array containing operational or quality comments pertaining to a rock sample.",
+              "example": [
+                {
+                  "RemarkID": "1",
+                  "Remark": "Shaker not functioning properly.",
+                  "RemarkSource": "Mud Logger"
+                }
+              ],
               "x-osdu-indexing": {
                 "type": "flattened"
               },
@@ -228,21 +239,44 @@
                     "type": "string",
                     "title": "Remark Source",
                     "description": "The person, vendor, interpreter or other provider of information."
-                  },
-                  "IntervalStart": {
-                    "type": "number",
-                    "title": "Interval Start",
-                    "description": "Applicable to cuttings: the end of the sample interval, to which this remark applies.",
-                    "x-osdu-frame-of-reference": "UOM:length"
-                  },
-                  "IntervalEnd": {
-                    "type": "number",
-                    "title": "Interval End",
-                    "description": "Applicable to cuttings: the start of the sample interval, to which this remark applies.",
-                    "x-osdu-frame-of-reference": "UOM:length"
                   }
                 }
               }
+            },
+            "SampleOwnerID": {
+              "type": "string",
+              "title": "Sample Owner ID",
+              "description": "Company and/or organization that owns the sample.",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Organisation"
+                }
+              ]
+            },
+            "SampleWeight": {
+              "type": "number",
+              "title": "Sample Weight",
+              "description": "Weight of sample",
+              "x-osdu-frame-of-reference": "UOM:mass"
+            },
+            "SampleLength": {
+              "type": "number",
+              "title": "Sample Length",
+              "description": "The length of rock sample. Not applicable to cuttings",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "SampleDiameter": {
+              "type": "number",
+              "title": "Sample Diameter",
+              "description": "The diameter of rock sample. Not applicable to cuttings",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "IsCoreSlabbed": {
+              "type": "boolean",
+              "title": "Is Core Slabbed?",
+              "description": "A flag to denote whether a particular core has been slabbed or not."
             }
           },
           "title": "IndividualProperties"
@@ -265,7 +299,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

@@ -223,6 +223,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
    "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    "AbstractSampleStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   "RockSample" --> "1" "Organisation" : "SampleOwnerID"
    "RockSampleAnalysis" --> "1" "UnitOfMeasure" : "DepthUOM"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "Analyses[].AnalysisSpecifications[].UnitOfMeasureID"
    "RockSampleAnalysis" --> "1" "WellLog" : "DepthShifts"

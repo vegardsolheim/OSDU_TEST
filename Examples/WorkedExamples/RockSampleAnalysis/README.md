@@ -531,8 +531,9 @@ and `BottomDepth` are set to the same value.
     "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
     "TopDepth": 2423.26,
     "BottomDepth": 2423.26,
-    "DigitAvailableIndicator": true,
-    "SampleAmount": 1.5,
+    "SampleLength": 1.5,
+    "SampleDiameter": 1.0,
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2012-12-19T12:00:00.00+08:00",
     "SampleStorageLocations": [
       {
@@ -565,7 +566,7 @@ covers the interval 2320 to 2410 m. The most useful information is present in th
 
 <summary markdown="span">Cuttings 2320-2410 interval</summary>
 
-<OsduImportJSON>[Cuttings, 2320-2410, Full record](./master-data/RockSample-kks1-Cuttings-2317-2357.json#only.data.SampleRemarks)</OsduImportJSON>
+<OsduImportJSON>[Cuttings, 2320-2410, Full record](./master-data/RockSample-kks1-Cuttings-2415-2420-A.json#only.data.SampleRemarks)</OsduImportJSON>
 
 ```json
 {
@@ -573,31 +574,8 @@ covers the interval 2320 to 2410 m. The most useful information is present in th
     "SampleRemarks": [
       {
         "RemarkID": "1",
-        "Remark": "CLAYSTONE with minor SILTSTONE\nCLAYSTONE 90%: medium grey to dark grey, dark olive grey, firm, sub-blocky, 5% siliceous silt, trace micro-mica, trace micrite, trace micro-pyrite, trace carbonaceous detritus, trace shell (?) fragments.\nSILTSTONE 10%: light grey to medium grey, soft to firm, sub-blocky, 5% calcareous, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 663",
-        "IntervalStart": 2317,
-        "IntervalEnd": 2352
-      },
-      {
-        "RemarkID": "2",
-        "Remark": "Interbedded CLAYSTONES and SILTSTONE\nCLAYSTONE (1) 60%: medium grey to dark grey, dark olive grey, firm, sub-blocky, 5% siliceous silt, trace micro- mica, trace micrite, trace micro-pyrite, trace carbonaceous detritus, trace shell (?) fragments.\nCLAYSTONE (2) 30%: light greenish grey, soft to firm, slightly sticky, trace micro-pyrite, trace glauconite, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.\nSILTSTONE 10%: light grey to medium grey, soft to firm, sub-blocky, 5% calcareous, trace to 5% glauconite, trace micro-pyrite, trace very fine quartz grains.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2352,
-        "IntervalEnd": 2364
-      },
-      {
-        "RemarkID": "3",
-        "Remark": "Interbedded CLAYSTONE and CALCILUTITE\nCLAYSTONE 70%: medium grey to dark grey, greenish grey minor light greenish grey, firm, sub-blocky, trace to 5% micrite, trace disseminated micro-pyrite, trace glauconite.\nCALCILUTITE 30%: white, very light grey, light grey brown, soft to moderately hard, rare brittle, microcrystalline, trace disseminated micro-pyrite.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2364,
-        "IntervalEnd": 2376
-      },
-      {
-        "RemarkID": "4",
-        "Remark": "Interbedded CALCAREOUS CLAYSTONE, CLAYSTONE with minor very fine grained SANDSTONE.\nCALCAREOUS CLAYSTONE 87%: medium dark grey to dark grey, soft to firm, sub-blocky, 20 to 25% micrite, trace silt, trace micro-pyrite, trace olive grey to brownish grey dolomitic fragments, grading to Claystone in parts.\nCLAYSTONE 10%: medium grey to dark grey, soft to minor firm, sub-blocky to sub-fissile in part, trace to 5% silt, 5 to 15% micrite, trace disseminated micro-pyrite, 5% carbonaceous detritus, grading to Calcareous Claystone in parts.\nSANDSTONE 3%: light olive grey to olive grey, brownish grey, friable to soft aggregates, very fine to rare fine grained, sub-angular, spherical to sub-spherical, very well sorted, trace very weak siliceous cement, trace calcareous cement, trace argillaceous material, poor visible porosity.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, page 664",
-        "IntervalStart": 2376,
-        "IntervalEnd": 2412
+        "Remark": "Shaker not functioning properly for a short period of time.",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, made up, no evidence in report."
       }
     ]
   }

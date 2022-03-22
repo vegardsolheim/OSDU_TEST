@@ -221,6 +221,7 @@ class "RockSample" <<master-data>>
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
+   "RockSample" --> "1" "Organisation" : "SampleOwnerID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

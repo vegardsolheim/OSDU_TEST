@@ -39,10 +39,18 @@
         "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
-        "SamplingInterval",
-        "SampleAmount",
-        "SampleRemarks[].IntervalStart",
-        "SampleRemarks[].IntervalEnd"
+        "SampleInterval",
+        "SampleLength",
+        "SampleDiameter"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "propertyNames": [
+        "SampleWeight"
       ]
     }
   ],
@@ -162,7 +170,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "RockSampleIdentifier": "Example RockSampleIdentifier",
+    "RockSampleIdentifier": "Example Rock Sample Identifier",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "ParentSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
@@ -180,14 +188,12 @@
       "VerticalReferenceID": "Example VerticalReferenceID",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "LabSampleIdentifier": "Example LabSampleIdentifier",
-    "DataSource": "Example DataSource",
+    "LabSampleIdentifier": "Example Laboratory Sample Identifier",
+    "DataSource": "Example Data Source",
     "SampleTypeID": "namespace:reference-data--RockSampleType:CORE:",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
-    "SamplingInterval": 12345.6,
-    "DigitAvailableIndicator": true,
-    "SampleAmount": 12345.6,
+    "SampleInterval": 12345.6,
     "SampleAcquiredDate": "2020-02-13T09:13:15.55Z",
     "SampleStorageLocations": [
       {
@@ -199,13 +205,16 @@
     ],
     "SampleRemarks": [
       {
-        "RemarkID": "Example Remark ID",
-        "Remark": "Example Remark",
-        "RemarkSource": "Example Remark Source",
-        "IntervalStart": 12345.6,
-        "IntervalEnd": 12345.6
+        "RemarkID": "1",
+        "Remark": "Shaker not functioning properly.",
+        "RemarkSource": "Mud Logger"
       }
     ],
+    "SampleOwnerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "SampleWeight": 12345.6,
+    "SampleLength": 12345.6,
+    "SampleDiameter": 12345.6,
+    "IsCoreSlabbed": true,
     "ExtensionProperties": {}
   }
 }
