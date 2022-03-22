@@ -508,3 +508,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
            
+
+
+# Snapshot 2022-03-18
+Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).

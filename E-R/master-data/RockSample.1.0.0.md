@@ -121,7 +121,7 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 |data.SampleTypeID &rarr; [RockSampleType](../reference-data/RockSampleType.1.0.0.md)| |string|optional|Sample Type Id|Identifies a rock sample type.  E.g. Core, Cuttings, Core Slab, Core Plug, Core Chip, Slides. Considered mandatory.|<code>^[\w\-\.]+:reference-data\-\-RockSampleType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockSampleType](../reference-data/RockSampleType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepth| |number|optional|Top Depth|The depth of the top of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BottomDepth| |number|optional|Bottom Depth|The depth of the base of the rock sample. For point measurements (slides, sidewall cores), the same value is assigned to TopDepth and BottomDepth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SamplingInterval| |number|optional|Sampling Interval|???|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SamplingInterval| |number|optional|Sampling Interval|Applicable to cuttings: the interval at which cuttings samples are collected.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DigitAvailableIndicator| |boolean|optional|Digit Available Indicator|Indicates if the rock sample is available in digital form (Y or N).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleAmount| |number|optional|Sample Amount|The measured amount of rock sample.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleAcquiredDate| |string|optional|Sample Acquired Date|The date that the sample was acquired.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -134,6 +134,8 @@ A rock sample retrieved from an outcrop or Well.  It can be core, sample cut fro
 |data.SampleRemarks[].RemarkID| |string|optional|Remark ID|A unique identifier for each remark record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleRemarks[].Remark| |string|optional|Remark|A descriptive comment for this remark.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SampleRemarks[].RemarkSource| |string|optional|Remark Source|The person, vendor, interpreter or other provider of information.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SampleRemarks[].IntervalStart| |number|optional|Interval Start|Applicable to cuttings: the end of the sample interval, to which this remark applies.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SampleRemarks[].IntervalEnd| |number|optional|Interval End|Applicable to cuttings: the start of the sample interval, to which this remark applies.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

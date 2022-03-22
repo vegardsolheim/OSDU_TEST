@@ -40,7 +40,9 @@
         "TopDepth",
         "BottomDepth",
         "SamplingInterval",
-        "SampleAmount"
+        "SampleAmount",
+        "SampleRemarks[].IntervalStart",
+        "SampleRemarks[].IntervalEnd"
       ]
     }
   ],
@@ -199,7 +201,9 @@
       {
         "RemarkID": "Example Remark ID",
         "Remark": "Example Remark",
-        "RemarkSource": "Example Remark Source"
+        "RemarkSource": "Example Remark Source",
+        "IntervalStart": 12345.6,
+        "IntervalEnd": 12345.6
       }
     ],
     "ExtensionProperties": {}

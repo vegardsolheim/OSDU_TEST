@@ -84,7 +84,7 @@
         },
         "SamplingInterval": {
           "type": "number",
-          "description": "???",
+          "description": "Applicable to cuttings: the interval at which cuttings samples are collected.",
           "x-osdu-frame-of-reference": "UOM:length"
         },
         "DigitAvailableIndicator": {
@@ -135,6 +135,18 @@
                 "type": "string",
                 "title": "Remark Source",
                 "description": "The person, vendor, interpreter or other provider of information."
+              },
+              "IntervalStart": {
+                "type": "number",
+                "title": "Interval Start",
+                "description": "Applicable to cuttings: the end of the sample interval, to which this remark applies.",
+                "x-osdu-frame-of-reference": "UOM:length"
+              },
+              "IntervalEnd": {
+                "type": "number",
+                "title": "Interval End",
+                "description": "Applicable to cuttings: the start of the sample interval, to which this remark applies.",
+                "x-osdu-frame-of-reference": "UOM:length"
               }
             }
           }
