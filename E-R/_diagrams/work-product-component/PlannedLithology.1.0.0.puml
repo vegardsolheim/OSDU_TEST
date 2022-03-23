@@ -133,6 +133,16 @@ class "PlannedLithology" <<work-product-component>>
    abstract class "AbstractFacilitySpecification" <<abstract>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"

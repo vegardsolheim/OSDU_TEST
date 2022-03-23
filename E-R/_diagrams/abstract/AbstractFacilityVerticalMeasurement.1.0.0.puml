@@ -197,14 +197,30 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "WellBusinessIntention" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   "WellRole" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellInterestType" <<reference-data>>
+   "Well" --> "1" "WellInterestType" : "InterestTypeID"
+   "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
+   "Well" --> "*" "WellInterestType" : "HistoricalInterests[].InterestTypeID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   "WellCondition" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "WellBusinessIntentionOutcome" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   class "WellInterestType" <<reference-data>>
-   "Well" --> "1" "WellInterestType" : "InterestTypeID"
-   "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"

@@ -122,6 +122,11 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
