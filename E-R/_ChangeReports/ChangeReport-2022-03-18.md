@@ -153,7 +153,7 @@
 |&rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../master-data/SeismicProcessingProject.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:master-data--Well:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellActivityProgram:1.0.0`](../master-data/WellActivityProgram.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](../master-data/WellBarrierElementTest.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -375,7 +375,7 @@
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:reference-data--WellStatusSummary:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
@@ -474,7 +474,7 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|`osdu:wks:master-data--Well:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../reference-data/WellBusinessIntention.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
@@ -482,4 +482,4 @@
 |&rarr; [`osdu:wks:reference-data--WellPlayType:1.0.0`](../reference-data/WellPlayType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:reference-data--WellStatusSummary:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
