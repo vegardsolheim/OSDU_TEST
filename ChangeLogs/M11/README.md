@@ -75,6 +75,16 @@ from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/upl
 |---|---|---|---|
 |CurveSampleType:1.0.0|FIXED|&rarr; [CurveSampleType.1.0.0.xlsx](../../Published/CurveSampleType.1.0.0.xlsx)|&rarr; [CurveSampleType.1.0.0.json](../../Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json) |
 
+## SchemaFormatType
+
+The [reference value list](../../Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json) for SchemaFormatType has
+been extended by 4 new values covering the different WITSML format versions, here with their codes:
+
+1. `Energistics.WITSML.v1.3` 
+2. `Energistics.WITSML.v1.4` 
+3. `Energistics.WITSML.v2.0` 
+4. `Energistics.WITSML.v2.1`
+
 ## Clean-up
 
 The following manifest files were found orphaned, i.e. there reference lists are not in use **_and_** there are no
