@@ -13,7 +13,7 @@ The origin of a set of wellbores.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -12,7 +12,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; [Example Record Wellbore.1.0.0.json](../../Examples/master-data/Wellbore.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
 * Link to worked examples in context &rarr; [Topic: Sample Records for the Usage Guide](../../Examples/WorkedExamples/_Guide/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -247,8 +247,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellboreID | one |  |
 | Side-Car extension | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](WellboreArchitecture.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | WellboreID | one |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | WellboreID | one |  |
  

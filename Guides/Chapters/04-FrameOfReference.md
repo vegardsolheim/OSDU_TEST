@@ -137,19 +137,19 @@ providing the detailed context. The schema can further constrain the context by 
 
 <details>
 
-<summary markdown="span">In WellboreTrajectory.8816.completed schema fragment for example:</summary>
+<summary markdown="span">A schema fragment with <code>"x-osdu-frame-of-reference": "UOM:unit quantity"</code>:</summary>
 
-<OsduImportJSON>[WellboreTrajectory.8816.completed, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/work-product-component/WellboreTrajectory.8816.completed.json#only.data.VerticalMeasurement)</OsduImportJSON>
+<OsduImportJSON>[AbstractReferenceLevel, full schema.](../../Authoring/abstract/AbstractReferenceLevel.1.0.0.json#only.properties.SeismicReplacementVelocity)</OsduImportJSON>
 
 ```json
 {
-  "data": {
-    "VerticalMeasurement": {
-      "VerticalMeasurement": 42.51,
-      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
-      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
-      "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
-      "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+  "properties": {
+    "SeismicReplacementVelocity": {
+      "type": "number",
+      "title": "Seismic Replacement Velocity",
+      "description": "The replacement velocity value used to produce vertical static shifts in seismic data.",
+      "example": 1480,
+      "x-osdu-frame-of-reference": "UOM:length per time"
     }
   }
 }
@@ -162,32 +162,30 @@ context may be shared across multiple properties, which may vary across array el
 
 <details>
 
-<summary markdown="span">This schema fragment example from WellLog shows how the numerical property value is paired with the context providing property:</summary>
+<summary markdown="span">A schema fragment  with <code>"x-osdu-frame-of-reference": "UOM_via_property:PropertyName"</code>:</summary>
 
-<OsduImportJSON>[WellLog:1.1.0, Full record](../../Examples/WorkedExamples/WellLog.1.1.0/work-product-component/WellLog.in-depth.json#only.data.Curves[3])</OsduImportJSON>
+<OsduImportJSON>[AbstractFacilityVerticalMeasurement, full schema.](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json#only.properties.VerticalMeasurement|VerticalMeasurementUnitOfMeasureID)</OsduImportJSON>
 
 ```json
 {
-  "data": {
-    "Curves": [
-      {
-        "CurveID": "Density",
-        "Mnemonic": "RHOB",
-        "CurveUnit": "partition-id:reference-data--UnitOfMeasure:g%2Fcm3:",
-        "LogCurveTypeID": "partition-id:reference-data--LogCurveType:Schlumberger:RHOB:",
-        "LogCurveFamilyID": "namespace:reference-data--LogCurveFamily:Bulk%20Density%20Correction:",
-        "LogCurveMainFamilyID": "namespace:reference-data--LogCurveMainFamily:Density:",
-        "TopDepth": 2282.0,
-        "BaseDepth": 2460.0
-      }
-    ]
+  "properties": {
+    "VerticalMeasurement": {
+      "description": "The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.",
+      "type": "number",
+      "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
+    },
+    "VerticalMeasurementUnitOfMeasureID": {
+      "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+    }
   }
 }
 ```
-
 </details>
 
-The value "`UOM_via_property:DepthUnit`" refers to a sibling property "`DepthUnit`" to "`TopDepth`" and "`BaseDepth`",
+The value "`UOM_via_property:VerticalMeasurementUnitOfMeasureID`" refers to a sibling
+property "`VerticalMeasurementUnitOfMeasureID`" to "`VerticalMeasurement`"
 which contains the unit of measure information.
 
 #### 4.2.1.2 Coordinate Reference System (CRS) Schema
@@ -256,25 +254,20 @@ as "`x-osdu-frame-of-reference`": "`DateTime`";
 
 <details>
 
-<summary markdown="span">In WellboreMarkerOffshoreStandaloneVR schema fragment for example:</summary>
+<summary markdown="span">A schema fragment with <code>"x-osdu-frame-of-reference": "DateTime"</code>:</summary>
 
-<OsduImportJSON>[WellboreMarkerOffshoreStandaloneVR, Full record](../../Examples/WorkedExamples/VerticalReferenceUsage/Records/WellboreMarkerOffshoreStandaloneVR.json#only.data.Markers)</OsduImportJSON>
+<OsduImportJSON>[AbstractReferenceLevel, full schema](../../Authoring/abstract/AbstractReferenceLevel.1.0.0.json#only.properties.EffectiveDateTime)</OsduImportJSON>
 
 ```json
 {
-  "data": {
-    "Markers": [
-      {
-        "MarkerName": "MarkerName",
-        "MarkerMeasuredDepth": 1237.1,
-        "MarkerDate": "2020-02-13T09:13:15.55Z",
-        "MarkerObservationNumber": 1,
-        "MarkerTypeID": "partition-id:reference-data--MarkerType:LITHOSTRATIGRAPHY:",
-        "FeatureTypeID": "partition-id:reference-data--FeatureType:Top:",
-        "FeatureName": "FeatureName",
-        "GeologicalAge": "Cretaceous"
-      }
-    ]
+  "properties": {
+    "EffectiveDateTime": {
+      "type": "string",
+      "title": "Effective Date Time",
+      "description": "The date and time at which this reference level instance becomes effective.",
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
+    }
   }
 }
 ```
@@ -314,9 +307,9 @@ The `meta` array item `kind` is Unit.
 
 <details>
 
-<summary markdown="span">A schema fragment example addressing the data property <code>ShotpointIncrementDistance</code> would look like:</summary>
+<summary markdown="span">A record fragment example addressing the length data properties:</summary>
 
-<OsduImportJSON>[SeismicAcquisitionSurvey:1.0.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.0.0.json#only.meta[0])</OsduImportJSON>
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.0.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
@@ -328,12 +321,17 @@ The `meta` array item `kind` is Unit.
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "ProjectSpecifications[0].ProjectSpecificationQuantity",
-        "ShotpointIncrementDistance",
-        "SourceArraySeparationDistance",
-        "CableLength",
-        "CableSpacingDistance",
+        "Parameters[0].DataQuantityParameter",
         "MinOffsetDistance",
-        "MaxOffsetDistance"
+        "MaxOffsetDistance",
+        "SourceConfigurations[].ShotpointSpacing",
+        "SourceConfigurations[].SourceArraySpacing",
+        "SourceConfigurations[].SourceArrayDepth",
+        "ReceiverConfigurations[].CableLength",
+        "ReceiverConfigurations[].CableSpacing",
+        "ReceiverConfigurations[].CableDepth",
+        "ReceiverConfigurations[].ReceiverSpacingInterval",
+        "ReceiverConfigurations[].ReceiverGroupSpacing"
       ]
     }
   ]
@@ -350,38 +348,31 @@ skipping the default “data”;
 
 <summary markdown="span">Nested <code>data.ReceiverConfigurations</code> in SeismicAcquisitionSurvey:1.1.0 schema fragment for example:</summary>
 
-<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.data.ReceiverConfigurations[0].CableLength)</OsduImportJSON>
+<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.data.ReceiverConfigurations[0])</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "ReceiverConfigurations": {
-      "CableLength": 12345.6
-    }
-  }
-}
-```
-
-</details>
-
-
-<details>
-
-<summary markdown="span">The <code>propertyNames</code> reference would then be:</summary>
-
-<OsduImportJSON>[SeismicAcquisitionSurvey:1.1.0, Full record](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.meta[0].propertyNames[7])</OsduImportJSON>
-
-```json
-{
-  "meta": {
-    "propertyNames": [
-      "ReceiverConfigurations[].CableLength"
+    "ReceiverConfigurations": [
+      {
+        "VesselName": "Example Vessel Name",
+        "CableCount": 2,
+        "CableLength": 12345.6,
+        "CableSpacing": 12345.6,
+        "CableDepth": 12345.6,
+        "ReceiverTypeID": "namespace:reference-data--SeismicReceiverType:MarineStreamer:",
+        "ReceiverCount": 2,
+        "ReceiverSpacingInterval": 12345.6,
+        "ReceiverGroupSpacing": 12345.6,
+        "Remarks": "Example Remarks"
+      }
     ]
   }
 }
 ```
 
 </details>
+
 
 The `persistableReference` carries self-contained conversion instructions; for example, for the normalizer or
 applications, which want to present the data in their own context.
@@ -400,38 +391,57 @@ The `meta` array item `kind` is CRS.
 
 <details>
 
-<summary markdown="span">Manifest schema fragment example addressing the <code>propertyNames</code> <code>KickOffPosition.X</code> would look like this:</summary>
+<summary markdown="span">Record fragment addressing the <code>propertyNames</code> for <code>ExtensionProperties.KickOffPosition.X</code>:</summary>
 
-<OsduImportJSON>[Manifest, Full record](../../Examples/manifest/Manifest.1.0.0.json#only.ReferenceData[0].meta)</OsduImportJSON>
+<OsduImportJSON>[Manifest, Full record](../../Examples/WorkedExamples/_Guide/NonStandardCoordinates.json#only.meta[0])</OsduImportJSON>
 
 ```json
 {
-  "ReferenceData": {
-    "meta": [
-      {
-        "kind": "CRS",
-        "name": "NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]",
-        "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"WGS_1984_UTM_Zone_15N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-93.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32615]]\"}",
-        "coordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:EPSG.32615:",
-        "propertyNames": [
-          "KickOffPosition.X",
-          "KickOffPosition.Y"
-        ]
-      }
-    ]
-  }
+  "meta": [
+    {
+      "kind": "CRS",
+      "name": "WGS 84 / UTM zone 15N [32615]",
+      "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"name\":\"WGS_1984_UTM_Zone_15N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-93.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32615]]\"}",
+      "coordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:",
+      "propertyNames": [
+        "ExtensionProperties.KickOffPosition.X",
+        "ExtensionProperties.KickOffPosition.Y"
+      ]
+    }
+  ]
 }
 ```
 
 </details>
 
-`propertyNames` connects this definition to the property names, which are put into context by this element – in this
-case `KickOffPosition.X` and `KickOffPosition.Y`. The `persistableReference` carries the self-contained,
-machine-consumable CRS definitions. For example, this data can be used by the normalizer or applications, which want to
-present the data in its own context.
+The `persistableReference` in `the meta[]` block carries the self-contained, machine-consumable CRS definitions. For
+example, this data can be used by the normalizer or applications, which want to present the data in its own context.
 
 The `coordinateReferenceSystemID` represents the relationship to the CRS catalog item. At the moment, only
 the `persistableReference` is actually used.
+
+`propertyNames` connects this definition to the property names, which are put into context by this element – in this
+case `ExtensionProperties.KickOffPosition.X` and `ExtensionProperties.KickOffPosition.Y`. 
+
+<details>
+
+<summary markdown="span">Record fragment with individual coordinate values in CRS context:</summary>
+
+<OsduImportJSON>[Manifest, Full record](../../Examples/WorkedExamples/_Guide/NonStandardCoordinates.json#only.data.ExtensionProperties.KickOffPosition)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExtensionProperties": {
+      "KickOffPosition": {
+        "X": 500000.0,
+        "Y": 6000000.0
+      }
+    }
+  }
+}
+```
+</details>
 
 #### 4.2.2.3 DateTime as meta Element
 
@@ -451,26 +461,42 @@ for `DateTimes`. Time zones are encoded as follows:
 
 <details>
 
-<summary markdown="span">WellboreTrajectory schema fragment example addressing the <code>kind</code> <code>DateTime</code> looks like this:</summary>
+<summary markdown="span">Record fragment <code>meta</code> with the <code>kind</code> <code>DateTime</code>:</summary>
 
-<OsduImportJSON>[WellboreTrajectory, Full record](../../Examples/WorkedExamples/WellPlanning/work-product-component/WellboreTrajectory.json#only.meta[5])</OsduImportJSON>
 
 ```json
 {
-  "meta": [
-    {
-      "kind": "DateTime",
-      "name": "UTC",
-      "persistableReference": "",
-      "propertyNames": [
-        "dTimeGeoMagCalc"
-      ]
-    }
-  ]
+   "meta": [
+      {
+         "kind": "DateTime",
+         "name": "UTC",
+         "persistableReference": "{\"format\":\"MM/dd/yyyy HH:mm:ss.SSS\",\"timeZone\":\"UTC\",\"type\":\"DTM\"}"
+         "propertyNames": [
+            "MeasurementTime"
+         ]
+      }
+   ]
 }
 ```
 
 </details>
+
+<details>
+
+<summary markdown="span">Record value fragment for <code>MeasurementTime</code> in non-ISO date time format:</summary>
+
+
+```json
+{
+   "data": {
+      "MeasurementTime": "04/01/2016 20:15:26.289"
+   }
+}
+```
+
+</details>
+
+The date ambiguity is resolved by the `persistableReference` with embedded `format` specification.
 
 #### 4.2.2.4 Azimuth Reference as meta Element
 
@@ -486,7 +512,7 @@ follows the same pattern as for the other `meta` specializations.
   "name": "TN",
   "persistableReference": "{\"code\":\"TrueNorth\",\"type\":\"AZR\"}",
   "propertyNames": [
-    " DipAzimuth"
+    "DipAzimuth"
   ]
 }
 ```

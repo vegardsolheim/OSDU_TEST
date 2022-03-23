@@ -13,7 +13,7 @@ A collection of work product components such as might be produced by a business 
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

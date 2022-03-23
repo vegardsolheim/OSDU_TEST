@@ -193,7 +193,7 @@ For fault interpretation representations OSDU offers two ways of aggregation int
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [10 Proposals](10-Proposals.md)
+2. Next Chapter: [10 Well Domain](10-WellBasics.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---

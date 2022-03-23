@@ -8,13 +8,14 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `RESQML`, `csv`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](WellboreMarkerSet.1.2.0.md)
 * **Migration Guide** to schema kind [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../../Guides/MigrationGuides/M09/WellboreMarkerSet.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellboreMarkerSet.1.1.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.1.0.json](../../Authoring/work-product-component/WellboreMarkerSet.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.1.0.json](../../Generated/work-product-component/WellboreMarkerSet.1.1.0.json)
 * Link to &rarr; [Example Record WellboreMarkerSet.1.1.0.json](../../Examples/work-product-component/WellboreMarkerSet.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
 * Link to worked examples in context &rarr; [Topic: Sample Records for the Usage Guide](../../Examples/WorkedExamples/_Guide/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -190,6 +191,8 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | WellboreMarkerSetID | one |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartMarkerSetID | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopMarkerSetID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

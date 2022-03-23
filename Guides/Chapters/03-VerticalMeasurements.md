@@ -197,17 +197,13 @@ some guidelines for naming will help consistency and usability.
 
 The `VerticalMeasurementID` should:
 
-- Be concise: it will likely appear as a label in data entry applications, so it needs to be clearly readable by humans
-
-In order to guarantee uniqueness, a company might choose to use a GUID or other computer identifier, but this may make
-it harder to use and understand when the ID is being used in another entity that references the Wellbore array.
-
-- Be descriptive: it needs to distinguish between similar measurements to avoid confusion where data managers need to be
+* Be concise: it will likely appear as a label in data entry applications, so it needs to be clearly readable by humans.
+  <br>In order to guarantee uniqueness, a company might choose to use a GUID or other computer identifier, but this may
+  make it harder to use and understand when the ID is being used in another entity that references the Wellbore array.
+* Be descriptive: it needs to distinguish between similar measurements to avoid confusion where data managers need to be
   careful about selecting the right value
-
-- Avoid company jargon: its meaning needs to be clear if it is part of a data trade
-
-- Example: KB February 1998 Workover
+* Avoid company jargon: its meaning needs to be clear if it is part of a data trade
+  * Example: KB February 1998 Workover
 
 Each measurement is referenced to some starting point. The starting point may either be another point in the facility,
 identified by its `VerticalMeasurementID` via the `VerticalReferenceID`, or by a proper geodetic datum as specified in
@@ -291,7 +287,7 @@ This scenario translates into the following record fragment:
 <summary markdown="span">master-data--Wellbore Example Record Fragment</summary>
 
 More complete examples are provided in context
-of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md).
+of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
 
 <OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements[1])</OsduImportJSON>
 
@@ -331,7 +327,7 @@ like this snippet:
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
 A more complete worked example record can
-be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md).
+be [found here](../../Examples/WorkedExamples/WellboreMarkerSet/README.md).
 
 <OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing a VerticalReferenceID "KB-Reentry"](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceByName.json#only.data.VerticalMeasurement)</OsduImportJSON>
 
@@ -346,7 +342,9 @@ be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md)
 }
 ```
 
-In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's
+In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's 
+`data.VerticalMeasurements[]`.
+
 </details>
 
 ### 3.3.5 From Another Entity and With Local Offsets

@@ -151,6 +151,9 @@ class "StratigraphicColumn" <<work-product-component>>
    "HorizonInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "HorizonInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
+   class "ChronoStratigraphy" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "*" "ChronoStratigraphy" : "ChronoStratigraphySet[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

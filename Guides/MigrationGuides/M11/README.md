@@ -22,12 +22,20 @@ seismic interpretation representation artefacts in unsealed surface frameworks:
 3. New type [SeismicFault.1.0.0](../../../E-R/work-product-component/SeismicFault.1.0.0.md)
 4. Migration of [UnsealedSurfaceFramework.1.0.0 to UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.0.0.md)
 
+## Integrating Wellbore and Earth Modelling
+
+The following schema revisions were done to support relationships to interpretations in Earth Modelling, and
+stratigraphy:
+
+1. the inclusion of `reference-data--ChronoStratigraphy` from `StratigraphicColumnRankInterpretation`, 
+   [see details](StratigraphicColumnRankInterpretation.1.0.0.md).
+2. Migration of [WellboreMarkerSet.1.1.0 to WellboreMarkerSet.1.2.0](./WellboreMarkerSet.1.1.0.md).
+
 ## Updates to WellLog
 
 The `osdu:wks:work-product-component--WellLog:1.1.0` schema has been augmented with new properties to fully support LAS
 and DLIS/LIS curves and descriptions. Details in the [specific migration page](WellLog.1.1.0.md) and in 
-[WorkedExamples](../../../Examples/WorkedExamples/WellLog.1.1.0/README.md).
-
+[WorkedExamples](../../../Examples/WorkedExamples/WellLog/README.md).
 
 # Links
 

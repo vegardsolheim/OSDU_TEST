@@ -116,7 +116,8 @@ class ProgressInterface(object):
     @staticmethod
     def increment() -> bool:
         ProgressInterface.COUNT += 1
-        ProgressInterface.WIDGET.Update(ProgressInterface.COUNT)
+        if ProgressInterface.COUNT <= ProgressInterface.WIDGET.GetRange():
+            ProgressInterface.WIDGET.Update(ProgressInterface.COUNT)
         return ProgressInterface.WIDGET.WasCancelled()
 
     @staticmethod

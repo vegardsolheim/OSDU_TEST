@@ -48,7 +48,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    of `AvailableTrajectoryStationProperties`.
    <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions on how to use the system services
    to create spatially correct trajectories from raw data:
-   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md). <br>
+   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md). <br>
    The string property `SurveyToolTypeID` is changed to become a relationship to the reference values SurveyToolType
    populated by the _ISCWSA Set of Generic Tool Codes_. Here the supporting schemas in detail:
     1. Schema
@@ -482,14 +482,23 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        of [`osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0`](./work-product-component/UnsealedSurfaceFramework.1.1.0.md)
        has been extended to relate to a FaultSystemID or SeismicFaultIDs - only one of the properties should be
        populated. [Migration Notes](../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md).
-7. **DataQuality**<br>Indexing behaviour changes:
+7. **Wellbore to Earth Modelling Integration**<br>
+   Similar to the **_Seismic to Earth Modelling Integration_** above, here the result of the activity to link from the
+   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation. 
+    1. abstract schema fragment
+       1. [`osdu:wks:AbstractColumnBasedTable:1.0.0`](./abstract/AbstractColumnBasedTable.1.0.0.md) used by WellboreIntervalSet. Description: _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+    2. work-product-component
+       1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md) 
+       2. [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](./work-product-component/WellboreIntervalSet.1.0.0.md) entirely new type with relationships to earth modelling domain.
+       3. [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](./work-product-component/WellboreMarkerSet.1.2.0.md) new minor version with relationships to the earth modelling domain.
+8. **DataQuality**<br>Indexing behaviour changes:
     1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
        arrays `data.BusinessRules.DataRuleSets[]`
        and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
     2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
        searchable (`flattened` indexing).
     > **Attention:** Re-indexing required!
-8. **WellLog**<br>
+9. **WellLog**<br>
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
    Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
@@ -498,4 +507,16 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
            [migration instructions here](../Guides/MigrationGuides/M11/WellLog.1.1.0.md).
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
-           
+10. **Documentation**<br>
+    The following [WorkedExamples](../Examples/WorkedExamples) folders have been renamed, dropping the explicit version
+    name. Generally, the worked examples demonstrate the latest schema version. In the following list the previously
+    used name is hyperlinked to the new location's README:
+    1. [GeoReferencedImage.1.0.0](../Examples/WorkedExamples/GeoReferencedImage/README.md)
+    2. [Organisation.1.1.0](../Examples/WorkedExamples/Organisation/README.md)
+    3. [WellboreMarkerSet.1.1.0](../Examples/WorkedExamples/WellboreMarkerSet/README.md)
+    4. [WellboreTrajectory.1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md)
+    5. [WellLog.1.1.0](../Examples/WorkedExamples/WellLog/README.md)
+
+
+# Snapshot 2022-03-18 (towards M12)
+Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
