@@ -9,16 +9,17 @@
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "TopDepth",
-        "BottomDepth"
+        "BottomDepth",
+        "SampleInterval"
       ]
     },
     {
       "kind": "Unit",
-      "name": "in",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.0254,\"c\":1.0,\"d\":0.0},\"symbol\":\"in\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:in:",
+      "name": "g",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"g\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition-id::reference-data--UnitOfMeasure:g:",
       "propertyNames": [
-        "SampleLength"
+        "SampleWeight"
       ]
     }
   ],
@@ -82,6 +83,7 @@
     "TopDepth": 2415.0,
     "BottomDepth": 2420.0,
     "SampleInterval": 5,
+    "SampleWeight": 157.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
     "SampleStorageLocations": [
       {
@@ -100,7 +102,7 @@
     ],
     "ExtensionProperties": {}
   },
-    "version": 1562066009929332,
+  "version": 1562066009929332,
   "acl": {
     "owners": [
       "someone@company.com"
