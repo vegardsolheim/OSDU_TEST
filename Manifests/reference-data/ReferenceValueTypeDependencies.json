@@ -50,6 +50,20 @@
         "CoordinateTransformation.1.0.0"
       ],
       "MergedManifest": "CRS_CT"
+    },
+    "QualityDataRuleSet.1.0.0": {
+      "Components": [
+        "QualityDataRuleSet.1.0.0",
+        "QualityDataRuleSet.2.0.0"
+      ],
+      "MergedManifest": "QDRS_QDRS"
+    },
+    "QualityDataRuleSet.2.0.0": {
+      "Components": [
+        "QualityDataRuleSet.1.0.0",
+        "QualityDataRuleSet.2.0.0"
+      ],
+      "MergedManifest": "QDRS_QDRS"
     }
   },
   "IngestionSequence": [
@@ -96,6 +110,7 @@
     "Currency.1.0.0",
     "CurveIndexDimensionType.1.0.0",
     "CurveSampleType.1.0.0",
+    "DataRuleDimensionType.1.0.0",
     "DataRulePurposeType.1.0.0",
     "DepositionGeometryType.1.0.0",
     "DimensionType.1.0.0",
@@ -180,6 +195,8 @@
     "PumpOpType.1.0.0",
     "QualitativeSpatialAccuracyType.1.0.0",
     "QualityDataRule.1.0.0",
+    "QualityDataRule.1.1.0",
+    "QDRS_QDRS",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
     "RepresentationRole.1.0.0",
@@ -261,6 +278,7 @@
     "UnitOfMeasureConfiguration.1.0.0",
     "CRS_CT",
     "ExternalUnitOfMeasure.1.0.0",
+    "QDRS_QDRS",
     "SeismicGeometryType.1.0.0"
   ]
 }

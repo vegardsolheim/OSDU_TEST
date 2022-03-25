@@ -43,6 +43,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CompressionMethodType"
   },
+  "Data quality dimensions": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "DataRuleDimensionType"
+  },
   "Directional Survey Compute Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
@@ -79,6 +83,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "Quality Data Rule Set": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DataRuleDimensionType"
+  },
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
@@ -114,6 +122,10 @@
   "R_PPDM_QC_QUALITY, PPDM_QUALITY_CONTROL": {
     "AliasName": "PPDM Table Name",
     "OSDU": "QuantitativeAccuracyBand"
+  },
+  "R_PPDM_RULE_CLASS": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "DataRuleDimensionType"
   },
   "R_SEIS_PROC_PARM": {
     "AliasName": "PPDM Table Name",

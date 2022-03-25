@@ -17,6 +17,9 @@
   "CompressionMethodType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Compression Method"
   ],
+  "DataRuleDimensionType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
+  ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
   ],
