@@ -1,0 +1,553 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Planning",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planning",
+        "NameAlias": [
+          {
+            "AliasName": "PLANNING"
+          }
+        ],
+        "Code": "Planning",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "LifecyclePhaseIDs": [
+          "Planning"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Drilling",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling",
+        "NameAlias": [
+          {
+            "AliasName": "DRILLING"
+          }
+        ],
+        "Code": "Drilling",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "LifecyclePhaseIDs": [
+          "Constructing"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:OilProducing",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Oil Producing",
+        "NameAlias": [
+          {
+            "AliasName": "OIL-PROD"
+          }
+        ],
+        "Code": "OilProducing",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Oil"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Shale-LightOil-Producing",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale, Light Oil Producing",
+        "NameAlias": [
+          {
+            "AliasName": "OIL-PROD-LIGHT-SHALE"
+          }
+        ],
+        "Code": "Shale-LightOil-Producing",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PlayTypeIDs": [
+          "Shale.ShaleOil"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Oil.Light",
+          "Oil.FineLight",
+          "Oil.PremiumLight"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Shale-OilProducing-GasShow",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shale, Oil producing, Gas Show",
+        "NameAlias": [
+          {
+            "AliasName": "OIL-PROD-SHALE-GAS-SHOW"
+          }
+        ],
+        "Code": "Shale-OilProducing-GasShow",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PlayTypeIDs": [
+          "Shale.ShaleOil"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Oil"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "ShowProductTypeIDs": [
+          "Gas"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Injector",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Injector",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-INJ"
+          }
+        ],
+        "Code": "Gas-Injector",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Inflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Inject"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Injector-UnderDevelopment",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Injector, under Development",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-INJ-DEV"
+          }
+        ],
+        "Code": "Gas-Injector-UnderDevelopment",
+        "BusinessIntentionIDs": [
+          "Develop"
+        ],
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Inflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Inject"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Injector-Extend",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Injector, Extend",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-INJ-EXT"
+          }
+        ],
+        "Code": "Gas-Injector-Extend",
+        "BusinessIntentionIDs": [
+          "Extend"
+        ],
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Inflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Inject"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Producer",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Producer",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-PROD"
+          }
+        ],
+        "Code": "Gas-Producer",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Pilot",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pilot",
+        "NameAlias": [
+          {
+            "AliasName": "PILOT"
+          }
+        ],
+        "Code": "Pilot",
+        "ConditionIDs": [
+          "Active"
+        ],
+        "FluidDirectionID": [
+          "Static"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "RoleIDs": [
+          "Research"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Producer-ShutIn",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Producer, Shut-in",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-SHUT-IN"
+          }
+        ],
+        "Code": "Gas-Producer-ShutIn",
+        "ConditionIDs": [
+          "Inactive.Shutin"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellStatusSummary:Gas-Producer-Idle",
+      "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Producer, Idle",
+        "NameAlias": [
+          {
+            "AliasName": "GAS-IDLE"
+          }
+        ],
+        "Code": "Gas-Producer-Idle",
+        "ConditionIDs": [
+          "Inactive.Idle"
+        ],
+        "FluidDirectionID": [
+          "Outflow"
+        ],
+        "LifecyclePhaseIDs": [
+          "Operating"
+        ],
+        "PrimaryProductTypeIDs": [
+          "Gas"
+        ],
+        "RoleIDs": [
+          "Produce"
+        ],
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.",
+        "CommitDate": "2022-03-25T18:42:08+01:00"
+      }
+    }
+  ]
+}

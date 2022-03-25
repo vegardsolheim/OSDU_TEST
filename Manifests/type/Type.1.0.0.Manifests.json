@@ -9637,7 +9637,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
