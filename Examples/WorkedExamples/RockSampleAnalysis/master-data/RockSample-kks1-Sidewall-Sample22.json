@@ -26,7 +26,7 @@
       "kind": "Unit",
       "name": "g",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"g\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id::reference-data--UnitOfMeasure:g:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:g:",
       "propertyNames": [
         "SampleWeight"
       ]
@@ -77,8 +77,8 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "RockSampleIdentifier": "22",
     "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
-    "CoringID": "partition-id:master-data--Coring:KKS1-Core-1:",
-    "Name": "KKS1 Core #1, Sample 10A",
+    "CoringID": "partition-id:master-data--Coring:KKS1-SidewallCoring-1-26:",
+    "Name": "KKS1 Core #1, Sample 22",
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,

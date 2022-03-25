@@ -17,7 +17,7 @@
       "kind": "Unit",
       "name": "g",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.001,\"c\":1.0,\"d\":0.0},\"symbol\":\"g\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition-id::reference-data--UnitOfMeasure:g:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:g:",
       "propertyNames": [
         "SampleWeight"
       ]
@@ -66,7 +66,7 @@
       "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "RockSampleIdentifier": "KKS1-65-A",
+    "RockSampleIdentifier": "KKS1-66-A",
     "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
     "Name": "KKS1 Cuttings 2415 to 2420 m MDRT, Set A",
     "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
@@ -77,8 +77,8 @@
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
-    "LabSampleIdentifier": "10A",
-    "DataSource": "Kentish Knock South 1 Completion Report, page 663",
+    "LabSampleIdentifier": "66A",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 18, page 661",
     "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
     "TopDepth": 2415.0,
     "BottomDepth": 2420.0,
@@ -88,7 +88,7 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
+        "StorageDate": "2013-02-13T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
       }

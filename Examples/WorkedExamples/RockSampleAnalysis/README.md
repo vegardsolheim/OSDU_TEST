@@ -353,7 +353,7 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
       {
         "RemarkID": "1",
         "Remark": "Suite 1, Run 5. Twenty-six cores were cut and twenty-six were recovered (100% recovery) over the interval 2958.3 m to 2361.3 m.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report"
+        "RemarkSource": "Kentish Knock South 1 Completion Report, pages 595-597"
       }
     ]
   }
@@ -533,6 +533,7 @@ and `BottomDepth` are set to the same value.
     "BottomDepth": 2423.26,
     "SampleLength": 1.5,
     "SampleDiameter": 1.0,
+    "SampleWeight": 42.5,
     "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2012-12-19T12:00:00.00+08:00",
     "SampleStorageLocations": [
@@ -557,32 +558,465 @@ and `BottomDepth` are set to the same value.
 
 </details>
 
-#### Cuttings Sample (2320-2410)
+#### Sidewall Core Sample
 
-Here an example record for cuttings samples. The details are found in the KKS1 report page 18 and 661, 663, 664. It
-covers the interval 2320 to 2410 m. The most useful information is present in the `data.SampleRemarks[]`.
+In the report on page 597 the sidewall cores are described and page 634 has the routine core analysis. the following
+example record describes one (sample 22) of the 26 samples taken. Sidewall core samples are represented using the 
+[documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md) schema. 
 
 <details>
 
-<summary markdown="span">Cuttings 2320-2410 interval</summary>
+<summary markdown="span">Sidewall Core, Sample 22</summary>
 
-<OsduImportJSON>[Cuttings, 2320-2410, Full record](./master-data/RockSample-kks1-Cuttings-2415-2420-A.json#only.data.SampleRemarks)</OsduImportJSON>
+<OsduImportJSON>[Sidewall Core Sample 22, Full record](./master-data/RockSample-kks1-Sidewall-Sample22.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "RockSampleIdentifier": "22",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "CoringID": "partition-id:master-data--Coring:KKS1-SidewallCoring-1-26:",
+    "Name": "KKS1 Core #1, Sample 22",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    },
+    "LabSampleIdentifier": "22",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 597",
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:PLUG:",
+    "TopDepth": 2417.5,
+    "BottomDepth": 2417.5,
+    "SampleLength": 2.0,
+    "SampleDiameter": 1.0,
+    "SampleWeight": 56.7,
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+    "SampleAcquiredDate": "2013-01-05",
+    "SampleStorageLocations": [
+      {
+        "StorageLocationDescription": "Example StorageLocationDescription",
+        "StorageDate": "2020-02-13T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+      }
+    ],
     "SampleRemarks": [
       {
         "RemarkID": "1",
-        "Remark": "Shaker not functioning properly for a short period of time.",
-        "RemarkSource": "Kentish Knock South 1 Completion Report, made up, no evidence in report."
+        "Remark": "SANDSTONE:  (100%)  olive grey to in parts medium dark grey, very soft to friable, fine grained, sub-angular to minor sub-rounded, sub-spherical, very well sorted, trace weak siliceous cement, trace carbonaceous material, good intergranular visual porosity.",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, page 597"
       }
-    ]
+    ],
+    "ExtensionProperties": {}
   }
 }
 ```
 
 </details>
 
+
+#### Cuttings Samples (2415-2431)
+
+Here an example record for cuttings samples. The details are found in the KKS1 report page 18 and 661. There are four
+worked example records for the interval 2415 to 2431 m. The samples are numbered, with 65 previous samples, starting at
+66. They are then suffixed with A,B,C,D depending on the destination (see page 18).
+
+Cuttings samples are represented using the [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md)
+schema. 4 example cuttings samples are provided, representing the interval 2415-2431, first in 3 5m intervals, then one
+1m interval :
+
+<details>
+
+<summary markdown="span">Cuttings 2415-2420 interval, Set A (66A)</summary>
+
+<OsduImportJSON>[Cuttings, 2415-2420, Full record](./master-data/RockSample-kks1-Cuttings-2415-2420-A.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "RockSampleIdentifier": "KKS1-66-A",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "Name": "KKS1 Cuttings 2415 to 2420 m MDRT, Set A",
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    },
+    "LabSampleIdentifier": "66A",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 18, page 661",
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
+    "TopDepth": 2415.0,
+    "BottomDepth": 2420.0,
+    "SampleInterval": 5,
+    "SampleWeight": 157.0,
+    "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "SampleStorageLocations": [
+      {
+        "StorageLocationDescription": "Example StorageLocationDescription",
+        "StorageDate": "2013-02-13T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+      }
+    ],
+    "SampleRemarks": [
+      {
+        "RemarkID": "1",
+        "Remark": "Shaker not functioning properly for a short period of time.",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, made up, no evidence in report."
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Cuttings 2420-2425 interval, Set D (67D)</summary>
+
+<OsduImportJSON>[Cuttings, 2420-2425, Full record](./master-data/RockSample-kks1-Cuttings-2420-2425-D.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "RockSampleIdentifier": "KKS1-67-D",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "Name": "KKS1 Cuttings 2425 to 2430 m MDRT, Set C",
+    "SampleOwnerID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    },
+    "LabSampleIdentifier": "67D",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 18, page 661",
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
+    "TopDepth": 2420.0,
+    "BottomDepth": 2425.0,
+    "SampleInterval": 5,
+    "SampleWeight": 158.0,
+    "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "SampleStorageLocations": [
+      {
+        "StorageLocationDescription": "Core Library, Department of Mines and Petroleum, Carlisle, WA",
+        "StorageDate": "2013-02-02T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:"
+      }
+    ],
+    "SampleRemarks": [],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Cuttings 2425-2430 interval, Set C (68D)</summary>
+
+<OsduImportJSON>[Cuttings, 2425-2430, Full record](./master-data/RockSample-kks1-Cuttings-2425-2430-C.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "RockSampleIdentifier": "KKS1-68-D",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "Name": "KKS1 Cuttings 2425 to 2430 m MDRT, Set C",
+    "SampleOwnerID": "partition-id:master-data--Organisation:GeoScienceAustralia:",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    },
+    "LabSampleIdentifier": "68C",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 18, page 661",
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
+    "TopDepth": 2425.0,
+    "BottomDepth": 2430.0,
+    "SampleInterval": 5,
+    "SampleWeight": 158.0,
+    "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "SampleStorageLocations": [
+      {
+        "StorageLocationDescription": "Core and Cuttings Repository, GeoScience Australia, Symonston ACT",
+        "StorageDate": "2013-02-02T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:GeoScienceAustralia:"
+      }
+    ],
+    "SampleRemarks": [],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Cuttings 2430-2431 interval, Set B (69B)</summary>
+
+<OsduImportJSON>[Cuttings, 2430-2431, Full record](./master-data/RockSample-kks1-Cuttings-2430-2431-B.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SpatialLocation": {
+      "CoordinateQualityCheckRemarks": [
+        "Wgs84Coordinates copied from parent Wellbore ProjectedBottomHoleLocation."
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81362197200383,
+                -19.781020115817476
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ],
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "RockSampleIdentifier": "KKS1-69-D",
+    "WellboreID": "partition-id:master-data--Wellbore:KKS1:",
+    "Name": "KKS1 Cuttings 2430 to 2431 m MDRT, Set B",
+    "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+    "VerticalMeasurement": {
+      "VerticalReferenceID": "ZDP",
+      "VerticalMeasurement": 0.0,
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+      "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
+    },
+    "LabSampleIdentifier": "69C",
+    "DataSource": "Kentish Knock South 1 Completion Report, page 18, page 661",
+    "SampleTypeID": "partition-id:reference-data--RockSampleType:CUTT:",
+    "TopDepth": 2430.0,
+    "BottomDepth": 2431.0,
+    "SampleInterval": 1,
+    "SampleWeight": 161.0,
+    "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "SampleStorageLocations": [
+      {
+        "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
+        "StorageDate": "2013-02-02T09:13:15.55Z",
+        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:"
+      }
+    ],
+    "SampleRemarks": [],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
 
 [Back to TOC](#TOC)
