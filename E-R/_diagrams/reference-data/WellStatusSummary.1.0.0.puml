@@ -101,6 +101,18 @@ class "WellStatusSummary" <<reference-data>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellFluidDirection" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellRole" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
+   "WellRole" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellCondition" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
+   "WellCondition" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellBusinessIntention" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   "WellBusinessIntention" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

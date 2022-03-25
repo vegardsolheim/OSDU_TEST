@@ -216,6 +216,22 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "WellStatusSummary" <<reference-data>>
    "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellProductType" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellProductType" : "PrimaryProductTypeIDs[]"
+   "WellProductType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellStatusSummary" --> "*" "WellProductType" : "SecondaryProductTypeIDs[]"
+   "WellStatusSummary" --> "*" "WellProductType" : "TertiaryProductTypeIDs[]"
+   "WellStatusSummary" --> "*" "WellProductType" : "ShowProductTypeIDs[]"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellFluidDirection" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
+   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
+   "WellStatusSummary" --> "*" "FacilityStateType" : "LifecyclePhaseIDs[]"
+   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   class "WellPlayType" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellPlayType" : "PlayTypeIDs[]"
+   "WellPlayType" *-- "1" "AbstractReferenceType" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"

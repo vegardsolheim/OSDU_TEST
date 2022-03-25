@@ -158,6 +158,10 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PrimaryProductTypeIDs[] | many (as array) |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | SecondaryProductTypeIDs[] | many (as array) |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | TertiaryProductTypeIDs[] | many (as array) |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | ShowProductTypeIDs[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

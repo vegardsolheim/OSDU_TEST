@@ -6,7 +6,7 @@
 # WellStatusSummary [Status: Pending]
 Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellStatusSummary:1.0.0`
-* Governance Authorities: SomeAuthority
+* Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook WellStatusSummary.1.0.0.xlsx](../../Proposals/reference-data/WellStatusSummary.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellStatusSummary.1.0.0.json](../../Authoring/reference-data/WellStatusSummary.1.0.0.json)
@@ -80,6 +80,16 @@ Identifies the status of a well component in a way that may combine and-or summa
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.PrimaryProductTypeIDs[] &rarr; [WellProductType](WellProductType.1.0.0.md)| |string|optional|Primary Product Type I Ds|The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SecondaryProductTypeIDs[] &rarr; [WellProductType](WellProductType.1.0.0.md)| |string|optional|Secondary Product Type I Ds|The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Secondary Product Significance identifies the Product Type that is the second most significant.|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.TertiaryProductTypeIDs[] &rarr; [WellProductType](WellProductType.1.0.0.md)| |string|optional|Tertiary Product Type I Ds|The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Tertiary Product Significance identifies the Product Type that is the third most significant.|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ShowProductTypeIDs[] &rarr; [WellProductType](WellProductType.1.0.0.md)| |string|optional|Show Product Type I Ds|The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Show Product Significance identifies a Product Type present in non-commercial quantity.|<code>^[\w\-\.]+:reference-data\-\-WellProductType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellProductType](WellProductType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FluidDirectionID[] &rarr; [WellFluidDirection](WellFluidDirection.1.0.0.md)| |string|optional|Fluid Direction Id|The Flow Direction permitted in this summary category. Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well.|<code>^[\w\-\.]+:reference-data\-\-WellFluidDirection:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellFluidDirection](WellFluidDirection.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.RoleIDs[] &rarr; [WellRole](WellRole.1.0.0.md)| |string|optional|Role I Ds|The list of Roles permitted in this summary category. Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.|<code>^[\w\-\.]+:reference-data\-\-WellRole:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellRole](WellRole.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConditionIDs[] &rarr; [WellCondition](WellCondition.1.0.0.md)| |string|optional|Condition I Ds|The list of Conditions permitted in this summary category. Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role].|<code>^[\w\-\.]+:reference-data\-\-WellCondition:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellCondition](WellCondition.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.LifecyclePhaseIDs[] &rarr; [FacilityStateType](FacilityStateType.1.0.0.md)| |string|optional|Lifecycle Phase I Ds|The list of Lifecycle Phases [Facility State Type] permitted in this summary category.|<code>^[\w\-\.]+:reference-data\-\-FacilityStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityStateType](FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BusinessIntentionIDs[] &rarr; [WellBusinessIntention](WellBusinessIntention.1.0.0.md)| |string|optional|Business Intention I Ds|The list of Business Intentions permitted in this summary category. Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).|<code>^[\w\-\.]+:reference-data\-\-WellBusinessIntention:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellBusinessIntention](WellBusinessIntention.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.PlayTypeIDs[] &rarr; [WellPlayType](WellPlayType.1.0.0.md)| |string|optional|Play Type I Ds|The list of Play Types permitted in this summary category.|<code>^[\w\-\.]+:reference-data\-\-WellPlayType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlayType](WellPlayType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -89,6 +99,33 @@ Identifies the status of a well component in a way that may combine and-or summa
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for WellStatusSummary.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 12 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--WellStatusSummary:`|Code|Name|NameAlias[].AliasName|ConditionIDs[]|LifecyclePhaseIDs[]|Source|CommitDate|FluidDirectionID[]|PrimaryProductTypeIDs[]|RoleIDs[]|PlayTypeIDs[]|ShowProductTypeIDs[]|BusinessIntentionIDs[]|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Drilling|Drilling|Drilling|DRILLING|Active|Constructing|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|None|None|None|None|None|None|
+|Gas-Injector-Extend|Gas-Injector-Extend|Gas Injector, Extend|GAS-INJ-EXT|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|Extend|
+|Gas-Injector-UnderDevelopment|Gas-Injector-UnderDevelopment|Gas Injector, under Development|GAS-INJ-DEV|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|Develop|
+|Gas-Injector|Gas-Injector|Gas Injector|GAS-INJ|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|None|
+|Gas-Producer-Idle|Gas-Producer-Idle|Gas Producer, Idle|GAS-IDLE|Inactive.Idle|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
+|Gas-Producer-ShutIn|Gas-Producer-ShutIn|Gas Producer, Shut-in|GAS-SHUT-IN|Inactive.Shutin|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
+|Gas-Producer|Gas-Producer|Gas Producer|GAS-PROD|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
+|OilProducing|OilProducing|Oil Producing|OIL-PROD|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil|Produce|None|None|None|
+|Pilot|Pilot|Pilot|PILOT|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Static|None|Research|None|None|None|
+|Planning|Planning|Planning|PLANNING|Active|Planning|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|None|None|None|None|None|None|
+|Shale-LightOil-Producing|Shale-LightOil-Producing|Shale, Light Oil Producing|OIL-PROD-LIGHT-SHALE|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil.Light, <br>Oil.FineLight, <br>Oil.PremiumLight|Produce|Shale.ShaleOil|None|None|
+|Shale-OilProducing-GasShow|Shale-OilProducing-GasShow|Shale, Oil producing, Gas Show|OIL-PROD-SHALE-GAS-SHOW|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil|Produce|Shale.ShaleOil|Gas|None|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

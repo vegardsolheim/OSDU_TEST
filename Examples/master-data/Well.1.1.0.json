@@ -214,7 +214,7 @@
     "BusinessInterestTechnicalFormerly": true,
     "ConditionID": "namespace:reference-data--WellCondition:Active:",
     "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:SomeUniqueWellStatusSummaryID:",
+    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:",
     "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
     "DefaultVerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
     "VerticalMeasurements": [
@@ -250,7 +250,7 @@
       "BusinessInterestTechnicalFormerly": true,
       "ConditionID": "namespace:reference-data--WellCondition:Active:",
       "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-      "StatusSummaryID": "namespace:reference-data--WellStatusSummary:SomeUniqueWellStatusSummaryID:"
+      "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:"
     },
     "ExtensionProperties": {}
   }

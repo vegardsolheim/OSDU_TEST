@@ -59,6 +59,36 @@
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
+    "PrimaryProductTypeIDs": [
+      "namespace:reference-data--WellProductType:Gas:"
+    ],
+    "SecondaryProductTypeIDs": [
+      "namespace:reference-data--WellProductType:Gas:"
+    ],
+    "TertiaryProductTypeIDs": [
+      "namespace:reference-data--WellProductType:Gas:"
+    ],
+    "ShowProductTypeIDs": [
+      "namespace:reference-data--WellProductType:Gas:"
+    ],
+    "FluidDirectionID": [
+      "namespace:reference-data--WellFluidDirection:DualFlow:"
+    ],
+    "RoleIDs": [
+      "namespace:reference-data--WellRole:Inject.MultipleProducts:"
+    ],
+    "ConditionIDs": [
+      "namespace:reference-data--WellCondition:Active:"
+    ],
+    "LifecyclePhaseIDs": [
+      "namespace:reference-data--FacilityStateType:Closed:"
+    ],
+    "BusinessIntentionIDs": [
+      "namespace:reference-data--WellBusinessIntention:Appraise:"
+    ],
+    "PlayTypeIDs": [
+      "namespace:reference-data--WellPlayType:OilSands.InSitu:"
+    ],
     "ExtensionProperties": {}
   }
 }

@@ -132,6 +132,7 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | RoleID | one |  |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | RoleID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | RoleIDs[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

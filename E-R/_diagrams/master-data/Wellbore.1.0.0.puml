@@ -157,6 +157,11 @@ class "Wellbore" <<master-data>>
    "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    class "WellStatusSummary" <<reference-data>>
    "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
+   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
+   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
