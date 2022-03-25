@@ -7,6 +7,7 @@
 A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Governance Authorities: None
+* **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Example Record QualityDataRuleSet.1.0.0.json](../../Examples/reference-data/QualityDataRuleSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -57,7 +58,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 |data.Name| |string|optional|Name|Name of the data ruleset. For example, QualityDataRuleSet collection 1 for wellbore|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Description| |string|optional|Description|A description of the QualityDataRuleSet.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.DataRules[]_| |_object_|_optional_|_Data Rules_|_The list of QualityDataRule items that this QualityDataRuleSet consists of._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.DataRules[].DataRuleID &rarr; [QualityDataRule](QualityDataRule.1.0.0.md)| |string|optional|Data Rule Id|(No description)|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](QualityDataRule.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.DataRules[].DataRuleID &rarr; [QualityDataRule](QualityDataRule.1.1.0.md)| |string|optional|Data Rule Id|(No description)|<code>^[\w\-\.]+:reference-data\-\-QualityDataRule:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [QualityDataRule](QualityDataRule.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.DataRules[].DataRulePurposeClass &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)| |string|optional|Data Rule Purpose Class|Indicated if the QualityDataRule is required to pass or for information.|<code>^[\w\-\.]+:reference-data\-\-DataRulePurposeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DataRulePurposeType](DataRulePurposeType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
