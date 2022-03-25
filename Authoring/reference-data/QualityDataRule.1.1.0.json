@@ -62,7 +62,7 @@
           "type": "string",
           "title": "Data Rule Dimension Type Identifier",
           "description": "Dimension of the Rule indicating the rule purpose like completeness, validity etc.",
-          "example": "osdu:wks:reference-data--DataRuleDimensionType:Completeness",
+          "example": "partition_id:reference-data--DataRuleDimensionType:Completeness:",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DataRuleDimensionType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }

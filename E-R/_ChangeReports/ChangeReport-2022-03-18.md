@@ -60,7 +60,7 @@
 |&rarr; [`osdu:wks:AbstractProjectActivity:1.0.0`](../abstract/AbstractProjectActivity.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractPropertyType:1.0.0`](../abstract/AbstractPropertyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractQualityMetric:1.0.0`](../abstract/AbstractQualityMetric.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:AbstractQualityMetric:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractQualityMetric:1.1.0`](../abstract/AbstractQualityMetric.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractReferenceLevel:1.0.0`](../abstract/AbstractReferenceLevel.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../abstract/AbstractReferencePropertyType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractReferencePropertyType:1.1.0`](../abstract/AbstractReferencePropertyType.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
@@ -388,7 +388,7 @@
 |&rarr; [`osdu:wks:work-product-component--AquiferInterpretation:1.0.0`](../work-product-component/AquiferInterpretation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--ColumnBasedTable:1.0.0`](../work-product-component/ColumnBasedTable.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.0.0`](../work-product-component/DataQuality.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|`osdu:wks:work-product-component--DataQuality:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](../work-product-component/DataQuality.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--Document:1.0.0`](../work-product-component/Document.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`](../work-product-component/EarthModelInterpretation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product-component--FaultInterpretation:1.0.0`](../work-product-component/FaultInterpretation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -460,8 +460,8 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|`osdu:wks:AbstractQualityMetric:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractQualityMetric:1.1.0`](../abstract/AbstractQualityMetric.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../reference-data/DataRuleDimensionType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRule:1.1.0`](../reference-data/QualityDataRule.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../reference-data/QualityDataRuleSet.2.0.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|`osdu:wks:work-product-component--DataQuality:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](../work-product-component/DataQuality.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|

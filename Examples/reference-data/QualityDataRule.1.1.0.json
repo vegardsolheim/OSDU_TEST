@@ -67,7 +67,7 @@
     "DataRuleCreatedBy": "Example DataRuleCreatedBy",
     "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
     "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
-    "DataRuleDimensionTypeID": "osdu:wks:reference-data--DataRuleDimensionType:Completeness",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Completeness:",
     "ExtensionProperties": {}
   }
 }
