@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-03-25T17:42:08+00:00 UTC**
+**Youngest commit date for all manifests: 2022-03-26T06:01:21+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -216,6 +216,6 @@ There are some interdependencies between different reference value types, which 
 |WellProductType:1.0.0|OPEN|Authoring|43|`45b10f9e`|Committed|&rarr; [WellProductType.1.0.0.xlsx](../Authoring/WellProductType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Product%20Type)|&rarr; [WellProductType.1.0.0.json](reference-data/OPEN/WellProductType.1.0.0.json) [202]|<tt>2022&#8209;03&#8209;14T08:28:08</tt>|
 |WellRole:1.0.0|OPEN|Authoring|15|`45b10f9e`|Committed|&rarr; [WellRole.1.0.0.xlsx](../Authoring/WellRole.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role)|&rarr; [WellRole.1.0.0.json](reference-data/OPEN/WellRole.1.0.0.json) [203]|<tt>2022&#8209;03&#8209;14T08:28:08</tt>|
 |WellSiteProductType:1.0.0|OPEN|Published|6|`817fb433`|Committed|&rarr; [WellSiteProductType.1.0.0.xlsx](../Published/WellSiteProductType.1.0.0.xlsx)|&rarr; [WellSiteProductType.1.0.0.json](reference-data/OPEN/WellSiteProductType.1.0.0.json) [204]|<tt>2022&#8209;01&#8209;10T16:09:15</tt>|
-|WellStatusSummary:1.0.0|LOCAL|Authoring|12|`2aa7ba57`|Committed|&rarr; [WellStatusSummary.1.0.0.xlsx](../Authoring/WellStatusSummary.1.0.0.xlsx)|&rarr; [WellStatusSummary.1.0.0.json](reference-data/LOCAL/WellStatusSummary.1.0.0.json) [205]|<tt>2022&#8209;03&#8209;25T17:42:08</tt>|
+|WellStatusSummary:1.0.0|LOCAL|Authoring|12|`4f356a15`|Committed|&rarr; [WellStatusSummary.1.0.0.xlsx](../Authoring/WellStatusSummary.1.0.0.xlsx)|&rarr; [WellStatusSummary.1.0.0.json](reference-data/LOCAL/WellStatusSummary.1.0.0.json) [205]|<tt>2022&#8209;03&#8209;26T06:01:21</tt>|
 |WellboreTrajectoryType:1.0.0|OPEN|Authoring|12|`45b10f9e`|Committed|&rarr; [WellboreTrajectoryType.1.0.0.xlsx](../Authoring/WellboreTrajectoryType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=%20Profile%20Type)|&rarr; [WellboreTrajectoryType.1.0.0.json](reference-data/OPEN/WellboreTrajectoryType.1.0.0.json) [206]|<tt>2022&#8209;03&#8209;14T08:28:08</tt>|
 |WordFormatType:1.0.0|OPEN|Published|13|`38615b34`|Committed|&rarr; [WordFormatType.1.0.0.xlsx](../Published/WordFormatType.1.0.0.xlsx)|&rarr; [WordFormatType.1.0.0.json](reference-data/OPEN/WordFormatType.1.0.0.json) [207]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
