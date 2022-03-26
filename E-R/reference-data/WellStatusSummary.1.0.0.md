@@ -112,18 +112,18 @@ Identifies the status of a well component in a way that may combine and-or summa
 
 |`id` with prefix `namespace:reference-data--WellStatusSummary:`|Code|Name|NameAlias[].AliasName|ConditionIDs[]|LifecyclePhaseIDs[]|Source|CommitDate|FluidDirectionID[]|PrimaryProductTypeIDs[]|RoleIDs[]|PlayTypeIDs[]|ShowProductTypeIDs[]|BusinessIntentionIDs[]|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Drilling|Drilling|Drilling|DRILLING|Active|Constructing|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|None|None|None|None|None|None|
-|Gas-Injector-Extend|Gas-Injector-Extend|Gas Injector, Extend|GAS-INJ-EXT|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|Extend|
-|Gas-Injector-UnderDevelopment|Gas-Injector-UnderDevelopment|Gas Injector, under Development|GAS-INJ-DEV|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|Develop|
-|Gas-Injector|Gas-Injector|Gas Injector|GAS-INJ|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Inflow|Gas|Inject|None|None|None|
-|Gas-Producer-Idle|Gas-Producer-Idle|Gas Producer, Idle|GAS-IDLE|Inactive.Idle|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
-|Gas-Producer-ShutIn|Gas-Producer-ShutIn|Gas Producer, Shut-in|GAS-SHUT-IN|Inactive.Shutin|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
-|Gas-Producer|Gas-Producer|Gas Producer|GAS-PROD|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Gas|Produce|None|None|None|
-|OilProducing|OilProducing|Oil Producing|OIL-PROD|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil|Produce|None|None|None|
-|Pilot|Pilot|Pilot|PILOT|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Static|None|Research|None|None|None|
-|Planning|Planning|Planning|PLANNING|Active|Planning|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|None|None|None|None|None|None|
-|Shale-LightOil-Producing|Shale-LightOil-Producing|Shale, Light Oil Producing|OIL-PROD-LIGHT-SHALE|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil.Light, <br>Oil.FineLight, <br>Oil.PremiumLight|Produce|Shale.ShaleOil|None|None|
-|Shale-OilProducing-GasShow|Shale-OilProducing-GasShow|Shale, Oil producing, Gas Show|OIL-PROD-SHALE-GAS-SHOW|Active|Operating|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 2aa7ba57.|2022-03-25T18:42:08+01:00|Outflow|Oil|Produce|Shale.ShaleOil|Gas|None|
+|Drilling|Drilling|Drilling|DRILLING|WellCondition:Active:|FacilityStateType:Constructing:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|None|None|None|None|None|None|
+|Gas-Injector-Extend|Gas-Injector-Extend|Gas Injector, Extend|GAS-INJ-EXT|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellRole:Inject:|None|None|WellBusinessIntention:Extend:|
+|Gas-Injector-UnderDevelopment|Gas-Injector-UnderDevelopment|Gas Injector, under Development|GAS-INJ-DEV|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellRole:Inject:|None|None|WellBusinessIntention:Develop:|
+|Gas-Injector|Gas-Injector|Gas Injector|GAS-INJ|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Inflow:|WellProductType:Gas:|WellRole:Inject:|None|None|None|
+|Gas-Producer-Idle|Gas-Producer-Idle|Gas Producer, Idle|GAS-IDLE|WellCondition:Inactive.Idle:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellRole:Produce:|None|None|None|
+|Gas-Producer-ShutIn|Gas-Producer-ShutIn|Gas Producer, Shut-in|GAS-SHUT-IN|WellCondition:Inactive.Shutin:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellRole:Produce:|None|None|None|
+|Gas-Producer|Gas-Producer|Gas Producer|GAS-PROD|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Gas:|WellRole:Produce:|None|None|None|
+|OilProducing|OilProducing|Oil Producing|OIL-PROD|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellRole:Produce:|None|None|None|
+|Pilot|Pilot|Pilot|PILOT|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Static:|None|WellRole:Research:|None|None|None|
+|Planning|Planning|Planning|PLANNING|WellCondition:Active:|FacilityStateType:Planning:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|None|None|None|None|None|None|
+|Shale-LightOil-Producing|Shale-LightOil-Producing|Shale, Light Oil Producing|OIL-PROD-LIGHT-SHALE|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Oil.Light:, <br>WellProductType:Oil.FineLight:, <br>WellProductType:Oil.PremiumLight:|WellRole:Produce:|WellPlayType:Shale.ShaleOil:|None|None|
+|Shale-OilProducing-GasShow|Shale-OilProducing-GasShow|Shale, Oil producing, Gas Show|OIL-PROD-SHALE-GAS-SHOW|WellCondition:Active:|FacilityStateType:Operating:|Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 4f356a15.|2022-03-26T07:01:21+01:00|WellFluidDirection:Outflow:|WellProductType:Oil:|WellRole:Produce:|WellPlayType:Shale.ShaleOil:|WellProductType:Gas:|None|
 
 
  
@@ -139,6 +139,14 @@ Identifies the status of a well component in a way that may combine and-or summa
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | StatusSummaryID | one |  |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | StatusSummaryID | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellStatusSummary
+ 
+![WellStatusSummary.1.0.0](../_diagrams/reference-data/WellStatusSummary.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
