@@ -520,3 +520,9 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 
 # Snapshot 2022-03-18 (towards M12)
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
+1. **Earth Modeling/Reservoir**<br>
+   Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
+   the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
+   following new types are introduced:
+   1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
+   2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.

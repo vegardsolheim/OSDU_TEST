@@ -183,6 +183,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | ReservoirCompartmentUnits[].RockFluidUnitIDs[] | many (as array) |  |
 | Referred to by | [RockFluidOrganizationInterpretation.1.0.0](RockFluidOrganizationInterpretation.1.0.0.md) | MemberIDs[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
