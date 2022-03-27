@@ -1,5 +1,5 @@
 {
-  "id": "partition-id:work-product-component--RockSampleAnalysis:dd76cf6c-226f-5636-ad1b-1ca0f8249cc8",
+  "id": "partition-id:work-product-component--RockSampleAnalysis:KK1-Core1-10A",
   "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
   "meta": [
     {
@@ -174,7 +174,6 @@
       {
         "Conditions": {
           "Pressure": 1280,
-          "Temperature": 12345.6,
           "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
           "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
           "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
@@ -190,7 +189,7 @@
           {
             "RemarkID": "Remark 1",
             "Remark": "Mounted",
-            "RemarkSource": "Kentish Knock South 1 Completion Report"
+            "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
           }
         ]
       }

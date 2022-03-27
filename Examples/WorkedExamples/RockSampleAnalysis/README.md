@@ -1177,7 +1177,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 
 ## Rock Sample Analyses
 
-### RCA of Plug 10A
+### RCA for Plug 10A
 
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
 stress conditions.
@@ -1228,7 +1228,6 @@ stress conditions.
       {
         "Conditions": {
           "Pressure": 1280,
-          "Temperature": 12345.6,
           "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
           "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
           "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
@@ -1244,7 +1243,52 @@ stress conditions.
           {
             "RemarkID": "Remark 1",
             "Remark": "Mounted",
-            "RemarkSource": "Kentish Knock South 1 Completion Report"
+            "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
+          }
+        ]
+      }
+    ]
+  }
+}
+````
+
+</details>
+
+[Back to TOC](#TOC)
+
+### RCA for SidewallCore Sample 22
+
+Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
+
+<details>
+
+<summary markdown="span">RCA for Sidewall Core Sample 22, 1280 psi</summary>
+
+<OsduImportJSON>[RCA for Sidewall Core Sample 22 (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.RCAMeasurements[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RCAMeasurements": [
+      {
+        "Conditions": {
+          "Pressure": 1280,
+          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
+          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
+          "OtherConditions": []
+        },
+        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
+        "Permeability": 2160.0,
+        "Porosity": 34.5,
+        "GrainDensity": 2.621,
+        "OtherMeasurements": [],
+        "AnalysisRemarks": [
+          {
+            "RemarkID": "Remark 1",
+            "Remark": "Mounted",
+            "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
           }
         ]
       }
