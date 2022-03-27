@@ -36,7 +36,56 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "Analyses[0].AnalysisSpecifications[0].SpecificationQuantity"
+        "VerticalMeasurement.VerticalMeasurement",
+        "TopDepth",
+        "BottomDepth",
+        "RCAMeasurements[0].Conditions.OtherConditions[0].SpecificationQuantity",
+        "RCAMeasurements[0].OtherMeasurements[0].SpecificationQuantity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "Pa",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "propertyNames": [
+        "RCAMeasurements[].Conditions.Pressure"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "K",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "propertyNames": [
+        "RCAMeasurements[].Conditions.Temperature"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "TD[API]",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"TD[API]\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:TD%5BAPI%5D:",
+      "propertyNames": [
+        "RCAMeasurements[].Permeability"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
+      "propertyNames": [
+        "RCAMeasurements[].Porosity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg/m3",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "propertyNames": [
+        "RCAMeasurements[].GrainDensity"
       ]
     }
   ],
@@ -267,29 +316,55 @@
       }
     ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "CoringIDs": [
-      "namespace:master-data--Coring:SomeUniqueCoringID:"
-    ],
-    "RockSampleIDs": [
-      "namespace:master-data--RockSample:SomeUniqueRockSampleID:"
-    ],
-    "RockSampleNames": [
-      "Example RockSampleNames"
-    ],
+    "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
+    "RockSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
+    "RockSampleName": "Example RockSampleName",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurement": 12345.6,
+      "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+      "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
+      "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+      "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+      "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+    },
     "AnalysisDate": "2020-02-13T09:13:15.55Z",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
-    "DepthUOM": "namespace:reference-data--UnitOfMeasure:m:",
-    "RockSampleCount": 12345.6,
-    "Analyses": [
+    "DepthShiftsID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "RCAMeasurements": [
       {
-        "AnalysisDescription": "Example AnalysisDescription",
-        "AnalysisTypeID": "namespace:reference-data--RockSampleAnalysisType:GRAINDEN:",
+        "Conditions": {
+          "Pressure": 12345.6,
+          "Temperature": 12345.6,
+          "AnalysisMethodTypeID": "namespace:reference-data--RockSampleAnalysisType:GRAINDEN:",
+          "SaturatingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "DisplacingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "PressureMeasurementTypeID": "namespace:reference-data--PressureMeasurementType:AMB:",
+          "OtherConditions": [
+            {
+              "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+              "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+              "SpecificationQuantity": 12345.6,
+              "SpecificationDate": "2020-02-13",
+              "SpecificationDateTime": "2020-02-13T09:13:15.55Z",
+              "SpecificationIndicator": true,
+              "SpecificationText": "Example SpecificationText",
+              "SpecificationTime": "2020-02-13",
+              "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+              "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
+            }
+          ]
+        },
         "AnalysisMethodTypeID": "namespace:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "SaturatingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
-        "DisplacingFluidTypeID": "namespace:reference-data--RockSampleAnalysisFluidType:AIR:",
-        "PressureMeasurementTypeID": "namespace:reference-data--PressureMeasurementType:AMB:",
-        "AnalysisSpecifications": [
+        "Permeability": 12345.6,
+        "Porosity": 12345.6,
+        "GrainDensity": 12345.6,
+        "OtherMeasurements": [
           {
             "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
             "TerminationDateTime": "2020-02-13T09:13:15.55Z",
@@ -302,10 +377,16 @@
             "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
             "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
           }
+        ],
+        "AnalysisRemarks": [
+          {
+            "RemarkID": "Example Remark ID",
+            "Remark": "Example Remark",
+            "RemarkSource": "Example Remark Source"
+          }
         ]
       }
     ],
-    "DepthShifts": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ExtensionProperties": {}
   }
 }

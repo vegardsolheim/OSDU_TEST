@@ -108,10 +108,18 @@ class "RockSampleAnalysis" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
-   "RockSampleAnalysis" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "RockSampleAnalysis" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
+   class "VerticalMeasurementPath" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
+   class "VerticalMeasurementSource" <<reference-data>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
+   class "WellboreTrajectory" <<work-product-component>>
+   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
+   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    class "Wellbore" <<master-data>>
-   "RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
+   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"
@@ -136,21 +144,10 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
-   abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
-   class "VerticalMeasurementPath" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
-   class "VerticalMeasurementSource" <<reference-data>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementSource" : "VerticalMeasurementSourceID"
-   class "WellboreTrajectory" <<work-product-component>>
-   "AbstractFacilityVerticalMeasurement" --> "1" "WellboreTrajectory" : "WellboreTVDTrajectoryID"
-   "WellboreTrajectory" *-- "1" "AbstractWPCGroupType" : "allOf"
-   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
-   "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -164,8 +161,11 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "RockSampleAnalysis" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "RockSampleAnalysis" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
    class "Coring" <<master-data>>
-   "RockSampleAnalysis" --> "*" "Coring" : "CoringIDs[]"
+   "RockSampleAnalysis" --> "1" "Coring" : "CoringID"
    "Coring" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProjectActivity" <<abstract>>
    "Coring" *-- "1" "AbstractProjectActivity" : "allOf"
@@ -210,7 +210,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "WellLog" --> "1" "Organisation" : "CompanyID"
    "WellLog" *-- "1" "AbstractFacilityVerticalMeasurement" : "SeismicReferenceElevation"
    class "RockSample" <<master-data>>
-   "RockSampleAnalysis" --> "*" "RockSample" : "RockSampleIDs[]"
+   "RockSampleAnalysis" --> "1" "RockSample" : "RockSampleID"
    "RockSample" *-- "1" "AbstractMaster" : "allOf"
    "RockSample" --> "1" "Wellbore" : "WellboreID"
    "RockSample" --> "1" "Coring" : "CoringID"
@@ -224,9 +224,10 @@ class "RockSampleAnalysis" <<work-product-component>>
    "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
    "AbstractSampleStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "RockSample" --> "1" "Organisation" : "SampleOwnerID"
-   "RockSampleAnalysis" --> "1" "UnitOfMeasure" : "DepthUOM"
-   "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "Analyses[].AnalysisSpecifications[].UnitOfMeasureID"
-   "RockSampleAnalysis" --> "1" "WellLog" : "DepthShifts"
+   "RockSampleAnalysis" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
+   "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].Conditions.OtherConditions[].UnitOfMeasureID"
+   "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

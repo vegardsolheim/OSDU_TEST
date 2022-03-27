@@ -10448,7 +10448,8 @@
   "RockSampleAnalysis.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "RockSampleAnalysis",
     "group": "work-product-component",
@@ -10482,80 +10483,94 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "CoringIDs[]",
+        "cardinality": "1",
+        "name": "CoringID",
         "targetEntity": "Coring",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "RockSampleIDs[]",
+        "cardinality": "1",
+        "name": "RockSampleID",
         "targetEntity": "RockSample",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "1",
-        "name": "DepthUOM",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].AnalysisTypeID",
+        "name": "RCAMeasurements[].Conditions.AnalysisMethodTypeID",
         "targetEntity": "RockSampleAnalysisType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].AnalysisMethodTypeID",
-        "targetEntity": "RockSampleAnalysisMethodType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Analyses[].SaturatingFluidTypeID",
+        "name": "RCAMeasurements[].Conditions.SaturatingFluidTypeID",
         "targetEntity": "RockSampleAnalysisFluidType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].DisplacingFluidTypeID",
+        "name": "RCAMeasurements[].Conditions.DisplacingFluidTypeID",
         "targetEntity": "RockSampleAnalysisFluidType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].PressureMeasurementTypeID",
+        "name": "RCAMeasurements[].Conditions.PressureMeasurementTypeID",
         "targetEntity": "PressureMeasurementType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].AnalysisSpecifications[].UnitOfMeasureID",
+        "name": "RCAMeasurements[].Conditions.OtherConditions[].UnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "Analyses[].AnalysisSpecifications[].ParameterTypeID",
+        "name": "RCAMeasurements[].Conditions.OtherConditions[].ParameterTypeID",
         "targetEntity": "ParameterType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "DepthShifts",
-        "targetEntity": "WellLog",
-        "targetGroup": "work-product-component",
+        "cardinality": "*",
+        "name": "RCAMeasurements[].AnalysisMethodTypeID",
+        "targetEntity": "RockSampleAnalysisMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
+        "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]

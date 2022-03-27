@@ -4,28 +4,173 @@
 
 # Rock Sample Analysis, Kentish Knock South 1
 
+## File and Document
+
 The examples are built based on the [Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf](https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf)
-located int the Petrophysics work-stream repository in the OSDU Member GitLab.
+located int the Petrophysics work-stream repository in the OSDU Member GitLab. The document itself is represented by a 
+generic `work-product-component--Document` referring to a `dataset--File.Generic` as PDF.
+
+<details>
+
+<summary markdown="span">Completion Report, <code>dataset--File.Generic</code> example.</summary>
+
+<OsduImportJSON>[Generic File (PDF), Full record](./dataset/File.Generic-KKS1-Report.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Kentish Knock South 1, Initial Well Completion Report Carnarvon Basin: WA-365-P (R1)",
+    "Description": "Compiled By: Reservoir Management Services; Document ID: ABU130500045; Issue Date: 2013-07-30.",
+    "TotalSize": "111433500",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:application%2Fpdf:",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://chevron-data/wcr/Carnarvon/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf",
+        "PreloadFilePath": "https://gitlab.opengroup.org/osdu/subcommittees/data-def/projects/Petrophysics/docs/-/blob/master/Design%20Documents/Kentish%20Knock%20South%201%20-%20Example%20Well/Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf",
+        "Name": "Kentish_Knock_South_1_WCR_Basic_Data_Rev_0.pdf",
+        "FileSize": "111433500"
+      }
+    }
+  }
+}
+```
+</details>
+
+
+<details>
+
+<summary markdown="span">Completion Report, <code>work-product-component--Document</code> example.</summary>
+
+<OsduImportJSON>[Document WPC, Full record](./work-product-component/Document-CompletionReport-KKS1.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "Datasets": [
+      "partition-id:dataset--File.Generic:WellCompletionReport-KentishKnockSouth1-WA-365-P--R1:"
+    ],
+    "Artefacts": [],
+    "Name": "Kentish Knock South 1, Initial Well Completion Report Carnarvon Basin: WA-365-P (R1)",
+    "Description": "Document ID: ABU130500045 Rev 0",
+    "CreationDateTime": "2020-02-13T09:13:15.55Z",
+    "Tags": [
+      "Example Tags"
+    ],
+    "SpatialPoint": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::28349_EPSG::1150:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"28349001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"28349\"},\"name\":\"GDA_1994_MGA_Zone_49\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"GDA_1994_MGA_Zone_49\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",10000000.0],PARAMETER[\\\"Central_Meridian\\\",111.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",28349]]\"},\"name\":\"GDA94 * EPSG-Aus / Map Grid of Australia zone 49 [28349,1150]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1150\"},\"name\":\"GDA_1994_To_WGS_1984\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"GDA_1994_To_WGS_1984\\\",GEOGCS[\\\"GCS_GDA_1994\\\",DATUM[\\\"D_GDA_1994\\\",SPHEROID[\\\"GRS_1980\\\",6378137.0,298.257222101]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",0.0],PARAMETER[\\\"Y_Axis_Translation\\\",0.0],PARAMETER[\\\"Z_Axis_Translation\\\",0.0],PARAMETER[\\\"X_Axis_Rotation\\\",0.0],PARAMETER[\\\"Y_Axis_Rotation\\\",0.0],PARAMETER[\\\"Z_Axis_Rotation\\\",0.0],PARAMETER[\\\"Scale_Difference\\\",0.0],OPERATIONACCURACY[3.2],AUTHORITY[\\\"EPSG\\\",1150]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                689960.85,
+                7811747.53
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                112.81324757107716,
+                -19.7808907610266
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from GDA_1994_MGA_Zone_49 to GCS_GDA_1994; 1 points converted",
+        "transformation GCS_GDA_1994 to GCS_WGS_1984 using GDA_1994_To_WGS_1984; 1 points successfully transformed"
+      ]
+    },
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:3298:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Basin:Carnarvon:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:PassiveMargin:"
+      },
+      {
+        "BasinID": "partition-id:master-data--Field:Gorgon:",
+        "GeoTypeID": "Field"
+      }
+    ],
+    "SubmitterName": "Chevron Australia Pty Ltd",
+    "BusinessActivities": [
+      "Drilling"
+    ],
+    "AuthorIDs": [
+      "Daniel van der Aa",
+      "Phil Allen"
+    ],
+    "LineageAssertions": [
+      {
+        "ID": "partition-id:master-data--Wellbore:KKS1:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      },
+      {
+        "ID": "partition-id:master-data--Coring:KKS1-Core-1:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      },
+      {
+        "ID": "partition-id:master-data--Coring:KKS1-Core-2:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      },
+      {
+        "ID": "partition-id:master-data--Coring:KKS1-Core-3:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      },
+      {
+        "ID": "partition-id:master-data--Coring:KKS1-SidewallCoring-1-26:",
+        "LineageRelationshipType": "partition-id:reference-data--LineageRelationshipType:Reference:"
+      }
+    ],
+    "DocumentTypeID": "partition-id:reference-data--DocumentType:CompletionReport:",
+    "NumberOfPages": 1082,
+    "SubTitle": "Document ID: ABU130500045 Rev 0",
+    "DocumentSubject": "Kentish Knock South 1 Initial Well Completion Report",
+    "DatePublished": "2013-07-30",
+    "DocumentLanguage": "English",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
 
 ![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
 
-## Example records
-
-### Well
+## Well
 
 &rarr; [`master-data--Well` record](./master-data/well-kks1.json) with surface location from report page 217.
 
-### Wellbore
+## Wellbore
 
 &rarr; [`master-data--Wellbore` record](./master-data/wellbore-kks1.json) with bottom hole location from report page 12.
 
-### Cores
+## Cores
 
 Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
 by the root property name `ConventionalCoring` versus `SidewallCoring`.
 
-#### Vertical References and Depths
+### Vertical References and Depths
 
 The schema does not qualify the kind of depth in the property names, e.g. `TopDepth`, `BottomDepth`. The details are
 defined with the `data.VerticalMeasurement` property. In this structure the `VerticalMeasurementPathID` (typically `MD`
@@ -62,8 +207,8 @@ Translated this means:
    depth (`"VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:"`)
 4. It is good practice summarising this in the `VerticalMeasurementDescription` for human consumption.
 
-#### Conventional Cores
-##### Core 1
+### Conventional Cores
+#### Core 1
 
 &rarr; [`master-data--Coring` Core 1](./master-data/Core-kks1-1.json) report page 182 with sections from core inventory page 466.
 
@@ -214,7 +359,7 @@ Translated this means:
 
 </details>
 
-##### Core 2
+#### Core 2
 
 &rarr; [`master-data--Coring` Core 2](./master-data/Core-kks1-2.json) report page 193 with sections from core inventory page 465.
 
@@ -255,7 +400,7 @@ Translated this means:
 
 </details>
 
-##### Core 3
+#### Core 3
 
 &rarr; [`master-data--Coring` Core 3](./master-data/Core-kks1-3.json) report page 204 with sections from core inventory page 465, 466.
 
@@ -313,7 +458,7 @@ Translated this means:
 
 [Back to TOC](#TOC)
 
-#### Sidewall Cores
+### Sidewall Cores
 
 Sidewall cores have a distinctly different detailed structure. Instead of `data.ConventionalCoring.CoreSections[]`,
 `data.SidewallCoring.SidewallCores[]` are used. In the following example we use the sidewall core descriptions, page
@@ -385,6 +530,12 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
 ```
 </details>
 
+### Activity Usage
+
+#### Activity Behaviour
+
+This example demonstrates flexible model extension to capture 'activity' parameters.
+
 <details>
 
 <summary markdown="span">Sidewall Coring, Activity <code>Parameters[]</code> example.</summary>
@@ -413,6 +564,9 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
 ```
 </details>
 
+#### Activity Template 
+
+Activity templates organise the 'activity' extensions by defining well-known parameters and possibly defaults.
 <details>
 
 <summary markdown="span">Sidewall Coring, TemplateActivity <code>Parameters[]</code> example.</summary>
@@ -452,11 +606,11 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
 
 [Back to TOC](#TOC)
 
-### RockSamples
+## RockSamples
 
 In total 113 plugs were cut from the core slabs (see page 26 of the report).
 
-#### Plug 10A
+### Plug 10A
 
 Please refer to the Core schema [documentation master-data--RockSample:1.0.0](../../../E-R/master-data/RockSample.1.0.0.md). 
 
@@ -558,7 +712,7 @@ and `BottomDepth` are set to the same value.
 
 </details>
 
-#### Sidewall Core Sample
+### Sidewall Core Sample
 
 In the report on page 597 the sidewall cores are described and page 634 has the routine core analysis. the following
 example record describes one (sample 22) of the 26 samples taken. Sidewall core samples are represented using the 
@@ -659,7 +813,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
 </details>
 
 
-#### Cuttings Samples (2415-2431)
+### Cuttings Samples (2415-2431)
 
 Here an example record for cuttings samples. The details are found in the KKS1 report page 18 and 661. There are four
 worked example records for the interval 2415 to 2431 m. The samples are numbered, with 65 previous samples, starting at
@@ -1018,5 +1172,88 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 ```
 
 </details>
+
+[Back to TOC](#TOC)
+
+## Rock Sample Analyses
+
+### RCA of Plug 10A
+
+RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
+stress conditions.
+
+<details>
+
+<summary markdown="span">RCA for Plug 10A, 800 psi</summary>
+
+<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RCAMeasurements[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RCAMeasurements": [
+      {
+        "Conditions": {
+          "Pressure": 800,
+          "Temperature": 12345.6,
+          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
+          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
+          "OtherConditions": []
+        },
+        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
+        "Permeability": 4410.0,
+        "Porosity": 35.7,
+        "GrainDensity": 2.643,
+        "OtherMeasurements": []
+      }
+    ]
+  }
+}
+````
+
+</details>
+
+<details>
+
+<summary markdown="span">RCA for Plug 10A, 1280 psi</summary>
+
+<OsduImportJSON>[RCA for Plug 10A (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RCAMeasurements[1])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RCAMeasurements": [
+      {
+        "Conditions": {
+          "Pressure": 1280,
+          "Temperature": 12345.6,
+          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
+          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
+          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
+          "OtherConditions": []
+        },
+        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
+        "Permeability": 4340.0,
+        "Porosity": 35.4,
+        "GrainDensity": 2.643,
+        "OtherMeasurements": [],
+        "AnalysisRemarks": [
+          {
+            "RemarkID": "Remark 1",
+            "Remark": "Mounted",
+            "RemarkSource": "Kentish Knock South 1 Completion Report"
+          }
+        ]
+      }
+    ]
+  }
+}
+````
+
+</details>
+
 
 [Back to TOC](#TOC)
