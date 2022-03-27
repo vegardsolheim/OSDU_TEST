@@ -38,7 +38,7 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
 
 <summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which is a facility) containing <code>AbstractFacility</code> schema fragment:</summary>
 
-<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -47,28 +47,28 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
     "NameAliases": [
       {
         "AliasName": "L15-FA-103",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:WELL_NAME:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:WELL_NAME:"
       },
       {
         "AliasName": "8816",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
       }
     ],
     "GeoContexts": [
       {
-        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:Netherlands:",
-        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:Country:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:Netherlands:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Country:"
       },
       {
-        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
-        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
       }
     ],
     "SpatialLocation": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
         "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "features": [
           {
@@ -86,25 +86,25 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
       }
     },
     "FacilityID": "L15-FA-103",
-    "FacilityTypeID": "partition_id:reference-data--FacilityType:Well:",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
-        "FacilityOperatorOrganisationID": "partition_id:master-data--Organisation:NAM:"
+        "FacilityOperatorOrganisationID": "partition-id:master-data--Organisation:NAM:"
       }
     ],
-    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
     "FacilityStates": [
       {
-        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
       }
     ],
     "FacilityEvents": [
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:SPUD:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:SPUD:",
         "EffectiveDateTime": "1992-10-04T00:00:00"
       },
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:DRILLING%20FINISH:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:DRILLING%20FINISH:",
         "EffectiveDateTime": "1992-11-06T00:00:00"
       }
     ],
@@ -113,10 +113,10 @@ In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pu
       {
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
   }
@@ -182,10 +182,10 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
       ],
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundCRS.SLB.32021.15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:VerticalCRS.EPSG.5773:",
-        "persistableReferenceCrs": "{\"lateBoundCRS\":{\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.1833333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.4833333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.6666666666667],UNIT[\\\"Foot_US\\\",0.304800609601219],AUTHORITY[\\\"EPSG\\\",32021]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"type\":\"LBC\"},\"singleCT\":{\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],AUTHORITY[\\\"EPSG\\\",15851]]\",\"ver\":\"PE_10_3_1\",\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"type\":\"ST\"},\"ver\":\"PE_10_3_1\",\"name\":\"NAD27 * OGP-Usa Conus / North Dakota South [32021,15851]\",\"authCode\":{\"auth\":\"SLB\",\"code\":\"32021079\"},\"type\":\"EBC\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5773\"},\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"name\":\"EGM96_Geoid\",\"wkt\":\"VERTCS[\\\"EGM96_Geoid\\\",VDATUM[\\\"EGM96_Geoid\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5773]]\"}",
+        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
         "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "features": [
           {
@@ -478,7 +478,7 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
 
 <summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which Group Type is master-data) containing <code>AbstractMaster</code> schema fragment:</summary>
 
-<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/master-data/Well.8816.2.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.2.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -487,28 +487,28 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
     "NameAliases": [
       {
         "AliasName": "L15-FA-103",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:WELL_NAME:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:WELL_NAME:"
       },
       {
         "AliasName": "8816",
-        "AliasNameTypeID": "partition_id:reference-data--AliasNameType:UWI:"
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
       }
     ],
     "GeoContexts": [
       {
-        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:Netherlands:",
-        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:Country:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:Netherlands:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Country:"
       },
       {
-        "GeoPoliticalEntityID": "partition_id:master-data--GeoPoliticalEntity:L15:",
-        "GeoTypeID": "partition_id:reference-data--GeoPoliticalEntityType:BlockID:"
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
       }
     ],
     "SpatialLocation": {
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23031001:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_3_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_3_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_3_1\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
         "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
         "features": [
           {
@@ -546,25 +546,25 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
       ]
     },
     "FacilityID": "L15-FA-103",
-    "FacilityTypeID": "partition_id:reference-data--FacilityType:Well:",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
     "FacilityOperators": [
       {
-        "FacilityOperatorOrganisationID": "partition_id:master-data--Organisation:NAM:"
+        "FacilityOperatorOrganisationID": "partition-id:master-data--Organisation:NAM:"
       }
     ],
-    "OperatingEnvironmentID": "partition_id:reference-data--OperatingEnvironment:OFF:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
     "FacilityStates": [
       {
-        "FacilityStateTypeID": "partition_id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
       }
     ],
     "FacilityEvents": [
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:SPUD:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:SPUD:",
         "EffectiveDateTime": "1992-10-04T00:00:00"
       },
       {
-        "FacilityEventTypeID": "partition_id:reference-data--FacilityEventType:DRILLING%20FINISH:",
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:DRILLING%20FINISH:",
         "EffectiveDateTime": "1992-11-06T00:00:00"
       }
     ],
@@ -573,10 +573,10 @@ In a Proposal Excel workbook, select `master-data` in the Group Type pull down m
       {
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:RT:",
-        "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:M:",
-        "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
   }
@@ -634,37 +634,37 @@ at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abst
 
 <summary markdown="span">Example of .json schema record of WellboreTrajectory.8816.raw (which Group Type is work-product-component) containing <code>AbstractWPCGroupType</code> schema fragment:</summary>
 
-<OsduImportJSON>[WellboreTrajectory.8816.raw, Full record](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/work-product-component/WellboreTrajectory.8816.raw.1.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[WellboreTrajectory.8816.raw, Full record](../../Examples/WorkedExamples/WellboreTrajectory/work-product-component/WellboreTrajectory.8816.raw.1.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "ResourceSecurityClassification": "partition_id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Name": "8816.csv",
     "Description": "Wellbore Trajectory; the column with name HorizontalCRS contains the EPSG code for the 'grid', in which the column Azimuth is computed.",
     "Datasets": [
-      "partition_id:dataset--File.Generic.CSV:7dee8cae-886a-4c68-b520-4eb26546e0cb:"
+      "partition-id:dataset--File.Generic.CSV:7dee8cae-886a-4c68-b520-4eb26546e0cb:"
     ],
     "WellboreID": "partition-id:master-data--Wellbore:8816:",
     "TopDepthMeasuredDepth": 22.0,
     "BaseDepthMeasuredDepth": 2790.0,
-    "AzimuthReferenceType": "partition_id:reference-data--AzimuthReferenceType:GridNorth:",
-    "ProjectedCRSID": "partition_id:reference-data--CoordinateReferenceSystem:BoundCRS::OSDU::23095001:",
+    "AzimuthReferenceType": "partition-id:reference-data--AzimuthReferenceType:GridNorth:",
+    "ProjectedCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23095_EPSG::1133:",
     "VerticalMeasurement": {},
     "AvailableTrajectoryStationProperties": [
       {
-        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:MD:",
-        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:m:",
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:MD:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:m:",
         "Name": "MeasuredDepth"
       },
       {
-        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
-        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
         "Name": "Azimuth"
       },
       {
-        "TrajectoryStationPropertyTypeID": "partition_id:reference-data--TrajectoryStationPropertyType:Inclination:",
-        "StationPropertyUnitID": "partition_id:reference-data--UnitOfMeasure:dega:",
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:Inclination:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
         "Name": "Inclination"
       },
       {
@@ -875,7 +875,7 @@ In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down 
 
 <summary markdown="span">Example of .json schema record of "NPD-LithoChartNorthSea" PNG image file (which Group Type is dataset/File) containing <code>AbstractFile</code> schema fragment:</summary>
 
-<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage.1.0.0/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
 
 ```json
 {

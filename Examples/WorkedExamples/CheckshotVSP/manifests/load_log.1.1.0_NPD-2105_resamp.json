@@ -4,7 +4,7 @@
     "WorkProduct": {
       "kind": "osdu:wks:work-product--WorkProduct:1.0.0",
       "data": {
-        "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
+        "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Components": [
           "surrogate-key:wpc-1"
         ],
@@ -33,7 +33,7 @@
             "kind": "Unit",
             "name": "m",
             "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-            "unitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
+            "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "propertyNames": [
               "TopMeasuredDepth",
               "BottomMeasuredDepth",
@@ -45,14 +45,14 @@
           }
         ],
         "data": {
-          "ResourceSecurityClassification": "osdu:reference-data--ResourceSecurityClassification:RESTRICTED:",
+          "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Datasets": [
             "surrogate-key:file-1"
           ],
           "Name": "checkshot_resamp_15_0_19_SR.data.csv",
           "Description": "Time Depth curve from resampled and smoothed checkshots",
-          "WellboreID": "osdu:master-data--Wellbore:NPD-2105:",
-          "WellLogTypeID": "osdu:reference-data--LogType:Raw:",
+          "WellboreID": "partition-id:master-data--Wellbore:NPD-2105:",
+          "WellLogTypeID": "partition-id:reference-data--LogType:Raw:",
           "TopMeasuredDepth": 0.0,
           "BottomMeasuredDepth": 2905.0,
           "LogSource": "Statoil",
@@ -62,12 +62,12 @@
               "IsProcessed": true,
               "TopDepth": 0.0,
               "BaseDepth": 2905.0,
-              "DepthUnit": "osdu:reference-data--UnitOfMeasure:m:",
-              "CurveUnit": "osdu:reference-data--UnitOfMeasure:m:",
+              "DepthUnit": "partition-id:reference-data--UnitOfMeasure:m:",
+              "CurveUnit": "partition-id:reference-data--UnitOfMeasure:m:",
               "Mnemonic": "TVD",
-              "LogCurveTypeID": "osdu:reference-data--LogCurveType:TVD:",
-              "LogCurveMainFamilyID": "osdu:reference-data--LogCurveMainFamily:Depth:",
-              "LogCurveFamilyID": "osdu:reference-data--LogCurveFamily:TVD:",
+              "LogCurveTypeID": "partition-id:reference-data--LogCurveType:TVD:",
+              "LogCurveMainFamilyID": "partition-id:reference-data--LogCurveMainFamily:Depth:",
+              "LogCurveFamilyID": "partition-id:reference-data--LogCurveFamily:TVD:",
               "NumberOfColumns": 1
             },
             {
@@ -88,14 +88,14 @@
           "SamplingInterval": 20.0,
           "SamplingStart": 0.0,
           "SamplingStop": 2905.0,
-          "SamplingDomainTypeID": "osdu:reference-data--WellLogSamplingDomainType:TVD:",
-          "CompanyID": "osdu:master-data--Organisation:Statoil:",
+          "SamplingDomainTypeID": "partition-id:reference-data--WellLogSamplingDomainType:TVD:",
+          "CompanyID": "partition-id:master-data--Organisation:Statoil:",
           "SeismicReferenceElevation": {
             "VerticalMeasurement": 0.0,
-            "VerticalMeasurementTypeID": "osdu:reference-data--VerticalMeasurementType:SRD:",
-            "VerticalMeasurementPathID": "osdu:reference-data--VerticalMeasurementPath:ELEV:",
-            "VerticalMeasurementUnitOfMeasureID": "osdu:reference-data--UnitOfMeasure:m:",
-            "VerticalCRSID": "osdu:reference-data--CoordinateReferenceSystem:EPSG::5715:",
+            "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+            "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+            "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+            "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
             "VerticalMeasurementDescription": "\"mean sea level\""
           },
           "IsRegular": true
@@ -115,7 +115,7 @@
         "id": "surrogate-key:file-1",
         "kind": "osdu:wks:dataset--File.Generic:1.0.0",
         "data": {
-          "EncodingFormatTypeID": "osdu:reference-data--EncodingFormatType:ASCII:",
+          "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ASCII:",
           "DatasetProperties": {
             "FileSourceInfo": {
               "FileSource": "s3://osdu-seismic-test-data/volve/checkshots/checkshot_resamp_15_0_19_SR.data.csv",

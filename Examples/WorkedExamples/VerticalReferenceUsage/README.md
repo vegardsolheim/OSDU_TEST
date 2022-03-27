@@ -122,7 +122,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
   }
@@ -146,7 +146,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
       {
         "VerticalMeasurementID": "DF 25 m",
@@ -160,7 +160,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MLS:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -202,7 +202,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurement": 0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
     ]
   }
@@ -249,7 +249,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MLS:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceID": "MSL EPSG:5714"
       }
@@ -342,7 +342,7 @@ Below, please find extracted record fragments from an example well record:
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5714"
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     }
   }
 }
@@ -407,7 +407,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
       {
         "VerticalMeasurementID": "GL 984.3 ft",
@@ -415,7 +415,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
     ]
   }
@@ -440,7 +440,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
     ]
   }
@@ -465,7 +465,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:VerticalCRS::EPSG::5703:"
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
     ]
   }

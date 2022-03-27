@@ -48,7 +48,7 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    of `AvailableTrajectoryStationProperties`.
    <br>**User Story "Trajectory Ingestion and Enrichment"** with detailed instructions on how to use the system services
    to create spatially correct trajectories from raw data:
-   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md). <br>
+   [Worked Example for WellboreTrajectory:1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md). <br>
    The string property `SurveyToolTypeID` is changed to become a relationship to the reference values SurveyToolType
    populated by the _ISCWSA Set of Generic Tool Codes_. Here the supporting schemas in detail:
     1. Schema
@@ -498,7 +498,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
        searchable (`flattened` indexing).
     > **Attention:** Re-indexing required!
-8. **WellLog**<br>
+9. **WellLog**<br>
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
    Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
@@ -507,8 +507,22 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
            [migration instructions here](../Guides/MigrationGuides/M11/WellLog.1.1.0.md).
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
-           
+10. **Documentation**<br>
+    The following [WorkedExamples](../Examples/WorkedExamples) folders have been renamed, dropping the explicit version
+    name. Generally, the worked examples demonstrate the latest schema version. In the following list the previously
+    used name is hyperlinked to the new location's README:
+    1. [GeoReferencedImage.1.0.0](../Examples/WorkedExamples/GeoReferencedImage/README.md)
+    2. [Organisation.1.1.0](../Examples/WorkedExamples/Organisation/README.md)
+    3. [WellboreMarkerSet.1.1.0](../Examples/WorkedExamples/WellboreMarkerSet/README.md)
+    4. [WellboreTrajectory.1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md)
+    5. [WellLog.1.1.0](../Examples/WorkedExamples/WellLog/README.md)
 
 
-# Snapshot 2022-03-18
+# Snapshot 2022-03-18 (towards M12)
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
+1. **Earth Modeling/Reservoir**<br>
+   Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
+   the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
+   following new types are introduced:
+   1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
+   2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
