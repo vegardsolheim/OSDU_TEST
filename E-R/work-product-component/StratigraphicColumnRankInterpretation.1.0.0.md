@@ -176,6 +176,7 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumn.1.0.0](StratigraphicColumn.1.0.0.md) | StratigraphicColumnRankInterpretationSet[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [VoidageGroupInterpretation.1.0.0](VoidageGroupInterpretation.1.0.0.md) | GeologicUnitOrganizationInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
