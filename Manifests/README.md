@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-03-17T14:49:08+00:00 UTC**
+**Youngest commit date for all manifests: 2022-03-20T11:00:00+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -91,7 +91,7 @@ There are some interdependencies between different reference value types, which 
 |LithoStratigraphy:1.0.0|OPEN|Published|5|`951f2a10`|Committed|&rarr; [LithoStratigraphy.1.0.0.xlsx](../Published/LithoStratigraphy.1.0.0.xlsx)|&rarr; [LithoStratigraphy.1.0.0.json](reference-data/OPEN/LithoStratigraphy.1.0.0.json) [82]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |LithologyType:1.0.0|OPEN|Published|185|`951f2a10`|Committed|&rarr; [LithologyType.1.0.0.xlsx](../Published/LithologyType.1.0.0.xlsx)|&rarr; [LithologyType.1.0.0.json](reference-data/OPEN/LithologyType.1.0.0.json) [83]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |LogCurveBusinessValue:1.0.0|LOCAL|Published|4|`c1d72417`|Committed|&rarr; [LogCurveBusinessValue.1.0.0.xlsx](../Published/LogCurveBusinessValue.1.0.0.xlsx)|&rarr; [LogCurveBusinessValue.1.0.0.json](reference-data/LOCAL/LogCurveBusinessValue.1.0.0.json) [84]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|LogCurveFamily:1.1.0|LOCAL|Published|2198|`9155458c`|Committed|&rarr; [LogCurveFamily.1.1.0.xlsx](../Published/LogCurveFamily.1.1.0.xlsx)|&rarr; [LogCurveFamily.1.1.0.json](reference-data/LOCAL/LogCurveFamily.1.1.0.json) [86]|<tt>2021&#8209;11&#8209;22T15:37:54</tt>|
+|LogCurveFamily:1.1.0|LOCAL|Published|2198|`62e7a04d`|Committed|&rarr; [LogCurveFamily.1.1.0.xlsx](../Published/LogCurveFamily.1.1.0.xlsx)|&rarr; [LogCurveFamily.1.1.0.json](reference-data/LOCAL/LogCurveFamily.1.1.0.json) [86]|<tt>2022&#8209;03&#8209;20T11:00:00</tt>|
 |LogCurveMainFamily:1.0.0|LOCAL|Published|53|`9155458c`|Committed|&rarr; [LogCurveMainFamily.1.0.0.xlsx](../Published/LogCurveMainFamily.1.0.0.xlsx)|&rarr; [LogCurveMainFamily.1.0.0.json](reference-data/LOCAL/LogCurveMainFamily.1.0.0.json) [87]|<tt>2021&#8209;11&#8209;22T15:37:54</tt>|
 |LogCurveType:1.1.0|LOCAL|Published|42920|`a4743f15`|Committed|&rarr; [LogCurveType.1.1.0.xlsx](../Published/LogCurveType.1.1.0.xlsx)|&rarr; [LogCurveType.1.1.0.json](reference-data/LOCAL/LogCurveType.1.1.0.json) [89]|<tt>2021&#8209;11&#8209;22T15:45:54</tt>|
 |LogType:1.0.0|LOCAL|Published|5|`c1d72417`|Committed|&rarr; [LogType.1.0.0.xlsx](../Published/LogType.1.0.0.xlsx)|&rarr; [LogType.1.0.0.json](reference-data/LOCAL/LogType.1.0.0.json) [90]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
@@ -149,7 +149,7 @@ There are some interdependencies between different reference value types, which 
 |RiskResponseStatus:1.0.0|OPEN|Published|6|`951f2a10`|Committed|&rarr; [RiskResponseStatus.1.0.0.xlsx](../Published/RiskResponseStatus.1.0.0.xlsx)|&rarr; [RiskResponseStatus.1.0.0.json](reference-data/OPEN/RiskResponseStatus.1.0.0.json) [140]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskSubCategory:1.0.0|FIXED|Published|111|`951f2a10`|Committed|&rarr; [RiskSubCategory.1.0.0.xlsx](../Published/RiskSubCategory.1.0.0.xlsx)|&rarr; [RiskSubCategory.1.0.0.json](reference-data/FIXED/RiskSubCategory.1.0.0.json) [141]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskType:1.0.0|FIXED|Published|5|`6d56d60b`|Committed|&rarr; [RiskType.1.0.0.xlsx](../Published/RiskType.1.0.0.xlsx)|&rarr; [RiskType.1.0.0.json](reference-data/FIXED/RiskType.1.0.0.json) [142]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
-|SchemaFormatType:1.0.0|OPEN|Published|17|`293f2745`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [143]|<tt>2022&#8209;03&#8209;17T14:49:08</tt>|
+|SchemaFormatType:1.0.0|OPEN|Published|17|`0b45bd77`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [143]|<tt>2022&#8209;03&#8209;17T15:49:05</tt>|
 |SectionType:1.0.0|LOCAL|Published|8|`c1d72417`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Published/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](reference-data/LOCAL/SectionType.1.0.0.json) [144]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SeismicAcquisitionType:1.0.0|OPEN|Published|15|`3b2195ed`|Committed|&rarr; [SeismicAcquisitionType.1.0.0.xlsx](../Published/SeismicAcquisitionType.1.0.0.xlsx)|&rarr; [SeismicAcquisitionType.1.0.0.json](reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) [145]|<tt>2021&#8209;12&#8209;08T18:13:29</tt>|
 |SeismicAttributeType:1.0.0|LOCAL|Published|59|`18434c42`|Committed|&rarr; [SeismicAttributeType.1.0.0.xlsx](../Published/SeismicAttributeType.1.0.0.xlsx)|&rarr; [SeismicAttributeType.1.0.0.json](reference-data/LOCAL/SeismicAttributeType.1.0.0.json) [146]|<tt>2021&#8209;12&#8209;17T16:14:27</tt>|
