@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:CONV",
+      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:ConventionalCore",
       "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
       "acl": {
         "owners": [
@@ -27,18 +27,17 @@
             "AliasName": "CONV"
           }
         ],
-        "ID": "CONV",
         "Description": "Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
-        "Code": "Conventional Core",
+        "Code": "ConventionalCore",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
-        "CommitDate": "2022-03-03T18:46:05+01:00"
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.",
+        "CommitDate": "2022-03-31T12:14:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:DROP",
+      "id": "{{NAMESPACE}}:reference-data--ConventionalCoreType:DropCore",
       "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
       "acl": {
         "owners": [
@@ -57,20 +56,22 @@
         ]
       },
       "data": {
-        "Name": "Drop Cores",
+        "Name": "Drop Core",
         "NameAlias": [
           {
             "AliasName": "DROP"
+          },
+          {
+            "AliasName": "Piston Core"
           }
         ],
-        "ID": "DROP",
         "Description": "Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
-        "Code": "DropCores",
+        "Code": "DropCore",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 67ccd7bb.",
-        "CommitDate": "2022-03-03T18:46:05+01:00"
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.",
+        "CommitDate": "2022-03-31T12:14:54+02:00"
       }
     }
   ]
