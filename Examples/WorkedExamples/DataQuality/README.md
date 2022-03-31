@@ -183,4 +183,4 @@ Complete record [here](records/work-product-component/DataQuality.json)
 }
 ```
 
-![Entity Relationships](EntityRelationships\OSDU_DataQuality_Entities.PNG)
+![Entity Relationships](EntityRelationships/OSDU_DataQuality_Entities.png)
