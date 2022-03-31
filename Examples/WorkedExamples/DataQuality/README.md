@@ -8,7 +8,7 @@ OSDU defines the schemas for creating such quality rules and then generating wor
 This example illustrates how quality rules can be created for a wellbore schema and how the quality score is stored in work-product-component DataQuality record after the rules are executed.
  
 Below is a snippet of a data block of a master-data-Wellbore record.
-Complete record [here](records/master-data/wellbore.json)
+Complete record [here](master-data/wellbore.json)
 
 ```
 "data": {
@@ -60,7 +60,7 @@ Complete record [here](records/master-data/wellbore.json)
 
 For such a wellbore record, the completeness rules for Quality check that can be created which check for two attributes not being null.
 
-Rule 1 can have check on FacilityName not being null. Complete record [here](records/reference-data/QualityDataRule1.json)
+Rule 1 can have check on FacilityName not being null. Complete record [here](reference-data/QualityDataRule1.json)
 ```
 "data":
 {
@@ -72,7 +72,7 @@ Rule 1 can have check on FacilityName not being null. Complete record [here](rec
     "id": "namespace:reference-data--QualityDataRule:CompletenessRule1"
 }
 ```
-Rule 2. Complete record [here](records/reference-data/QualityDataRule2.json)
+Rule 2. Complete record [here](reference-data/QualityDataRule2.json)
 ```
 "data":
 {
@@ -87,7 +87,7 @@ Rule 2. Complete record [here](records/reference-data/QualityDataRule2.json)
 
 The validity rules which can be created for two attributes having expected values can be like below:
 
-Rule 3. Complete record [here](records/reference-data/QualityDataRule3.json)
+Rule 3. Complete record [here](reference-data/QualityDataRule3.json)
 ```
 "data":
 {
@@ -99,7 +99,7 @@ Rule 3. Complete record [here](records/reference-data/QualityDataRule3.json)
     "id": "namespace:reference-data--QualityDataRule:ValidityRule1"
 }
 ```
-Rule 4. Complete record [here](records/reference-data/QualityDataRule4.json)
+Rule 4. Complete record [here](reference-data/QualityDataRule4.json)
 ```
 "data":
 {
@@ -112,7 +112,7 @@ Rule 4. Complete record [here](records/reference-data/QualityDataRule4.json)
 }
 ```
 
-These 4 rules can be combined into a ruleset. Complete record [here](records/reference-data/QualityDataRuleSet.json)
+These 4 rules can be combined into a ruleset. Complete record [here](reference-data/QualityDataRuleSet.json)
 ```
 "data":
 {
@@ -146,7 +146,7 @@ validityRule2 will fail as VerticalMeasurement in the record is greater than 200
 Since 3 rules out of 4 are passing, QualityMetric.MetadataScore will be 75%.
 
 The generated DataQuality record after ruleset execution would be like below.
-Complete record [here](records/work-product-component/DataQuality.json)
+Complete record [here](work-product-component/DataQuality.json)
 ```
 {
     "EvaluatedRecordID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
