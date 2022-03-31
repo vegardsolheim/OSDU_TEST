@@ -695,8 +695,7 @@ and `BottomDepth` are set to the same value.
         "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13",
-        "TerminationDateTime": "2020-02-13"
+        "EffectiveDateTime": "2020-02-13"
       }
     ],
     "SampleRemarks": [
@@ -1004,7 +1003,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 
 <details>
 
-<summary markdown="span">Cuttings 2425-2430 interval, Set C (68D)</summary>
+<summary markdown="span">Cuttings 2425-2430 interval, Set C (68C)</summary>
 
 <OsduImportJSON>[Cuttings, 2425-2430, Full record](./master-data/RockSample-kks1-Cuttings-2425-2430-C.json#only.data)</OsduImportJSON>
 

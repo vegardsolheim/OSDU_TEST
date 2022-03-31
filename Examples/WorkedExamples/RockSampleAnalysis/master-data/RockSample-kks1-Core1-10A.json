@@ -101,8 +101,7 @@
         "StorageLocationDescription": "Example StorageLocationDescription",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13",
-        "TerminationDateTime": "2020-02-13"
+        "EffectiveDateTime": "2020-02-13"
       }
     ],
     "SampleRemarks": [
