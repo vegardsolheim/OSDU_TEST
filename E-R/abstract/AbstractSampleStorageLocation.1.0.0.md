@@ -3,8 +3,8 @@
 
 [[_TOC_]]
 
-# AbstractSampleStorageLocation [Status: Pending]
-A record about the rock sample storage location, where (facility), by whom (organisation), when(date) and how (description).
+# AbstractSampleStorageLocation [Status: Accepted]
+A record about the rock sample storage location, where (facility), by whom (organisation), when (dates) and how (description).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSampleStorageLocation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractSampleStorageLocation.1.0.0.xlsx](../../Proposals/abstract/AbstractSampleStorageLocation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractSampleStorageLocation.1.0.0.json](../../Authoring/abstract/AbstractSampleStorageLocation.1.0.0.json)
@@ -17,9 +17,10 @@ A record about the rock sample storage location, where (facility), by whom (orga
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |StorageLocationDescription| |string|optional|Storage Location Description|The name of the location where the material sample is stored. It can be stored in more than one location over time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|StorageDate| |string|optional|Storage Date|The date the material arrived at the storage location.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |StorageFacilityID &rarr; [SampleStorageFacility](../master-data/SampleStorageFacility.1.0.0.md)| |string|optional|Storage Facility Id|Identifies the warehouse in which the material is stored.|<code>^[\w\-\.]+:master-data\-\-SampleStorageFacility:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SampleStorageFacility](../master-data/SampleStorageFacility.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |StorageOrganisationID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Storage Organisation Id|Identifies the organisation with which the material is stored.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date the material arrived at the storage location.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the sample is  no longer stored in the given location.  If the sample is still in this storage, the 'TerminationDateTime' is left absent.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

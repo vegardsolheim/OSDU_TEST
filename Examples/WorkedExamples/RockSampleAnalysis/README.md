@@ -228,7 +228,7 @@ Translated this means:
     "RunNumber": 1,
     "CoreDiameter": 5.125,
     "ConventionalCoring": {
-      "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
+      "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:ConventionalCore:",
       "CoreSections": [
         {
           "CoreSectionID": "1A",
@@ -693,9 +693,10 @@ and `BottomDepth` are set to the same value.
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13",
+        "TerminationDateTime": "2020-02-13"
       }
     ],
     "SampleRemarks": [
@@ -793,9 +794,9 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2013-02-13"
       }
     ],
     "SampleRemarks": [
@@ -896,9 +897,9 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2013-02-13T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2013-02-02"
       }
     ],
     "SampleRemarks": [
@@ -988,9 +989,9 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core Library, Department of Mines and Petroleum, Carlisle, WA",
-        "StorageDate": "2013-02-02T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
+        "EffectiveDateTime": "2013-02-02"
       }
     ],
     "SampleRemarks": [],
@@ -1074,9 +1075,9 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core and Cuttings Repository, GeoScience Australia, Symonston ACT",
-        "StorageDate": "2013-02-02T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:GeoScienceAustralia:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:GeoScienceAustralia:",
+        "EffectiveDateTime": "2013-02-02"
       }
     ],
     "SampleRemarks": [],
@@ -1160,9 +1161,9 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
-        "StorageDate": "2013-02-02T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:Chevron-SampleStore-Perth-WA:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
+        "EffectiveDateTime": "2013-02-02"
       }
     ],
     "SampleRemarks": [],

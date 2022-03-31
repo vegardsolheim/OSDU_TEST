@@ -108,7 +108,7 @@
     "CoringOperationDate": "2013-01-05",
     "CoreRecoveredDate": "2013-01-05",
     "SidewallCoring": {
-      "CoreTypeID": "partition-id:reference-data--SidewallCoreType:RSWC:",
+      "CoreTypeID": "partition-id:reference-data--SidewallCoreType:RotarySidewallCore:",
       "SidewallCores": [
         {
           "SampleID": "1",

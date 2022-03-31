@@ -99,9 +99,9 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageDate": "2020-02-13T09:13:15.55Z",
         "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
-        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
+        "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2013-02-13"
       }
     ],
     "SampleRemarks": [

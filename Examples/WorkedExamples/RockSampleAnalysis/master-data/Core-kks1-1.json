@@ -111,7 +111,7 @@
     "CoringOperationDate": "2012-12-19",
     "CoreRecoveredDate": "2012-12-19",
     "ConventionalCoring": {
-      "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:CONV:",
+      "CoreTypeID": "partition-id:reference-data--ConventionalCoreType:ConventionalCore:",
       "CoreSections": [
         {
           "CoreSectionID": "1A",
