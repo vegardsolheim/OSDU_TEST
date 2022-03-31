@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-03-31T10:14:54+00:00 UTC**
+**Youngest commit date for all manifests: 2022-03-31T14:25:10+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -158,7 +158,7 @@ There are some interdependencies between different reference value types, which 
 |RockSampleAnalysisFluidType:1.0.0|OPEN|Authoring|6|`6061216b`|Committed|&rarr; [RockSampleAnalysisFluidType.1.0.0.xlsx](../Authoring/RockSampleAnalysisFluidType.1.0.0.xlsx)|&rarr; [RockSampleAnalysisFluidType.1.0.0.json](reference-data/OPEN/RockSampleAnalysisFluidType.1.0.0.json) [149]|<tt>2021&#8209;10&#8209;07T13:38:48</tt>|
 |RockSampleAnalysisMethodType:1.0.0|OPEN|Authoring|27|`3ab762fa`|Committed|&rarr; [RockSampleAnalysisMethodType.1.0.0.xlsx](../Authoring/RockSampleAnalysisMethodType.1.0.0.xlsx)|&rarr; [RockSampleAnalysisMethodType.1.0.0.json](reference-data/OPEN/RockSampleAnalysisMethodType.1.0.0.json) [150]|<tt>2021&#8209;10&#8209;07T08:13:48</tt>|
 |RockSampleAnalysisType:1.0.0|OPEN|Authoring|19|`6061216b`|Committed|&rarr; [RockSampleAnalysisType.1.0.0.xlsx](../Authoring/RockSampleAnalysisType.1.0.0.xlsx)|&rarr; [RockSampleAnalysisType.1.0.0.json](reference-data/OPEN/RockSampleAnalysisType.1.0.0.json) [151]|<tt>2021&#8209;10&#8209;07T13:38:48</tt>|
-|RockSampleType:1.0.0|OPEN|Authoring|7|`9448781b`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Authoring/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [152]|<tt>2021&#8209;09&#8209;24T10:53:42</tt>|
+|RockSampleType:1.0.0|OPEN|Authoring|30|`4a8710ef`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Authoring/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [152]|<tt>2022&#8209;03&#8209;31T14:25:10</tt>|
 |SchemaFormatType:1.0.0|OPEN|Published|17|`0b45bd77`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [153]|<tt>2022&#8209;03&#8209;17T15:49:05</tt>|
 |SectionType:1.0.0|LOCAL|Published|8|`c1d72417`|Committed|&rarr; [SectionType.1.0.0.xlsx](../Published/SectionType.1.0.0.xlsx)|&rarr; [SectionType.1.0.0.json](reference-data/LOCAL/SectionType.1.0.0.json) [154]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |SeismicAcquisitionType:1.0.0|OPEN|Published|15|`3b2195ed`|Committed|&rarr; [SeismicAcquisitionType.1.0.0.xlsx](../Published/SeismicAcquisitionType.1.0.0.xlsx)|&rarr; [SeismicAcquisitionType.1.0.0.json](reference-data/OPEN/SeismicAcquisitionType.1.0.0.json) [155]|<tt>2021&#8209;12&#8209;08T18:13:29</tt>|

@@ -225,7 +225,7 @@
     "kind": "reference-data--ConventionalCoreType:1.0.0",
     "Key": "ConventionalCoreType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json",
-    "LastCommitDate": "2022-03-03T18:46:05+01:00"
+    "LastCommitDate": "2022-03-31T12:14:54+02:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
@@ -903,7 +903,7 @@
     "kind": "reference-data--RockSampleType:1.0.0",
     "Key": "RockSampleType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json",
-    "LastCommitDate": "2021-09-24T12:53:42+02:00"
+    "LastCommitDate": "2022-03-31T16:25:10+02:00"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
@@ -1041,7 +1041,7 @@
     "kind": "reference-data--SidewallCoreType:1.0.0",
     "Key": "SidewallCoreType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json",
-    "LastCommitDate": "2022-03-04T11:33:45+01:00"
+    "LastCommitDate": "2022-03-31T12:14:54+02:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
