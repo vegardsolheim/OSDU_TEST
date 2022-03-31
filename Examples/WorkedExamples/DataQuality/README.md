@@ -181,4 +181,4 @@ The generated DataQuality record after ruleset execution would be like below.
 }
 ```
 
-![Entity Relationships](EntityRelationships\OSDU_DataQuality_Entities.PNG)
+![Entity Relationships](EntityRelationships\OSDU_DataQuality_Entities.png)
