@@ -1,3 +1,7 @@
+<a name="TOC">Table of Contents</a>
+
+[[_TOC_]]
+
 # Usage of `work-product-component--DataQuality`
 
 Identifying the fit-for-purpose data is important for any consumer of a data platform.
