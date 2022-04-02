@@ -302,6 +302,7 @@ class DesiredCatalog(object):
     def __parse_crs_ct_eb(self, sheet: openpyxl.workbook.workbook.Worksheet, headers: list) -> list:
         got_header = False
         ebc = headers == self.B_HEADERS
+        already_done = []
         look_up = {}
         items = []
         for row in sheet:
@@ -310,8 +311,16 @@ class DesiredCatalog(object):
             else:
                 item = DesiredCatalogItem(row, look_up)
                 if item.ok:
-                    items.append(item)
-                    self.total_count += item.count()
+                    if not ebc and item.code() not in already_done:
+                        items.append(item)
+                        already_done.append(item.code())
+                        self.total_count += item.count()
+                    elif ebc:
+                        c_code = '-'.join([item.eb_crs_code(), item.eb_trf_code()])
+                        if c_code not in already_done:
+                            items.append(item)
+                            already_done.append(c_code)
+                            self.total_count += item.count()
         return items
 
     @staticmethod
@@ -418,11 +427,16 @@ class GeoRepository(object):
     GEO_REPOSITORY_URL = 'https://apps.epsg.org/api/v1/{}/{}'
     LOCAL_CACHE = os.path.join(os.path.dirname(__file__), '.http_cache')
     CRS = 'CoordRefSystem'
+    BOUND_CRS = 'BoundCoordRefSystem'
     CS = 'CoordSystem'
     TRF = 'Transformation'
     C_TRF = 'ConcatenatedOperation'
     GENERIC = [CRS]
+    INVENTORIES = [CRS, BOUND_CRS, TRF, C_TRF]
+    GEO_REPOSITORY_INFO = {}
     UTF8 = 'utf-8'
+    RESULTS = 'Results'
+    CODE_KEY = 'Code'
     HEADERS = {
         'Accept': 'application/json'
     }
@@ -443,10 +457,28 @@ class GeoRepository(object):
                    'dynamic geocentric': CoordinateReferenceSystem.CRSType.GEODETIC_CRS,
                    'bound CRS': CoordinateReferenceSystem.CRSType.BOUND_CRS,
                    'vertical': CoordinateReferenceSystem.CRSType.VERTICAL_CRS}
+    ERROR_MSG = 'Error on request {}: {}.'
 
     @staticmethod
     def set_url(url: str):
         GeoRepository.GEO_REPOSITORY_URL = url + '{}/{}'
+        GeoRepository.__download_inventory()
+
+    @staticmethod
+    def __download_inventory():
+        for inventory in GeoRepository.INVENTORIES:
+            path = GeoRepository.create_path(inventory, inventory)
+            if not os.path.exists(path):
+                query_all = '?includeDeprecated=true&includeWorld=true&page=0&pageSize=20000'
+                url = GeoRepository.GEO_REPOSITORY_URL.format(inventory, query_all)
+                print('Info: caching {}'.format(inventory))
+                response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=30)
+                if response.status_code in range(200, 300):
+                    GeoRepository.__extract_all_items(inventory, path, response)
+                else:
+                    Logger.error_abort(GeoRepository.ERROR_MSG.format(url, str(response.text)))
+            else:
+                GeoRepository.GEO_REPOSITORY_INFO[inventory] = Constants.load_json(path)
 
     @staticmethod
     def create_path(geo_repository_type: str, code: str) -> str:
@@ -475,7 +507,7 @@ class GeoRepository(object):
                     'Change Date': 'No Date',
                     'Change URL: ': 'No Change URL'}
         url = record.get('Links', [{'href': ''}])[0].get('href', '')
-        code = record.get('Code')
+        code = record.get(GeoRepository.CODE_KEY)
         code = str(code) if code is not None else ''
         name = record.get('Name', '')
         date = record.get('RevisionDate', '')
@@ -497,13 +529,17 @@ class GeoRepository(object):
         last_page = guess.get('TotalResults', 1) - 1  # first page is 0
         url = GeoRepository.GEO_REPOSITORY_URL.format('Change', '?page={}&pageSize=1'.format(last_page))
         last_change = GeoRepository.__make_request(url, None)
-        records = last_change.get('Results', [])
+        records = last_change.get(GeoRepository.RESULTS, [])
         record = records[0] if records else {}
         Constants.save_json(path, record)
         return record
 
     @staticmethod
     def get_item(geo_repository_type: str, code: str) -> Union[dict, list, None]:
+        if geo_repository_type in GeoRepository.GENERIC:
+            for item in GeoRepository.GEO_REPOSITORY_INFO[geo_repository_type].get(GeoRepository.RESULTS, []):
+                if str(item.get(GeoRepository.CODE_KEY)) == code:
+                    return {GeoRepository.RESULTS: [item]}
         path = GeoRepository.create_path(geo_repository_type, code)
         if os.path.isfile(path):
             try:
@@ -522,10 +558,10 @@ class GeoRepository(object):
             response = requests.request("GET", url, headers=GeoRepository.HEADERS, timeout=20)
             if response.status_code in range(200, 300):
                 return GeoRepository.__extract_one_item(cache_path, response)
-            Logger.log_error_or_warning('Error on request {}: {}.'.format(url, str(response.text)))
+            Logger.log_error_or_warning(GeoRepository.ERROR_MSG.format(url, str(response.text)))
             return None
         except requests.exceptions.RequestException as err:
-            Logger.error_abort('Error on request {}: {}.'.format(url, str(err)))
+            Logger.error_abort(GeoRepository.ERROR_MSG.format(url, str(err)))
         except json.decoder.JSONDecodeError as err:
             Logger.error_abort('Error decoding JSON {}: {}.'.format(url, str(err)))
 
@@ -534,9 +570,9 @@ class GeoRepository(object):
         j_obj = json.loads(response.text)
         if len(j_obj) > 0:
             if (
-                    'Results' in j_obj
-                    and len(j_obj['Results']) > 0
-                    or 'Results' not in j_obj
+                    GeoRepository.RESULTS in j_obj
+                    and len(j_obj[GeoRepository.RESULTS]) > 0
+                    or GeoRepository.RESULTS not in j_obj
             ):
                 GeoRepository.__save_json(path, j_obj)
             else:
@@ -544,9 +580,31 @@ class GeoRepository(object):
         return j_obj
 
     @staticmethod
+    def __extract_all_items(inventory: str, path: Union[str, None], response: requests.Response) -> Union[dict, list]:
+        j_obj = json.loads(response.text)
+        if len(j_obj) > 0:
+            if (
+                    GeoRepository.RESULTS in j_obj
+                    and len(j_obj[GeoRepository.RESULTS]) > 0
+                    or GeoRepository.RESULTS not in j_obj
+            ):
+                GeoRepository.__save_json(path, j_obj)
+            else:
+                j_obj = {}
+        GeoRepository.GEO_REPOSITORY_INFO[inventory] = j_obj
+        return j_obj
+
+    @staticmethod
     def __save_json(path: str, j_obj: dict):
         if path is None:
             return
+        geo_repository_type = os.path.basename(os.path.dirname(path))
+        if geo_repository_type == GeoRepository.CRS and not path.endswith(geo_repository_type + Constants.JSON):
+            # this is a mystery: some items are not returned as part of the "get all" and need to be appended.
+            GeoRepository.GEO_REPOSITORY_INFO[GeoRepository.CRS][GeoRepository.RESULTS].extend(
+                j_obj[GeoRepository.RESULTS])
+            path = os.path.join(os.path.dirname(path), geo_repository_type + Constants.JSON)
+            j_obj = GeoRepository.GEO_REPOSITORY_INFO[GeoRepository.CRS]
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
             json.dump(j_obj, text_file, indent=2)
@@ -558,13 +616,25 @@ class GeoRepository(object):
         if len(results) > 0 and isinstance(results[0], dict):
             for result in results:  # there can be many results not matching the code we look for
                 t = result.get('Type', None)
-                if t in GeoRepository.TYPE_LOOKUP and result.get('Code', -1) == int(code):
+                if t in GeoRepository.TYPE_LOOKUP and result.get(GeoRepository.CODE_KEY, -1) == int(code):
                     t = GeoRepository.TYPE_LOOKUP[t]
                     return GeoRepository.get_item(t, code)
         return dict()
 
     @staticmethod
+    def __determine_transformation_type(code: str) -> Union[str, None]:
+        ct_types = [GeoRepository.TRF, GeoRepository.C_TRF]
+        for ct_type in ct_types:
+            for item in GeoRepository.GEO_REPOSITORY_INFO[ct_type].get(GeoRepository.RESULTS, []):
+                if isinstance(item, dict) and (str(item.get(GeoRepository.CODE_KEY))) == code:
+                    return ct_type
+        return None
+
+    @staticmethod
     def get_trf(code: str) -> dict:
+        ct_type = GeoRepository.__determine_transformation_type(code)
+        if ct_type is not None:
+            return GeoRepository.get_item(ct_type, code)
         trf_item = GeoRepository.get_item(GeoRepository.TRF, code)
         if trf_item is None or len(trf_item) <= 0:
             trf_item = GeoRepository.get_item(GeoRepository.C_TRF, code)
@@ -590,13 +660,13 @@ class GeoRepository(object):
     @staticmethod
     def __get_axis_unit(axis: dict) -> Union[str, None]:
         symbol = None
-        u = axis.get('Unit', dict()).get('Code')
+        u = axis.get('Unit', dict()).get(GeoRepository.CODE_KEY)
         if u is not None:
             unit = GeoRepository.get_item('Unit', u)
             priority = {}
             aliases = unit.get('Alias', list())
             for alias in aliases:
-                naming_system = alias.get('NamingSystem', dict()).get('Code', -1)
+                naming_system = alias.get('NamingSystem', dict()).get(GeoRepository.CODE_KEY, -1)
                 if naming_system in [7302, 7306]:
                     priority[naming_system] = alias.get('Alias')
                 symbol = alias.get('Alias')
@@ -605,30 +675,93 @@ class GeoRepository(object):
         return symbol
 
 
+class Wgs84Coordinates(object):
+
+    @staticmethod
+    def generate_geo_json(extent: Union[CoordinateReferenceSystem.PreferredExtent,
+                                        CoordinateTransformation.PreferredExtent]) -> dict:
+        geometry = Wgs84Coordinates.__polygon_from_extent(extent)
+        return {
+            "type": "FeatureCollection",
+            "features": [
+                {
+                    "type": "Feature",
+                    "properties": {},
+                    "geometry": geometry
+                }
+            ]
+        }
+
+    @staticmethod
+    def __polygon_from_extent(extent: Union[CoordinateReferenceSystem.PreferredExtent,
+                                            CoordinateTransformation.PreferredExtent]) -> dict:
+        bbox = SphericalBox2(
+            Point2(extent.bounding_box_west_bound_longitude, extent.bounding_box_south_bound_latitude),
+            Point2(extent.bounding_box_east_bound_longitude, extent.bounding_box_north_bound_latitude))
+        return (
+            Wgs84Coordinates.__multi_polygon(bbox)
+            if bbox.wraps_right_left
+            else Wgs84Coordinates.__polygon(bbox)
+        )
+
+    @staticmethod
+    def __polygon(bbox: SphericalBox2) -> dict:
+        return {
+            "type": "Polygon",
+            "coordinates": [
+                [[bbox.bottom_left.X, bbox.bottom_left.Y],
+                 [bbox.top_right.X, bbox.bottom_left.Y],
+                 [bbox.top_right.X, bbox.top_right.Y],
+                 [bbox.bottom_left.X, bbox.top_right.Y],
+                 [bbox.bottom_left.X, bbox.bottom_left.Y]]
+            ]
+        }
+
+    @staticmethod
+    def __multi_polygon(bbox: SphericalBox2) -> dict:
+        return {
+            "type": "MultiPolygon",
+            "coordinates": [[
+                [[bbox.bottom_left.X, bbox.bottom_left.Y],
+                 [180.0, bbox.bottom_left.Y],
+                 [180.0, bbox.top_right.Y],
+                 [bbox.bottom_left.X, bbox.top_right.Y],
+                 [bbox.bottom_left.X, bbox.bottom_left.Y]],
+                [[-180.0, bbox.bottom_left.Y],
+                 [bbox.top_right.X, bbox.bottom_left.Y],
+                 [bbox.top_right.X, bbox.top_right.Y],
+                 [-180.0, bbox.top_right.Y],
+                 [-180.0, bbox.bottom_left.Y]]
+            ]]
+        }
+
+
 class EpsgManifestGenerator(object):
     #  Avoid conflict with the workbook-generated manifests - for the moment
     ROOT = os.path.dirname(__file__)
     REF_ROOT = os.path.dirname(os.path.dirname(ROOT))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
-    CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.0.0.xlsx']
-    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.0.0.json']
-    TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.0.0.xlsx']
-    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.0.0.json']
+    CRS_WB = [REF_ROOT, 'Authoring', 'CoordinateReferenceSystem.1.1.0.xlsx']
+    CRS_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateReferenceSystem.1.1.0.json']
+    TRF_WB = [REF_ROOT, 'Authoring', 'CoordinateTransformation.1.1.0.xlsx']
+    TRF_MANIFEST = [ROOT, 'Manifests', 'reference-data', 'CoordinateTransformation.1.1.0.json']
     WKT_LOOKUP = [ROOT, 'EPSG', 'WKT_LookUp']
     CODE_SPACE = 'EPSG'
-    CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
-    TRF_KIND = '{}:reference-data--CoordinateTransformation:1.0.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    CRS_KIND = '{}:reference-data--CoordinateReferenceSystem:1.1.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
+    TRF_KIND = '{}:reference-data--CoordinateTransformation:1.1.0'.format(Constants.SCHEMA_AUTHORITY_SOURCE)
     SEP = '::'
+    TXT_AND_CODE_FMT = '{} [{}]'
     ID_FMT = '{}:{}::{}'
     ID_TRF_FMT = '{}::{}'
     ID_EB_FMT = '{}:{}::{}_{}::{}'
     PR_VERSION = 'PE_10_9_1'
     # property names
     NAME_KEY = 'Name'
-    CODE_KEY = 'Code'
+    CODE_KEY = GeoRepository.CODE_KEY
     LATEST_VERSION_ID = '{}:'
     LAST_MODIFIED = datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+    USAGE_REPORT = {'FromCT': 0, 'FromCRS': 0, 'Intersection': 0, 'Identical': 0, 'NoOverlap': 0}
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -701,6 +834,7 @@ class EpsgManifestGenerator(object):
             self.__transfer_to_crs_workbook()
             self.__transfer_to_trf_workbook()
         self.__report_last_change()
+        # print(json.dumps(self.USAGE_REPORT, indent=2))
 
     def __create_validation_dataset(self):
         r_path = os.path.join(*EpsgManifestGenerator.WKT_LOOKUP, 'ExpectedResults.json')
@@ -715,9 +849,9 @@ class EpsgManifestGenerator(object):
                 print('ooops')
         internal_manifest_path = [EpsgManifestGenerator.ROOT, Constants.MANIFESTS,
                                   Constants.REF_DATA]
-        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.0.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateReferenceSystem.1.1.0.json')
         records = Constants.load_json(path).get(Constants.REFERENCE_DATA)
-        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.0.0.json')
+        path = os.path.join(*internal_manifest_path, 'CoordinateTransformation.1.1.0.json')
         records.extend(Constants.load_json(path).get(Constants.REFERENCE_DATA))
         results = Constants.load_json(r_path)
         for record in records:
@@ -1059,6 +1193,8 @@ class EpsgManifestGenerator(object):
         data.base_crs = crs.base_crs
         data.preferred_usage = self.__compute_preferred_usage(crs, trf)
         data.persistable_reference = self.__create_eb_pr(data)
+        if data.preferred_usage:
+            data.wgs84_coordinates = Wgs84Coordinates.generate_geo_json(data.preferred_usage.extent)
         data.revision_date = self.LAST_MODIFIED
         if data.preferred_usage:
             data.usages = self.__preferred_usage_to_usages(data.preferred_usage)
@@ -1101,26 +1237,56 @@ class EpsgManifestGenerator(object):
             sb_2 = SphericalBox2(Point2(e_2.bounding_box_west_bound_longitude, e_2.bounding_box_south_bound_latitude),
                                  Point2(e_2.bounding_box_east_bound_longitude, e_2.bounding_box_north_bound_latitude))
             bb = sb_1.intersect(sb_2)
-            if not bb.is_degenerate():
-                intersection = "{} intersection between '{}' and '{}' [{},{}]"
-                ext = CoordinateReferenceSystem.PreferredExtent()
-                ext.bounding_box_west_bound_longitude = bb.bottom_left.X
-                ext.bounding_box_south_bound_latitude = bb.bottom_left.Y
-                ext.bounding_box_east_bound_longitude = bb.top_right.X
-                ext.bounding_box_north_bound_latitude = bb.top_right.Y
-                ext.name = intersection.format('Extent',
-                                               str(e_1.name), str(e_2.name),
-                                               e_1.authority_code.code, e_2.authority_code.code)
-                result = CoordinateReferenceSystem.PreferredUsage()
-                result.extent = ext
-                result.name = intersection.format('Usage', str(u_1.name), str(u_2.name),
-                                                  u_1.authority_code.code, u_2.authority_code.code)
-                sc = CoordinateReferenceSystem.PreferredScope()
-                sc.name = intersection.format('Scope', str(u_1.scope.name), str(u_2.scope.name),
-                                              u_1.scope.authority_code.code, u_2.scope.authority_code.code)
-                result.scope = sc
+            result = EpsgManifestGenerator.__merged_usage_bound_crs(u_1, u_2, sb_1, sb_2, bb)
         except Exception:
-            pass  # whatever worked
+            Logger.log_error_or_warning('Error: Extent computation for BoundCRS failed {}'.format(crs.id))
+        return result
+
+    @staticmethod
+    def __usage_ext_to_preferred_ext(ext: CoordinateReferenceSystem.Extent) -> \
+            CoordinateReferenceSystem.PreferredExtent:
+        return CoordinateReferenceSystem.PreferredExtent.from_dict(ext.to_dict())
+
+    @staticmethod
+    def __merged_usage_bound_crs(u_1, u_2, sb_1: SphericalBox2, sb_2: SphericalBox2, bb: SphericalBox2):
+        e_1 = u_1.extent
+        e_2 = u_2.extent
+        if bb is None or bb.is_degenerate():
+            ext = EpsgManifestGenerator.__usage_ext_to_preferred_ext(e_1)
+            name = str(u_1.name) + ' (from coordinate reference system, no overlap with transformation)'
+            EpsgManifestGenerator.USAGE_REPORT['NoOverlap'] = EpsgManifestGenerator.USAGE_REPORT['NoOverlap'] + 1
+        elif sb_1.includes_this(sb_2) and sb_2.includes_this(sb_1):
+            ext = EpsgManifestGenerator.__usage_ext_to_preferred_ext(e_1)
+            name = str(u_1.name) + ' (from coordinate reference system (same extent as transformation))'
+            EpsgManifestGenerator.USAGE_REPORT['Identical'] = EpsgManifestGenerator.USAGE_REPORT['Identical'] + 1
+        elif sb_1.includes_this(sb_2):  # sb_2 is enclosed in sb_1, no merge: take extent from u_2
+            ext = EpsgManifestGenerator.__usage_ext_to_preferred_ext(e_2)
+            name = u_2.name + ' (from bound transformation)'
+            EpsgManifestGenerator.USAGE_REPORT['FromCT'] = EpsgManifestGenerator.USAGE_REPORT['FromCT'] + 1
+        elif sb_2.includes_this(sb_1):  # sb_1 is enclosed in sb_2, no merge: take extent from u_1
+            ext = EpsgManifestGenerator.__usage_ext_to_preferred_ext(e_1)
+            name = str(u_1.name) + ' (from coordinate reference system)'
+            EpsgManifestGenerator.USAGE_REPORT['FromCRS'] = EpsgManifestGenerator.USAGE_REPORT['FromCRS'] + 1
+        else:  # take the intersection and create merged data.
+            EpsgManifestGenerator.USAGE_REPORT['Intersection'] = EpsgManifestGenerator.USAGE_REPORT['Intersection'] + 1
+            ext = CoordinateReferenceSystem.PreferredExtent()
+            ext.bounding_box_west_bound_longitude = bb.bottom_left.X
+            ext.bounding_box_south_bound_latitude = bb.bottom_left.Y
+            ext.bounding_box_east_bound_longitude = bb.top_right.X
+            ext.bounding_box_north_bound_latitude = bb.top_right.Y
+            intersection = "{} intersection between CRS and CT '{}' (CRS) and '{}' (CT) [{},{}]"
+            ext.name = intersection.format('Extent',
+                                           str(e_1.name), str(e_2.name),
+                                           e_1.authority_code.code, e_2.authority_code.code)
+            ext.description = intersection.format('Description',
+                                                  str(e_1.description), str(e_2.description),
+                                                  e_1.authority_code.code, e_2.authority_code.code)
+            name = intersection.format('Usage', str(u_1.name), str(u_2.name),
+                                       u_1.authority_code.code, u_2.authority_code.code)
+        result = CoordinateReferenceSystem.PreferredUsage()
+        result.extent = ext
+        result.name = name
+        result.scope = u_1.scope  # always take the scope from the CRS
         return result
 
     @staticmethod
@@ -1173,7 +1339,7 @@ class EpsgManifestGenerator(object):
         """CRSs have a common query (via item_type==CoordRefSystem)
         while Transformation and ConcatenatedOperation have not."""
         if item_type is not None:  # The CoordRefSystem case
-            generic = GeoRepository.get_item(item_type, code).get('Results', [{'Deprecated': True}])[0]
+            generic = GeoRepository.get_item(item_type, code).get(GeoRepository.RESULTS, [{'Deprecated': True}])[0]
             return generic.get('Deprecated', True)
         return len(deprecations) > 0 and all(
             str(dep.get('ReplacedBy', {}).get('Code', -1)) != code
@@ -1193,9 +1359,9 @@ class EpsgManifestGenerator(object):
             data.concatenated_transformations = self.__extract_concatenated_transformations(
                 trf.get('CoordOperations'))
             data.method = self.__extract_trf_method(trf.get('TransformationMethod'))
-            t = 'Transformation'
+            t = CoordinateTransformation.CTType.TRANSFORMATION  # 'Transformation'
             if data.concatenated_transformations is not None:
-                t = 'ConcatenatedTransformation'
+                t = CoordinateTransformation.CTType.CONCATENATED_OPERATION  # 'ConcatenatedTransformation'
             data.coordinate_transformation_type = t
             data.trf_id = self.ID_TRF_FMT.format(self.CODE_SPACE, code)
             rd = trf.get('RevisionDate')
@@ -1347,7 +1513,7 @@ class EpsgManifestGenerator(object):
             c_sys.name = cs.get(EpsgManifestGenerator.NAME_KEY)
         return c_sys
 
-    def __extract_usage(self, trf: dict,
+    def __extract_usage(self, geo_item: dict,
                         target_object: Union[
                             CoordinateReferenceSystem.CoordinateReferenceSystem,
                             CoordinateTransformation.CoordinateTransformation,
@@ -1366,7 +1532,7 @@ class EpsgManifestGenerator(object):
             return
         preferred = None
         usages = []
-        for u in trf.get('Usage', list()):
+        for u in geo_item.get('Usage', list()):
             usage = family.Usage()
             usage.name = u.get(EpsgManifestGenerator.NAME_KEY)
             usage.authority_code = family.UsageAuthorityCode()
@@ -1382,11 +1548,66 @@ class EpsgManifestGenerator(object):
                 preferred = usage
             usages.append(usage)
         if usages:
+            if len(usages) > 1:
+                print(f'Multi-Usage {family} {len(usages)}')
+                preferred = self.__merge_multi_usage(family, usages)
             target_object.usages = usages
             target_object.preferred_usage = family.PreferredUsage.from_dict(preferred.to_dict())
+            target_object.wgs84_coordinates = Wgs84Coordinates.generate_geo_json(target_object.preferred_usage.extent)
 
-    def __extract_extent(self, xt: Union[dict, None], family) -> \
-            Union[CoordinateTransformation.Extent, CoordinateReferenceSystem.Extent, None]:
+    def __merge_multi_usage(self, family, usages):
+        names = []
+        extent_names = []
+        descriptions = []
+        scopes = []
+        sb = None
+        for usage in usages:
+            ext = usage.extent
+            sb1 = SphericalBox2(Point2(ext.bounding_box_west_bound_longitude, ext.bounding_box_south_bound_latitude),
+                                Point2(ext.bounding_box_east_bound_longitude, ext.bounding_box_north_bound_latitude))
+            self.__append_usage_infos(usage, names, extent_names, descriptions, scopes)
+            sb = sb.extend_box(sb1) if sb else sb1
+        fmt = 'Multiple usages/extents merged [({})]'
+        joiner = '), ('
+        preferred = family.PreferredUsage()
+        preferred.name = fmt.format(joiner.join(extent_names))
+        preferred.extent = family.PreferredExtent()
+        preferred.extent.name = fmt.format(joiner.join(extent_names))
+        preferred.extent.description = fmt.format(joiner.join(descriptions))
+        if sb:
+            preferred.extent.bounding_box_east_bound_longitude = sb.top_right.X
+            preferred.extent.bounding_box_west_bound_longitude = sb.bottom_left.X
+            preferred.extent.bounding_box_south_bound_latitude = sb.bottom_left.Y
+            preferred.extent.bounding_box_north_bound_latitude = sb.top_right.Y
+        preferred.scope = family.PreferredScope()
+        preferred.scope.name = fmt.format(joiner.join(scopes))
+        return preferred
+
+    @staticmethod
+    def __append_usage_infos(usage, names: list, extent_names: list, extent_descriptions: list, scopes: list):
+        txt = usage.name
+        if usage.authority_code and usage.authority_code.code:
+            txt = EpsgManifestGenerator.TXT_AND_CODE_FMT.format(txt, usage.authority_code.code)
+        names.append(txt)
+        if usage.extent:
+            code = None
+            txt = usage.extent.name
+            if usage.extent.authority_code and usage.extent.authority_code.code:
+                code = usage.extent.authority_code.code
+                txt = EpsgManifestGenerator.TXT_AND_CODE_FMT.format(txt, code)
+            extent_names.append(txt)
+            txt = usage.extent.description
+            if code:
+                txt = EpsgManifestGenerator.TXT_AND_CODE_FMT.format(txt, code)
+            extent_descriptions.append(txt)
+        if usage.scope:
+            txt = usage.scope.name
+            if usage.scope.authority_code and usage.scope.authority_code.code:
+                txt = EpsgManifestGenerator.TXT_AND_CODE_FMT.format(txt, usage.scope.authority_code.code)
+            scopes.append(txt)
+
+    def __extract_extent(self, xt: Union[dict, None], family) -> Union[
+        CoordinateTransformation.Extent, CoordinateReferenceSystem.Extent, None]:
         extent = None
         hrf = xt.get('href', '')
         parts = hrf.split('/')
@@ -1399,6 +1620,7 @@ class EpsgManifestGenerator(object):
             extent.bounding_box_west_bound_longitude = ext.get('BoundingBoxWestBoundLongitude')
             extent.bounding_box_south_bound_latitude = ext.get('BoundingBoxSouthBoundLatitude')
             extent.bounding_box_north_bound_latitude = ext.get('BoundingBoxNorthBoundLatitude')
+            extent.description = ext.get('Description')
             extent.name = ext.get(EpsgManifestGenerator.NAME_KEY)
             e_code = ext.get(EpsgManifestGenerator.CODE_KEY)
             if e_code is not None:
@@ -1457,7 +1679,7 @@ class EpsgManifestGenerator(object):
     def __create_s_trf_pr(self, code: str,
                           trf: Union[CoordinateTransformation.CoordinateTransformation]) -> Union[str, None]:
         pr = None
-        if trf.coordinate_transformation_type == 'ConcatenatedTransformation':
+        if trf.coordinate_transformation_type == CoordinateTransformation.CTType.CONCATENATED_OPERATION:
             cts = []
             for st in trf.concatenated_transformations:
                 record = self.__catalog_look_up(st.transformation_id)
