@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::23031",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
   "acl": {
     "owners": [
       "someone@company.com"
@@ -58,6 +58,7 @@
         "BoundingBoxNorthBoundLatitude": 82.45,
         "BoundingBoxSouthBoundLatitude": 38.56,
         "BoundingBoxWestBoundLongitude": 0.0,
+        "Description": "Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
         "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
       },
       "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country",
@@ -92,6 +93,7 @@
           "BoundingBoxNorthBoundLatitude": 82.45,
           "BoundingBoxSouthBoundLatitude": 38.56,
           "BoundingBoxWestBoundLongitude": 0.0,
+          "Description": "Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.",
           "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country"
         },
         "Name": "Europe - 0\u00b0E to 6\u00b0E and ED50 by country",
@@ -104,7 +106,43 @@
         }
       }
     ],
-    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.0.0.json; commit SHA 9ed9f2cc.",
-    "CommitDate": "2021-12-13T13:08:21+01:00"
+    "Wgs84Coordinates": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {},
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  0.0,
+                  38.56
+                ],
+                [
+                  6.01,
+                  38.56
+                ],
+                [
+                  6.01,
+                  82.45
+                ],
+                [
+                  0.0,
+                  82.45
+                ],
+                [
+                  0.0,
+                  38.56
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
+    "CommitDate": "2022-04-02T14:45:12+02:00"
   }
 }

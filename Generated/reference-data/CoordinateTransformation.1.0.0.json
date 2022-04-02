@@ -232,7 +232,7 @@
             },
             "CoordinateTransformationType": {
               "type": "string",
-              "title": "CRS Type",
+              "title": "CT Type",
               "description": "The type of coordinate transformation. This is an enumeration of concrete sub-types. Transformation is a single operation between a source and a target geodetic CRS; ConcatenatedOperation is a chained set of Transformations.",
               "enum": [
                 "Transformation",

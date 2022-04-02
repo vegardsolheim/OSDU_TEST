@@ -50,7 +50,10 @@ abstract class "AbstractSystemProperties" <<abstract>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractSystemProperties" *-- "1" "AbstractAccessControlList" : "acl"
    "AbstractSystemProperties" *-- "1" "AbstractLegalTags" : "legal"
    "AbstractSystemProperties" *-- "1" "AbstractLegalParentList" : "ancestry"
