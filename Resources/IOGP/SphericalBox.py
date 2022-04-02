@@ -1,7 +1,12 @@
+import typing
+
 class Point2(object):
     def __init__(self, x: float, y: float):
         self.__x = x
         self.__y = y
+
+    def __str__(self):
+        return '[{}; {}]'.format(self.X, self.Y)
 
     def __get_x(self):
         return self.__x
@@ -46,6 +51,12 @@ class SphericalBox2(object):
         self.__top_right = top_right
         self.__wraps_right_left = (top_right.X < bottom_left.X)
 
+    def __str__(self):
+        return '[{},180; {}]->[-180,{}; {}]'.format(self.bottom_left.X, self.bottom_left.Y, self.top_right.X,
+                                                    self.top_right.Y) if self.wraps_right_left \
+            else '[{}; {}]->[{};{}]'.format(
+            self.bottom_left.X, self.bottom_left.Y, self.top_right.X, self.top_right.Y)
+
     def __get_bottom_left(self):
         return self.__bottom_left
 
@@ -60,6 +71,9 @@ class SphericalBox2(object):
         return self.__wraps_right_left
 
     wraps_right_left = property(fget=__get_wraps_right_left)
+
+    def crosses_anti_meridian(self) -> bool:
+        return self.wraps_right_left
 
     def __get_width(self):
         if self.top_right.X < self.bottom_left.X:  # anti-meridian
@@ -77,6 +91,43 @@ class SphericalBox2(object):
 
     def is_degenerate(self):
         return (self.bottom_left.X == self.top_right.X) or (self.bottom_left.Y == self.top_right.Y)
+
+    def includes_this(self, other):
+        if not isinstance(other, SphericalBox2):
+            return False
+        points = [Point2(other.bottom_left.X, other.bottom_left.Y),
+                  Point2(other.bottom_left.X, other.top_right.Y),
+                  Point2(other.top_right.X, other.top_right.Y),
+                  Point2(other.top_right.X, other.bottom_left.Y)]
+        is_inside = True
+        for point in points:
+            if self.wraps_right_left:
+                is_inside = self.top_right.X >= point.X <= 180 or -180 <= point.X <= self.bottom_left.X
+            else:
+                is_inside = self.bottom_left.X <= point.X <= self.top_right.X
+            is_inside = is_inside and self.bottom_left.Y <= point.Y <= self.top_right.Y
+            if not is_inside:
+                return is_inside
+        return is_inside
+
+    def extend_box(self, other):
+        if not isinstance(other, SphericalBox2):
+            return self
+        y0 = min(self.bottom_left.Y, other.bottom_left.Y)
+        y1 = max(self.top_right.Y, other.top_right.Y)
+        x00 = self.bottom_left.X
+        if self.wraps_right_left:
+            x00 += 360
+        x10 = other.top_right.X
+        if other.wraps_right_left:
+            x10 += 360
+        x0 = min(x00, x10)
+        x1 = max(x00, x10)
+        if x1 > 360:
+            xn = x0  # prepare swap x1, x0
+            x0 = x1-360
+            x1 = xn
+        return SphericalBox2(Point2(x0, y0), Point2(x1, y1))
 
     def intersect(self, other):
         if not isinstance(other, SphericalBox2):
@@ -124,3 +175,24 @@ class SphericalBox2(object):
             if Algorithm.greater_than_or_equals(x1, x0, epsilon):
                 ok = True
         return ok, x0, x1
+
+
+if __name__ == '__main__':
+    bb1349 = {"BoundingBoxSouthBoundLatitude": 7.15,
+              "BoundingBoxWestBoundLongitude": 167.65,
+              "BoundingBoxEastBoundLongitude": -47.74,
+              "BoundingBoxNorthBoundLatitude": 83.17
+              }
+    bb4517 = {"BoundingBoxSouthBoundLatitude": 40.0,
+              "BoundingBoxWestBoundLongitude": -141.01,
+              "BoundingBoxEastBoundLongitude": -44.0,
+              "BoundingBoxNorthBoundLatitude": 83.17}
+    sb1349 = SphericalBox2(Point2(bb1349['BoundingBoxWestBoundLongitude'], bb1349['BoundingBoxSouthBoundLatitude']),
+                           Point2(bb1349['BoundingBoxEastBoundLongitude'], bb1349['BoundingBoxNorthBoundLatitude']))
+    sb4517 = SphericalBox2(Point2(bb4517['BoundingBoxWestBoundLongitude'], bb4517['BoundingBoxSouthBoundLatitude']),
+                           Point2(bb4517['BoundingBoxEastBoundLongitude'], bb4517['BoundingBoxNorthBoundLatitude']))
+    result1 = sb1349.includes_this(sb4517)  # NAD27 includes Canada
+    result2 = sb4517.includes_this(sb1349)  # Canada does not include NAD27
+    sb001 = SphericalBox2(Point2(-40, -20), Point2(120, 80))
+    sb002 = SphericalBox2(Point2(10, -20), Point2(-170, 80))
+    sb003 = sb001.extend_box(sb002)

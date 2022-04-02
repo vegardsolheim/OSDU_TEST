@@ -875,6 +875,8 @@ class ReferenceCatalogs(object):
             self.community = file_dict
 
     def scan_and_compare(self):
+        count = 'Count'
+        values = 'Values'
         missing_ids = {}
         changed_ids = {}
         added___ids = {}
@@ -885,17 +887,20 @@ class ReferenceCatalogs(object):
                 l_records = self.__load_catalog(l_path)
                 for sys_id, c_record in c_records.items():
                     if sys_id not in l_records:
-                        missing = missing_ids.get(catalog, [])
-                        missing.append(sys_id)
+                        missing = missing_ids.get(catalog, {count: 0, values: []})
+                        missing[count] += 1
+                        missing[values].append(sys_id)
                         missing_ids[catalog] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = changed_ids.get(catalog, [])
-                        chg.append(sys_id)
+                        chg = changed_ids.get(catalog, {count: 0, values: []})
+                        chg[count] += 1
+                        chg[values].append(sys_id)
                         changed_ids[catalog] = chg
                 for sys_id, l_record in l_records.items():
                     if sys_id not in c_records:
-                        added = added___ids.get(catalog, [])
-                        added.append(sys_id)
+                        added = added___ids.get(catalog, {count: 0, values: []})
+                        added[count] += 1
+                        added[values].append(sys_id)
                         added___ids[catalog] = added
         result = { 'Dropped Items': missing_ids, 'Changed Items': changed_ids, 'Added Items': added___ids}
         print(json.dumps(result, indent=2))
@@ -1093,7 +1098,10 @@ class ManifestGenerator(object):
         fn = os.path.basename(path)
         src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
         trg = os.path.join(Constants.ROOT, path)
-        self.__copy_and_update_crs_manifests(src, trg)
+        if os.path.exists(src) and os.path.exists(trg):
+            self.__copy_and_update_crs_manifests(src, trg)
+        else:
+            Logger.log_error_or_warning('Error: one or both of the files do not exist: \n\t{}\n\t{}'.format(src, trg))
 
     def __copy_and_update_crs_manifests(self, src: str, trg: str):
         all_records = []
