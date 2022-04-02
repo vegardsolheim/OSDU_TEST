@@ -1125,6 +1125,7 @@ class OsduSchemaComposer(object):
             for fn, dep in self.entity_dependencies.items()
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
+               and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
         ]
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
         n_done = []
@@ -1186,7 +1187,9 @@ class OsduSchemaComposer(object):
             self.__related_types(dep, related_ones, visited)
         else:
             for fn, dep in self.entity_dependencies.items():
-                if fn.startswith(target) and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE:
+                en = Constants.entity_name_from_entity_version(fn)
+                if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        dep.get('superseded_by', fn) == fn:  # only use the latest semantic version
                     if fn not in related_ones:
                         related_ones.insert(0, fn)
                     else:

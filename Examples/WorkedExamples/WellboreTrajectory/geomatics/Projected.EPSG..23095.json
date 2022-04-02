@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::23095",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
   "acl": {
     "owners": [
       "someone@company.com"
@@ -58,6 +58,7 @@
         "BoundingBoxNorthBoundLatitude": 55.77,
         "BoundingBoxSouthBoundLatitude": 51.45,
         "BoundingBoxWestBoundLongitude": 2.53,
+        "Description": "Netherlands - offshore North Sea.",
         "Name": "Netherlands - offshore"
       },
       "Name": "Netherlands - offshore",
@@ -92,6 +93,7 @@
           "BoundingBoxNorthBoundLatitude": 55.77,
           "BoundingBoxSouthBoundLatitude": 51.45,
           "BoundingBoxWestBoundLongitude": 2.53,
+          "Description": "Netherlands - offshore North Sea.",
           "Name": "Netherlands - offshore"
         },
         "Name": "Netherlands - offshore",
@@ -104,7 +106,43 @@
         }
       }
     ],
-    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.0.0.json; commit SHA 9ed9f2cc.",
-    "CommitDate": "2021-12-13T13:08:21+01:00"
+    "Wgs84Coordinates": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {},
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  2.53,
+                  51.45
+                ],
+                [
+                  6.41,
+                  51.45
+                ],
+                [
+                  6.41,
+                  55.77
+                ],
+                [
+                  2.53,
+                  55.77
+                ],
+                [
+                  2.53,
+                  51.45
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
+    "CommitDate": "2022-04-02T14:45:12+02:00"
   }
 }
