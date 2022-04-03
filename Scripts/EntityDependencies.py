@@ -16,7 +16,9 @@ class EntityDependencies(object):
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
             if not os.path.exists(path):
                 raise FatalOsduComposerException(
-                    'Error dependency and relationship resource not found: {}'.format(path))
+                    f'Error dependency and relationship resource not found: {path}'
+                )
+
             self.ENTITY_DEPENDENCIES_PATH = path
             raw = Utility.load_json(path)
             EntityDependencies.ENTITY_DEPENDENCIES = dict(sorted(raw.items()))  # order by schema names, alphabetically
@@ -31,7 +33,7 @@ class EntityDependencies(object):
 
     @staticmethod
     def __find_orphaned_types() -> dict:
-        prefix = '^{}:{}:'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS)
+        prefix = f'^{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:'
         has_semver = re.compile('^.+\\.[0-9]+\\.[0-9]+\\.[0-9]+$')
         wild_card_sem_ver = ':[0-9]+.[0-9]+.[0-9]+$'
         e_dep = EntityDependencies()
@@ -46,9 +48,9 @@ class EntityDependencies(object):
                         if has_semver.search(te):
                             te = '.'.join(te.split('.')[:-3])
                         if tg == Constants.ABSTRACT:
-                            tk = '{}{}{}'.format(prefix, te, wild_card_sem_ver)
+                            tk = f'{prefix}{te}{wild_card_sem_ver}'
                         else:
-                            tk = '{}{}{}{}{}'.format(prefix, tg, Constants.SEPARATOR_UNESCAPED, te, wild_card_sem_ver)
+                            tk = f'{prefix}{tg}{Constants.SEPARATOR_UNESCAPED}{te}{wild_card_sem_ver}'
                         used = used_by.get(tk, [])
                         used.append(kind)
                         used_by[tk] = used
@@ -56,15 +58,18 @@ class EntityDependencies(object):
 
     @staticmethod
     def report_orphans():
-        to_skip = [Constants.DATASET_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED,  # no explicitly usage
-                   Constants.MANIFEST_KIND,  # not used by schemas
-                   Constants.TYPE + Constants.SEPARATOR_UNESCAPED,  # type--Type
-                   'OSDUJsonExtensions',  # declaration of custom OSDU JSON schema tags
-                   'LegalStatus', 'LicenseState',  # enumerations hard-coded in Storage
-                   Constants.SEPARATOR_UNESCAPED + 'Generic',  # all Generic (not real schemas)
-                   Constants.DATA_COLLECTION_KIND,
-                   'AbstractPersistableReference',  # this is the schema for the serialized JSON in persistableReference
-                   'schema-namespace:source-context:entity-type']
+        to_skip = [
+            Constants.DATASET_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED,
+            Constants.MANIFEST_KIND,
+            Constants.TYPE + Constants.SEPARATOR_UNESCAPED,
+            'OSDUJsonExtensions',
+            'LegalStatus',
+            'LicenseState',
+            f'{Constants.SEPARATOR_UNESCAPED}Generic',
+            Constants.DATA_COLLECTION_KIND,
+            'AbstractPersistableReference',
+            'schema-namespace:source-context:entity-type',
+        ]
         EntityDependencies.reset()
         EntityDependencies()
         kinds_not_orphaned = []
@@ -73,6 +78,8 @@ class EntityDependencies(object):
             kind = values.get(Constants.SYS_KIND)
             if kind is not None:
                 skip = any(try_this in kind for try_this in to_skip)
+                if not skip:
+                    skip = EntityDependencies.__is_deprecated(values)
                 if not skip:
                     kinds_to_test.append(kind)
         used_by = EntityDependencies.__find_orphaned_types()
@@ -94,10 +101,23 @@ class EntityDependencies(object):
                 else:
                     hot_candidates.append(kind)
         for one in sorted(candidates):
-            EntityDependencies.__report('Unreferenced type: {}'.format(one))
+            EntityDependencies.__report(f'Unreferenced type: {one}')
         for one in sorted(hot_candidates):
-            EntityDependencies.__report('Orphaned type? {}'.format(one))
+            EntityDependencies.__report(f'Orphaned type? {one}')
         Logger.report(report_spelling=False)
+
+    @staticmethod
+    def __is_deprecated(dependencies: dict) -> bool:
+        group = dependencies.get('group')
+        kind = dependencies.get(Constants.SYS_KIND)
+        entity_name = dependencies.get('entity_name')
+        if group and kind and entity_name:
+            fn = f'{entity_name}.{kind.split(":")[-1]}{Constants.JSON_EXTENSION}'
+            path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn)
+            if os.path.exists(path):
+                schema = Utility.load_json(path)
+                return bool(schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED))
+        return True
 
     @staticmethod
     def __report(message: str):
@@ -121,11 +141,12 @@ class EntityDependencies(object):
                     js = Utility.load_json(path)
                     status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
                     if status != accepted:
-                        issues.append('Review status warning: {} for {}/{}'.format(status, gt, entity))
+                        issues.append(f'Review status warning: {status} for {gt}/{entity}')
                     msg = EntityDependencies.__check_description(js, descriptions)
                     if msg is not None:
-                        descriptions.append('Main description for {}/{} missing or '
-                                            'still containing dummy text ({}).'.format(gt, entity, msg))
+                        descriptions.append(
+                            f'Main description for {gt}/{entity} missing or still containing dummy text ({msg}).'
+                        )
                 if incrementer is not None:
                     incrementer()
         if descriptions:
@@ -148,4 +169,5 @@ class EntityDependencies(object):
 
 
 if __name__ == '__main__':
+    EntityDependencies.report_orphans()
     EntityDependencies.report_non_approved_schemas()
