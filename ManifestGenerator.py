@@ -1357,6 +1357,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        strike = '~~'
         url_lookup = Constants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
@@ -1382,6 +1383,8 @@ class ManifestGenerator(object):
             versioned_type = self.__kind_fragment_from_file_name(key)
             full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
             gov_model = self.type_catalog.governance_model(full_type)
+            description = self.type_catalog.entity_description(full_type)
+            deprecated = description.startswith('DEPRECATED:')
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 self.__augment_record_data_existing_manifest(d)
@@ -1395,6 +1398,9 @@ class ManifestGenerator(object):
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
                 last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
+                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
+                folder = f'{strike}{folder}{strike}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
