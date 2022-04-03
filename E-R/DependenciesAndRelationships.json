@@ -2177,6 +2177,7 @@
     "relations": [
       {
         "cardinality": "1",
+        "isDeprecated": true,
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
@@ -3698,6 +3699,7 @@
     "relations": [
       {
         "cardinality": "1",
+        "isDeprecated": true,
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",

@@ -1,1 +1,0 @@
-# Content has moved to [WellLog](../WellLog/README.md)

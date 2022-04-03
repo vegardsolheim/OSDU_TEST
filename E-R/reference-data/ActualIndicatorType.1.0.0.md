@@ -3,8 +3,9 @@
 
 [[_TOC_]]
 
-# ActualIndicatorType 
-Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.
+# ActualIndicatorType [Status: DEPRECATED]
+DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.
+* **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActualIndicatorType:1.0.0`
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
