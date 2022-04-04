@@ -15,6 +15,22 @@
 [CoordinateTransformation:1.1.0](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md) is created to support
 spatial discovery of transformations. More [details here](CoordinateTransformation.1.0.0.md).
 
+## Well Status and Classification
+
+The alignment with PPDM Well Status and Classification led to the following extensions and migrations
+
+### Well
+
+Migration instructions [`Well:1.0.0` to `Well:1.1.0`](Well.1.0.0.md).
+
+### Wellbore
+
+Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md).
+
+### WellInterestType
+
+Migration instructions for value migration [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
+
 # Links
 
 * [Back to Migration Guides](../README.md)
