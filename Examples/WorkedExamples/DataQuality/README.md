@@ -10,7 +10,7 @@ This can be done by creating quality rules for the data for performing different
 OSDU defines the schemas for creating such quality rules and then generating work product component indicating quality of the Data. [reference-data--QualityDataRule](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/reference-data/QualityDataRule.1.0.0.json) is used to create quality rules and the output of rules execution is stored in [work-product-component--DataQuality](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/work-product-component/DataQuality.1.0.0.json).
 [reference-data--QualityDataRuleSet](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/reference-data/QualityDataRuleSet.1.0.0.json) is used as a collection of multiple rules.
 
-![Entity Relationships](EntityRelationships\OSDU_DataQuality_Entities.png)
+![Entity Relationships](EntityRelationships/OSDU_DataQuality_Entities.png)
 
 This example illustrates how quality rules can be created for a wellbore schema and how the quality score is stored in work-product-component DataQuality record after the rules are executed.
  
