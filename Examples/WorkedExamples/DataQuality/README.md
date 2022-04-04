@@ -4,18 +4,41 @@
 
 # Usage of `work-product-component--DataQuality`
 
-Identifying the fit-for-purpose data is important for any consumer of a data platform.
-This can be done by creating quality rules for the data for performing different quality checks. 
+Identifying the fit-for-purpose data is important for any consumer of a data platform. This can be done by creating
+quality rules for the data for performing different quality checks.
 
-OSDU defines the schemas for creating such quality rules and then generating work product component indicating quality of the Data. [reference-data--QualityDataRule](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/reference-data/QualityDataRule.1.0.0.json) is used to create quality rules and the output of rules execution is stored in [work-product-component--DataQuality](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/work-product-component/DataQuality.1.0.0.json).
-[reference-data--QualityDataRuleSet](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/deployments/shared-schemas/osdu/reference-data/QualityDataRuleSet.1.0.0.json) is used as a collection of multiple rules.
+OSDU has defined a number of schemas for the creation of Business rule(s) and rule-set(s) as required, and the generated
+work product component indicating the overall quality of the data for the evaluated OSDU data type.
+
+- [`work-product-component--DataQuality`](../../../E-R/work-product-component/DataQuality.1.1.0.md) is used to store the
+  results from a run of Data Quality Metric Evaluation engine. It captures summary information, such as which Business
+  rule-set(s) and rule(s) have been used, when this was run and by whom. It also captures the evaluated quality metrics
+  for the evaluated data entity / kind record.
+    - [`AbstractBusinessRules`](../../../E-R/abstract/AbstractBusinessRule.1.0.0.md) schema fragment defines the
+      Business Rule, which is a collection of one or more data quality rule-sets with their run status, as well as a
+      collection of individual data quality rules with their run status.
+    - [`AbstractQualityMetric`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) schema fragment contains the
+      properties for data profiling and data metrics of OSDU data types.
+- [`reference-data--QualityDataRule`](../../../E-R/reference-data/QualityDataRule.1.1.0.md) is used to create data
+  quality rule(s), and the output of rule(s) execution is stored in [work-product-component--DataQuality](../../../E-R/work-product-component/DataQuality.1.1.0.md).
+- [`reference-data--QualityDataRuleSet`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) is used as a
+  collection of multiple data quality rules.
+
+The entity relationships are shown in the diagram below:
 
 ![Entity Relationships](EntityRelationships/OSDU_DataQuality_Entities.png)
 
-This example illustrates how quality rules can be created for a wellbore schema and how the quality score is stored in work-product-component DataQuality record after the rules are executed.
- 
-Below is a snippet of a data block of a master-data-Wellbore record.
-Complete record [here](master-data/wellbore.json)
+This document describes and provides examples for the use of the different data elements
+of [`osdu:wks:master-data--Organisation:1.1.0`](../../../E-R/master-data/Organisation.1.1.0.md) and the relationship
+to [`osdu:wks:master-data--GeoPoliticalEntity:1.0.0`](../../../E-R/master-data/GeoPoliticalEntity.1.0.0.md) .
+
+The important update in `master-data--Organisation:1.1.0` is the introduction of parent-child relationship within the
+Organisation data type.
+
+This example illustrates how quality rules can be created for a wellbore schema and how the quality score is stored in
+work-product-component DataQuality record after the rules are executed.
+
+Below is a snippet of a data block of a master-data-Wellbore record. Complete record [here](master-data/wellbore.json)
 
 ```
 "data": {
@@ -65,9 +88,11 @@ Complete record [here](master-data/wellbore.json)
 }
 ```
 
-For such a wellbore record, the completeness rules for Quality check that can be created which check for two attributes not being null.
+For such a wellbore record, the completeness rules for Quality check that can be created which check for two attributes
+not being null.
 
 Rule 1 can have check on FacilityName not being null. Complete record [here](reference-data/QualityDataRule1.json)
+
 ```
 "data":
 {
@@ -79,7 +104,9 @@ Rule 1 can have check on FacilityName not being null. Complete record [here](ref
     "id": "namespace:reference-data--QualityDataRule:CompletenessRule1"
 }
 ```
+
 Rule 2. Complete record [here](reference-data/QualityDataRule2.json)
+
 ```
 "data":
 {
@@ -95,6 +122,7 @@ Rule 2. Complete record [here](reference-data/QualityDataRule2.json)
 The validity rules which can be created for two attributes having expected values can be like below:
 
 Rule 3. Complete record [here](reference-data/QualityDataRule3.json)
+
 ```
 "data":
 {
@@ -106,7 +134,9 @@ Rule 3. Complete record [here](reference-data/QualityDataRule3.json)
     "id": "namespace:reference-data--QualityDataRule:ValidityRule1"
 }
 ```
+
 Rule 4. Complete record [here](reference-data/QualityDataRule4.json)
+
 ```
 "data":
 {
@@ -120,6 +150,7 @@ Rule 4. Complete record [here](reference-data/QualityDataRule4.json)
 ```
 
 These 4 rules can be combined into a ruleset. Complete record [here](reference-data/QualityDataRuleSet.json)
+
 ```
 "data":
 {
@@ -147,13 +178,14 @@ These 4 rules can be combined into a ruleset. Complete record [here](reference-d
 }
 ```
 
-When these rules are executed for the given wellbore entity record, a DataQuality record is generated which contains the details about the quality rules executed and overall quality score for the record as per those rules.
-For the example wellbore record, both the completeness rules and ValidityRule1 will pass.
-validityRule2 will fail as VerticalMeasurement in the record is greater than 200m.
-Since 3 rules out of 4 are passing, QualityMetric.MetadataScore will be 75%.
+When these rules are executed for the given wellbore entity record, a DataQuality record is generated which contains the
+details about the quality rules executed and overall quality score for the record as per those rules. For the example
+wellbore record, both the completeness rules and ValidityRule1 will pass. validityRule2 will fail as VerticalMeasurement
+in the record is greater than 200m. Since 3 rules out of 4 are passing, QualityMetric.MetadataScore will be 75%.
 
-The generated DataQuality record after ruleset execution would be like below.
-Complete record [here](work-product-component/DataQuality.json)
+The generated DataQuality record after ruleset execution would be like below. Complete
+record [here](work-product-component/DataQuality.json)
+
 ```
 {
     "EvaluatedRecordID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
@@ -190,7 +222,7 @@ Complete record [here](work-product-component/DataQuality.json)
 }
 ```
 
-##  Use Case for having different Scoring for Multiple DataRuleSets
-example....
-...
+## Use Case for having different Scoring for Multiple DataRuleSets
+
+example.... ...
 
