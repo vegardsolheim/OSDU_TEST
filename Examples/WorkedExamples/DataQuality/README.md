@@ -85,14 +85,13 @@ A few important notes:
 
 ## Example Use Cases
 
-In the following example use case, multiple data quality rules can be created for a `master-data--Wellbore` OSDU data type, and how
-the data quality metric score is stored in `work-product-component--DataQuality` record after the rules are executed.
-
-Here is a snippet of a data block of a `master-data--Wellbore` record. Complete record [here](master-data/wellbore.json)
+In the following example use case, multiple data quality rules can be created for a `master-data--Wellbore` OSDU data
+type, and how the data quality metric score is stored in `work-product-component--DataQuality` record after the rules
+are executed.
 
 <details>
 
-<summary markdown="span">Here is a snippet of a data block of a `master-data--Wellbore` JSON Schema Fragment Example</summary>
+<summary markdown="span">Here is a snippet of a data block of a <code>master-data--Wellbore</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[`master-data--Wellbore`, Full](master-data/wellbore.json#only.data)</OsduImportJSON>
 
@@ -482,39 +481,67 @@ Here is a snippet of a data block of a `master-data--Wellbore` record. Complete 
   }
 }
 ```
+
 </details>
 
+For such a `master-data--Wellbore` record, the **Completeness data quality dimension** check rules can be created, which checks for two
+properties not being null.
 
-For such a wellbore record, the completeness rules for Quality check that can be created which check for two attributes
-not being null.
+### 1. **Completeness** QualityDataRule # 1 to check on **FacilityName not being null** 
 
-Rule 1 can have check on FacilityName not being null. Complete record [here](reference-data/QualityDataRule1.json)
+<details>
 
-```
-"data":
+<summary markdown="span">Completeness QualityDataRule # 1 for "FacilityName should not be null" JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[**Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness.json#only.data)</OsduImportJSON>
+
+```json
 {
+  "data": {
     "Name": "Completeness rule for FacilityName",
+    "ExternalRuleID": "Example ExternalRuleID",
     "DataRuleStatement": "FacilityName should not be null",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
-    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
-    "id": "namespace:reference-data--QualityDataRule:CompletenessRule1"
+    "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleCreatedBy": "Example DataRuleCreatedBy",
+    "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Completeness:",
+    "ExtensionProperties": {}
+  }
 }
 ```
+</details>
 
-Rule 2. Complete record [here](reference-data/QualityDataRule2.json)
+### 2. **Completeness** QualityDataRule # 2 to check on **FacilityTypeID not being null**
 
-```
-"data":
+<details>
+
+<summary markdown="span">Completeness QualityDataRule # 2 for "FacilityTypeID should not be null" JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[**Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness.json#only.data)</OsduImportJSON>
+
+```json
 {
+  "data": {
     "Name": "Completeness rule for FacilityTypeID",
+    "ExternalRuleID": "Example ExternalRuleID",
     "DataRuleStatement": "FacilityTypeID should not be null",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
-    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Completeness:",
-    "id": "namespace:reference-data--QualityDataRule:CompletenessRule2"
+    "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleCreatedBy": "Example DataRuleCreatedBy",
+    "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Completeness:",
+    "ExtensionProperties": {}
+  }
 }
 ```
+</details>
+
+
 
 The validity rules which can be created for two attributes having expected values can be like below:
 
