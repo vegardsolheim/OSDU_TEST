@@ -60,7 +60,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined.BuildandHold",
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined.BuildAndHold",
       "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
       "acl": {
         "owners": [
@@ -80,11 +80,11 @@
       },
       "data": {
         "Name": "Inclined.Build and Hold",
-        "Code": "Inclined.BuildandHold",
+        "Code": "Inclined.BuildAndHold",
         "Description": "A wellbore configuration where the inclination is increased to some terminal angle of inclination and maintained at that angle to the specified target.",
         "AttributionAuthority": "POSC/Energistics/PIDD",
-        "Source": "Workbook Authoring/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 022fb056.",
+        "CommitDate": "2022-04-04T09:57:12+02:00"
       }
     },
     {

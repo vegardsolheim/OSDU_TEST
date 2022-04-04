@@ -1227,13 +1227,13 @@
     "kind": "reference-data--WellStatusSummary:1.0.0",
     "Key": "WellStatusSummary.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/WellStatusSummary.1.0.0.json",
-    "LastCommitDate": "2022-03-26T07:01:21+01:00"
+    "LastCommitDate": "2022-04-04T09:57:12+02:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
     "Key": "WellboreTrajectoryType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json",
-    "LastCommitDate": "2022-03-14T09:28:08+01:00"
+    "LastCommitDate": "2022-04-04T09:57:12+02:00"
   },
   {
     "kind": "reference-data--WordFormatType:1.0.0",
