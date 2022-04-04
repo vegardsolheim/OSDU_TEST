@@ -224,18 +224,19 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "WellProductType" <<reference-data>>
    "WellStatusSummary" --> "*" "WellProductType" : "PrimaryProductTypeIDs[]"
    "WellProductType" *-- "1" "AbstractReferenceType" : "allOf"
-   "WellStatusSummary" --> "*" "WellProductType" : "SecondaryProductTypeIDs[]"
-   "WellStatusSummary" --> "*" "WellProductType" : "TertiaryProductTypeIDs[]"
-   "WellStatusSummary" --> "*" "WellProductType" : "ShowProductTypeIDs[]"
+   "WellStatusSummary" --> "1" "WellProductType" : "PrimaryProductTypeID"
+   "WellStatusSummary" --> "1" "WellProductType" : "SecondaryProductTypeID"
+   "WellStatusSummary" --> "1" "WellProductType" : "TertiaryProductTypeID"
+   "WellStatusSummary" --> "1" "WellProductType" : "ShowProductTypeID"
    class "WellFluidDirection" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "WellFluidDirection" *-- "1" "AbstractReferenceType" : "allOf"
-   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
-   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
-   "WellStatusSummary" --> "*" "FacilityStateType" : "LifecyclePhaseIDs[]"
-   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    class "WellPlayType" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellPlayType" : "PlayTypeIDs[]"
+   "WellStatusSummary" --> "1" "WellPlayType" : "PlayTypeID"
    "WellPlayType" *-- "1" "AbstractReferenceType" : "allOf"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>

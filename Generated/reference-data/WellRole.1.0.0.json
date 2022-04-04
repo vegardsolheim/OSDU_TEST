@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellRole:1.0.0",
   "title": "WellRole",
-  "description": "Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.",
+  "description": "Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well\u2019s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.",
   "type": "object",
   "properties": {
     "id": {

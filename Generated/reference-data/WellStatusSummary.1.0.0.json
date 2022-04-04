@@ -101,7 +101,7 @@
           "properties": {
             "PrimaryProductTypeIDs": {
               "type": "array",
-              "description": "The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.",
+              "description": "The list of primary product types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.",
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -113,131 +113,115 @@
                 ]
               }
             },
-            "SecondaryProductTypeIDs": {
-              "type": "array",
-              "description": "The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Secondary Product Significance identifies the Product Type that is the second most significant.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellProductType"
-                  }
-                ]
-              }
+            "PrimaryProductTypeID": {
+              "type": "string",
+              "description": "The primary product type permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellProductType"
+                }
+              ]
             },
-            "TertiaryProductTypeIDs": {
-              "type": "array",
-              "description": "The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Tertiary Product Significance identifies the Product Type that is the third most significant.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellProductType"
-                  }
-                ]
-              }
+            "SecondaryProductTypeID": {
+              "type": "string",
+              "description": "The secondary product type permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Secondary Product Significance identifies the Product Type that is the second most significant.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellProductType"
+                }
+              ]
             },
-            "ShowProductTypeIDs": {
-              "type": "array",
-              "description": "The list of Product Types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Show Product Significance identifies a Product Type present in non-commercial quantity.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellProductType"
-                  }
-                ]
-              }
+            "TertiaryProductTypeID": {
+              "type": "string",
+              "description": "The tertiary product type permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Tertiary Product Significance identifies the Product Type that is the third most significant.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellProductType"
+                }
+              ]
+            },
+            "ShowProductTypeID": {
+              "type": "string",
+              "description": "The 'show' product type permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Show Product Significance identifies a Product Type present in non-commercial quantity.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellProductType"
+                }
+              ]
             },
             "FluidDirectionID": {
-              "type": "array",
+              "type": "string",
               "description": "The Flow Direction permitted in this summary category. Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellFluidDirection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellFluidDirection"
-                  }
-                ]
-              }
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellFluidDirection:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellFluidDirection"
+                }
+              ]
             },
-            "RoleIDs": {
-              "type": "array",
-              "description": "The list of Roles permitted in this summary category. Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellRole"
-                  }
-                ]
-              }
+            "RoleID": {
+              "type": "string",
+              "description": "The well role permitted in this summary category. Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellRole:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellRole"
+                }
+              ]
             },
-            "ConditionIDs": {
-              "type": "array",
-              "description": "The list of Conditions permitted in this summary category. Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role].",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellCondition"
-                  }
-                ]
-              }
+            "ConditionID": {
+              "type": "string",
+              "description": "The well condition permitted in this summary category. Condition [Well Condition] is the operational state of a well component relative to the Role [Well Role].",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellCondition"
+                }
+              ]
             },
-            "LifecyclePhaseIDs": {
-              "type": "array",
-              "description": "The list of Lifecycle Phases [Facility State Type] permitted in this summary category.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "FacilityStateType"
-                  }
-                ]
-              }
+            "LifecyclePhaseID": {
+              "type": "string",
+              "description": "The Lifecycle Phase [Facility State Type] permitted in this summary category.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "FacilityStateType"
+                }
+              ]
             },
-            "BusinessIntentionIDs": {
-              "type": "array",
-              "description": "The list of Business Intentions permitted in this summary category. Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellBusinessIntention:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellBusinessIntention"
-                  }
-                ]
-              }
+            "BusinessIntentionID": {
+              "type": "string",
+              "description": "The business intention permitted in this summary category. Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s).",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellBusinessIntention:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellBusinessIntention"
+                }
+              ]
             },
-            "PlayTypeIDs": {
-              "type": "array",
-              "description": "The list of Play Types permitted in this summary category.",
-              "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellPlayType"
-                  }
-                ]
-              }
+            "PlayTypeID": {
+              "type": "string",
+              "description": "The play type permitted in this summary category.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "WellPlayType"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"

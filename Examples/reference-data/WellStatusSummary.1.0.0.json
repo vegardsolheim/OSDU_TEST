@@ -62,33 +62,16 @@
     "PrimaryProductTypeIDs": [
       "namespace:reference-data--WellProductType:Gas:"
     ],
-    "SecondaryProductTypeIDs": [
-      "namespace:reference-data--WellProductType:Gas:"
-    ],
-    "TertiaryProductTypeIDs": [
-      "namespace:reference-data--WellProductType:Gas:"
-    ],
-    "ShowProductTypeIDs": [
-      "namespace:reference-data--WellProductType:Gas:"
-    ],
-    "FluidDirectionID": [
-      "namespace:reference-data--WellFluidDirection:DualFlow:"
-    ],
-    "RoleIDs": [
-      "namespace:reference-data--WellRole:Inject.MultipleProducts:"
-    ],
-    "ConditionIDs": [
-      "namespace:reference-data--WellCondition:Active:"
-    ],
-    "LifecyclePhaseIDs": [
-      "namespace:reference-data--FacilityStateType:Closed:"
-    ],
-    "BusinessIntentionIDs": [
-      "namespace:reference-data--WellBusinessIntention:Appraise:"
-    ],
-    "PlayTypeIDs": [
-      "namespace:reference-data--WellPlayType:OilSands.InSitu:"
-    ],
+    "PrimaryProductTypeID": "namespace:reference-data--WellProductType:Gas:",
+    "SecondaryProductTypeID": "namespace:reference-data--WellProductType:Gas:",
+    "TertiaryProductTypeID": "namespace:reference-data--WellProductType:Gas:",
+    "ShowProductTypeID": "namespace:reference-data--WellProductType:Gas:",
+    "FluidDirectionID": "namespace:reference-data--WellFluidDirection:DualFlow:",
+    "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
+    "ConditionID": "namespace:reference-data--WellCondition:Active:",
+    "LifecyclePhaseID": "namespace:reference-data--FacilityStateType:Closed:",
+    "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
+    "PlayTypeID": "namespace:reference-data--WellPlayType:OilSands.InSitu:",
     "ExtensionProperties": {}
   }
 }

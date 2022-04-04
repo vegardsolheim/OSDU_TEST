@@ -15252,64 +15252,71 @@
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "SecondaryProductTypeIDs[]",
+        "cardinality": "1",
+        "name": "PrimaryProductTypeID",
         "targetEntity": "WellProductType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "TertiaryProductTypeIDs[]",
+        "cardinality": "1",
+        "name": "SecondaryProductTypeID",
         "targetEntity": "WellProductType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "ShowProductTypeIDs[]",
+        "cardinality": "1",
+        "name": "TertiaryProductTypeID",
         "targetEntity": "WellProductType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "FluidDirectionID[]",
+        "cardinality": "1",
+        "name": "ShowProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidDirectionID",
         "targetEntity": "WellFluidDirection",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "RoleIDs[]",
+        "cardinality": "1",
+        "name": "RoleID",
         "targetEntity": "WellRole",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "ConditionIDs[]",
+        "cardinality": "1",
+        "name": "ConditionID",
         "targetEntity": "WellCondition",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "LifecyclePhaseIDs[]",
+        "cardinality": "1",
+        "name": "LifecyclePhaseID",
         "targetEntity": "FacilityStateType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "BusinessIntentionIDs[]",
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
         "targetEntity": "WellBusinessIntention",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
-        "cardinality": "*",
-        "name": "PlayTypeIDs[]",
+        "cardinality": "1",
+        "name": "PlayTypeID",
         "targetEntity": "WellPlayType",
         "targetGroup": "reference-data",
         "type": "relation"

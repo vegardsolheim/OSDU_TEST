@@ -159,9 +159,10 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PrimaryProductTypeIDs[] | many (as array) |  |
-| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | SecondaryProductTypeIDs[] | many (as array) |  |
-| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | TertiaryProductTypeIDs[] | many (as array) |  |
-| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | ShowProductTypeIDs[] | many (as array) |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PrimaryProductTypeID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | SecondaryProductTypeID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | TertiaryProductTypeID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | ShowProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | PrimaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TertiaryProductTypeID | one |  |

@@ -102,16 +102,16 @@ class "WellStatusSummary" <<reference-data>>
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
    class "WellFluidDirection" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "WellFluidDirection" *-- "1" "AbstractReferenceType" : "allOf"
    class "WellRole" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellRole" *-- "1" "AbstractReferenceType" : "allOf"
    class "WellCondition" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellCondition" *-- "1" "AbstractReferenceType" : "allOf"
    class "WellBusinessIntention" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    "WellBusinessIntention" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

@@ -162,10 +162,10 @@ class "Well" <<master-data>>
    class "WellStatusSummary" <<reference-data>>
    "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    class "WellFluidDirection" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
-   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
-   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
-   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
