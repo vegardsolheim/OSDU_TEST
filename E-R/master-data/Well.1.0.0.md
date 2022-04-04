@@ -195,6 +195,7 @@ The origin of a set of wellbores.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |  |
+| Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | WellID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

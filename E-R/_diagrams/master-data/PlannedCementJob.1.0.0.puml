@@ -127,21 +127,6 @@ class "PlannedCementJob" <<master-data>>
    "Wellbore" --> "1" "Well" : "WellID"
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
-   class "WellBusinessIntention" <<reference-data>>
-   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   class "WellRole" <<reference-data>>
-   "Well" --> "1" "WellRole" : "RoleID"
-   class "WellCondition" <<reference-data>>
-   "Well" --> "1" "WellCondition" : "ConditionID"
-   class "WellBusinessIntentionOutcome" <<reference-data>>
-   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
-   class "WellStatusSummary" <<reference-data>>
-   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
-   class "WellFluidDirection" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
-   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
-   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
-   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
@@ -183,6 +168,27 @@ class "PlannedCementJob" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   class "WellBusinessIntention" <<reference-data>>
+   "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   class "WellRole" <<reference-data>>
+   "Wellbore" --> "1" "WellRole" : "RoleID"
+   class "WellCondition" <<reference-data>>
+   "Wellbore" --> "1" "WellCondition" : "ConditionID"
+   class "WellFluidDirection" <<reference-data>>
+   "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   class "WellStatusSummary" <<reference-data>>
+   "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "WellStatusSummary" --> "*" "WellFluidDirection" : "FluidDirectionID[]"
+   "WellStatusSummary" --> "*" "WellRole" : "RoleIDs[]"
+   "WellStatusSummary" --> "*" "WellCondition" : "ConditionIDs[]"
+   "WellStatusSummary" --> "*" "WellBusinessIntention" : "BusinessIntentionIDs[]"
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Well" --> "1" "WellRole" : "RoleID"
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    class "WellPlanningWell" <<master-data>>
    "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"
    "WellPlanningWell" --> "1" "Well" : "[Side-Car relationship via]\nWellID"

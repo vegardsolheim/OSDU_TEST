@@ -119,6 +119,7 @@
   "osdu:wks:master-data--WellPlanningWell:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--WellPlanningWellbore:1.0.0": "DEVELOPMENT",
   "osdu:wks:master-data--Wellbore:1.0.0": "DEVELOPMENT",
+  "osdu:wks:master-data--Wellbore:1.1.0": "DEVELOPMENT",
   "osdu:wks:master-data--WellboreArchitecture:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ActivityCode:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ActivityLevel:1.0.0": "DEVELOPMENT",

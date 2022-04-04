@@ -4,13 +4,14 @@
 
 # Well Status and Classification 
 
-At the moment only [Well](../../../E-R/master-data/Well.1.1.0.md) has been changed to support the new way of classifying.
+## Well:1.1.0
 
 The records below have been stripped of all irrelevant properties for this exercise.
 
-## Option 1 Flat
+### Option 1 Flat
 
-
+This option was selected in Core Concepts 2022-03-29 - justified by the fact that some properties are already present at
+root data level and that a nested structure therefore would be incomplete.
 
 <details>
 
@@ -37,17 +38,17 @@ The records below have been stripped of all irrelevant properties for this exerc
     "HistoricalInterests": [
       {
         "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "EffectiveDateTime": "2015-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
-    "BusinessInterestFinancialOperatedFormerly": true,
-    "BusinessInterestFinancialNonOperatedFormerly": true,
-    "BusinessInterestObligatoryFormerly": true,
-    "BusinessInterestTechnicalFormerly": true,
+    "WasBusinessInterestFinancialOperated": true,
+    "WasBusinessInterestFinancialNonOperated": true,
+    "WasBusinessInterestObligatory": true,
+    "WasBusinessInterestTechnical": true,
     "ConditionID": "namespace:reference-data--WellCondition:Active:",
     "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:SomeUniqueWellStatusSummaryID:",
+    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:OilProducing:",
     "ExtensionProperties": {}
   }
 }
@@ -55,50 +56,11 @@ The records below have been stripped of all irrelevant properties for this exerc
 
 </details>
 
+### Option 2 Nested
 
-## Option 2 Nested
+Option 2 was rejected during Core Concepts 2022-03-29. 
 
-<details>
+## Wellbore:1.1.0
 
-<summary markdown="span">Well:1.1.0 record with nested status properties (Option 2)</summary>
-
-<OsduImportJSON>[Well:1.1.0 Option 2, nested, full record](master-data/Well.1.1.0-Option2.json#only.data)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "VersionCreationReason": "Demonstrate Option 2, nested well status and classification properties under data.",
-    "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
-    "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
-    "FacilityStates": [
-      {
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Closed:"
-      }
-    ],
-    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-    "StatusAndClassification": {
-      "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
-      "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
-      "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-      "HistoricalInterests": [
-        {
-          "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-          "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-          "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-        }
-      ],
-      "BusinessInterestFinancialOperatedFormerly": true,
-      "BusinessInterestFinancialNonOperatedFormerly": true,
-      "BusinessInterestObligatoryFormerly": true,
-      "BusinessInterestTechnicalFormerly": true,
-      "ConditionID": "namespace:reference-data--WellCondition:Active:",
-      "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-      "StatusSummaryID": "namespace:reference-data--WellStatusSummary:SomeUniqueWellStatusSummaryID:"
-    },
-    "ExtensionProperties": {}
-  }
-}
-```
-</details>
+The nested option was not developed for Wellbore. Also, a shared set of (AbstractXxx) properties was rejected for the
+reason that some properties were already present in the current schema.

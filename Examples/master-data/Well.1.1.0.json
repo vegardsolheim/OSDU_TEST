@@ -198,23 +198,6 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
-    "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
-    "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
-    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-    "HistoricalInterests": [
-      {
-        "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "BusinessInterestFinancialOperatedFormerly": true,
-    "BusinessInterestFinancialNonOperatedFormerly": true,
-    "BusinessInterestObligatoryFormerly": true,
-    "BusinessInterestTechnicalFormerly": true,
-    "ConditionID": "namespace:reference-data--WellCondition:Active:",
-    "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:",
     "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
     "DefaultVerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
     "VerticalMeasurements": [
@@ -233,25 +216,23 @@
         "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
       }
     ],
-    "StatusAndClassification": {
-      "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
-      "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
-      "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-      "HistoricalInterests": [
-        {
-          "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
-          "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-          "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-        }
-      ],
-      "BusinessInterestFinancialOperatedFormerly": true,
-      "BusinessInterestFinancialNonOperatedFormerly": true,
-      "BusinessInterestObligatoryFormerly": true,
-      "BusinessInterestTechnicalFormerly": true,
-      "ConditionID": "namespace:reference-data--WellCondition:Active:",
-      "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
-      "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:"
-    },
+    "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
+    "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
+    "RoleID": "namespace:reference-data--WellRole:Inject.MultipleProducts:",
+    "HistoricalInterests": [
+      {
+        "InterestTypeID": "namespace:reference-data--WellInterestType:Yes:",
+        "EffectiveDateTime": "2020-02-13",
+        "TerminationDateTime": "2020-02-13"
+      }
+    ],
+    "WasBusinessInterestFinancialOperated": true,
+    "WasBusinessInterestFinancialNonOperated": true,
+    "WasBusinessInterestObligatory": true,
+    "WasBusinessInterestTechnical": true,
+    "ConditionID": "namespace:reference-data--WellCondition:Active:",
+    "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
+    "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:",
     "ExtensionProperties": {}
   }
 }

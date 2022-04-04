@@ -120,8 +120,8 @@ Business Intention [Well Business Intention] is the general purpose for which re
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | BusinessIntentionID | one |  |
-| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | BusinessIntentionID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | BusinessIntentionIDs[] | many (as array) |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | BusinessIntentionID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
