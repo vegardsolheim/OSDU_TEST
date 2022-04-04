@@ -462,9 +462,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.Usages[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md)|data.Usages[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.ConcatenatedTransformations[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.Usages[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.ConcatenatedTransformations[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.Usages[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--Currency:1.0.0](reference-data/Currency.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveIndexDimensionType:1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveSampleType:1.0.0](reference-data/CurveSampleType.1.0.0.md)|data.NameAlias[]|nested|-|

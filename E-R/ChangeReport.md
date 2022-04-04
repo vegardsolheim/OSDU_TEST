@@ -526,3 +526,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    following new types are introduced:
    1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
    2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+2. **Geodetic Catalog**<br>
+   New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
+   and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
+   1. [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md).
+   1. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).

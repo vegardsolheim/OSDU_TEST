@@ -1,1 +1,0 @@
-# Content has moved to [WellboreTrajectory](../WellboreTrajectory/README.md)

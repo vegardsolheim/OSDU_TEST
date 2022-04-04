@@ -49,6 +49,7 @@ class Report(object):
     CONTEXT = ''
     NA = 'n/a'
     COL_SEP = '|'
+    STRIKE = '~~'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
                  generate_review_proposal: str, suppressed_items: list):
@@ -66,7 +67,7 @@ class Report(object):
         path = Utility.get_generated_path(entity)
         self.md_path = Utility.make_md_path(path)
         if not os.path.isfile(path):
-            Logger.log_error_or_warning('The entity {} does not exist: {}'.format(entity, path))
+            Logger.log_error_or_warning(f'The entity {entity} does not exist: {path}')
             return
         schema = Utility.load_json(path)
         self.CONTEXT = entity
@@ -83,8 +84,8 @@ class Report(object):
         VirtualPropertiesReport.finalize(self.kind)
         if self.__need_review_proposal():
             self.__process_schema_proposal(schema, cumulative_name, entity)
-            proposal_path = self.md_path + '.csv'
-            print('Creating Review Proposal csv: {}'.format(proposal_path))
+            proposal_path = f'{self.md_path}.csv'
+            print(f'Creating Review Proposal csv: {proposal_path}')
             with open(proposal_path, "w", encoding=Constants.UTF8) as text_file:
                 for key, value in self.all_structures_as_sheets.items():
                     text_file.write('Sheet: {}\n'.format(key))
@@ -95,26 +96,32 @@ class Report(object):
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Utility.make_md_path(path)
         self.group_type = os.path.basename(os.path.dirname(path))
-        lines = []
         parts = entity.split('.')
         version = '.'.join(parts[1:])
         title, schema_status = self.__get_title_and_status(entity, schema)
-        lines.append('<a name="TOC"></a>\n### Table of Contents\n\n[[_TOC_]]\n')
-        lines.append('# {} {}'.format(title, schema_status))
-        if 'description' in schema:
-            lines.append(schema['description'])
+        lines = [
+            '<a name="TOC"></a>\n### Table of Contents\n\n[[_TOC_]]\n',
+            f'# {title} {schema_status}',
+        ]
+
+        if Constants.DESCRIPTION in schema:
+            lines.append(schema[Constants.DESCRIPTION])
         self.__report_side_car_info(schema, lines)
         kind = schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')
-        lines.append('* Source `kind` (`{}`): `{}`'.format(Constants.X_SCHEMA_SOURCE, kind))
+        if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
+            lines.append('* **_Warning: Stop using this entity._**')
+        lines.append(f'* Source `kind` (`{Constants.X_SCHEMA_SOURCE}`): `{kind}`')
         lines.extend(self.__report_type_meta(schema))
         self.__links_to_json_schemas(kind, entity, path, md_path, lines)
         self.__back_to_overview(lines)
         cn, n = self.__count_number_of_headers(all_properties)
-        lines.append(
-            '## {}Table of {}{} Properties (Version {})'.format(cn, title,
-                                                                self.__system_or_not_system_properties(schema),
-                                                                version))
-        lines.append(' ')
+        lines.extend(
+            (
+                f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
+                ' ',
+            )
+        )
+
         self.__add_table_header(lines, Report.COLUMN_HS)
         for item in all_properties:
             if isinstance(item, str):  # new table
@@ -123,9 +130,7 @@ class Report(object):
                 lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
-                parts = []
-                for p in Report.COLUMNS:
-                    parts.append(item[p])
+                parts = [item[p] for p in Report.COLUMNS]
                 lines.append(self.COL_SEP + self.COL_SEP.join(parts) + self.COL_SEP)
 
         self.__reference_values(lines)
@@ -134,17 +139,15 @@ class Report(object):
         self.__back_to_overview(lines)
         if png:
             lines.append(' ')
-            lines.append('# E-R Diagram {}'.format(title))
-            lines.append(' ')
-            lines.append('![{}]({})'.format(entity, png))
-            lines.append(' ')
+            lines.extend((f'# E-R Diagram {title}', ' '))
+            lines.extend((f'![{entity}]({png})', ' '))
             self.__back_to_overview(lines)
         self.__report_notes(lines)
         self.__back_to_overview(lines)
         lines.append('# Copyright Notice')
         license_text = schema.get(Constants.LICENSE_KEY, 'Error retrieving license text.').split('\\n')
-        lines.append('_**{}**_ <br/>'.format(license_text[0].strip()))
-        lines.append('_{}_'.format(license_text[-1].strip()))
+        lines.append(f'_**{license_text[0].strip()}**_ <br/>')
+        lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
 
     def __need_review_proposal(self) -> bool:
@@ -166,8 +169,9 @@ class Report(object):
         xls = ProposalInventory.get_proposal(folder, generated_schema)
         if xls is not None:
             proposal = pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
-            lines.append('* Link to &rarr; [Proposal workbook {}{}]({})'.format(entity, Constants.EXCEL_EXTENSION,
-                                                                                proposal))
+            lines.append(
+                f'* Link to &rarr; [Proposal workbook {entity}{Constants.EXCEL_EXTENSION}]({proposal})'
+            )
 
     def __report_side_car_info(self, schema: dict, lines: list):
         side_car = schema.get(Constants.X_SIDE_CAR)
@@ -176,42 +180,45 @@ class Report(object):
             for sc in side_car:
                 entity = sc.get(Constants.ENTITY_TYPE_LABEL, Constants.ANY_OBJECT)
                 group_type = sc.get(Constants.GROUP_TYPE_LABEL, Constants.ANY_GROUP)
-                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group_type,
-                                                      Constants.SEPARATOR_UNESCAPED, entity)
+                sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' \
+                          f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}:*.*.*'
                 if entity != Constants.ANY_OBJECT:
                     md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity)
                     md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
-                    lines.append('   * `{}` &rarr; [{}]({})'.format(sc_name, entity, md_file))
+                    lines.append(f'   * `{sc_name}` &rarr; [{entity}]({md_file})')
                 else:
-                    lines.append('   * `{}`'.format(sc_name))
+                    lines.append(f'   * `{sc_name}`')
             if len(side_car) == 0:  # to any type
-                sc_name = '{}:{}:{}{}{}:*.*.*'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                      Constants.ANY_GROUP,
-                                                      Constants.SEPARATOR_UNESCAPED, Constants.ANY_OBJECT)
-                lines.append('   * `{}`'.format(sc_name))
+                sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{Constants.ANY_GROUP}{Constants.SEPARATOR_UNESCAPED}{Constants.ANY_OBJECT}:*.*.*'
+
+                lines.append(f'   * `{sc_name}`')
 
     @staticmethod
     def __report_notes(lines: list):
-        lines.append(' ')
-        lines.append('# About the Report')
-        lines.append(' ')
-        lines.append('The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
-                     'chased and included. The nested structure of the schema is represented by a "." notation. '
-                     'Example:')
-        lines.append('```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```')
-        lines.append('This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.')
-        lines.append('The documentation of the `PropertyBlock` object will appear in _italic_.')
-        lines.append(' ')
-        lines.append('DEPRECATED properties or sub-structures are marked with ~~strike through text~~.')
-        lines.append(' ')
-        lines.append('Arrays are indicated in "Cumulative Name" by `[]`.')
-        lines.append(' ')
-        lines.append('In some places the schema uses the `oneOf` JSON schema keyword. The array '
-                     'members represent schema options or alternatives. Only one option is realized '
-                     'in a specific record. For the documentation the alternatives are listed in '
-                     'the "Parent Type" column with the `oneOf[n]` label; "n" represents the running '
-                     'number of the option in the `oneOf` array.')
-        lines.append(' ')
+        lines.extend(
+            (
+                ' ',
+                '# About the Report',
+                ' ',
+                'The report presents the un-wrapped schema, i.e. any schema fragment inclusions are '
+                'chased and included. The nested structure of the schema is represented by a "." notation. '
+                'Example:',
+                '```\n{\n  "PropertyBlock": {\n    "NestedProperty": "Value"\n  }\n}\n```',
+                'This results into the "Cumulative Name" `PropertyBlock.NestedProperty`.',
+                'The documentation of the `PropertyBlock` object will appear in _italic_.',
+                ' ',
+                'DEPRECATED properties or sub-structures are marked with ~~strike through text~~.',
+                ' ',
+                'Arrays are indicated in "Cumulative Name" by `[]`.',
+                ' ',
+                'In some places the schema uses the `oneOf` JSON schema keyword. The array '
+                'members represent schema options or alternatives. Only one option is realized '
+                'in a specific record. For the documentation the alternatives are listed in '
+                'the "Parent Type" column with the `oneOf[n]` label; "n" represents the running '
+                'number of the option in the `oneOf` array.',
+                ' ',
+            )
+        )
 
     @staticmethod
     def __system_or_not_system_properties(schema: dict) -> str:
@@ -239,8 +246,9 @@ class Report(object):
         elif d_ref is not None:
             entity_type = d_ref.split('/')[-1].replace(Constants.JSON_EXTENSION, '')
         if entity_type is not None:
-            file_name = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity_type)
-            if file_name:
+            if file_name := self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(
+                    entity_type
+            ):
                 fmt = '{}.{}.{}.{}.{}'
                 parts = parse.parse(fmt, os.path.basename(file_name))
                 ref_obj = parts[0]
@@ -255,32 +263,31 @@ class Report(object):
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
         if len(governance_authorities) > 0:
-            lines.append('* Governance Authorities: {}'.format(', '.join(governance_authorities)))
+            lines.append(f"* Governance Authorities: {', '.join(governance_authorities)}")
         if ref_val:
-            lines.append('* Reference value type, governance model: {}'.format(governance_model))
+            lines.append(f'* Reference value type, governance model: {governance_model}')
         if Constants.X_SUPPORTED_FORMATS in schema:
             formats = Constants.formatted_comma_separated_list(schema)
-            lines.append('* Supported formats: {}'.format(formats))
+            lines.append(f'* Supported formats: {formats}')
         return lines
 
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):
         title = schema.get(Constants.TITLE, entity)
-        schema_status = schema.get(Constants.OSDU_REVIEW_STATUS, '')
+        deprecated = Constants.DEPRECATED if schema.get(Constants.DESCRIPTION).startswith(Constants.DEPRECATED) else ''
+        schema_status = schema.get(Constants.OSDU_REVIEW_STATUS, deprecated)
         if len(schema_status) > 0:
-            schema_status = '[Status: {}]'.format(schema_status)
+            schema_status = f'[Status: {schema_status}]'
         return title, schema_status
 
     @staticmethod
     def __add_table_header(lines, headers):
         lines.append(Report.COL_SEP + Report.COL_SEP.join(headers) + Report.COL_SEP)
         sep = ['-----']
-        for _ in range(1, len(headers)):
-            sep.append(sep[0])
+        sep.extend(sep[0] for _ in range(1, len(headers)))
         lines.append(Report.COL_SEP + Report.COL_SEP.join(sep) + Report.COL_SEP)
 
     def __reference_values(self, lines: list):
-        # self.workbook_reader.read_by_entity_name(self.entity)
         self.workbook_reader.read_manifest(self.entity)
         if self.workbook_reader.is_ok():
             self.__back_to_overview(lines)
@@ -321,8 +328,9 @@ class Report(object):
         if how is not None and md_file is not None:
             rel_path = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
             what = 'many (as array)' if cardinality == '*' else 'one'
-            lines.append('| {} | [{}]({}) | {} | {} | {} |'.format(how, other_entity, rel_path, name, what,
-                                                                   '; '.join(notes)))
+            lines.append(
+                f"| {how} | [{other_entity}]({rel_path}) | {name} | {what} | {'; '.join(notes)} |"
+            )
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
@@ -403,7 +411,7 @@ class Report(object):
                 idx = self.spatial_priority.index(cumulative_name)
                 comment = 'Spatial priority as per schema'
             if idx in self.spatial_priority_actual:
-                comment += ' conflict with ' + self.spatial_priority_actual[idx]
+                comment += f' conflict with {self.spatial_priority_actual[idx]}'
             self.spatial_priority_actual[idx] = {VirtualPropertiesReport.NAME: cumulative_name,
                                                  VirtualPropertiesReport.COMMENT: comment}
             VirtualPropertiesReport.add_virtual_location(self.kind, cumulative_name,
@@ -438,9 +446,10 @@ class Report(object):
 
     def __process_referenced_schema_fragment(self, all_properties: list, cumulative_name: str, ref_schema: dict,
                                              p_type, required, schema: dict):
-        parent_type = '{} {}'.format(p_type, self.__get_referenced_entity(schema[Constants.D_REF])).strip()
+        parent_type = f'{p_type} {self.__get_referenced_entity(schema[Constants.D_REF])}'.strip()
+
         if self.__should_be_suppressed(parent_type):
-            parent_type = '{} (nested structure, follow link for details)'.format(parent_type)
+            parent_type = f'{parent_type} (nested structure, follow link for details)'
             self.__description_in_context_push(ref_schema.get(Constants.DESCRIPTION, ''))
             self.__add_property_info(all_properties, cumulative_name, parent_type, parent_type, required, ref_schema,
                                      is_italic=True)
@@ -458,7 +467,7 @@ class Report(object):
                         if len(pt) > 1:
                             parts.append(pt)
                         parts.append(what_of)
-                        pt = '{}[{}]'.format(' '.join(parts), str(i))
+                        pt = f"{' '.join(parts)}[{str(i)}]"
                     self.__add_table_break_if_necessary(all_properties, cumulative_name, item)
                     self.__process_schema(item, cumulative_name, all_properties, pt, required=required)
 
@@ -481,12 +490,12 @@ class Report(object):
             self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema)
         elif typ == 'array':
             if 'items' not in schema:
-                Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
+                Logger.log_error_or_warning(f'Error {self.CONTEXT} No schema defined {cumulative_name}.')
             else:
                 items = schema[Constants.ITEMS]
                 if Constants.DESCRIPTION not in items:
                     items[Constants.DESCRIPTION] = schema.get(Constants.DESCRIPTION, '-')
-                cumulative_name = '{}[]'.format(cumulative_name).strip()
+                cumulative_name = f'{cumulative_name}[]'.strip()
                 self.__process_schema(items, cumulative_name, all_properties, parent_type, schema,
                                       required=required)
         elif 'oneOf' in schema or 'anyOf' in schema:
@@ -499,7 +508,7 @@ class Report(object):
         info = self.__compose_info(cumulative_name, parent_type, schema, parent_schema, required)
         fmt = '_{}_' if is_italic else '{}'
         if self.is_deprecated:
-            fmt = '~~' + fmt + '~~'
+            fmt = Report.STRIKE + fmt + Report.STRIKE
         if fmt != '{}':
             for key in info.keys():
                 if info[key] != ' ':
@@ -544,12 +553,18 @@ class Report(object):
             self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
         elif typ == 'array':
             if 'items' not in schema:
-                Logger.log_error_or_warning('Error {} No schema defined {}.'.format(self.CONTEXT, cumulative_name))
+                Logger.log_error_or_warning(f'Error {self.CONTEXT} No schema defined {cumulative_name}.')
             else:
                 self.__add_proposal_row(counter, cumulative_name, parent_schema, parent_type, required, schema)
                 items = schema['items']
-                self.__process_schema_proposal(items, cumulative_name + '[]', parent_type, schema,
-                                               required=required)
+                self.__process_schema_proposal(
+                    items,
+                    f'{cumulative_name}[]',
+                    parent_type,
+                    schema,
+                    required=required,
+                )
+
         elif 'oneOf' in schema or 'anyOf' in schema:
             self.__process_schema_proposal_of(cumulative_name, parent_type, required, schema)
 
@@ -603,10 +618,7 @@ class Report(object):
 
     @staticmethod
     def __boolean_to_y_n(flag: bool) -> str:
-        if flag:
-            return 'Y'
-        else:
-            return 'N'
+        return 'Y' if flag else 'N'
 
     def __compose_info(self, cumulative_name: str, parent_type: str, schema: dict, parent_schema: str,
                        required) -> dict:
@@ -654,7 +666,7 @@ class Report(object):
             t = 't'
         elif pp == Constants.TYPE:
             return Constants.OBJECT  # this kicks in for suppressed items having oneOf, ...
-        return '(No{} {})'.format(t, Report.COLUMN_HS[i].lower())
+        return f'(No{t} {Report.COLUMN_HS[i].lower()})'
 
     def __post_process_info_column(self, i, info, pp):
         if info[pp] == '':
@@ -668,18 +680,19 @@ class Report(object):
     def __set_info_pattern_link(self, info, pp):
         pattern = info[pp]
         if pattern.startswith('^'):
-            pattern = '<code>{}</code>'.format(html.escape(pattern))  # html.escape(pattern)
+            pattern = f'<code>{html.escape(pattern)}</code>'
             if info[self.COLUMNS[self.CUM_NAME]] != Constants.SYS_ID:
                 entity_types, md_paths = self.__find_relations_by_pattern(pattern)
                 for i in range(len(entity_types)):
                     pattern += self.RELATIONSHIP.format('', entity_types[i], md_paths[i])
         elif 'No pattern' not in pattern:
-            return '<code>{}</code>'.format(html.escape(pattern))  # html.escape(pattern)   #
+            return f'<code>{html.escape(pattern)}</code>'
         return pattern
 
     @staticmethod
     def __extract_entity_types_from_pattern(pattern: str) -> list:
-        last_part = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').split(Constants.SLASH_SEPARATOR)[-1]
+        last_part = pattern.replace(f'{Constants.SRN_NAMESPACE_PREFIX_P}:', '').split(Constants.SLASH_SEPARATOR)[-1]
+
         if '|' in last_part:
             return last_part.split(':')[0].replace('(', '').replace(')', '').split('|')
         else:
@@ -767,7 +780,7 @@ class Report(object):
             md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(p_t)
             if md_file is not None:
                 ref = pathlib.Path(os.path.relpath(md_file, dir_path)).as_posix()
-                final.append('[{}]({})'.format(p_t, ref))
+                final.append(f'[{p_t}]({ref})')
             else:
                 final.append(p_t)
         if final:
@@ -775,7 +788,7 @@ class Report(object):
 
     def __make_links_for_cumulative(self, cumulative, other_entities, paths):
         result = cumulative
-        if cumulative != Constants.SYS_ID:
+        if result != Constants.SYS_ID:
             for i in range(len(paths)):
                 result += self.RELATIONSHIP.format('', other_entities[i], paths[i])
         return result
@@ -785,7 +798,7 @@ class Report(object):
         overview_path = Constants.get_overview_readme_path()
         ref = pathlib.Path(os.path.relpath(overview_path, dir_path)).as_posix()
         lines.append(' ')
-        lines.append('[Back to Overview README]({}) --- {}'.format(ref, Constants.BACK_TO_TOC))
+        lines.append(f'[Back to Overview README]({ref}) --- {Constants.BACK_TO_TOC}')
         lines.append(' ')
 
     @staticmethod
@@ -796,13 +809,13 @@ class Report(object):
         generated = pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         example_p = Report.__get_example_record_path(path, md_path)
         Report.__report_proposal(entity, path, md_path, lines)
-        lines.append('* Link to &rarr; [Authoring Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, authoring))
-        lines.append('* Link to &rarr; [Generated Schema {}{}]({})'.format(entity, Constants.JSON_EXTENSION, generated))
+        lines.append(f'* Link to &rarr; [Authoring Schema {entity}{Constants.JSON_EXTENSION}]({authoring})')
+        lines.append(f'* Link to &rarr; [Generated Schema {entity}{Constants.JSON_EXTENSION}]({generated})')
+
         if example_p is not None:
-            lines.append('* Link to &rarr; [Example Record {}{}]({}) **Note:** this is auto-generated and '
-                         'not intended to be meaningful from a domain perspective.'.format(entity,
-                                                                                           Constants.JSON_EXTENSION,
-                                                                                           example_p))
+            lines.append(f'* Link to &rarr; [Example Record {entity}{Constants.JSON_EXTENSION}]({example_p})'
+                         f' **Note:** this is auto-generated and not intended to be meaningful from a '
+                         f'domain perspective.')
         wex = WorkedExamples.get_worked_examples(kind, md_path)
         lines.extend(wex)
 
@@ -811,8 +824,7 @@ class Report(object):
         what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
         if what and migration_guide:
             rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
-            lines.append(
-                '* **Migration Guide** {} [`{}`]({})'.format(what, kind, rel_g_md))
+            lines.append(f'* **Migration Guide** {what} [`{kind}`]({rel_g_md})')
 
     @staticmethod
     def __add_superseded_note(entity, md_path, lines):
@@ -821,8 +833,7 @@ class Report(object):
             s_md = md_path.replace(entity, superseded)
             rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
             s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
-            lines.append(
-                '* **Superseded by** &rarr; [`{}`]({})'.format(s_kd, rel_s_md))
+            lines.append(f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})')
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
@@ -867,17 +878,13 @@ class Report(object):
         file = ref.split('/')[-1]
         if is_definition:
             schema = self.definitions.get(file)
-        else:
-            path = Utility.get_generated_path(file)
-            if path:
-                schema = Utility.load_json(path)
+        elif path := Utility.get_generated_path(file):
+            schema = Utility.load_json(path)
         return schema
 
     @staticmethod
     def __make_cumulative_name(prefix, name):
-        if prefix == ' ':
-            return name
-        return '.'.join([prefix, name])
+        return name if prefix == ' ' else '.'.join([prefix, name])
 
     @staticmethod
     def __camel_case_split(text):
@@ -898,7 +905,7 @@ class Report(object):
         if os.path.isfile(path):
             return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
         else:
-            Logger.log_error_or_warning('Error: no schema at {}.'.format(path))
+            Logger.log_error_or_warning(f'Error: no schema at {path}.')
         return None
 
     @staticmethod
@@ -928,24 +935,43 @@ class Report(object):
                 description = Report.__get_description(entity)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
-                    lines.append('## "{}" Schemas'.format(new_group))
+                    lines.append(f'## "{new_group}" Schemas')
                     group = new_group
                 lines.append(fmt.format(entity, ref) + description)
-        lines.append('# Other Reports')
-        lines.append('### Supported File Formats')
+        lines.extend(('# Other Reports', '### Supported File Formats'))
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
-        lines.append(fmt.format('Table of `work-product-component` types with supported bulk file formats',
-                                ref))
-        lines.append('### Indexer Hints Summary')
-        ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of schemas with arrays of objects and hints for the indexer.',
-                                ref))
-        lines.append('### Summary of Virtual Properties')
-        ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of schemas and their selected default map location priority and default name.',
-                                ref))
+        lines.extend(
+            (
+                fmt.format(
+                    'Table of `work-product-component` types with supported bulk file formats',
+                    ref,
+                ),
+                '### Indexer Hints Summary',
+            )
+        )
 
-        lines.append('### Changes compared to Community Mirror Site')
+        ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
+        lines.extend(
+            (
+                fmt.format(
+                    'Table of schemas with arrays of objects and hints for the indexer.',
+                    ref,
+                ),
+                '### Summary of Virtual Properties',
+            )
+        )
+
+        ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
+        lines.extend(
+            (
+                fmt.format(
+                    'Table of schemas and their selected default map location priority and default name.',
+                    ref,
+                ),
+                '### Changes compared to Community Mirror Site',
+            )
+        )
+
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
         lines.append(fmt.format('Table of changes/additions of objects',
                                 ref))
@@ -970,4 +996,6 @@ class Report(object):
         description = schema.get(Constants.DESCRIPTION)
         if description is None:
             return ''
+        elif description.startswith(Constants.DEPRECATED):
+            description = f'{Report.STRIKE}{description}{Report.STRIKE}'
         return ' &mdash; _{}_'.format(description.replace('\n', ''))

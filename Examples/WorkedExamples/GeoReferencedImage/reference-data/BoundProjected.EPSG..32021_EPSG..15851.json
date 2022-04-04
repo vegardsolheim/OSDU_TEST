@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
   "acl": {
     "owners": [
       "someone@company.com"
@@ -44,15 +44,24 @@
     "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
     "PreferredUsage": {
       "Extent": {
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 2238
+        },
         "BoundingBoxEastBoundLongitude": -96.55,
         "BoundingBoxNorthBoundLatitude": 47.83,
         "BoundingBoxSouthBoundLatitude": 45.93,
         "BoundingBoxWestBoundLongitude": -104.05,
-        "Name": "Extent intersection between 'USA - North Dakota - SPCS - S' and 'USA - CONUS including EEZ' [2238,2374]"
+        "Description": "United States (USA) - North Dakota - counties of Adams; Barnes; Billings; Bowman; Burleigh; Cass; Dickey; Dunn; Emmons; Golden Valley; Grant; Hettinger; Kidder; La Moure; Logan; McIntosh; Mercer; Morton; Oliver; Ransom; Richland; Sargent; Sioux; Slope; Stark; Stutsman.",
+        "Name": "USA - North Dakota - SPCS - S"
       },
-      "Name": "Usage intersection between 'USA - North Dakota - SPCS - S' and 'USA - CONUS including EEZ' [7139,11862]",
+      "Name": "USA - North Dakota - SPCS - S (from coordinate reference system)",
       "Scope": {
-        "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and '(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences.' [1142,1252]"
+        "AuthorityCode": {
+          "Authority": "EPSG",
+          "Code": 1142
+        },
+        "Name": "Engineering survey, topographic mapping."
       }
     },
     "Projection": {
@@ -82,19 +91,64 @@
     "Usages": [
       {
         "Extent": {
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 2238
+          },
           "BoundingBoxEastBoundLongitude": -96.55,
           "BoundingBoxNorthBoundLatitude": 47.83,
           "BoundingBoxSouthBoundLatitude": 45.93,
           "BoundingBoxWestBoundLongitude": -104.05,
-          "Name": "Extent intersection between 'USA - North Dakota - SPCS - S' and 'USA - CONUS including EEZ' [2238,2374]"
+          "Description": "United States (USA) - North Dakota - counties of Adams; Barnes; Billings; Bowman; Burleigh; Cass; Dickey; Dunn; Emmons; Golden Valley; Grant; Hettinger; Kidder; La Moure; Logan; McIntosh; Mercer; Morton; Oliver; Ransom; Richland; Sargent; Sioux; Slope; Stark; Stutsman.",
+          "Name": "USA - North Dakota - SPCS - S"
         },
-        "Name": "Usage intersection between 'USA - North Dakota - SPCS - S' and 'USA - CONUS including EEZ' [7139,11862]",
+        "Name": "USA - North Dakota - SPCS - S (from coordinate reference system)",
         "Scope": {
-          "Name": "Scope intersection between 'Engineering survey, topographic mapping.' and '(null/copy) Approximation for medium and low accuracy applications assuming equality between plate-fixed static and earth-fixed dynamic CRSs, ignoring static/dynamic CRS differences.' [1142,1252]"
+          "AuthorityCode": {
+            "Authority": "EPSG",
+            "Code": 1142
+          },
+          "Name": "Engineering survey, topographic mapping."
         }
       }
     ],
-    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.0.0.json; commit SHA 0c236022.",
-    "CommitDate": "2022-02-16T12:45:27+01:00"
+    "Wgs84Coordinates": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {},
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -104.05,
+                  45.93
+                ],
+                [
+                  -96.55,
+                  45.93
+                ],
+                [
+                  -96.55,
+                  47.83
+                ],
+                [
+                  -104.05,
+                  47.83
+                ],
+                [
+                  -104.05,
+                  45.93
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
+    "CommitDate": "2022-04-02T14:45:12+02:00"
   }
 }

@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0",
   "title": "CurveIndexDimensionType",
-  "description": "Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...",
+  "description": "DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...",
   "type": "object",
   "properties": {
     "id": {

@@ -1,6 +1,6 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
   "acl": {
     "owners": [
       "someone@company.com"
@@ -57,6 +57,7 @@
         "BoundingBoxNorthBoundLatitude": 90.0,
         "BoundingBoxSouthBoundLatitude": -90.0,
         "BoundingBoxWestBoundLongitude": -180.0,
+        "Description": "World.",
         "Name": "World"
       },
       "Name": "World",
@@ -84,6 +85,7 @@
           "BoundingBoxNorthBoundLatitude": 90.0,
           "BoundingBoxSouthBoundLatitude": -90.0,
           "BoundingBoxWestBoundLongitude": -180.0,
+          "Description": "World.",
           "Name": "World"
         },
         "Name": "World",
@@ -96,7 +98,43 @@
         }
       }
     ],
-    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.0.0.json; commit SHA 9ed9f2cc.",
-    "CommitDate": "2021-12-13T13:08:21+01:00"
+    "Wgs84Coordinates": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {},
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -180.0,
+                  -90.0
+                ],
+                [
+                  180.0,
+                  -90.0
+                ],
+                [
+                  180.0,
+                  90.0
+                ],
+                [
+                  -180.0,
+                  90.0
+                ],
+                [
+                  -180.0,
+                  -90.0
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
+    "CommitDate": "2022-04-02T14:45:12+02:00"
   }
 }
