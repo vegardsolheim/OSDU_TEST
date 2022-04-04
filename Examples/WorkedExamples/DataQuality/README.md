@@ -493,7 +493,7 @@ properties not being null.
 
 <summary markdown="span">Completeness QualityDataRule # 1 for "FacilityName should not be null" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[**Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[**Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness-FacilityNameNotNull.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -520,7 +520,7 @@ properties not being null.
 
 <summary markdown="span">Completeness QualityDataRule # 2 for "FacilityTypeID should not be null" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[**Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[**Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness-FacilityTypeIDNotNull.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -545,7 +545,7 @@ properties not being null.
 
 The validity rules which can be created for two attributes having expected values can be like below:
 
-Rule 3. Complete record [here](reference-data/QualityDataRule3.json)
+Rule 3. Complete record [here](reference-data/QualityDataRule3-Validity-VerticalMeasurementGreaterThan1000m.json)
 
 ```
 "data":
@@ -559,7 +559,7 @@ Rule 3. Complete record [here](reference-data/QualityDataRule3.json)
 }
 ```
 
-Rule 4. Complete record [here](reference-data/QualityDataRule4.json)
+Rule 4. Complete record [here](reference-data/QualityDataRule4-Validity-VerticalMeasurementLessThan200m.json)
 
 ```
 "data":
