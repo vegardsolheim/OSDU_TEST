@@ -428,7 +428,7 @@
       },
       "data": {
         "Name": "File.Image.WorldFile",
-        "Description": "An file accompanying an File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
+        "Description": "A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/dataset/File.Image.WorldFile.1.0.0.json",
         "SchemaKind": "osdu:wks:dataset--File.Image.WorldFile:1.0.0",
@@ -2118,7 +2118,7 @@
       },
       "data": {
         "Name": "ActualIndicatorType",
-        "Description": "Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.",
+        "Description": "DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActualIndicatorType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ActualIndicatorType:1.0.0",
@@ -3119,8 +3119,8 @@
         "Name": "CoordinateReferenceSystem",
         "Description": "Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateReferenceSystem.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -3156,8 +3156,8 @@
         "Name": "CoordinateTransformation",
         "Description": "Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CoordinateTransformation.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -3228,7 +3228,7 @@
       },
       "data": {
         "Name": "CurveIndexDimensionType",
-        "Description": "Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...",
+        "Description": "DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/CurveIndexDimensionType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--CurveIndexDimensionType:1.0.0",

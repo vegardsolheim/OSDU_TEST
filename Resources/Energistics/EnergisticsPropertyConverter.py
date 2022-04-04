@@ -26,7 +26,7 @@ class Utility(object):
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
-            print('Error loading JSON {}: {}.'.format(path, str(err)))
+            print(f'Error loading JSON {path}: {str(err)}.')
             exit(-1)
 
     @staticmethod
@@ -48,10 +48,7 @@ class Utility(object):
     @staticmethod
     def almost_equal(x: float, y: float, epsilon: float) -> bool:
         rel_diff = abs(x - y) / (1.0 + 0.5 * (abs(x) + abs(y)))
-        if epsilon == 0:
-            return rel_diff == 0
-        else:
-            return rel_diff < epsilon
+        return rel_diff == 0 if epsilon == 0 else rel_diff < epsilon
 
     @staticmethod
     def camel_case_split(text):
@@ -65,7 +62,7 @@ class Utility(object):
 
     @staticmethod
     def id_from_code(p_type: str, pid: str) -> str:
-        return '{}:reference-data--{}:{}:'.format(EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX, p_type, pid)
+        return f'{EnergisticsPropertyConverter.SRN_NAMESPACE_PREFIX}:reference-data--{p_type}:{pid}:'
 
 
 class Constants(object):
@@ -216,11 +213,10 @@ class LisSymbolMapBuilder(object):
         for key, value in self.lis_dictionary.items():
             state = self.__state_from_relationship(value)
             if state in ['corrected', 'conversion', 'precision']:
-                base_of_conversion = self.__find_base_of_conversion(value)
-                if base_of_conversion:
+                if base_of_conversion := self.__find_base_of_conversion(value):
                     value['CorrectToExternalUnitOfMeasureID'] = base_of_conversion
                 else:
-                    print('No conversion found: {} ({}) {} - {}'.format(key, value['Name'], state, value['Dimension']))
+                    print(f"No conversion found: {key} ({value['Name']}) {state} - {value['Dimension']}")
 
     def __find_base_of_conversion(self, ref_value: dict) -> Union[str, None]:
         dim = ref_value.get('Dimension')
@@ -316,14 +312,13 @@ class LisSymbolMapBuilder(object):
             value['PersistableReference'] = UnitQuantityEssence(key).persistable_reference()
             value['NamespaceID'] = ns_id
             value['ID'] = key
-            value['Code'] = '{}::{}'.format(self.SLB_DIM, key)
+            value['Code'] = f'{self.SLB_DIM}::{key}'
             if energistics:
                 value['UnitQuantityID'] = Constants.create_id(self.DIM_ID, [urllib.parse.quote(energistics, safe=':')])
                 value['MapStateID'] = Constants.create_id(self.MAP_STATE_ID, [map_state])
             else:
                 cf = value['Canonical Form']
-                eu = self.units.get(cf)
-                if eu:
+                if eu := self.units.get(cf):
                     value['UnitQuantityID'] = Constants.create_id(self.DIM_ID,
                                                                   [urllib.parse.quote(eu['dimension'], safe=':')])
                     map_state = 'identical'
@@ -374,7 +369,7 @@ class LisSymbolMapBuilder(object):
                     mapping = {'mapsFrom': key, 'mapsTo': '', 'state': state}
                     mappings[key] = mapping
                 value['ID'] = key
-                value['Code'] = '{}::{}'.format(self.LIS_LAS, key)
+                value['Code'] = f'{self.LIS_LAS}::{key}'
                 value['Namespace'] = Constants.create_id(self.EXT_NAMESPACE_ID, [self.LIS_LAS])
                 if mapping.get('state', 'unsupported') == 'identical':
                     value['UnitOfMeasureID'] = \
@@ -484,16 +479,14 @@ class LisSymbolMapBuilder(object):
         maps_indirectly_to = self.__code_from_relationship(value, 'CorrectToExternalUnitOfMeasureID')
         if maps_to in self.units:
             e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+        elif lu := maps_indirectly_to.split('::')[-1]:
+            other_value = self.lis_dictionary[lu]
+            maps_to = self.__code_from_relationship(other_value, 'UnitOfMeasureID')
+            e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
+            maps_to = f'>> {maps_to}'
         else:
-            lu = maps_indirectly_to.split('::')[-1]
-            if lu:
-                other_value = self.lis_dictionary[lu]
-                maps_to = self.__code_from_relationship(other_value, 'UnitOfMeasureID')
-                e_sc, e_of = self.__energistics_scale_offset(self.units[maps_to])
-                maps_to = '>> {}'.format(maps_to)
-            else:
-                e_sc = ''
-                e_of = ''
+            e_sc = ''
+            e_of = ''
 
         self.summary.append({'Key': key,
                              'Dimension': value.get('Dimension', ''),
@@ -675,7 +668,7 @@ class LogCurvesConverter(object):
             except PermissionError:
                 print(EnergisticsPropertyConverter.WARN.format(target))
         else:
-            print('Template workbook {} not pre-created.'.format(target))
+            print(f'Template workbook {target} not pre-created.')
 
 
 class EnergisticsPropertyConverter(object):
@@ -694,7 +687,7 @@ class EnergisticsPropertyConverter(object):
                'formula', 'geometry', 'grade', 'identifier', 'flag', 'explicit index', 'name', 'ordinal number',
                'direction', 'remarks', 'response equation', 'source']
 
-    def __init__(self):
+    def __init__(self, save=True):
         self.unit_quantities_not_found = {}
         self.unit_quantity_look_up = UnitQuantityFromManifest().unit_quantities
         self.ws_property = self.read_properties()
@@ -705,7 +698,8 @@ class EnergisticsPropertyConverter(object):
         self.__augment_properties_catalog()
         self.__unitless_treatment()
         self.__add_aliases()
-        self.__save_to_workbook()
+        if save:
+            self.__save_to_workbook()
 
     def read_properties(self) -> Worksheet:
         path = os.path.join(os.path.dirname(__file__), self.PROPERTIES_XLSX)
@@ -1067,7 +1061,7 @@ class MainFamiliesAndFamilies(object):
         for item in [LogCurvesConverter.PROPERTY_TYPE_NAME, LogCurvesConverter.PROPERTY_TYPE_ID,
                      LogCurvesConverter.UNIT_QUANTITY_ID]:
             trl[item] = item
-        target = os.path.join(root, 'Authoring', 'LogCurveFamily.1.1.0.xlsx')
+        target = os.path.join(root, 'Published', 'LogCurveFamily.1.1.0.xlsx')
         if os.path.exists(target):
             wb = openpyxl.load_workbook(filename=target, data_only=True)
             ws = wb['LogCurveFamily']
@@ -1091,7 +1085,7 @@ class MainFamiliesAndFamilies(object):
             mf['Code'] = main_family.replace(' ', '')
             mf['Description'] = 'This Main Family contains ' + ', '.join(mf['Members'])
             self.main_families[main_family] = mf
-            pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(measurement, unit)
+            pty, des, p_guid, qty, dim = self.__look_up_unit_property_and_unit_quantity(family, measurement, unit)
             if pty == '' and qty == '':
                 return  # give up
             fmt = '{} PropertyType: {} UnitQuantity: {}; Dimension: {}; PropertyTypeID: {}'
@@ -1104,37 +1098,39 @@ class MainFamiliesAndFamilies(object):
             if p_guid != '':
                 fam[LogCurvesConverter.PROPERTY_TYPE_ID] = Utility.id_from_code('PropertyType', p_guid)
             if self.families.get(family) is not None:
-                print('Non-Unique family {}'.format(family))
+                print(f'Non-Unique family {family}')
             self.families[family] = fam
 
-    def __look_up_unit_property_and_unit_quantity(self, property_name: str,
+    def __look_up_unit_property_and_unit_quantity(self, family_name: str, property_name: str,
                                                   unit: str) -> Tuple[str, str, str, str, str]:
         dml_pty = ''
         dml_des = ''
         dml_guid = ''
         dml_qty = ''
         dml_dim = ''
-        lc_prp = property_name.lower()
-        lc_pwu = lc_prp.replace('_', ' ')
-        for prp in self.properties_catalog.values():
-            pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
-            if pn in [property_name, lc_prp, lc_pwu]:
-                pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
-                des = prp.get('Property Description')
-                p_guid = prp.get(EnergisticsPropertyConverter.PROPERTY_KEY)
-                qty = prp.get('UnitQuantity')
-                dim = prp.get('Property Dimension')
-                return pty, des, p_guid, qty, dim
+        try_me = [family_name, property_name]  # try family first, then property name (=Measurement)
+        for attempt in try_me:
+            lc_prp = attempt.lower()
+            lc_pwu = lc_prp.replace('_', ' ')
+            for prp in self.properties_catalog.values():
+                pn = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
+                if pn in [attempt, lc_prp, lc_pwu]:
+                    pty = prp.get(EnergisticsPropertyConverter.PROPERTY_NAME)
+                    des = prp.get('Property Description')
+                    p_guid = prp.get(EnergisticsPropertyConverter.PROPERTY_KEY)
+                    qty = prp.get('UnitQuantity')
+                    dim = prp.get('Dimension')
+                    return pty, des, p_guid, qty, dim
         # try via unit
         for u in self.uom_dictionary.get('quantityClassSet', dict()).get('quantityClass'):
             if unit == '%':
                 return 'dimensionless', 'A dimensionless quantity is the ratio of two alike dimensional quantities.', \
                        '13a742f9-296e-4b96-b3af-49eb373f0f87', 'dimensionless', '1'
             if unit in u.get('memberUnit', list()):
-                dml_pty = u.get('name')
-                dml_des = u.get('description', 'Derived via unit from UnitQuantity.')
-                dml_dim = u.get('dimension')
-                dml_qty = u.get('name')
+                dml_pty, dml_des, dml_guid, dml_qty, dml_dim = self.__find_property_type_by_unit_quantity(u)
+                if dml_guid == '':
+                    print(f'Error for Family: "{family_name}": Look-up of PropertyType failed: "{dml_qty}"')
+
                 return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
         for u in self.uom_dictionary.get('unitSet', dict()).get('unit'):
             if u.get('symbol', '') == unit:
@@ -1143,9 +1139,26 @@ class MainFamiliesAndFamilies(object):
                 dml_qty = dml_dim
                 dml_guid = ''
                 dml_des = u.get('description')
+                print(
+                    f'Error for Family: "{family_name}": Look-up of PropertyType failed: "{dml_qty}"'
+                )
+
                 return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
-        print('Property {} - no association; unit {}'.format(property_name, unit))
+        print(f'Error for Family: "{family_name}": No association with unit symbol: "{unit}"')
         return dml_pty, dml_des, dml_guid, dml_qty, dml_dim
+
+    def __find_property_type_by_unit_quantity(self, qty: dict) -> Tuple[str, str, str, str, str]:
+        qty_name = qty.get('name')
+        dml_pty = qty_name
+        dml_des = qty.get('description')
+        dml_dim = qty.get('dimension', '0')
+        for gid, pty in self.properties_catalog.items():
+            if pty.get('UnitQuantity', '') == qty_name:
+                dml_pty = pty.get('PWLS 3 property', 'Error')
+                dml_des = pty.get('Property Description', 'Error')
+                dml_dim = qty.get('dimension', '0')
+                return dml_pty, dml_des, gid, qty_name, dml_dim
+        return dml_pty, dml_des, '', qty_name, dml_dim
 
 
 class AliasMap(object):
@@ -1529,11 +1542,12 @@ class Unit(object):
 
 if __name__ == '__main__':
     generator_options = GeneratorOptions()
-    pc = None
     if generator_options.lis:
         LisSymbolMapBuilder()
     if generator_options.property_type or generator_options.families:
-        pc = EnergisticsPropertyConverter()
+        pc = EnergisticsPropertyConverter(generator_options.property_type)
+    else:
+        pc = None
     if generator_options.families:
         MainFamiliesAndFamilies(pc)
     if generator_options.curve_type:

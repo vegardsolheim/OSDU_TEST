@@ -138,7 +138,7 @@ class Constants(object):
         name = os.path.splitext(os.path.basename(path))[0]
         e_name = '.'.join(name.split('.')[:-3])
         version = '.'.join(name.split('.')[-3:])
-        return 'reference-data--{}:{}'.format(e_name, version)
+        return f'reference-data--{e_name}:{version}'
 
     @staticmethod
     def load_json(file_path: str):
@@ -273,9 +273,7 @@ class JsonManifests(object):
         n = -3
         parts = file_name.split('.')
         if len(parts) > -n:
-            return '{}--{}:{}'.format(
-                Constants.REF_DATA, '.'.join(parts[:n]), '.'.join(parts[n:])
-            )
+            return f"{Constants.REF_DATA}--{'.'.join(parts[:n])}:{'.'.join(parts[n:])}"
         return file_name
 
     @staticmethod
@@ -300,7 +298,7 @@ class OrderManifestForReferentialIntegrity(object):
                 jm = {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: values}
                 path = fn
                 if len(values) != len(records):
-                    path = '{}.truncated{}'.format(fn, Constants.JSON)
+                    path = f'{fn}.truncated{Constants.JSON}'
                     Logger.log_error_or_warning('Error: {} contains unresolved references.\n'
                                                 '   Original# {}, valid# {}\n'
                                                 '   Scratch manifest: {}'.format(value_type,
@@ -313,7 +311,7 @@ class OrderManifestForReferentialIntegrity(object):
         if to_watch is None:
             to_watch = [value_type]
         kinds = [JsonManifests.file_name_to_id_match(vt) for vt in to_watch]
-        match = '^.+:({}):.+$'.format('|'.join(kinds))
+        match = f"^.+:({'|'.join(kinds)}):.+$"
         return re.compile(match)
 
     def __sort_manifest(self, records: list, types_to_watch: re.Pattern) -> Tuple[bool, list]:
@@ -423,7 +421,7 @@ class OsduSpellChecker(object):
         return errors
 
     def __is_guid(self, text: str) -> bool:
-        return self.is_guid_f.search(str(text)) is not None
+        return self.is_guid_f.search(text) is not None
 
     def __remove_symbols(self, text):
         return re.sub(self.rx, ' ', text)
@@ -641,12 +639,13 @@ class PPDMWorkbook(object):
             self.first_data_row = self.__first_data_row() + 1
             if osdu_entity_type_name != self.entity_type_name:
                 Logger.log_error_or_warning(
-                    'Warning: Mismatch in entity names OSDU: {}, PPDM: {}'.format(osdu_entity_type_name,
-                                                                                  self.entity_type_name))
+                    f'Warning: Mismatch in entity names OSDU: {osdu_entity_type_name}, PPDM: {self.entity_type_name}'
+                )
+
             if osdu_entity_description != self.entity_description:
                 Logger.log_error_or_warning(
-                    'Warning: Mismatch in entity descriptions OSDU for {}: '
-                    '{}, PPDM: {}'.format(osdu_entity_type_name, osdu_entity_description, self.entity_description))
+                    f'Warning: Mismatch in entity descriptions OSDU for {osdu_entity_type_name}: {osdu_entity_description}, PPDM: {self.entity_description}'
+                )
 
     def is_ppdm(self) -> bool:
         required = [self.METADATA, self.DATA_SHEET, 'OSDU Summary']
@@ -699,7 +698,12 @@ class PPDMWorkbook(object):
                         elif key in [self.PPDM_NAME, self.PPDM_TBL_NAME, self.ALTERNATE_NAME]:
                             mapping[value] = {'AliasName': self.PPDM_CONTEXT[key], 'OSDU': self.osdu_entity_type_name}
                         break
-        self.parent_property = self.entity_type_name + 'ID' if self.parent_property == '' else self.parent_property
+        self.parent_property = (
+            f'{self.entity_type_name}ID'
+            if self.parent_property == ''
+            else self.parent_property
+        )
+
         Constants.add_type_mapping(mapping)
         if urls:
             Constants.add_url_mapping({self.osdu_entity_file_name: urls})
@@ -756,7 +760,10 @@ class PPDMWorkbook(object):
                 self.__add_change_log(value, Constants.SYS_UPDATE_MESSAGE, record)
         if record:
             if hierarchy_parent is not None:
-                record[WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]] = '{}.{}'.format(hierarchy_parent, name1)
+                record[
+                    WorkbookReader.DEFAULT_PRP[WorkbookReader.NAME]
+                ] = f'{hierarchy_parent}.{name1}'
+
             table.append(record)
 
     @staticmethod
@@ -803,21 +810,21 @@ class IntegrityTest(object):
             if vt is not None and rp is not None:
                 if rp == 'Missing':
                     continue
-                print('...{}'.format(self.current_kind))
+                print(f'...{self.current_kind}')
                 catalog = Constants.load_json(rp)
                 unique_ids = []
                 for member in catalog.get(Constants.REFERENCE_DATA, []):
                     mid = member.get(Constants.SYS_ID)
                     self.current_record_id = mid
                     if mid is None:
-                        Logger.log_error_or_warning('Error: missing record id in {}'.format(rp))
+                        Logger.log_error_or_warning(f'Error: missing record id in {rp}')
                         continue
                     elif mid not in unique_ids:
                         unique_ids.append(mid)
                         if mid not in self.known_ids:
                             self.known_ids.append(mid)
                     else:
-                        Logger.log_error_or_warning('Error: duplicate record id {} in {}'.format(mid, rp))
+                        Logger.log_error_or_warning(f'Error: duplicate record id {mid} in {rp}')
                     self.__check_referential_integrity_dict(member)
         if self.missing_references:
             Logger.log_error_or_warning(
@@ -838,8 +845,8 @@ class IntegrityTest(object):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
                 Logger.log_error_or_warning(
-                    'Error: Catalog {} member {} refers to non-existing {}'.format(self.current_kind,
-                                                                                   self.current_record_id, sid))
+                    f'Error: Catalog {self.current_kind} member {self.current_record_id} refers to non-existing {sid}'
+                )
                 if sid not in self.missing_references:
                     self.missing_references.append(sid)
 
@@ -849,16 +856,54 @@ class IntegrityTest(object):
 
 
 class ReferenceCatalogs(object):
-    FILES = dict()
-    OTHER_CATALOGS = dict()
+    FILES = {}
+    OTHER_CATALOGS = {}
+    COMMUNITY_FILES = {}
     IGNORE_PS = ['ID', 'AliasNameTypeID']
 
-    def __init__(self):
-        all_files = self.find_files(['Manifests', Constants.REF_DATA])
+    def __init__(self, root=os.path.dirname(os.path.abspath(__file__))):
+        self.community = {}
+        all_files = self.find_files(['Manifests', Constants.REF_DATA], root)
+        file_dict = {}
         for one in reversed(all_files):
             t = '.'.join(os.path.basename(one).replace(Constants.JSON, '').split('.')[:-3])
-            if t not in self.FILES:
-                self.FILES[t] = one
+            if t not in file_dict:
+                file_dict[t] = one
+        if root == os.path.dirname(os.path.abspath(__file__)):
+            ReferenceCatalogs.FILES = file_dict
+        else:
+            self.community = file_dict
+
+    def scan_and_compare(self):
+        count = 'Count'
+        values = 'Values'
+        missing_ids = {}
+        changed_ids = {}
+        added___ids = {}
+        for catalog, c_path in self.community.items():
+            l_path = ReferenceCatalogs.FILES.get(catalog)
+            if l_path is not None:
+                c_records = self.__load_catalog(c_path)
+                l_records = self.__load_catalog(l_path)
+                for sys_id, c_record in c_records.items():
+                    if sys_id not in l_records:
+                        missing = missing_ids.get(catalog, {count: 0, values: []})
+                        missing[count] += 1
+                        missing[values].append(sys_id)
+                        missing_ids[catalog] = missing
+                    elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
+                        chg = changed_ids.get(catalog, {count: 0, values: []})
+                        chg[count] += 1
+                        chg[values].append(sys_id)
+                        changed_ids[catalog] = chg
+                for sys_id, l_record in l_records.items():
+                    if sys_id not in c_records:
+                        added = added___ids.get(catalog, {count: 0, values: []})
+                        added[count] += 1
+                        added[values].append(sys_id)
+                        added___ids[catalog] = added
+        result = { 'Dropped Items': missing_ids, 'Changed Items': changed_ids, 'Added Items': added___ids}
+        print(json.dumps(result, indent=2))
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -890,8 +935,21 @@ class ReferenceCatalogs(object):
                 j_obj = Constants.load_json(path)
                 return j_obj.get(Constants.REFERENCE_DATA)
             except json.decoder.JSONDecodeError as err:
-                print('Error loading JSON {}: {}.'.format(path, str(err)))
+                print(f'Error loading JSON {path}: {str(err)}.')
         return []
+
+    @staticmethod
+    def __load_catalog(path: str) -> dict:
+        if os.path.isfile(path):
+            try:
+                j_obj = Constants.load_json(path)
+                return {
+                    record.get(Constants.SYS_ID): record
+                    for record in j_obj.get(Constants.REFERENCE_DATA)
+                }
+            except json.decoder.JSONDecodeError as err:
+                print(f'Error loading JSON {path}: {str(err)}.')
+        return {}
 
     @staticmethod
     def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
@@ -924,6 +982,10 @@ class ManifestGenerator(object):
                                  'generate the manifest(s) for (comma-separated filenames without extension); '
                                  'no argument: generate all manifests.',
                             default=None)
+        parser.add_argument('-report_community', type=str,
+                            help='Analyse the current local manifests for dropped/changed value records '
+                                 'against the supplied path to the cloned community repo path..',
+                            default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
         parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
@@ -933,12 +995,17 @@ class ManifestGenerator(object):
         if arguments.r is not None and isinstance(arguments.r, str):
             items = arguments.r.split(',')
             self.to_process = ['MergedManifests']  # merge anyway
-            for item in items:
-                self.to_process.append(item.strip())
+            self.to_process.extend(item.strip() for item in items)
         Constants()  # initialize constants using the environment
         self.last_commit_date = Constants.OSDU_R3_DATE
         self.dependencies = ReferenceValueTypeDependencies()
         ReferenceCatalogs()
+        if arguments.report_community is not None:
+            community_folder = arguments.report_community if arguments.report_community.endswith(
+                'ReferenceValues') else os.path.join(arguments.report_community, 'ReferenceValues')
+            community = ReferenceCatalogs(community_folder)
+            community.scan_and_compare()
+            return
         self.entity = None
         self.scanner = GitScanner()
         self.data = self.scanner.data
@@ -972,7 +1039,7 @@ class ManifestGenerator(object):
                 d[Constants.MANIFEST] = m_file
                 continue
             if d and Constants.PATH in d:
-                print('Reading {}...'.format(os.path.basename(d[Constants.PATH])))
+                print(f'Reading {os.path.basename(d[Constants.PATH])}...')
                 path = d[Constants.PATH]
                 reader = WorkbookReader(path,
                                         self.type_catalog.entity_description(Constants.file_to_kind(d[Constants.PATH])))
@@ -982,12 +1049,12 @@ class ManifestGenerator(object):
                     Constants.SPELL.context = reader.entity
                     m_file = self.__determine_manifest_path(reader.entity)
                     self.__create_manifest_records(reader, m_file, d[Constants.SHA])
-                    print('Generated {}.'.format(os.path.basename(m_file)))
+                    print(f'Generated {os.path.basename(m_file)}.')
                 elif Constants.OSDU_CRS_CT_CATALOG_XLS.replace(self.XLSX_EXTENSION, '') in path:
                     self.entity = key.replace(self.XLSX_EXTENSION, '')
                     m_file = self.__set_up_manifest_file_path(data)
                     self.__copy_from_iogp_resources(m_file)
-                    print('Copied {}.'.format(os.path.basename(m_file)))
+                    print(f'Copied {os.path.basename(m_file)}.')
                 else:
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
@@ -996,9 +1063,13 @@ class ManifestGenerator(object):
         self.__save_change_log()
 
     def __determine_manifest_path(self, versioned_entity: str) -> str:
-        fn = '{}{}'.format(versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, ''), Constants.JSON)
+        fn = f"{versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, '')}{Constants.JSON}"
+
         versioned_type = self.__kind_fragment_from_file_name(versioned_entity)
-        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        full_type = (
+            f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+        )
+
         gov = self.type_catalog.governance_model(full_type)
         return os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
 
@@ -1010,9 +1081,12 @@ class ManifestGenerator(object):
     def __set_up_manifest_file_path(self, d: dict):
         Constants.CURRENT_ENTITY = self.entity
         Constants.SPELL.context = self.entity
-        fn = '{}{}'.format(self.entity, Constants.JSON)
+        fn = f'{self.entity}{Constants.JSON}'
         versioned_type = self.__kind_fragment_from_file_name(self.entity)
-        full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
+        full_type = (
+            f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{versioned_type}'
+        )
+
         gov = self.type_catalog.governance_model(full_type)
         m_file = os.path.join(Constants.MANIFESTS, Constants.REF_DATA, gov, fn)
         d[Constants.MANIFEST] = m_file
@@ -1024,7 +1098,10 @@ class ManifestGenerator(object):
         fn = os.path.basename(path)
         src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
         trg = os.path.join(Constants.ROOT, path)
-        self.__copy_and_update_crs_manifests(src, trg)
+        if os.path.exists(src) and os.path.exists(trg):
+            self.__copy_and_update_crs_manifests(src, trg)
+        else:
+            Logger.log_error_or_warning('Error: one or both of the files do not exist: \n\t{}\n\t{}'.format(src, trg))
 
     def __copy_and_update_crs_manifests(self, src: str, trg: str):
         all_records = []
@@ -1062,15 +1139,16 @@ class ManifestGenerator(object):
                     self.__report_changes(new_record, data)
                     records.append(new_record)
                     if identity in ids:
-                        Logger.log_error_or_warning('Error: duplicate id: {}'.format(identity))
+                        Logger.log_error_or_warning(f'Error: duplicate id: {identity}')
                     else:
                         ids.append(identity)
         records = self.__swap_placeholders(records)
         if len(records) < previous_count:
             wbn = os.path.basename(file_path).replace(Constants.JSON, '')
-            Logger.log_error_or_warning('Error (likely): '
-                                        'the current workbook {} produced less records ({}) '
-                                        'then earlier {}.'.format(wbn, len(records), previous_count))
+            Logger.log_error_or_warning(
+                f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) then earlier {previous_count}.'
+            )
+
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
 
     @staticmethod
@@ -1279,6 +1357,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        strike = '~~'
         url_lookup = Constants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
@@ -1304,6 +1383,8 @@ class ManifestGenerator(object):
             versioned_type = self.__kind_fragment_from_file_name(key)
             full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
             gov_model = self.type_catalog.governance_model(full_type)
+            description = self.type_catalog.entity_description(full_type)
+            deprecated = description.startswith('DEPRECATED:')
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 self.__augment_record_data_existing_manifest(d)
@@ -1317,6 +1398,9 @@ class ManifestGenerator(object):
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
                 last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
+                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
+                folder = f'{strike}{folder}{strike}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
@@ -1479,6 +1563,10 @@ class ManifestGenerator(object):
                 always_set_source = False
         self.__patch_commit_date(result, path, sha, always_set_source)
         return result
+
+    @staticmethod
+    def compare_records(new_record: dict, old_record: dict) -> bool:
+        return ManifestGenerator.__compare_records(new_record, old_record)
 
     def __patch_commit_date(self, record: dict, current_path: str, workbook_sha: str, always_set_source: bool):
         src = record.get(Constants.SYS_DATA, {}).get(Constants.DATA_SOURCE, GitScanner.NO_SHA + '.')
