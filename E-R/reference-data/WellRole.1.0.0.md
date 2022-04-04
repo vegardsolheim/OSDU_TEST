@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # WellRole [Status: Accepted]
-Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well's components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.
+Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellRole:1.0.0`
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
