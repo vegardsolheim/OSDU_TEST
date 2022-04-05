@@ -53,7 +53,7 @@ The purpose of the new changes were:
 ### 1. DataRuleDimensionTypes
 
 In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
-clearly distinguish different rule purposes, such as:
+assess the specific aspects of the data and clearly distinguish different rule purposes, such as:
 
 - Accuracy
 - Availability
@@ -61,7 +61,8 @@ clearly distinguish different rule purposes, such as:
 - Conformance
 - Consistency
 
-<ins>Note</ins>: OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
+<ins>Note</ins>:
+OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
 with its Governance Model defined as **Open** adopts the published reference values list from
 PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)
 , which list follows Quality dimensions defined in ISO/IEC 25012.
