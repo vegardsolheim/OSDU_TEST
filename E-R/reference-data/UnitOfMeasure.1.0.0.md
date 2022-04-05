@@ -266,6 +266,8 @@ Used to describe the unit of measures.
 | Referred to by | [BHARun.1.0.0](../master-data/BHARun.1.0.0.md) | RunParameterPlans[].OperationParameterPlan.FlowratePumpGroup.RecommendedFlowratePump.Point[].PointsSources[].ValueUnitID | many (as array) |  |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | HorizontalAxisUnitID | one |  |
 | Referred to by | [CoordinateReferenceSystem.1.0.0](CoordinateReferenceSystem.1.0.0.md) | VerticalAxisUnitID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | HorizontalAxisUnitID | one |  |
+| Referred to by | [CoordinateReferenceSystem.1.1.0](CoordinateReferenceSystem.1.1.0.md) | VerticalAxisUnitID | one |  |
 | Referred to by | [ExternalUnitOfMeasure.1.0.0](ExternalUnitOfMeasure.1.0.0.md) | UnitOfMeasureID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicFaultLengthUOM | many (as array) |  |

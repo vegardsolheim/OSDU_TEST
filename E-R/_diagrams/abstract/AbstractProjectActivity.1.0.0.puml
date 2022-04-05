@@ -85,9 +85,11 @@ abstract class "AbstractProjectActivity" <<abstract>>
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
+   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    class "SpatialParameterType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"

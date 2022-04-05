@@ -1,22 +1,21 @@
 {
   "id": "partition-id:reference-data--CoordinateReferenceSystem:Projected:EPSG::32617",
-  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
+  "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
   "acl": {
     "owners": [
-      "someone@company.com"
+      "{{DATA_OWNERS_GROUP}}"
     ],
     "viewers": [
-      "someone@company.com"
+      "{{DATA_VIEWERS_GROUP}}"
     ]
   },
   "legal": {
     "legaltags": [
-      "Example legaltags"
+      "{{LEGAL_TAG}}"
     ],
     "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
   },
   "data": {
     "BaseCRS": {
@@ -58,6 +57,7 @@
         "BoundingBoxNorthBoundLatitude": 84.0,
         "BoundingBoxSouthBoundLatitude": 0.0,
         "BoundingBoxWestBoundLongitude": -84.0,
+        "Description": "Between 84\u00b0W and 78\u00b0W, northern hemisphere between equator and 84\u00b0N, onshore and offshore. Bahamas. Ecuador - north of equator. Canada - Nunavut; Ontario; Quebec. Cayman Islands. Colombia. Costa Rica. Cuba. Jamaica. Nicaragua. Panama. United States (USA).",
         "Name": "World - N hemisphere - 84\u00b0W to 78\u00b0W - by country"
       },
       "Name": "World - N hemisphere - 84\u00b0W to 78\u00b0W - by country",
@@ -92,6 +92,7 @@
           "BoundingBoxNorthBoundLatitude": 84.0,
           "BoundingBoxSouthBoundLatitude": 0.0,
           "BoundingBoxWestBoundLongitude": -84.0,
+          "Description": "Between 84\u00b0W and 78\u00b0W, northern hemisphere between equator and 84\u00b0N, onshore and offshore. Bahamas. Ecuador - north of equator. Canada - Nunavut; Ontario; Quebec. Cayman Islands. Colombia. Costa Rica. Cuba. Jamaica. Nicaragua. Panama. United States (USA).",
           "Name": "World - N hemisphere - 84\u00b0W to 78\u00b0W - by country"
         },
         "Name": "World - N hemisphere - 84\u00b0W to 78\u00b0W - by country",
@@ -104,7 +105,43 @@
         }
       }
     ],
-    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.0.0.json; commit SHA 9ed9f2cc.",
-    "CommitDate": "2021-12-13T13:08:21+01:00"
+    "Wgs84Coordinates": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {},
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -84.0,
+                  0.0
+                ],
+                [
+                  -78.0,
+                  0.0
+                ],
+                [
+                  -78.0,
+                  84.0
+                ],
+                [
+                  -84.0,
+                  84.0
+                ],
+                [
+                  -84.0,
+                  0.0
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json; commit SHA a046fbd2.",
+    "CommitDate": "2022-04-02T14:45:12+02:00"
   }
 }

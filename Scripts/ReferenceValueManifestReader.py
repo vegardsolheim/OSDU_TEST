@@ -48,6 +48,8 @@ class ReferenceValueManifestReader(object):
                     record = {id_name: id_code}
                     if self.entity_name == 'UnitOfMeasureConfiguration':
                         n = self.__uom_configuration_reference_value(manifest_record, record, n)
+                    elif self.entity_name in ['CoordinateReferenceSystem', 'CoordinateTransformation']:
+                        n = self.__geomatics_items(manifest_record, record, n)
                     else:
                         n = self.__default_reference_value(manifest_record, record, n)
 
@@ -57,9 +59,23 @@ class ReferenceValueManifestReader(object):
     def __default_reference_value(self, manifest_record, record: dict, n: int) -> int:
         for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
             self.__flatten_manifest_record(record, k, v)
-        if record.get('Kind', '') not in ['geocentric', 'geographic 3D']:  # don't show these, not relevant
-            self.table.append(record)
-            n += 1
+        self.table.append(record)
+        n += 1
+        if n > 100:
+            self.truncated = True
+        return n
+
+    def __geomatics_items(self, manifest_record, record, n) -> int:
+        if record.get('Kind', '') in ['geocentric', 'geographic 3D']:  # don't show these, not relevant
+            return n
+        to_report = ['Code', 'Kind', 'Name', 'CoordinateReferenceSystemType',
+                     'CoordinateTransformationType', 'PreferredUsage']
+        for k, v in manifest_record.get(Constants.SYS_DATA, dict()).items():
+            if k in to_report:
+                self.__flatten_manifest_record(record, k, v)
+
+        self.table.append(record)
+        n += 1
         if n > 100:
             self.truncated = True
         return n
