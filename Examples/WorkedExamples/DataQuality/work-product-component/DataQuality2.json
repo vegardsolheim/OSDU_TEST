@@ -47,19 +47,39 @@
     "BusinessRules": {
       "DataRuleSets": [
         {
+          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
+          "DataRuleSetRunStatus": true
+        },
+        {
           "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:b731578e-5b24-4a6c-8163-ddb4a4564deb",
           "DataRuleSetRunStatus": true
         }
       ],
       "DataRules": [
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule5",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
             "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule6",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
             "DataRuleRunStatus": true
-        } 
+        },
+        {
+            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
+            "DataRuleRunStatus": true
+        },
+        {
+            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
+            "DataRuleRunStatus": false
+        },
+        {
+            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3",
+            "DataRuleRunStatus": true
+        },
+        {
+            "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1",
+            "DataRuleRunStatus": false
+        }
       ]
     },
     "QualityMetric": {
@@ -74,7 +94,7 @@
       "MetadataCountRequiredTrue": 12345.6,
       "MetadataCountAdditionalProperty": 12345.6,
       "MetadataAdditionalPropertiesTrue": 12345.6,
-      "MetadataScore": 100
+      "MetadataScore": 66.67
     },
     "ExtensionProperties": {}
   }
