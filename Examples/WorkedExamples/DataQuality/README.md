@@ -675,7 +675,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 </details>
 
-### Example of having different Scoring for Multiple DataRuleSets
+### Example of having different Scoring for Multiple QualityDataRuleSets
 
 example.... ...
 
