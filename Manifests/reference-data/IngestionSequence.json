@@ -231,7 +231,7 @@
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2022-04-02T14:45:12+02:00"
+    "LastCommitDate": "2022-04-05T07:38:10+02:00"
   },
   {
     "kind": "reference-data--Currency:1.0.0",
@@ -1084,6 +1084,12 @@
     "Key": "TubularComponentType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/TubularComponentType.1.0.0.json",
     "LastCommitDate": "2021-04-12T20:33:02+02:00"
+  },
+  {
+    "kind": "reference-data--TubularMaterialType:1.0.0",
+    "Key": "TubularMaterialType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json",
+    "LastCommitDate": "2022-03-26T07:44:30+01:00"
   },
   {
     "kind": "reference-data--TubularUmbilicalServiceType:1.0.0",

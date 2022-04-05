@@ -667,7 +667,7 @@ class PPDMWorkbook(object):
                     if is_header:
                         self.look_up[value] = cell.column
                         self.look_up[cell.column] = value
-            if is_header:
+            if is_header and self.look_up:
                 return i
         return -1
 
@@ -903,7 +903,8 @@ class ReferenceCatalogs(object):
                         added[values].append(sys_id)
                         added___ids[catalog] = added
         result = { 'Dropped Items': missing_ids, 'Changed Items': changed_ids, 'Added Items': added___ids}
-        print(json.dumps(result, indent=2))
+        path = os.path.join(Constants.ROOT, Constants.COMPARE_TO_AREA, 'ChangeDetails.json')
+        Constants.save_json(path, result)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
