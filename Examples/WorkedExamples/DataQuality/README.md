@@ -769,7 +769,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evaluated OSDU data type record:
 
-- First QualityDataRuleSet contains 4 data quality dimension rules [Use Case Example # 5](.#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
+- First QualityDataRuleSet contains 4 data quality dimension rules [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
 - Second QualityDataRuleSet contains 2 data quality dimension rules [Section 7.3]().
 
 When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
