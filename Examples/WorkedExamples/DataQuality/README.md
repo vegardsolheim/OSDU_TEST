@@ -493,7 +493,7 @@ executed.
 For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for two
 properties not being null.
 
-### 1. **Completeness** QualityDataRule # 1
+### **Completeness** QualityDataRule # 1
 
 <details>
 
@@ -521,7 +521,7 @@ properties not being null.
 
 </details>
 
-### 2. **Completeness** QualityDataRule # 2
+### **Completeness** QualityDataRule # 2
 
 <details>
 
@@ -551,7 +551,7 @@ properties not being null.
 
 Similarly, **Validity data quality dimension** rules can be created to check for two properties having expected values.
 
-### 3. **Validity** QualityDataRule # 1
+### **Validity** QualityDataRule # 1
 
 <details>
 
@@ -579,7 +579,7 @@ Similarly, **Validity data quality dimension** rules can be created to check for
 
 </details>
 
-### 4. **Validity** QualityDataRule # 2
+### **Validity** QualityDataRule # 2
 
 <details>
 
@@ -607,7 +607,7 @@ Similarly, **Validity data quality dimension** rules can be created to check for
 
 </details>
 
-### 5. QualityDataRuleSet (with different data quality dimension rules)
+### QualityDataRuleSet (with different data quality dimension rules)
 
 The above 4 different data quality dimension rules can then be combined into a rule-set
 for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
@@ -648,7 +648,7 @@ for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1
 
 </details>
 
-### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore`
+### `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore`
 
 When those Business rules are executed for the `master-data--Wellbore` evaluated OSDU data type record,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
@@ -675,7 +675,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 </details>
 
-### 7. Example of having different Scoring for Multiple DataRuleSets
+### Example of having different Scoring for Multiple DataRuleSets
 
 example.... ...
 
