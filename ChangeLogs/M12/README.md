@@ -338,3 +338,15 @@ All 353 CoordinateTransformation records are revised.
 
 [Back to TOC](#TOC)
 
+## MaterialType, TubularMaterialType
+
+* The MaterialType catalog is a conglomerate of materials, which are never all applicable to specific uses as for
+  example in Wellbore and TubularComponent. Therefore, MaterialType is deprecated altogether; all reference values got
+  their `data.InactiveIndicator` property set to True (=deprecated). Instead, specific new material types are
+  introduced.
+* **TubularMaterialType**: The general or specific description of the material used to make tubular goods (casing, pipe,
+  etc.)
+* **WellProductType**: Product Type [Well Product Type] is the physical product(s) that can be attributed to any well
+  component.
+
+* [Back to TOC](#TOC)
