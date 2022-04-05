@@ -66,11 +66,17 @@ with its Governance Model defined as **Open** adopts the published reference val
 PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)
 , which list follows Quality dimensions defined in ISO/IEC 25012.
 
-## Changes compared to `reference-data--QualityDataRuleSet:2.0.0`
+## Changes compared to `reference-data--QualityDataRuleSet:1.0.0`
 
 The purpose of the new changes were:
 
-### 1. EvaluatedKind
+### 1. AbstractReferenceType
+
+[`AbstractReferenceType:1.0.0`](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
+previous `reference-data--QualityDataRuleSet:1.0.0` is now included
+in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md).
+
+### 2. EvaluatedKind
 
 `data.DataRules[].DataRule.EvaluatedKind` property is introduced
 in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
