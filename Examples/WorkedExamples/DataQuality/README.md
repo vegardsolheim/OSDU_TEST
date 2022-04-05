@@ -649,7 +649,7 @@ for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1
 
 </details>
 
-### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` for Single QualityDataRuleSet
+### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` from Single QualityDataRuleSet
 
 When those Business rules are executed for the `master-data--Wellbore` evaluated OSDU data type record,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
@@ -676,7 +676,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 </details>
 
-### 7. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` for Multiple QualityDataRuleSets
+### 7. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` from Multiple QualityDataRuleSets
 
 To understand the use case where a `work-product-component--DataQuality` record is generated for multiple rule-sets, let
 us create **2 new** data quality dimension rules and add them in **a new** rule-set.
@@ -769,7 +769,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evaluated OSDU data type record:
 
-- First QualityDataRuleSet contains 4 data quality dimension rules [Section 5]().
+- First QualityDataRuleSet contains 4 data quality dimension rules [Use Case Example # 5](.#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
 - Second QualityDataRuleSet contains 2 data quality dimension rules [Section 7.3]().
 
 When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
