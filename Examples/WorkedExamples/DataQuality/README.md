@@ -646,8 +646,9 @@ for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1
 
 When those Business rules are executed for the given `master-data--Wellbore` OSDU evaluated data type record,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
-overall quality score for the record as per those rules. In the example of `master-data--Wellbore` OSDU evaluated data type record, let us say two of the **Completeness** QualityDataRules
-and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 200m. Since 3
+overall quality score for the record as per those rules. In the example of `master-data--Wellbore` OSDU evaluated data
+type record, let us say that two of the **Completeness** QualityDataRules and **Validity** QualityDataRule # 1 will
+pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 200m. Since 3
 rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be 75%.
 
 <details>
@@ -665,6 +666,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
   }
 }
 ```
+
 </details>
 
 ### 7. Example of having different Scoring for Multiple DataRuleSets
