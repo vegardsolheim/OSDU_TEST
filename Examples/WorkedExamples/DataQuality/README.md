@@ -117,8 +117,8 @@ executed.
     "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [
       {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "AliasName": "502205100000",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:UniqueIdentifier:",
         "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
@@ -231,7 +231,7 @@ executed.
       }
     ],
     "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CurrentOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "CurrentOperatorID": "XYZ Petroleum LTD",
     "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "FacilityName": "Example FacilityName",
@@ -608,9 +608,9 @@ Similarly, **Validity data quality dimension** rules can be created to check for
 
 </details>
 
-### 5. QualityDataRuleSet (with different data quality dimension rules)
+### 5. QualityDataRuleSet (with 4 different data quality dimension rules)
 
-The above 4 different data quality dimension rules can then be combined into a rule-set
+The above 4 different data quality dimension rules can then be added into a rule-set
 for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
 
 <details>
@@ -667,32 +667,6 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 ```json
 {
   "data": {
-    "BusinessRules": {
-      "DataRuleSets": [
-        {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
-          "DataRuleSetRunStatus": true
-        }
-      ],
-      "DataRules": [
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
-            "DataRuleRunStatus": false
-        }
-      ]
-    },
     "QualityMetric": {
       "MetadataScore": 75
     }
@@ -704,11 +678,13 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 ### 7. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` for Multiple QualityDataRuleSets
 
+To understand the use case where a `work-product-component--DataQuality` record is generated for multiple rule-sets, let
+us create **2 new** data quality dimension rules and add them in **a new** rule-set.
 
-To understand the use case where a single DataQuality record is generated for multiple rulesets, let's create 2 new rules in addition to above rules and add them in a new ruleset.
-
+#### 7.1 **Uniqueness** QualityDataRule # 1
 
 <details>
+
 <summary markdown="span">Uniqueness QualityDataRule # 1 to check for "NameAliases.AliasName should be Unique" when <code>NameAliases.AliasNameTypeID</code> = <code>namespace:reference-data--AliasNameType:UniqueIdentifier:</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[Uniqueness QualityDataRule1, Full](reference-data/QualityDataRule1-Uniqueness-AliasNameUnique#only.data)</OsduImportJSON>
@@ -730,7 +706,10 @@ To understand the use case where a single DataQuality record is generated for mu
   }
 }
 ```
+
 </details>
+
+#### 7.2 **Completeness** QualityDataRule # 3
 
 <details>
 
@@ -755,20 +734,24 @@ To understand the use case where a single DataQuality record is generated for mu
   }
 }
 ```
+
 </details>
 
+#### 7.3 QualityDataRuleSet (**NEW** rule-set with the **2 new** data quality dimension rules)
+
 <details>
-<summary markdown="span">QualityDataRuleSet containing above 2 rules and checking for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+
+<summary markdown="span">NEW QualityDataRuleSet containing the 2 new data quality dimension rules to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet2-2Rules.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
+    "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
     "DataRules": [
-       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule5",
+      {
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
@@ -781,66 +764,34 @@ To understand the use case where a single DataQuality record is generated for mu
   }
 }
 ```
+
 </details>
 
+As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evaluated OSDU data type record:
 
-So now we have 2 rulesets for the same kind <code>osdu:wks:master-data-Wellbore:1.0.0</code>, one containing 4 rules and the other one containing 2 rules.
+- First QualityDataRuleSet contains 4 data quality dimension rules [Section 5]().
+- Second QualityDataRuleSet contains 2 data quality dimension rules [Section 7.3]().
 
-When both the rulesets are executed for the `master-data--Wellbore` evaluated OSDU data type record,
-and a single  `work-product-component--DataQuality` record is generated, it contains the details about all the rules executed from 2 rulesets and the
-overall quality score for the record as per those rules. In the example of `master-data--Wellbore` evaluated OSDU data
-type record, let us say that three of the **Completeness** QualityDataRules and **Validity** QualityDataRule # 1 will
-pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 200m. Also if the well identifier is not unique, then the Uniquness QualityDataRule #1 will fail. Since 4 rules out of 6 are passing, therefore `data.QualityMetric.MetadataScore` will be 66.67%.
+When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
+single `work-product-component--DataQuality` record is generated. It contains the details about all the Business rules
+executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
+of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
+QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
+VerticalMeasurement in the record is greater than 200m. Also if the well identifier is not unique, then the **Uniquness**
+QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing, therefore `data.QualityMetric.MetadataScore` will be
+66.67%.
 
 <details>
 
-<summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.QualityMetric.MetadataScore</code> = 66.67% after 2 rulesets execution JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.QualityMetric.MetadataScore</code> = 66.67% after 2 rule-sets execution JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore`, Full](work-product-component/DataQuality2.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "BusinessRules": {
-      "DataRuleSets": [
-        {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
-          "DataRuleSetRunStatus": true
-        },
-        {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:b731578e-5b24-4a6c-8163-ddb4a4564deb",
-          "DataRuleSetRunStatus": true
-        }
-      ],
-      "DataRules": [
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
-            "DataRuleRunStatus": false
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1",
-            "DataRuleRunStatus": false
-        }
-      ]
-    },
     "QualityMetric": {
-      "MetadataScore": 66.67
+      "MetadataScore": 100
     }
   }
 }

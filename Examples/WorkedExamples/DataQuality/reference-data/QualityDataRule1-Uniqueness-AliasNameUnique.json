@@ -31,34 +31,7 @@
   },
   "meta": [],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Uniqueness rule for AliasName",
-    "NameAlias": [
-      {
-        "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "ID": "Example External Identifier",
-    "InactiveIndicator": true,
-    "Description": "Example Description",
-    "Code": "Example Code",
-    "AttributionAuthority": "Example AttributionAuthority",
-    "AttributionPublication": "Example AttributionPublication",
-    "AttributionRevision": "Example AttributionRevision",
-    "CommitDate": "2021-02-08T21:36:40-05:00",
     "ExternalRuleID": "Example ExternalRuleID",
     "DataRuleStatement": "NameAliases.AliasName should be Unique when NameAliases.AliasNameTypeID is namespace:reference-data--AliasNameType:UniqueIdentifier:",
     "DataRuleRevision": "Example DataRuleRevision",
