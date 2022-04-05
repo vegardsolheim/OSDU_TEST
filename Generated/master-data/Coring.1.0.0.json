@@ -244,14 +244,27 @@
               "title": "Core Recovered Date",
               "description": "The date the core returned to surface.",
               "format": "date"
+            },
+            "PreservationTypeID": {
+              "type": "string",
+              "title": "Preservation Type ID",
+              "description": "The kind of preservation applied to this conventional coring or sidewall core.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePreservationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "CorePreservationType"
+                }
+              ]
             }
           }
         },
         {
           "title": "ConventionalOrSidewall",
           "description": "Switchboard for conventional or sidewall coring structures.",
-          "oneOf": [
-            {
+          "properties": {
+            "oneOf[0]": {
+              "type": "object",
               "title": "ConventionalCoring",
               "description": "Properties relevant to conventional coring.",
               "properties": {
@@ -325,7 +338,8 @@
                 "ConventionalCoring"
               ]
             },
-            {
+            "oneOf[1]": {
+              "type": "object",
               "title": "SidewallCoring",
               "description": "Properties relevant to sidewall coring.",
               "properties": {
@@ -400,7 +414,7 @@
                 "SidewallCoring"
               ]
             }
-          ]
+          }
         },
         {
           "type": "object",

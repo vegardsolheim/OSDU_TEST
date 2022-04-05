@@ -178,6 +178,12 @@
           "type": "boolean",
           "title": "Is Core Slabbed?",
           "description": "A flag to denote whether a particular core has been slabbed or not."
+        },
+        "PreservationTypeID": {
+          "type": "string",
+          "title": "Preservation Type ID",
+          "description": "The kind of preservation applied to this sample.",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CorePreservationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

@@ -3842,6 +3842,13 @@
       },
       {
         "cardinality": "1",
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "CoreTypeID",
         "targetEntity": "ConventionalCoreType",
         "targetGroup": "reference-data",
@@ -10675,6 +10682,13 @@
         "name": "SampleOwnerID",
         "targetEntity": "Organisation",
         "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
         "type": "relation"
       }
     ]
