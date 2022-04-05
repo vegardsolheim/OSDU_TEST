@@ -83,7 +83,7 @@ A few important notes:
   version-specific); osdu:wks:work-product-component--WellLog (this is unspecific accepting any version).
 - A total wildcard would have to end with a `:` like this: `osdu:wks:group-type--EntityType:`.
 
-## Example Use Cases
+## Use Case Examples
 
 In the following example use case, multiple data quality rules can be created for a `master-data--Wellbore` OSDU data
 type, and how the data quality metric score is stored in `work-product-component--DataQuality` record after the rules
@@ -484,16 +484,17 @@ are executed.
 
 </details>
 
-For such a `master-data--Wellbore` record, the **Completeness data quality dimension** check rules can be created, which checks for two
-properties not being null.
+For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for
+two properties not being null.
 
-### 1. **Completeness** QualityDataRule # 1 to check on **FacilityName not being null** 
+### 1. **Completeness** QualityDataRule # 1 to check on **FacilityName not being null**
 
 <details>
 
 <summary markdown="span">Completeness QualityDataRule # 1 for "FacilityName should not be null" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[**Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness-FacilityNameNotNull.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[**
+Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness-FacilityNameNotNull.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -512,6 +513,7 @@ properties not being null.
   }
 }
 ```
+
 </details>
 
 ### 2. **Completeness** QualityDataRule # 2 to check on **FacilityTypeID not being null**
@@ -520,7 +522,8 @@ properties not being null.
 
 <summary markdown="span">Completeness QualityDataRule # 2 for "FacilityTypeID should not be null" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[**Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness-FacilityTypeIDNotNull.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[**
+Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness-FacilityTypeIDNotNull.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -539,45 +542,80 @@ properties not being null.
   }
 }
 ```
+
 </details>
 
+Similarly, **Validity data quality dimension** rules can be created to check for two properties having expected values.
 
+### 3. **Validity** QualityDataRule # 1 to check on **VerticalMeasurement should be greater than 1000m** when `VerticalMeasurements.VerticalMeasurementTypeID` = **PBD**
 
-The validity rules which can be created for two attributes having expected values can be like below:
+<details>
 
-Rule 3. Complete record [here](reference-data/QualityDataRule3-Validity-VerticalMeasurementGreaterThan1000m.json)
+<summary markdown="span">Validity QualityDataRule # 1 for "VerticalMeasurement should be greater than 1000m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "PBD" JSON Schema Fragment Example</summary>
 
-```
-"data":
+<OsduImportJSON>[**
+Validity** QualityDataRule1, Full](reference-data/QualityDataRule1-Validity-VerticalMeasurementGreaterThan1000m.json#only.data)</OsduImportJSON>
+
+```json
 {
+  "data": {
     "Name": "Validity rule for VerticalMeasurement",
+    "ExternalRuleID": "Example ExternalRuleID",
     "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be greater than 1000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:PBD",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
-    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
-    "id": "namespace:reference-data--QualityDataRule:ValidityRule1"
+    "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleCreatedBy": "Example DataRuleCreatedBy",
+    "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "ExtensionProperties": {}
+  }
 }
 ```
+</details>
 
-Rule 4. Complete record [here](reference-data/QualityDataRule4-Validity-VerticalMeasurementLessThan200m.json)
+### 4. **Validity** QualityDataRule # 2 to check on **VerticalMeasurement should be less than 200m** when `VerticalMeasurements.VerticalMeasurementTypeID` = **KB**
 
-```
-"data":
+<details>
+
+<summary markdown="span">Validity QualityDataRule # 2 for "VerticalMeasurement should be less than 200m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "KB" JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[**
+Validity** QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-VerticalMeasurementLessThan200m.json#only.data)</OsduImportJSON>
+
+```json
 {
+  "data": {
     "Name": "Validity rule for VerticalMeasurement",
+    "ExternalRuleID": "Example ExternalRuleID",
     "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be less than 200m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:KB",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
-    "DataRuleDimensionTypeID": "namespace:reference-data--DataRuleDimensionType:Validity:",
-    "id": "namespace:reference-data--QualityDataRule:ValidityRule2"
+    "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleCreatedBy": "Example DataRuleCreatedBy",
+    "DataRulePublishedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleUpdatedOn": "2020-02-13T09:13:15.55Z",
+    "DataRuleDimensionTypeID": "partition_id:reference-data--DataRuleDimensionType:Validity:",
+    "ExtensionProperties": {}
+  }
 }
 ```
+</details>
 
-These 4 rules can be combined into a ruleset. Complete record [here](reference-data/QualityDataRuleSet.json)
+### 5. QualityDataRuleSet (with different data quality dimension rules) for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0` 
 
-```
-"data":
+The above 4 different data quality dimension rules can then be combined into a rule-set. Complete record [here](reference-data/QualityDataRuleSet.json)
+
+<details>
+
+<summary markdown="span">QualityDataRuleSet for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet.json#only.data)</OsduImportJSON>
+
+```json
 {
+  "data": {
     "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
     "DataRules": [
       {
@@ -598,9 +636,11 @@ These 4 rules can be combined into a ruleset. Complete record [here](reference-d
       }
     ],
     "EvaluatedKind": "osdu:wks:master-data-Wellbore:1.0.0",
-    "id": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
+    "ExtensionProperties": {}
+  }
 }
 ```
+</details>
 
 When these rules are executed for the given wellbore entity record, a DataQuality record is generated which contains the
 details about the quality rules executed and overall quality score for the record as per those rules. For the example
