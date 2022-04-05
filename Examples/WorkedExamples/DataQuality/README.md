@@ -46,7 +46,7 @@ The purpose of the new changes were:
 in [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) to allow storing of the score
 in % for the evaluated record.
 
-## Changes compared to `reference-data--QualityDataRule:1.1.0`
+## Changes compared to `reference-data--QualityDataRule:1.0.0`
 
 The purpose of the new changes were:
 
@@ -61,7 +61,7 @@ clearly distinguish different rule purposes, such as:
 - Conformance
 - Consistency
 
-Note: OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
+<ins>Note</ins>: OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
 with its Governance Model defined as **Open** adopts the published reference values list from
 PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)
 , which list follows Quality dimensions defined in ISO/IEC 25012.
@@ -82,7 +82,7 @@ in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/Qual
 in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
 know which OSDU data type this rule-set applies to.
 
-A few important notes:
+<ins>A few important notes</ins>:
 
 - Version-specific and non-version-specific kind can be defined. For example, osdu:wks:master-data--Well:1 (requiring
   only the major version and permits any minor and patch version); osdu:wks:master-data--Wellbore:1.0.0 (this is
