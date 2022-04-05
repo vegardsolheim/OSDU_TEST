@@ -15,6 +15,12 @@
 [CoordinateTransformation:1.1.0](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md) is created to support
 spatial discovery of transformations. More [details here](CoordinateTransformation.1.0.0.md).
 
+## MaterialType Deprecation
+
+MaterialType has been used for different purposes leaving us with a mixture of well product types and tubular materials.
+This is cleaned up by adding a new version for `work-product-component--TubularComponent:1.1.0`,
+[details here](TubularComponent.1.0.0.md).
+
 # Links
 
 * [Back to Migration Guides](../README.md)
