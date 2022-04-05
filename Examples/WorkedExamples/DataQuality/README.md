@@ -649,7 +649,7 @@ for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1
 
 </details>
 
-### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore`
+### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` for Single QualityDataRuleSet
 
 When those Business rules are executed for the `master-data--Wellbore` evaluated OSDU data type record,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
@@ -676,7 +676,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 </details>
 
-### 7. Example of having different Scoring for Multiple QualityDataRuleSets
+### 7. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` for Multiple QualityDataRuleSets
 
 example.... ...
 
