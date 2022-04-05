@@ -73,7 +73,7 @@ The purpose of the new changes were:
 ### 1. AbstractReferenceType
 
 [`AbstractReferenceType:1.0.0`](../../../E-R/abstract/AbstractReferenceType.1.0.0.md), which was missing in
-previous `reference-data--QualityDataRuleSet:1.0.0` is now included
+previous `reference-data--QualityDataRuleSet:1.0.0`, is now included
 in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md).
 
 ### 2. EvaluatedKind
