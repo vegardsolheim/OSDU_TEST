@@ -42,6 +42,9 @@ linking the kind or the merged manifest name to a relative file location. The fi
 ]
 ```
 
+> **_Note:_** in M12 a bug in the dependency computation was fixed, which removed the `OrganisationType` from the 
+> merge. Therefore, the ANT_ANTC_OT_SO got renamed to ANT_ANTC_SO
+
 1. The first element refers to a merged manifest, in this case "AliasNameType.1.0.0", "AliasNameTypeClass.1.0.0", "
    OrganisationType.1.0.0", "StandardsOrganisation.1.0.0".
 2. The second element refers to an ordinary manifest.

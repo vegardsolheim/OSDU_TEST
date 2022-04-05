@@ -11,7 +11,7 @@
 #     result = coordinate_transformation_from_dict(json.loads(json_string))
 
 from dataclasses import dataclass
-from typing import Optional, Any, List, TypeVar, Type, cast, Callable
+from typing import Optional, Any, List, Dict, TypeVar, Type, cast, Callable
 from enum import Enum
 from datetime import datetime
 import dateutil.parser
@@ -35,9 +35,9 @@ def from_union(fs, x):
     for f in fs:
         try:
             return f(x)
-        except Exception:
+        except:
             pass
-    return None  # changed
+    assert False
 
 
 def from_int(x: Any) -> int:
@@ -72,6 +72,11 @@ def from_list(f: Callable[[Any], T], x: Any) -> List[T]:
 def from_bool(x: Any) -> bool:
     assert isinstance(x, bool)
     return x
+
+
+def from_dict(f: Callable[[Any], T], x: Any) -> Dict[str, T]:
+    assert isinstance(x, dict)
+    return { k: f(v) for (k, v) in x.items() }
 
 
 def to_enum(c: Type[EnumT], x: Any) -> EnumT:
@@ -128,7 +133,7 @@ class ConcatenatedTransformation:
         return result
 
 
-class CRSType(Enum):
+class CTType(Enum):
     """The type of coordinate transformation. This is an enumeration of concrete sub-types.
     Transformation is a single operation between a source and a target geodetic CRS;
     ConcatenatedOperation is a chained set of Transformations.
@@ -201,7 +206,9 @@ class AbstractAliasNames:
     regulatory name, regulatory code, company code, international standard name, etc.
     """
     alias_name_type_id: Optional[str] = None
-    """Organisation that provided the name (the source)."""
+    """The StandardsOrganisation (reference-data) or Organisation (master-data) that provided
+    the name (the source).
+    """
     definition_organisation_id: Optional[str] = None
     """The date and time when an alias name becomes effective."""
     effective_date_time: Optional[datetime] = None
@@ -277,13 +284,13 @@ class PreferredExtent:
     """Extent or area of use information."""
     """The Preferred Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[PreferredExtentAuthorityCode] = None
-    """Eastern latitude limit of the bounding box in degrees based on WGS 84"""
+    """Eastern longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_east_bound_longitude: Optional[float] = None
     """Northern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_north_bound_latitude: Optional[float] = None
     """Southern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_south_bound_latitude: Optional[float] = None
-    """Western latitude limit of the bounding box in degrees based on WGS 84"""
+    """Western longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_west_bound_longitude: Optional[float] = None
     """The description of the Extent."""
     description: Optional[str] = None
@@ -531,13 +538,13 @@ class Extent:
     """Extent or area of use information."""
     """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[ExtentAuthorityCode] = None
-    """Eastern latitude limit of the bounding box in degrees based on WGS 84"""
+    """Eastern longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_east_bound_longitude: Optional[float] = None
     """Northern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_north_bound_latitude: Optional[float] = None
     """Southern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_south_bound_latitude: Optional[float] = None
-    """Western latitude limit of the bounding box in degrees based on WGS 84"""
+    """Western longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_west_bound_longitude: Optional[float] = None
     """The description of the Extent."""
     description: Optional[str] = None
@@ -642,6 +649,12 @@ class Usage:
 
 @dataclass
 class CoordinateTransformation:
+    """Used to describe a coordinate operation between two geodetic CRSs. The type is identified
+    by CoordinateTransformationType (used by the system) and Kind facing the end-user. The
+    Code is according to OSDU standard a string, the EPSG standard number is available via
+    the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority
+    carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
+    """
     """The accuracy of the transformation expressed in meters."""
     accuracy: Optional[float] = None
     """Name of the authority, or organisation, which governs the entity value and from which it
@@ -664,6 +677,12 @@ class CoordinateTransformation:
     contents from the EPSG Geodetic Parameter Dataset.
     """
     code_space: Optional[str] = None
+    """For reference values published and governed by OSDU: The date and time the record was
+    committed into the OSDU member GitLab reference-values repository. The sole purpose of
+    this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to
+    figure out whether or not the record must be PUT into reference value storage.
+    """
+    commit_date: Optional[datetime] = None
     """Only populated for CoordinateTransformationType == ConcatenatedOperation: the ordered
     list of chained transformations.
     """
@@ -672,12 +691,15 @@ class CoordinateTransformation:
     Transformation is a single operation between a source and a target geodetic CRS;
     ConcatenatedOperation is a chained set of Transformations.
     """
-    coordinate_transformation_type: Optional[CRSType] = None
+    coordinate_transformation_type: Optional[CTType] = None
     """The name of the transformation version or variant"""
     coord_tfm_version: Optional[str] = None
     """The text which describes a NAME TYPE in detail."""
     description: Optional[str] = None
-    """Surrogate key to uniquely identify an instance in a domain list."""
+    """Native identifier from a Master Data Management System or other trusted source external
+    to OSDU - stored here in order to allow for multi-system connection and synchronization.
+    If used, the "Source" property should identify that source system.
+    """
     trf_id: Optional[str] = None
     """By default reference values are considered as 'active'. An absent 'InactiveIndicator'
     property value means the reference value is in active use. When 'InactiveIndicator' is
@@ -718,6 +740,13 @@ class CoordinateTransformation:
     usages: Optional[List[Usage]] = None
     """The Transformation variant number."""
     variant: Optional[int] = None
+    """The 2-dimensional bounding box derived from the extent (Polygon or MultiPolygon) based on
+    WGS 84 (EPSG:4326). The schema of this substructure is identical to the GeoJSON
+    FeatureCollection https://geojson.org/schema/FeatureCollection.json. The coordinate
+    sequence follows GeoJSON standard, i.e. longitude, latitude. CoordinateTransformations
+    with an extent crossing the anti-meridian are represented by a MultiPolygon.
+    """
+    wgs84_coordinates: Optional[Dict[str, Any]] = None
 
     @staticmethod
     def from_dict(obj: Any) -> 'CoordinateTransformation':
@@ -729,8 +758,9 @@ class CoordinateTransformation:
         code = from_union([from_str, from_none], obj.get("Code"))
         code_as_number = from_union([from_int, from_none], obj.get("CodeAsNumber"))
         code_space = from_union([from_str, from_none], obj.get("CodeSpace"))
+        commit_date = from_union([from_datetime, from_none], obj.get("CommitDate"))
         concatenated_transformations = from_union([lambda x: from_list(ConcatenatedTransformation.from_dict, x), from_none], obj.get("ConcatenatedTransformations"))
-        coordinate_transformation_type = from_union([CRSType, from_none], obj.get("CoordinateTransformationType"))
+        coordinate_transformation_type = from_union([CTType, from_none], obj.get("CoordinateTransformationType"))
         coord_tfm_version = from_union([from_str, from_none], obj.get("CoordTfmVersion"))
         description = from_union([from_str, from_none], obj.get("Description"))
         trf_id = from_union([from_str, from_none], obj.get("ID"))
@@ -747,7 +777,8 @@ class CoordinateTransformation:
         target_crs = from_union([TargetCRS.from_dict, from_none], obj.get("TargetCRS"))
         usages = from_union([lambda x: from_list(Usage.from_dict, x), from_none], obj.get("Usages"))
         variant = from_union([from_int, from_none], obj.get("Variant"))
-        return CoordinateTransformation(accuracy, attribution_authority, attribution_publication, attribution_revision, code, code_as_number, code_space, concatenated_transformations, coordinate_transformation_type, coord_tfm_version, description, trf_id, inactive_indicator, information_source, kind, method, name, name_alias, persistable_reference, preferred_usage, revision_date, source_crs, target_crs, usages, variant)
+        wgs84_coordinates = from_union([lambda x: from_dict(lambda x: x, x), from_none], obj.get("Wgs84Coordinates"))
+        return CoordinateTransformation(accuracy, attribution_authority, attribution_publication, attribution_revision, code, code_as_number, code_space, commit_date, concatenated_transformations, coordinate_transformation_type, coord_tfm_version, description, trf_id, inactive_indicator, information_source, kind, method, name, name_alias, persistable_reference, preferred_usage, revision_date, source_crs, target_crs, usages, variant, wgs84_coordinates)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -758,8 +789,9 @@ class CoordinateTransformation:
         result["Code"] = from_union([from_str, from_none], self.code)
         result["CodeAsNumber"] = from_union([from_int, from_none], self.code_as_number)
         result["CodeSpace"] = from_union([from_str, from_none], self.code_space)
+        result["CommitDate"] = from_union([lambda x: x.isoformat(), from_none], self.commit_date)
         result["ConcatenatedTransformations"] = from_union([lambda x: from_list(lambda x: to_class(ConcatenatedTransformation, x), x), from_none], self.concatenated_transformations)
-        result["CoordinateTransformationType"] = from_union([lambda x: to_enum(CRSType, x), from_none], self.coordinate_transformation_type)
+        result["CoordinateTransformationType"] = from_union([lambda x: to_enum(CTType, x), from_none], self.coordinate_transformation_type)
         result["CoordTfmVersion"] = from_union([from_str, from_none], self.coord_tfm_version)
         result["Description"] = from_union([from_str, from_none], self.description)
         result["ID"] = from_union([from_str, from_none], self.trf_id)
@@ -778,6 +810,7 @@ class CoordinateTransformation:
         result["TargetCRS"] = from_union([lambda x: to_class(TargetCRS, x), from_none], self.target_crs)
         result["Usages"] = from_union([lambda x: from_list(lambda x: to_class(Usage, x), x), from_none], self.usages)
         result["Variant"] = from_union([from_int, from_none], self.variant)
+        result["Wgs84Coordinates"] = from_union([lambda x: from_dict(lambda x: x, x), from_none], self.wgs84_coordinates)
         return result
 
 
