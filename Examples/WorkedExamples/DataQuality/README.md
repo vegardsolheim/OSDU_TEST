@@ -32,7 +32,7 @@ The entity relationships are shown in the diagram below:
 The different data elements
 of [`work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md) have
 undergone revision. This document outlines the specific revision in the different schemas and relationship
-to `work-product-component--DataQuality`. This document also provides example of how multiple data quality rules can be
+to `work-product-component--DataQuality`. This document also provides example of how multiple Business rules can be
 created for a specific OSDU data type, and how the data quality metric score is stored in
 `work-product-component--DataQuality` record after the rules are executed.
 
@@ -52,8 +52,8 @@ The purpose of the new changes were:
 
 ### 1. DataRuleDimensionTypes
 
-In the Data Quality space, there are widely known quality dimensions, which are important to be able to clearly
-distinguish different rule purposes, such as:
+In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
+clearly distinguish different rule purposes, such as:
 
 - Accuracy
 - Availability
@@ -85,9 +85,9 @@ A few important notes:
 
 ## Use Case Examples
 
-In the following example use case, multiple data quality rules can be created for a `master-data--Wellbore` OSDU data
-type, and how the data quality metric score is stored in `work-product-component--DataQuality` record after the rules
-are executed.
+In the following example use case, multiple Business rules can be created for a `master-data--Wellbore` OSDU data type,
+and how the data quality metric score is stored in `work-product-component--DataQuality` record after the rules are
+executed.
 
 <details>
 
@@ -484,8 +484,8 @@ are executed.
 
 </details>
 
-For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for
-two properties not being null.
+For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for two
+properties not being null.
 
 ### 1. **Completeness** QualityDataRule # 1
 
@@ -570,6 +570,7 @@ Similarly, **Validity data quality dimension** rules can be created to check for
   }
 }
 ```
+
 </details>
 
 ### 4. **Validity** QualityDataRule # 2
@@ -597,11 +598,13 @@ Similarly, **Validity data quality dimension** rules can be created to check for
   }
 }
 ```
+
 </details>
 
-### 5. QualityDataRuleSet (with different data quality dimension rules) 
+### 5. QualityDataRuleSet (with different data quality dimension rules)
 
-The above 4 different data quality dimension rules can then be combined into a rule-set for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`. 
+The above 4 different data quality dimension rules can then be combined into a rule-set
+for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
 
 <details>
 
@@ -636,53 +639,35 @@ The above 4 different data quality dimension rules can then be combined into a r
   }
 }
 ```
+
 </details>
 
-When these rules are executed for the given wellbore entity record, a DataQuality record is generated which contains the
-details about the quality rules executed and overall quality score for the record as per those rules. For the example
-wellbore record, both the completeness rules and ValidityRule1 will pass. validityRule2 will fail as VerticalMeasurement
-in the record is greater than 200m. Since 3 rules out of 4 are passing, QualityMetric.MetadataScore will be 75%.
+### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore`
 
-The generated DataQuality record after ruleset execution would be like below. Complete
-record [here](work-product-component/DataQuality.json)
+When those Business rules are executed for the given `master-data--Wellbore` OSDU evaluated data type record,
+a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
+overall quality score for the record as per those rules. In the example of `master-data--Wellbore` OSDU evaluated data type record, let us say two of the **Completeness** QualityDataRules
+and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 200m. Since 3
+rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be 75%.
 
-```
+<details>
+
+<summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.QualityMetric.MetadataScore</code> = 75% after rule-set execution JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore`, Full](work-product-component/DataQuality.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
+
+```json
 {
-    "EvaluatedRecordID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
-    "BusinessRules": {
-      "DataRuleSets": [
-        {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
-          "DataRuleSetRunStatus": true
-        }
-      ],
-      "DataRules": [
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
-            "DataRuleRunStatus": true
-        },
-        {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
-            "DataRuleRunStatus": false
-        }
-      ]
-    },
+  "data": {
     "QualityMetric": {
-      "RunDateTime": "2022-03-27T09:13:15.55Z",
       "MetadataScore": 75
     }
+  }
 }
 ```
+</details>
 
-## Use Case for having different Scoring for Multiple DataRuleSets
+### 7. Example of having different Scoring for Multiple DataRuleSets
 
 example.... ...
 
