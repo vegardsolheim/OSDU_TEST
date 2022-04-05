@@ -487,11 +487,11 @@ are executed.
 For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for
 two properties not being null.
 
-### 1. **Completeness** QualityDataRule # 1 to check on **FacilityName not being null**
+### 1. **Completeness** QualityDataRule # 1
 
 <details>
 
-<summary markdown="span">Completeness QualityDataRule # 1 for "FacilityName should not be null" JSON Schema Fragment Example</summary>
+<summary markdown="span">Completeness QualityDataRule # 1 to check for "FacilityName should not be null" JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[**
 Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completeness-FacilityNameNotNull.json#only.data)</OsduImportJSON>
@@ -516,11 +516,11 @@ Completeness** QualityDataRule1, Full](reference-data/QualityDataRule1-Completen
 
 </details>
 
-### 2. **Completeness** QualityDataRule # 2 to check on **FacilityTypeID not being null**
+### 2. **Completeness** QualityDataRule # 2
 
 <details>
 
-<summary markdown="span">Completeness QualityDataRule # 2 for "FacilityTypeID should not be null" JSON Schema Fragment Example</summary>
+<summary markdown="span">Completeness QualityDataRule # 2 to check for "FacilityTypeID should not be null" JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[**
 Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completeness-FacilityTypeIDNotNull.json#only.data)</OsduImportJSON>
@@ -547,11 +547,11 @@ Completeness** QualityDataRule2, Full](reference-data/QualityDataRule2-Completen
 
 Similarly, **Validity data quality dimension** rules can be created to check for two properties having expected values.
 
-### 3. **Validity** QualityDataRule # 1 to check on **VerticalMeasurement should be greater than 1000m** when `VerticalMeasurements.VerticalMeasurementTypeID` = **PBD**
+### 3. **Validity** QualityDataRule # 1
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 1 for "VerticalMeasurement should be greater than 1000m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "PBD" JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity QualityDataRule # 1 to check for "VerticalMeasurement should be greater than 1000m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "PBD" JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[**
 Validity** QualityDataRule1, Full](reference-data/QualityDataRule1-Validity-VerticalMeasurementGreaterThan1000m.json#only.data)</OsduImportJSON>
@@ -575,11 +575,11 @@ Validity** QualityDataRule1, Full](reference-data/QualityDataRule1-Validity-Vert
 ```
 </details>
 
-### 4. **Validity** QualityDataRule # 2 to check on **VerticalMeasurement should be less than 200m** when `VerticalMeasurements.VerticalMeasurementTypeID` = **KB**
+### 4. **Validity** QualityDataRule # 2
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 2 for "VerticalMeasurement should be less than 200m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "KB" JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity QualityDataRule # 2 to check for "VerticalMeasurement should be less than 200m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = "KB" JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[**
 Validity** QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-VerticalMeasurementLessThan200m.json#only.data)</OsduImportJSON>
@@ -603,13 +603,13 @@ Validity** QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-Vert
 ```
 </details>
 
-### 5. QualityDataRuleSet (with different data quality dimension rules) for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0` 
+### 5. QualityDataRuleSet (with different data quality dimension rules) 
 
-The above 4 different data quality dimension rules can then be combined into a rule-set. Complete record [here](reference-data/QualityDataRuleSet.json)
+The above 4 different data quality dimension rules can then be combined into a rule-set for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`. 
 
 <details>
 
-<summary markdown="span">QualityDataRuleSet for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">QualityDataRuleSet to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet.json#only.data)</OsduImportJSON>
 
