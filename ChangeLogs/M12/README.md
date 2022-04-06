@@ -354,7 +354,7 @@ All 353 CoordinateTransformation records are revised.
 # DataRuleDimensionType
 
 A set of data quality rules to assess a specific aspect in the trustworthiness of data [Link to PPDM Association](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality%20Data%20Rule%20Set).
-Also known as Data Quality Dimensions. This list is about the quality dimensions in which a dataset may be assessed, e.g. completeness. A data item usually requires assessment by several sets of rules before it can be trusted. This is not a list of the actual quality rules. 
+Also known as Data Quality Dimensions. This new reference value type is about the quality dimensions in which a dataset may be assessed, e.g. completeness. A data item usually requires assessment by several sets of rules before it can be trusted. This is not a list of the actual quality rules. 
 
 |Type|Governance Mode|Workbook|Manifest|
 |---|---|---|---|
