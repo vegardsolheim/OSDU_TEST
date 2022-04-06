@@ -164,29 +164,43 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|_data.oneOf[0]_| |_object_|_optional_|_ConventionalCoring_|_Properties relevant to conventional coring._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.oneOf[0].ConventionalCoring_| |_object_|_required_|_Conventional Coring_|_The Conventional Coring specific sub-structure._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.oneOf[0].ConventionalCoring.CoreTypeID &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md) &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)| |string|optional|Core Type ID|The name identifying the type of coring procedure used to extract the core, e.g., Conventional Core,  Drop Cores.|<code>^[\w\-\.]+:reference-data\-\-ConventionalCoreType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ConventionalCoreType:CONV:|
-|_data.oneOf[0].ConventionalCoring.CoreSections[]_| |_object_|_optional_|_CoreSection_|_An array of core sections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.oneOf[0].ConventionalCoring.CoreSections[].CoreSectionID| |string|optional|Core Section ID|A unique core section identifier, typically for human consumption.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2B|
-|data.oneOf[0].ConventionalCoring.CoreSections[].RecoveredLength| |number|optional|Recovered Length|The length of core section recovered.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.oneOf[0].ConventionalCoring.CoreSections[].TopDepth| |number|optional|Top Depth|The measured depth at the top of this section, typically in driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.oneOf[0].ConventionalCoring.CoreSections[].BottomDepth| |number|optional|Bottom Depth|The measured depth at the base of this section, typically driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.oneOf[0].ConventionalCoring.RecoveredLength| |number|optional|Recovered Length|The length of core recovered in this run.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.oneOf[1]_| |_object_|_optional_|_SidewallCoring_|_Properties relevant to sidewall coring._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|_data.oneOf[1].SidewallCoring_| |_object_|_required_|_Sidewall Coring_|_The Sidewall Coring specific sub-structure._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.oneOf[1].SidewallCoring.CoreTypeID &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md) &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)| |string|optional|Core Type ID|The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary (mechanical)  sidewall core.|<code>^[\w\-\.]+:reference-data\-\-SidewallCoreType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SidewallCoreType:RSWC:|
-|_data.oneOf[1].SidewallCoring.SidewallCores[]_| |_object_|_optional_|_SidewallCoreSample_|_The array of sidewall core samples, their depth and description. Fragment Description: A core taken during sidewall coring._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.oneOf[1].SidewallCoring.SidewallCores[].SampleID| |string|optional|Sample ID|Typically a sequential number identifying the sidewall core sample.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
-|data.oneOf[1].SidewallCoring.SidewallCores[].Depth| |number|optional|Depth|The measured depth at position the sidewall core was taken, typically in logger's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2958.3|
-|data.oneOf[1].SidewallCoring.SidewallCores[].Description| |string|optional|Description|The sidewall core sample description, if available.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SANDSTONE:  (100%)  light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity.|
-|data.oneOf[1].SidewallCoring.SidewallCores[].RecoveredLength| |number|optional|Recovered Length|The recovered length of the sidewall core.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.oneOf[1].SidewallCoring.PlannedVersusActual| |number|optional|Planned versus Actual|The ratio between planned sidewall cores versus the actually retrieved sidewall cores.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 7. Table of Coring Data Properties, Section IndividualProperties
+## 7. Table of Coring Data Properties, Section ConventionalCoring
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data.ConventionalCoring_|_oneOf[0]_|_object_|_required_|_Conventional Coring_|_The Conventional Coring specific sub-structure._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ConventionalCoring.CoreTypeID &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md) &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)|oneOf[0]|string|optional|Core Type ID|The name identifying the type of coring procedure used to extract the core, e.g., Conventional Core,  Drop Cores.|<code>^[\w\-\.]+:reference-data\-\-ConventionalCoreType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--ConventionalCoreType:CONV:|
+|_data.ConventionalCoring.CoreSections[]_|_oneOf[0]_|_object_|_optional_|_CoreSection_|_An array of core sections._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_flattened_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.ConventionalCoring.CoreSections[].CoreSectionID|oneOf[0]|string|optional|Core Section ID|A unique core section identifier, typically for human consumption.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2B|
+|data.ConventionalCoring.CoreSections[].RecoveredLength|oneOf[0]|number|optional|Recovered Length|The length of core section recovered.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConventionalCoring.CoreSections[].TopDepth|oneOf[0]|number|optional|Top Depth|The measured depth at the top of this section, typically in driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConventionalCoring.CoreSections[].BottomDepth|oneOf[0]|number|optional|Bottom Depth|The measured depth at the base of this section, typically driller's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ConventionalCoring.RecoveredLength|oneOf[0]|number|optional|Recovered Length|The length of core recovered in this run.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 8. Table of Coring Data Properties, Section SidewallCoring
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data.SidewallCoring_|_oneOf[1]_|_object_|_required_|_Sidewall Coring_|_The Sidewall Coring specific sub-structure._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.SidewallCoring.CoreTypeID &rarr; [ConventionalCoreType](../reference-data/ConventionalCoreType.1.0.0.md) &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)|oneOf[1]|string|optional|Core Type ID|The name identifying the type of coring procedure used to extract the sidewall core, e.g., percussion or rotary (mechanical)  sidewall core.|<code>^[\w\-\.]+:reference-data\-\-SidewallCoreType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SidewallCoreType](../reference-data/SidewallCoreType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--SidewallCoreType:RSWC:|
+|_data.SidewallCoring.SidewallCores[]_|_oneOf[1]_|_object_|_optional_|_SidewallCoreSample_|_The array of sidewall core samples, their depth and description. Fragment Description: A core taken during sidewall coring._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.SidewallCoring.SidewallCores[].SampleID|oneOf[1]|string|optional|Sample ID|Typically a sequential number identifying the sidewall core sample.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|3|
+|data.SidewallCoring.SidewallCores[].Depth|oneOf[1]|number|optional|Depth|The measured depth at position the sidewall core was taken, typically in logger's depth.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|2958.3|
+|data.SidewallCoring.SidewallCores[].Description|oneOf[1]|string|optional|Description|The sidewall core sample description, if available.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|SANDSTONE:  (100%)  light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity.|
+|data.SidewallCoring.SidewallCores[].RecoveredLength|oneOf[1]|number|optional|Recovered Length|The recovered length of the sidewall core.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SidewallCoring.PlannedVersusActual|oneOf[1]|number|optional|Planned versus Actual|The ratio between planned sidewall cores versus the actually retrieved sidewall cores.|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 9. Table of Coring Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -195,7 +209,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 8. Table of Coring Data Properties, Section ExtensionProperties
+## 10. Table of Coring Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

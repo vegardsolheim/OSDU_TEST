@@ -169,9 +169,8 @@
     {
       "title": "ConventionalOrSidewall",
       "description": "Switchboard for conventional or sidewall coring structures.",
-      "properties": {
-        "oneOf[0]": {
-          "type": "object",
+      "oneOf": [
+        {
           "title": "ConventionalCoring",
           "description": "Properties relevant to conventional coring.",
           "properties": {
@@ -239,8 +238,7 @@
             "ConventionalCoring"
           ]
         },
-        "oneOf[1]": {
-          "type": "object",
+        {
           "title": "SidewallCoring",
           "description": "Properties relevant to sidewall coring.",
           "properties": {
@@ -309,7 +307,7 @@
             "SidewallCoring"
           ]
         }
-      }
+      ]
     },
     {
       "type": "object",

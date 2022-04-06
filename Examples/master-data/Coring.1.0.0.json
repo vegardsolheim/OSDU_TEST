@@ -40,12 +40,8 @@
         "TopDepth",
         "BottomDepth",
         "CoreDiameter",
-        "oneOf[0].ConventionalCoring.CoreSections[].RecoveredLength",
-        "oneOf[0].ConventionalCoring.CoreSections[].TopDepth",
-        "oneOf[0].ConventionalCoring.CoreSections[].BottomDepth",
-        "oneOf[0].ConventionalCoring.RecoveredLength",
-        "oneOf[1].SidewallCoring.SidewallCores[].Depth",
-        "oneOf[1].SidewallCoring.SidewallCores[].RecoveredLength"
+        "SidewallCoring.SidewallCores[].Depth",
+        "SidewallCoring.SidewallCores[].RecoveredLength"
       ]
     },
     {
@@ -54,7 +50,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Euc\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Euc:",
       "propertyNames": [
-        "oneOf[1].SidewallCoring.PlannedVersusActual"
+        "SidewallCoring.PlannedVersusActual"
       ]
     }
   ],
@@ -227,33 +223,17 @@
     "CoringOperationDate": "2020-02-13",
     "CoreRecoveredDate": "2020-02-13",
     "PreservationTypeID": "namespace:reference-data--CorePreservationType:Standard:",
-    "oneOf[0]": {
-      "ConventionalCoring": {
-        "CoreTypeID": "namespace:reference-data--ConventionalCoreType:CONV:",
-        "CoreSections": [
-          {
-            "CoreSectionID": "2B",
-            "RecoveredLength": 12345.6,
-            "TopDepth": 12345.6,
-            "BottomDepth": 12345.6
-          }
-        ],
-        "RecoveredLength": 12345.6
-      }
-    },
-    "oneOf[1]": {
-      "SidewallCoring": {
-        "CoreTypeID": "namespace:reference-data--SidewallCoreType:RSWC:",
-        "SidewallCores": [
-          {
-            "SampleID": "3",
-            "Depth": 2958.3,
-            "Description": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity.",
-            "RecoveredLength": 12345.6
-          }
-        ],
-        "PlannedVersusActual": 12345.6
-      }
+    "SidewallCoring": {
+      "CoreTypeID": "namespace:reference-data--SidewallCoreType:RSWC:",
+      "SidewallCores": [
+        {
+          "SampleID": "3",
+          "Depth": 2958.3,
+          "Description": "SANDSTONE:\u00a0 (100%)\u00a0 light olive grey, minor light grey to medium light grey, very soft to friable, fine to medium grained, predominantly fine grained, sub-angular, rare sub-rounded, sub-spherical, well to very well sorted, trace weak siliceous cement, trace argillaceous matrix, trace pinkish grey quartz grains, trace micro micas, trace carbonaceous (?) specks, good intergranular visual porosity.",
+          "RecoveredLength": 12345.6
+        }
+      ],
+      "PlannedVersusActual": 12345.6
     },
     "ExtensionProperties": {}
   }
