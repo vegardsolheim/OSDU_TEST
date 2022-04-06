@@ -24,8 +24,9 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
 1. **WellLog** <br>
    Added [`osdu:wks:work-product-component--WellLog:1.1.0`](../E-R/work-product-component/WellLog.1.1.0.md), which
    enables WellLogs to support sampling other than measured depth.
-    1. Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md), 
-       classifying the WellLog sampling type.
+    1.
+   Added [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../E-R/reference-data/WellLogSamplingDomainType.1.0.0.md)
+   , classifying the WellLog sampling type.
 2. Correcting the
    [`osdu:wks:work-product-component--TubularUmbilical:1.0.0`](../E-R/work-product-component/TubularUmbilical.1.0.0.md)
    review status to Accepted.
@@ -72,7 +73,8 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    A new LOCAL reference value type holding UnitOfMeasure and numeric presentation details - mainly for applications. It
    allows defaulting, customizations and personalization (this is driven by application logic of course) and a common
    persistence mechanism. See
-   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+   [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md)
+   .
 
 # Snapshot 2021-07-29 (towards M09)
 
@@ -92,11 +94,10 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
     1. Added [`osdu:wks:reference-data--MarkerPropertyType:1.0.0`](../E-R/reference-data/MarkerPropertyType.1.0.0.md)
        to hold the well-known marker property types - or in context of CSV files column definitions. This type is based
        on [`osdu:wks:AbstractReferencePropertyType:1.0.0`](../E-R/abstract/AbstractReferencePropertyType.1.0.0.md).
-    2. Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
-       to add
-         1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available
-            properties for this instance of WellboreMarkerSet
-         2. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD
+    2.
+   Created [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../E-R/work-product-component/WellboreMarkerSet.1.1.0.md)
+   to add 1. `data.AvailableMarkerProperties[]` The array of MarkerProperty definitions describing the available
+   properties for this instance of WellboreMarkerSet 2. `data.Markers[].MarkerSubSeaVerticalDepth` The Marker's TVD
    converted to a Sub-Sea Vertical depth, i.e., below Mean Sea Level. Note that TVD values above MSL are negative. This
    is the same as true vertical depth referenced to the vertical CRS “MSL depth”.
 3. **PersistedCollection** <br>
@@ -105,7 +106,8 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
     1. Added support for a generic collection entity, which can refer to any master-data, reference-data, work-product
        and/or work-product-component group-type member. PersistedCollection is not to be confused with the transient
        [DataCollection](../E-R/data-collection/DataCollection.1.0.0.md). The new entity is documented here:
-       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md).
+       [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](work-product-component/PersistedCollection.1.0.0.md)
+       .
     2. The collection purpose or intent is classified by a new reference value type
        [`osdu:wks:reference-data--CollectionPurpose:1.0.0`](../E-R/reference-data/CollectionPurpose.1.0.0.md).
 4. **Generic Geometry Datasets** <br>
@@ -136,8 +138,8 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
    Based on issue
    [#255](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema/-/issues/255)
    "Well Log Curve depths and units in WellLog:1.1.0", some deprecated properties (`data.Curves[].TopDepth`,
-   `data.Curves[].BaseDepth`, `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid 
-   disruptions for consumers. The description have been updated to note that the values may refer to other references 
+   `data.Curves[].BaseDepth`, `data.Curves[].DepthUnit`) have been revived. The names stay unchanged to avoid
+   disruptions for consumers. The description have been updated to note that the values may refer to other references
    than only depth.
 8. **ActivityTemplate**, **ActivityTemplateArc**
     1. Added `data.Name` and `data.Description` to
@@ -404,6 +406,7 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
         28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
 # Snapshot 2022-01-14 (towards M11)
+
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
 1. **Earth Modeling/Reservoir**
@@ -454,7 +457,8 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
    standard. More details in the [worked examples](../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md) section.
     1. &rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](./reference-data/CatalogMapStateType.1.0.0.md) new
        FIXED reference data catalog for mapping quality states.
-    2. &rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](./reference-data/ExternalCatalogNamespace.1.0.0.md)
+    2.
+   &rarr; [`osdu:wks:reference-data--ExternalCatalogNamespace:1.0.0`](./reference-data/ExternalCatalogNamespace.1.0.0.md)
    bounded catalog context for the following two catalogs.
     3. &rarr; [`osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`](./reference-data/ExternalUnitOfMeasure.1.0.0.md)
        mappings to platform standard UnitOfMeasure.
@@ -471,9 +475,9 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        to [GenericRepresentation](./work-product-component/GenericRepresentation.1.0.0.md).
        [Migration Notes](../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md).
     2. Create a new version of
-       FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md).
-       This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
-       FaultInterpretation and declare representation `Type` and `Role`. 
+       FaultSystem [`osdu:wks:work-product-component--FaultSystem:1.1.0`](./work-product-component/FaultSystem.1.0.0.md)
+       . This version encompasses multiple representations. Each member of the `data.Faults[]` array can refer to a
+       FaultInterpretation and declare representation `Type` and `Role`.
        [Migration Notes](../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md).
     3. For full symmetry with SeismicHorizon a
        new  [`osdu:wks:work-product-component--SeismicFault:1.0.0`](./work-product-component/SeismicFault.1.0.0.md) was
@@ -484,26 +488,34 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
        populated. [Migration Notes](../Guides/MigrationGuides/M11/UnsealedSurfaceFramework.1.0.0.md).
 7. **Wellbore to Earth Modelling Integration**<br>
    Similar to the **_Seismic to Earth Modelling Integration_** above, here the result of the activity to link from the
-   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation. 
+   wellbore domain to "interpretations", particularly to HorizonInterpretation and StratigraphicUnitInterpretation.
     1. abstract schema fragment
-       1. [`osdu:wks:AbstractColumnBasedTable:1.0.0`](./abstract/AbstractColumnBasedTable.1.0.0.md) used by WellboreIntervalSet. Description: _The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables._
+        1. [`osdu:wks:AbstractColumnBasedTable:1.0.0`](./abstract/AbstractColumnBasedTable.1.0.0.md) used by
+           WellboreIntervalSet. Description: _The ColumnBasedTable is a set of columns, which have equal length (
+           data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind,
+           UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are
+           KrPc, PVT and Facies tables._
     2. work-product-component
-       1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md) 
-       2. [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](./work-product-component/WellboreIntervalSet.1.0.0.md) entirely new type with relationships to earth modelling domain.
-       3. [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](./work-product-component/WellboreMarkerSet.1.2.0.md) new minor version with relationships to the earth modelling domain.
+        1. [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](./work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md)
+            - extending to [`ChronoStratigraphy`](./reference-data/ChronoStratigraphy.1.0.0.md)
+        2. [`osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`](./work-product-component/WellboreIntervalSet.1.0.0.md)
+           entirely new type with relationships to earth modelling domain.
+        3. [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](./work-product-component/WellboreMarkerSet.1.2.0.md)
+           new minor version with relationships to the earth modelling domain.
 8. **DataQuality**<br>Indexing behaviour changes:
     1. The indexing behaviour of `work-product-component--DataQuality` is changed such that the
        arrays `data.BusinessRules.DataRuleSets[]`
        and `data.BusinessRules.DataRules[]` are now indexed as `nested` to enable queries with logical operators.
     2. The indexing behaviour of `reference-data--QualityDataRuleSet` is changed such that `data.DateRules` become
        searchable (`flattened` indexing).
-    > **Attention:** Re-indexing required!
+   > **Attention:** Re-indexing required!
 9. **WellLog**<br>
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
-   Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
+   Curve Data Formats (
+   from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
     1. `work-product-component`
-        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with 
+        1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with
            [migration instructions here](../Guides/MigrationGuides/M11/WellLog.1.1.0.md).
     2. `reference-data`
         1. [`osdu:wks:reference-data--CurveSampleType:1.0.0`](./reference-data/CurveSampleType.1.0.0.md)
@@ -517,12 +529,41 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     4. [WellboreTrajectory.1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md)
     5. [WellLog.1.1.0](../Examples/WorkedExamples/WellLog/README.md)
 
-
 # Snapshot 2022-03-18 (towards M12)
+
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
+
 1. **Earth Modeling/Reservoir**<br>
    Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
    the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
    following new types are introduced:
-   1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
-   2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+    1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md):
+       defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
+    2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md):
+       a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation`
+       and `GeologicUnitOrganizationInterpretationIDs`.
+
+2. **DataQuality** schema changes<br>
+   OSDU has defined a number of schemas for the creation of Business rule(s) and rule-set(s) as required, and the
+   generated work-product-component indicating the overall quality of the data for the evaluated OSDU data type record.
+   These schemas as previously defined were very basic, and therefore, have been updated to include certain additional
+   attributes to make the rule creation, execution and score generation workflows suitable for broader use cases.
+    1. `abstract`
+        1. [`osdu:wks:AbstractQualityMetric:1.1.0`](./abstract/AbstractQualityMetric.1.1.0.md) schema updated to
+           add `data.QualityMetric.MetadataScore` new property to allow storing of the score in % for the evaluated OSDU
+           data type record.
+    2. `reference-data`
+        1. [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](./reference-data/DataRuleDimensionType.1.0.0.md) -
+           this is a new reference-data type to be able to assess quality dimensions of the data and clearly distinguish
+           different Business rules, such as Accuracy, Availability, Completeness, Conformance, etc.
+        2. [`osdu:wks:reference-data--QualityDataRule:1.1.0`](./reference-data/QualityDataRule.1.1.0.md) schema updated
+           to support having DataRuleDimensionType associated with each Business rule.
+        3. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](./reference-data/QualityDataRuleSet.2.0.0.md) schema
+           updated to add [`osdu:wks:AbstractReferenceType:1.0.0`](./abstract/AbstractReferenceType.1.0.0.md) schema
+           fragment, which was missing in
+           previous [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](./reference-data/QualityDataRuleSet.1.0.0.md).
+           It also now supports specifying `data.DataRules[].DataRule.EvaluatedKind` new property to be able to know
+           which OSDU data type this rule-set applies to.
+    3. `work-product-component`
+        1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md) with
+           [migration instructions here](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
