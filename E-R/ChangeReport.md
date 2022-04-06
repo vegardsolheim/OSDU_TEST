@@ -546,7 +546,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    The previously defined Data Quality related schemas in OSDU were very basic, and therefore, have been updated to
    include certain additional attributes to make the Business rule creation, execution, and score generation workflows
    suitable for broader use cases.
-    1. `abstract`
+   1. `abstract`
         1. [`osdu:wks:AbstractQualityMetric:1.1.0`](./abstract/AbstractQualityMetric.1.1.0.md) schema updated to
            add `data.QualityMetric.MetadataScore` new property to allow storing of the score in % for the evaluated OSDU
            data type record.
