@@ -769,8 +769,8 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evaluated OSDU data type record:
 
-- First QualityDataRuleSet contains 4 data quality dimension rules [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
-- Second QualityDataRuleSet contains 2 data quality dimension rules [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
+- First QualityDataRuleSet contains 4 data quality dimension rules as shown in [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
+- Second QualityDataRuleSet contains 2 data quality dimension rules as shown in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
 
 When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
 single `work-product-component--DataQuality` record is generated. It contains the details about all the Business rules
@@ -791,7 +791,7 @@ QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing, therefore `da
 {
   "data": {
     "QualityMetric": {
-      "MetadataScore": 100
+      "MetadataScore": 66.67
     }
   }
 }
