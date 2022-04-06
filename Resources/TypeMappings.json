@@ -63,6 +63,10 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
   },
+  "Material Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "TubularMaterialType"
+  },
   "No reference table in PPDM model. Used in WELL.": {
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementPath"
@@ -150,6 +154,10 @@
   "Spatial error": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "QualitativeSpatialAccuracyType"
+  },
+  "Tubular Material Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "TubularMaterialType"
   },
   "Vertical datum type, Vertical measurement reference plane": {
     "AliasName": "PPDM Alias/Alternate Name",

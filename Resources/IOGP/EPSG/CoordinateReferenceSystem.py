@@ -11,7 +11,7 @@
 #     result = coordinate_reference_system_from_dict(json.loads(json_string))
 
 from dataclasses import dataclass
-from typing import Optional, Any, List, TypeVar, Type, cast, Callable
+from typing import Optional, Any, List, Dict, TypeVar, Type, cast, Callable
 from enum import Enum
 from datetime import datetime
 import dateutil.parser
@@ -35,9 +35,9 @@ def from_union(fs, x):
     for f in fs:
         try:
             return f(x)
-        except Exception:
+        except:
             pass
-    return None  # changed
+    assert False
 
 
 def from_int(x: Any) -> int:
@@ -74,6 +74,11 @@ def from_list(f: Callable[[Any], T], x: Any) -> List[T]:
     return [f(y) for y in x]
 
 
+def from_dict(f: Callable[[Any], T], x: Any) -> Dict[str, T]:
+    assert isinstance(x, dict)
+    return { k: f(v) for (k, v) in x.items() }
+
+
 def to_enum(c: Type[EnumT], x: Any) -> EnumT:
     assert isinstance(x, c)
     return x.value
@@ -81,7 +86,7 @@ def to_enum(c: Type[EnumT], x: Any) -> EnumT:
 
 @dataclass
 class BaseCRSAuthorityCode:
-    """The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -106,7 +111,7 @@ class BaseCRS:
     """The base geographic CRS of this projected CRS. Only populated for
     CoordinateReferenceSystemType==ProjectedCRS.
     """
-    """The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The BaseCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[BaseCRSAuthorityCode] = None
     """The relationship to the BaseCRS."""
     base_crsid: Optional[str] = None
@@ -142,7 +147,7 @@ class CRSType(Enum):
 
 @dataclass
 class CoordinateSystemAuthorityCode:
-    """The CoordSys authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The CoordinateSystem authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -165,21 +170,25 @@ class CoordinateSystemAuthorityCode:
 @dataclass
 class CoordinateSystem:
     """The coordinate system defining the dimension and individual axes used by the CRS."""
-    """The CoordSys authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The CoordinateSystem authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[CoordinateSystemAuthorityCode] = None
+    """The horizontal unit for 2-dimensional or 3-dimensional coordinate systems. This property
+    is not populated for 1-dimensional coordinate systems (Vertical CRSs).
+    """
+    horizontal_axis_unit_id: Optional[str] = None
     """The name of the Coordinate System."""
     name: Optional[str] = None
-    horizontal_axis_unit_id: Optional[str] = None
+    """The vertical unit for 1-dimensional or 3-dimensional coordinate systems."""
     vertical_axis_unit_id: Optional[str] = None
 
     @staticmethod
     def from_dict(obj: Any) -> 'CoordinateSystem':
         assert isinstance(obj, dict)
         authority_code = from_union([CoordinateSystemAuthorityCode.from_dict, from_none], obj.get("AuthorityCode"))
-        name = from_union([from_str, from_none], obj.get("Name"))
         horizontal_axis_unit_id = from_union([from_str, from_none], obj.get("HorizontalAxisUnitID"))
+        name = from_union([from_str, from_none], obj.get("Name"))
         vertical_axis_unit_id = from_union([from_str, from_none], obj.get("VerticalAxisUnitID"))
-        return CoordinateSystem(authority_code, name, horizontal_axis_unit_id, vertical_axis_unit_id)
+        return CoordinateSystem(authority_code, horizontal_axis_unit_id, name, vertical_axis_unit_id)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -192,7 +201,7 @@ class CoordinateSystem:
 
 @dataclass
 class DatumAuthorityCode:
-    """The Datum authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Datum authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -214,10 +223,10 @@ class DatumAuthorityCode:
 
 @dataclass
 class Datum:
-    """The datum of a this CRS. Only populated for CoordinateReferenceSystemType in
+    """The datum of this CRS. Only populated for CoordinateReferenceSystemType in
     [GeographicCRS, VerticalCRS, EngineeringCRS].
     """
-    """The Datum authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Datum authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[DatumAuthorityCode] = None
     """The name of the Datum."""
     name: Optional[str] = None
@@ -238,7 +247,7 @@ class Datum:
 
 @dataclass
 class DatumEnsembleAuthorityCode:
-    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -261,7 +270,7 @@ class DatumEnsembleAuthorityCode:
 @dataclass
 class DatumEnsemble:
     """The DatumEnsemble for the CRS's datum. Only populated for GeographicCRS."""
-    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[DatumEnsembleAuthorityCode] = None
     """The name of the DatumEnsemble."""
     name: Optional[str] = None
@@ -282,7 +291,7 @@ class DatumEnsemble:
 
 @dataclass
 class HorizontalCRSAuthorityCode:
-    """The HorizontalCrs authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The HorizontalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -307,7 +316,7 @@ class HorizontalCRS:
     """The horizontal CRS reference of a CompoundCRS. Only populated for
     CoordinateReferenceSystemType==CompoundCRS.
     """
-    """The HorizontalCrs authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The HorizontalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[HorizontalCRSAuthorityCode] = None
     """The relationship to the HorizontalCrs."""
     horizontal_crsid: Optional[str] = None
@@ -344,7 +353,9 @@ class AbstractAliasNames:
     regulatory name, regulatory code, company code, international standard name, etc.
     """
     alias_name_type_id: Optional[str] = None
-    """Organisation that provided the name (the source)."""
+    """The StandardsOrganisation (reference-data) or Organisation (master-data) that provided
+    the name (the source).
+    """
     definition_organisation_id: Optional[str] = None
     """The date and time when an alias name becomes effective."""
     effective_date_time: Optional[datetime] = None
@@ -373,7 +384,7 @@ class AbstractAliasNames:
 
 @dataclass
 class PreferredUsageAuthorityCode:
-    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The PreferredUsage authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -395,7 +406,7 @@ class PreferredUsageAuthorityCode:
 
 @dataclass
 class PreferredExtentAuthorityCode:
-    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Preferred Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -418,16 +429,18 @@ class PreferredExtentAuthorityCode:
 @dataclass
 class PreferredExtent:
     """Extent or area of use information."""
-    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Preferred Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[PreferredExtentAuthorityCode] = None
-    """Eastern latitude limit of the bounding box in degrees based on WGS 84"""
+    """Eastern longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_east_bound_longitude: Optional[float] = None
     """Northern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_north_bound_latitude: Optional[float] = None
     """Southern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_south_bound_latitude: Optional[float] = None
-    """Western latitude limit of the bounding box in degrees based on WGS 84"""
+    """Western longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_west_bound_longitude: Optional[float] = None
+    """The description of the Extent."""
+    description: Optional[str] = None
     """The name of the Extent."""
     name: Optional[str] = None
 
@@ -439,8 +452,9 @@ class PreferredExtent:
         bounding_box_north_bound_latitude = from_union([from_float, from_none], obj.get("BoundingBoxNorthBoundLatitude"))
         bounding_box_south_bound_latitude = from_union([from_float, from_none], obj.get("BoundingBoxSouthBoundLatitude"))
         bounding_box_west_bound_longitude = from_union([from_float, from_none], obj.get("BoundingBoxWestBoundLongitude"))
+        description = from_union([from_str, from_none], obj.get("Description"))
         name = from_union([from_str, from_none], obj.get("Name"))
-        return PreferredExtent(authority_code, bounding_box_east_bound_longitude, bounding_box_north_bound_latitude, bounding_box_south_bound_latitude, bounding_box_west_bound_longitude, name)
+        return PreferredExtent(authority_code, bounding_box_east_bound_longitude, bounding_box_north_bound_latitude, bounding_box_south_bound_latitude, bounding_box_west_bound_longitude, description, name)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -449,13 +463,14 @@ class PreferredExtent:
         result["BoundingBoxNorthBoundLatitude"] = from_union([to_float, from_none], self.bounding_box_north_bound_latitude)
         result["BoundingBoxSouthBoundLatitude"] = from_union([to_float, from_none], self.bounding_box_south_bound_latitude)
         result["BoundingBoxWestBoundLongitude"] = from_union([to_float, from_none], self.bounding_box_west_bound_longitude)
+        result["Description"] = from_union([from_str, from_none], self.description)
         result["Name"] = from_union([from_str, from_none], self.name)
         return result
 
 
 @dataclass
 class PreferredScopeAuthorityCode:
-    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Preferred Scope authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -477,7 +492,8 @@ class PreferredScopeAuthorityCode:
 
 @dataclass
 class PreferredScope:
-    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """Scope declaration."""
+    """The Preferred Scope authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[PreferredScopeAuthorityCode] = None
     """The name of the Scope."""
     name: Optional[str] = None
@@ -499,12 +515,13 @@ class PreferredScope:
 @dataclass
 class PreferredUsage:
     """Scope and extent information about the described CRS."""
-    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The PreferredUsage authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[PreferredUsageAuthorityCode] = None
     """Extent or area of use information."""
     extent: Optional[PreferredExtent] = None
     """The name of the Usage."""
     name: Optional[str] = None
+    """Scope declaration."""
     scope: Optional[PreferredScope] = None
 
     @staticmethod
@@ -527,7 +544,9 @@ class PreferredUsage:
 
 @dataclass
 class ProjectionOperationAuthorityCode:
-    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Projection Operation authority code, corresponding to the ISO19111 ID and 'projjson'
+    id.
+    """
     """The projection operation  authority governing the 'Code'."""
     authority: Optional[str] = None
     """The projection operation code assigned by the 'Authority'."""
@@ -552,7 +571,9 @@ class Projection:
     """The projection operation of a ProjectedCRS. Only populated for
     CoordinateReferenceSystemType==ProjectedCRS.
     """
-    """The DatumEnsemble authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Projection Operation authority code, corresponding to the ISO19111 ID and 'projjson'
+    id.
+    """
     authority_code: Optional[ProjectionOperationAuthorityCode] = None
     """The name of the projection."""
     name: Optional[str] = None
@@ -573,7 +594,7 @@ class Projection:
 
 @dataclass
 class SourceCRSAuthorityCode:
-    """The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -596,7 +617,7 @@ class SourceCRSAuthorityCode:
 @dataclass
 class SourceCRS:
     """The source CRS of a BoundCRS. Only populated for CoordinateReferenceSystemType==BoundCRS."""
-    """The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The SourceCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[SourceCRSAuthorityCode] = None
     """The name of the Source CRS."""
     name: Optional[str] = None
@@ -621,7 +642,7 @@ class SourceCRS:
 
 @dataclass
 class TargetCRSAuthorityCode:
-    """The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -646,7 +667,7 @@ class TargetCRS:
     """The target CRS of this bound CRS. Only populated for
     CoordinateReferenceSystemType==BoundCRS.
     """
-    """The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The TargetCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[TargetCRSAuthorityCode] = None
     """The name of the base CRS."""
     name: Optional[str] = None
@@ -671,7 +692,7 @@ class TargetCRS:
 
 @dataclass
 class TransformationAuthorityCode:
-    """The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -696,11 +717,11 @@ class BoundTransformation:
     """The Transformation bound to the BaseCRS in a BoundCRS. Only populated for
     CoordinateReferenceSystemType==BoundCRS.
     """
-    """The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Transformation authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[TransformationAuthorityCode] = None
     """The name of the Transformation."""
     name: Optional[str] = None
-    """The BoundCRS Transformation Reference."""
+    """The relationship to the bound transformation."""
     transformation_id: Optional[str] = None
 
     @staticmethod
@@ -721,7 +742,7 @@ class BoundTransformation:
 
 @dataclass
 class UsageAuthorityCode:
-    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -743,7 +764,7 @@ class UsageAuthorityCode:
 
 @dataclass
 class ExtentAuthorityCode:
-    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -766,16 +787,18 @@ class ExtentAuthorityCode:
 @dataclass
 class Extent:
     """Extent or area of use information."""
-    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Extent authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[ExtentAuthorityCode] = None
-    """Eastern latitude limit of the bounding box in degrees based on WGS 84"""
+    """Eastern longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_east_bound_longitude: Optional[float] = None
     """Northern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_north_bound_latitude: Optional[float] = None
     """Southern latitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_south_bound_latitude: Optional[float] = None
-    """Western latitude limit of the bounding box in degrees based on WGS 84"""
+    """Western longitude limit of the bounding box in degrees based on WGS 84"""
     bounding_box_west_bound_longitude: Optional[float] = None
+    """The description of the Extent."""
+    description: Optional[str] = None
     """The name of the Extent."""
     name: Optional[str] = None
 
@@ -787,8 +810,9 @@ class Extent:
         bounding_box_north_bound_latitude = from_union([from_float, from_none], obj.get("BoundingBoxNorthBoundLatitude"))
         bounding_box_south_bound_latitude = from_union([from_float, from_none], obj.get("BoundingBoxSouthBoundLatitude"))
         bounding_box_west_bound_longitude = from_union([from_float, from_none], obj.get("BoundingBoxWestBoundLongitude"))
+        description = from_union([from_str, from_none], obj.get("Description"))
         name = from_union([from_str, from_none], obj.get("Name"))
-        return Extent(authority_code, bounding_box_east_bound_longitude, bounding_box_north_bound_latitude, bounding_box_south_bound_latitude, bounding_box_west_bound_longitude, name)
+        return Extent(authority_code, bounding_box_east_bound_longitude, bounding_box_north_bound_latitude, bounding_box_south_bound_latitude, bounding_box_west_bound_longitude, description, name)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -797,13 +821,14 @@ class Extent:
         result["BoundingBoxNorthBoundLatitude"] = from_union([to_float, from_none], self.bounding_box_north_bound_latitude)
         result["BoundingBoxSouthBoundLatitude"] = from_union([to_float, from_none], self.bounding_box_south_bound_latitude)
         result["BoundingBoxWestBoundLongitude"] = from_union([to_float, from_none], self.bounding_box_west_bound_longitude)
+        result["Description"] = from_union([from_str, from_none], self.description)
         result["Name"] = from_union([from_str, from_none], self.name)
         return result
 
 
 @dataclass
 class ScopeAuthorityCode:
-    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -825,7 +850,8 @@ class ScopeAuthorityCode:
 
 @dataclass
 class Scope:
-    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """Scope declaration."""
+    """The Scope authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[ScopeAuthorityCode] = None
     """The name of the Scope."""
     name: Optional[str] = None
@@ -847,12 +873,13 @@ class Scope:
 @dataclass
 class Usage:
     """Scope and extent information about the described CRS."""
-    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The Usage authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[UsageAuthorityCode] = None
     """Extent or area of use information."""
     extent: Optional[Extent] = None
     """The name of the Usage."""
     name: Optional[str] = None
+    """Scope declaration."""
     scope: Optional[Scope] = None
 
     @staticmethod
@@ -875,7 +902,7 @@ class Usage:
 
 @dataclass
 class VerticalCRSAuthorityCode:
-    """The VerticalCrs authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The VerticalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     """The authority governing the 'Code'."""
     authority: Optional[str] = None
     """The code assigned by the 'Authority'."""
@@ -900,7 +927,7 @@ class VerticalCRS:
     """The vertical CRS reference of a CompoundCRS. Only populated for
     CoordinateReferenceSystemType==CompoundCRS.
     """
-    """The VerticalCrs authority code, corresponding to the ISO19111 ID and 'projjson' cat_id."""
+    """The VerticalCRS authority code, corresponding to the ISO19111 ID and 'projjson' id."""
     authority_code: Optional[VerticalCRSAuthorityCode] = None
     """The name of the VerticalCrs."""
     name: Optional[str] = None
@@ -955,6 +982,12 @@ class CoordinateReferenceSystem:
     from the EPSG Geodetic Parameter Dataset.
     """
     code_space: Optional[str] = None
+    """For reference values published and governed by OSDU: The date and time the record was
+    committed into the OSDU member GitLab reference-values repository. The sole purpose of
+    this date is to optimise the OSDU milestone upgrades. It allows the upgrade code to
+    figure out whether or not the record must be PUT into reference value storage.
+    """
+    commit_date: Optional[datetime] = None
     """The type of coordinate reference system. This is an enumeration of concrete sub-types."""
     coordinate_reference_system_type: Optional[CRSType] = None
     """The coordinate system defining the dimension and individual axes used by the CRS."""
@@ -971,9 +1004,16 @@ class CoordinateReferenceSystem:
     CoordinateReferenceSystemType==CompoundCRS.
     """
     horizontal_crs: Optional[HorizontalCRS] = None
-    """Surrogate key to uniquely identify an instance in a domain list."""
+    """Native identifier from a Master Data Management System or other trusted source external
+    to OSDU - stored here in order to allow for multi-system connection and synchronization.
+    If used, the "Source" property should identify that source system.
+    """
     id: Optional[str] = None
-    """This is set to T (True) if the instance is no longer in use."""
+    """By default reference values are considered as 'active'. An absent 'InactiveIndicator'
+    property value means the reference value is in active use. When 'InactiveIndicator' is
+    set true the reverence value is no longer in use and should no longer be offered as a
+    choice.
+    """
     inactive_indicator: Optional[bool] = None
     """The InformationSource providing the CRS definition if different from AttributionAuthority."""
     information_source: Optional[str] = None
@@ -1015,6 +1055,13 @@ class CoordinateReferenceSystem:
     CoordinateReferenceSystemType==CompoundCRS.
     """
     vertical_crs: Optional[VerticalCRS] = None
+    """The 2-dimensional bounding box derived from the extent (Polygon or MultiPolygon) based on
+    WGS 84 (EPSG:4326). The schema of this substructure is identical to the GeoJSON
+    FeatureCollection https://geojson.org/schema/FeatureCollection.json. The coordinate
+    sequence follows GeoJSON standard, i.e. longitude, latitude. CoordinateReferenceSystems with 
+    an extent crossing the anti-meridian are represented by a MultiPolygon.
+    """
+    wgs84_coordinates: Optional[Dict[str, Any]] = None
 
     @staticmethod
     def from_dict(obj: Any) -> 'CoordinateReferenceSystem':
@@ -1026,6 +1073,7 @@ class CoordinateReferenceSystem:
         code = from_union([from_str, from_none], obj.get("Code"))
         code_as_number = from_union([from_int, from_none], obj.get("CodeAsNumber"))
         code_space = from_union([from_str, from_none], obj.get("CodeSpace"))
+        commit_date = from_union([from_datetime, from_none], obj.get("CommitDate"))
         coordinate_reference_system_type = from_union([CRSType, from_none], obj.get("CoordinateReferenceSystemType"))
         coordinate_system = from_union([CoordinateSystem.from_dict, from_none], obj.get("CoordinateSystem"))
         datum = from_union([Datum.from_dict, from_none], obj.get("Datum"))
@@ -1047,7 +1095,8 @@ class CoordinateReferenceSystem:
         transformation = from_union([BoundTransformation.from_dict, from_none], obj.get("Transformation"))
         usages = from_union([lambda x: from_list(Usage.from_dict, x), from_none], obj.get("Usages"))
         vertical_crs = from_union([VerticalCRS.from_dict, from_none], obj.get("VerticalCRS"))
-        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, o_id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs)
+        wgs84_coordinates = from_union([lambda x: from_dict(lambda x: x, x), from_none], obj.get("Wgs84Coordinates"))
+        return CoordinateReferenceSystem(attribution_authority, attribution_publication, attribution_revision, base_crs, code, code_as_number, code_space, commit_date, coordinate_reference_system_type, coordinate_system, datum, datum_ensemble, description, horizontal_crs, o_id, inactive_indicator, information_source, kind, name, name_alias, persistable_reference, preferred_usage, projection, revision_date, source_crs, target_crs, transformation, usages, vertical_crs, wgs84_coordinates)
 
     def to_dict(self) -> dict:
         result: dict = {}
@@ -1058,6 +1107,7 @@ class CoordinateReferenceSystem:
         result["Code"] = from_union([from_str, from_none], self.code)
         result["CodeAsNumber"] = from_union([from_int, from_none], self.code_as_number)
         result["CodeSpace"] = from_union([from_str, from_none], self.code_space)
+        result["CommitDate"] = from_union([lambda x: x.isoformat(), from_none], self.commit_date)
         result["CoordinateReferenceSystemType"] = from_union([lambda x: to_enum(CRSType, x), from_none], self.coordinate_reference_system_type)
         result["CoordinateSystem"] = from_union([lambda x: to_class(CoordinateSystem, x), from_none], self.coordinate_system)
         result["Datum"] = from_union([lambda x: to_class(Datum, x), from_none], self.datum)
@@ -1081,6 +1131,7 @@ class CoordinateReferenceSystem:
         result["Transformation"] = from_union([lambda x: to_class(BoundTransformation, x), from_none], self.transformation)
         result["Usages"] = from_union([lambda x: from_list(lambda x: to_class(Usage, x), x), from_none], self.usages)
         result["VerticalCRS"] = from_union([lambda x: to_class(VerticalCRS, x), from_none], self.vertical_crs)
+        result["Wgs84Coordinates"] = from_union([lambda x: from_dict(lambda x: x, x), from_none], self.wgs84_coordinates)
         return result
 
 

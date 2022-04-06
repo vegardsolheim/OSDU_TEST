@@ -875,6 +875,8 @@ class ReferenceCatalogs(object):
             self.community = file_dict
 
     def scan_and_compare(self):
+        count = 'Count'
+        values = 'Values'
         missing_ids = {}
         changed_ids = {}
         added___ids = {}
@@ -885,20 +887,24 @@ class ReferenceCatalogs(object):
                 l_records = self.__load_catalog(l_path)
                 for sys_id, c_record in c_records.items():
                     if sys_id not in l_records:
-                        missing = missing_ids.get(catalog, [])
-                        missing.append(sys_id)
+                        missing = missing_ids.get(catalog, {count: 0, values: []})
+                        missing[count] += 1
+                        missing[values].append(sys_id)
                         missing_ids[catalog] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = changed_ids.get(catalog, [])
-                        chg.append(sys_id)
+                        chg = changed_ids.get(catalog, {count: 0, values: []})
+                        chg[count] += 1
+                        chg[values].append(sys_id)
                         changed_ids[catalog] = chg
                 for sys_id, l_record in l_records.items():
                     if sys_id not in c_records:
-                        added = added___ids.get(catalog, [])
-                        added.append(sys_id)
+                        added = added___ids.get(catalog, {count: 0, values: []})
+                        added[count] += 1
+                        added[values].append(sys_id)
                         added___ids[catalog] = added
         result = { 'Dropped Items': missing_ids, 'Changed Items': changed_ids, 'Added Items': added___ids}
-        print(json.dumps(result, indent=2))
+        path = os.path.join(Constants.ROOT, Constants.COMPARE_TO_AREA, 'ChangeDetails.json')
+        Constants.save_json(path, result)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1093,7 +1099,10 @@ class ManifestGenerator(object):
         fn = os.path.basename(path)
         src = os.path.join(Constants.ROOT, Constants.RESOURCES, 'IOGP', Constants.MANIFESTS, Constants.REF_DATA, fn)
         trg = os.path.join(Constants.ROOT, path)
-        self.__copy_and_update_crs_manifests(src, trg)
+        if os.path.exists(src) and os.path.exists(trg):
+            self.__copy_and_update_crs_manifests(src, trg)
+        else:
+            Logger.log_error_or_warning('Error: one or both of the files do not exist: \n\t{}\n\t{}'.format(src, trg))
 
     def __copy_and_update_crs_manifests(self, src: str, trg: str):
         all_records = []
@@ -1349,6 +1358,7 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
+        strike = '~~'
         url_lookup = Constants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
@@ -1374,6 +1384,8 @@ class ManifestGenerator(object):
             versioned_type = self.__kind_fragment_from_file_name(key)
             full_type = '{}{}{}'.format(Constants.REF_DATA, Constants.GROUP_TYPE_SEPARATOR, versioned_type)
             gov_model = self.type_catalog.governance_model(full_type)
+            description = self.type_catalog.entity_description(full_type)
+            deprecated = description.startswith('DEPRECATED:')
             d, folder = self.__get_folder_and_record(data)
             if d is not None:
                 self.__augment_record_data_existing_manifest(d)
@@ -1387,6 +1399,9 @@ class ManifestGenerator(object):
                     mf_link = 'Empty workbook, no manifest file.'
                 n_records = d.get(Constants.NO_OF_RECORDS, 'None')
                 last_committed = d.get(Constants.DATE, '-').replace('+00:00', '').replace('-', '&#8209;')
+                versioned_type = f'{strike}{versioned_type}{strike}' if deprecated else versioned_type
+                gov_model = f'{strike}{gov_model} (DEPRECATED){strike}' if deprecated else gov_model
+                folder = f'{strike}{folder}{strike}' if deprecated else folder
                 parts = [versioned_type, gov_model, folder, n_records,
                          '`{}`'.format(d.get(Constants.SHA, 'SHA not found')),
                          d.get(Constants.COMMIT, 'commit status not found'),
