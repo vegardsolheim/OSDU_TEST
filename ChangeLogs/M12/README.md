@@ -350,3 +350,14 @@ All 353 CoordinateTransformation records are revised.
   component.
 
 * [Back to TOC](#TOC)
+
+# DataRuleDimensionType
+
+A set of data quality rules to assess a specific aspect in the trustworthiness of data [Link to PPDM Association](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set).
+Also known as Data Quality Dimensions. This list is about the quality dimensions in which a dataset may be assessed, e.g. completeness. A data item usually requires assessment by several sets of rules before it can be trusted. This is not a list of the actual quality rules. 
+
+|Type|Governance Mode|Workbook|Manifest|
+|---|---|---|---|
+|DataRuleDimensionType:1.0.0|OPEN|&rarr; [DataRuleDimensionType.1.0.0.xlsx](../../Published/DataRuleDimensionType.1.0.0.xlsx)|&rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json) |
+
+[Back to TOC](#TOC)
