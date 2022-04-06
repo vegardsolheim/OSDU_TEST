@@ -511,8 +511,7 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
    > **Attention:** Re-indexing required!
 9. **WellLog**<br>
    A new version of WellLog is created to be able to support including Log Remark, Curve Description, and different
-   Curve Data Formats (
-   from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
+   Curve Data Formats (from [LAS 3.0 File Structure Specifications](https://www.cwls.org/wp-content/uploads/2014/09/LAS_3_File_Structure.pdf))
    inside the well log.
     1. `work-product-component`
         1. [`osdu:wks:work-product-component--WellLog:1.2.0`](./work-product-component/WellLog.1.2.0.md) with
@@ -544,10 +543,9 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
        and `GeologicUnitOrganizationInterpretationIDs`.
 
 2. **DataQuality** schema changes<br>
-   OSDU has defined a number of schemas for the creation of Business rule(s) and rule-set(s) as required, and the
-   generated work-product-component indicating the overall quality of the data for the evaluated OSDU data type record.
-   These schemas as previously defined were very basic, and therefore, have been updated to include certain additional
-   attributes to make the rule creation, execution and score generation workflows suitable for broader use cases.
+   The previously defined Data Quality related schemas in OSDU were very basic, and therefore, have been updated to
+   include certain additional attributes to make the Business rule creation, execution, and score generation workflows
+   suitable for broader use cases.
     1. `abstract`
         1. [`osdu:wks:AbstractQualityMetric:1.1.0`](./abstract/AbstractQualityMetric.1.1.0.md) schema updated to
            add `data.QualityMetric.MetadataScore` new property to allow storing of the score in % for the evaluated OSDU
