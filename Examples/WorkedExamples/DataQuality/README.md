@@ -737,11 +737,11 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 </details>
 
-#### 7.3 QualityDataRuleSet (**NEW** rule-set with the **2 new** data quality dimension rules)
+#### 7.3 QualityDataRuleSet (**NEW** rule-set with **2 new** data quality dimension rules)
 
 <details>
 
-<summary markdown="span">NEW QualityDataRuleSet containing the 2 new data quality dimension rules to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">NEW QualityDataRuleSet with 2 new data quality dimension rules to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet2-2Rules.json#only.data)</OsduImportJSON>
 
