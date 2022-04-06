@@ -168,7 +168,7 @@
       }
     ],
     "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CurrentOperatorID": "XYZ Petroleum LTD",
+    "CurrentOperatorID": "namespace:master-data--Organisation:XYZ%2%Petroleum%2%LTD:",
     "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "FacilityName": "Example FacilityName",

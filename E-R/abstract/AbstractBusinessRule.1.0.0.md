@@ -10,6 +10,7 @@ The business rule is a collection of one or more data rule sets with their run s
 * Link to &rarr; [Proposal workbook AbstractBusinessRule.1.0.0.xlsx](../../Proposals/abstract/AbstractBusinessRule.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractBusinessRule.1.0.0.json](../../Authoring/abstract/AbstractBusinessRule.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBusinessRule.1.0.0.json](../../Generated/abstract/AbstractBusinessRule.1.0.0.json)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

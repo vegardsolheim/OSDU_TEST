@@ -779,7 +779,7 @@ single `work-product-component--DataQuality` record is generated. It contains th
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 200m. Also if the well identifier is not unique, then the **Uniquness**
+VerticalMeasurement in the record is greater than 200m. Also, if the Well identifier is not unique, then the **Uniquness**
 QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing, therefore `data.QualityMetric.MetadataScore` will be
 66.67%.
 

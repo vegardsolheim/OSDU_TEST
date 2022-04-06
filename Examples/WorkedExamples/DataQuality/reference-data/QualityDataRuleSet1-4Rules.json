@@ -34,19 +34,19 @@
     "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       }
     ],

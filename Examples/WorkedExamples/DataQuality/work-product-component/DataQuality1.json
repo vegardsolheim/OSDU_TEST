@@ -43,29 +43,29 @@
     ],
     "IsExtendedLoad": true,
     "IsDiscoverable": true,
-    "EvaluatedRecordID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9",
+    "EvaluatedRecordID": "namespace:master-data--Wellbore:c7c421a7-f496-5aef-8093-298c32bfdea9:",
     "BusinessRules": {
       "DataRuleSets": [
         {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb",
+          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb:",
           "DataRuleSetRunStatus": true
         }
       ],
       "DataRules": [
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
             "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2:",
             "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1:",
             "DataRuleRunStatus": true
         },
         {
-            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
+            "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2:",
             "DataRuleRunStatus": false
         }
       ]
