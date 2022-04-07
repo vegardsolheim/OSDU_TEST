@@ -2,6 +2,7 @@ import xlsxwriter
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
+from Scripts.Constants import Constants
 from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.VirtualProperties import VirtualProperties
@@ -188,8 +189,8 @@ class OsduProposalTemplate(object):
                                                    'error_message': 'N or Y:which-entity:which-property to derive from'}
                            )
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="array",IndexerHints,YesNo)'.format(i + 1)
-            cell = 'S{}'.format(i + 1)
+            formula = f'=IF(E{i + 1}="array",IndexerHints,YesNo)'
+            cell = f'S{i + 1}'
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Is property indexed?',
                                       'source': formula,
@@ -197,8 +198,9 @@ class OsduProposalTemplate(object):
                                       'error_title': 'Unexpected, please check',
                                       'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="string",Format,IF(E{}="array",ArrayTypeInFormat,))'.format(i + 1, i + 1)
-            cell = 'F{}'.format(i + 1)
+            formula = f'=IF(E{i + 1}="string",Format,IF(E{i + 1}="array",ArrayTypeInFormat,))'
+
+            cell = f'F{i + 1}'
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Select a format:',
                                       'source': formula,
@@ -262,7 +264,7 @@ class OsduProposalTemplate(object):
             ws.write(1, c_no, v, item[self.T_HDR_FMT])
             ws.write(2, c_no, item.get(self.R_HDR_TIT, ''), item[self.R_HDR_FMT])
             ws.write(3, c_no, item[self.R_HDR_NAM], item[self.R_HDR_FMT])
-        ws.freeze_panes(4, 2)
+        ws.freeze_panes(4, 5)  # keep the description and type visible
         self.__set_header_validations(ws)
         self.__set_property_validations(ws)
         self.__set_column_widths(ws)
@@ -282,9 +284,7 @@ class OsduProposalTemplate(object):
                                    'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
-                                        'work-product-component', 'nested-allOf', 'reference-data|master-data',
-                                        'master-data|work-product-component',
-                                        'master-data|work-product|work-product-component', '*'],
+                                        'work-product-component', Constants.MIXED_GROUP_TYPES, '*', 'nested-allOf'],
                             'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
@@ -305,14 +305,13 @@ class OsduProposalTemplate(object):
             self.validation.write(0, t_c, name, self.bold)
             self.validation.write_column(1, t_c, ops)
             xls_utility.xl_rowcol_to_cell(1, 0)
-            rng = '=Validation!{}'.format(xls_utility.xl_range_abs(1, col, 1 + len(ops) - 1, t_c))
+            rng = f'=Validation!{xls_utility.xl_range_abs(1, col, 1 + len(ops) - 1, t_c)}'
             self.wb.define_name(name, rng)
 
     def set_auto_filters_and_add_empty_records(self):
         for item in self.sheets.values():
             last_row = item.get(self.LAST_ROW, self.ADDITIONAL_EMPTY_ROWS)
-            sheet = item.get(self.SHEET)
-            if sheet:
+            if sheet := item.get(self.SHEET):
                 last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
