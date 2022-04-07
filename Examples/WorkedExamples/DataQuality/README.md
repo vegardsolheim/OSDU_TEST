@@ -46,7 +46,9 @@ The purpose of the new changes were:
 in [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) to allow storing of the score
 in % for the evaluated record.
 
-`data.QualityMetric` in work-product-component--DataQuality:1.1.0 refers to AbstractQualityMetric.1.1.0.
+`data.QualityMetric`
+in [`work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md) refers
+to [`AbstractQualityMetric.1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md).
 
 ## Changes compared to `reference-data--QualityDataRule:1.0.0`
 
@@ -54,7 +56,8 @@ The purpose of the new changes were:
 
 ### 1. DataRuleDimensionTypes
 
-`data.DataRuleDimensionTypeID` property is introduced in reference-data--QualityDataRule:1.1.0
+`data.DataRuleDimensionTypeID` property is introduced
+in [`reference-data--QualityDataRule:1.1.0`](../../../E-R/reference-data/QualityDataRule.1.1.0.md).
 
 In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
 assess the specific aspects of the data and clearly distinguish different rule purposes, such as:
@@ -495,8 +498,8 @@ executed.
 
 </details>
 
-For such a `master-data--Wellbore` record, rules of **Completeness data quality dimension** can be created to check for two
-properties not being null.
+For such a `master-data--Wellbore` record, rules of **Completeness data quality dimension** can be created to check for
+two properties not being null.
 
 ### 1. **Completeness** QualityDataRule # 1
 
@@ -554,7 +557,8 @@ properties not being null.
 
 </details>
 
-Similarly, rules of **Validity data quality dimension** can be created to check for two properties having expected values.
+Similarly, rules of **Validity data quality dimension** can be created to check for two properties having expected
+values.
 
 ### 3. **Validity** QualityDataRule # 1
 
@@ -775,15 +779,18 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evaluated OSDU data type record:
 
-- First QualityDataRuleSet contains 4 data quality dimension rules as shown in [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
-- Second QualityDataRuleSet contains 2 data quality dimension rules as shown in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
+- First QualityDataRuleSet contains 4 data quality dimension rules as shown
+  in [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
+- Second QualityDataRuleSet contains 2 data quality dimension rules as shown
+  in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
 
 When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
 single `work-product-component--DataQuality` record is generated. It contains the details about all the Business rules
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 200m. Also, if the Well identifier is not unique, then the **Uniquness**
+VerticalMeasurement in the record is greater than 200m. Also, if the Well identifier is not unique, then the **
+Uniquness**
 QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing, therefore `data.QualityMetric.MetadataScore` will be
 66.67%.
 
