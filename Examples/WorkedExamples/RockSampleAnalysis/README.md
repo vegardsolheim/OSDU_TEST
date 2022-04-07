@@ -1177,6 +1177,11 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 
 ## Rock Sample Analyses
 
+The schema documentation for RockSampleAnalysis can be found
+[here](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md). A rock sample analysis record captures an
+experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record 
+**_refers_** to a sample (but it is an optional relationship).
+
 ### RCA for Plug 10A
 
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
