@@ -46,11 +46,15 @@ The purpose of the new changes were:
 in [`AbstractQualityMetric:1.1.0`](../../../E-R/abstract/AbstractQualityMetric.1.1.0.md) to allow storing of the score
 in % for the evaluated record.
 
+`data.QualityMetric` in work-product-component--DataQuality:1.1.0 refers to AbstractQualityMetric.1.1.0.
+
 ## Changes compared to `reference-data--QualityDataRule:1.0.0`
 
 The purpose of the new changes were:
 
 ### 1. DataRuleDimensionTypes
+
+`data.DataRuleDimensionTypeID` property is introduced in reference-data--QualityDataRule:1.1.0
 
 In the Data Quality Management space, there are widely known data quality dimensions, which are important to be able to
 assess the specific aspects of the data and clearly distinguish different rule purposes, such as:
@@ -491,7 +495,7 @@ executed.
 
 </details>
 
-For such a `master-data--Wellbore` record, **Completeness data quality dimension** rules can be created to check for two
+For such a `master-data--Wellbore` record, rules of **Completeness data quality dimension** can be created to check for two
 properties not being null.
 
 ### 1. **Completeness** QualityDataRule # 1
@@ -550,7 +554,7 @@ properties not being null.
 
 </details>
 
-Similarly, **Validity data quality dimension** rules can be created to check for two properties having expected values.
+Similarly, rules of **Validity data quality dimension** can be created to check for two properties having expected values.
 
 ### 3. **Validity** QualityDataRule # 1
 
