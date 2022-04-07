@@ -541,7 +541,6 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
     2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md):
        a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation`
        and `GeologicUnitOrganizationInterpretationIDs`.
-
 2. **DataQuality** schema changes<br>
    The previously defined Data Quality related schemas in OSDU were very basic, and therefore, have been updated to
    include certain additional attributes to make the Business rule creation, execution, and score generation workflows
