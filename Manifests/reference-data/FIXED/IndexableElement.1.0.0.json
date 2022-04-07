@@ -805,12 +805,12 @@
       },
       "data": {
         "Name": "lines",
-        "Description": "Allows to select representation's lines or polylines",
+        "Description": "Allows to select representation's lines",
         "Code": "lines",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "M12",
-        "Source": "Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 1a8adf47.",
-        "CommitDate": "2022-04-07T08:34:38+02:00"
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML V2.2 RC1 Data Exchange format",
+        "Source": "Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA ec6ac15c.",
+        "CommitDate": "2022-04-07T09:35:20+02:00"
       }
     }
   ]
