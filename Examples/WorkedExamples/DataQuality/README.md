@@ -71,8 +71,7 @@ assess the specific aspects of the data and clearly distinguish different rule p
 <ins>Note</ins>:
 OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
 with its Governance Model defined as **Open** adopts the published reference values list from
-PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx)
-, which list follows Quality dimensions defined in ISO/IEC 25012.
+PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx), which list follows Quality dimensions defined in ISO/IEC 25012.
 
 ## Changes compared to `reference-data--QualityDataRuleSet:1.0.0`
 
