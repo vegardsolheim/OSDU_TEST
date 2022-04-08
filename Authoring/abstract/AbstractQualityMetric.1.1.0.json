@@ -54,7 +54,7 @@
     },
     "MetadataScore": {
       "type": "number",
-      "description": "The score in % for the evaluated record"
+      "description": "The score in % for the evaluated record."
     }
   }
 }

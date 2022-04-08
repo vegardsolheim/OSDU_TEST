@@ -8,6 +8,7 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:1.0.0`
 * Governance Authorities: None
 * **Superseded by** &rarr; [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](QualityDataRuleSet.2.0.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)
 * Link to &rarr; [Authoring Schema QualityDataRuleSet.1.0.0.json](../../Authoring/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Generated Schema QualityDataRuleSet.1.0.0.json](../../Generated/reference-data/QualityDataRuleSet.1.0.0.json)
 * Link to &rarr; [Example Record QualityDataRuleSet.1.0.0.json](../../Examples/reference-data/QualityDataRuleSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

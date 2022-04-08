@@ -6,6 +6,7 @@
 # AbstractQualityMetric [Status: Accepted]
 Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractQualityMetric:1.1.0`
+* **Migration Guide** to schema kind [`osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractQualityMetric.1.1.0.xlsx](../../Proposals/abstract/AbstractQualityMetric.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.1.0.json](../../Authoring/abstract/AbstractQualityMetric.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractQualityMetric.1.1.0.json](../../Generated/abstract/AbstractQualityMetric.1.1.0.json)
@@ -28,7 +29,7 @@ Generic quality metric schema fragment containing the universal properties for d
 |MetadataCountRequiredTrue| |number|optional|Metadata Count Required True|The count of required metadata that are not populated.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |MetadataCountAdditionalProperty| |number|optional|Metadata Count Additional Property|Total number of additional properties.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |MetadataAdditionalPropertiesTrue| |number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|MetadataScore| |number|optional|Metadata Score|The score in % for the evaluated record|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|MetadataScore| |number|optional|Metadata Score|The score in % for the evaluated record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

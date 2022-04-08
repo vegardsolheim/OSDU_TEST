@@ -564,3 +564,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
     3. `work-product-component`
         1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md) with
            [migration instructions here](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
+
+
+# Snapshot 2022-03-18
+Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).

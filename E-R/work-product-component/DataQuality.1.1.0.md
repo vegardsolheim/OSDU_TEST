@@ -8,6 +8,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--DataQuality:1.1.0`
 * Governance Authorities: OSDU
 * Supported formats: `csv`
+* **Migration Guide** to schema kind [`osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
 * Link to &rarr; [Proposal workbook DataQuality.1.1.0.xlsx](../../Proposals/work-product-component/DataQuality.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema DataQuality.1.1.0.json](../../Authoring/work-product-component/DataQuality.1.1.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.1.0.json](../../Generated/work-product-component/DataQuality.1.1.0.json)
@@ -151,7 +152,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 |data.QualityMetric.MetadataCountRequiredTrue|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Count Required True|The count of required metadata that are not populated.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.QualityMetric.MetadataCountAdditionalProperty|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Count Additional Property|Total number of additional properties.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.QualityMetric.MetadataAdditionalPropertiesTrue|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Additional Properties True|The count of total number of additional properties that are not populated.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.QualityMetric.MetadataScore|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Score|The score in % for the evaluated record|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.QualityMetric.MetadataScore|[AbstractQualityMetric.1.1.0](../abstract/AbstractQualityMetric.1.1.0.md)|number|optional|Metadata Score|The score in % for the evaluated record.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

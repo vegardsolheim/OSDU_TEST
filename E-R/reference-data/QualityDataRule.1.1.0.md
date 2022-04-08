@@ -8,6 +8,7 @@ Generic reference object quality rule
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRule:1.1.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
+* **Migration Guide** to schema kind [`osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
 * Link to &rarr; [Proposal workbook QualityDataRule.1.1.0.xlsx](../../Proposals/reference-data/QualityDataRule.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.1.0.json](../../Authoring/reference-data/QualityDataRule.1.1.0.json)
 * Link to &rarr; [Generated Schema QualityDataRule.1.1.0.json](../../Generated/reference-data/QualityDataRule.1.1.0.json)
