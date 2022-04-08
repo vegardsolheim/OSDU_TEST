@@ -70,7 +70,8 @@ assess the specific aspects of the data and clearly distinguish different rule p
 
 <ins>Note</ins>:
 OSDU [`reference-data--DataRuleDimensionType:1.0.0`](../../../E-R/reference-data/DataRuleDimensionType.1.0.0.md)
-with its Governance Model defined as **Open** adopts the published reference values list from PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx), which list follows Quality dimensions defined in ISO/IEC 25012.
+with its Governance Model defined as **Open** adopts the published reference values list from
+PPDM [Quality_Data_Rule_Set_PPDM_20220328](https://og.enterprise.slack.com/files/U027UFFRUUA/F038SGPGDRU/quality_data_rule_set_ppdm_20220328.xlsx), which list follows Quality dimensions defined in ISO/IEC 25012.
 
 ## Changes compared to `reference-data--QualityDataRuleSet:1.0.0`
 
@@ -787,7 +788,8 @@ single `work-product-component--DataQuality` record is generated. It contains th
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the **Uniquness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
+VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the **
+Uniquness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
 therefore `data.QualityMetric.MetadataScore` will be 66.67%.
 
 <details>
