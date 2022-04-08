@@ -86,7 +86,7 @@ in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/Qual
 
 ### 2. EvaluatedKind
 
-`data.DataRules[].DataRule.EvaluatedKind` property is introduced
+`data.EvaluatedKind` property is introduced
 in [`reference-data--QualityDataRuleSet:2.0.0`](../../../E-R/reference-data/QualityDataRuleSet.2.0.0.md) to be able to
 know which OSDU data type this rule-set applies to.
 
@@ -619,11 +619,11 @@ values.
 ### 5. QualityDataRuleSet (with 4 different data quality dimension rules)
 
 The above 4 different data quality dimension rules can then be added into a rule-set
-for `data.DataRules[].DataRule.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
+for `data.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
 
 <details>
 
-<summary markdown="span">QualityDataRuleSet to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">QualityDataRuleSet to check for <code>data.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet1-4Rules.json#only.data)</OsduImportJSON>
 
@@ -749,7 +749,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 <details>
 
-<summary markdown="span">NEW QualityDataRuleSet with 2 new data quality dimension rules to check for <code>data.DataRules[].DataRule.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">NEW QualityDataRuleSet with 2 new data quality dimension rules to check for <code>data.EvaluatedKind</code> = <code>osdu:wks:master-data-Wellbore:1.0.0</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[QualityDataRuleSet, Full](reference-data/QualityDataRuleSet2-2Rules.json#only.data)</OsduImportJSON>
 
