@@ -3,7 +3,7 @@
   "ReferenceData": [
     {
       "id": "partition-id:reference-data--CoordinateTransformation:EPSG::15851",
-      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
+      "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
       "acl": {
         "owners": [
           "someone@company.com"
@@ -26,6 +26,7 @@
         "Code": "15851",
         "CodeAsNumber": 15851,
         "CodeSpace": "EPSG",
+        "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Usa Conus",
         "ID": "EPSG::15851",
         "Method": {
@@ -51,6 +52,7 @@
             "BoundingBoxNorthBoundLatitude": 49.38,
             "BoundingBoxSouthBoundLatitude": 23.81,
             "BoundingBoxWestBoundLongitude": -129.16,
+            "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
             "Name": "USA - CONUS including EEZ"
           },
           "Name": "USA - CONUS including EEZ",
@@ -94,6 +96,7 @@
               "BoundingBoxNorthBoundLatitude": 49.38,
               "BoundingBoxSouthBoundLatitude": 23.81,
               "BoundingBoxWestBoundLongitude": -129.16,
+              "Description": "United States (USA) - CONUS including EEZ - onshore and offshore - Alabama; Arizona; Arkansas; California; Colorado; Connecticut; Delaware; Florida; Georgia; Idaho; Illinois; Indiana; Iowa; Kansas; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Michigan; Minnesota; Mississippi; Missouri; Montana; Nebraska; Nevada; New Hampshire; New Jersey; New Mexico; New York; North Carolina; North Dakota; Ohio; Oklahoma; Oregon; Pennsylvania; Rhode Island; South Carolina; South Dakota; Tennessee; Texas; Utah; Vermont; Virginia; Washington; West Virginia; Wisconsin; Wyoming. US Gulf of Mexico (GoM) OCS.",
               "Name": "USA - CONUS including EEZ"
             },
             "Name": "USA - CONUS including EEZ",
@@ -107,8 +110,42 @@
           }
         ],
         "Variant": 79,
-        "Source": "Workbook Resources/IOGP/Manifests/reference-data/CoordinateTransformation.1.0.0.json; commit SHA 9ed9f2cc.",
-        "CommitDate": "2021-12-13T13:08:21+01:00"
+        "Wgs84Coordinates": {
+          "type": "FeatureCollection",
+          "features": [
+            {
+              "type": "Feature",
+              "properties": {},
+              "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                  [
+                    [
+                      -129.16,
+                      23.81
+                    ],
+                    [
+                      -65.69,
+                      23.81
+                    ],
+                    [
+                      -65.69,
+                      49.38
+                    ],
+                    [
+                      -129.16,
+                      49.38
+                    ],
+                    [
+                      -129.16,
+                      23.81
+                    ]
+                  ]
+                ]
+              }
+            }
+          ]
+        }
       }
     }
   ]

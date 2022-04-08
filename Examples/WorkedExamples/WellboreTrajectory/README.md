@@ -218,5 +218,5 @@ With the completed trajectory ready the Wellbore record can be enriched by addin
    [work-product-component](./work-product-component) folder.
 1. Datasets are located in the [datasets](./datasets) folder, including records and csv files.
 1. The relevant CRS definitions are organised as
-   `osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0` in the
+   `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0` in the
    [geomatics](./geomatics) folder.

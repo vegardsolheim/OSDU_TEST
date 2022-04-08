@@ -443,9 +443,14 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md)|data.Usages[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md)|data.Usages[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.ConcatenatedTransformations[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.0.0](reference-data/CoordinateTransformation.1.0.0.md)|data.Usages[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.ConcatenatedTransformations[]|object (default)|-|
+|&rarr; [osdu:wks:reference-data--CoordinateTransformation:1.1.0](reference-data/CoordinateTransformation.1.1.0.md)|data.Usages[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--Currency:1.0.0](reference-data/Currency.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveIndexDimensionType:1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--CurveSampleType:1.0.0](reference-data/CurveSampleType.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -601,6 +606,7 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--TubularComponentGrade:1.0.0](reference-data/TubularComponentGrade.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0](reference-data/TubularComponentPinBoxType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularComponentType:1.0.0](reference-data/TubularComponentType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--TubularMaterialType:1.0.0](reference-data/TubularMaterialType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0](reference-data/TubularUmbilicalServiceType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--TubularUmbilicalType:1.0.0](reference-data/TubularUmbilicalType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--UnitOfMeasure:1.0.0](reference-data/UnitOfMeasure.1.0.0.md)|data.NameAlias[]|nested|-|
@@ -829,6 +835,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:work-product-component--TubularComponent:1.0.0](work-product-component/TubularComponent.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TubularComponent:1.0.0](work-product-component/TubularComponent.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--TubularComponent:1.0.0](work-product-component/TubularComponent.1.0.0.md)|data.LineageAssertions[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.md)|data.Artefacts[]|flattened|-|
+|&rarr; [osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:work-product-component--TubularComponent:1.1.0](work-product-component/TubularComponent.1.1.0.md)|data.LineageAssertions[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TubularUmbilical:1.0.0](work-product-component/TubularUmbilical.1.0.0.md)|data.Artefacts[]|flattened|-|
 |&rarr; [osdu:wks:work-product-component--TubularUmbilical:1.0.0](work-product-component/TubularUmbilical.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:work-product-component--TubularUmbilical:1.0.0](work-product-component/TubularUmbilical.1.0.0.md)|data.LineageAssertions[]|flattened|-|

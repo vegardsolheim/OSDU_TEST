@@ -20,13 +20,13 @@ class AllSchemaProperties(object):
         prp = schema.get(Constants.PROPERTIES)
         if prp and isinstance(prp, dict):
             for k, v in prp.items():
-                n_pfx = prefix + '.' + k
+                n_pfx = f'{prefix}.{k}'
                 if isinstance(v, dict):
                     self.__traverse_dict(v, n_pfx)
             return
         items = schema.get(Constants.ITEMS)  # this catches arrays
         if items and isinstance(items, dict):
-            n_pfx = prefix + '[]'
+            n_pfx = f'{prefix}[]'
             self.__traverse_dict(items, n_pfx)
             return
         typ = schema.get(Constants.TYPE)
@@ -35,16 +35,13 @@ class AllSchemaProperties(object):
         cns = schema.get(Constants.CONST)
         if cns and prefix not in self.all_properties:
             self.all_properties.append(prefix)
-        d_ref = schema.get(Constants.D_REF)
-        if d_ref:
+        if d_ref := schema.get(Constants.D_REF):
             d_schema = self.definitions.get(d_ref.replace(Constants.HASH_DEFINITIONS, ''))
             self.__traverse_dict(d_schema, prefix)
-        all_of = schema.get(Constants.ALL_OF)
-        if all_of:
+        if all_of := schema.get(Constants.ALL_OF):
             for one in all_of:
                 self.__traverse_dict(one, prefix)
-        all_of = schema.get(Constants.ONE_OF)
-        if all_of:
+        if all_of := schema.get(Constants.ONE_OF):
             for one in all_of:
                 self.__traverse_dict(one, prefix)
 
@@ -57,16 +54,19 @@ class AllSchemaProperties(object):
     def __traverse_record(self, record, prefix: str):
         if isinstance(record, dict):
             for k, v in record.items():
-                pfx = prefix + '.' + k
+                pfx = f'{prefix}.{k}'
                 self.__traverse_record(v, pfx)
         elif isinstance(record, list):
-            pfx = prefix + '[]'
+            pfx = f'{prefix}[]'
             for one in record:
                 self.__traverse_record(one, pfx)
         elif isinstance(record, int) or isinstance(record, float) or isinstance(record, str) or isinstance(record,
                                                                                                            bool):
-            if prefix in self.all_properties or '.tags.' in prefix or 'data.ExtensionProperties' in prefix or \
-                    'Wgs84Coordinates.features[].properties' in prefix or 'AsIngested.features[].properties' in prefix:
+            if prefix in self.all_properties or \
+                    '.tags.' in prefix or \
+                    'data.ExtensionProperties' in prefix or \
+                    'Wgs84Coordinates.features[].properties' in prefix or \
+                    'AsIngestedCoordinates.features[].properties' in prefix:
                 return
             if prefix not in self.suspicious_properties:
                 self.suspicious_properties.append(prefix)
@@ -77,6 +77,8 @@ class AllSchemaProperties(object):
             Logger.log_error_or_warning('\nSummary of example records with gratuitous properties:')
             for key in sorted(AllSchemaProperties.ALL_REPORTS.keys()):
                 path = key if key == '' else Utility.get_relative_path(key)
-                items = ['Example file with gratuitous properties: {}'.format(path),
-                         *AllSchemaProperties.ALL_REPORTS[key]]
+                items = [
+                    f'Example file with gratuitous properties: {path}',
+                    *AllSchemaProperties.ALL_REPORTS[key],
+                ]
                 Logger.log_error_or_warning('\n...'.join(items))

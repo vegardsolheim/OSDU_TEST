@@ -3,8 +3,9 @@
 
 [[_TOC_]]
 
-# MaterialType 
-Used to describe the type of materials.
+# MaterialType [Status: DEPRECATED]
+DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.
+* **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MaterialType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN

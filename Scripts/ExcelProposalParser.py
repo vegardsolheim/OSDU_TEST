@@ -12,8 +12,10 @@ from Scripts.ProposalSheet import ProposalSheet
 from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.Progress import Progress
+
 
 class ExcelProposalParser(object):
 
@@ -57,7 +59,7 @@ class ExcelProposalParser(object):
         self.current_workbook = os.path.basename(file)
         self.current_xlsx = file
         self.is_side_car = False  # reset
-        print('Working with {}'.format(self.current_workbook))
+        print(f'Working with {self.current_workbook}')
         self.group_type = os.path.basename(os.path.dirname(file))
         wb = openpyxl.load_workbook(filename=file, data_only=True)
         main_entities = []
@@ -82,9 +84,9 @@ class ExcelProposalParser(object):
         if ProposalConstants.VALIDATION_SHEET in sheets:
             sheets.remove(ProposalConstants.VALIDATION_SHEET)  # we don't process the hidden sheet
         else:
-            Logger.log_error_or_warning(
-                'Warning: the workbook {} does not contain the (hidden) {} '
-                'sheet.'.format(self.current_workbook, ProposalConstants.VALIDATION_SHEET))
+            Logger.log_error_or_warning(f'Warning: the workbook {self.current_workbook} does not contain the (hidden) '
+                                        f'{ProposalConstants.VALIDATION_SHEET} sheet.')
+
         if ProposalConstants.VIRTUAL_PROPERTIES_SHEET in sheets:
             self.virtual_properties = ProposalSheet.read_entity_properties(
                 wb[ProposalConstants.VIRTUAL_PROPERTIES_SHEET])
@@ -101,13 +103,14 @@ class ExcelProposalParser(object):
         self.major = versions[0]
         self.minor = versions[1]
         self.patch = versions[2]
-        self.context = 'workbook {}; sheet {}'.format(self.current_workbook, self.pps.sheet.title)
+        self.context = (f'workbook {self.current_workbook}; sheet {self.pps.sheet.title}')
         if self.__create_schema():
             self.__validate_name_consistency(self.pps.authoring)
             Utility.save_json(self.schema, self.pps.authoring)
         else:
             Logger.log_error_or_warning(
-                'Error: workbook {} has not been saved with computed cells.'.format(self.current_workbook))
+                f'Error: workbook {self.current_workbook} has not been saved with computed cells.'
+            )
 
     def __validate_name_consistency(self, authoring_path: str):
         e_xls = os.path.basename(self.current_xlsx)[:-5]
@@ -115,11 +118,12 @@ class ExcelProposalParser(object):
         g_xls = os.path.basename(os.path.dirname(self.current_xlsx))
         g_jsn = os.path.basename(os.path.dirname(authoring_path))
         if e_xls != e_jsn:
-            Logger.log_error_or_warning('Warning: Mismatch in name {}.xlsx versus {}.json'
-                                        ' .'.format(e_xls, e_jsn))
+            Logger.log_error_or_warning(f'Warning: Mismatch in name {e_xls}.xlsx versus {e_jsn}.json .')
+
         if g_xls != g_jsn:
-            Logger.log_error_or_warning('Warning: Mismatch in group-type/folder {} ({}.xlsx) versus {} ({}.json)'
-                                        ' .'.format(g_xls, e_xls, g_jsn, e_jsn))
+            Logger.log_error_or_warning(
+                f'Warning: Mismatch in group-type/folder {g_xls} ({e_xls}.xlsx) versus {g_jsn} ({e_jsn}.json) .'
+            )
 
     def __fix_un_versioned_references(self):
         latest_version = {}
@@ -206,7 +210,7 @@ class ExcelProposalParser(object):
 
     def import_from_sheet(self, prp_dict: dict, rfo: str, is_all_of: bool):
         if rfo in self.named_objects:
-            self.context = 'workbook {}; sheet {}'.format(self.current_workbook, rfo)
+            self.context = f'workbook {self.current_workbook}; sheet {rfo}'
             pps = self.named_objects[rfo]
             title = pps.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_TITLE])
             if title and len(title) > 0 and Constants.TITLE not in prp_dict:
@@ -221,11 +225,13 @@ class ExcelProposalParser(object):
                     self.__add_nested_member(p, prp_dict)
             else:
                 Logger.log_error_or_warning(
-                    'Error: workbook {}; forgot to set review State in sheet {}?'.format(self.current_workbook, rfo))
+                    f'Error: workbook {self.current_workbook}; forgot to set review State in sheet {rfo}?'
+                )
+
         else:
             Logger.log_error_or_warning(
-                'Error: {}:{} is not in the list of worksheets: {}'.format(self.current_workbook, rfo,
-                                                                           ', '.join(self.named_objects.keys())))
+                f"Error: {self.current_workbook}:{rfo} is not in the list of worksheets: {', '.join(self.named_objects.keys())}"
+            )
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
         d = {Constants.TYPE: Constants.OBJECT}
@@ -263,7 +269,8 @@ class ExcelProposalParser(object):
     def __validate_inclusion(self, name, entity_type):
         if '.' not in entity_type:
             Logger.log_error_or_warning(
-                'Warning {}: no schema version defined for {}'.format(self.current_workbook, entity_type))
+                f'Warning {self.current_workbook}: no schema version defined for {entity_type}'
+            )
             if entity_type.endswith(Constants.JSON_EXTENSION):
                 entity_type = entity_type.replace(Constants.JSON_EXTENSION, '')
             to_rework = self.rework.get(self.pps.authoring, dict())
@@ -277,7 +284,9 @@ class ExcelProposalParser(object):
                     entity_type += Constants.JSON_EXTENSION
             else:
                 Logger.log_error_or_warning(
-                    'Warning {}: this schema version is unexpected: {}'.format(self.current_workbook, entity_type))
+                    f'Warning {self.current_workbook}: this schema version is unexpected: {entity_type}'
+                )
+
                 entity_type = entity_type.split('.')[0]
                 to_rework = self.rework.get(self.pps.authoring, dict())
                 to_rework[name] = entity_type
@@ -291,21 +300,25 @@ class ExcelProposalParser(object):
             ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GOV_AUTHORITIES])
         supported_formats = self.pps.header_obj_values.get(
             ProposalConstants.HDR_OBJ[ProposalConstants.HDR_SUPPORTED_FORMATS])
-        self.schema = {Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
-                       Constants.X_SUPPORTED_FORMATS: [],
-                       Constants.X_GOVERNANCE_MODEL: gov_model,
-                       Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
-                       Constants.D_ID: Constants.DOLLAR_ID.format(self.group_type, self.pps.entity_type,
-                                                                  self.sem_version),
-                       Constants.D_SCHEMA: Constants.JSON_SCHEMA_VERSION,
-                       Constants.TITLE: self.pps.header_obj_values.get(
-                           ProposalConstants.HDR_OBJ[ProposalConstants.HDR_TITLE],
-                           self.pps.entity_type),
-                       Constants.DESCRIPTION: self.pps.header_obj_values.get(
-                           ProposalConstants.HDR_OBJ[ProposalConstants.HDR_DESCRIPTION],
-                           'Missing description for {}'.format(self.pps.entity_type)),
-                       Constants.TYPE: Constants.OBJECT
-                       }
+        self.schema = {
+            Constants.OSDU_REVIEW_STATUS: self.pps.approval_state,
+            Constants.X_SUPPORTED_FORMATS: [],
+            Constants.X_GOVERNANCE_MODEL: gov_model,
+            Constants.X_GOVERNANCE_AUTHORITIES: gov_model,
+            Constants.D_ID: Constants.DOLLAR_ID.format(
+                self.group_type, self.pps.entity_type, self.sem_version
+            ),
+            Constants.D_SCHEMA: Constants.JSON_SCHEMA_VERSION,
+            Constants.TITLE: self.pps.header_obj_values.get(
+                ProposalConstants.HDR_OBJ[ProposalConstants.HDR_TITLE],
+                self.pps.entity_type,
+            ),
+            Constants.DESCRIPTION: self.pps.header_obj_values.get(
+                ProposalConstants.HDR_OBJ[ProposalConstants.HDR_DESCRIPTION],
+                f'Missing description for {self.pps.entity_type}',
+            ),
+            Constants.TYPE: Constants.OBJECT,
+        }
         self.__set_governance(gov_model, gov_authorities, supported_formats)
 
     def __set_governance(self, gov_model, gov_authorities, supported_formats):
@@ -366,8 +379,15 @@ class ExcelProposalParser(object):
         elif group_type == 'reference-data':
             all_of.append({Constants.D_REF: '../abstract/AbstractReferenceType.1.0.0.json'})
         elif group_type == 'work-product-component':
-            all_of.append({Constants.D_REF: '../abstract/AbstractWPCGroupType.1.0.0.json'})
-            all_of.append({Constants.D_REF: '../abstract/AbstractWorkProductComponent.1.0.0.json'})
+            all_of.extend((
+                {
+                    Constants.D_REF: '../abstract/AbstractWPCGroupType.1.0.0.json'
+                },
+                {
+                    Constants.D_REF: '../abstract/AbstractWorkProductComponent.1.0.0.json'
+                },
+            ))
+
             if sub_type == 'Activity':
                 all_of.append({Constants.D_REF: '../abstract/AbstractWPCActivity.1.0.0.json'})
         elif group_type == 'dataset':
@@ -396,7 +416,10 @@ class ExcelProposalParser(object):
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
             if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '') == Constants.ALL_OF \
                     and target and version:
-                one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                one = {
+                    Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'
+                }
+
                 all_of.append(one)
                 to_delete.append(value)
             elif value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ALL_OF) \
@@ -418,7 +441,7 @@ class ExcelProposalParser(object):
             is_set, version = ProposalRecord.is_defined(value, ProposalConstants.HDR_PRP_ROV)
             if value.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM], '').startswith(Constants.ONE_OF):
                 if target == Constants.ABSTRACT and version:
-                    one = {Constants.D_REF: '../abstract/{}.{}{}'.format(target, version, Constants.JSON_EXTENSION)}
+                    one = {Constants.D_REF: f'../abstract/{target}.{version}{Constants.JSON_EXTENSION}'}
                     one_of.append(one)
                     to_delete.append(value)
                 elif g_type == Constants.NESTED:
@@ -432,8 +455,9 @@ class ExcelProposalParser(object):
             return None
         if len(self.pps.properties) != 0:
             Logger.log_error_or_warning(
-                'Error: {} additional properties in a "oneOf" schema fragment are not permitted.'.format(
-                    self.current_workbook))
+                f'Error: {self.current_workbook} additional properties in a "oneOf" schema fragment are not permitted.'
+            )
+
         return one_of
 
 
@@ -454,7 +478,8 @@ class ProposalRecord(object):
                 Logger.error_abort('Error: empty property name.')
         self.type = self.__set_string(ProposalConstants.HDR_PRP_TYP, 'none').lower()
         if self.type == 'none':
-            Logger.log_error_or_warning('Error: {} missing type for property {}'.format(context, self.name))
+            Logger.log_error_or_warning(f'Error: {context} missing type for property {self.name}')
+
         self.description = self.__set_string(ProposalConstants.HDR_PRP_DSC)
         self.example = self.__set_string(ProposalConstants.HDR_PRP_EXP)
         self.pattern = None
@@ -515,22 +540,15 @@ class ProposalRecord(object):
         errors.update(self.spell.check_text(self.description))
         errors.update(self.spell.check_text(self.title))
         if len(errors) > 0:
-            Logger.log_spelling(
-                'Proposal {} Spelling [{}]: {}'.format(self.spell.context, self.name, ', '.join(errors)))
+            Logger.log_spelling(f"Proposal {self.spell.context} Spelling [{self.name}]: {', '.join(errors)}")
 
     def __set_boolean(self, idx, default=False):
         is_set, value = self.is_defined(self.prp, idx)
-        if is_set:
-            return value.strip().lower() == 'y'
-        else:
-            return default
+        return value.strip().lower() == 'y' if is_set else default
 
     def __set_string(self, idx, default=None):
         is_set, value = self.is_defined(self.prp, idx)
-        if is_set:
-            return value
-        else:
-            return default
+        return value if is_set else default
 
     def __set_version_number(self, idx, default=None):
         is_set, value = self.is_defined(self.prp, idx)
@@ -658,16 +676,17 @@ class ProposalRecord(object):
             prp_dict[Constants.OSDU_EXISTING_STANDARD] = self.existing_standard
 
     def __is_derived_value_for_schema_definition(self) -> Union[dict, None]:
-        value = None
-        if self.is_derived is not None and self.is_derived.startswith('Y'):
-            value = DerivedPropertiesAndRelationships.proposal_cell_to_json_schema(self.is_derived)
-        return value
+        return (
+            DerivedPropertiesAndRelationships.proposal_cell_to_json_schema(self.is_derived)
+            if self.is_derived is not None and self.is_derived.startswith('Y')
+            else None
+        )
 
     def __example_or_enum(self, prp_dict: dict):
         example = self.example
         typ = prp_dict.get(Constants.TYPE, 'string')
         if isinstance(example, str):
-            if example.startswith(Constants.ENUM + ':'):  # exception for enum
+            if example.startswith(f'{Constants.ENUM}:'):  # exception for enum
                 ens = example[5:].split('|')
                 prp_dict[Constants.ENUM] = ens
                 return
@@ -691,18 +710,33 @@ class ProposalRecord(object):
         if is_rfo_set and is_gty_set:
             if ref_gty.lower() == Constants.ABSTRACT:
                 if is_rfo_set:
-                    ref_obj = '{}.{}'.format(ref_obj, ref_ver)
+                    ref_obj = f'{ref_obj}.{ref_ver}'
                 ref_obj = self.inclusion_validator(n, ref_obj)
                 schema[Constants.D_REF] = Constants.create_dollar_ref(ref_gty.lower(), ref_obj)
             else:
                 self.__set_item_type_if_unset(schema)
+                ref_gty = self.__demultiplex_group_type(ref_gty, ref_obj)
                 schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
         elif is_rfo_set or is_gty_set:  # something is incomplete - wildcards are acceptable but not empty cells
-            Logger.log_error_or_warning('Warning for {}: Incomplete relationship, only one of '
-                                        '"Related Object" and "RO Group Type" is populated for '
-                                        '{}'.format(self.context, self.name))
+            Logger.log_error_or_warning(
+                f'Warning for {self.context}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {self.name}'
+            )
+
         if prp is not None:
             prp[self.name] = schema
+
+    @staticmethod
+    def __demultiplex_group_type(ref_gty: str, ref_obj: str) -> str:
+        if ref_gty == Constants.MIXED_GROUP_TYPES:
+            gts = []
+            entities = ref_obj.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            for en in entities:
+                if gt := EntityDependencies.group_type_for_entity_name(en):
+                    gts.append(gt)
+                else:
+                    return ref_gty  # give up
+            ref_gty = Constants.WORKBOOK_ARRAY_SEPARATOR.join(gts)
+        return ref_gty
 
     @staticmethod
     def __set_item_type_if_unset(schema: dict):
