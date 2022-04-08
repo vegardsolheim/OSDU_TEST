@@ -8,9 +8,9 @@ means adding new properties only. No migration effort expected.
 
 ## New Properties
 
-| Property           | Value Type | Description                              | Migration Instructions                                                                                                                                                                     |
-|--------------------|------------|------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| data.MetadataScore | number     | The score in % for the evaluated record. | This property is new and optional, and for the existing records, this will be unspecified. No default value. This property opens integration opportunities. No migration effort required.) |
+| Property      | Value Type | Description                              | Migration Instructions                                                                                                                                                                     |
+|---------------|------------|------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| MetadataScore | number     | The score in % for the evaluated record. | This property is new and optional, and for the existing records, this will be unspecified. No default value. This property opens integration opportunities. No migration effort required.) |
 
 ---
 
