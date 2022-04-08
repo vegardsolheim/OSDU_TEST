@@ -108,7 +108,7 @@ class Constants(object):
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
     CHANGES_SINCE = 'Changes since:'
-    PPDM_URL_NOTE = 'PPDM Association URL<br>_(requires log in, minimum with PPDM guest account)_'
+    PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
