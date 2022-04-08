@@ -592,9 +592,9 @@ values.
 
 <details>
 
-<summary markdown="span">Validity QualityDataRule # 2 to check for "VerticalMeasurement should be less than 200m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = <code>KB</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">Validity QualityDataRule # 2 to check for "VerticalMeasurement should be less than 2000m" when <code>VerticalMeasurements.VerticalMeasurementTypeID</code> = <code>KB</code> JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Validity QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-VerticalMeasurementLessThan200m.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[Validity QualityDataRule2, Full](reference-data/QualityDataRule2-Validity-VerticalMeasurementLessThan2000m.json#only.data)</OsduImportJSON>
 
 ```json
 {
