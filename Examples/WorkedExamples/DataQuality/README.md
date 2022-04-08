@@ -238,7 +238,7 @@ executed.
       }
     ],
     "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CurrentOperatorID": "XYZ Petroleum LTD",
+    "CurrentOperatorID": "namespace:master-data--Organisation:XYZ%2%Petroleum%2%LTD:",
     "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
     "FacilityName": "Example FacilityName",
@@ -601,7 +601,7 @@ values.
   "data": {
     "Name": "Validity rule for VerticalMeasurement",
     "ExternalRuleID": "Example ExternalRuleID",
-    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be less than 200m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:KB",
+    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be less than 2000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:KB",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
     "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
@@ -618,8 +618,8 @@ values.
 
 ### 5. QualityDataRuleSet (with 4 different data quality dimension rules)
 
-The above 4 different data quality dimension rules can then be added into a rule-set
-for `data.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
+The above 4 different data quality dimension rules can then be added into a rule-set for `data.EvaluatedKind`
+= `osdu:wks:master-data-Wellbore:1.0.0`.
 
 <details>
 
@@ -633,19 +633,19 @@ for `data.EvaluatedKind` = `osdu:wks:master-data-Wellbore:1.0.0`.
     "Name": "Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:ValidityRule2:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Error:"
       }
     ],
@@ -663,7 +663,7 @@ When those Business rules are executed for the `master-data--Wellbore` evaluated
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
 overall quality score for the record as per those rules. In the example of `master-data--Wellbore` evaluated OSDU data
 type record, let us say that two of the **Completeness** QualityDataRules and **Validity** QualityDataRule # 1 will
-pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 200m. Since 3
+pass. **Validity** QualityDataRule # 2 will fail as VerticalMeasurement in the record is greater than 2000m. Since 3
 rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be 75%.
 
 <details>
@@ -759,11 +759,11 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
     "Name": "NEW Ruleset for osdu:wks:master-data--Wellbore:1.0.0",
     "DataRules": [
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:CompletenessRule3:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       },
       {
-        "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1",
+        "DataRuleID": "namespace:reference-data--QualityDataRule:UniquenessRule1:",
         "DataRulePurposeClass": "namespace:reference-data--DataRulePurposeType:Information:"
       }
     ],
@@ -789,10 +789,8 @@ single `work-product-component--DataQuality` record is generated. It contains th
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 200m. Also, if the Well identifier is not unique, then the **
-Uniquness**
-QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing, therefore `data.QualityMetric.MetadataScore` will be
-66.67%.
+VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the **Uniquness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
+therefore `data.QualityMetric.MetadataScore` will be 66.67%.
 
 <details>
 
