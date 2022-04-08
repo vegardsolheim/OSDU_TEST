@@ -559,7 +559,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
            updated to add [`osdu:wks:AbstractReferenceType:1.0.0`](./abstract/AbstractReferenceType.1.0.0.md) schema
            fragment, which was missing in
            previous [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](./reference-data/QualityDataRuleSet.1.0.0.md).
-           It also now supports specifying `data.DataRules[].DataRule.EvaluatedKind` new property to be able to know
+           It also now supports specifying `data.EvaluatedKind` new property to be able to know
            which OSDU data type this rule-set applies to.
     3. `work-product-component`
         1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md) with
