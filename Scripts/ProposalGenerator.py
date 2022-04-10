@@ -576,12 +576,16 @@ class ProposalGenerator(object):
         for sheet in sheets:
             if sheet != Pc.VALIDATION_SHEET:
                 self.__update_sheet(wb[sheet], sheet)
-        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets:
+        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets and \
+                self.entity_prp.get(Pc.HDR_OBJ[Pc.HDR_GROUP_TYPE],'') in Constants.GROUP_TYPES:
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
     def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
         self.entity_prp = self.__extract_header_properties_from_sheet(sheet)
+        if sheet_name == Pc.VIRTUAL_PROPERTIES_SHEET:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+            return
         if sheet_name == self.sem_version:
             ws = self.__setup_main_sheet(dict())
         else:
