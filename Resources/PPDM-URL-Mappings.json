@@ -38,6 +38,9 @@
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
   ],
+  "TubularMaterialType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
+  ],
   "VerticalMeasurementPath.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Depth Measurement Path"
   ],
