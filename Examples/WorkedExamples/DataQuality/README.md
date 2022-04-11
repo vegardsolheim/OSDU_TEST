@@ -98,9 +98,9 @@ know which OSDU data type this rule-set applies to.
 
 ## Use Case Examples
 
-In the following example use case, multiple Business rules can be created for a `master-data--Wellbore` OSDU data type,
-and how the data quality metric score is stored in `work-product-component--DataQuality` record after the rules are
-executed.
+In the following example use case, multiple Business rules can be created for `master-data--Wellbore` 8816 OSDU data
+type record, and how the data quality metric score is stored in `work-product-component--DataQuality` record after the
+rules are executed.
 
 <details>
 
@@ -254,7 +254,7 @@ executed.
 
 </details>
 
-For such a `master-data--Wellbore` record, rules of **Completeness data quality dimension** can be created to check for
+For such `master-data--Wellbore` 8816 record, rules of **Completeness data quality dimension** can be created to check for
 two properties not being null.
 
 ### 1. **Completeness** QualityDataRule # 1
@@ -426,7 +426,7 @@ rules out of 4 are passing, therefore `data.QualityMetric.MetadataScore` will be
 
 <summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.QualityMetric.MetadataScore</code> = 75% after rule-set execution JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore`, Full](work-product-component/DataQuality1.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore` from Single QualityDataRuleSet, Full](work-product-component/DataQuality1.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
 
 ```json
 {
@@ -553,7 +553,7 @@ therefore `data.QualityMetric.MetadataScore` will be 66.67%.
 
 <summary markdown="span"><code>work-product-component--DataQuality</code> record generated with <code>data.QualityMetric.MetadataScore</code> = 66.67% after 2 rule-sets execution JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore`, Full](work-product-component/DataQuality2.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
+<OsduImportJSON>[`work-product-component-DataQuality` with `data.QualityMetric.MetadataScore` from Multiple QualityDataRuleSets, Full](work-product-component/DataQuality2.json#only.data.QualityMetric.MetadataScore)</OsduImportJSON>
 
 ```json
 {
