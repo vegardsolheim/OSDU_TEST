@@ -131,7 +131,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [LogType.1.0.0](../reference-data/LogType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerPropertyType.1.0.0](../reference-data/MarkerPropertyType.1.0.0.md) | allOf | one |  |
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
-| Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one |  |
+| Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |  |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |  |
 | Included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |  |
@@ -226,6 +226,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [TubularComponentGrade.1.0.0](../reference-data/TubularComponentGrade.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentPinBoxType.1.0.0](../reference-data/TubularComponentPinBoxType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularComponentType.1.0.0](../reference-data/TubularComponentType.1.0.0.md) | allOf | one |  |
+| Included by | [TubularMaterialType.1.0.0](../reference-data/TubularMaterialType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilicalServiceType.1.0.0](../reference-data/TubularUmbilicalServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [TubularUmbilicalType.1.0.0](../reference-data/TubularUmbilicalType.1.0.0.md) | allOf | one |  |
 | Included by | [UnitOfMeasure.1.0.0](../reference-data/UnitOfMeasure.1.0.0.md) | allOf | one |  |

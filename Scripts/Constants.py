@@ -69,6 +69,7 @@ class Constants(object):
         'nested',
         'nested-allOf'
     ]
+    MIXED_GROUP_TYPES = 'Entity-derived group-type'
     SIDE_CAR = 'SideCar'
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
@@ -191,7 +192,7 @@ class Constants(object):
         return {Constants.TYPE: p_type, Constants.VIRTUAL_PRIORITY: priority}
 
     @staticmethod
-    def parse_virtual_property_dict(v_property:dict) -> Tuple[str, list]:
+    def parse_virtual_property_dict(v_property: dict) -> Tuple[str, list]:
         if not isinstance(v_property, dict):
             return Constants.OBJECT, []
         p_type = v_property.get(Constants.TYPE, Constants.OBJECT)
@@ -251,11 +252,11 @@ class Constants(object):
     @staticmethod
     def __force_equal_length(group_types: list, entity_types: list) -> Tuple[list, list]:
         if len(group_types) < len(entity_types):
-            g = Constants.ANY_GROUP if not group_types else group_types[0]
+            g = group_types[0] if group_types else Constants.ANY_GROUP
             group_types.clear()
             group_types = [g] * len(entity_types)
         else:
-            e = Constants.ANY_OBJECT if not entity_types else entity_types[0]
+            e = entity_types[0] if entity_types else Constants.ANY_OBJECT
             entity_types.clear()
             entity_types = [e] * len(group_types)
         return group_types, entity_types
@@ -264,16 +265,18 @@ class Constants(object):
     def __remove_standard_elements(pattern: str) -> str:
         if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
             pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
-        pattern = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').replace(
-            ':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        pattern = pattern.replace(
+            f'{Constants.SRN_NAMESPACE_PREFIX_P}:', ''
+        ).replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
+
         return pattern
 
     @staticmethod
     def __handle_wildcards(entity_type: str, part: int) -> str:
         any_values = [Constants.ANY_GROUP, Constants.ANY_OBJECT]
         element = entity_type.split(Constants.SLASH_SEPARATOR)[part]
-        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
-        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION, '')
+        element = element.replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
+        element = element.replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION}', '')
         element = element.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)
         element = element.replace(Constants.ANY_GROUP_PATTERN, any_values[part])
         return element
@@ -284,8 +287,11 @@ class Constants(object):
         pattern = pattern.split(Constants.SLASH_SEPARATOR)[part]
         if pattern.startswith('(') and pattern.endswith(')'):
             pattern = pattern.replace('(', '').replace(')', '')
-            for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
-                items.append(Constants.__handle_wildcards(item, part))
+            items.extend(
+                Constants.__handle_wildcards(item, part)
+                for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            )
+
         else:
             items.append(Constants.__handle_wildcards(pattern, part))
         return items
@@ -304,7 +310,7 @@ class Constants(object):
             g = lg[-1] if i >= len(lg) else lg[i]
             e = le[-1] if i >= len(le) else le[i]
             options.append(g + Constants.SLASH_SEPARATOR + e)
-        return '({})'.format(Constants.WORKBOOK_ARRAY_SEPARATOR.join(options))
+        return f'({Constants.WORKBOOK_ARRAY_SEPARATOR.join(options)})'
 
     @staticmethod
     def create_dollar_ref(group_type, entity_type):
@@ -335,7 +341,7 @@ class Constants(object):
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
         if Constants.X_SUPPORTED_FORMATS in schema:
-            formats = ['`{}`'.format(fmt) for fmt in schema[Constants.X_SUPPORTED_FORMATS]]
+            formats = [f'`{fmt}`' for fmt in schema[Constants.X_SUPPORTED_FORMATS]]
             return ', '.join(formats)
         return ''
 
@@ -412,8 +418,8 @@ class Constants(object):
         try:
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
-            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
-                                          Constants.SEPARATOR_UNESCAPED)
+            generic = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{group}{Constants.SEPARATOR_UNESCAPED}'
+
             generic += Constants.get_generic_entity_name_for_group_type(group)
             if Constants.is_storage_kind(schema) and not kind.startswith(generic):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)

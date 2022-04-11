@@ -72,7 +72,7 @@ class ProposalGenerator(object):
             if source is not None and os.path.isfile(source):
                 self.workbook_path = source
                 self.generated = Utility.load_json(source)
-                print('Generating proposal based on {}.'.format(arguments.e))
+                print(f'Generating proposal based on {arguments.e}.')
                 self.__generate(source)
             elif arguments.g in Pgc.GROUP_TYPES:
                 js = Utility.make_json_extension(arguments.e)
@@ -84,13 +84,15 @@ class ProposalGenerator(object):
                 gt = arguments.g
                 if gt is None:
                     gt = 'missing group-type/folder name'
-                Logger.error_abort('Error: Cannot find {} source in Generated folder'
-                                   ' or invalid folder/group-type {}.'.format(arguments.e, gt))
+                Logger.error_abort(
+                    f'Error: Cannot find {arguments.e} source in Generated folder or invalid folder/group-type {gt}.'
+                )
+
         else:
             Logger.error_abort('Error: no argument(s) supplied')
 
     def __create_new(self, workbook: str, group_type: str):
-        print('Creating {}'.format(workbook))
+        print(f'Creating {workbook}')
         self.workbook = OsduProposalTemplate(workbook)
         self.workbook_path = workbook
         self.entity_prp = self.__create_entity_properties(group_type)
@@ -182,7 +184,10 @@ class ProposalGenerator(object):
             example = self.__prepare_example(prp)
             result[Pgc.REC_EXA] = example
             if 'enum' in prp:
-                result[Pgc.REC_EXA] = '{}:{}'.format(Constants.ENUM, '|'.join(prp.get(Constants.ENUM, list())))
+                result[
+                    Pgc.REC_EXA
+                ] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, list()))}"
+
             result[Pgc.REC_ACT] = 'No change'  # this is default
             self.__set_flags(name, required, prp, result)
             self.__set_attribution_and_standard(prp, result)
@@ -261,7 +266,7 @@ class ProposalGenerator(object):
         if typ == Constants.ARRAY:
             inner_item = item.get(Constants.ITEMS, dict())
             typ = ProposalGenerator.__get_array_type_from_item(inner_item)
-            typ = 'array({})'.format(typ)  # this allows nesting, which is not supported by the parser yet.
+            typ = f'array({typ})'
         return typ
 
     def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
@@ -329,7 +334,18 @@ class ProposalGenerator(object):
             if not grp:  # for totally open relationships
                 grp.append('*')
             result[Pgc.REC_RFO] = '|'.join(ent)
-            result[Pgc.REC_RGT] = '|'.join(grp)
+            result[Pgc.REC_RGT] = ProposalGenerator.__set_group_type_relationship(grp)
+
+    @staticmethod
+    def __set_group_type_relationship(grp: list) -> str:
+        if len(grp) == 1:
+            return grp[0]
+        first_grp = grp[0]
+        #  return the homogeneous group-type or a constant Pc.MIXED_GROUP_TYPES if mixed.
+        return next(
+            (Constants.MIXED_GROUP_TYPES for o_grp in grp[1:] if first_grp != o_grp),
+            first_grp,
+        )
 
     def __make_d_ref(self, prp: dict, result: dict):
         if result[Pgc.REC_TYP] == Constants.ARRAY:
@@ -386,24 +402,25 @@ class ProposalGenerator(object):
         wb_path = os.path.join(Constants.SCHEMA_ROOT, *Constants.PROPOSALS_FOLDER, self.folder, entity)
         if os.path.isfile(wb_path):
             if self.overwrite:
-                print('Warning: overwrite existing {}'.format(wb_path))
+                print(f'Warning: overwrite existing {wb_path}')
             else:
-                Logger.error_abort('Error: Proposal already exists {}'.format(wb_path))
+                Logger.error_abort(f'Error: Proposal already exists {wb_path}')
         return wb_path
 
     def __create_entity_properties(self, group_type: str) -> dict:
         fn = os.path.basename(self.workbook_path).replace(Constants.EXCEL_EXTENSION, '')
         parts = fn.split('.')
         if len(parts) < 4:
-            Logger.error_abort('Incorrect entity.version structure {} - it should be SomeEntity.2.3.4'.format(
-                fn.replace(Constants.EXCEL_EXTENSION, '')))
+            Logger.error_abort(
+                f"Incorrect entity.version structure {fn.replace(Constants.EXCEL_EXTENSION, '')}"
+                f" - it should be SomeEntity.2.3.4")
         version = '.'.join(parts[-3:])  # with xlsx extension
-        en = fn.replace('.' + version, '')  # strip version
+        en = fn.replace(f'.{version}', '')
         result = {
             Pgc.HDR_VER: version,
             Pgc.HDR_NAM: en,
             Pgc.HDR_TIT: en,
-            Pgc.HDR_DSC: 'Enter a meaningful description for {}.'.format(en),
+            Pgc.HDR_DSC: f'Enter a meaningful description for {en}.',
             Pgc.HDR_GTY: group_type,
         }
 
@@ -418,11 +435,10 @@ class ProposalGenerator(object):
         return result
 
     def __extract_entity_properties(self) -> dict:
-        result = {}
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
-        result[Pgc.HDR_VER] = self.__get_sem_version_number(kind)
+        result = {Pgc.HDR_VER: self.__get_sem_version_number(kind)}
         result[Pgc.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
         result[Pgc.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
         result[Pgc.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
@@ -493,7 +509,7 @@ class ProposalGenerator(object):
         for one in all_of:
             d_ref = one.get(Constants.D_REF) if isinstance(one, dict) else None
             if d_ref is not None and 'AbstractWPCActivity' in d_ref:
-                return '{}/Activity'.format(result)
+                return f'{result}/Activity'
         return result
 
     def __get_sem_version_number(self, kind: str) -> str:
@@ -504,10 +520,11 @@ class ProposalGenerator(object):
                 try:
                     int(v)
                 except ValueError:
-                    Logger.log_error_or_warning('Error: invalid semantic version number "{}"; '
-                                                'expected: 2.3.1'.format(sm))
+                    Logger.log_error_or_warning(f'Error: invalid semantic version number "{sm}"; expected: 2.3.1')
+
         else:
-            Logger.log_error_or_warning('Error: invalid semantic version number "{}"; expected: 2.3.1'.format(sm))
+            Logger.log_error_or_warning(f'Error: invalid semantic version number "{sm}"; expected: 2.3.1')
+
         return sm
 
     def __adjust_sem_version_number_in_path(self, path: str) -> str:
@@ -526,8 +543,7 @@ class ProposalGenerator(object):
     def __extract_nested_structure_info(schema: dict, name: str, group_type: str, parent_name='') -> dict:
         # special stunt to recover the title of the first object in any allOf
         if Constants.ALL_OF in schema and Constants.OBJECT == schema[Constants.ALL_OF][0].get(Constants.TYPE, ''):
-            candidate = schema[Constants.ALL_OF][0].get(Constants.TITLE)
-            if candidate:
+            if candidate := schema[Constants.ALL_OF][0].get(Constants.TITLE):
                 parent_name = candidate
         return {
             Pgc.HDR_NAM: name,
@@ -560,12 +576,16 @@ class ProposalGenerator(object):
         for sheet in sheets:
             if sheet != Pc.VALIDATION_SHEET:
                 self.__update_sheet(wb[sheet], sheet)
-        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets:
+        if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets and \
+                self.entity_prp.get(Pc.HDR_OBJ[Pc.HDR_GROUP_TYPE],'') in Constants.GROUP_TYPES:
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
     def __update_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet, sheet_name: str):
         self.entity_prp = self.__extract_header_properties_from_sheet(sheet)
+        if sheet_name == Pc.VIRTUAL_PROPERTIES_SHEET:
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+            return
         if sheet_name == self.sem_version:
             ws = self.__setup_main_sheet(dict())
         else:
@@ -585,7 +605,7 @@ class ProposalGenerator(object):
                 for k, v in row.items():
                     if isinstance(k, int):
                         self.workbook.override_cell(sheet, start_idx, k, v)
-                        print('Override: {}: {}'.format(headers[k], v))
+                        print(f'Override: {headers[k]}: {v}')
         self.workbook.set_auto_filters_and_add_empty_records()
 
     @staticmethod
@@ -639,8 +659,9 @@ class ProposalGenerator(object):
                             else:
                                 action = 'Overrides kept and highlighted.'
                             Logger.log_error_or_warning(
-                                'Warning: final values were overridden: {} -> {}. '
-                                'Action: {}'.format(result[col], cell.value, action))
+                                f'Warning: final values were overridden: {result[col]} -> {cell.value}. Action: {action}'
+                            )
+
                 if result:
                     rows.append(result)
         return headers, rows, override
