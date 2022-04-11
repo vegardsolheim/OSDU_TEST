@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 354-MaterialType-deprecation</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 301-well-status-classification</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-03-18 16:43:13+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|15cd6cd4c83194c8a96d57db0ef3e2cca443a163|_To be updated manually when publishing to the community repository._|
@@ -34,7 +34,7 @@
 |&rarr; [`osdu:wks:AbstractFacilityEvent:1.0.0`](../abstract/AbstractFacilityEvent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityOperator:1.0.0`](../abstract/AbstractFacilityOperator.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilitySpecification:1.0.0`](../abstract/AbstractFacilitySpecification.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractFacilityState:1.0.0`](../abstract/AbstractFacilityState.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractFacilityState:1.0.0`](../abstract/AbstractFacilityState.1.0.0.md)|Changes: Differences: Different values for FacilityStateTypeID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFeatureCollection:1.0.0`](../abstract/AbstractFeatureCollection.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFile:1.0.0`](../abstract/AbstractFile.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -153,11 +153,13 @@
 |&rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../master-data/SeismicProcessingProject.1.1.0.md)|No Changes; Conformal with semantic versioning|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellActivityProgram:1.0.0`](../master-data/WellActivityProgram.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](../master-data/WellBarrierElementTest.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](../master-data/Wellbore.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](../master-data/WellboreArchitecture.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
 # `reference-data` Schemas
@@ -219,7 +221,7 @@
 |&rarr; [`osdu:wks:reference-data--FacetRole:1.0.0`](../reference-data/FacetRole.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacetType:1.0.0`](../reference-data/FacetType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityEventType:1.0.0`](../reference-data/FacilityEventType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title; <br />Different values for x-osdu-governance-model; <br />Different values for index 0: current "PPDM" versus baseline "None"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FacilityType:1.0.0`](../reference-data/FacilityType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FaultThrowType:1.0.0`](../reference-data/FaultThrowType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--FeatureType:1.0.0`](../reference-data/FeatureType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -367,10 +369,18 @@
 |&rarr; [`osdu:wks:reference-data--WeatherType:1.0.0`](../reference-data/WeatherType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](../reference-data/WellActivityPhaseType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](../reference-data/WellActivityProgramType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../reference-data/WellBusinessIntention.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../reference-data/WellFluidDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`](../reference-data/WellLogSamplingDomainType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellPlayType:1.0.0`](../reference-data/WellPlayType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellSiteProductType:1.0.0`](../reference-data/WellSiteProductType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
 # `type` Schemas
@@ -457,24 +467,38 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 5**
+**Number of changed Schemas: 9**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:AbstractFacilityState:1.0.0`](../abstract/AbstractFacilityState.1.0.0.md)|Changes: Differences: Different values for FacilityStateTypeID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../dataset/File.Image.WorldFile.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](../reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../reference-data/CoordinateTransformation.1.0.0.md)|Changes: Differences: Different values for CoordinateTransformationType.title|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`](../reference-data/CurveIndexDimensionType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../reference-data/FacilityStateType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title; <br />Different values for x-osdu-governance-model; <br />Different values for index 0: current "PPDM" versus baseline "None"|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellInterestType:1.0.0`](../reference-data/WellInterestType.1.0.0.md)|Changes: Differences: Different values for description; <br />Different array length; current schema 4, baseline 3; <br />ExtensionProperties removed from current schema; <br />Different values for title|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 6**
+**Number of new Schemas: 16**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../reference-data/CoordinateReferenceSystem.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../reference-data/CoordinateTransformation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--TubularMaterialType:1.0.0`](../reference-data/TubularMaterialType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../reference-data/WellBusinessIntention.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../reference-data/WellBusinessIntentionOutcome.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellCondition:1.0.0`](../reference-data/WellCondition.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellFluidDirection:1.0.0`](../reference-data/WellFluidDirection.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellPlayType:1.0.0`](../reference-data/WellPlayType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--TubularComponent:1.1.0`](../work-product-component/TubularComponent.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../work-product-component/VoidageGroupInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|
