@@ -4,7 +4,7 @@
 
 # Value Migration to `osdu:wks:reference-data--WellInterestType:1.0.0`
 
-The schema [`osdu:wks:master-reference-data--WellInterestType:1.0.0`](../../../E-R/reference-data/WellInterestType.1.0.0.md)
+The schema [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../../E-R/reference-data/WellInterestType.1.0.0.md)
 has not changed but all the previously existing values are now deprecated. 
 
 This reference type id used by

@@ -27,9 +27,12 @@ Migration instructions [`Well:1.0.0` to `Well:1.1.0`](Well.1.0.0.md).
 
 Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md).
 
-### WellInterestType
+### Reference Values, Migration Instructions
 
-Migration instructions for value migration [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
+1. **_Governance change:_** TODO: content from `WellPlayType`?
+   1. [`PlayType:1.0.0`](PlayType.1.0.0.md);
+2. **_Value Changes_** and value migration 
+   1. [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
 
 # Links
 

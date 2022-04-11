@@ -530,4 +530,15 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
    1. [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md).
-   1. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
+   2. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
+3. **Well Status and Classification V3 (PPDM)**
+   1.**_New types_**
+      1. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/WellPlayType.1.0.0.md) new OPEN, due to
+      governance taken over by PPDM. [Migration notes](../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
+   2. **_New Schema Versions_**
+      1. [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../E-R/reference-data/WellStatusSummary.1.0.0.md), a new
+         summary configuration, which allows custom combinations of standard Well Status and Classification states.
+      2. [`osdu:wks:master-data--Well:1.1.0`](../E-R/master-data/Well.1.1.0.md) with new properties for Well Status
+         and Classification V3 (PPDM)
+      3. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
+         Status and Classification V3 (PPDM)
