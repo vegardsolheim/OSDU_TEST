@@ -104,260 +104,123 @@ executed.
 
 <details>
 
-<summary markdown="span">Here is a snippet of a data block of a <code>master-data--Wellbore</code> JSON Schema Fragment Example</summary>
+<summary markdown="span">Here is a snippet of a data block of a <code>master-data--Wellbore</code> 8816 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[`master-data--Wellbore`, Full](master-data/wellbore.json#only.data)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
-    "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
-    ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
-    "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [
       {
-        "AliasName": "502205100000",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:UniqueIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UniqueIdentifier:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole%20Code:"
+      },
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:Borehole:"
       }
     ],
     "GeoContexts": [
       {
-        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
-      }
-    ],
-    "SpatialLocation": {
-      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
-      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
-      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
-      "CoordinateQualityCheckRemarks": [
-        "Example CoordinateQualityCheckRemarks"
-      ],
-      "AsIngestedCoordinates": {
-        "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "properties": {},
-            "geometry": {
-              "type": "AnyCrsPoint",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
-          }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
-        ]
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
       },
-      "Wgs84Coordinates": {
-        "type": "FeatureCollection",
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {},
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
-          }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
-        ]
-      },
-      "AppliedOperations": [
-        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
-      ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
-    },
-    "VersionCreationReason": "Example VersionCreationReason",
-    "FacilityID": "Example External Facility Identifier",
-    "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
-    "FacilityOperators": [
       {
-        "FacilityOperatorID": "Example Facility Operator ID",
-        "FacilityOperatorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "FieldID": "partition-id:master-data--Field:L15b-A:",
+        "GeoTypeID": "Field"
       }
     ],
-    "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CurrentOperatorID": "namespace:master-data--Organisation:XYZ%2%Petroleum%2%LTD:",
-    "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
+    "InitialOperatorID": "partition-id:master-data--Organisation:NAM:",
+    "CurrentOperatorID": "partition-id:master-data--Organisation:Neptune%20Energy%20Netherlands%20B.V.:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
     "FacilityName": "Example FacilityName",
     "FacilityStates": [
       {
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Planning:"
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
       }
     ],
     "FacilityEvents": [
       {
-        "FacilityEventTypeID": "namespace:reference-data--FacilityEventType:Abandon:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "FacilitySpecifications": [
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Start:",
+        "EffectiveDateTime": "1992-04-10T00:00:00"
+      },
       {
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilitySpecificationQuantity": 12345.6,
-        "FacilitySpecificationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilitySpecificationIndicator": true,
-        "FacilitySpecificationText": "Example FacilitySpecificationText",
-        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Drilling%20Finish:",
+        "EffectiveDateTime": "1992-06-11T00:00:00"
       }
     ],
-    "WellID": "namespace:master-data--Well:SomeUniqueWellID:",
-    "SequenceNumber": 2,
+    "WellID": "partition-id:master-data--Well:8816:",
+    "FacilityTypeID": "namespace:reference-data--FacilityType:Wellbore:",
+    "SequenceNumber": 1,
     "VerticalMeasurements": [
       {
-        "VerticalMeasurementID": "Example VerticalMeasurementID1",
+        "VerticalMeasurementID": "Measured_From",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      {
+        "VerticalMeasurementID": "TD-Original",
+        "VerticalMeasurement": 2790.0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalReferenceID": "Measured_From"
+      },
+      {
+        "VerticalMeasurementID": "PBD",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 1456,
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
-        "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-        "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalReferenceID": "Example VerticalReferenceID",
-        "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+        "VerticalReferenceID": "Example VerticalReferenceID"
       },
       {
-        "VerticalMeasurementID": "Example VerticalMeasurementID2",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "VerticalMeasurement": 250,
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "VerticalMeasurementID": "KB",
+        "VerticalMeasurement": 2596.72,
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KB:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
-        "VerticalMeasurementSourceID": "namespace:reference-data--VerticalMeasurementSource:DRL:",
-        "WellboreTVDTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalReferenceID": "Example VerticalReferenceID",
-        "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
+        "VerticalReferenceID": "Example VerticalReferenceID"
       }
     ],
+    "DefaultVerticalMeasurementID": "Measured_From",
     "DrillingReasons": [
       {
-        "DrillingReasonTypeID": "namespace:reference-data--DrillingReasonType:Development:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:DEV-HC:"
+      },
+      {
+        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
       }
     ],
-    "KickOffWellbore": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
-    "TrajectoryTypeID": "namespace:reference-data--WellboreTrajectoryType:Vertical:",
-    "DefinitiveTrajectoryID": "namespace:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "TargetFormation": "namespace:reference-data--GeologicalFormation:Bakken:",
-    "PrimaryMaterialID": "namespace:reference-data--MaterialType:Steel:",
-    "DefaultVerticalMeasurementID": "Example DefaultVerticalMeasurementID",
+    "TrajectoryTypeID": "partition-id:reference-data--WellboreTrajectoryType:Gedevieerd:",
+    "PrimaryMaterialID": "partition-id:reference-data--MaterialType:FLR:",
     "ProjectedBottomHoleLocation": {
-      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
-      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
-      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
-      "CoordinateQualityCheckRemarks": [
-        "Example CoordinateQualityCheckRemarks"
-      ],
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
         "features": [
           {
             "type": "AnyCrsFeature",
-            "properties": {},
             "geometry": {
               "type": "AnyCrsPoint",
               "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                622814.1397135333,
+                5910169.953753791,
+                -2500.7606121688996
               ]
             },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            "properties": {}
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "Wgs84Coordinates": {
@@ -365,132 +228,26 @@ executed.
         "features": [
           {
             "type": "Feature",
-            "properties": {},
             "geometry": {
               "type": "Point",
               "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
+                4.84256724021784,
+                53.32455542464951,
+                -2500.7606121688996
               ]
             },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
+            "properties": {}
           }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
         ]
       },
       "AppliedOperations": [
+        "conversion from ED_1950_TM_5_NE to GCS_European_1950; 1 points converted",
+        "conversion from GCS_European_1950 to ED_1950_UTM_Zone_31N; 1 points converted",
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
-      ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 1 points successfully transformed"
+      ]
     },
-    "GeographicBottomHoleLocation": {
-      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
-      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
-      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
-      "CoordinateQualityCheckRemarks": [
-        "Example CoordinateQualityCheckRemarks"
-      ],
-      "AsIngestedCoordinates": {
-        "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
-        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
-        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
-        "features": [
-          {
-            "type": "AnyCrsFeature",
-            "properties": {},
-            "geometry": {
-              "type": "AnyCrsPoint",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
-          }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
-        ]
-      },
-      "Wgs84Coordinates": {
-        "type": "FeatureCollection",
-        "features": [
-          {
-            "type": "Feature",
-            "properties": {},
-            "geometry": {
-              "type": "Point",
-              "coordinates": [
-                12345.6,
-                12345.6
-              ],
-              "bbox": [
-                12345.6,
-                12345.6,
-                12345.6,
-                12345.6
-              ]
-            },
-            "bbox": [
-              12345.6,
-              12345.6,
-              12345.6,
-              12345.6
-            ]
-          }
-        ],
-        "bbox": [
-          12345.6,
-          12345.6,
-          12345.6,
-          12345.6
-        ]
-      },
-      "AppliedOperations": [
-        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
-        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
-      ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
-    },
-    "ExtensionProperties": {}
+    "DefinitiveTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:0362ff79-26c2-440f-98a7-7aad2305022b:"
   }
 }
 ```
