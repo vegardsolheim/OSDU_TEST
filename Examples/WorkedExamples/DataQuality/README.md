@@ -254,8 +254,8 @@ rules are executed.
 
 </details>
 
-For such `master-data--Wellbore` 8816 record, rules of **Completeness data quality dimension** can be created to check for
-two properties not being null.
+For such `master-data--Wellbore` 8816 record, rules of **Completeness data quality dimension** can be created to check
+for two properties not being null.
 
 ### 1. **Completeness** QualityDataRule # 1
 
@@ -415,7 +415,7 @@ The above 4 different data quality dimension rules can then be added into a rule
 
 ### 6. `work-product-component--DataQuality` record generated with `data.QualityMetric.MetadataScore` from Single QualityDataRuleSet
 
-When those Business rules are executed for the `master-data--Wellbore` evaluated OSDU data type record,
+When those Business rules are executed for the `master-data--Wellbore` 8816 evaluated OSDU data type record,
 a `work-product-component--DataQuality` record is generated, which contains the details about the rules executed and the
 overall quality score for the record as per those rules. In the example of `master-data--Wellbore` evaluated OSDU data
 type record, let us say that two of the **Completeness** QualityDataRules and **Validity** QualityDataRule # 1 will
@@ -540,10 +540,10 @@ As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evalu
 - Second QualityDataRuleSet contains 2 data quality dimension rules as shown
   in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
 
-When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, and a
+When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, a
 single `work-product-component--DataQuality` record is generated. It contains the details about all the Business rules
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
-of `master-data--Wellbore` evaluated OSDU data type record, let us say that all three **Completeness**
+of `master-data--Wellbore` 8816 evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
 VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the **
 Uniquness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
