@@ -1,5 +1,5 @@
 {
-  "id": "namespace:work-product-component--DataQuality:12a2690c-b7bf--518a-3acd-0f6fea316723",
+  "id": "namespace:work-product-component--DataQuality:DataQuality2",
   "kind": "osdu:wks:work-product-component--DataQuality:1.1.0",
   "version": 1562066009929332,
   "acl": {
@@ -47,11 +47,11 @@
     "BusinessRules": {
       "DataRuleSets": [
         {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:ddb4a48e-4a6c-5b24-8163-b73157564deb:",
+          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet1-4Rules:",
           "DataRuleSetRunStatus": true
         },
         {
-          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:b731578e-5b24-4a6c-8163-ddb4a4564deb:",
+          "DataRuleSetID": "namespace:reference-data--QualityDataRuleSet:QualityDataRuleSet2-2Rules:",
           "DataRuleSetRunStatus": true
         }
       ],
