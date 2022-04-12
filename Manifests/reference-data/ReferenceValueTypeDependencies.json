@@ -38,20 +38,6 @@
         "CoordinateTransformation.1.1.0"
       ],
       "MergedManifest": "CRS_CT"
-    },
-    "QualityDataRuleSet.1.0.0": {
-      "Components": [
-        "QualityDataRuleSet.1.0.0",
-        "QualityDataRuleSet.2.0.0"
-      ],
-      "MergedManifest": "QDRS_QDRS"
-    },
-    "QualityDataRuleSet.2.0.0": {
-      "Components": [
-        "QualityDataRuleSet.1.0.0",
-        "QualityDataRuleSet.2.0.0"
-      ],
-      "MergedManifest": "QDRS_QDRS"
     }
   },
   "IngestionSequence": [
@@ -140,10 +126,8 @@
     "LithoStratigraphy.1.0.0",
     "LithologyType.1.0.0",
     "LogCurveBusinessValue.1.0.0",
-    "LogCurveFamily.1.0.0",
     "LogCurveFamily.1.1.0",
     "LogCurveMainFamily.1.0.0",
-    "LogCurveType.1.0.0",
     "LogCurveType.1.1.0",
     "LogType.1.0.0",
     "MarkerPropertyType.1.0.0",
@@ -156,6 +140,7 @@
     "ObligationType.1.0.0",
     "OperatingEnvironment.1.0.0",
     "OrderingCriteriaType.1.0.0",
+    "OrganisationType.1.0.0",
     "PPFGContextType.1.0.0",
     "PPFGCurveFamily.1.0.0",
     "PPFGCurveLithoType.1.0.0",
@@ -181,9 +166,8 @@
     "ProspectType.1.0.0",
     "PumpOpType.1.0.0",
     "QualitativeSpatialAccuracyType.1.0.0",
-    "QualityDataRule.1.0.0",
     "QualityDataRule.1.1.0",
-    "QDRS_QDRS",
+    "QualityDataRuleSet.2.0.0",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
     "RepresentationRole.1.0.0",
