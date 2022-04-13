@@ -338,7 +338,14 @@ All 353 CoordinateTransformation records are revised.
 
 [Back to TOC](#TOC)
 
-## MaterialType, TubularMaterialType
+# IndexableElement
+
+One new value was added: `lines`. It supports counting the number of lines in a representation of type 
+`reference-data--RepresentationType:Polyline`.
+
+[Back to TOC](#TOC)
+
+# MaterialType, TubularMaterialType
 
 * The MaterialType catalog is a conglomerate of materials, which are never all applicable to specific uses as for
   example in Wellbore and TubularComponent. Therefore, MaterialType is deprecated altogether; all reference values got
