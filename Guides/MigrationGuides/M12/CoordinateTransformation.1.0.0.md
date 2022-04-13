@@ -4,7 +4,7 @@ Migrating  [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../../../
 to [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md)
 means adding one new property `data.Wgs84Coordinates`. OSDU reference values will populate this.
 
-## New Properties for CoordinateTransformation:1.1.0
+## New Property for CoordinateTransformation:1.1.0
 
 | Property             | Value Type                | Description                                                                                                                                                                                                                                                                                                                                                                                                                       | Migration Instructions                                                                                                                                             |
 |----------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
