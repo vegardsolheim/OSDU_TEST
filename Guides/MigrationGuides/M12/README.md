@@ -1,5 +1,14 @@
 # Milestone 12 Migration
 
+## AbstractAnyCrsFeatureCollection
+
+The `AbstractAnyCrsFeatureCollection:1.0.0` lacked a reference value relationship to UnitOfMeasure in case the
+GeoJSON-like data structure contained a third coordinate and no VerticalCoordinateReferenceSystemID was providing this
+information. Following the semantic versioning rules, a new property requires an incremented minor version number, i.e.,
+`AbstractAnyCrsFeatureCollection:1.1.0`.
+
+More details in 
+
 ## CoordinateReferenceSystem
 
 1. `CoordinateReferenceSystems:1.0.0` lacks `Extent.Description`, which holds usually the list of countries and areas,
