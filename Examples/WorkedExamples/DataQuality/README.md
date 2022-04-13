@@ -451,7 +451,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 <summary markdown="span">Uniqueness QualityDataRule # 1 to check for "NameAliases.AliasName should be Unique" when <code>NameAliases.AliasNameTypeID</code> = <code>namespace:reference-data--AliasNameType:UniqueIdentifier:</code> JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Uniqueness QualityDataRule1, Full](reference-data/QualityDataRule1-Uniqueness-AliasNameUnique#only.data)</OsduImportJSON>
+<OsduImportJSON>[Uniqueness QualityDataRule1, Full](reference-data/QualityDataRule1-Uniqueness-AliasNameUnique.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -479,7 +479,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 <summary markdown="span">Completeness QualityDataRule # 3 to check for "CurrentOperatorID should not be null" JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[Completeness QualityDataRule3, Full](reference-data/QualityDataRule3-Completeness-CurrentOperatorIDNotNull#only.data)</OsduImportJSON>
+<OsduImportJSON>[Completeness QualityDataRule3, Full](reference-data/QualityDataRule3-Completeness-CurrentOperatorIDNotNull.json#only.data)</OsduImportJSON>
 
 ```json
 {
@@ -501,7 +501,7 @@ us create **2 new** data quality dimension rules and add them in **a new** rule-
 
 </details>
 
-#### 7.3 QualityDataRuleSet (**NEW** rule-set with **2 new** data quality dimension rules)
+#### 7.3 QualityDataRuleSet (**_NEW_** rule-set with **2 new** data quality dimension rules)
 
 <details>
 
@@ -538,7 +538,7 @@ As we can see, we now have 2 rule-sets for the same `master-data-Wellbore` evalu
 - First QualityDataRuleSet contains 4 data quality dimension rules as shown
   in [Use Case Example # 5](#5-qualitydataruleset-with-4-different-data-quality-dimension-rules).
 - Second QualityDataRuleSet contains 2 data quality dimension rules as shown
-  in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-the-2-new-data-quality-dimension-rules).
+  in [Use Case Example # 7.3](#73-qualitydataruleset-new-rule-set-with-2-new-data-quality-dimension-rules).
 
 When the 2 rule-sets are executed for the same `master-data--Wellbore` evaluated OSDU data type record, a
 single `work-product-component--DataQuality` record is generated. It contains the details about all the Business rules
