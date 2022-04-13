@@ -104,7 +104,7 @@ rules are executed.
 
 <details>
 
-<summary markdown="span">Here is a snippet of a data block of a <code>master-data--Wellbore</code> 8816 JSON Schema Fragment Example</summary>
+<summary markdown="span">Here is a snippet of a data block of <code>master-data--Wellbore</code> 8816 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[`master-data--Wellbore`, Full](master-data/wellbore.json#only.data)</OsduImportJSON>
 
@@ -545,8 +545,8 @@ single `work-product-component--DataQuality` record is generated. It contains th
 executed from the 2 rule-sets and the overall quality score for the record as per those rules. In the example
 of `master-data--Wellbore` 8816 evaluated OSDU data type record, let us say that all three **Completeness**
 QualityDataRules and **Validity** QualityDataRule # 1 will pass. **Validity** QualityDataRule # 2 will fail as
-VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the **
-Uniquness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
+VerticalMeasurement in the record is greater than 2000m. Also, if the Well identifier is not unique, then the 
+**Uniqueness** QualityDataRule # 1 will fail. Since 4 rules out of 6 are passing,
 therefore `data.QualityMetric.MetadataScore` will be 66.67%.
 
 <details>
