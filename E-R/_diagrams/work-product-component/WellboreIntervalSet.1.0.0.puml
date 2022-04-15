@@ -184,27 +184,30 @@ class "WellboreIntervalSet" <<work-product-component>>
    "StratigraphicColumnRankInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractInterpretation" <<abstract>>
    "StratigraphicColumnRankInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalBoundaryFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalModelFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "ModelFeature" <<master-data>>
    "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
-   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "StratigraphicUnitInterpretation" <<work-product-component>>
    "StratigraphicColumnRankInterpretation" --> "*" "StratigraphicUnitInterpretation" : "StratigraphicUnitInterpretationSet[]"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -212,6 +215,7 @@ class "WellboreIntervalSet" <<work-product-component>>
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "HorizonInterpretation" <<work-product-component>>
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
@@ -230,6 +234,7 @@ class "WellboreIntervalSet" <<work-product-component>>
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "RockFluidUnitInterpretation" <<work-product-component>>
    "WellboreIntervalSet" --> "*" "RockFluidUnitInterpretation" : "Intervals[].GeologicUnitInterpretationIDs[]"
@@ -237,6 +242,7 @@ class "WellboreIntervalSet" <<work-product-component>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "WellboreMarkerSet" <<work-product-component>>
    "WellboreIntervalSet" --> "*" "WellboreMarkerSet" : "Intervals[].StartMarkerSetID"

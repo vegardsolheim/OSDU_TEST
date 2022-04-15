@@ -38,8 +38,20 @@
       "type": "string",
       "title": "FeatureID",
       "description": "Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.",
-      "pattern": "^[\\w\\-\\.]+:(work-product-component\\-\\-LocalBoundaryFeature|work-product-component\\-\\-LocalModelFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-BoundaryFeature|master-data\\-\\-ModelFeature|master-data\\-\\-RockVolumeFeature|work-product-component\\-\\-LocalBoundaryFeature|work-product-component\\-\\-LocalModelFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
       "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "BoundaryFeature"
+        },
+        {
+          "GroupType": "master-data",
+          "EntityType": "ModelFeature"
+        },
+        {
+          "GroupType": "master-data",
+          "EntityType": "RockVolumeFeature"
+        },
         {
           "GroupType": "work-product-component",
           "EntityType": "LocalBoundaryFeature"

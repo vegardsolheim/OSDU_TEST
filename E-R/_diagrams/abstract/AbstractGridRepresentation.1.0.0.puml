@@ -157,27 +157,31 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "DomainType" <<reference-data>>
    "AbstractInterpretation" --> "1" "DomainType" : "DomainTypeID"
    "DomainType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalBoundaryFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalModelFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "ModelFeature" <<master-data>>
    "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
-   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "EarthModelInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "EarthModelInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "StructuralOrganizationInterpretation" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "StructuralOrganizationInterpretation" : "StructuralOrganizationInterpretationIDs[]"
@@ -217,6 +221,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "TectonicSettingType" <<reference-data>>
    "StructuralOrganizationInterpretation" --> "1" "TectonicSettingType" : "TectonicSettingTypeID"
    "TectonicSettingType" *-- "1" "AbstractReferenceType" : "allOf"
+   "StructuralOrganizationInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "PersistedCollection" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "PersistedCollection" : "WellboreCollectionIDs[]"
@@ -260,6 +265,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "AbstractGeologicUnitInterpretation" --> "1" "GeologicUnitShapeType" : "GeologicUnitShapeTypeID"
    "GeologicUnitShapeType" *-- "1" "AbstractReferenceType" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "DepositionGeometryType" <<reference-data>>
    "StratigraphicUnitInterpretation" --> "1" "DepositionGeometryType" : "DepositionGeometryTypeID"
@@ -296,6 +302,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "FluidPhaseType" <<reference-data>>
    "RockFluidUnitInterpretation" --> "1" "FluidPhaseType" : "FluidPhaseTypeID"
@@ -307,6 +314,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
+   "RockFluidOrganizationInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
    class "GeobodyInterpretation" <<work-product-component>>
@@ -315,6 +323,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
@@ -327,6 +336,7 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    "AquiferInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "AquiferInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AquiferInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "AquiferInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "AquiferInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "TimeSeries" <<work-product-component>>
    "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"

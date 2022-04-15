@@ -110,8 +110,12 @@
               "title": "Feature ID",
               "description": "Reference to the local model feature the interpretation refers to.",
               "example": "namespace:work-product-component--LocalModelFeature:01038741-3433-406B-9189-22B298C3E2A2:",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ModelFeature|work-product-component\\-\\-LocalModelFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "ModelFeature"
+                },
                 {
                   "GroupType": "work-product-component",
                   "EntityType": "LocalModelFeature"

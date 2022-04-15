@@ -5,6 +5,27 @@
   "title": "StructuralOrganizationInterpretation",
   "description": "Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -58,7 +79,7 @@
           "title": "Local Model Feature ID",
           "description": "The local model feature this interpretation belongs to",
           "format": "uri-reference",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ModelFeature|work-product-component\\-\\-LocalModelFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       },
       "required": [
