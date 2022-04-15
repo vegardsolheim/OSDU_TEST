@@ -113,8 +113,12 @@
               "title": "Local Rock Volume Feature ID",
               "description": "The reference to a local rock volume feature, to which this interpretation is associated.",
               "example": "namespace:work-product-component--LocalRockVolumeFeature:85348741-3433-406B-9189-22B298C2A2D2:",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-RockVolumeFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "RockVolumeFeature"
+                },
                 {
                   "GroupType": "work-product-component",
                   "EntityType": "LocalRockVolumeFeature"

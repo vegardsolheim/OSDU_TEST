@@ -112,27 +112,30 @@ class "RockFluidOrganizationInterpretation" <<work-product-component>>
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    abstract class "AbstractInterpretation" <<abstract>>
+   class "BoundaryFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalBoundaryFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalModelFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "ModelFeature" <<master-data>>
    "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
-   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
@@ -143,7 +146,9 @@ class "RockFluidOrganizationInterpretation" <<work-product-component>>
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
+   "RockFluidOrganizationInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

@@ -530,8 +530,30 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
    1. [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md).
+   1. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
+3. **UnitOfMeasure References** from `AbstractAnyCrsFeatureCollection`<br>
+   The [ADR - Change of CRS Catalog and Convert Services to dynamically read CRS/CT reference data using Record Id](https://community.opengroup.org/osdu/platform/system/home/-/issues/94)
+   plans to use the GeoJSON-like fragment `AbstractAnyCrsFeatureCollection` in the `/convertGeoJson` endpoint.
+   The `AbstractAnyCrsFeatureCollection` was missing a relationship to UnitOfMeasure for the vertical unit if the data
+   structure contains 3-dimensional data. Such a property, `VerticalUnitID` was added
+   to [`AbstractAnyCrsFeatureCollection:1.1.0`](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md). The new version is
+   immediately adopted in the CRS Converter API (see ADR). For ordinary data records the adoption is more difficult due
+   to the chaining of schema fragments. Example: an ordinary `master-data--Basin` includes `AbstractMaster`, which
+   includes `AbstractSpatialLocation`, which finally includes the `AbstractAnyCrsFeatureCollection`. We want to avoid
+   unnecessary schema updates (incremental semantic version numbers). Instead, we plan **_opportunistic adoption_**,
+   i.e. if a schema extension is carries out, which requires a type to get an incremented version number, the schema is
+   then simultaneously changed to include the latest schema fragments.<br>
+   This should not stop consumers/operators from starting to populate e.g.
+   the `data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID`. This extension is permitted due to the default
+   setting for nested dictionaries `"additionalProperties": true`.<br>
+   The following fragments are **_prepared_** to be used by opportunistic adoption:
+    * [`AbstractAnyCrsFeatureCollection:1.1.0`](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) - the main cause for
+      this change. It is included by:
+      * [`AbstractSpatialLocation:1.1.0`](abstract/AbstractSpatialLocation.1.1.0.md), which is included by
+        * [`AbstractMasterData:1.1.0`](abstract/AbstractMaster.1.1.0.md)
+        * [`AbstractWorkProductComponent:1.1.0`](abstract/AbstractWorkProductComponent.1.1.0.md)
    2. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
-3. **Well Status and Classification V3 (PPDM)**
+4. **Well Status and Classification V3 (PPDM)**
    1.**_New types_**
       1. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/WellPlayType.1.0.0.md) new OPEN, due to
       governance taken over by PPDM. [Migration notes](../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
