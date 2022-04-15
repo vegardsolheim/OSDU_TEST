@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-supported-file-formats": [
     "RESQML"
   ],
@@ -12,6 +12,27 @@
   "title": "RockFluidUnitInterpretation",
   "description": "A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
@@ -32,7 +53,7 @@
           "type": "string",
           "title": "Local Rock Volume Feature ID",
           "description": "The reference to a local rock volume feature, with which this interpretation is associated.",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalRockVolumeFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-RockVolumeFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "FluidPhaseTypeID": {
           "type": "string",

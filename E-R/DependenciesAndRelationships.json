@@ -1035,6 +1035,27 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
+        "targetEntity": "BoundaryFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
         "targetEntity": "LocalBoundaryFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -2569,6 +2590,13 @@
         "targetEntity": "AbstractInterpretation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -4245,6 +4273,13 @@
         "targetEntity": "AbstractInterpretation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -6241,6 +6276,20 @@
       },
       {
         "cardinality": "1",
+        "name": "PropertyTopologyID",
+        "targetEntity": "SeismicHorizon",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PropertyTopologyID",
+        "targetEntity": "SeismicFault",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "IndexableElementID",
         "targetEntity": "IndexableElement",
         "targetGroup": "reference-data",
@@ -6781,6 +6830,13 @@
         "targetEntity": "AbstractInterpretation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -9901,7 +9957,28 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
         "targetEntity": "LocalModelFeature",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
       },
@@ -10474,6 +10551,13 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
         "targetEntity": "LocalModelFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -10524,6 +10608,13 @@
         "targetEntity": "AbstractInterpretation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
       },
       {
         "cardinality": "1",
@@ -12779,6 +12870,13 @@
       {
         "cardinality": "1",
         "name": "FeatureID",
+        "targetEntity": "RockVolumeFeature",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
         "targetEntity": "LocalRockVolumeFeature",
         "targetGroup": "work-product-component",
         "type": "relation"
@@ -12899,6 +12997,13 @@
         "name": "TectonicSettingTypeID",
         "targetEntity": "TectonicSettingType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
@@ -14533,6 +14638,13 @@
         "name": "MemberIDs[]",
         "targetEntity": "ReservoirCompartmentInterpretation",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FeatureID",
+        "targetEntity": "ModelFeature",
+        "targetGroup": "master-data",
         "type": "relation"
       },
       {
