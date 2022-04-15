@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RockFluidUnitInterpretation [Status: Pending]
+# RockFluidUnitInterpretation [Status: Accepted]
 A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`
 * Governance Authorities: OSDU, Energistics

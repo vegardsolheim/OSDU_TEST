@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# VoidageGroupInterpretation [Status: Pending]
+# VoidageGroupInterpretation [Status: Accepted]
 A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`
 * Governance Authorities: Energistics RESQML2.2

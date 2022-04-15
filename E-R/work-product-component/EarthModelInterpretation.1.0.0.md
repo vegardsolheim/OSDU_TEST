@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# EarthModelInterpretation [Status: Pending]
+# EarthModelInterpretation [Status: Accepted]
 A single, consistent interpretation of an entire earth model.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`
 * Governance Authorities: OSDU

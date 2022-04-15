@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# RockFluidOrganizationInterpretation [Status: Pending]
+# RockFluidOrganizationInterpretation [Status: Accepted]
 A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`
 * Governance Authorities: OSDU
