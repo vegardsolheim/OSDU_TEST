@@ -128,8 +128,12 @@
               "type": "string",
               "title": "Model Feature Identifier",
               "description": "Reference to the Feature this Interpretation refers to.",
-              "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ModelFeature|work-product-component\\-\\-LocalModelFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "ModelFeature"
+                },
                 {
                   "GroupType": "work-product-component",
                   "EntityType": "LocalModelFeature"
@@ -197,7 +201,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "x-osdu-governance-authorities": [
     "Energistics RESQML2.2"
   ],
