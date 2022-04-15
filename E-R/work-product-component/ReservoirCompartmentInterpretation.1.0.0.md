@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ReservoirCompartmentInterpretation [Status: Pending]
+# ReservoirCompartmentInterpretation [Status: Accepted]
 A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`
 * Governance Authorities: OSDU

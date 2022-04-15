@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# StructuralOrganizationInterpretation [Status: Pending]
+# StructuralOrganizationInterpretation [Status: Accepted]
 Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`
 * Governance Authorities: OSDU

@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AquiferInterpretation [Status: Pending]
+# AquiferInterpretation [Status: Accepted]
 An interpretation of a RockVolumeFeature as water-bearing rocks
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--AquiferInterpretation:1.0.0`
 * Governance Authorities: OSDU

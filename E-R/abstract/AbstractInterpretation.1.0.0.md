@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# AbstractInterpretation [Status: Pending]
+# AbstractInterpretation [Status: Accepted]
 The group of properties shared by different kinds of interpretations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractInterpretation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractInterpretation.1.0.0.xlsx)
