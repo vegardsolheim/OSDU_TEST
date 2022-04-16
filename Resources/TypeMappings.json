@@ -101,7 +101,7 @@
   },
   "Play Type": {
     "AliasName": "PPDM List Name",
-    "OSDU": "WellPlayType"
+    "OSDU": "PlayType"
   },
   "Processing Parameter Type": {
     "AliasName": "PPDM List Name",
@@ -181,7 +181,7 @@
   },
   "Resource Play Type, Well Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "WellPlayType"
+    "OSDU": "PlayType"
   },
   "Role": {
     "AliasName": "PPDM Alias/Alternate Name",

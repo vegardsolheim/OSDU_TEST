@@ -686,8 +686,8 @@
   {
     "kind": "reference-data--PlayType:1.0.0",
     "Key": "PlayType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/PlayType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
+    "FileName": "Manifests/reference-data/OPEN/PlayType.1.0.0.json",
+    "LastCommitDate": "2022-04-16T08:09:26+02:00"
   },
   {
     "kind": "reference-data--PlugType:1.0.0",
@@ -1204,12 +1204,6 @@
     "Key": "WellLogSamplingDomainType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellLogSamplingDomainType.1.0.0.json",
     "LastCommitDate": "2021-05-14T06:41:10+00:00"
-  },
-  {
-    "kind": "reference-data--WellPlayType:1.0.0",
-    "Key": "WellPlayType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/WellPlayType.1.0.0.json",
-    "LastCommitDate": "2022-03-14T09:28:08+01:00"
   },
   {
     "kind": "reference-data--WellProductType:1.0.0",

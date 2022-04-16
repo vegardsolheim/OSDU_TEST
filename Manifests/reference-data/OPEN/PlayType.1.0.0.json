@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:OilSands.InSitu",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.InSitu",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -26,13 +26,13 @@
         "Description": "Oil sands in situ describes using special technology to mobilize the oil with heat or solvent.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:OilSands.Mineable",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands.Mineable",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -55,13 +55,13 @@
         "Description": "Oil sands mineable describes using surface mining techniques.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:Shale.ShaleGas",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleGas",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -84,13 +84,13 @@
         "Description": "Shale gas plays primarily produce gas from shale formations.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:Shale.ShaleOil",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -113,13 +113,13 @@
         "Description": "Shale oil plays primarily produce oil from shale formations.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:CarbonCaptureAndStorage",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureAndStorage",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -149,13 +149,50 @@
         "Description": "A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:CoalbedMethane",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CarbonCaptureStorage",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carbon Capture and Storage",
+        "NameAlias": [
+          {
+            "AliasName": "CCS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "CarbonCaptureStorage",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: please use CarbonCaptureAndStorage instead. A Carbon Capture and Storage (CCS) Play Type describes an intention or development to sequester and/or store CO2 in the subsurface.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA e298d00d.",
+        "CommitDate": "2022-04-16T08:09:26+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PlayType:CoalbedMethane",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -185,13 +222,13 @@
         "Description": "A Coalbed Methane (CBM) Play Type describes an intention or development to produce hydrocarbons from an impermeable matrix of coal beds.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:Conventional",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Conventional",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -214,13 +251,13 @@
         "Description": "A Conventional Play Type describes an intention or development to produce hydrocarbons from a typical, porous and permeable reservoir.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:GasHydrate",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:GasHydrate",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -243,13 +280,13 @@
         "Description": "A Gas Hydrate Play Type describes an intention or development to produce methane trapped within the molecular structure of solid water (ice.)",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:NonHydrocarbon",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:NonHydrocarbon",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -272,13 +309,13 @@
         "Description": "A Non-hydrocarbon Play Type does not have hydrocarbons as the main objective. Examples are geothermal, potash, uranium and sulfur.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:OilSands",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:OilSands",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -301,13 +338,13 @@
         "Description": "An Oil Sands Play Type describes an intention or development to produce bitumen or very heavy oil from a sand reservoir.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:Shale",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:Shale",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -330,13 +367,13 @@
         "Description": "A Shale Play Type describes an intention or development to produce hydrocarbons from shale, using special methods to release the hydrocarbons from the very low permeability mudrock.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:SubSalt",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:SubSalt",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -366,13 +403,13 @@
         "Description": "A Sub-salt Play Type describes an intention or development to produce hydrocarbons from beneath a salt layer.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellPlayType:TightSand",
-      "kind": "osdu:wks:reference-data--WellPlayType:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--PlayType:TightSand",
+      "kind": "osdu:wks:reference-data--PlayType:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -395,8 +432,8 @@
         "Description": "A Tight Sand Play Type describes an intention or development to produce hydrocarbons from a low-permeability reservoir using special completion techniques.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellPlayType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/PlayType.1.0.0.xlsx; commit SHA 4ae57961.",
+        "CommitDate": "2022-04-15T17:42:06+02:00"
       }
     }
   ]

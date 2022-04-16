@@ -26,6 +26,9 @@
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
   ],
+  "PlayType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play Type"
+  ],
   "ProcessingParameterType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing Parameter Type"
   ],
@@ -61,9 +64,6 @@
   ],
   "WellInterestType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Interest"
-  ],
-  "WellPlayType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play Type"
   ],
   "WellProductType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Product Type"
