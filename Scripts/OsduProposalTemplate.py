@@ -312,8 +312,9 @@ class OsduProposalTemplate(object):
     def set_auto_filters_and_add_empty_records(self):
         for item in self.sheets.values():
             last_row = item.get(self.LAST_ROW, self.ADDITIONAL_EMPTY_ROWS)
+            empty = -1 if len(item.get(self.RECORDS, [])) == 0 else 0  # this is weird, subtract one if empty sheet
             if sheet := item.get(self.SHEET):
-                last_row = self.add_empty_records_to_sheet(sheet, last_row - 4)
+                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3 + empty)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
     def __header_names_and_formats(self) -> dict:
