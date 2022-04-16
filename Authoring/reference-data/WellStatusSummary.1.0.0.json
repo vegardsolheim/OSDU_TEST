@@ -82,7 +82,7 @@
         "PlayTypeID": {
           "type": "string",
           "description": "The play type permitted in this summary category.",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellPlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

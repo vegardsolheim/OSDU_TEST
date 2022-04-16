@@ -555,7 +555,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    2. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
 4. **Well Status and Classification V3 (PPDM)**
    1.**_New types_**
-      1. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/WellPlayType.1.0.0.md) new OPEN, due to
+      1. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/PlayType.1.0.0.md) new OPEN, due to
       governance taken over by PPDM. [Migration notes](../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
    2. **_New Schema Versions_**
       1. [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../E-R/reference-data/WellStatusSummary.1.0.0.md), a new

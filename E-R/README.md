@@ -258,7 +258,7 @@
 * [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
 * [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
 * [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
-* [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
+* [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._
@@ -352,7 +352,6 @@
 * [WellFluidDirection.1.0.0](reference-data/WellFluidDirection.1.0.0.md) &mdash; _Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well._
 * [WellInterestType.1.0.0](reference-data/WellInterestType.1.0.0.md) &mdash; _Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest._
 * [WellLogSamplingDomainType.1.0.0](reference-data/WellLogSamplingDomainType.1.0.0.md) &mdash; _The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime._
-* [WellPlayType.1.0.0](reference-data/WellPlayType.1.0.0.md) &mdash; _Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [WellProductType.1.0.0](reference-data/WellProductType.1.0.0.md) &mdash; _Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component._
 * [WellRole.1.0.0](reference-data/WellRole.1.0.0.md) &mdash; _Role [Well Role] is the current purpose, whether planned or actual. If there are multiple Roles among a well’s components, the well may be assigned the facet value with the highest significance. The value of Role may change over the Life Cycle._
 * [WellSiteProductType.1.0.0](reference-data/WellSiteProductType.1.0.0.md) &mdash; _Type of product produced in context of the well site._

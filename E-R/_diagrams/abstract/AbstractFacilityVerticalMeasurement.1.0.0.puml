@@ -237,9 +237,7 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   class "WellPlayType" <<reference-data>>
-   "WellStatusSummary" --> "1" "WellPlayType" : "PlayTypeID"
-   "WellPlayType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellStatusSummary" --> "1" "PlayType" : "PlayTypeID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
