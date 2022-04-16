@@ -29,6 +29,9 @@ class Constants(object):
     TITLE = 'title'
     DESCRIPTION = 'description'
     ENUM = 'enum'
+    NAME = 'name'
+    VERSION = 'version'
+    GROUP = 'group'
     #
     JSON_EXTENSION = '.json'
     EXCEL_EXTENSION = '.xlsx'

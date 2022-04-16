@@ -6,6 +6,7 @@ from Scripts.Constants import Constants
 from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.VirtualProperties import VirtualProperties
+from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
 class OsduProposalTemplate(object):
@@ -312,7 +313,7 @@ class OsduProposalTemplate(object):
         for item in self.sheets.values():
             last_row = item.get(self.LAST_ROW, self.ADDITIONAL_EMPTY_ROWS)
             if sheet := item.get(self.SHEET):
-                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
+                last_row = self.add_empty_records_to_sheet(sheet, last_row - 4)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
     def __header_names_and_formats(self) -> dict:
@@ -755,3 +756,23 @@ class OsduProposalTemplate(object):
                 jv = '|'.join(v)
                 col = col_lut[c_key]
                 ws.write(row, col, jv, self.r_row_std)
+
+    def add_fragment_version_sheet(self, fragments: IncludedSchemaFragments):
+        headers = fragments.get_headers()
+        keys = fragments.get_keys()
+        ws = self.wb.add_worksheet(name=Pc.INCLUDED_FRAGMENTS_SHEET)
+        ws.set_column('A:A', 40)
+        ws.set_column('B:Z', 20)
+        row = 0
+        col_lut = {}
+        for i, h in enumerate(headers):
+            ws.write(row, i, h, self.r_hdr_blu)
+            col_lut[keys[i]] = i
+        ws.freeze_panes(1, 2)
+        for key, value in fragments.fragments.items():
+            row += 1
+            ws.write(row, 0, key, self.r_row_std)
+            for c_key, v in value.items():
+                if col := col_lut.get(c_key):
+                    ws.write(row, col, v, self.r_row_std)
+

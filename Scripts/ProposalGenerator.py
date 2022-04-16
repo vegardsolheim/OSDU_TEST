@@ -14,6 +14,7 @@ from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
+from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
 class ProposalGenerator(object):
@@ -54,6 +55,7 @@ class ProposalGenerator(object):
         self.workbook_path = None
         self.generated = None
         self.virtual_properties = None
+        self.included_fragments = None
         self.hdr_lookup = {}
         self.rec_lookup = {}
         self.wb = None
@@ -96,13 +98,12 @@ class ProposalGenerator(object):
         self.workbook = OsduProposalTemplate(workbook)
         self.workbook_path = workbook
         self.entity_prp = self.__create_entity_properties(group_type)
-        self.generated = {Constants.PROPERTIES: {Constants.SYS_DATA: {Constants.PROPERTIES: {
-            'OneProperty': {Constants.TYPE: Constants.STRING,
-                            Constants.TITLE: 'One Property',
-                            Constants.DESCRIPTION: 'A description of OneProperty.',
-                            Constants.EXAMPLE: 'ExampleValue'}}}}}
-        self.__setup_main_sheet()
-        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+        self.generated = {Constants.PROPERTIES: {}}
+        self.__setup_main_sheet(self.generated)
+        if group_type not in [Constants.ABSTRACT, 'data-collection', 'manifests', 'type']:
+            self.__set_included_fragment_defaults(self.entity_prp)
+            self.workbook.add_fragment_version_sheet(self.included_fragments)
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
@@ -125,6 +126,8 @@ class ProposalGenerator(object):
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
         if self.folder != Constants.ABSTRACT:
+            self.included_fragments = IncludedSchemaFragments(self.generated, self.sem_version)
+            self.workbook.add_fragment_version_sheet(self.included_fragments)
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
@@ -438,12 +441,12 @@ class ProposalGenerator(object):
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
-        result = {Pgc.HDR_VER: self.__get_sem_version_number(kind)}
-        result[Pgc.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
-        result[Pgc.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[Pgc.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
-        result[Pgc.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
-        result[Pgc.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
+        result = {Pgc.HDR_VER: self.__get_sem_version_number(kind),
+                  Pgc.HDR_TIT: self.generated.get(Constants.TITLE, 'No Title'),
+                  Pgc.HDR_DSC: self.generated.get(Constants.DESCRIPTION, 'No Description'),
+                  Pgc.HDR_GOV: self.generated.get(Constants.X_GOVERNANCE_MODEL, ''),
+                  Pgc.HDR_AUT: self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, ''),
+                  Pgc.HDR_SFT: '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))}
         if kind == default_kind:
             result[Pgc.HDR_GTY] = self.folder
             result[Pgc.HDR_NAM] = result[Pgc.HDR_TIT]
@@ -456,6 +459,7 @@ class ProposalGenerator(object):
             self.__set_master_sub_type(result, side_car)
         elif result[Pgc.HDR_GTY] == Constants.WPC_GROUP_TYPE:  # 'work-product-component'
             self.__set_wpc_sub_type(result, side_car)
+        self.__set_included_fragment_defaults(result)
         self.__set_virtual_property_defaults(result)
         return result
 
@@ -483,6 +487,9 @@ class ProposalGenerator(object):
                 vp[Constants.VIRTUAL_DEFAULT_LOCATION] = \
                     Constants.create_virtual_property_structure(Constants.OBJECT, priorities)
         self.virtual_properties = VirtualProperties(vp)
+
+    def __set_included_fragment_defaults(self, result: dict):
+        self.included_fragments = IncludedSchemaFragments(result[Pgc.HDR_GTY])
 
     def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
