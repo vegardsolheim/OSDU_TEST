@@ -32,14 +32,15 @@ class ChangeReport(object):
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __get_change_report_path_with_date(self):
-        path_parts = [Constants.ER_FOLDER[0], self.CHANGE_REPORTS_FOLDER, 'ChangeReport-{}.md'.format(self.last_upd)]
+        path_parts = [Constants.ER_FOLDER[0], self.CHANGE_REPORTS_FOLDER, f'ChangeReport-{self.last_upd}.md']
+
         return os.path.join(Constants.SCHEMA_ROOT, *path_parts)
 
     def __init__(self, dependencies: dict):
         self.last_upd = ''
         self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
-        print('ChangeReport.COMMUNITY: {}'.format(str(self.COMMUNITY)))
+        print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
         self.report_dir = os.path.dirname(self.get_change_report_path())
         self.report_dir_w_date = os.path.dirname(self.__get_change_report_path_with_date())
         self.__count = 0
@@ -89,8 +90,8 @@ class ChangeReport(object):
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', '# `{}` Schemas'.format(gty), '',
-                                   self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+                self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+
                 last_gty = gty
             fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
             if kind in self.baseline_schemas:
@@ -112,13 +113,13 @@ class ChangeReport(object):
         if summary_chg:
             self.lines.extend([' ',
                                '# Summary of Changed Schemas',
-                               '**Number of changed Schemas: {}**'.format(len(summary_chg)), ' ',
+                               f'**Number of changed Schemas: {len(summary_chg)}**', ' ',
                                self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
             self.lines.extend(summary_chg)
         if summary_new:
             self.lines.extend([' ',
                                '# Summary of New Schemas',
-                               '**Number of new Schemas: {}**'.format(len(summary_new)), ' ',
+                               f'**Number of new Schemas: {len(summary_new)}**', ' ',
                                self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
             self.lines.extend(summary_new)
 
@@ -127,7 +128,7 @@ class ChangeReport(object):
         md = e_to_md.find_markdown_for_kind(kind)
         if md is not None:
             relative_md = pathlib.Path(os.path.relpath(md, self.report_dir_w_date)).as_posix()
-            fixed_kind = '&rarr; [{}]({})'.format(fixed_kind, relative_md)
+            fixed_kind = f'&rarr; [{fixed_kind}]({relative_md})'
         return fixed_kind
 
     def __get_community_status(self, kind: str) -> str:
@@ -143,10 +144,10 @@ class ChangeReport(object):
         result = ''
         comparer = SemanticVersionComparison(older, younger)
         if older != '' and comparer.is_versioned():
-            print('Checking {}'.format(comparer.report_context()))
+            print(f'Checking {comparer.report_context()}')
             errors = BreakingChangeDetection.execute_comparison(older, younger)
             if len(errors) > 0:
-                result = 'Error: breaking change: {}'.format(comparer.report_context())
+                result = f'Error: breaking change: {comparer.report_context()}'
                 Logger.log_error_or_warning(result)
                 all_errors = '\n'.join(errors)
                 Logger.log_error_or_warning(all_errors)
@@ -163,12 +164,9 @@ class ChangeReport(object):
         path = self.get_change_report_path()
         with open(path, encoding=Constants.UTF8) as f:
             content = f.readlines()
-        search_hdr = '# Snapshot {}'.format(self.last_upd)
-        search_lnk = 'Detailed report of changes _after_ ' \
-                     '[{}](./{}/ChangeReport-{}.md).'.format(self.last_upd,
-                                                             self.CHANGE_REPORTS_FOLDER,
-                                                             self.last_upd)
-
+        search_hdr = f'# Snapshot {self.last_upd}'
+        search_lnk = f'Detailed report of changes _after_ ' \
+                     f'[{self.last_upd}](./{self.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
             if line.startswith(search_hdr) and i + 1 < len(content) and content[i + 1].startswith(search_lnk):
                 return  # we found a header already
@@ -179,10 +177,7 @@ class ChangeReport(object):
 
     def __load_schema_status(self) -> dict:
         path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
-        if os.path.exists(path):
-            return Utility.load_json(path)
-        else:
-            return dict()
+        return Utility.load_json(path) if os.path.exists(path) else dict()
 
     def __save_schema_status(self):
         path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
@@ -204,7 +199,7 @@ class ChangeReport(object):
             return 'No Changes'
         prefix = 'Changes: '
         if not report:
-            return prefix + ' in `x-osdu` extensions tags'
+            return f'{prefix} in `x-osdu` extensions tags'
         if not str_equal:
             prefix += 'Differences: '
         return prefix + '; <br />'.join(report)
@@ -235,10 +230,9 @@ class ChangeReport(object):
                             which = 'baseline'
                             what = 'added to'
                         if key in self.JSON_KEYS:
-                            report.append(
-                                '{} {} {} schema'.format(self.__key_in_context(self.__parent_key, key), what, which))
+                            report.append(f'{self.__key_in_context(self.__parent_key, key)} {what} {which} schema')
                         else:
-                            report.append('{} {} {} schema'.format(key, what, which))
+                            report.append(f'{key} {what} {which} schema')
                 else:
                     c = c_schema[key]
                     b = b_schema[key]
@@ -247,22 +241,21 @@ class ChangeReport(object):
                         self.__recursively_compare(c, b, report)
                         self.__parent_key = ''  # reset
                     elif c != b:
-                        report.append(
-                            'Different values for {}'.format(self.__key_in_context(self.__parent_key, key)))
+                        report.append(f'Different values for {self.__key_in_context(self.__parent_key, key)}')
                     else:
                         self.__count += 1
         elif isinstance(b_schema, list):
             l_b = len(b_schema)
             l_c = len(c_schema)
             if l_c != l_b:
-                report.append('Different array length; current schema {}, baseline {}'.format(l_c, l_b))
+                report.append(f'Different array length; current schema {l_c}, baseline {l_b}')
             for i in range(min(l_c, l_b)):
                 c = c_schema[i]
                 b = b_schema[i]
                 if isinstance(c, (dict, list)):
                     self.__recursively_compare(c, b, report)
                 elif c != b:
-                    report.append('Different values for index {}: current "{}" versus baseline "{}"'.format(i, c, b))
+                    report.append(f'Different values for index {i}: current "{c}" versus baseline "{b}"')
                 else:
                     self.__count += 1
 

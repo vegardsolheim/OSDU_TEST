@@ -14,6 +14,7 @@ from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.VirtualProperties import VirtualProperties
+from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
 class ProposalGenerator(object):
@@ -54,12 +55,13 @@ class ProposalGenerator(object):
         self.workbook_path = None
         self.generated = None
         self.virtual_properties = None
+        self.included_fragments = None
         self.hdr_lookup = {}
         self.rec_lookup = {}
         self.wb = None
         self.sheets = {}
         self.nested_sheet_template = None
-        self.sem_version = arguments.v
+        self.sem_version, self.new_version = self.__set_version_and_new_or_not(arguments)
         self.update = arguments.update or arguments.update_no_override
         self.no_override = arguments.update_no_override  # only used with __update_proposal
 
@@ -91,18 +93,25 @@ class ProposalGenerator(object):
         else:
             Logger.error_abort('Error: no argument(s) supplied')
 
+    @staticmethod
+    def __set_version_and_new_or_not( arguments: argparse.Namespace) -> Tuple[Union[str, None], bool]:
+        old_version = arguments.e.split('.')[-3:]
+        if arguments.e and arguments.v and arguments.e.endswith(arguments.v):
+            return None, False
+        new_version = arguments.v if arguments.v is not None else old_version
+        return new_version, old_version != new_version
+
     def __create_new(self, workbook: str, group_type: str):
         print(f'Creating {workbook}')
         self.workbook = OsduProposalTemplate(workbook)
         self.workbook_path = workbook
         self.entity_prp = self.__create_entity_properties(group_type)
-        self.generated = {Constants.PROPERTIES: {Constants.SYS_DATA: {Constants.PROPERTIES: {
-            'OneProperty': {Constants.TYPE: Constants.STRING,
-                            Constants.TITLE: 'One Property',
-                            Constants.DESCRIPTION: 'A description of OneProperty.',
-                            Constants.EXAMPLE: 'ExampleValue'}}}}}
-        self.__setup_main_sheet()
-        self.workbook.add_virtual_properties_sheet(self.virtual_properties)
+        self.generated = {Constants.PROPERTIES: {}}
+        self.__setup_main_sheet(self.generated)
+        if group_type not in [Constants.ABSTRACT, 'data-collection', 'manifests', 'type']:
+            self.__set_included_fragment_defaults(self.entity_prp)
+            self.workbook.add_fragment_version_sheet(self.included_fragments)
+            self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
 
@@ -125,6 +134,8 @@ class ProposalGenerator(object):
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
         if self.folder != Constants.ABSTRACT:
+            self.included_fragments = IncludedSchemaFragments(self.generated, self.new_version)
+            self.workbook.add_fragment_version_sheet(self.included_fragments)
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
 
@@ -359,7 +370,16 @@ class ProposalGenerator(object):
                 result[Pgc.REC_RGT] = self.entity_prp[Pgc.HDR_GTY]
             else:
                 result[Pgc.REC_RGT] = ref.split('/')[1]
-            result[Pgc.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+            result[Pgc.REC_ROV] = self.__object_version_from_d_ref(ref)
+
+    def __object_version_from_d_ref(self, d_ref: str) -> str:
+        gt = d_ref.split('/')[1] if '/' in d_ref else Constants.ABSTRACT
+        current_version = '.'.join(d_ref.split('/')[-1].split('.')[-4:-1])
+        if gt == Constants.ABSTRACT and self.new_version:  # no change unless a new version is requested
+            fragment = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
+            return self.included_fragments.get_latest_fragment_version(fragment)
+        return current_version
+
 
     @staticmethod
     def __sdu_decode_d_ref(ref: str, result: dict):
@@ -438,12 +458,12 @@ class ProposalGenerator(object):
         default_kind = 'ns:wks:<Group Type>--NoObjectName:NoVersion'
         kind = self.generated.get(Constants.X_SCHEMA_SOURCE, default_kind)
         side_car = self.generated.get(Constants.X_SIDE_CAR)
-        result = {Pgc.HDR_VER: self.__get_sem_version_number(kind)}
-        result[Pgc.HDR_TIT] = self.generated.get(Constants.TITLE, 'No Title')
-        result[Pgc.HDR_DSC] = self.generated.get(Constants.DESCRIPTION, 'No Description')
-        result[Pgc.HDR_GOV] = self.generated.get(Constants.X_GOVERNANCE_MODEL, '')
-        result[Pgc.HDR_AUT] = self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, '')
-        result[Pgc.HDR_SFT] = '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))
+        result = {Pgc.HDR_VER: self.__get_sem_version_number(kind),
+                  Pgc.HDR_TIT: self.generated.get(Constants.TITLE, 'No Title'),
+                  Pgc.HDR_DSC: self.generated.get(Constants.DESCRIPTION, 'No Description'),
+                  Pgc.HDR_GOV: self.generated.get(Constants.X_GOVERNANCE_MODEL, ''),
+                  Pgc.HDR_AUT: self.generated.get(Constants.X_GOVERNANCE_AUTHORITIES, ''),
+                  Pgc.HDR_SFT: '|'.join(self.generated.get(Constants.X_SUPPORTED_FORMATS, []))}
         if kind == default_kind:
             result[Pgc.HDR_GTY] = self.folder
             result[Pgc.HDR_NAM] = result[Pgc.HDR_TIT]
@@ -456,6 +476,7 @@ class ProposalGenerator(object):
             self.__set_master_sub_type(result, side_car)
         elif result[Pgc.HDR_GTY] == Constants.WPC_GROUP_TYPE:  # 'work-product-component'
             self.__set_wpc_sub_type(result, side_car)
+        self.__set_included_fragment_defaults(result)
         self.__set_virtual_property_defaults(result)
         return result
 
@@ -483,6 +504,9 @@ class ProposalGenerator(object):
                 vp[Constants.VIRTUAL_DEFAULT_LOCATION] = \
                     Constants.create_virtual_property_structure(Constants.OBJECT, priorities)
         self.virtual_properties = VirtualProperties(vp)
+
+    def __set_included_fragment_defaults(self, result: dict):
+        self.included_fragments = IncludedSchemaFragments(result[Pgc.HDR_GTY])
 
     def __set_master_sub_type(self, result: dict, side_car: Union[list, None]):
         if side_car is not None:
@@ -557,6 +581,8 @@ class ProposalGenerator(object):
         if not entity_name:
             exit('Error: no proposal to update.')
         proposal_source = Utility.get_proposal_path(entity_name, False)
+        if not proposal_source:
+            exit('Error: no proposal to update.')
         schema_source = Utility.get_generated_path(entity_name, False)
         self.generated = Utility.load_json(schema_source)
         vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
@@ -565,7 +591,9 @@ class ProposalGenerator(object):
         self.sem_version = '.'.join(fn.split('.')[-3:])
         self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
         self.workbook = OsduProposalTemplate(self.workbook_path)
+        self.included_fragments = IncludedSchemaFragments(self.generated, None)
         self.__read_workbook(proposal_source)
+        self.workbook.add_fragment_version_sheet(self.included_fragments)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
         print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))

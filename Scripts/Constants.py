@@ -29,6 +29,9 @@ class Constants(object):
     TITLE = 'title'
     DESCRIPTION = 'description'
     ENUM = 'enum'
+    NAME = 'name'
+    VERSION = 'version'
+    GROUP = 'group'
     #
     JSON_EXTENSION = '.json'
     EXCEL_EXTENSION = '.xlsx'
@@ -119,6 +122,7 @@ class Constants(object):
     ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
+    SIDE_CAR_TO_REF = 'SideCarToPropertyName'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"

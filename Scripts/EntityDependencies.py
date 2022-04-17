@@ -11,6 +11,8 @@ from Scripts.Logger import Logger
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
     ENTITY_DEPENDENCIES_PATH = None
+    ENTITY_NAME = 'entity_name'
+    ENTITY_GROUP = Constants.GROUP
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
@@ -34,9 +36,9 @@ class EntityDependencies(object):
             EntityDependencies.ENTITY_DEPENDENCIES = EntityDependencies()
         return next(
             (
-                value.get('group')
+                value.get(EntityDependencies.ENTITY_GROUP)
                 for value in EntityDependencies.ENTITY_DEPENDENCIES.values()
-                if value.get('entity_name', '') == entity_name
+                if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name
             ),
             None,
         )
@@ -121,9 +123,9 @@ class EntityDependencies(object):
 
     @staticmethod
     def __is_deprecated(dependencies: dict) -> bool:
-        group = dependencies.get('group')
+        group = dependencies.get(EntityDependencies.ENTITY_GROUP)
         kind = dependencies.get(Constants.SYS_KIND)
-        entity_name = dependencies.get('entity_name')
+        entity_name = dependencies.get(EntityDependencies.ENTITY_NAME)
         if group and kind and entity_name:
             fn = f'{entity_name}.{kind.split(":")[-1]}{Constants.JSON_EXTENSION}'
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn)
@@ -147,7 +149,7 @@ class EntityDependencies(object):
         descriptions = []
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' not in entity:
-                gt = dep.get('group', '-')
+                gt = dep.get(EntityDependencies.ENTITY_GROUP, '-')
                 path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
                                     entity + Constants.JSON_EXTENSION)
                 if os.path.isfile(path):
@@ -221,8 +223,8 @@ class EntityDependencies(object):
         masters = []
         wpc = []
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
-            en = dep.get('entity_name')
-            gr = dep.get('group')
+            en = dep.get(EntityDependencies.ENTITY_NAME)
+            gr = dep.get(EntityDependencies.ENTITY_GROUP)
             if gr in types:
                 lst = masters if gr == types[0] else wpc
                 if en not in lst:
