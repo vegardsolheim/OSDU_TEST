@@ -1233,7 +1233,7 @@
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
     "Key": "WellboreTrajectoryType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellboreTrajectoryType.1.0.0.json",
-    "LastCommitDate": "2022-04-04T09:57:12+02:00"
+    "LastCommitDate": "2022-04-17T16:31:52+02:00"
   },
   {
     "kind": "reference-data--WordFormatType:1.0.0",

@@ -353,6 +353,34 @@
         "Source": "Workbook Authoring/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 45b10f9e.",
         "CommitDate": "2022-03-14T09:28:08+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Directional",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Directional.Directional",
+        "Code": "Directional",
+        "InactiveIndicator": true,
+        "Description": "DEPRECATED: please use Inclined instead. A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used.",
+        "Source": "Workbook Authoring/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 67de10b0.",
+        "CommitDate": "2022-04-17T16:31:52+02:00"
+      }
     }
   ]
 }
