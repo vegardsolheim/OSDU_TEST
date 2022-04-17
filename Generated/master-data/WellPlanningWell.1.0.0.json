@@ -188,7 +188,8 @@
   "x-osdu-side-car-type-to": [
     {
       "GroupType": "master-data",
-      "EntityType": "Well"
+      "EntityType": "Well",
+      "SideCarToPropertyName": "WellID"
     }
   ],
   "x-osdu-virtual-properties": {

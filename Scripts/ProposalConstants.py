@@ -43,4 +43,5 @@ class ProposalConstants(object):
     PRIMITIVES = ['object', 'string', 'number', 'integer', 'boolean', 'const']
     VALIDATION_SHEET = 'Validation'
     VIRTUAL_PROPERTIES_SHEET = 'VirtualPropertiesSpecification'
+    INCLUDED_FRAGMENTS_SHEET = 'IncludedSchemaFragments'
     PROPOSAL_TEMPLATE = Constants.PROPOSAL_TEMPLATE

@@ -25,7 +25,7 @@ class ProposalSheet(object):
             self.sem_version = self.NO_VERSION
         self.entity_type = ''
         self.group_type = group_type
-        self.headers_obj = dict()
+        self.headers_obj = {}
         self.header_obj_values = {}
         self.headers_prp = {}
         self.properties = []
@@ -114,11 +114,10 @@ class ProposalSheet(object):
         message = []
         group_type = self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
         if group_type != Constants.NESTED and not self.__all_required_headers_present():
-            message.append(
-                'Not all entity type headers found. Expected: {}'.format(', '.join(ProposalConstants.HDR_OBJ)))
+            message.append(f"Not all entity type headers found. Expected: {', '.join(ProposalConstants.HDR_OBJ)}")
         if len(ProposalConstants.HDR_PRP) != len(self.headers_prp):
-            message.append(
-                'Not all property headers found. Expected: {}'.format(', '.join(ProposalConstants.HDR_PRP)))
+            message.append(f"Not all property headers found. Expected: {', '.join(ProposalConstants.HDR_PRP)}")
+
         if not message:
             message = self.__assert_header_consistency(message)
             abort = False
@@ -146,8 +145,9 @@ class ProposalSheet(object):
             message.append(et)
         elif not isinstance(self.entity_type, str):
             sheet = self.sheet.title
-            message.append('Error extracting fundamental entity properties from sheet "{}" -'
-                           ' please open the workbook and save it to make computed values available.'.format(sheet))
+            message.append(f'Error extracting fundamental entity properties from sheet "{sheet}" - '
+                           f'please open the workbook and save it to make computed values available.')
+
             return message
         else:
             self.entity_type = self.entity_type.strip()  # I got a \n once, not funny.
@@ -161,13 +161,12 @@ class ProposalSheet(object):
             sheet_group_type = self.header_obj_values.get(
                 ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE], 'None')
             if not isinstance(sheet_group_type, str) or sheet_group_type.split('/')[0] != self.group_type:
-                message.append('Inconsistent group-type in file path and Group Type cell: '
-                               '{}'.format(str(sheet_group_type)))
+                message.append(f'Inconsistent group-type in file path and Group Type cell: {str(sheet_group_type)}')
+
         elif self.header_obj_values.get(ProposalConstants.HDR_OBJ[ProposalConstants.HDR_GROUP_TYPE],
                                         'None') not in Constants.NESTED_OPTIONS:
-            message.append(
-                'Unexpected group-type "{}", expected "nested" '
-                'because the sheet name does not contain a semantic version number.'.format(et))
+            message.append(f'Unexpected group-type "{et}", expected "nested" because the sheet name does not contain a semantic version number.')
+
         return message
 
     @staticmethod
