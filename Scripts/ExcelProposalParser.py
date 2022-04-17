@@ -194,15 +194,18 @@ class ExcelProposalParser(object):
                 grp = p.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP])
                 found = rfo is not None and grp is not None
                 if found:
-                    sc = self.__side_car_from_gty_rfo(grp, rfo)
+                    name = p.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM])
+                    sc = self.__side_car_from_gty_rfo(name, grp, rfo)
                     break
         if sc is not None:
             self.schema[Constants.X_SIDE_CAR] = sc
 
     @staticmethod
-    def __side_car_from_gty_rfo(group_type: str, entity_type: str) -> Union[list, None]:
+    def __side_car_from_gty_rfo(prp_name: str, group_type: str, entity_type: str) -> Union[list, None]:
         pattern = Constants.create_pattern(group_type, entity_type)
-        return Constants.create_relationship_decoration(pattern)
+        if side_car_spec := Constants.create_relationship_decoration(pattern):
+            side_car_spec[0][Constants.SIDE_CAR_TO_REF] = prp_name
+        return side_car_spec
 
     def __add_properties(self, prp):
         required = []

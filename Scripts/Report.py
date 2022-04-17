@@ -182,10 +182,12 @@ class Report(object):
                 group_type = sc.get(Constants.GROUP_TYPE_LABEL, Constants.ANY_GROUP)
                 sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' \
                           f'{group_type}{Constants.SEPARATOR_UNESCAPED}{entity}:*.*.*'
+                prp_name = sc.get(Constants.SIDE_CAR_TO_REF, '')
                 if entity != Constants.ANY_OBJECT:
                     md_file = self.ENTITY_TYPE_TO_MD.find_markdown_for_entity(entity)
                     md_file = pathlib.Path(Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix()
-                    lines.append(f'   * `{sc_name}` &rarr; [{entity}]({md_file})')
+                    lines.append(f'   * `{sc_name}` &rarr; [{entity}]({md_file}) '
+                                 f'via relationship property `{prp_name}`')
                 else:
                     lines.append(f'   * `{sc_name}`')
             if len(side_car) == 0:  # to any type
@@ -988,6 +990,7 @@ class Report(object):
         skip = skip or os.path.basename(path) == os.path.basename(Constants.get_overview_readme_path())
         return skip
 
+    @staticmethod
     def __get_description(entity: str) -> str:
         file = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
         if file is None:
