@@ -52,6 +52,7 @@ class "DataQuality" <<work-product-component>>
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
+   "AbstractAnyCrsFeatureCollection" --> "1" "UnitOfMeasure" : "VerticalUnitID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"

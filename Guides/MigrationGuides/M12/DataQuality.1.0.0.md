@@ -4,7 +4,8 @@
 
 Migrating  [`osdu:wks:work-product-component--DataQuality:1.0.0`](../../../E-R/work-product-component/DataQuality.1.0.0.md)
 to [`osdu:wks:work-product-component--DataQuality:1.1.0`](../../../E-R/work-product-component/DataQuality.1.1.0.md)
-means adding new properties only. No migration effort expected.
+means adding new properties only. No migration effort expected. Taking the opportunity, this new version includes 
+[AbstractWorkProductComponent:1.1.0](../../../E-R/abstract/AbstractWorkProductComponent.1.1.0.md).
 
 ## New Properties
 

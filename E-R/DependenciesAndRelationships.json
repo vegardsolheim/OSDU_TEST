@@ -4029,7 +4029,7 @@
   "DataQuality.1.1.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
       "AbstractBusinessRule.1.0.0",
       "AbstractQualityMetric.1.1.0"
     ],
@@ -4053,7 +4053,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
