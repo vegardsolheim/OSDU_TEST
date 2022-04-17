@@ -14744,7 +14744,7 @@
   },
   "Well.1.1.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractFacility.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
@@ -14756,7 +14756,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -15968,11 +15968,11 @@
   },
   "Wellbore.1.1.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractFacility.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractWellboreDrillingReason.1.0.0",
-      "AbstractSpatialLocation.1.0.0"
+      "AbstractSpatialLocation.1.1.0"
     ],
     "entity_name": "Wellbore",
     "group": "master-data",
@@ -15982,7 +15982,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -16052,14 +16052,14 @@
       {
         "cardinality": "1",
         "name": "ProjectedBottomHoleLocation",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
       {
         "cardinality": "1",
         "name": "GeographicBottomHoleLocation",
-        "targetEntity": "AbstractSpatialLocation.1.0.0",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

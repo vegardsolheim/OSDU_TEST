@@ -71,7 +71,7 @@
     "ConditionID": "namespace:reference-data--WellCondition:Active:",
     "LifecyclePhaseID": "namespace:reference-data--FacilityStateType:Closed:",
     "BusinessIntentionID": "namespace:reference-data--WellBusinessIntention:Appraise:",
-    "PlayTypeID": "namespace:reference-data--PlayType:Conventional:",
+    "PlayTypeID": "namespace:reference-data--PlayType:OilSands.InSitu:",
     "ExtensionProperties": {}
   }
 }

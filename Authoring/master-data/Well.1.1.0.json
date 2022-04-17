@@ -25,7 +25,7 @@
   },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+      "$ref": "../abstract/AbstractMaster.1.1.0.json"
     },
     {
       "$ref": "../abstract/AbstractFacility.1.0.0.json"

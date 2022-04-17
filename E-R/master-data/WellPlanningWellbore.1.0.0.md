@@ -6,7 +6,7 @@
 # WellPlanningWellbore [Status: Accepted]
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.0.0.md) via relationship property `WellboreID`
+   * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.1.0.md) via relationship property `WellboreID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWellbore:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook WellPlanningWellbore.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWellbore.1.0.0.xlsx)
@@ -58,7 +58,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|optional|Wellbore ID|Identifier of the parent wellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.1.0.md)| |string|optional|Wellbore ID|Identifier of the parent wellbore.|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningWellID &rarr; [WellPlanningWell](WellPlanningWell.1.0.0.md)| |string|optional|Well Planning Well ID|Identifier of the parent well side-car for the well planning domain.|<code>^[\w\-\.]+:master-data\-\-WellPlanningWell:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellPlanningWell](WellPlanningWell.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SurveyProgramIDs[] &rarr; [SurveyProgram](SurveyProgram.1.0.0.md)| |string|optional|Survey Program IDs|A reference to the objects that holds the information about the definitive version of the different survey programs associated with the wellbore|<code>^[\w\-\.]+:master-data\-\-SurveyProgram:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [SurveyProgram](SurveyProgram.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TargetID &rarr; [GeometricTargetSet](GeometricTargetSet.1.0.0.md)| |string|optional|Target ID|The drill targets associated with this definitive Drilling Program|<code>^[\w\-\.]+:master-data\-\-GeometricTargetSet:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [GeometricTargetSet](GeometricTargetSet.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
