@@ -25,27 +25,32 @@ class IncludedSchemaFragments(object):
     def __init__(self, reference: Union[dict, str, openpyxl.workbook.workbook.Worksheet, None], new_version=None):
         self.er = EntityDependencies().ENTITY_DEPENDENCIES
         self.fragments, self.legacy = self.__defaults()
+        self.latest_fragments = self.__get_latest_fragments()
         if isinstance(reference, dict) and Constants.SYS_DATA in reference.get(Constants.PROPERTIES, {}):
-            if all_of := reference[Constants.PROPERTIES][Constants.SYS_DATA].get(Constants.ALL_OF):
-                for one in all_of:
-                    if d_ref := one.get(Constants.D_REF):
-                        e_version = os.path.splitext(os.path.basename(d_ref))[0]
-                        er_dep = self.er.get(e_version)
-                        version = '.'.join(e_version.split('.')[-3:])
-                        name = e_version.replace(f'.{version}', '')
-                        if fragment := self.fragments.get(name):
-                            fragment[self.USED] = 'Used'
-                            if new_version:
-                                continue
-                            fragment[Constants.VERSION] = version
-                            if er_dep:
-                                fragment[Constants.SYS_KIND] = er_dep.get(Constants.SYS_KIND)
+            self.__fragment_versions_from_schema(reference, new_version)
         elif isinstance(reference, str):  # this is a group-type string
             self.__set_group_type_defaults(reference)
         elif isinstance(reference, openpyxl.workbook.workbook.Worksheet):
             self.__extract_from_sheet(reference)
         elif reference is None and new_version is None:
             self.fragments = self.legacy
+
+    def __fragment_versions_from_schema(self, reference, new_version):
+        if not (all_of := reference[Constants.PROPERTIES][Constants.SYS_DATA].get(Constants.ALL_OF)):
+            return
+        for one in all_of:
+            if d_ref := one.get(Constants.D_REF):
+                e_version = os.path.splitext(os.path.basename(d_ref))[0]
+                er_dep = self.er.get(e_version)
+                version = '.'.join(e_version.split('.')[-3:])
+                name = e_version.replace(f'.{version}', '')
+                if fragment := self.fragments.get(name):
+                    fragment[self.USED] = 'Used'
+                    if new_version:
+                        continue
+                    fragment[Constants.VERSION] = version
+                    if er_dep:
+                        fragment[Constants.SYS_KIND] = er_dep.get(Constants.SYS_KIND)
 
     def __extract_from_sheet(self, sheet: openpyxl.workbook.workbook.Worksheet):
         lut = {}
@@ -111,7 +116,21 @@ class IncludedSchemaFragments(object):
                                     Constants.VERSION: version,
                                     self.USED: ' '}
 
+    def __get_latest_fragments(self) -> dict:
+        fragments = {}
+        for key, dep in self.er.items():
+            if '*' in key:
+                continue  # inheritance to skip: no real abstract fragments
+            if group := dep.get(Constants.GROUP):
+                name = dep.get(EntityDependencies.ENTITY_NAME)
+                if group == Constants.ABSTRACT and name not in fragments:
+                    er_dep = dep
+                    if Constants.SUPERSEDED_BY in dep:
+                        er_dep = self.er.get(dep[Constants.SUPERSEDED_BY])
+                    kind = er_dep.get(Constants.SYS_KIND)
+                    version = kind.split(':')[-1] if kind else self.LEGACY_VERSION
+                    fragments[name] = version
+        return fragments
 
-if __name__ == '__main__':
-    schema = Utility.load_json('/Users/admin/Public/PyCharm/osdu-schema/Generated/master-data/Wellbore.1.0.0.json')
-    fs = IncludedSchemaFragments(schema)
+    def get_latest_fragment_version(self, abstract_fragment: str) -> str:
+        return self.latest_fragments.get(abstract_fragment, self.LEGACY_VERSION)

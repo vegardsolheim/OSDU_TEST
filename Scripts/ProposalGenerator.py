@@ -61,7 +61,7 @@ class ProposalGenerator(object):
         self.wb = None
         self.sheets = {}
         self.nested_sheet_template = None
-        self.sem_version = arguments.v
+        self.sem_version, self.new_version = self.__set_version_and_new_or_not(arguments)
         self.update = arguments.update or arguments.update_no_override
         self.no_override = arguments.update_no_override  # only used with __update_proposal
 
@@ -92,6 +92,14 @@ class ProposalGenerator(object):
 
         else:
             Logger.error_abort('Error: no argument(s) supplied')
+
+    @staticmethod
+    def __set_version_and_new_or_not( arguments: argparse.Namespace) -> Tuple[Union[str, None], bool]:
+        old_version = arguments.e.split('.')[-3:]
+        if arguments.e and arguments.v and arguments.e.endswith(arguments.v):
+            return None, False
+        new_version = arguments.v if arguments.v is not None else old_version
+        return new_version, old_version != new_version
 
     def __create_new(self, workbook: str, group_type: str):
         print(f'Creating {workbook}')
@@ -126,7 +134,7 @@ class ProposalGenerator(object):
         self.entity_prp = self.__extract_entity_properties()
         self.__setup_main_sheet()
         if self.folder != Constants.ABSTRACT:
-            self.included_fragments = IncludedSchemaFragments(self.generated, self.sem_version)
+            self.included_fragments = IncludedSchemaFragments(self.generated, self.new_version)
             self.workbook.add_fragment_version_sheet(self.included_fragments)
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         self.workbook.save()
@@ -362,7 +370,16 @@ class ProposalGenerator(object):
                 result[Pgc.REC_RGT] = self.entity_prp[Pgc.HDR_GTY]
             else:
                 result[Pgc.REC_RGT] = ref.split('/')[1]
-            result[Pgc.REC_ROV] = '.'.join(ref.split('/')[-1].split('.')[1:4])
+            result[Pgc.REC_ROV] = self.__object_version_from_d_ref(ref)
+
+    def __object_version_from_d_ref(self, d_ref: str) -> str:
+        gt = d_ref.split('/')[1] if '/' in d_ref else Constants.ABSTRACT
+        current_version = '.'.join(d_ref.split('/')[-1].split('.')[-4:-1])
+        if gt == Constants.ABSTRACT and self.new_version:  # no change unless a new version is requested
+            fragment = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
+            return self.included_fragments.get_latest_fragment_version(fragment)
+        return current_version
+
 
     @staticmethod
     def __sdu_decode_d_ref(ref: str, result: dict):
@@ -564,6 +581,8 @@ class ProposalGenerator(object):
         if not entity_name:
             exit('Error: no proposal to update.')
         proposal_source = Utility.get_proposal_path(entity_name, False)
+        if not proposal_source:
+            exit('Error: no proposal to update.')
         schema_source = Utility.get_generated_path(entity_name, False)
         self.generated = Utility.load_json(schema_source)
         vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
@@ -572,7 +591,9 @@ class ProposalGenerator(object):
         self.sem_version = '.'.join(fn.split('.')[-3:])
         self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
         self.workbook = OsduProposalTemplate(self.workbook_path)
+        self.included_fragments = IncludedSchemaFragments(self.generated, None)
         self.__read_workbook(proposal_source)
+        self.workbook.add_fragment_version_sheet(self.included_fragments)
         os.makedirs(os.path.dirname(self.workbook_path), exist_ok=True)
         self.workbook.save()
         print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
