@@ -356,6 +356,10 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 * **WellProductType**: Product Type [Well Product Type] is the physical product(s) that can be attributed to any well
   component.
 
+# WellInterestType
+
+The reference values are now sourced from PPDM, [details here](../M11/ChangesAfter-2021-11-16.md#osduwksreference-data-wellinteresttype100).
+
 [Back to TOC](#TOC)
 
 # Governance Mode Changes
