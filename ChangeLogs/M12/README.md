@@ -340,7 +340,7 @@ All 353 CoordinateTransformation records are revised.
 
 # IndexableElement
 
-One new value was added: `lines`. It supports counting the number of lines in a representation of type 
+One new value was added: `lines`. It supports counting the number of lines in a representation of type
 `reference-data--RepresentationType:Polyline`.
 
 [Back to TOC](#TOC)
@@ -365,6 +365,12 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 Changed from LOCAL to OPEN, Values are sourced from PPDM. All 5 values continue to be deployed, however, the
 descriptions have been updated. Operators should validate whether any of the new values collide with existing extensions
 or overlap with the new values.
+
+## PlayType LOCAL &rarr; OPEN
+
+Changed from LOCAL to OPEN, Values are sourced from PPDM. New facets have been introduced. Operators should validate
+whether any of the new values collide with existing extensions or overlap with the new values. One
+value, `CarbonCaptureStorage`, has been deprecated in favour of `CarbonCaptureAndStorage`.
 
 ## WellboreTrajectoryType LOCAL &rarr; OPEN
 
