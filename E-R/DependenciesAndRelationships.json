@@ -15426,7 +15426,8 @@
     "x-osdu-side-car-type-to": [
       {
         "EntityType": "Well",
-        "GroupType": "master-data"
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellID"
       }
     ]
   },
@@ -15507,7 +15508,8 @@
     "x-osdu-side-car-type-to": [
       {
         "EntityType": "Wellbore",
-        "GroupType": "master-data"
+        "GroupType": "master-data",
+        "SideCarToPropertyName": "WellboreID"
       }
     ]
   },

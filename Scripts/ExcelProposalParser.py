@@ -13,7 +13,7 @@ from Scripts.OsduSpellChecker import OsduSpellChecker
 from Scripts.ProposalConstants import ProposalConstants
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.VirtualProperties import VirtualProperties
+from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 from Scripts.Progress import Progress
 
 
@@ -31,6 +31,7 @@ class ExcelProposalParser(object):
         self.context = ''
         self.properties = None
         self.virtual_properties = None
+        self.include_fragments = None
         self.pps = None  # proposed property sheet, parsed
         if self.parse_all:
             all_files = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
@@ -93,6 +94,11 @@ class ExcelProposalParser(object):
             sheets.remove(ProposalConstants.VIRTUAL_PROPERTIES_SHEET)
         else:
             self.virtual_properties = None
+        if ProposalConstants.INCLUDED_FRAGMENTS_SHEET in sheets:
+            self.include_fragments = IncludedSchemaFragments(wb[ProposalConstants.INCLUDED_FRAGMENTS_SHEET])
+            sheets.remove(ProposalConstants.INCLUDED_FRAGMENTS_SHEET)
+        else:
+            self.include_fragments = IncludedSchemaFragments(None)
         return sheets
 
     def __create_main_entity(self):
@@ -188,15 +194,18 @@ class ExcelProposalParser(object):
                 grp = p.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_GRP])
                 found = rfo is not None and grp is not None
                 if found:
-                    sc = self.__side_car_from_gty_rfo(grp, rfo)
+                    name = p.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM])
+                    sc = self.__side_car_from_gty_rfo(name, grp, rfo)
                     break
         if sc is not None:
             self.schema[Constants.X_SIDE_CAR] = sc
 
     @staticmethod
-    def __side_car_from_gty_rfo(group_type: str, entity_type: str) -> Union[list, None]:
+    def __side_car_from_gty_rfo(prp_name: str, group_type: str, entity_type: str) -> Union[list, None]:
         pattern = Constants.create_pattern(group_type, entity_type)
-        return Constants.create_relationship_decoration(pattern)
+        if side_car_spec := Constants.create_relationship_decoration(pattern):
+            side_car_spec[0][Constants.SIDE_CAR_TO_REF] = prp_name
+        return side_car_spec
 
     def __add_properties(self, prp):
         required = []
@@ -371,32 +380,30 @@ class ExcelProposalParser(object):
         all_of = []
         if group_type == 'master-data':
             if self.__must_add_abstract_master(self.current_workbook, sub_type):
-                all_of.append({Constants.D_REF: '../abstract/AbstractMaster.1.0.0.json'})
+                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractMaster')})
             if sub_type == 'Facility':
-                all_of.append({Constants.D_REF: '../abstract/AbstractFacility.1.0.0.json'})
+                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFacility')})
             elif sub_type == 'Project':
-                all_of.append({Constants.D_REF: '../abstract/AbstractProject.1.0.0.json'})
+                all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractProject')})
         elif group_type == 'reference-data':
-            all_of.append({Constants.D_REF: '../abstract/AbstractReferenceType.1.0.0.json'})
+            all_of.append({Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractReferenceType')})
         elif group_type == 'work-product-component':
-            all_of.extend((
-                {
-                    Constants.D_REF: '../abstract/AbstractWPCGroupType.1.0.0.json'
-                },
-                {
-                    Constants.D_REF: '../abstract/AbstractWorkProductComponent.1.0.0.json'
-                },
-            ))
-
+            all_of.extend([
+                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWPCGroupType')},
+                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWorkProductComponent')}
+            ])
             if sub_type == 'Activity':
-                all_of.append({Constants.D_REF: '../abstract/AbstractWPCActivity.1.0.0.json'})
+                all_of.append(
+                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractWPCActivity')})
         elif group_type == 'dataset':
-            all_of.append({Constants.D_REF: '../abstract/AbstractDataset.1.0.0.json'})
+            all_of.append(
+                {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractDataset')})
             if sub_type == 'File':
-                all_of.append({Constants.D_REF: '../abstract/AbstractFile.1.0.0.json'})
+                all_of.append(
+                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFile')})
             elif sub_type == 'FileCollection':
-                all_of.append({Constants.D_REF: '../abstract/AbstractFileCollection.1.0.0.json'})
-
+                all_of.append(
+                    {Constants.D_REF: self.include_fragments.set_fragment_version_path('AbstractFileCollection')})
         return all_of
 
     @staticmethod

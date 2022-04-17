@@ -6,7 +6,7 @@
 # WellPlanningWell [Status: Accepted]
 Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources.
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
-   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.0.0.md)
+   * `osdu:wks:master-data--Well:*.*.*` &rarr; [Well](Well.1.0.0.md) via relationship property `WellID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWell:1.0.0`
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook WellPlanningWell.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWell.1.0.0.xlsx)
