@@ -194,7 +194,7 @@
             },
             "PrimaryMaterialID": {
               "type": "string",
-              "description": "The primary material injected/produced from the wellbore.",
+              "description": "DEPRECATED: Please use PrimaryProductTypeID instead, which refers to the narrower WellProductType. The primary material injected/produced from the wellbore.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-MaterialType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {

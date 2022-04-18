@@ -44,8 +44,9 @@ Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md)
 
 ### Reference Values, Migration Instructions
 
-1. **_Governance change:_** TODO: content from `WellPlayType`?
+1. **_Governance Change:_** 
    1. [`PlayType:1.0.0`](PlayType.1.0.0.md);
+   2. [`WellboreTrajectoryType`](WellboreTrajectoryType.1.0.0.md)
 2. **_Value Changes_** and value migration 
    1. [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
 
