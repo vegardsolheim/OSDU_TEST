@@ -49,6 +49,8 @@ Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md)
    2. [`WellboreTrajectoryType`](WellboreTrajectoryType.1.0.0.md)
 2. **_Value Changes_** and value migration 
    1. [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
+   2. Wellbore's `PrimaryMaterialTypeID` &rarr; [`MaterialType:1.0.0`](./WellProductType.1.0.0.md) superseded
+      by `PrimaryProductTypeID` &rarr; [`WellProductType:1.0.0`](./WellProductType.1.0.0.md).
 
 # Links
 
