@@ -94,8 +94,8 @@ class ProposalGenerator(object):
             Logger.error_abort('Error: no argument(s) supplied')
 
     @staticmethod
-    def __set_version_and_new_or_not( arguments: argparse.Namespace) -> Tuple[Union[str, None], bool]:
-        old_version = arguments.e.split('.')[-3:]
+    def __set_version_and_new_or_not(arguments: argparse.Namespace) -> Tuple[Union[str, None], bool]:
+        old_version = '.'.join(arguments.e.split('.')[-3:])
         if arguments.e and arguments.v and arguments.e.endswith(arguments.v):
             return None, False
         new_version = arguments.v if arguments.v is not None else old_version
@@ -380,7 +380,6 @@ class ProposalGenerator(object):
             return self.included_fragments.get_latest_fragment_version(fragment)
         return current_version
 
-
     @staticmethod
     def __sdu_decode_d_ref(ref: str, result: dict):
         parts = ref.split('/')
@@ -605,7 +604,7 @@ class ProposalGenerator(object):
             if sheet != Pc.VALIDATION_SHEET:
                 self.__update_sheet(wb[sheet], sheet)
         if Pc.VIRTUAL_PROPERTIES_SHEET not in sheets and \
-                self.entity_prp.get(Pc.HDR_OBJ[Pc.HDR_GROUP_TYPE],'') in Constants.GROUP_TYPES:
+                self.entity_prp.get(Pc.HDR_OBJ[Pc.HDR_GROUP_TYPE], '') in Constants.GROUP_TYPES:
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
         wb.close()
 
