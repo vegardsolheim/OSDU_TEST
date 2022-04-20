@@ -239,11 +239,19 @@
     "AliasName": "PPDM List Name",
     "OSDU": "WellProductType"
   },
+  "Well Profile Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "WellboreTrajectoryType"
+  },
   "Well Role": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellRole"
   },
   "Wellbore Trajectory Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellboreTrajectoryType"
+  },
+  "Wellbore Trajectory Type, Profile Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellboreTrajectoryType"
   }

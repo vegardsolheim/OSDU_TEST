@@ -72,6 +72,8 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role"
   ],
   "WellboreTrajectoryType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Profile Type"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Well_Profile_Type",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ]
 }
