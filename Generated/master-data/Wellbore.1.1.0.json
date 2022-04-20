@@ -131,6 +131,18 @@
                       "VerticalMeasurementID": {
                         "type": "string",
                         "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary."
+                      },
+                      "RigID": {
+                        "type": "string",
+                        "title": "Rig ID",
+                        "description": "The relationship to the rig, which was used while this vertical measurement was in active use.",
+                        "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                        "x-osdu-relationship": [
+                          {
+                            "GroupType": "master-data",
+                            "EntityType": "Rig"
+                          }
+                        ]
                       }
                     }
                   },
