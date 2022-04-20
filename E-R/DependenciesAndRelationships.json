@@ -14776,6 +14776,13 @@
       },
       {
         "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "VerticalMeasurements[].allOf",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
         "targetGroup": "abstract",
@@ -15997,6 +16004,13 @@
         "cardinality": "1",
         "name": "WellID",
         "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
         "targetGroup": "master-data",
         "type": "relation"
       },

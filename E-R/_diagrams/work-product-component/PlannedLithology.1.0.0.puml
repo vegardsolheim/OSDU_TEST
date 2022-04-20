@@ -137,6 +137,11 @@ class "PlannedLithology" <<work-product-component>>
    "AbstractFacility" *-- "*" "AbstractFacilitySpecification" : "FacilitySpecifications[]"
    "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   class "Rig" <<master-data>>
+   "Well" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    class "VerticalMeasurementPath" <<reference-data>>
@@ -168,6 +173,7 @@ class "PlannedLithology" <<work-product-component>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"

@@ -156,6 +156,11 @@ class "WellBarrierElementTest" <<master-data>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   class "Rig" <<master-data>>
+   "Well" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    class "VerticalMeasurementPath" <<reference-data>>
@@ -179,6 +184,7 @@ class "WellBarrierElementTest" <<master-data>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
@@ -216,11 +222,7 @@ class "WellBarrierElementTest" <<master-data>>
    "Well" --> "1" "WellCondition" : "ConditionID"
    "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
-   class "Rig" <<master-data>>
    "RigUtilization" --> "1" "Rig" : "RigID"
-   "Rig" *-- "1" "AbstractMaster" : "allOf"
-   "Rig" *-- "1" "AbstractFacility" : "allOf"
-   "Rig" --> "1" "Organisation" : "OwnerID"
    class "WellPlanningWellbore" <<master-data>>
    "WellBarrierElementTest" --> "1" "WellPlanningWellbore" : "WellboreID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
