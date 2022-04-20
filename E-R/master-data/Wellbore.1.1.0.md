@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# Wellbore [Status: Pending]
+# Wellbore [Status: Accepted]
 A hole in the ground extending from a point at the earth's surface to the maximum point of penetration.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.1.0`
 * Governance Authorities: OSDU
