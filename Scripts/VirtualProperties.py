@@ -137,7 +137,7 @@ class VirtualProperties(object):
 
     @staticmethod
     def __add_array_structure(result: dict, key: str, values: list):
-        parts = key.split(VirtualProperties.ARRAY + '.')
+        parts = key.split(f'{VirtualProperties.ARRAY}.')
         part = parts[0]
         if len(parts) > 1:
             part1 = parts[1]

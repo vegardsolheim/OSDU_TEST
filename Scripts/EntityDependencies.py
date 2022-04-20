@@ -1,3 +1,4 @@
+import json
 import os
 import re
 from typing import Union
@@ -10,6 +11,8 @@ from Scripts.Logger import Logger
 class EntityDependencies(object):
     ENTITY_DEPENDENCIES = None
     ENTITY_DEPENDENCIES_PATH = None
+    ENTITY_NAME = 'entity_name'
+    ENTITY_GROUP = Constants.GROUP
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:
@@ -26,6 +29,19 @@ class EntityDependencies(object):
     @staticmethod
     def reset():
         EntityDependencies.ENTITY_DEPENDENCIES = None
+
+    @staticmethod
+    def group_type_for_entity_name(entity_name: str) -> Union[str, None]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies.ENTITY_DEPENDENCIES = EntityDependencies()
+        return next(
+            (
+                value.get(EntityDependencies.ENTITY_GROUP)
+                for value in EntityDependencies.ENTITY_DEPENDENCIES.values()
+                if value.get(EntityDependencies.ENTITY_NAME, '') == entity_name
+            ),
+            None,
+        )
 
     @staticmethod
     def dependency_file():
@@ -87,8 +103,7 @@ class EntityDependencies(object):
         for kind in kinds_to_test:
             for pattern in to_match:
                 match = re.compile(pattern)
-                matches = match.search(kind)
-                if matches:
+                if matches := match.search(kind):
                     kinds_not_orphaned.append(kind)
                     break
         hot_candidates = []
@@ -108,9 +123,9 @@ class EntityDependencies(object):
 
     @staticmethod
     def __is_deprecated(dependencies: dict) -> bool:
-        group = dependencies.get('group')
+        group = dependencies.get(EntityDependencies.ENTITY_GROUP)
         kind = dependencies.get(Constants.SYS_KIND)
-        entity_name = dependencies.get('entity_name')
+        entity_name = dependencies.get(EntityDependencies.ENTITY_NAME)
         if group and kind and entity_name:
             fn = f'{entity_name}.{kind.split(":")[-1]}{Constants.JSON_EXTENSION}'
             path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, group, fn)
@@ -134,7 +149,7 @@ class EntityDependencies(object):
         descriptions = []
         for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
             if '*' not in entity:
-                gt = dep.get('group', '-')
+                gt = dep.get(EntityDependencies.ENTITY_GROUP, '-')
                 path = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER, gt,
                                     entity + Constants.JSON_EXTENSION)
                 if os.path.isfile(path):
@@ -142,7 +157,7 @@ class EntityDependencies(object):
                     status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
                     if status != accepted:
                         issues.append(f'Review status warning: {status} for {gt}/{entity}')
-                    msg = EntityDependencies.__check_description(js, descriptions)
+                    msg = EntityDependencies.__check_description(js)
                     if msg is not None:
                         descriptions.append(
                             f'Main description for {gt}/{entity} missing or still containing dummy text ({msg}).'
@@ -157,7 +172,7 @@ class EntityDependencies(object):
             Logger.log_error_or_warning('\n'.join(sorted(issues)))
 
     @staticmethod
-    def __check_description(js: dict, descriptions: list) -> Union[str, None]:
+    def __check_description(js: dict) -> Union[str, None]:
         missing = 'entirely missing'
         dummy = 'a meaningful description for'
         description = js.get(Constants.DESCRIPTION, missing)
@@ -167,7 +182,66 @@ class EntityDependencies(object):
             return description
         return None
 
+    @staticmethod
+    def multi_target_relationships():
+        EntityDependencies()
+        report = {}
+        for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            relations = {}
+            kind = dep.get(Constants.SYS_KIND)
+            for rel in dep.get('relations', []):
+                prp = rel.get('name')
+                if rel.get(Constants.TYPE, '') == 'relation':
+                    groups = relations.get(prp, [])
+                    groups.append(rel.get('targetGroup'))
+                    relations[prp] = groups
+            r_single = []
+            r_multi = []
+            for rel_name, groups in relations.items():
+                if len(groups) > 1:
+                    g1 = groups[0]
+                    sgl = True
+                    for grp in groups[1:]:
+                        sgl = sgl and grp == g1
+                    if sgl:
+                        r_single.append(rel_name)
+                    else:
+                        r_multi.append(rel_name)
+            result = {}
+            if r_single:
+                result['SingleGroup'] = r_single
+            if r_multi:
+                result['MultiGroup'] = r_multi
+            if result:
+                report[kind] = result
+        print(json.dumps(report, indent=2))
+
+    @staticmethod
+    def domain_association():
+        EntityDependencies()
+        types = ['master-data', 'work-product-component']
+        masters = []
+        wpc = []
+        for entity, dep in EntityDependencies.ENTITY_DEPENDENCIES.items():
+            en = dep.get(EntityDependencies.ENTITY_NAME)
+            gr = dep.get(EntityDependencies.ENTITY_GROUP)
+            if gr in types:
+                lst = masters if gr == types[0] else wpc
+                if en not in lst:
+                    lst.append(en)
+        result = {}
+        dtd = 'domain to be defined'
+        for en in sorted(masters, key=str.casefold):
+            key = f'master-data--{en}'
+            result[key] =dtd
+        for en in sorted(wpc, key=str.casefold):
+            key = f'work-product-component--{en}'
+            result[key] = dtd
+        print(json.dumps(result, indent=2))
+
 
 if __name__ == '__main__':
-    EntityDependencies.report_orphans()
-    EntityDependencies.report_non_approved_schemas()
+    EntityDependencies.domain_association()
+    # EntityDependencies.multi_target_relationships()
+    # EntityDependencies.report_orphans()
+    # EntityDependencies.report_non_approved_schemas()

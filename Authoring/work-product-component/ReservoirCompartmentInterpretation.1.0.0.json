@@ -90,8 +90,8 @@
         "FeatureID": {
           "type": "string",
           "title": "Feature Identifier",
-          "description": "Reference to the Feature this Interpretation refers to",
-          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-LocalModelFeature:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "description": "Reference to the Feature this Interpretation refers to.",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-ModelFeature|master-data\\-\\-RockVolumeFeature|work-product-component\\-\\-LocalModelFeature|work-product-component\\-\\-LocalRockVolumeFeature):[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "BoundaryIDs": {
           "type": "array",
