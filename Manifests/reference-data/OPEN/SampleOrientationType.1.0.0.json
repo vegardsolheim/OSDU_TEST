@@ -1,0 +1,117 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOrientationType:Horizontal",
+      "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal",
+        "Description": "The rock sample is oriented parallel to bedding plane.",
+        "Code": "Horizontal",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "Source": "Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.",
+        "CommitDate": "2022-04-21T08:35:13+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOrientationType:Vertical",
+      "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Vertical",
+        "Description": "The rock sample is oriented perpendicular to the bedding plane.",
+        "Code": "Vertical",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "Source": "Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.",
+        "CommitDate": "2022-04-21T08:35:13+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOrientationType:Axial",
+      "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Axial",
+        "Description": "The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.",
+        "Code": "Axial",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "Source": "Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.",
+        "CommitDate": "2022-04-21T08:35:13+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleOrientationType:Unknown",
+      "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "The rock sample orientation is unknown.",
+        "Code": "Unknown",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "Source": "Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.",
+        "CommitDate": "2022-04-21T08:35:13+02:00"
+      }
+    }
+  ]
+}
