@@ -3985,7 +3985,7 @@
   },
   "Coring.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractProjectActivity.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
@@ -4002,7 +4002,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -10883,7 +10883,7 @@
   },
   "RockSample.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractSampleStorageLocation.1.0.0"
     ],
@@ -10895,7 +10895,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -10967,7 +10967,7 @@
   "RockSampleAnalysis.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
       "AbstractWPCActivity.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
@@ -10995,7 +10995,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

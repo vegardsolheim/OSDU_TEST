@@ -69,6 +69,15 @@ Generic reference object containing the universal properties of a Work Product C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# AbstractWorkProductComponent.1.1.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | allOf | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # E-R Diagram AbstractWorkProductComponent
  

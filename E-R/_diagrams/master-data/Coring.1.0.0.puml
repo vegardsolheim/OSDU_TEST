@@ -102,6 +102,7 @@ class "Coring" <<master-data>>
    abstract class "AbstractGeoProspectContext" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "UnitOfMeasure" : "VerticalUnitID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    abstract class "AbstractProjectActivity" <<abstract>>
    abstract class "AbstractActivityParameter" <<abstract>>

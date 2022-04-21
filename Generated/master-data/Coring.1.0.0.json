@@ -94,7 +94,7 @@
           "$ref": "../abstract/AbstractCommonResources.1.0.0.json"
         },
         {
-          "$ref": "../abstract/AbstractMaster.1.0.0.json"
+          "$ref": "../abstract/AbstractMaster.1.1.0.json"
         },
         {
           "$ref": "../abstract/AbstractProjectActivity.1.0.0.json"
