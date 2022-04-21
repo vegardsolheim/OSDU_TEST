@@ -278,6 +278,16 @@
               "title": "Is Core Slabbed?",
               "description": "A flag to denote whether a particular core has been slabbed or not."
             },
+            "IsPlugCleaned": {
+              "type": "boolean",
+              "title": "Is Plug Cleaned",
+              "description": "For sample plugs: a flag indicating whether the plug has been cleaned. More details in the associated RockSampleAnalysis."
+            },
+            "AreCuttingsWashedAndDried": {
+              "type": "boolean",
+              "title": "Are Cuttings Washed and Dried",
+              "description": "For cuttings: a flag indication whether the cuttings were washed and dried. More details in the associated RockSampleAnalysis."
+            },
             "PreservationTypeID": {
               "type": "string",
               "title": "Preservation Type ID",
@@ -287,6 +297,19 @@
                 {
                   "GroupType": "reference-data",
                   "EntityType": "CorePreservationType"
+                }
+              ]
+            },
+            "SampleOrientationID": {
+              "type": "string",
+              "title": "Sample Orientation ID",
+              "description": "The kind of orientation of this sample with respect to the bedding or drilling direction. Typical values are Horizontal, Vertical, Axial.",
+              "example": "namespace:reference-data--SampleOrientationType:Horizontal:",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleOrientationType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "SampleOrientationType"
                 }
               ]
             }

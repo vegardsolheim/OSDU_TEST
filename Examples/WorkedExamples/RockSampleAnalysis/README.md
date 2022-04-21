@@ -690,6 +690,7 @@ and `BottomDepth` are set to the same value.
     "SampleWeight": 42.5,
     "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2012-12-19T12:00:00.00+08:00",
+    "IsPlugCleaned": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
@@ -790,6 +791,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
     "SampleWeight": 56.7,
     "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2013-01-05",
+    "IsPlugCleaned": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
@@ -893,6 +895,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleInterval": 5,
     "SampleWeight": 157.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "AreCuttingsWashedAndDried": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
@@ -985,6 +988,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleInterval": 5,
     "SampleWeight": 158.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "AreCuttingsWashedAndDried": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core Library, Department of Mines and Petroleum, Carlisle, WA",
@@ -1071,6 +1075,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleInterval": 5,
     "SampleWeight": 158.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "AreCuttingsWashedAndDried": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core and Cuttings Repository, GeoScience Australia, Symonston ACT",
@@ -1157,6 +1162,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleInterval": 1,
     "SampleWeight": 161.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "AreCuttingsWashedAndDried": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Chevron Sample Store, Perth, WA",

@@ -34,6 +34,9 @@
       "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractWPCActivity.1.0.0.json"
+    },
+    {
       "type": "object",
       "properties": {
         "WellboreID": {
@@ -54,10 +57,6 @@
           "description": "Identifies the RockSample on which this batch of analysis was performed.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "RockSampleName": {
-          "type": "string",
-          "description": "The rock sample name,  e.g,. for a sample not recorded as RockSample master-data."
-        },
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "title": "Vertical Measurement",
@@ -66,7 +65,7 @@
         "AnalysisDate": {
           "type": "string",
           "description": "The date the batch of rock sample analysis was performed.",
-          "format": "date-time"
+          "format": "date"
         },
         "TopDepth": {
           "type": "number",
@@ -309,6 +308,24 @@
               }
             }
           }
+        },
+        "LaboratoryName": {
+          "type": "string",
+          "description": "Name or branch of the laboratory performing the analysis."
+        },
+        "AnalysisOrganisationID": {
+          "type": "string",
+          "description": "Identifies the Organisation that produces/produced this analysis.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "SampleOrientationID": {
+          "type": "string",
+          "description": "The de-normalized Sample Orientation derived from the RockSample.",
+          "x-osdu-is-derived": {
+            "RelationshipPropertyName": "RockSampleID",
+            "TargetPropertyName": "SampleOrientationID"
+          },
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleOrientationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }
     }

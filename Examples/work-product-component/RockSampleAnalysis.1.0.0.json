@@ -36,6 +36,7 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
+        "Parameters[0].DataQuantityParameter",
         "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
@@ -315,10 +316,43 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SomeUniqueActivityTemplateID:",
+    "ParentProjectID": "namespace:master-data--AnySurvey:SomeUniqueAnySurveyID:",
+    "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "Parameters": [
+      {
+        "Title": "Example Title",
+        "Index": 2,
+        "Selection": "Example Selection",
+        "Keys": [
+          {
+            "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+            "TimeIndexParameterKey": "2020-02-13",
+            "ParameterKey": "Example Internal Parameter Key"
+          }
+        ],
+        "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
+        "DataQuantityParameter": 12345.6,
+        "IntegerQuantityParameter": 2,
+        "StringParameter": "Example String Parameter",
+        "TimeIndexParameter": "2020-02-13T09:13:15.55Z",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Integer:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      }
+    ],
+    "PriorActivityIDs": [
+      "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "SoftwareSpecifications": [
+      {
+        "SoftwareName": "Example Software Name",
+        "Version": "Example Software Version"
+      }
+    ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "CoringID": "namespace:master-data--Coring:SomeUniqueCoringID:",
     "RockSampleID": "namespace:master-data--RockSample:SomeUniqueRockSampleID:",
-    "RockSampleName": "Example RockSampleName",
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
@@ -332,7 +366,7 @@
       "VerticalReferenceID": "Example VerticalReferenceID",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
-    "AnalysisDate": "2020-02-13T09:13:15.55Z",
+    "AnalysisDate": "2020-02-13",
     "TopDepth": 12345.6,
     "BottomDepth": 12345.6,
     "DepthShiftsID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -387,6 +421,9 @@
         ]
       }
     ],
+    "LaboratoryName": "Example LaboratoryName",
+    "AnalysisOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Horizontal:",
     "ExtensionProperties": {}
   }
 }

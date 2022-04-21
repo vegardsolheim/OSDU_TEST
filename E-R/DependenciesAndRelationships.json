@@ -10954,6 +10954,13 @@
         "targetEntity": "CorePreservationType",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -10961,6 +10968,7 @@
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
       "AbstractWorkProductComponent.1.0.0",
+      "AbstractWPCActivity.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "RockSampleAnalysis",
@@ -10969,6 +10977,10 @@
       {
         "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
         "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.0.0",
+        "name": "Activity"
       }
     ],
     "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
@@ -10984,6 +10996,13 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -11082,6 +11101,20 @@
         "cardinality": "*",
         "name": "RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
         "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AnalysisOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
         "targetGroup": "reference-data",
         "type": "relation"
       }
@@ -11192,6 +11225,29 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SampleOrientationType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SampleOrientationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

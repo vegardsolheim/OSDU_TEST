@@ -20,6 +20,8 @@ package "RockSampleAnalysis.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
 "Abstraction of WorkProductComponent" <|-- "RockSampleAnalysis"
+abstract class "Abstraction of Activity" <<Activity>>
+"Abstraction of Activity" <|-- "RockSampleAnalysis"
 class "RockSampleAnalysis" <<work-product-component>>
    note top of "RockSampleAnalysis" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
@@ -111,6 +113,29 @@ class "RockSampleAnalysis" <<work-product-component>>
    "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+   abstract class "AbstractWPCActivity" <<abstract>>
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   class "ParameterKind" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractWPCActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractWPCActivity" --> "1" "*Survey*" : "ParentProjectID"
+   class "*Activity*" <<work-product-component>>
+   "AbstractWPCActivity" --> "1" "*Activity*" : "ParentActivityID"
+   "AbstractWPCActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
+   "AbstractWPCActivity" --> "*" "*Activity*" : "PriorActivityIDs[]"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "VerticalMeasurementPath" <<reference-data>>
    "AbstractFacilityVerticalMeasurement" --> "1" "VerticalMeasurementPath" : "VerticalMeasurementPathID"
@@ -166,29 +191,15 @@ class "RockSampleAnalysis" <<work-product-component>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    "RockSampleAnalysis" *-- "1" "AbstractWPCGroupType" : "allOf"
    "RockSampleAnalysis" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "RockSampleAnalysis" *-- "1" "AbstractWPCActivity" : "allOf"
    "RockSampleAnalysis" --> "1" "Wellbore" : "WellboreID"
    class "Coring" <<master-data>>
    "RockSampleAnalysis" --> "1" "Coring" : "CoringID"
    "Coring" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractProjectActivity" <<abstract>>
    "Coring" *-- "1" "AbstractProjectActivity" : "allOf"
-   class "ActivityTemplate" <<master-data>>
    "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
-   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
-   class "ParameterKind" <<reference-data>>
-   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
-   abstract class "AbstractActivityParameter" <<abstract>>
-   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
-   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
-   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
-   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
-   class "ParameterRole" <<reference-data>>
-   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
-   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
-   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
-   class "*Project*" <<master-data>>
    "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
-   class "*Survey*" <<master-data>>
    "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
    "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    "Coring" --> "1" "Wellbore" : "WellboreID"
@@ -231,6 +242,7 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].Conditions.OtherConditions[].UnitOfMeasureID"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID"
+   "RockSampleAnalysis" --> "1" "Organisation" : "AnalysisOrganisationID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

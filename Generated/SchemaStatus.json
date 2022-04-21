@@ -282,6 +282,7 @@
   "osdu:wks:reference-data--RockSampleAnalysisMethodType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--RockSampleAnalysisType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--RockSampleType:1.0.0": "DEVELOPMENT",
+  "osdu:wks:reference-data--SampleOrientationType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SchemaFormatType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SectionType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--SeismicAcquisitionType:1.0.0": "DEVELOPMENT",

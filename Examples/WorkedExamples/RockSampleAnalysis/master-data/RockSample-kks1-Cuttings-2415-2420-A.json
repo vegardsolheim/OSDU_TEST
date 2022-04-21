@@ -85,6 +85,7 @@
     "SampleInterval": 5,
     "SampleWeight": 157.0,
     "SampleAcquiredDate": "2012-12-18T12:00:00.00+08:00",
+    "AreCuttingsWashedAndDried": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",

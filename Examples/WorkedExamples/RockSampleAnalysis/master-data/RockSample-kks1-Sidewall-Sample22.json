@@ -96,6 +96,7 @@
     "SampleWeight": 56.7,
     "SampleOwnerID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
     "SampleAcquiredDate": "2013-01-05",
+    "IsPlugCleaned": true,
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",

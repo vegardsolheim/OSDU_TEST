@@ -97,7 +97,7 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 
 * Status: Published
 * Governance: FIXED
-* The table below shows all 28 values in the reference-values repository's manifest.
+* The table below shows all 27 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--IndexableElement:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
@@ -119,7 +119,6 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 |interval%20edges|interval edges|interval edges|Allows to select representation&#x27;s interval edges|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |intervals|intervals|intervals|Allows to select representation&#x27;s intervals|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |layers|layers|layers|Allows to select representation&#x27;s layers|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|lines|lines|lines|Allows to select representation&#x27;s lines|Energistics|From RESQML V2.2 RC1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA ec6ac15c.|2022-04-07T09:35:20+02:00|
 |nodes%20per%20cell|nodes per cell|nodes per cell|Allows to select representation&#x27;s nodes per cell|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |nodes%20per%20edge|nodes per edge|nodes per edge|Allows to select representation&#x27;s nodes per edge|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 |nodes%20per%20face|nodes per face|nodes per face|Allows to select representation&#x27;s nodes per face|Energistics|From RESQML 2.0.1 Data Exchange format|Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|

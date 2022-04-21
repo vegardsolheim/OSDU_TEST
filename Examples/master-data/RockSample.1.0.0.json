@@ -216,7 +216,10 @@
     "SampleLength": 12345.6,
     "SampleDiameter": 12345.6,
     "IsCoreSlabbed": true,
+    "IsPlugCleaned": true,
+    "AreCuttingsWashedAndDried": true,
     "PreservationTypeID": "namespace:reference-data--CorePreservationType:Standard:",
+    "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Horizontal:",
     "ExtensionProperties": {}
   }
 }
