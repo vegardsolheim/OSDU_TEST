@@ -121,8 +121,6 @@ A RockSampleAnalysisFluid classification, such as Air, Brine, Helium, Mercury, O
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].Conditions.SaturatingFluidTypeID | many (as array) |  |
-| Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].Conditions.DisplacingFluidTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

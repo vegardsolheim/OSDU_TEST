@@ -42,7 +42,7 @@
     {
       "kind": "Unit",
       "name": "%",
-        "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.01,\"c\":1.0,\"d\":0.0},\"symbol\":\"%\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:%25:",
       "propertyNames": [
         "RCAMeasurements[].Porosity"
@@ -153,30 +153,31 @@
     "TopDepth": 2417.5,
     "BottomDepth": 2417.5,
     "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "RCAMeasurements": [
-      {
-        "Conditions": {
-          "Pressure": 1280,
-          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
-          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
-          "OtherConditions": []
-        },
-        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "Permeability": 2160.0,
-        "Porosity": 34.5,
-        "GrainDensity": 2.621,
-        "OtherMeasurements": [],
-        "AnalysisRemarks": [
-          {
-            "RemarkID": "Remark 1",
-            "Remark": "Mounted",
-            "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
-          }
-        ]
-      }
-    ],
+    "RoutineCoreAnalysis": {
+      "GrainDensity": 2.621,
+      "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
+      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
+      "RCAMeasurements": [
+        {
+          "Conditions": {
+            "Pressure": 1280,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 2160.0,
+          "Porosity": 34.5,
+          "OtherMeasurements": []
+        }
+      ],
+      "Remarks": [
+        {
+          "RemarkID": "Remark 1",
+          "Remark": "Mounted",
+          "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
+        }
+      ]
+    },
     "Parameters": [],
     "ExtensionProperties": {}
   },

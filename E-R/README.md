@@ -221,6 +221,7 @@
 * [GeoReferencedImageType.1.0.0](reference-data/GeoReferencedImageType.1.0.0.md) &mdash; _The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain._
 * [GeologicUnitShapeType.1.0.0](reference-data/GeologicUnitShapeType.1.0.0.md) &mdash; _GeologicUnitShapeType holds the values for 3D shape classifications corresponding to the Energistics Shape3dExt._
 * [GeologicalFormation.1.0.0](reference-data/GeologicalFormation.1.0.0.md) &mdash; _The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region._
+* [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
@@ -261,12 +262,14 @@
 * [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
+* [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
 * [PersonnelOrganisationRole.1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md) &mdash; _Type of Organisational Role that a person can perform_
 * [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
 * [PetroleumSystemElementType.1.0.0](reference-data/PetroleumSystemElementType.1.0.0.md) &mdash; _Petroleum system risk element such as Reservoir, Source, Seal, Structure (geometry)._
 * [PillarShapeType.1.0.0](reference-data/PillarShapeType.1.0.0.md) &mdash; _An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved._
 * [PlayType.1.0.0](reference-data/PlayType.1.0.0.md) &mdash; _The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir._
 * [PlugType.1.0.0](reference-data/PlugType.1.0.0.md) &mdash; _Purpose of Cement Plug such as wellbore abandonment, side-tracking or kick-off._
+* [PorosityMeasurementType.1.0.0](reference-data/PorosityMeasurementType.1.0.0.md) &mdash; _The kind of porosity measurement applied in, e.g., routine core analysis._
 * [PressureMeasurementType.1.0.0](reference-data/PressureMeasurementType.1.0.0.md) &mdash; _The enumeration for PressureMeasurement types like Ambient or Overburden._
 * [ProcessingParameterType.1.0.0](reference-data/ProcessingParameterType.1.0.0.md) &mdash; _A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)_
 * [ProjectRole.1.0.0](reference-data/ProjectRole.1.0.0.md) &mdash; _The role of an individual supporting a Project, such as Project Manager, Party Chief, Client Representative, Senior Observer._

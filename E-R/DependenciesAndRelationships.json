@@ -7303,6 +7303,29 @@
       }
     ]
   },
+  "GrainDensityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "GrainDensityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "GridConnectionSetRepresentation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -9290,6 +9313,29 @@
       }
     ]
   },
+  "PermeabilityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PermeabilityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PersistedCollection.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -9693,6 +9739,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--PlugType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "PorosityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PorosityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -11043,27 +11112,6 @@
       },
       {
         "cardinality": "*",
-        "name": "RCAMeasurements[].Conditions.AnalysisMethodTypeID",
-        "targetEntity": "RockSampleAnalysisType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RCAMeasurements[].Conditions.SaturatingFluidTypeID",
-        "targetEntity": "RockSampleAnalysisFluidType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RCAMeasurements[].Conditions.DisplacingFluidTypeID",
-        "targetEntity": "RockSampleAnalysisFluidType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "RCAMeasurements[].Conditions.PressureMeasurementTypeID",
         "targetEntity": "PressureMeasurementType",
         "targetGroup": "reference-data",
@@ -11085,13 +11133,6 @@
       },
       {
         "cardinality": "*",
-        "name": "RCAMeasurements[].AnalysisMethodTypeID",
-        "targetEntity": "RockSampleAnalysisMethodType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
@@ -11101,6 +11142,27 @@
         "cardinality": "*",
         "name": "RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
         "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GrainDensityMeasurementTypeID",
+        "targetEntity": "GrainDensityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PermeabilityMeasurementTypeID",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PorosityMeasurementTypeID",
+        "targetEntity": "PorosityMeasurementType",
         "targetGroup": "reference-data",
         "type": "relation"
       },

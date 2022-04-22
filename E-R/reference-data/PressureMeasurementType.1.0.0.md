@@ -100,10 +100,10 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|NameAlias[].AliasName|ID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AMB|AMB|Ambient|AMB|AMB|Ambient Conditions (STP)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA 3ab762fa.|2021-10-07T10:13:48+02:00|
-|OBD|OBD|Overburden|OBD|OBD|Overburden or stressed Conditions (Reservoir T/P)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA 3ab762fa.|2021-10-07T10:13:48+02:00|
+|`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Ambient|Ambient|Ambient|AMB|Ambient Conditions (STP)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.|2022-04-22T17:37:43+02:00|
+|Overburden|Overburden|Overburden|OBD|Overburden or stressed Conditions (Reservoir T/P)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.|2022-04-22T17:37:43+02:00|
 
 
  

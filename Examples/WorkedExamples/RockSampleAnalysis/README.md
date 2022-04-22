@@ -1193,33 +1193,92 @@ experiment made on a particular [RockSample](../../../E-R/master-data/RockSample
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
 stress conditions.
 
+#### General Information Plug 10A
+
+1. The letter A means Horizontal plug, report page 26 &rarr; `SampleOrientationType:Horizontal`.
+2. Permeability measurement type is given in page 452 "...Steady-state Air permeability..." &rarr; `PermeabilityMeasurementType:Air`.
+3. Grain density measurement type is implied by CoreLab's CMS-300™ &rarr; `GrainDensityMeasurementType:BoylesLaw` (page 452).
+4. Porosity measurement type is implied by CoreLab's Ultrapore-300™ &rarr; `PorosityMeasurementType:HeliumInjection` (page 452).
+5. Pressure measurement type (in conditions) given as confining stress &rarr; `PressureMeasurementType:Overburden`
+
 <details>
 
-<summary markdown="span">RCA for Plug 10A, 800 psi</summary>
+<summary markdown="span">RCA for Plug 10A, all conditions</summary>
 
-<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RCAMeasurements[0])</OsduImportJSON>
+<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "RCAMeasurements": [
-      {
-        "Conditions": {
-          "Pressure": 800,
-          "Temperature": 12345.6,
-          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
-          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
-          "OtherConditions": []
+    "AnalysisDate": "2012-12-29",
+    "TopDepth": 2423.26,
+    "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "SampleOrientationID": "partition-id:reference-data--SampleOrientationType:Horizontal:",
+    "RoutineCoreAnalysis": {
+      "GrainDensity": 2.643,
+      "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
+      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
+      "RCAMeasurements": [
+        {
+          "Conditions": {
+            "Pressure": 800,
+            "Temperature": 12345.6,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 4410.0,
+          "Porosity": 35.7,
+          "OtherMeasurements": []
         },
-        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "Permeability": 4410.0,
-        "Porosity": 35.7,
-        "GrainDensity": 2.643,
-        "OtherMeasurements": []
-      }
-    ]
+        {
+          "Conditions": {
+            "Pressure": 1280,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 4340.0,
+          "Porosity": 35.4,
+          "OtherMeasurements": []
+        }
+      ],
+      "Remarks": [
+        {
+          "RemarkID": "Remark 1",
+          "Remark": "Mounted",
+          "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span">RCA for Plug 10A, 800 psi</summary>
+
+<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RoutineCoreAnalysis.RCAMeasurements[0])</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RoutineCoreAnalysis": {
+      "RCAMeasurements": [
+        {
+          "Conditions": {
+            "Pressure": 800,
+            "Temperature": 12345.6,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 4410.0,
+          "Porosity": 35.7,
+          "OtherMeasurements": []
+        }
+      ]
+    }
   }
 }
 ````
@@ -1235,30 +1294,7 @@ stress conditions.
 ```json
 {
   "data": {
-    "RCAMeasurements": [
-      {
-        "Conditions": {
-          "Pressure": 1280,
-          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
-          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
-          "OtherConditions": []
-        },
-        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "Permeability": 4340.0,
-        "Porosity": 35.4,
-        "GrainDensity": 2.643,
-        "OtherMeasurements": [],
-        "AnalysisRemarks": [
-          {
-            "RemarkID": "Remark 1",
-            "Remark": "Mounted",
-            "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
-          }
-        ]
-      }
-    ]
+    "RCAMeasurements": {}
   }
 }
 ````
@@ -1271,39 +1307,53 @@ stress conditions.
 
 Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
 
+#### General Information SidewallCore Sample 22
+
+1. The report page 631 says "Permeability, horz, steady state" assuming this means &rarr; `SampleOrientationType:Horizontal`.
+2. Permeability measurement type is given in page 634 SS Kair  &rarr; `PermeabilityMeasurementType:Air`.
+3. Grain density measurement type is unclear page 632 assuming the same as for the core plugs  &rarr; `GrainDensityMeasurementType:BoylesLaw`.
+4. Porosity measurement type is implied by CoreLab's Ultrapore™, page 633 &rarr; `PorosityMeasurementType:HeliumInjection`.
+5. Pressure measurement type (in conditions) given as confining stress &rarr; `PressureMeasurementType:Overburden`, page 634
+
+
 <details>
 
 <summary markdown="span">RCA for Sidewall Core Sample 22, 1280 psi</summary>
 
-<OsduImportJSON>[RCA for Sidewall Core Sample 22 (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.RCAMeasurements[0])</OsduImportJSON>
+<OsduImportJSON>[RCA for Sidewall Core Sample 22 (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "RCAMeasurements": [
-      {
-        "Conditions": {
-          "Pressure": 1280,
-          "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisType:GRAINDEN:",
-          "SaturatingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "DisplacingFluidTypeID": "partition-id:reference-data--RockSampleAnalysisFluidType:AIR:",
-          "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:AMB:",
-          "OtherConditions": []
-        },
-        "AnalysisMethodTypeID": "partition-id:reference-data--RockSampleAnalysisMethodType:AIR:",
-        "Permeability": 2160.0,
-        "Porosity": 34.5,
-        "GrainDensity": 2.621,
-        "OtherMeasurements": [],
-        "AnalysisRemarks": [
-          {
-            "RemarkID": "Remark 1",
-            "Remark": "Mounted",
-            "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
-          }
-        ]
-      }
-    ]
+    "AnalysisDate": "2012-12-29",
+    "TopDepth": 2417.5,
+    "DepthShiftsID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "SampleOrientationID": {},
+    "RoutineCoreAnalysis": {
+      "GrainDensity": 2.621,
+      "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
+      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
+      "RCAMeasurements": [
+        {
+          "Conditions": {
+            "Pressure": 1280,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 2160.0,
+          "Porosity": 34.5,
+          "OtherMeasurements": []
+        }
+      ],
+      "Remarks": [
+        {
+          "RemarkID": "Remark 1",
+          "Remark": "Mounted",
+          "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
+        }
+      ]
+    }
   }
 }
 ````
