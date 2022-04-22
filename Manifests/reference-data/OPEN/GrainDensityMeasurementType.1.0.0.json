@@ -1,0 +1,75 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainDensityMeasurementType:BoylesLaw",
+      "kind": "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Boyles Law",
+        "NameAlias": [
+          {
+            "AliasName": "BOYLE"
+          }
+        ],
+        "Description": "Method used for measurement of Grain Density",
+        "Code": "BoylesLaw",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
+        "CommitDate": "2022-04-22T10:55:49+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainDensityMeasurementType:Buoyancy",
+      "kind": "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Buoyancy",
+        "NameAlias": [
+          {
+            "AliasName": "BUOYANC"
+          }
+        ],
+        "Description": "Method used for measurement of Grain Density",
+        "Code": "Buoyancy",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
+        "CommitDate": "2022-04-22T10:55:49+02:00"
+      }
+    }
+  ]
+}

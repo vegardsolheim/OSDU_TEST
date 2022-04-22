@@ -1,0 +1,75 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:BrineSaturation",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Brine Saturation",
+        "NameAlias": [
+          {
+            "AliasName": "BRINE"
+          }
+        ],
+        "Description": "Method used for measurement of Porosity",
+        "Code": "BrineSaturation",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
+        "CommitDate": "2022-04-22T10:55:49+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PorosityMeasurementType:HeliumInjection",
+      "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Helium Injection",
+        "NameAlias": [
+          {
+            "AliasName": "HELIUM"
+          }
+        ],
+        "Description": "Method used for measurement of Porosity",
+        "Code": "HeliumInjection",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2022",
+        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
+        "CommitDate": "2022-04-22T10:55:49+02:00"
+      }
+    }
+  ]
+}
