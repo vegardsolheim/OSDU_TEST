@@ -1006,6 +1006,11 @@
                   "EntityType": "Wellbore"
                 }
               ]
+            },
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of Fluids Report"
             }
           },
           "required": [

@@ -47,7 +47,10 @@ class "GenericProperty" <<work-product-component>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    class "QuantitativeAccuracyBand" <<reference-data>>
@@ -127,27 +130,31 @@ class "GenericProperty" <<work-product-component>>
    "EarthModelInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    abstract class "AbstractInterpretation" <<abstract>>
    "EarthModelInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "ModelFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalBoundaryFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
    "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalModelFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "ModelFeature" <<master-data>>
    "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
-   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   "EarthModelInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "EarthModelInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "StructuralOrganizationInterpretation" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "StructuralOrganizationInterpretation" : "StructuralOrganizationInterpretationIDs[]"
@@ -169,6 +176,7 @@ class "GenericProperty" <<work-product-component>>
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyBoundaryInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StructuralOrganizationInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "StructuralOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    class "PersistedCollection" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "PersistedCollection" : "WellboreCollectionIDs[]"
@@ -201,9 +209,13 @@ class "GenericProperty" <<work-product-component>>
    abstract class "AbstractGeologicUnitInterpretation" <<abstract>>
    "StratigraphicUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "StratigraphicUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "StratigraphicUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "StratigraphicUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonTopID"
    "StratigraphicUnitInterpretation" --> "1" "HorizonInterpretation" : "ColumnStratigraphicHorizonBaseID"
+   class "ChronoStratigraphy" <<reference-data>>
+   "StratigraphicColumnRankInterpretation" --> "*" "ChronoStratigraphy" : "ChronoStratigraphySet[]"
+   "ChronoStratigraphy" --> "*" "ChronoStratigraphy" : "ParentIDs[]"
    class "GeologicUnitOccurrenceInterpretation" <<work-product-component>>
    "EarthModelInterpretation" --> "*" "GeologicUnitOccurrenceInterpretation" : "GeologicUnitOccurrenceInterpretationIDs[]"
    "GeologicUnitOccurrenceInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
@@ -216,6 +228,7 @@ class "GenericProperty" <<work-product-component>>
    "RockFluidUnitInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "RockFluidUnitInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "RockFluidUnitInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "RockFluidUnitInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "GeologicUnitOccurrenceInterpretation" --> "*" "StratigraphicUnitInterpretation" : "GeologicUnitInterpretationIDs[]"
    class "RockFluidOrganizationInterpretation" <<work-product-component>>
@@ -224,6 +237,7 @@ class "GenericProperty" <<work-product-component>>
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "RockFluidOrganizationInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
    "RockFluidOrganizationInterpretation" --> "*" "RockFluidUnitInterpretation" : "MemberIDs[]"
+   "RockFluidOrganizationInterpretation" --> "1" "ModelFeature" : "FeatureID"
    "RockFluidOrganizationInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "AbstractRepresentation" --> "1" "GeobodyBoundaryInterpretation" : "InterpretationID"
    class "GeobodyInterpretation" <<work-product-component>>
@@ -232,6 +246,7 @@ class "GenericProperty" <<work-product-component>>
    "GeobodyInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractGeologicUnitInterpretation" : "allOf"
    "GeobodyInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "GeobodyInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "GeobodyInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "AbstractRepresentation" --> "1" "HorizonInterpretation" : "InterpretationID"
    "AbstractRepresentation" --> "1" "RockFluidOrganizationInterpretation" : "InterpretationID"
@@ -244,6 +259,7 @@ class "GenericProperty" <<work-product-component>>
    "AquiferInterpretation" *-- "1" "AbstractWPCGroupType" : "allOf"
    "AquiferInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AquiferInterpretation" *-- "1" "AbstractInterpretation" : "allOf"
+   "AquiferInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
    "AquiferInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    class "TimeSeries" <<work-product-component>>
    "AbstractRepresentation" --> "1" "TimeSeries" : "TimeSeriesID"
@@ -324,6 +340,130 @@ class "GenericProperty" <<work-product-component>>
    "SubRepresentation" --> "*" "work-product-component/AnyObject" : "SupportingRepresentationIDs[]"
    "GenericProperty" --> "1" "UnstructuredColumnLayerGridRepresentation" : "PropertyTopologyID"
    "GenericProperty" --> "1" "UnstructuredGridRepresentation" : "PropertyTopologyID"
+   class "SeismicHorizon" <<work-product-component>>
+   "GenericProperty" --> "1" "SeismicHorizon" : "PropertyTopologyID"
+   "SeismicHorizon" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicHorizon" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicHorizon" *-- "1" "AbstractRepresentation" : "allOf"
+   class "Seismic3DInterpretationSet" <<master-data>>
+   "SeismicHorizon" --> "1" "Seismic3DInterpretationSet" : "Seismic3DInterpretationSetID"
+   "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractProject" <<abstract>>
+   "Seismic3DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
+   "AbstractProject" *-- "*" "AbstractAliasNames" : "ProjectNames[]"
+   class "Currency" <<reference-data>>
+   "AbstractProject" --> "*" "Currency" : "FundsAuthorizations[].CurrencyID"
+   class "Agreement" <<master-data>>
+   "AbstractProject" --> "*" "Agreement" : "ContractIDs[]"
+   "Agreement" *-- "1" "AbstractMaster" : "allOf"
+   "Agreement" --> "1" "Agreement" : "AgreementParentID"
+   "Agreement" --> "*" "Organisation" : "Counterparties[]"
+   "Agreement" --> "*" "any-group-type/AnyObject" : "RestrictedResources[].ResourceID"
+   "AbstractProject" --> "1" "Organisation" : "Operator"
+   "AbstractProject" --> "*" "Organisation" : "Contractors[].ContractorOrganisationID"
+   "AbstractProject" --> "*" "Organisation" : "Personnel[].CompanyOrganisationID"
+   class "ProjectRole" <<reference-data>>
+   "AbstractProject" --> "*" "ProjectRole" : "Personnel[].ProjectRoleID"
+   "AbstractProject" --> "*" "UnitOfMeasure" : "ProjectSpecifications[].UnitOfMeasureID"
+   abstract class "AbstractProjectActivity" <<abstract>>
+   "Seismic3DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "ActivityTemplate" <<master-data>>
+   "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
+   "ActivityTemplate" *-- "1" "AbstractMaster" : "allOf"
+   class "ParameterKind" <<reference-data>>
+   "ActivityTemplate" --> "*" "ParameterKind" : "Parameters[].AllowedParameterKind"
+   abstract class "AbstractActivityParameter" <<abstract>>
+   "ActivityTemplate" *-- "*" "AbstractActivityParameter" : "Parameters[].DefaultValue"
+   "AbstractActivityParameter" --> "*" "any-group-type/AnyObject" : "Keys[].ObjectParameterKey"
+   "AbstractActivityParameter" --> "1" "any-group-type/AnyObject" : "DataObjectParameter"
+   "AbstractActivityParameter" --> "1" "ParameterKind" : "ParameterKindID"
+   class "ParameterRole" <<reference-data>>
+   "AbstractActivityParameter" --> "1" "ParameterRole" : "ParameterRoleID"
+   "AbstractActivityParameter" --> "1" "UnitOfMeasure" : "DataQuantityParameterUOMID"
+   "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
+   class "*Project*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Project*" : "ParentProjectID"
+   class "*Survey*" <<master-data>>
+   "AbstractProjectActivity" --> "1" "*Survey*" : "ParentProjectID"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
+   class "SeismicBinGrid" <<work-product-component>>
+   "Seismic3DInterpretationSet" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
+   "SeismicBinGrid" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicBinGrid" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractBinGrid" <<abstract>>
+   "SeismicBinGrid" *-- "1" "AbstractBinGrid" : "allOf"
+   abstract class "AbstractCoordinates" <<abstract>>
+   "AbstractBinGrid" *-- "*" "AbstractCoordinates" : "ABCDBinGridLocalCoordinates[]"
+   "AbstractBinGrid" *-- "1" "AbstractSpatialLocation" : "ABCDBinGridSpatialLocation"
+   class "Seismic2DInterpretationSet" <<master-data>>
+   "SeismicHorizon" --> "1" "Seismic2DInterpretationSet" : "Seismic2DInterpretationSetID"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractProject" : "allOf"
+   "Seismic2DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "SeismicLineGeometry" <<work-product-component>>
+   "Seismic2DInterpretationSet" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[].SeismicLineGeometryID"
+   "SeismicLineGeometry" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicLineGeometry" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "NotionalSeismicLine" <<work-product-component>>
+   "SeismicLineGeometry" --> "1" "NotionalSeismicLine" : "NotionalSeismicLineID"
+   "NotionalSeismicLine" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "NotionalSeismicLine" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicLineGeometry" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
+   "SeismicLineGeometry" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "FirstLocation"
+   "SeismicLineGeometry" *-- "1" "AbstractSpatialLocation" : "LastLocation"
+   "SeismicHorizon" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
+   class "VelocityModeling" <<work-product-component>>
+   "SeismicHorizon" --> "1" "VelocityModeling" : "SeismicVelocityModelID"
+   "VelocityModeling" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "VelocityModeling" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "InterpolationMethod" <<reference-data>>
+   "VelocityModeling" --> "1" "InterpolationMethod" : "InterpolationMethodID"
+   "VelocityModeling" --> "*" "UnitOfMeasure" : "PropertyUOMIDs[]"
+   "VelocityModeling" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
+   "VelocityModeling" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   class "VelocityAnalysisMethod" <<reference-data>>
+   "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
+   "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
+   "SeismicHorizon" --> "*" "UnitOfMeasure" : "SeismicAttributes[].SeismicAttributeUOM"
+   class "SeismicTraceData" <<work-product-component>>
+   "SeismicHorizon" --> "*" "SeismicTraceData" : "SeismicTraceDataID[]"
+   "SeismicTraceData" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicTraceData" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicTraceData" *-- "1" "AbstractSpatialLocation" : "LiveTraceOutline"
+   "SeismicTraceData" --> "1" "SeismicBinGrid" : "BinGridID"
+   "SeismicTraceData" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
+   "SeismicTraceData" --> "1" "SeismicLineGeometry" : "SeismicLineGeometryID"
+   "SeismicTraceData" --> "1" "dataset/AnyObject" : "TraceRelationFileID"
+   class "SeismicAcquisitionSurvey" <<master-data>>
+   "SeismicTraceData" --> "1" "SeismicAcquisitionSurvey" : "PrincipalAcquisitionProjectID"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractMaster" : "allOf"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"
+   class "OperatingEnvironment" <<reference-data>>
+   "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
+   class "SeismicProcessingProject" <<master-data>>
+   "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
+   "SeismicProcessingProject" *-- "1" "AbstractMaster" : "allOf"
+   "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
+   "SeismicProcessingProject" *-- "1" "AbstractProjectActivity" : "allOf"
+   "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
+   "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
+   "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
+   "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
+   class "SeismicTraceSortOrder" <<reference-data>>
+   "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
+   "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
+   "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
+   "SeismicHorizon" --> "1" "RepresentationRole" : "Role"
+   class "SeismicFault" <<work-product-component>>
+   "GenericProperty" --> "1" "SeismicFault" : "PropertyTopologyID"
+   "SeismicFault" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "SeismicFault" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "SeismicFault" *-- "1" "AbstractRepresentation" : "allOf"
+   "SeismicFault" --> "*" "SeismicTraceData" : "SeismicTraceDataIDs[]"
+   "SeismicFault" --> "1" "SeismicBinGrid" : "BinGridID"
+   "SeismicFault" --> "1" "RepresentationRole" : "Role"
    "GenericProperty" --> "1" "IndexableElement" : "IndexableElementID"
    "GenericProperty" --> "1" "UnitOfMeasure" : "PropertyUnitID"
    class "ColumnBasedTable" <<work-product-component>>

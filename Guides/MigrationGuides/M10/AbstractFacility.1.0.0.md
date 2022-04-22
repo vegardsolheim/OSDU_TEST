@@ -4,8 +4,8 @@
 
 M10 changes the indexing hints for [`osdu:wks:AbstractFacility:1.0.0`](../../../E-R/abstract/AbstractFacility.1.0.0.md):
 
-* `data.FacilityStates[]` changes from `flattened` to `nested` for betters scoped search responses.
-* `data.FacilityEvents[]` changes from `flattened` to `nested` for betters scoped search responses.
+* `data.FacilityStates[]` changes from `flattened` to `nested` for better scoped search responses.
+* `data.FacilityEvents[]` changes from `flattened` to `nested` for better scoped search responses.
 
 # Migration
 

@@ -13,32 +13,36 @@ provides Effective and Termination `DateTimes` so the names can be localized to 
 To ensure a consistent interpretation, there are rules about how to use the Effective and Termination `DateTimes`.
 
 <details>
+
 <summary markdown="span">These are best explained in the context of a Facility event:</summary>
+
+<OsduImportJSON>[AbstractFacilityEvent, Full](../../Generated/abstract/AbstractFacilityEvent.1.0.0.json#only.properties)</OsduImportJSON>
 
 ```json
 {
-  "FacilityEvent": {
-    "description": "A list of key facility events.",
-    "type": "array",
-    "items": {
-      "type": "object",
-      "properties": {
-        "FacilityEventTypeID": {
-          "description": "The facility event type is a picklist. Examples: Propose, Completion, Entry Date etc.",
-          "type": "string",
-          "pattern": "^srn:<namespace>:reference-data\\/FacilityEventType:[^:]+:[0-9]*$"
-        },
-        "EffectiveDateTime": {
-          "description": "The date and time at which the event becomes effective.",
-          "type": "string",
-          "format": "date-time"
-        },
-        "TerminationDateTime": {
-          "description": "The date and time at which the event is no longer in effect.",
-          "type": "string",
-          "format": "date-time"
+  "properties": {
+    "FacilityEventTypeID": {
+      "description": "The facility event type is a picklist. Examples: 'Permit', 'Spud', 'Abandon', etc.",
+      "type": "string",
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityEventType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "reference-data",
+          "EntityType": "FacilityEventType"
         }
-      }
+      ]
+    },
+    "EffectiveDateTime": {
+      "description": "The date and time at which the event took place or takes effect.",
+      "type": "string",
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
+    },
+    "TerminationDateTime": {
+      "description": "The date and time at which the event is no longer in effect. For point-in-time events the 'TerminationDateTime' must be set equal to 'EffectiveDateTime'. Open time intervals have an absent 'TerminationDateTime'.",
+      "type": "string",
+      "format": "date-time",
+      "x-osdu-frame-of-reference": "DateTime"
     }
   }
 }

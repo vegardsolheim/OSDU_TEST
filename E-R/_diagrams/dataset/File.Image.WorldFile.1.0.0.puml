@@ -45,7 +45,10 @@ class "File:Image:WorldFile" <<dataset>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractSpatialReference" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    "File:Image:WorldFile" *-- "1" "AbstractDataset" : "allOf"
    "File:Image:WorldFile" *-- "1" "AbstractFile" : "allOf"

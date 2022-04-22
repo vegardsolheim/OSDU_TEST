@@ -5,7 +5,7 @@
 M10 changes the indexing hints
 for [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md):
 
-* `data.GeoContexts[]` changes from `flattened` to `nested` for betters scoped search responses.
+* `data.GeoContexts[]` changes from `flattened` to `nested` for better scoped search responses.
 
 # Migration
 

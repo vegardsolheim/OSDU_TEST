@@ -6,7 +6,8 @@
 # Abstract Master [Status: Accepted]
 Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.0.0`
-* **Migration Guide** to schema kind [`osdu:wks:AbstractMaster:1.0.0`](../../Guides/MigrationGuides/M10/AbstractMaster.1.0.0.md)
+* **Superseded by** &rarr; [`osdu:wks:AbstractMaster:1.1.0`](AbstractMaster.1.1.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:AbstractMaster:1.0.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractMaster.1.0.0.xlsx](../../Proposals/abstract/AbstractMaster.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractMaster.1.0.0.json](../../Authoring/abstract/AbstractMaster.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractMaster.1.0.0.json](../../Generated/abstract/AbstractMaster.1.0.0.json)
@@ -71,6 +72,7 @@ Properties shared with all master-data schema instances.
 | Included by | [Field.1.0.0](../master-data/Field.1.0.0.md) | allOf | one |  |
 | Included by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | allOf | one |  |
 | Included by | [FluidsReport.1.0.0](../master-data/FluidsReport.1.0.0.md) | allOf | one |  |
+| Included by | [FluidsReport.1.1.0](../master-data/FluidsReport.1.1.0.md) | allOf | one |  |
 | Included by | [GeoPoliticalEntity.1.0.0](../master-data/GeoPoliticalEntity.1.0.0.md) | allOf | one |  |
 | Included by | [GeometricTargetSet.1.0.0](../master-data/GeometricTargetSet.1.0.0.md) | allOf | one |  |
 | Included by | [HoleSection.1.0.0](../master-data/HoleSection.1.0.0.md) | allOf | one |  |

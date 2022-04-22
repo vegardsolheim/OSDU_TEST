@@ -21,14 +21,14 @@ class Header(object):
         self.full_path = full_path
 
     def __str__(self):
-        return '{} (Level:{})'.format(self.heading, str(self.level))
+        return f'{self.heading} (Level:{str(self.level)})'
 
     def match_anchor(self, anchor: str):
         return self.__strip_leading_digits(self.anchor) == self.__strip_leading_digits(anchor)
 
     @staticmethod
     def __strip_leading_digits(anchor: str) -> str:
-        if anchor == '':
+        if not anchor:
             return anchor
         while (anchor[0].isnumeric() and len(anchor) > 1):
             anchor = anchor[1:]
@@ -84,7 +84,7 @@ class UsageGuide(object):
         link_to_guide_toc, link_to_next, link_to_previous = self.__determine_previous_next_chapter_links(md_path,
                                                                                                          headers)
         header_found = False
-        new_toc_anchor = '{} {}'.format(self.TOC_ANCHOR, link_to_previous)
+        new_toc_anchor = f'{self.TOC_ANCHOR} {link_to_previous}'
         new_lines = copy.deepcopy(lines)
         for i, line in enumerate(lines):
             if line.startswith(self.TOC_ANCHOR):
@@ -93,19 +93,17 @@ class UsageGuide(object):
                     new_lines[i] = new_toc_anchor
                     changed = True
                 break
-        idx = -1
-        for i in range(len(lines) - 1, 0, -1):
-            if lines[i].startswith(self.LINKS):
-                idx = i + 2
-                break
+        idx = next((i + 2 for i in range(len(lines) - 1, 0, -1) if lines[i].startswith(self.LINKS)), -1)
+
         if idx == -1:
             new_lines.extend(['', '---', '', self.LINKS, ''])
             idx = len(new_lines)
         chg, idx = self.__add_footer_line(new_lines, idx, '1. Return to the [Beginning of the Chapter](#TOC)')
         changed = changed or chg
-        chg, idx = self.__add_footer_line(new_lines, idx, '2. {}'.format(link_to_next))
+        chg, idx = self.__add_footer_line(new_lines, idx, f'2. {link_to_next}')
         changed = changed or chg
-        chg, idx = self.__add_footer_line(new_lines, idx, '3. Browse to the {}'.format(link_to_guide_toc))
+        chg, idx = self.__add_footer_line(new_lines, idx, f'3. Browse to the {link_to_guide_toc}')
+
         changed = changed or chg
         if not header_found:
             if 'Glossary' in md_path:
@@ -157,10 +155,10 @@ class UsageGuide(object):
 
     @staticmethod
     def __get_title_and_full_path(headers: list, md_file) -> Tuple[str, str]:
-        for header in headers:
-            if header.file == md_file and header.level == 1:
-                return header.heading, header.full_path
-        return 'Error, no level 1 title found in chapter', ''
+        return next(
+            ((header.heading, header.full_path) for header in headers if header.file == md_file and header.level == 1),
+            ('Error, no level 1 title found in chapter', '')
+        )
 
     def __create_table_of_contents(self, headers: list):
         toc_file_path = os.path.dirname(self.GUIDE_TOC)
@@ -171,7 +169,8 @@ class UsageGuide(object):
         ]
         for header in headers:
             rel_path = pathlib.Path(Utility.get_relative_path(header.full_path, toc_file_path)).as_posix()
-            toc.append('{}* [{}]({}#{})'.format((header.level - 1) * '  ', header.heading, rel_path, header.anchor))
+            toc.append(f"{(header.level - 1) * '  '}* [{header.heading}]({rel_path}#{header.anchor})")
+
         toc.extend([
             '',
             '# Appendix', '',
@@ -197,7 +196,7 @@ class UsageGuide(object):
                             to_swap.append([o_lnk, n_lnk])
         for header in headers:
             if header.file == base_file_name:
-                full_header = '{} {}'.format(header.level * '#', header.heading)
+                full_header = f"{header.level * '#'} {header.heading}"
                 if header.original != full_header:
                     to_swap.append([header.original, full_header])
         return to_swap
@@ -236,8 +235,8 @@ class UsageGuide(object):
                 parts = [t.lower() for t in anchor.split()]
                 if ch_count != '':
                     ch_count_anchor = '-'.join([t.lower() for t in ch_count.split()])
-                    anchor = '{}-{}'.format(ch_count_anchor.replace('.', ''), '-'.join(parts))
-                    header = '{} {}'.format(ch_count, title)
+                    anchor = f"{ch_count_anchor.replace('.', '')}-{'-'.join(parts)}"
+                    header = f'{ch_count} {title}'
                 else:
                     anchor = '-'.join(parts)
                     header = title
@@ -264,7 +263,7 @@ class UsageGuide(object):
         parts = []
         for i, c in enumerate(level_count):
             if i == 0 and c >= 90:
-                parts.append('Appendix {}'.format(chr(65 + c - 90)))
+                parts.append(f'Appendix {chr(65 + c - 90)}')
             elif i == 0 or c > 0:
                 parts.append(str(c))
             else:
@@ -337,11 +336,11 @@ class GlossaryItem(object):
                     rel_path = Utility.get_relative_path(md, os.path.dirname(Glossary.GLOSSARY_PATH))
                     md_links.append(UsageGuide.MD_LINK.format(item, pathlib.Path(rel_path).as_posix()))
             if md_links:
-                references.append('&rarr; _OSDU types/schemas:_ {}'.format(', '.join(md_links)))
-        return None if not references else '   <br>\n{}'.join(references)
+                references.append(f"&rarr; _OSDU types/schemas:_ {', '.join(md_links)}")
+        return '   <br>\n{}'.join(references) if references else None
 
     def __str__(self):
-        return '{} -> {}'.format(str(self.term()), str(self.explanation()))
+        return f'{str(self.term())} -> {str(self.explanation())}'
 
 
 class Glossary(object):
@@ -370,7 +369,7 @@ class Glossary(object):
                 items = terms.get(glossary_item.term(), [])
                 parts = []
                 if glossary_item.osdu_entities() is not None:
-                    parts.append('({})'.format(glossary_item.osdu_entities()))
+                    parts.append(f'({glossary_item.osdu_entities()})')
                 parts.append(glossary_item.explanation())
                 see_also = glossary_item.get_link()
                 explanation = ' '.join(parts)
@@ -383,12 +382,12 @@ class Glossary(object):
             if term.upper()[0] != letter:
                 letter = term.upper()[0]
                 toc_line += ' ' + UsageGuide.MD_LINK.format(letter, '#' + letter.lower())
-                lines.extend(['', self.LINK_TO_INDEX, '', '## {}'.format(letter), ''])
+                lines.extend(['', self.LINK_TO_INDEX, '', f'## {letter}', ''])
             indent = '  ' if len(terms[term]) > 1 else ''
             target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
-            lines.append('<a name="{}"></a>'.format(target))
+            lines.append(f'<a name="{target}"></a>')
             if len(terms[term]) > 1:
-                lines.append('* **{}**'.format(term))
+                lines.append(f'* **{term}**')
                 for item in terms[term]:
                     lines.extend(self.__add_a_single_item(term, item, indent))
             elif len(terms[term]) == 1:
@@ -410,11 +409,10 @@ class Glossary(object):
             for part in e_parts
         )
         if formatted:
-            lines.append('* **{}**<br>'.format(term))
-            for part in e_parts:
-                lines.append('{}  {}'.format(indent, part))
+            lines.append(f'* **{term}**<br>')
+            lines.extend(f'{indent}  {part}' for part in e_parts)
         else:
-            e_parts.insert(0, '{}* **{}**'.format(indent, term))
+            e_parts.insert(0, f'{indent}* **{term}**')
             prefix = '<br>\n  ' + indent
             lines.append(prefix.join(e_parts))
         return lines
@@ -510,7 +508,7 @@ class ValidateInternalLinks(object):
 
     def __validate_internal_link(self, md_path, text, link) -> bool:
         if link not in self.anchors.get(md_path, []):
-            Logger.log_error_or_warning('Internal anchor missing {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning(f'Internal anchor missing {md_path} Text: "{text}" Link:"{link}"')
             return False
         return True
 
@@ -518,20 +516,20 @@ class ValidateInternalLinks(object):
         base_path = os.path.dirname(md_path)
         path = os.path.join(base_path, link.split('#')[0])
         if not os.path.exists(path):
-            Logger.log_error_or_warning('MD file does not exist  {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning(f'MD file does not exist  {md_path} Text: "{text}" Link:"{link}"')
             return False
         anchor = link.split('#')[-1]
         if anchor not in self.anchors.get(os.path.normpath(path), []):
-            Logger.log_error_or_warning('MD file anchor missing  {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning(f'MD file anchor missing  {md_path} Text: "{text}" Link:"{link}"')
             return False
         return True
 
     @staticmethod
     def __validate_file_reference(md_path, text, link) -> bool:
         base_path = os.path.dirname(md_path)
-        path = os.path.join(base_path, link.split('#')[0])
+        path = os.path.join(base_path, link.split('#')[0]).replace('%20', ' ')
         if not os.path.exists(path):
-            Logger.log_error_or_warning('File does not exist      {} Text: "{}" Link:"{}"'.format(md_path, text, link))
+            Logger.log_error_or_warning(f'File does not exist      {md_path} Text: "{text}" Link:"{link}"')
             return False
         return True
 

@@ -6,7 +6,7 @@
 
 M10 changes the indexing hints for [`osdu:wks:AbstractReferenceType:1.0.0`](../../../E-R/abstract/AbstractReferenceType.1.0.0.md):
 
-* `data.NameAlias[]` changes from `flattened` to `nested` for betters scoped search responses.
+* `data.NameAlias[]` changes from `flattened` to `nested` for better scoped search responses.
 
 # Migration
 

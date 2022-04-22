@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # QuantitativeAccuracyBand 
-A number to express the proximity of a measurement to the true value. (Adapted from ISO)
+A number to express the proximity of a measurement to the true value.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QuantitativeAccuracyBand:1.0.0`
-* Governance Authorities: OSDU
+* Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema QuantitativeAccuracyBand.1.0.0.json](../../Authoring/reference-data/QuantitativeAccuracyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema QuantitativeAccuracyBand.1.0.0.json](../../Generated/reference-data/QuantitativeAccuracyBand.1.0.0.json)
@@ -125,6 +125,7 @@ A number to express the proximity of a measurement to the true value. (Adapted f
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QuantitativeAccuracyBandID | one |  |
+| Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QuantitativeAccuracyBandID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

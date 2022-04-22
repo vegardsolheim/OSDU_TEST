@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--MaterialType:1.0.0",
   "title": "MaterialType",
-  "description": "Used to describe the type of materials.",
+  "description": "DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.",
   "type": "object",
   "properties": {
     "id": {

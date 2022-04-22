@@ -240,7 +240,8 @@
   "x-osdu-side-car-type-to": [
     {
       "GroupType": "master-data",
-      "EntityType": "Wellbore"
+      "EntityType": "Wellbore",
+      "SideCarToPropertyName": "WellboreID"
     }
   ],
   "x-osdu-virtual-properties": {
