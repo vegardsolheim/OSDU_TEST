@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureMeasurementType:AMB",
+      "id": "{{NAMESPACE}}:reference-data--PressureMeasurementType:Ambient",
       "kind": "osdu:wks:reference-data--PressureMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -27,18 +27,17 @@
             "AliasName": "AMB"
           }
         ],
-        "ID": "AMB",
         "Description": "Ambient Conditions (STP)",
-        "Code": "AMB",
+        "Code": "Ambient",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA 3ab762fa.",
-        "CommitDate": "2021-10-07T10:13:48+02:00"
+        "Source": "Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.",
+        "CommitDate": "2022-04-22T17:37:43+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PressureMeasurementType:OBD",
+      "id": "{{NAMESPACE}}:reference-data--PressureMeasurementType:Overburden",
       "kind": "osdu:wks:reference-data--PressureMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -63,14 +62,13 @@
             "AliasName": "OBD"
           }
         ],
-        "ID": "OBD",
         "Description": "Overburden or stressed Conditions (Reservoir T/P)",
-        "Code": "OBD",
+        "Code": "Overburden",
         "AttributionAuthority": "Shell",
         "AttributionPublication": "OSDU Model Donation",
         "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA 3ab762fa.",
-        "CommitDate": "2021-10-07T10:13:48+02:00"
+        "Source": "Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.",
+        "CommitDate": "2022-04-22T17:37:43+02:00"
       }
     }
   ]
