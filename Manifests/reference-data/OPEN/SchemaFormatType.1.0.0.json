@@ -465,6 +465,170 @@
         "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.",
         "CommitDate": "2021-08-16T07:46:09+02:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Energistics.WITSML.v1.3",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics WITSML v1.3",
+        "NameAlias": [
+          {
+            "AliasName": "WITSML v1.3.x"
+          },
+          {
+            "AliasName": "WITSML v1.3.1.1"
+          },
+          {
+            "AliasName": "WITSML 1.3"
+          },
+          {
+            "AliasName": "WITSML 1.3.1.1"
+          }
+        ],
+        "Description": "Energistics WITSML Standard version 1.3.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
+        "Code": "Energistics.WITSML.v1.3",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://w3.energistics.org/schema/witsml_v1.3.1.1_data/doc/WITSML_Schema_docu.htm http://w3.energistics.org/schema/witsml_v1.3.1_data/doc/WITSML_Schema_docu.htm",
+        "AttributionRevision": "v1.3 2007",
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
+        "CommitDate": "2022-03-17T15:49:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Energistics.WITSML.v1.4",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics WITSML v1.4",
+        "NameAlias": [
+          {
+            "AliasName": "WITSML v1.4.x"
+          },
+          {
+            "AliasName": "WITSML v1.4.1.1"
+          },
+          {
+            "AliasName": "WITSML 1.4"
+          },
+          {
+            "AliasName": "WITSML 1.4.1.1"
+          }
+        ],
+        "Description": "Energistics WITSML Standard version 1.4.x for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
+        "Code": "Energistics.WITSML.v1.4",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://w3.energistics.org/schema/witsml_v1.4.1_data/doc/witsml_schema_overview.html http://w3.energistics.org/schema/witsml_v1.4.0_data/index_witsml_schema.html",
+        "AttributionRevision": "v1.4 2014",
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
+        "CommitDate": "2022-03-17T15:49:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Energistics.WITSML.v2.0",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics WITSML v2.0",
+        "NameAlias": [
+          {
+            "AliasName": "WITSML v2.0"
+          },
+          {
+            "AliasName": "WITSML 2.0"
+          }
+        ],
+        "Description": "Energistics WITSML Standard version 2.0 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
+        "Code": "Energistics.WITSML.v2.0",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "http://w3.energistics.org/energyML/data/witsml/v2.0/doc/witsml_schema_overview.html",
+        "AttributionRevision": "v2.0 2016",
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
+        "CommitDate": "2022-03-17T15:49:08+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaFormatType:Energistics.WITSML.v2.1",
+      "kind": "osdu:wks:reference-data--SchemaFormatType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Energistics WITSML v2.1",
+        "NameAlias": [
+          {
+            "AliasName": "WITSML v2.1"
+          },
+          {
+            "AliasName": "WITSML 2.1"
+          }
+        ],
+        "Description": "Energistics WITSML Standard version 2.1 for specifying and exchanging data for wells and well-related operations and objects, such as drilling, logging and mud logging",
+        "Code": "Energistics.WITSML.v2.1",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "https://www.energistics.org/release-candidate/",
+        "AttributionRevision": "Not published yet.",
+        "Source": "Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 293f2745.",
+        "CommitDate": "2022-03-17T15:49:08+01:00"
+      }
     }
   ]
 }
