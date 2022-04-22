@@ -136,7 +136,7 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PlayTypeID": "{{NAMESPACE}}:reference-data--WellPlayType:Shale.ShaleOil:",
+        "PlayTypeID": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil:",
         "PrimaryProductTypeIDs": [
           "{{NAMESPACE}}:reference-data--WellProductType:Oil.Light:",
           "{{NAMESPACE}}:reference-data--WellProductType:Oil.FineLight:",
@@ -144,8 +144,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil.Light:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA e8a81fe9.",
+        "CommitDate": "2022-04-22T07:59:14+02:00"
       }
     },
     {
@@ -178,15 +178,15 @@
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-        "PlayTypeID": "{{NAMESPACE}}:reference-data--WellPlayType:Shale.ShaleOil:",
+        "PlayTypeID": "{{NAMESPACE}}:reference-data--PlayType:Shale.ShaleOil:",
         "PrimaryProductTypeIDs": [
           "{{NAMESPACE}}:reference-data--WellProductType:Oil:"
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
         "ShowProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA e8a81fe9.",
+        "CommitDate": "2022-04-22T07:59:14+02:00"
       }
     },
     {
