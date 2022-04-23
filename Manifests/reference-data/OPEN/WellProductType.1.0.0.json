@@ -1198,7 +1198,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellProductType:Water.Brakish",
+      "id": "{{NAMESPACE}}:reference-data--WellProductType:Water.Brackish",
       "kind": "osdu:wks:reference-data--WellProductType:1.0.0",
       "acl": {
         "owners": [
@@ -1225,12 +1225,12 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Code": "Water.Brakish",
+        "Code": "Water.Brackish",
         "Description": "Brackish Water has a salinity generally between 0.5 and 30.0 parts per thousand (ppt). The specific range of salinity may vary by agency.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellProductType.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Authoring/WellProductType.1.0.0.xlsx; commit SHA ab8f32b1.",
+        "CommitDate": "2022-04-23T11:07:30+02:00"
       }
     },
     {
