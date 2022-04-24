@@ -11070,7 +11070,7 @@
   },
   "SeismicAcquisitionSurvey.1.2.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractProject.1.0.0",
       "AbstractProjectActivity.1.0.0"
     ],
@@ -11091,7 +11091,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
