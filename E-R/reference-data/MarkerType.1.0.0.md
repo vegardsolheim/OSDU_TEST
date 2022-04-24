@@ -114,6 +114,7 @@ Used to describe the type of markers.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | Markers[].MarkerTypeID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].MarkerTypeID | many (as array) |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | Markers[].MarkerTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

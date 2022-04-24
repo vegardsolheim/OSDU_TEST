@@ -11,6 +11,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 * Link to &rarr; [Authoring Schema FaultInterpretation.1.0.0.json](../../Authoring/work-product-component/FaultInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultInterpretation.1.0.0.json](../../Generated/work-product-component/FaultInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record FaultInterpretation.1.0.0.json](../../Examples/work-product-component/FaultInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -132,7 +133,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 |data.OlderPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|number|optional|OlderPossibleAge|Represents the older possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|100|
 |data.YoungerPossibleAge|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|number|optional|YoungerPossibleAge|Represents the younger possible age for the interpretation. Expressed in geological time as millions of years [Ma], and the value must be positive. The age value is not subject to normalization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|80|
 |data.DomainTypeID &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|DomainTypeID|Describes the domain of the interpretation: Depth, Time, Mixed|<code>^[\w\-\.]+:reference-data\-\-DomainType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [DomainType](../reference-data/DomainType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--DomainType:Time:|
-|data.FeatureID|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FeatureID|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureID|Reference to the Feature the Interpretation refers to. The actual type of the target is specified in the specialisation, i.e. the type, which includes this schema fragment.|<code>^[\w\-\.]+:(master-data\-\-BoundaryFeature&#124;master-data\-\-ModelFeature&#124;master-data\-\-RockVolumeFeature&#124;work-product-component\-\-LocalBoundaryFeature&#124;work-product-component\-\-LocalModelFeature&#124;work-product-component\-\-LocalRockVolumeFeature):[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FeatureName|[AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md)|string|optional|FeatureName|Name of the feature the Interpretation refers to|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|{"RelationshipPropertyName": "FeatureID", "TargetPropertyName": "Name"}|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -173,12 +174,17 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractRepresentation.1.0.0](../abstract/AbstractRepresentation.1.0.0.md) | InterpretationID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [FaultSystem.1.1.0](FaultSystem.1.1.0.md) | Faults[].FaultInterpretationID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | BoundaryIDs[] | many (as array) |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](StructuralOrganizationInterpretation.1.0.0.md) | FaultInterpretationIDs[] | many (as array) |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
+| Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
+| Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

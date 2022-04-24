@@ -4,9 +4,9 @@
 [[_TOC_]]
 
 # VerticalMeasurementType 
-Used to describe the type of vertical measurements.
+The horizontal plane of reference for depth measurement in a well, where the measured value is zero.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementType:1.0.0`
-* Governance Authorities: OSDU
+* Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0.json](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
@@ -138,10 +138,13 @@ Used to describe the type of vertical measurements.
 | Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [AbstractReferenceLevel.1.0.0](../abstract/AbstractReferenceLevel.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | VerticalMeasurementTypeID | one |  |
+| Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | VerticalMeasurementTypeID | one |  |
+| Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VerticalMeasurementTypeID | one |  |

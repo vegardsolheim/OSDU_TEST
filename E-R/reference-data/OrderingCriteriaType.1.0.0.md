@@ -102,9 +102,9 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 
 |`id` with prefix `namespace:reference-data--OrderingCriteriaType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Age|Age|Age|Age|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from youngest to oldest period (increasing age).|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|ApparentDepth|ApparentDepth|ApparentDepth|ApparentDepth|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from surface to subsurface|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
-|MeasuredDepth|MeasuredDepth|MeasuredDepth|MeasuredDepth|{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:|{{NAMESPACE}}:reference-data--StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from well head to wellbore bottom/total depth (TD)|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|Age|Age|Age|Age|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from youngest to oldest period (increasing age).|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|ApparentDepth|ApparentDepth|ApparentDepth|ApparentDepth|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from surface to subsurface|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
+|MeasuredDepth|MeasuredDepth|MeasuredDepth|MeasuredDepth|AliasNameType:IndustryCode:|StandardsOrganisation:Energistics%20RESQML%20201:|Indicates that units are ordered from well head to wellbore bottom/total depth (TD)|Energistics|RESQML|2|Workbook Published/OrderingCriteriaType.1.0.0.xlsx; commit SHA 285303df.|2022-01-06T09:31:36+01:00|
 
 
  

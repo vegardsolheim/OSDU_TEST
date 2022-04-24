@@ -1,6 +1,6 @@
 {
   "id": "osdu:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
+  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
   "version": 1635454827754,
   "legal": {
     "legaltags": [
@@ -24,111 +24,51 @@
     "Markers": [
       {
         "MarkerName": "Formation A",
-        "TVDTopSample": 243.84,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 243.84
       },
       {
         "MarkerName": "Formation B",
-        "TVDTopSample": 335.28000000000003,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 335.28000000000003
       },
       {
         "MarkerName": "Formation C",
-        "TVDTopSample": 457.20000000000005,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 457.20000000000005
       },
       {
         "MarkerName": "Formation D",
-        "TVDTopSample": 609.6,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 609.6
       },
       {
         "MarkerName": "Formation E",
-        "TVDTopSample": 762.0,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 762.0
       },
       {
         "MarkerName": "Formation F",
-        "TVDTopSample": 975.36,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 975.36
       },
       {
         "MarkerName": "Formation G",
-        "TVDTopSample": 1158.24,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 1158.24
       },
       {
         "MarkerName": "Formation H",
-        "TVDTopSample": 1402.0800000000002,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 1402.0800000000002
       },
       {
         "MarkerName": "Formation I",
-        "TVDTopSample": 1584.96,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 1584.96
       },
       {
         "MarkerName": "Formation J",
-        "TVDTopSample": 1798.3200000000002,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 1798.3200000000002
       },
       {
         "MarkerName": "Formation K",
-        "TVDTopSample": 2097.3288000000002,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 2097.3288000000002
       },
       {
         "MarkerName": "Formation L",
-        "TVDTopSample": 2111.3496,
-        "Lithostratigraphic": {
-          "Name": "Other",
-          "Kind": "namespace:reference-data--Kind:formation:"
-        },
-        "FormationTopParameter": {}
+        "MarkerSubSeaVerticalDepth": 2111.3496
       }
     ]
   },
@@ -138,8 +78,7 @@
       "name": "m",
       "persistableReference": "",
       "propertyNames": [
-        "MDTopSample",
-        "TVDTopSample"
+        "MarkerSubSeaVerticalDepth"
       ]
     }
   ]

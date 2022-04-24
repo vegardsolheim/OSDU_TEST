@@ -7,6 +7,8 @@
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--FluidsReport:1.1.0`](FluidsReport.1.1.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:master-data--FluidsReport:1.0.0`](../../Guides/MigrationGuides/M11/FluidsReport.1.0.0.md)
 * Link to &rarr; [Proposal workbook FluidsReport.1.0.0.xlsx](../../Proposals/master-data/FluidsReport.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FluidsReport.1.0.0.json](../../Authoring/master-data/FluidsReport.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidsReport.1.0.0.json](../../Generated/master-data/FluidsReport.1.0.0.json)
@@ -101,7 +103,7 @@ Used to capture an analysis of the drilling mud.
 |data.StartDateTime| |string|required|Report Date Time|Start DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.EndDateTime| |string|required|Report Date Time|End DateTime of the reporting period|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.NumReport| |number|optional|Report Number|Fluids report number.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|_data.Fluid[]_| |_object_|_optional_|_Fluid_|_Information regarding an individual activity that is part of the Drilling Report_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|_data.Fluid[]_| |_object_|_optional_|_Fluid_|_Information regarding an individual fluid that is part of the Drilling Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Fluid[].Type &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)| |string|optional|Type|Description for the type of fluid.|<code>^[\w\-\.]+:reference-data\-\-FluidType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FluidType](../reference-data/FluidType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleLocation| |string|optional|Sample Location|Sample location.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].SampleDateTime| |string|optional|Date Time|The time when fluid readings were recorded.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -161,7 +163,7 @@ Used to capture an analysis of the drilling mud.
 |data.Fluid[].ElectStab| |number|optional|Elect Stab|Measurement of the emulsion stability and oil-wetting capability in oil-based muds.|(No pattern)|(No format)|UOM:electric potential difference|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].CalciumChloridePc| |number|optional|Calcium Chloride Pc|Calcium chloride percent.|(No pattern)|(No format)|UOM:volume per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].CalciumChloride| |number|optional|Calcium Chloride|Calcium chloride content.|(No pattern)|(No format)|UOM:mass per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.Fluid[].CompanyID &rarr; [Organisation](Organisation.1.0.0.md)| |string|optional|Company|Reference to the Company performing the analysis|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Fluid[].CompanyID &rarr; [Organisation](Organisation.1.1.0.md)| |string|optional|Company|Reference to the Company performing the analysis|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].MudEngineer| |string|optional|Mud Engineer|The name of the Mud Engineer|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Asg| |number|optional|Asg|Average specific gravity of solids.|(No pattern)|(No format)|UOM:mass per mass|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Polymer| |number|optional|Polymer|Polymers present in the mud system.|(No pattern)|(No format)|UOM:volume per volume|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -194,6 +196,7 @@ Used to capture an analysis of the drilling mud.
 |data.Fluid[].Rheometer[].RheometerViscosities[].Speed| |number|required|Speed|Rotational speed of the rheometer, typically in RPM.|(No pattern)|(No format)|UOM:angular velocity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Fluid[].Rheometer[].RheometerViscosities[].Viscosity| |number|required|Viscosity|The raw reading from a rheometer. This could be, but is not necessarily, a viscosity.|(No pattern)|(No format)|UOM:dynamic viscosity|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellboreID &rarr; [Wellbore](Wellbore.1.0.0.md)| |string|required|Wellbore ID|Reference to the wellbore that is the subject of this fluids report|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.Name| |string|optional|Name|Name of Fluids Report|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

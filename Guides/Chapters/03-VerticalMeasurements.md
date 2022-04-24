@@ -191,23 +191,19 @@ what facility operation resulted in the measurement. This is typically used in W
 from the Driller’s drill string estimate or the Logger’s wireline estimate. Note that most properties in the OSDU schema
 are optional.
 
-The measurement is identified by a `VerticalMeasurementID`. This is an arbitrary name, number, or other string that is
-unique among all the vertical measurements within that facility. Although this is a free text string, some guidelines
-for naming will help consistency and usability.
+The measurement is identified by a `VerticalMeasurementID`. This is an arbitrary name, number (as string), or other
+string that is unique among all the vertical measurements within that facility. Although this is a free text string,
+some guidelines for naming will help consistency and usability.
 
 The `VerticalMeasurementID` should:
 
-- Be concise: it will likely appear as a label in data entry applications, so it needs to be clearly readable by humans
-
-In order to guarantee uniqueness, a company might choose to use a GUID or other computer identifier, but this may make
-it harder to use and understand when the ID is being used in another entity that references the Wellbore array.
-
-- Be descriptive: it needs to distinguish between similar measurements to avoid confusion where data managers need to be
+* Be concise: it will likely appear as a label in data entry applications, so it needs to be clearly readable by humans.
+  <br>In order to guarantee uniqueness, a company might choose to use a GUID or other computer identifier, but this may
+  make it harder to use and understand when the ID is being used in another entity that references the Wellbore array.
+* Be descriptive: it needs to distinguish between similar measurements to avoid confusion where data managers need to be
   careful about selecting the right value
-
-- Avoid company jargon: its meaning needs to be clear if it is part of a data trade
-
-- Example: KB February 1998 Workover
+* Avoid company jargon: its meaning needs to be clear if it is part of a data trade
+  * Example: KB February 1998 Workover
 
 Each measurement is referenced to some starting point. The starting point may either be another point in the facility,
 identified by its `VerticalMeasurementID` via the `VerticalReferenceID`, or by a proper geodetic datum as specified in
@@ -275,7 +271,8 @@ Here is a scenario with an example following.
 
 ![BoreholeSketchVerticalMeasurements.png](Illustrations/03/BoreholeSketchVerticalMeasurements.png)
 
-There are four references recorded:
+There are four references recorded, all eventually referencing the VerticalCRS::5714 as the Vertical Reference Surface 
+(VRS) in the figure:
 
 1. **KB-Original**, an elevation (i.e. a height, positive upwards), 380.2 ft above the Mean Sea Level (MSL) represented
    as VerticalCRS::5714.
@@ -290,22 +287,16 @@ This scenario translates into the following record fragment:
 <summary markdown="span">master-data--Wellbore Example Record Fragment</summary>
 
 More complete examples are provided in context
-of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md).
+of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
+
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements[1])</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:master-data--Wellbore:AB1234",
+  "id": "partition-id:master-data--Wellbore:AB1234-1",
   "kind": "osdu:wks:master-data--Wellbore:1.0.0",
   "data": {
     "VerticalMeasurements": [
-      {
-        "VerticalMeasurementID": "KB-Original",
-        "VerticalMeasurement": 380.2,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
-      },
       {
         "VerticalMeasurementID": "GL-Original",
         "VerticalMeasurement": 303.7,
@@ -313,26 +304,16 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
-      },
-      {
-        "VerticalMeasurementID": "TD-Original",
-        "VerticalMeasurement": 12479.0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-        "VerticalReferenceID": "KB-Original"
-      },
-      {
-        "VerticalMeasurementID": "KB-Reentry",
-        "VerticalMeasurement": 378.5,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "EffectiveDateTime": "2019-11-16"
       }
     ]
+  },
+  "acl": {
+    "owners": [],
+    "viewers": []
+  },
+  "legal": {
+    "legaltags": [],
+    "otherRelevantDataCountries": []
   }
 }
 ```
@@ -346,28 +327,24 @@ like this snippet:
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
 A more complete worked example record can
-be [found here](../../Examples/WorkedExamples/WellboreMarkerSet.1.1.0/README.md).
+be [found here](../../Examples/WorkedExamples/WellboreMarkerSet/README.md).
+
+<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing a VerticalReferenceID "KB-Reentry"](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceByName.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
 
 ```json
 {
-  "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
   "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:AB1234:",
     "VerticalMeasurement": {
       "VerticalReferenceID": "KB-Reentry"
-    },
-    "Markers": [
-      {
-        "MarkerName": "OWC",
-        "MarkerMeasuredDepth": 12110.0
-      }
-    ]
+    }
   }
 }
 ```
 
-In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's
+In this case the consumer of the WellboreMarkerSet has to look up the definition of the parent Wellbore's 
+`data.VerticalMeasurements[]`.
+
 </details>
 
 ### 3.3.5 From Another Entity and With Local Offsets
@@ -384,25 +361,18 @@ recorded within the marker:
 <details>
 <summary markdown="span">work-product-component--WellboreMarkerSet Example Record Fragment</summary>
 
+<OsduImportJSON>[Excerpt of a WellboreMarkerSet record showing an explicit VerticalMeasurement](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceExplicit.json#only.data.VerticalMeasurement)</OsduImportJSON>
+
 ```json
 {
-  "id": "partition-id:work-product-component--WellboreMarkerSet:d5303b79-7904-5bfe-9c44-9a3ff41b6d6c",
-  "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
   "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:AB1234:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original"
-    },
-    "Markers": [
-      {
-        "MarkerName": "OWC",
-        "MarkerMeasuredDepth": 12110.0
-      }
-    ]
+    }
   }
 }
 ```
@@ -415,10 +385,18 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 
 > **Recommendation**
 >
->* When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute reference, i.e., a populated  `VerticalCRSID`.
->* Avoid chained vertical references where possible. Processing chained vertical references by all consumers is error-prone.
->* Use the same vertical units, if possible.
->* Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`), also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
+> * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
+  reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
+> * Avoid chained vertical references where possible. Processing chained vertical references by all consumers is
+  error-prone.
+> * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
+  the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
+  work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
+  Wellbore's `data.DefinitiveTrajectoryID` is assumed.
+> * Use the same vertical units, if possible.
+> * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),
+  also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
+  unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
 
 ---
 

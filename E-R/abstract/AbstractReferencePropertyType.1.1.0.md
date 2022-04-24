@@ -34,6 +34,8 @@ The purpose of this schema is best understood in the context of a columnar datas
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractColumnBasedTable.1.0.0](AbstractColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |  |
+| Included by | [AbstractColumnBasedTable.1.0.0](AbstractColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |

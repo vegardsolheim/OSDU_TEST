@@ -24,22 +24,31 @@ abstract class "AbstractInterpretation" <<abstract>>
    "AbstractInterpretation" --> "1" "DomainType" : "DomainTypeID"
    abstract class "AbstractReferenceType" <<abstract>>
    "DomainType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "LocalBoundaryFeature" <<work-product-component>>
-   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
-   abstract class "AbstractWPCGroupType" <<abstract>>
-   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
-   class "dataset/AnyObject" <<dataset>>
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
-   class "ArtefactRole" <<reference-data>>
-   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
-   "ArtefactRole" *-- "1" "AbstractReferenceType" : "allOf"
+   class "BoundaryFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "BoundaryFeature" : "FeatureID"
+   abstract class "AbstractMaster" <<abstract>>
+   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "AliasNameType" <<reference-data>>
+   "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
+   "AliasNameType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   "StandardsOrganisation" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
-   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   class "Organisation" <<master-data>>
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    "QuantitativeAccuracyBand" *-- "1" "AbstractReferenceType" : "allOf"
@@ -68,9 +77,11 @@ abstract class "AbstractInterpretation" <<abstract>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
    "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    abstract class "AbstractFeatureCollection" <<abstract>>
+   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
+   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
+   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    class "SpatialParameterType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialParameterType" : "SpatialParameterTypeID"
@@ -78,32 +89,17 @@ abstract class "AbstractInterpretation" <<abstract>>
    class "SpatialGeometryType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
    "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-   abstract class "AbstractMaster" <<abstract>>
-   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
-   class "AliasNameType" <<reference-data>>
-   "AbstractAliasNames" --> "1" "AliasNameType" : "AliasNameTypeID"
-   "AliasNameType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "StandardsOrganisation" <<reference-data>>
-   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
-   "StandardsOrganisation" *-- "1" "AbstractReferenceType" : "allOf"
-   class "Organisation" <<master-data>>
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   class "GeoPoliticalEntityType" <<reference-data>>
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
+   "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    class "BasinType" <<reference-data>>
    "Basin" --> "1" "BasinType" : "BasinTypeID"
@@ -140,34 +136,44 @@ abstract class "AbstractInterpretation" <<abstract>>
    class "OrganisationType" <<reference-data>>
    "Organisation" --> "1" "OrganisationType" : "OrganisationTypeID"
    "OrganisationType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "GeoPoliticalEntityType" <<reference-data>>
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
-   "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntityType" : "GeoTypeID"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
+   class "ModelFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "ModelFeature" : "FeatureID"
+   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "RockVolumeFeature" <<master-data>>
+   "AbstractInterpretation" --> "1" "RockVolumeFeature" : "FeatureID"
+   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
+   class "LocalBoundaryFeature" <<work-product-component>>
+   "AbstractInterpretation" --> "1" "LocalBoundaryFeature" : "FeatureID"
+   abstract class "AbstractWPCGroupType" <<abstract>>
+   "LocalBoundaryFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "ArtefactRole" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    class "LineageRelationshipType" <<reference-data>>
    "AbstractWorkProductComponent" --> "*" "LineageRelationshipType" : "LineageAssertions[].LineageRelationshipType"
    "LineageRelationshipType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "BoundaryFeature" <<master-data>>
    "LocalBoundaryFeature" --> "1" "BoundaryFeature" : "BoundaryFeatureID"
-   "BoundaryFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalModelFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalModelFeature" : "FeatureID"
    "LocalModelFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalModelFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "ModelFeature" <<master-data>>
    "LocalModelFeature" --> "1" "ModelFeature" : "ModelFeatureID"
-   "ModelFeature" *-- "1" "AbstractMaster" : "allOf"
    class "LocalRockVolumeFeature" <<work-product-component>>
    "AbstractInterpretation" --> "1" "LocalRockVolumeFeature" : "FeatureID"
    "LocalRockVolumeFeature" *-- "1" "AbstractWPCGroupType" : "allOf"
    "LocalRockVolumeFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   class "RockVolumeFeature" <<master-data>>
    "LocalRockVolumeFeature" --> "1" "RockVolumeFeature" : "RockVolumeFeatureID"
-   "RockVolumeFeature" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

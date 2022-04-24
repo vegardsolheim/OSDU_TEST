@@ -93,11 +93,11 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 |`id` with prefix `namespace:reference-data--ArtificialLiftType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Comment|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |BeamPump|BeamPump|Beam Pump|Artificial lift applied with beam (or sucker-rod) pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|Sucker-Rod Pump|None|-|
-|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|ESP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|ElectricalSubmersiblePump|ElectricalSubmersiblePump|Electrical Submersible Pump|Artificial lift applied with an electrical, submersible, pump.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|ESP|AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
 |GasLift|GasLift|Gas Lift|Artificial lift applied with gas.|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
 |NoArtificialLift|NoArtificialLift|No Artificial Lift|No artificial lift used|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
 |OtherLiftType|OtherLiftType|Other Lift Type|Artificial lift applied with an unreferenced method|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|None|None|-|
-|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|PCP|{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
+|ProgressiveCavityPump|ProgressiveCavityPump|Progressive Cavity Pump|Artificial lift applied with a progressive cavity pump|OSDU|Workbook Published/ArtificialLiftType.1.0.0.xlsx; commit SHA a087c15b.|2021-05-21T07:16:42+00:00|PCP|AliasNameType:Abbreviation:|Acronym -&gt; Abbreviation|
 
 
  

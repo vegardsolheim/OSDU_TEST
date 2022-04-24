@@ -12,7 +12,7 @@ GeoJSON is an open standard format designed for representing simple geographical
 * Link to &rarr; [Generated Schema File.GeoJSON.1.0.0.json](../../Generated/dataset/File.GeoJSON.1.0.0.json)
 * Link to &rarr; [Example Record File.GeoJSON.1.0.0.json](../../Examples/dataset/File.GeoJSON.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
-* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory.1.1.0/README.md)
+* Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

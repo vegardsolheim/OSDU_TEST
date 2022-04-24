@@ -25,8 +25,7 @@
     "Size": 0.4445,
     "Comment": "SURFACE",
     "MeasuredDepthTop": 9.144,
-    "MeasuredDepthBase": 274.32,
-    "HoleSectionType": "namespace:reference-data--HoleSectionType:Unknown:"
+    "MeasuredDepthBase": 274.32
   },
   "meta": [
     {

@@ -12,6 +12,7 @@ The dataset representation for optimized seismic access to the OpenZGY framework
 * Link to &rarr; [Authoring Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Authoring/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Slb.OpenZGY.1.0.0.json](../../Generated/dataset/FileCollection.Slb.OpenZGY.1.0.0.json)
 * Link to &rarr; [Example Record FileCollection.Slb.OpenZGY.1.0.0.json](../../Examples/dataset/FileCollection.Slb.OpenZGY.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

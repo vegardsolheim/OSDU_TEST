@@ -100,13 +100,13 @@ A governed purpose code for collections, e.g. 'Flow simulation output properties
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Description|AttributionAuthority|Source|AttributionPublication|
-|-----|-----|-----|-----|-----|-----|-----|
-|Folder|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Project|Project |Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|-|
-|Realization|Realization|Realization|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Scenario|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
-|Study|Study|Study|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 97ffb3bf.|From RESQML 2.2 Data Exchange format|
+|`id` with prefix `namespace:reference-data--CollectionPurpose:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Folder|Folder|Folder|A collection which a human being has created to arbitrarily differentiate some data especially in a UI tree view of its data.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Project|Project |Project |A Project generally contains one to multiple collections. A Project is often the highest hierarchical level of collections.|OSDU|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|-|
+|Realization|Realization|Realization|A collection of members within a case representing a given parameter combination.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Scenario|Scenario|Scenario|A collection containing members of scenario, which is a group of realizations, often based on multiple hypothesis. A scenario may be modelled all the way to one or multiple cases (that differ in the values drawn from the same statistical distributions of parameters). |Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
+|Study|Study|Study|A collection containing members of a same analysis context.|Energistics|Workbook Published/CollectionPurpose.1.0.0.xlsx; commit SHA 5ce162db.|2021-07-06T16:02:04+00:00|From RESQML 2.2 Data Exchange format|
 
 
  

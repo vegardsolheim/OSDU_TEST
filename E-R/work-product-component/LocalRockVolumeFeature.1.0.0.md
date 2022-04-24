@@ -148,11 +148,13 @@ A volume of rock that is identified based on some specific attribute, like its m
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractInterpretation.1.0.0](../abstract/AbstractInterpretation.1.0.0.md) | FeatureID | one |  |
+| Referred to by | [AquiferInterpretation.1.0.0](AquiferInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeobodyInterpretation.1.0.0](GeobodyInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [RockFluidUnitInterpretation.1.0.0](RockFluidUnitInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |

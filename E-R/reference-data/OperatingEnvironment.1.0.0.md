@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # OperatingEnvironment 
-Used to describe the operating environments, e.g. for well facilities or seismic acquisition.
+The geographic environment in which operations occur or data is collected.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OperatingEnvironment:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -87,14 +87,23 @@ Used to describe the operating environments, e.g. for well facilities or seismic
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 12 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Midshore|Midshore|Midshore|Transitional marine environment|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Offshore|Offshore|Offshore|At sea with some distance from the shore|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Onshore|Onshore|Onshore|On land|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--OperatingEnvironment:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Midshore.Transition|Midshore.Transition|Midshore.Transition|An area with a gradient of change between land and wet (usually marine) zones.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Tidal waters, Delta, Estuary, shallow water|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Midshore|Midshore|Midshore|A transitional marine environment.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
+|Offshore|Offshore|Offshore|A marine area beyond the influence of the shore.|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Marine|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Desert|Onshore.Desert|Onshore.Desert|A barren landscape of very little precipitation and vegetation.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
+|Onshore.FlowingWater|Onshore.FlowingWater|Onshore.Flowing Water|A natural flowing watercourse.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|River, Creek, Stream|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Forest|Onshore.Forest|Onshore.Forest|A land area dominated by trees.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Jungle, Rainforest, Boreal|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Grassland|Onshore.Grassland|Onshore.Grassland|A land area dominated by grasses.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Prairie, Savannah, Steppe|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Lake|Onshore.Lake|Onshore.Lake|A basin of water surrounded by land.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Pond|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Marsh|Onshore.Marsh|Onshore.Marsh|A wetland dominated by herbaceous plants.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Bog, Wetland, Swamp, Taiga|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Onshore.Permafrost|Onshore.Permafrost|Onshore.Permafrost|An area where a thick subsurface layer of soil and other materials remains frozen all year.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
+|Onshore.Tundra|Onshore.Tundra|Onshore.Tundra|A region where tree growth is hindered by cold climate.|PPDM|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|None|None|None|
+|Onshore|Onshore|Onshore|Any land area|OSDU|Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.|2022-01-30T16:04:24+01:00|Land|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
 
 
  

@@ -1,0 +1,571 @@
+{
+
+  "id": "namespace:master-data--BHARun:4ca984f6-dd40-473d-bd78-42494c8f948e",
+  "kind": "osdu:wks:master-data--BHARun:1.0.0",
+  "version": 1646080411604,
+  "legal": {
+    "legaltags": [
+      "Example legaltags"
+    ],
+    "otherRelevantDataCountries": [
+      "US"
+    ]
+  },
+  "acl": {
+    "viewers": [
+      "someone@company.com"
+    ],
+    "owners": [
+      "someone@company.com"
+    ]
+  },
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1646080398012",
+    "Name": "Drilling run",
+    "TubularID": "namespace:work-product-component--TubularAssembly:c04450c2-3255-45fc-9073-a6c1393e2664:1646080410979",
+    "StatusBhaID": "namespace:reference-data--BhaStatus:final:",
+    "StringRunNumber": 0.0,
+    "TripReasonID": "namespace:reference-data--ReasonTripType:none:",
+    "RunParameterPlans": [
+      {
+        "RunStartHoleMeasuredDepth": 1066.8,
+        "RunEndHoleMeasuredDepth": 2316.48,
+        "OperationParameterPlan": {
+          "RealizationStrategy": "linearInterpolation",
+          "TorqueOnBottomGroup": {
+            "MaximumTorqueOnBottom": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 8134.9076899884,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 8134.9076899884,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 8134.9076899884,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 8134.9076899884,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumTorqueOnBottom": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 2711.6358966628,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 2711.6358966628,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 2711.6358966628,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 2711.6358966628,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:J:",
+                      "Description": "System default"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "RPMGroup": {
+            "MaximumRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 12.5663706143592,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 12.5663706143592,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 12.5663706143592,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 12.5663706143592,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 4.1887902047864,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.1887902047864,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 4.1887902047864,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 4.1887902047864,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedRPM": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 10.471975511966,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 10.471975511966,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 10.471975511966,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 10.471975511966,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "ROPGroup": {
+            "MaximumROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.01016,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.01016,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 0.01016,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.01016,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 8.466666666666668E-4,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 8.466666666666668E-4,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 8.466666666666668E-4,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 8.466666666666668E-4,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedROP": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.008466666666666667,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.008466666666666667,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 0.008466666666666667,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.008466666666666667,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "WOBGroup": {
+            "MaximumWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 44482.216152605,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 44482.216152605,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 44482.216152605,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 44482.216152605,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 22241.1080763025,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 22241.1080763025,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 22241.1080763025,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.0,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 22241.1080763025,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedWOB": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 35585.772922084,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 35585.772922084,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 35585.772922084,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 35585.772922084,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:N:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "FlowratePumpGroup": {
+            "MaximumFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.03785412,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.03785412,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    },
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.048579,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 0.03785412,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.03785412,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    },
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.048579,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    }
+                  ]
+                }
+              ]
+            },
+            "MinimumFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.0315451,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.004416,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0315451,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 0.0315451,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Tool Spec",
+                      "Value": 0.004416,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Comp#5: SlimPulse 675 - Bat. On bottom"
+                    },
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.0315451,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            },
+            "RecommendedFlowratePump": {
+              "Point": [
+                {
+                  "ObservationMeasuredDepth": 1066.8,
+                  "Value": 0.036592316,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.036592316,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                },
+                {
+                  "ObservationMeasuredDepth": 2316.48,
+                  "Value": 0.036592316,
+                  "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                  "PointsSources": [
+                    {
+                      "Name": "Manual Input",
+                      "Value": 0.036592316,
+                      "ValueUnitID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+                      "Description": "Batch Input"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "HoleSectionID": "namespace:master-data--HoleSection:da97410e-b8fb-447e-848b-dbe88ca442b3:1646080410496"
+  },
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "",
+      "propertyNames": [
+        "RunStartHoleMeasuredDepth",
+        "RunEndHoleMeasuredDepth",
+        "ObservationMeasuredDepth"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "J",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "rad/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "N",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "m3/s",
+      "persistableReference": "",
+      "propertyNames": [
+        "Value"
+      ]
+    }
+  ]
+}

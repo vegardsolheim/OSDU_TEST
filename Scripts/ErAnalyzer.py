@@ -19,6 +19,7 @@ from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.WorkedExamples import WorkedExamples
 
 
 class ErAnalyzerArguments(object):
@@ -54,10 +55,6 @@ class ErAnalyzer(object):
                                 default=False)
             parser.add_argument('-skip', type=str, help='include reference type relationships in E-R diagram',
                                 default=None)
-            parser.add_argument('-review_template', type=str,
-                                help='create a property list for review proposal workbooks. '
-                                     'The value is an entity name.',
-                                default=None)
             parser.add_argument('-suppress', type=str,
                                 help='suppress property expansion for this comma-separated type list. Default: ' +
                                      ErAnalyzerArguments.SUPPRESS_V,
@@ -72,7 +69,6 @@ class ErAnalyzer(object):
         e_dep = EntityDependencies()
         self.entity_dependencies = e_dep.ENTITY_DEPENDENCIES
         self.dependency_file = e_dep.ENTITY_DEPENDENCIES_PATH
-        self.generate_review_proposal = arguments.review_template
         self.suppressed_items = arguments.suppress.split(',')
         self.skip_filter = None
         self.main_entity = None
@@ -89,7 +85,7 @@ class ErAnalyzer(object):
         Progress.DOCUMENTATION_RANGE = 2 * len(entities)
         # round 1, make e-r puml
         for entity in entities:
-            print('Working on E-R for {}'.format(entity))
+            print(f'Working on E-R for {entity}')
             self.abstract_type = entity.startswith('Abstract')
             self.__create_single_e_r(entity)
             Progress.increment_documentations()
@@ -105,6 +101,7 @@ class ErAnalyzer(object):
         Logger.report(report_spelling=False)
 
     def __create_reports(self, entities):
+        WorkedExamples.reset()  # reset, re-create inventory
         do_reporting = True
         count = 0
         while do_reporting:
@@ -115,9 +112,9 @@ class ErAnalyzer(object):
             workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
             for entity in entities:
                 if not Constants.skip_this(entity):
-                    print('Working on markdown for {}'.format(entity))
+                    print(f'Working on markdown for {entity}')
                     dependencies = self.entity_dependencies.get(entity, None)
-                    Report(entity, dependencies, workbook_reader, self.generate_review_proposal, self.suppressed_items)
+                    Report(entity, dependencies, workbook_reader, self.suppressed_items)
                 Progress.increment_documentations()
             IndexerHintsReport.save(Report.ENTITY_TYPE_TO_MD)
             VirtualPropertiesReport.save(Report.ENTITY_TYPE_TO_MD)
@@ -131,9 +128,10 @@ class ErAnalyzer(object):
     @staticmethod
     def __generate_plant_uml_png():
         j_path = os.path.join('_jar', 'plantuml.jar')
-        command = 'java -jar "{}" -DPLANTUML_LIMIT_SIZE=8192 "{}/{}/*/*.puml"'.format(j_path, Constants.ER_FOLDER[0],
-                                                                                      Constants.DIAGRAMS_FOLDER)
-        print('Creating image files with command {}'.format(command))
+        command = f'java -jar "{j_path}" -DPLANTUML_LIMIT_SIZE=8192 ' \
+                  f'"{Constants.ER_FOLDER[0]}/{Constants.DIAGRAMS_FOLDER}/*/*.puml"'
+
+        print(f'Creating image files with command {command}')
         result = []
         process = subprocess.Popen(command,
                                    shell=True,
@@ -150,8 +148,8 @@ class ErAnalyzer(object):
         sys.stdout.flush()
 
         if errcode is not None:
-            raise subprocess.CalledProcessError(returncode=-1,
-                                                cmd='Command {} failed, see above for details'.format(command))
+            raise subprocess.CalledProcessError(returncode=-1, cmd=f'Command {command} failed, see above for details')
+
         print('Creating image files finished')
 
     def __do_expand(self, entity):
@@ -176,8 +174,9 @@ class ErAnalyzer(object):
         if Constants.skip_this(entity) or entity.startswith((Constants.PROPOSAL_TEMPLATE.split('.')[0])):
             return
         if entity not in self.entity_dependencies:
-            raise FatalOsduComposerException(
-                'Entity {} not found in {}'.format(entity, Utility.get_relative_path(self.dependency_file)))
+            raise FatalOsduComposerException(f'Entity {entity} not found in '
+                                             f'{Utility.get_relative_path(self.dependency_file)}')
+
         self.main_entity = entity
         self.group_type = self.entity_dependencies[entity]['group']
         skip_filter = self.skip_filter
@@ -203,16 +202,9 @@ class ErAnalyzer(object):
         colors = self.__background_colors()
         generalization = self.__generalization(entity_version, entity_name)
         class_def, class_name = self.__class_definition(entity_name, main_class=True)
-        return ['@startuml',
-                'skinparam class {',
-                *colors,
-                '    packageStyle rectangle',
-                '}',
-                'package "{} Entity" <<rectangle>>'.format(entity_version),
-                '{',
-                *generalization,
-                '   note top of "{}" : Class evaluated\\nin this E-R diagram'.format(class_name)
-                ]
+        return ['@startuml', 'skinparam class {', *colors, '    packageStyle rectangle', '}',
+                f'package "{entity_version} Entity" <<rectangle>>',
+                '{', *generalization, f'   note top of "{class_name}" : Class evaluated\\nin this E-R diagram']
 
     @staticmethod
     def __background_colors() -> list:
@@ -223,7 +215,7 @@ class ErAnalyzer(object):
                  '    BackgroundColor<<Abstraction>> LightSkyBlue',
                  '    BackgroundColor<<error>> Red']
         for abstraction in Constants.ABSTRACTIONS.values():
-            line = '    BackgroundColor<<{}>> LightSkyBlue'.format(abstraction)
+            line = f'    BackgroundColor<<{abstraction}>> LightSkyBlue'
             if line not in lines:
                 lines.append(line)
         return lines
@@ -236,12 +228,9 @@ class ErAnalyzer(object):
             prefix = 'Abstraction of '
             for abstraction in item.get('inherited_from', list()):
                 name = abstraction.get('name', 'No name')
-                cd = 'abstract class "{}" <<{}>>'.format(prefix + name, name)
-                lines.append('{}'.format(cd))
-                # swap . with : to prevent hiccups in puml
-                cd = '"{}" <|-- "{}"'.format(prefix + name, self.__swap_dots_remove_version_no(entity_name))
-                lines.append('{}'.format(cd))
-        lines.append('{}'.format(class_def))
+                lines.extend((f'abstract class "{prefix + name}" <<{name}>>',
+                              f'"{prefix + name}" <|-- "{self.__swap_dots_remove_version_no(entity_name)}"'))
+        lines.append(f'{class_def}')
         return lines
 
     @staticmethod
@@ -295,17 +284,16 @@ class ErAnalyzer(object):
                     continue  # give up
                 name = relationship['name']
                 if relationship.get(Constants.X_SIDE_CAR, False):
-                    name = '[Side-Car relationship via]\\n{}'.format(name)
+                    name = f'[Side-Car relationship via]\\n{name}'
                 cardinality = relationship['cardinality']
                 class_def, class_name = self.__class_definition(target_entity, group_type=group_type)
                 relation_def = self.__relation(entity_name, class_name, name, cardinality, rel_type)
                 self.__add_to_diagram(class_def, diagram, expand, rel_type, relation_def, target_entity)
             except KeyError as err:
-                Logger.log_error_or_warning('Error for entity {}: {}'.format(entity, str(err)))
+                Logger.log_error_or_warning(f'Error for entity {entity}: {str(err)}')
 
     def __add_to_diagram(self, class_def, diagram, expand, rel_type, relation_def, target_entity):
-        add = (class_def not in diagram or relation_def not in diagram) and (rel_type == 'composition' or expand)
-        if add:
+        if (class_def not in diagram or relation_def not in diagram) and (rel_type == 'composition' or expand):
             if class_def not in diagram:
                 diagram.append(class_def)
             if relation_def not in diagram:
@@ -322,7 +310,7 @@ class ErAnalyzer(object):
                     entity_def = value
                     entity_version = key
             if entity_def is None:
-                raise FatalOsduComposerException('Error: entity {} not found as target definition.'.format(entity))
+                raise FatalOsduComposerException(f'Error: entity {entity} not found as target definition.')
         else:
             entity_def = self.entity_dependencies[entity]
             entity_version = entity
@@ -336,15 +324,13 @@ class ErAnalyzer(object):
 
     @staticmethod
     def __relation(entity, relation, name, cardinality=None, rel_type=None):
-        arrow = '-->'
-        if rel_type is not None and rel_type == 'composition':
-            arrow = '*--'
+        arrow = '*--' if rel_type is not None and rel_type == 'composition' else '-->'
         if '.' in relation:
             relation = relation.split('.')[0]
-        crd = '"{}"'.format(cardinality) if cardinality is not None else ''
+        crd = f'"{cardinality}"' if cardinality is not None else ''
         entity = ErAnalyzer.__swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
         # relationship name can stay as is
-        return '   "{}" {} {} "{}" : "{}"'.format(entity, arrow, crd, relation, name)
+        return f'   "{entity}" {arrow} {crd} "{relation}" : "{name}"'
 
     @staticmethod
     def __class_definition(name: str, group_type=None, main_class=False) -> Tuple[str, str]:
@@ -356,8 +342,8 @@ class ErAnalyzer(object):
             prefix += 'abstract '
         stereotype = group_type
         if entity == Constants.ANY_OBJECT:
-            entity = '{}/{}'.format(group_type, entity)
-        return '{}class "{}" <<{}>>'.format(prefix, entity, stereotype), entity
+            entity = f'{group_type}/{entity}'
+        return f'{prefix}class "{entity}" <<{stereotype}>>', entity
 
     @staticmethod
     def __swap_dots_remove_version_no(name: str) -> str:

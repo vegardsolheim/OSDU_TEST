@@ -122,6 +122,14 @@ Possible outcomes from a drilling activity
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
+# E-R Diagram ActivityOutcome
+ 
+![ActivityOutcome.1.0.0](../_diagrams/reference-data/ActivityOutcome.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
 # About the Report
  
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
