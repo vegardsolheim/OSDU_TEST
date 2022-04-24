@@ -190,7 +190,30 @@
         }
       ]
     },
-    "Parameters": [],
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:RoutineCoreAnalysis-0001:",
+    "Parameters": [
+      {
+        "Title": "SampleCleaning",
+        "Index": 0,
+        "StringParameter": "Hot solvent: tetrahydrofuran, toluene & methanol",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SampleDrying",
+        "Index": 0,
+        "StringParameter": "Convection oven @ 105 degC",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SamplePreparationDescription",
+        "Index": 0,
+        "StringParameter": "Horizontal samples (Suffix A) plugs were drilled and trimmed using chilled Nitrogen gas every 0.30m for routine core analysis (most of the samples were sleeved in nickel with steel screens). The horizontal plugs were cleaned of residual hydrocarbons and salts using warm THF, warm toluene and warm methanol respectively. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105°C to a constant weight +/- 0.02 g. After drying, the samples were cooled down to room temperature in a desiccator, prior to analysis.",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ],
     "ExtensionProperties": {}
   },
   "version": 1562066009929332,

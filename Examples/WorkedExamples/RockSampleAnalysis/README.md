@@ -1193,6 +1193,54 @@ experiment made on a particular [RockSample](../../../E-R/master-data/RockSample
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
 stress conditions.
 
+Cleaning and drying information (page 451) are captured in the activity parameters, which are governed by 
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record 
+[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json). 
+
+<details>
+
+<summary markdown="span">RCA for Plug 10A, Cleaning and Drying</summary>
+
+<OsduImportJSON>[RCA for Plug 10A, Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.ActivityTemplateID|Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:RoutineCoreAnalysis-0001:",
+    "Parameters": [
+      {
+        "Title": "SampleCleaning",
+        "Index": 0,
+        "StringParameter": "Hot solvent: tetrahydrofuran, toluene & methanol",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SampleDrying",
+        "Index": 0,
+        "StringParameter": "Convection oven @ 105 degC",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SamplePreparationDescription",
+        "Index": 0,
+        "StringParameter": "Horizontal samples (Suffix A) plugs were drilled and trimmed using chilled Nitrogen gas every 0.30m for routine core analysis (most of the samples were sleeved in nickel with steel screens). The horizontal plugs were cleaned of residual hydrocarbons and salts using warm THF, warm toluene and warm methanol respectively. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105\u00b0C to a constant weight +/- 0.02 g. After drying, the samples were cooled down to room temperature in a desiccator, prior to analysis.",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
+drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
+[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+of analyses with references to the analysis records. This option is not worked out.
+
 #### General Information Plug 10A
 
 1. The letter A means Horizontal plug, report page 26 &rarr; `SampleOrientationType:Horizontal`.
@@ -1306,6 +1354,55 @@ stress conditions.
 ### RCA for SidewallCore Sample 22
 
 Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
+
+Cleaning and drying information (page 631, 632) are captured in the activity parameters, which are governed by 
+an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record 
+[tailored to RoutineCoreAnalysis](master-data/ActivityTemplate-RoutineCoreAnalysis-0001.json). 
+
+<details>
+
+<summary markdown="span">RCA for Sidewall Core Sample 22, Cleaning and drying parameters</summary>
+
+<OsduImportJSON>[RCA for Sidewall Core Sample 22, Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.ActivityTemplateID|Parameters)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:RoutineCoreAnalysis-0001:",
+    "Parameters": [
+      {
+        "Title": "SampleCleaning",
+        "Index": 0,
+        "StringParameter": "Hot solvent: tetrahydrofuran, toluene & methanol",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SampleDrying",
+        "Index": 0,
+        "StringParameter": "Convection oven @ 105 degC",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "SamplePreparationDescription",
+        "Index": 0,
+        "StringParameter": "The samples undergoing analysis were trimmed dry. Fifteen friable samples were mounted in nickel and Teflon with stainless steel screens. The samples were cleaned using hot tetrahydrofuran (THF) and toluene to remove residual hydrocarbons, and hot methanol to remove salts. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105\u00b0C to a constant weight +/- 0.02 g. After drying, the samples were cooled to room temperature in a desiccator, prior to analysis. Three samples with higher clay content were damaged in cleaning and subsequently unsuitable for permeability measurements.",
+        "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
+        "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
+drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
+[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+of analyses with references to the analysis records. This option is not worked out.
+
 
 #### General Information SidewallCore Sample 22
 
