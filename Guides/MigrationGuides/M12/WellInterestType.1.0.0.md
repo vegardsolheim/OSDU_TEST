@@ -7,6 +7,8 @@
 The schema [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../../E-R/reference-data/WellInterestType.1.0.0.md)
 has not changed but all the previously existing values are now deprecated. 
 
+## Usage
+
 This reference type id used by
 
 1. `Well` in all versions

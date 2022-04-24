@@ -123,13 +123,13 @@ Back to the [TOC](#TOC)
    This function scans all markdown documents and looks for relative links (inside the repository), including internal
    header references. Broken links are reported.
 4. **Refresh Glossary and Usage Guide, validate Hyperlinks** <br>
-   Parse the Glossary resources [EntitySynonymMapping.csv](_doc/GlossaryAndIndexResources/EntitySynonymMapping.csv) and
-   [Glossary.xlsx](_doc/GlossaryAndIndexResources/Glossary.xlsx) and update the Glossary, re-number (if necessary) the
+   Parse the Glossary resources [EntitySynonymMapping.csv](GlossaryAndIndexResources/EntitySynonymMapping.csv) and
+   [Glossary.xlsx](GlossaryAndIndexResources/Glossary.xlsx) and update the Glossary, re-number (if necessary) the
    Schema Usage Guide chapter numbers. Validate Internal Links is automatically executed afterwards.
-5. **Create Reference Values workbooks for new reference-data schemas** <br>
+7. **Create Reference Values workbooks for new reference-data schemas** <br>
    This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
    case a new reference-data type has been added. No action if no new schemas were created.
-6. **Create Remote Branch Report** <br>
+8. **Create Remote Branch Report** <br>
    Creates a report with links to issues, if available. Not needed in the schema generation and documentation seuquence.
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to

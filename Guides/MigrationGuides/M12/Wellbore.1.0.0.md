@@ -1,3 +1,7 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # Migration to `osdu:wks:master-data--Wellbore:1.1.0`
 
 Migrating  [`osdu:wks:master-data--Wellbore:1.0.0`](../../../E-R/master-data/Wellbore.1.0.0.md)
@@ -17,6 +21,8 @@ The Wellbore:1.1.0 hasn't changed but the reference values are now sourced from 
 | Property                                                                                                         | Value Type | Description                                                                                                                                                                                                                                                                                           | Migration Instructions                                                                                                               |
 |------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
 | data.WellboreTrajectoryTypeID &rarr; [WellboreTrajectoryType](../reference-data/WellboreTrajectoryType.1.0.0.md) | string     | Profile Type [Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria for Profile Type may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted. | The values are now sourced from PPDM. Details in migration instructions [WellboreTrajectoryType](./WellboreTrajectoryType.1.0.0.md). |
+
+[Back to TOC](#TOC)
 
 ## New Properties for Wellbore:1.1.0
 
@@ -42,6 +48,7 @@ The Wellbore:1.1.0 hasn't changed but the reference values are now sourced from 
 | data.OutcomeID &rarr; [WellBusinessIntentionOutcome](../../../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md)    | string     | Outcome [Well Drilling Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].                                                                                                                                                                                                | New [WellBusinessIntentionOutcome](../../../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md) |
 | data.StatusSummaryID &rarr; [WellStatusSummary](../../../E-R/reference-data/WellStatusSummary.1.0.0.md)                    | string     | Identifies the status of a wellbore component in a way that may combine and-or summarize concepts found in other status facets. For example, a Wellbore Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition. | New [WellStatusSummary](../../../E-R/reference-data/WellStatusSummary.1.0.0.md)                       |
 
+[Back to TOC](#TOC)
 
 ---
 
