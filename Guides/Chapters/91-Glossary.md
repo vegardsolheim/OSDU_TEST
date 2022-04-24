@@ -127,6 +127,23 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 * **Conventional**<br>
   (PlayType) An intention or development to produce hydrocarbons from a typical, porous and permeable reservoir. Conventional is represented as PlayType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPlayContext](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md), [master-data--Play](../../E-R/master-data/Play.1.0.0.md)
+<a name="Coordinate"></a>
+* **Coordinate**
+  * **Coordinate**<br>
+    (IOGP/EPSG) One of a sequence of n scalar numbers designating the position of a point in n-dimensional space.
+  * **Coordinate**<br>
+    (OSDU) The definition aligns with IOGP/EPSG. In OSDU coordinates are handled in a standardized way using a schema fragment, which can carry the state as ingested as well as a normalized WGS 84 position (longitude, latitude).<br>
+      &rarr; _OSDU types/schemas:_ [AbstractSpatialLocation](../../E-R/abstract/AbstractSpatialLocation.1.1.0.md), [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md), [AbstractFeatureCollection](../../E-R/abstract/AbstractFeatureCollection.1.0.0.md)
+<a name="Coordinate-Reference-System-CRS"></a>
+* **Coordinate Reference System (CRS)**
+  * **Coordinate Reference System (CRS)**<br>
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.<br>
+    Note 1: for ‘geodetic datum’ and ‘vertical datum’, the object will be the Earth.<br>
+    Note 2: ‘coordinate reference system’ is normally abbreviated to CRS.<br>
+    Note 3: types of CRS distinguished in ISO 19111 are: ‘geodetic CRS’, ‘projected CRS’, ‘vertical CRS’, and ‘engineering CRS’. In the EPSG Dataset ‘geodetic CRS’ is sub-divided into ‘geocentric CRS’, ‘geographic 3D CRS’, and ‘geographic 2D CRS’.
+  * **Coordinate Reference System (CRS)**<br>
+    (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
+      &rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 <a name="Country"></a>
 * **Country**<br>
   (GeoPoliticalEntityType) Area governed by a Country-like related system. Country is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -142,6 +159,10 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 * **Crown Dependency**<br>
   (GeoPoliticalEntityType) Area governed by a Crown Dependency-like related system. Crown Dependency is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="CRS"></a>
+* **CRS**<br>
+  (CoordinateReferenceSystem) Acronym for Coordinate Reference System<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 
 Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
 
@@ -239,6 +260,10 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 
 ## F
 
+<a name="Facility"></a>
+* **Facility**<br>
+  (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.0.0.md)
 <a name="Fault-Imbricate"></a>
 * **Fault Imbricate**<br>
   (ProspectType) Porous reservoir capped by top seal and laterally truncated by sealing fault. Fault Imbricate is represented as ProspectType in OSDU.<br>
@@ -247,6 +272,13 @@ Quick Navigation:  [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#
 * **Fault Plane**<br>
   (ProspectType) Reservoir is porous rock abutting a sealing fault or non-permeable rock across the fault. Fault Plane is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.0.0.md)
+<a name="Feature"></a>
+* **Feature**
+  * **Feature**<br>
+    (Energistics RESQML) Something that has physical existence at some point during the exploration, development, production, or abandonment of a reservoir. For example: It can be a boundary, a rock volume, a basin area, but also extends to a drilled well, a drilling rig, an injected or produced fluid, or a 2D, 3D, or 4D seismic survey. Features are divided into these categories: geological or technical.
+  * **Feature**<br>
+    (OSDU) In OSDU the Energistics RESQML features exist under two categories: 'global features' are features, which are recognizable across different model realizations or versions and are under the master-data group-type; 'local features' represent RESQML features, which are existing just in the context of a model and are under the work-product-component group-type. <br>
+      &rarr; _OSDU types/schemas:_ [master-data--BoundaryFeature](../../E-R/master-data/BoundaryFeature.1.0.0.md), [master-data--ModelFeature](../../E-R/master-data/ModelFeature.1.0.0.md), [master-data--RockVolumeFeature](../../E-R/master-data/RockVolumeFeature.1.0.0.md), [work-product-component--LocalBoundaryFeature](../../E-R/work-product-component/LocalBoundaryFeature.1.0.0.md), [work-product-component--LocalModelFeature](../../E-R/work-product-component/LocalModelFeature.1.0.0.md), [work-product-component--LocalRockVolumeFeature](../../E-R/work-product-component/LocalRockVolumeFeature.1.0.0.md)
 <a name="Federated-state"></a>
 * **Federated state**<br>
   (GeoPoliticalEntityType) Area governed by a Federated state-like related system. Federated state is represented as GeoPoliticalEntityType in OSDU.<br>
