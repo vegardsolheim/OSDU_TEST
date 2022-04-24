@@ -1,3 +1,5 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
 # Installation, Environment
@@ -8,7 +10,7 @@ https://git-scm.com/book/en/v2/Getting-Started-Installing-Git.
 
 ## Python
 Install Python with the guidance of https://www.python.org/downloads/.
-The code is tested to run with Python 3.7.
+The code **_requires_** Python 3.9 or higher to run but has only been tested with 3.9.
 
 ## IDE (PyCharm) 
 Using an IDE (integrated development environment) has a lot of advantages, e.g.
@@ -30,6 +32,8 @@ Dot executable is D:\Program Files\Graphviz\bin\dot.exe
 Dot version: dot - graphviz version 2.39.20160612.1140 (20090106.0545)
 Installation seems OK. File generation OK
 ``` 
+
+Back to the [TOC](#TOC)
 
 ## GitLab Authorization
 1. Navigate to the User setting in the top-right corner of the GitLab repo window.</br>
@@ -54,10 +58,13 @@ interaction with git can be done either
   ![GitSourceControlsPyCharm](_illustrations/GitSourceControlsPyCharm.png)
 * or via the command line (or in the IDE's terminal window).  
 
+Back to the [TOC](#TOC)
+
 ## virtualenv, and requirements.txt
 
-It is good practice using a virtual environment, `vitualenv` to run the Python scripts. 
-The virtual environment can be created in the IDE's project settings. 
+It is good practice using a virtual environment, `vitualenv` to run the Python scripts.
+The virtual environment can be created in the IDE's project settings. A new virtual environment is required when
+upgrading the Python version.
 
 ### Installing Requirements
 The Python project dependencies are recorded in [requirements.txt](../requirements.txt). 
@@ -66,13 +73,15 @@ Install the requirements by running
  pip install -r requirements.txt 
 ```
 
+Back to the [TOC](#TOC)
+
 # Connections to other Repositories
 The schema generation scripts use environment settings to navigate to other local repositories.
 
-Environment Variable Name | Description
-------------|-----------
-COMMUNITY_SCHEMA_REPO | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). This repo is used as reference for the generation of change reports. The scripts perform a forced synchronization with the master branch. When interacting with the OSDU Community Schema GitLab Repository, a second local repository may be advised.
-REFERENCE_VALUES_REPO | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). When defining new schemas, it is often required to add new reference value types. The branch of the OSDU reference value repo should therefore match the branch for the new schemas.
+| Environment Variable Name | Description                                                                                                                                                                                                                                                                                                                                                                                             |
+|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| COMMUNITY_SCHEMA_REPO     | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). This repo is used as reference for the generation of change reports. The scripts perform a forced synchronization with the master branch. When interacting with the OSDU Community Schema GitLab Repository, a second local repository may be advised. |
+| REFERENCE_VALUES_REPO     | path to a local copy of the [OSDU reference value repo](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values). When defining new schemas, it is often required to add new reference value types. The branch of the OSDU reference value repo should therefore match the branch for the new schemas.                                                                  |
 
 # Spell Checking
 All titles and descriptions are subject to spell checking. The dictionary of 
@@ -83,6 +92,8 @@ collected in [osdu-spelling.new.dictionary](../Proposals/osdu-spelling.new.dicti
 Copy the correct terms into the
 [Proposals/osdu-spelling.dictionary](../Proposals/osdu-spelling.dictionary) to
 suppress the warnings.
+
+Back to the [TOC](#TOC)
 
 # Script Documentation
 See documentation and error messages in the individual scripts (in the typical sequence of execution):
@@ -121,44 +132,51 @@ see [Connections to other Repositories](#connections-to-other-repositories).
 After creating the proposal workbook(s), open them in Excel to save them. This 
 computes the values in cells with formulae. If you forget, the parsing fails.
 
-## 2. Parse Proposals, Compose Schemas
-* After fresh synchronization of a working branch: <br>
-  `python OsduSchemaComposer.py -force -speculative` <br>
-  to force re-parsing of all proposal workbooks, `-speculative` add proposed 
-  but not yet accepted properties.
-* Routine working updates <br>
-  `python OsduSchemaComposer.py -speculative`  <br>
-  only parse locally changed workbooks  
-  and add proposed but not yet accepted properties.
-* Before preparing a merge to master: <br>
-  `python OsduSchemaComposer.py -force` <br>
-  force re-parsing of all proposal workbooks, suppress all not explicitly 
-  accepted changes.
+Back to the [TOC](#TOC)
 
-## 3. Create Examples and Validate Examples
-Proposals can contain examples, which may or may not match the property definition.
-This Script generates the examples and validates them against the schema definition.
-* Normal operation: <br>
-  `python Examples.py -q`  <br>
-  do not perform a thorough validation of all reference value 
-  manifests in the associated reference values repository.
-* After the creation of new reference value type manifests: <br>
-  `python Examples.py`
+## 2. Parse Proposals, Compose Schemas, Create Examples, Update Documentation
 
-## 4. Documentation, Reports, E-R Diagrams
-Generate the documentation and E-R diagrams (if needed)
-* Normal operation:  <br>
-  `python ErAnalyzer.py`
-* Re-generate E-R diagrams: <br>
-  `python ErAnalyzer.py -g`
+it is most convenient to run the OsduSchemaComposer with a graphical user interface (GUI). The GUI is launched with the following command sequence
+
+### Windows
+
+1. cd to the root of the schema repository
+2. activate the virtual environment (assumed to be called `venv`)
+3. launch the OsduSchemaComposer with GUI
+
+```shell
+cd <schema-repo>
+venv\Scripts\activate
+python OsduSchemaComposer.py -app
+```
+
+### MacOS, Linux
+
+1. cd to the root of the schema repository
+2. activate the virtual environment (assumed to be called `venv`)
+3. launch the OsduSchemaComposer with GUI
+
+```shell
+cd <schema-repo>
+source venv/bin/activate
+python OsduSchemaComposer.py -app
+```
+
+Detailed [documentation of the OsduSchemaComposer is provided here](OsduSchemaComposer.md).
+
+![OsduSchemaComposer App-Window](_illustrations/OsduSchemaComposer-AppWindow.png)
+
+Back to the [TOC](#TOC)
   
-## 5. Preparation for Deployment
+## 3. Preparation for Deployment
 Creates the resources to feed the schema definitions into the Schema Service.
 * `python SchemaServiceBootstrapper.py` <br> 
   creates the resources in the 
   SchemaServiceBootstrap folder (excluded in .gitignore).
 
+Back to the [TOC](#TOC)
+
 # Concepts
 * [Domain Specific Extensions (Side-Car)](DomainSpecificExtensions.md)
 
-[Back to top-level README](../README.md)
+[Back to top-level README](../README.md), back to the [TOC](#TOC)
