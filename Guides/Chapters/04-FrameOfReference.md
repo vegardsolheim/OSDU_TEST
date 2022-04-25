@@ -537,16 +537,17 @@ different operators. A standard for the creation of record `id`s is introduced t
 
 CRSs are very 'visible' as they are referenced in the schemas, e.g., in `AbstractSpatialLocation`'s 
 [AsIngestedCoordinates `CoordinateReferenceSystemID` and `VerticalCoordinateReferenceSystemID`](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md). 
-Is becomes possible to reconnect CRS relationships when exchanging data between different platform instances by using a 
+It becomes possible to reconnect CRS relationships when exchanging data between different platform instances by using a 
 convention for the record `id` and `data.ID`.
 
 The elements for un-bound CRSs are:
+
 1. **CRS-Kind**: `data.Kind` is used to create the first element, however PascalCased with 'Dynamic' prefix removed. <br>
    Example: `"data.Kind": "geographic 2D"` &rarr; `Geographic2D`
 2. **CRS-CodeSpace** is derived from `data.CodeSpace`, e.g. `EPSG`
 3. **CRS-Code** is derived from `data.Code` (string) or `data.CodeAsNumber` converted to a string.
 
-The `data.ID` is then composed to:
+The `data.ID` is then composed like this:
 
 > `{CRS-Kind}:{CRS-CodeSpace}::{CRS-Code}` <br>
 > Examples
@@ -554,7 +555,8 @@ The `data.ID` is then composed to:
 > * `Projected:EPSG::32039`
 > * `Vertical:EPSG::5714`
 
-The record id then becomes:
+The record `id` then becomes:
+
 > `{data-partition-id}:reference-data--CoordinateReferenceSystem:{data.ID}` <br>
 > Example `id`s
 > * `data-partition-id:reference-data--CoordinateReferenceSystem:Geographic2D:EPSG::4267`
@@ -562,6 +564,7 @@ The record id then becomes:
 > * `data-partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714`
 
 The elements for bound CRSs are:
+
 1. **BoundCRS-Kind**: The `data.SourceCRS`'s `data.Kind` is used to create the first element, however PascalCased with 'Dynamic' prefix removed; the kind is then prefixed with `Bound` to indicate the BoundCRS. <br>
    Example: from the SourceCRS `"data.Kind": "geographic 2D"` &rarr; `BoundGeographic2D`
 2. **SourceCRS-CodeSpace** is derived from the `data.SourceCRS`'s `data.CodeSpace`, e.g. `EPSG`
@@ -569,14 +572,14 @@ The elements for bound CRSs are:
 4. **Transformation-CodeSpace** is derived from the `data.Transformation`'s `data.CodeSpace`, e.g. `EPSG`
 3. **Transformation-Code** is derived from the `data.Transformation`'s `data.Code` (string) or `data.CodeAsNumber` converted to a string.
 
-The `data.ID` for a BoundCRS is then composed to:
+The `data.ID` for a BoundCRS is then composed like this:
 
 > `{BoundCRS-Kind}:{SourceCRS-CodeSpace}::{SourceCRS-Code}_{Transformation-CodeSpace}::{Transformation-Code}` <br>
 > Examples
 > * `BoundGeographic2D:EPSG::4267_EPSG::15851`
 > * `BoundProjected:EPSG::32039_EPSG::15851`
 
-The record id then becomes:
+The record `id` then becomes:
 
 > `{data-partition-id}:reference-data--CoordinateReferenceSystem:{data.ID}` <br>
 > Example `id`s
@@ -589,12 +592,14 @@ Transformations are less visible in the data record references. The record `id` 
 1. **Transformation-CodeSpace** is derived from the `data.CodeSpace`, e.g. `EPSG`
 2. **Transformation-Code** is derived from the `data.Code` (string) or `data.CodeAsNumber` converted to a string.
 
+The `data.ID` for CoordinateTransformations is composed like this:
+
 > {Transformation-CodeSpace}::{Transformation-Code} <br>
 > Examples
 > * `EPSG::15851`
 > * `EPSG::1613`
 
-The record id then becomes:
+The record `id` then becomes:
 
 > `{data-partition-id}:reference-data--CoordinateTransformation:{data.ID}` <br>
 > Example `id`s
