@@ -51,7 +51,7 @@ some characteristics:
 
 ## 2.2 Reference Data
 
-Reference data refers to objects that are similar to master data objects, but their existence is more static. Like
+Reference data refers to data objects that are similar to master data objects, but their existence is more static. Like
 master data objects, they provide context to digital objects, but rather than track their properties it is more
 interesting to just know and standardize their names, as in a controlled value list. They tend to refer to concepts that
 exist outside a company’s business processes. They have the following characteristics:
@@ -64,9 +64,10 @@ exist outside a company’s business processes. They have the following characte
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
-Some reference data values are supplied with the OSDU Data Platform. These are controlled for each reference data type
-by the level of governance established by the OSDU Forum. The level for a particular entity is defined in the schema
-definition for that entity using the custom property `x-osdu-governance-model`. The levels are defined as follows:
+Some reference data values are supplied with the OSDU Data Platform. These are controlled for each Reference Data Object
+Type by the level of governance established by the OSDU Forum. The governance level for a particular Reference Data
+Object Type is defined in the schema definition for that entity using the custom property `x-osdu-governance-model`. The
+levels are defined as follows:
 
 - Fixed: the values are pre-determined by agreement in the OSDU Forum
 
