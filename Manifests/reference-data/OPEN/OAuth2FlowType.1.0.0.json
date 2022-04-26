@@ -26,7 +26,8 @@
         "Code": "AuthorizationCode",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "PKCE",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "ClientCredentials",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     },
     {
@@ -110,7 +113,8 @@
         "Code": "PasswordCredentials",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     },
     {
@@ -138,7 +142,8 @@
         "Code": "RefreshToken",
         "AttributionAuthority": "Internet Engineering Task Force (IETF)",
         "AttributionPublication": "https://datatracker.ietf.org/doc/html/rfc6749",
-        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     }
   ]

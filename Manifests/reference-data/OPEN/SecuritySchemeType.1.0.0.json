@@ -25,7 +25,8 @@
         "Description": "Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.",
         "Code": "OAuth2",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Requests are authorized using an access key, such as a JSON Web Token (JWT).",
         "Code": "Bearer",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c."
+        "Source": "Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.",
+        "CommitDate": "2021-07-26T16:52:02+02:00"
       }
     }
   ]
