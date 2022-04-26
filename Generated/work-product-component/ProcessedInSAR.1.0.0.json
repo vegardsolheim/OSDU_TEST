@@ -127,16 +127,34 @@
               "description": "Unique or distinctive Reference Number, Job Number, File Number, Identifier, Label, Name, etc as indicated on a report, file, etc.  \nUse this to allow correlation of the data back to the original source document, file, etc",
               "example": "R-001"
             },
-            "SatelliteID": {
+            "SatelliteMissionID": {
               "type": "string",
-              "title": "Satellite",
-              "description": "Name of satellite data utilised. For example: RADARSAT-1/2, ENVISAT ASAR, TerraSAR-X , COSMO-SkyMed, Sentinel-1.",
-              "example": "Cosmo - SkyMed",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-Satellite:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "title": "Satellite Mission",
+              "description": "The name of the Satellite Mission that the individual Satellite belongs to. (See data.SatelliteName.) Examples include: Radarsat, Sentinel, COSMO-SkyMed, Kompsat",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SatelliteMission:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
                   "GroupType": "reference-data",
-                  "EntityType": "Satellite"
+                  "EntityType": "SatelliteMission"
+                }
+              ]
+            },
+            "SatelliteName": {
+              "type": "string",
+              "title": "Satellite Name",
+              "description": "Name of the individual satellite belonging to the Satellite Mission. (See data.SatelliteMissionID.)\nExamples include: RADARSAT-1, SENTINEL-1C,  SENTINEL-1B, COSMO-4, CSG-3, KOMPSAT-6, RISAT-2B",
+              "example": "Sentinel-1C"
+            },
+            "WavelengthID": {
+              "type": "string",
+              "title": "Wavelength",
+              "description": "The wavelength of the satellite.  This is related to the Frequency Band property. (See data.FrequencyBandID.) Examples include: 150-300 mm, 75-150mm, 37.5-75mm",
+              "x-osdu-frame-of-reference": "UOM:length",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARWavelength:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "InSARWavelength"
                 }
               ]
             },

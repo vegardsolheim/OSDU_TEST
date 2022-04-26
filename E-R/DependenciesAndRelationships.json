@@ -7554,6 +7554,29 @@
       }
     ]
   },
+  "InSARWavelength.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARWavelength",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARWavelength:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "IndexableElement.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -9630,8 +9653,15 @@
       },
       {
         "cardinality": "1",
-        "name": "SatelliteID",
-        "targetEntity": "Satellite",
+        "name": "SatelliteMissionID",
+        "targetEntity": "SatelliteMission",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WavelengthID",
+        "targetEntity": "InSARWavelength",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -10895,6 +10925,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--SatelliteGeometry:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SatelliteMission.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SatelliteMission",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
     "relations": [
       {
         "cardinality": "1",
