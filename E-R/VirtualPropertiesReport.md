@@ -13,6 +13,7 @@ The tables below list entity types with spatial location information and/or name
 ## dataset
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:dataset--ConnectedSource.Generic:1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Generic:1.0.0](dataset/File.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.0](dataset/File.GeoJSON.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -41,6 +42,8 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Basin:1.0.0](master-data/Basin.1.0.0.md) |  data.SpatialLocation | data.BasinName | |
 |&rarr; [osdu:wks:master-data--BoundaryFeature:1.0.0](master-data/BoundaryFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--CasingDesign:1.0.0](master-data/CasingDesign.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ConnectedSourceDataJob:1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--EvaluationPlan:1.0.0](master-data/EvaluationPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Field:1.0.0](master-data/Field.1.0.0.md) |  data.SpatialLocation | data.FieldName | |
 |&rarr; [osdu:wks:master-data--FluidsProgram:1.0.0](master-data/FluidsProgram.1.0.0.md) |  data.SpatialLocation | data.Name | |
@@ -113,6 +116,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--ColumnBasedTableType:1.0.0](reference-data/ColumnBasedTableType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ColumnShapeType:1.0.0](reference-data/ColumnShapeType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CompressionMethodType:1.0.0](reference-data/CompressionMethodType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--ConnectedDataSourceType:1.0.0](reference-data/ConnectedDataSourceType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ContactRoleType:1.0.0](reference-data/ContactRoleType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ContractorType:1.0.0](reference-data/ContractorType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -176,6 +180,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--MarkerType:1.0.0](reference-data/MarkerType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MaterialType:1.0.0](reference-data/MaterialType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--MudClass:1.0.0](reference-data/MudClass.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--OAuth2FlowType:1.0.0](reference-data/OAuth2FlowType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OSDUJsonExtensions:1.0.0](reference-data/OSDUJsonExtensions.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--OSDURegion:1.0.0](reference-data/OSDURegion.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--ObjectiveType:1.0.0](reference-data/ObjectiveType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -229,6 +234,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--RiskType:1.0.0](reference-data/RiskType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SchemaFormatType:1.0.0](reference-data/SchemaFormatType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SectionType:1.0.0](reference-data/SectionType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--SecuritySchemeType:1.0.0](reference-data/SecuritySchemeType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicAcquisitionType:1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicAttributeType:1.0.0](reference-data/SeismicAttributeType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--SeismicBinGridType:1.0.0](reference-data/SeismicBinGridType.1.0.0.md) |  - | data.Name | No location defined in schema|

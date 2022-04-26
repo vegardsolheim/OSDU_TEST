@@ -62,6 +62,7 @@ coring
 corings
 counterparties
 cr
+cron
 crossline
 crosslines
 crosswell
@@ -80,7 +81,9 @@ dayrate
 dbf
 dd
 ddmmyyyy
+ddms
 deconvolution
+delimited
 denormalization
 denormalized
 depositional
@@ -91,6 +94,7 @@ discoverability
 discretisation
 discretised
 dlis
+dms
 dotnet
 downhole
 drawworks

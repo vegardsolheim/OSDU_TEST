@@ -50,41 +50,41 @@
     "Filter": "Curves.CurveType='GR'",
     "ConnectedSourceDataPartitionID": "osdu",
     "ScheduleUTC": "0 13 * * 1",
-    "OnIngestionPartitionID": "osdu",
+    "OnIngestionDataPartitionID": "osdu",
     "Workflows": [
       {
-        "WorkflowTag": "FETCH",
-        "WorkflowHandler": "EDS_DAG_fetch_comprehensive",
-        "WorkflowParameters": [
+        "Tag": "FETCH",
+        "Handler": "EDS_DAG_fetch_comprehensive",
+        "Parameters": [
           {
-            "name": "someparametername",
-            "value": "valueofparameter"
+            "Name": "someparametername",
+            "Value": "valueofparameter"
           },
           {
-            "name": "someparametername2",
-            "value": "valueofparameter2"
+            "Name": "someparametername2",
+            "Value": "valueofparameter2"
           }
         ],
-        "SourceType": "OSDUCore",
+        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:OSDUCore:",
         "Url": "https://www.tgs.com/osdu/indexSearch",
         "SecuritySchemeName": "TGS_Main"
       },
       {
-        "WorkflowTag": "INGEST",
-        "WorkflowHandler": "EDS_DAG_ingest_preprocessing",
-        "WorkflowParameters": [
+        "Tag": "INGEST",
+        "Handler": "EDS_DAG_ingest_preprocessing",
+        "Parameters": [
           {
-            "name": "someparametername",
-            "value": "valueofparameter"
+            "Name": "someparametername",
+            "Value": "valueofparameter"
           },
           {
-            "name": "someparametername2",
-            "value": "valueofparameter2"
+            "Name": "someparametername2",
+            "Value": "valueofparameter2"
           }
         ],
-        "SourceType": "null",
+        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:null:",
         "Url": "null",
-        "SecuritySchemaName": "null"
+        "SecuritySchemeName": "null"
       }
     ],
     "OnIngestionLegalTags": {

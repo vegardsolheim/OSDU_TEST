@@ -76,7 +76,7 @@
       "example": "some-user@some-company-cloud.com"
     },
     "ancestry": {
-      "description": "The links to data, which constitute the inputs.",
+      "description": "The links to data, which constitute the inputs, from which this record instance is derived.",
       "title": "Ancestry",
       "$ref": "../abstract/AbstractLegalParentList.1.0.0.json"
     },
@@ -185,38 +185,38 @@
               "description": "List of workflows and their configuration used in this scheduled job",
               "example": [
                 {
-                  "WorkflowTag": "FETCH",
-                  "WorkflowHandler": "EDS_DAG_fetch_comprehensive",
-                  "WorkflowParameters": [
+                  "Tag": "FETCH",
+                  "Handler": "EDS_DAG_fetch_comprehensive",
+                  "Parameters": [
                     {
-                      "name": "someparametername",
-                      "value": "valueofparameter"
+                      "Name": "someparametername",
+                      "Value": "valueofparameter"
                     },
                     {
-                      "name": "someparametername2",
-                      "value": "valueofparameter2"
+                      "Name": "someparametername2",
+                      "Value": "valueofparameter2"
                     }
                   ],
-                  "SourceType": "OSDUCore",
+                  "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:OSDUCore:",
                   "Url": "https://www.tgs.com/osdu/indexSearch",
                   "SecuritySchemeName": "TGS account"
                 },
                 {
-                  "WorkflowTag": "INGEST",
-                  "WorkflowHandler": "EDS_DAG_ingest_preprocessing",
-                  "WorkflowParameters": [
+                  "Tag": "INGEST",
+                  "Handler": "EDS_DAG_ingest_preprocessing",
+                  "Parameters": [
                     {
-                      "name": "someparametername",
-                      "value": "valueofparameter"
+                      "Name": "someparametername",
+                      "Value": "valueofparameter"
                     },
                     {
-                      "name": "someparametername2",
-                      "value": "valueofparameter2"
+                      "Name": "someparametername2",
+                      "Value": "valueofparameter2"
                     }
                   ],
-                  "SourceType": "null",
+                  "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:null:",
                   "Url": "null",
-                  "SecuritySchemaName": "TGS account"
+                  "SecuritySchemeName": "TGS account"
                 }
               ],
               "x-osdu-attribution-authority": "The Open Group",
@@ -387,5 +387,23 @@
   ],
   "additionalProperties": false,
   "x-osdu-review-status": "Accepted",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "x-osdu-inheriting-from-kind": []
 }
