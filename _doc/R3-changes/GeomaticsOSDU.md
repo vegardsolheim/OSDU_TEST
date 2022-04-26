@@ -15,7 +15,7 @@ the geomatics community.
 ![GeomaticsUseCase1](_diagrams/GeomaticsUseCase1.png)
 ## (UC1-2,3) Interactions with Geodetic Definitions Catalog API
 After the initial ingestion (1), data have to be associated to a CRS reference
-so that the persisted, original coordinates are well defined and ready for coordinate 
+so that the persisted, original coordinates are well-defined and ready for coordinate 
 operations should they be required.
 
 There is an enormous bandwidth of precision in the incoming data CRS definitions
@@ -305,7 +305,7 @@ Thank you Jin Zhu for thinking through it already.  I do still need to read
        suffering from this as we speak. It is a case for a 'selected' CT. 
        This is integrated in the UC2, but we need to work on the user experience.
        I see that you have provided a detailed strategy in 
-       [POST 4](#bert-kampes-ct-selection-post-4)._
+       [POST 4](#bert-kampes-shell-ct-selection-post-4)._
 
 [&rarr; Back to Table of Contents](#TOC)
 

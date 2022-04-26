@@ -2,8 +2,11 @@ import xlsxwriter
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
 import xlsxwriter.utility as xls_utility
-
+from Scripts.Constants import Constants
+from Scripts.ProposalConstants import ProposalConstants as Pc
 from Scripts.ProposalGeneratorConstants import ProposalGeneratorConstants as Pgc
+from Scripts.VirtualProperties import VirtualProperties
+from Scripts.IncludedSchemaFragments import IncludedSchemaFragments
 
 
 class OsduProposalTemplate(object):
@@ -27,7 +30,7 @@ class OsduProposalTemplate(object):
         self.start_row = 4
         self.min_col = 100
         self.max_col = 0
-        self.sheets = dict()
+        self.sheets = {}
         self.path = path
         self.wb = xlsxwriter.Workbook(filename=path)
         self.validation = self.wb.add_worksheet(name='Validation')
@@ -187,8 +190,8 @@ class OsduProposalTemplate(object):
                                                    'error_message': 'N or Y:which-entity:which-property to derive from'}
                            )
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="array",IndexerHints,YesNo)'.format(i + 1)
-            cell = 'S{}'.format(i + 1)
+            formula = f'=IF(E{i + 1}="array",IndexerHints,YesNo)'
+            cell = f'S{i + 1}'
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Is property indexed?',
                                       'source': formula,
@@ -196,8 +199,9 @@ class OsduProposalTemplate(object):
                                       'error_title': 'Unexpected, please check',
                                       'error_message': 'Unexpected choice'})
         for i in range(sr, sr + nr + 1):
-            formula = '=IF(E{}="string",Format,IF(E{}="array",ArrayTypeInFormat,))'.format(i + 1, i + 1)
-            cell = 'F{}'.format(i + 1)
+            formula = f'=IF(E{i + 1}="string",Format,IF(E{i + 1}="array",ArrayTypeInFormat,))'
+
+            cell = f'F{i + 1}'
             ws.data_validation(cell, {'validate': 'list',
                                       'input_title': 'Select a format:',
                                       'source': formula,
@@ -249,14 +253,11 @@ class OsduProposalTemplate(object):
     def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
         self.sheets[sheet_name] = {self.SHEET: ws,
                                    self.RECORDS: list(),
-                                   self.LAST_ROW: self.ADDITIONAL_EMPTY_ROWS}
+                                   self.LAST_ROW: self.start_row}
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
-            if c_no >= self.DERIVED_C_NO:  # insert formula
-                v = None
-            else:
-                v = entity_prp.get(item[self.T_HDR_NAM])
+            v = None if c_no >= self.DERIVED_C_NO else entity_prp.get(item[self.T_HDR_NAM])
             if v is None:
                 v = item.get(self.T_XPR, '')
             elif isinstance(v, list):
@@ -264,7 +265,7 @@ class OsduProposalTemplate(object):
             ws.write(1, c_no, v, item[self.T_HDR_FMT])
             ws.write(2, c_no, item.get(self.R_HDR_TIT, ''), item[self.R_HDR_FMT])
             ws.write(3, c_no, item[self.R_HDR_NAM], item[self.R_HDR_FMT])
-        ws.freeze_panes(4, 2)
+        ws.freeze_panes(4, 5)  # keep the description and type visible
         self.__set_header_validations(ws)
         self.__set_property_validations(ws)
         self.__set_column_widths(ws)
@@ -284,9 +285,7 @@ class OsduProposalTemplate(object):
                                    'uri', 'uri-reference', 'iri', 'iri-reference', 'uri-template', 'json-pointer',
                                    'relative-json-pointer', 'regex'], 'column': 11},
             'ROGroupType': {'options': ['nested', 'abstract', 'master-data', 'reference-data',
-                                        'work-product-component', 'nested-allOf', 'reference-data|master-data',
-                                        'master-data|work-product-component',
-                                        'master-data|work-product|work-product-component', '*'],
+                                        'work-product-component', Constants.MIXED_GROUP_TYPES, '*', 'nested-allOf'],
                             'column': 13},
             'FoR': {'options': ['UOM', 'UOM:<UnitQuantity>', 'UOM_via_property:<PropertyName>', 'CRS', 'DateTime',
                                 'AzimuthReference'], 'column': 15},
@@ -307,119 +306,376 @@ class OsduProposalTemplate(object):
             self.validation.write(0, t_c, name, self.bold)
             self.validation.write_column(1, t_c, ops)
             xls_utility.xl_rowcol_to_cell(1, 0)
-            rng = '=Validation!{}'.format(xls_utility.xl_range_abs(1, col, 1 + len(ops) - 1, t_c))
+            rng = f'=Validation!{xls_utility.xl_range_abs(1, col, 1 + len(ops) - 1, t_c)}'
             self.wb.define_name(name, rng)
 
     def set_auto_filters_and_add_empty_records(self):
         for item in self.sheets.values():
             last_row = item.get(self.LAST_ROW, self.ADDITIONAL_EMPTY_ROWS)
-            sheet = item.get(self.SHEET)
-            if sheet:
-                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3)
+            empty = -1 if len(item.get(self.RECORDS, [])) == 0 else 0  # this is weird, subtract one if empty sheet
+            if sheet := item.get(self.SHEET):
+                last_row = self.add_empty_records_to_sheet(sheet, last_row - 3 + empty)
                 sheet.autofilter(self.start_row - 1, self.min_col, last_row, self.max_col)
 
     def __header_names_and_formats(self) -> dict:
-        result = {
-            "A": {"no": 0, self.T_HDR_NAM: "Version", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "No",
-                  self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None},
-            "B": {"no": 1, self.T_HDR_NAM: "Object Name", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "Properties",
-                  self.R_HDR_NAM: "Name", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
-            "C": {"no": 2, self.T_HDR_NAM: "Title", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Title",
-                  self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
-            "D": {"no": 3, self.T_HDR_NAM: "Description", self.T_HDR_FMT: self.ty_hdr_fmt,
-                  self.R_HDR_NAM: "Description", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
-            "E": {"no": 4, self.T_HDR_NAM: "Group Type", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Type",
-                  self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "F": {"no": 5, self.T_HDR_NAM: "Governance Model", self.T_HDR_FMT: self.ty_hdr_fmt,
-                  self.R_HDR_NAM: "Format",
-                  self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "G": {"no": 6, self.T_HDR_NAM: "Governance Authorities", self.T_HDR_FMT: self.ty_hdr_fmt,
-                  self.R_HDR_NAM: "Frame of Reference", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None,
-                  self.R_REC_FMT: self.r_row_gry},
-            "H": {"no": 7, self.T_HDR_NAM: "Supported File Formats", self.T_HDR_FMT: self.ty_hdr_fmt,
-                  self.R_HDR_NAM: "Constant", self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
-            "I": {"no": 8, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Example",
-                  self.R_HDR_FMT: self.r_hdr_blu, self.T_XPR: None},
-            "J": {"no": 9, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "Attribution",
-                  self.R_HDR_NAM: "Authority", self.R_HDR_FMT: self.r_hdr_grn, self.T_XPR: None},
-            "K": {"no": 10, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Publication",
-                  self.R_HDR_FMT: self.r_hdr_grn, self.T_XPR: None},
-            "L": {"no": 11, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Revision",
-                  self.R_HDR_FMT: self.r_hdr_grn, self.T_XPR: None},
-            "M": {"no": 12, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "References",
-                  self.R_HDR_NAM: "Referenced Object", self.R_HDR_FMT: self.r_hdr_red, self.T_XPR: None},
-            "N": {"no": 13, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "RO Version",
-                  self.R_HDR_FMT: self.r_hdr_red, self.T_XPR: None},
-            "O": {"no": 14, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "RO Group Type",
-                  self.R_HDR_FMT: self.r_hdr_red, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "P": {"no": 15, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Existing Standard",
-                  self.R_HDR_FMT: self.r_hdr_red, self.T_XPR: None},
-            "Q": {"no": 16, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "Behaviors",
-                  self.R_HDR_NAM: "Is Required?", self.R_HDR_FMT: self.r_hdr_yel, self.T_XPR: None,
-                  self.R_REC_FMT: self.r_row_gry},
-            "R": {"no": 17, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Is Derived?",
-                  self.R_HDR_FMT: self.r_hdr_yel, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "S": {"no": 18, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Is Indexed?",
-                  self.R_HDR_FMT: self.r_hdr_yel, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "T": {"no": 19, self.T_HDR_NAM: "Action", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_TIT: "Proposals",
-                  self.R_HDR_NAM: "Action", self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None,
-                  self.R_REC_FMT: self.r_row_gry},
-            "U": {"no": 20, self.T_HDR_NAM: "Priority", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Priority",
-                  self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None, self.R_REC_FMT: self.r_row_gry},
-            "V": {"no": 21, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Proposal",
-                  self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None},
-            "W": {"no": 22, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Operators",
-                  self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None},
-            "X": {"no": 23, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Additional Comments",
-                  self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None},
-            "Y": {"no": 24, self.T_HDR_NAM: "State", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "State",
-                  self.R_HDR_FMT: self.r_hdr_lrd, self.T_XPR: None, self.R_REC_FMT: self.r_row_sta},
-            "Z": {"no": 25, self.T_HDR_NAM: "Object Name", self.T_HDR_FMT: self.ty_hdr_fmt,
-                  self.R_HDR_TIT: "Final Output", self.R_HDR_NAM: "Name", self.R_HDR_FMT: self.ty_hdr_fmt,
-                  self.T_XPR: '=IF(ISBLANK(B2),"",B2)', self.R_XPR: '=IF(ISBLANK(B{}),"",B{})',
-                  self.R_REC_FMT: self.r_row_gry},
-            "AA": {"no": 26, self.T_HDR_NAM: "Title", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Title",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(C2),"",C2)',
-                   self.R_XPR: '=IF(ISBLANK(C{}),"",C{})', self.R_REC_FMT: self.r_row_gry},
-            "AB": {"no": 27, self.T_HDR_NAM: "Description", self.T_HDR_FMT: self.ty_hdr_fmt,
-                   self.R_HDR_NAM: "Description", self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(D2),"",D2)',
-                   self.R_XPR: '=IF(ISBLANK(D{}),"",D{})', self.R_REC_FMT: self.r_row_gry},
-            "AC": {"no": 28, self.T_HDR_NAM: "Group Type", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Type",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(E2),"",E2)',
-                   self.R_XPR: '=IF(ISBLANK(E{}),"",E{})', self.R_REC_FMT: self.r_row_gry},
-            "AD": {"no": 29, self.T_HDR_NAM: "Governance Model", self.T_HDR_FMT: self.ty_hdr_fmt,
-                   self.R_HDR_NAM: "Format", self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(F2),"",F2)',
-                   self.R_XPR: '=IF(ISBLANK(F{}),"",F{})', self.R_REC_FMT: self.r_row_gry},
-            "AE": {"no": 30, self.T_HDR_NAM: "Governance Authorities", self.T_HDR_FMT: self.ty_hdr_fmt,
-                   self.R_HDR_NAM: "Frame of Reference", self.R_HDR_FMT: self.ty_hdr_fmt,
-                   self.T_XPR: '=IF(ISBLANK(G2),"",G2)', self.R_XPR: '=IF(ISBLANK(G{}),"",G{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AF": {"no": 31, self.T_HDR_NAM: "Supported File Formats", self.T_HDR_FMT: self.ty_hdr_fmt,
-                   self.R_HDR_NAM: "Constant", self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: '=IF(ISBLANK(H2),"",H2)',
-                   self.R_XPR: '=IF(ISBLANK(H{}),"",H{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AG": {"no": 32, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Example",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(I{}),"",I{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AH": {"no": 33, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Referenced Object",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(M{}),"",M{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AI": {"no": 34, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "RO Version",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(N{}),"",N{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AJ": {"no": 35, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "RO Group Type",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(O{}),"",O{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AK": {"no": 36, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Is Required?",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(Q{}),"",Q{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AL": {"no": 37, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Is Derived?",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(R{}),"",R{})',
-                   self.R_REC_FMT: self.r_row_gry},
-            "AM": {"no": 38, self.T_HDR_NAM: "", self.T_HDR_FMT: self.ty_hdr_fmt, self.R_HDR_NAM: "Is Indexed?",
-                   self.R_HDR_FMT: self.ty_hdr_fmt, self.T_XPR: None, self.R_XPR: '=IF(ISBLANK(S{}),"",S{})',
-                   self.R_REC_FMT: self.r_row_gry}}
-        return result
+        return {
+            "A": {
+                "no": 0,
+                self.T_HDR_NAM: "Version",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "No",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+            },
+            "B": {
+                "no": 1,
+                self.T_HDR_NAM: "Object Name",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "Properties",
+                self.R_HDR_NAM: "Name",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+            },
+            "C": {
+                "no": 2,
+                self.T_HDR_NAM: "Title",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Title",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+            },
+            "D": {
+                "no": 3,
+                self.T_HDR_NAM: "Description",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Description",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+            },
+            "E": {
+                "no": 4,
+                self.T_HDR_NAM: "Group Type",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Type",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "F": {
+                "no": 5,
+                self.T_HDR_NAM: "Governance Model",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Format",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "G": {
+                "no": 6,
+                self.T_HDR_NAM: "Governance Authorities",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Frame of Reference",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "H": {
+                "no": 7,
+                self.T_HDR_NAM: "Supported File Formats",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Constant",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+            },
+            "I": {
+                "no": 8,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Example",
+                self.R_HDR_FMT: self.r_hdr_blu,
+                self.T_XPR: None,
+            },
+            "J": {
+                "no": 9,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "Attribution",
+                self.R_HDR_NAM: "Authority",
+                self.R_HDR_FMT: self.r_hdr_grn,
+                self.T_XPR: None,
+            },
+            "K": {
+                "no": 10,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Publication",
+                self.R_HDR_FMT: self.r_hdr_grn,
+                self.T_XPR: None,
+            },
+            "L": {
+                "no": 11,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Revision",
+                self.R_HDR_FMT: self.r_hdr_grn,
+                self.T_XPR: None,
+            },
+            "M": {
+                "no": 12,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "References",
+                self.R_HDR_NAM: "Referenced Object",
+                self.R_HDR_FMT: self.r_hdr_red,
+                self.T_XPR: None,
+            },
+            "N": {
+                "no": 13,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "RO Version",
+                self.R_HDR_FMT: self.r_hdr_red,
+                self.T_XPR: None,
+            },
+            "O": {
+                "no": 14,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "RO Group Type",
+                self.R_HDR_FMT: self.r_hdr_red,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "P": {
+                "no": 15,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Existing Standard",
+                self.R_HDR_FMT: self.r_hdr_red,
+                self.T_XPR: None,
+            },
+            "Q": {
+                "no": 16,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "Behaviors",
+                self.R_HDR_NAM: "Is Required?",
+                self.R_HDR_FMT: self.r_hdr_yel,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "R": {
+                "no": 17,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Is Derived?",
+                self.R_HDR_FMT: self.r_hdr_yel,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "S": {
+                "no": 18,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Is Indexed?",
+                self.R_HDR_FMT: self.r_hdr_yel,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "T": {
+                "no": 19,
+                self.T_HDR_NAM: "Action",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "Proposals",
+                self.R_HDR_NAM: "Action",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "U": {
+                "no": 20,
+                self.T_HDR_NAM: "Priority",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Priority",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "V": {
+                "no": 21,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Proposal",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+            },
+            "W": {
+                "no": 22,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Operators",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+            },
+            "X": {
+                "no": 23,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Additional Comments",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+            },
+            "Y": {
+                "no": 24,
+                self.T_HDR_NAM: "State",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "State",
+                self.R_HDR_FMT: self.r_hdr_lrd,
+                self.T_XPR: None,
+                self.R_REC_FMT: self.r_row_sta,
+            },
+            "Z": {
+                "no": 25,
+                self.T_HDR_NAM: "Object Name",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_TIT: "Final Output",
+                self.R_HDR_NAM: "Name",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(B2),"",B2)',
+                self.R_XPR: '=IF(ISBLANK(B{}),"",B{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AA": {
+                "no": 26,
+                self.T_HDR_NAM: "Title",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Title",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(C2),"",C2)',
+                self.R_XPR: '=IF(ISBLANK(C{}),"",C{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AB": {
+                "no": 27,
+                self.T_HDR_NAM: "Description",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Description",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(D2),"",D2)',
+                self.R_XPR: '=IF(ISBLANK(D{}),"",D{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AC": {
+                "no": 28,
+                self.T_HDR_NAM: "Group Type",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Type",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(E2),"",E2)',
+                self.R_XPR: '=IF(ISBLANK(E{}),"",E{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AD": {
+                "no": 29,
+                self.T_HDR_NAM: "Governance Model",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Format",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(F2),"",F2)',
+                self.R_XPR: '=IF(ISBLANK(F{}),"",F{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AE": {
+                "no": 30,
+                self.T_HDR_NAM: "Governance Authorities",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Frame of Reference",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(G2),"",G2)',
+                self.R_XPR: '=IF(ISBLANK(G{}),"",G{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AF": {
+                "no": 31,
+                self.T_HDR_NAM: "Supported File Formats",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Constant",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: '=IF(ISBLANK(H2),"",H2)',
+                self.R_XPR: '=IF(ISBLANK(H{}),"",H{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AG": {
+                "no": 32,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Example",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(I{}),"",I{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AH": {
+                "no": 33,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Referenced Object",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(M{}),"",M{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AI": {
+                "no": 34,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "RO Version",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(N{}),"",N{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AJ": {
+                "no": 35,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "RO Group Type",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(O{}),"",O{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AK": {
+                "no": 36,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Is Required?",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(Q{}),"",Q{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AL": {
+                "no": 37,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Is Derived?",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(R{}),"",R{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+            "AM": {
+                "no": 38,
+                self.T_HDR_NAM: "",
+                self.T_HDR_FMT: self.ty_hdr_fmt,
+                self.R_HDR_NAM: "Is Indexed?",
+                self.R_HDR_FMT: self.ty_hdr_fmt,
+                self.T_XPR: None,
+                self.R_XPR: '=IF(ISBLANK(S{}),"",S{})',
+                self.R_REC_FMT: self.r_row_gry,
+            },
+        }
 
     def save(self):
         try:
@@ -447,7 +703,7 @@ class OsduProposalTemplate(object):
             sheet_item[self.LAST_ROW] = row
 
     def override_cell(self, ws: WS, idx: int, col: int, override_value):
-        col = col - 1
+        col -= 1
         for item in self.headers.values():
             if item.get('no', -1) == col:
                 row = self.start_row + idx
@@ -465,7 +721,7 @@ class OsduProposalTemplate(object):
     def add_empty_records_to_sheet(self, ws: WS, idx: int) -> int:
         sheet_item = self.__find_item_in_sheets(ws)
         row = self.start_row + idx
-        for i in range(0, self.ADDITIONAL_EMPTY_ROWS):
+        for i in range(self.ADDITIONAL_EMPTY_ROWS):
             for key, item in self.headers.items():
                 col = item['no']
                 row = self.start_row + idx + i
@@ -480,3 +736,44 @@ class OsduProposalTemplate(object):
         if sheet_item:
             sheet_item[self.LAST_ROW] = row
         return row
+
+    def add_virtual_properties_sheet(self, virtual_properties: VirtualProperties):
+        headers = virtual_properties.get_headers()
+        ws = self.wb.add_worksheet(name=Pc.VIRTUAL_PROPERTIES_SHEET)
+        ws.set_column('A:A', 40)
+        ws.set_column('B:B', 15)
+        ws.set_column('C:Z', 40)
+        row = 0
+        col_lut = {}
+        for i, h in enumerate(headers):
+            ws.write(row, i, h, self.r_hdr_blu)
+            col_lut[h] = i
+
+        ws.freeze_panes(1, 2)
+        for key, value in virtual_properties.value_dict.items():
+            row += 1
+            ws.write(row, 0, key, self.r_row_std)
+            for c_key, v in value.items():
+                jv = '|'.join(v)
+                col = col_lut[c_key]
+                ws.write(row, col, jv, self.r_row_std)
+
+    def add_fragment_version_sheet(self, fragments: IncludedSchemaFragments):
+        headers = fragments.get_headers()
+        keys = fragments.get_keys()
+        ws = self.wb.add_worksheet(name=Pc.INCLUDED_FRAGMENTS_SHEET)
+        ws.set_column('A:A', 40)
+        ws.set_column('B:Z', 20)
+        row = 0
+        col_lut = {}
+        for i, h in enumerate(headers):
+            ws.write(row, i, h, self.r_hdr_blu)
+            col_lut[keys[i]] = i
+        ws.freeze_panes(1, 2)
+        for key, value in fragments.fragments.items():
+            row += 1
+            ws.write(row, 0, key, self.r_row_std)
+            for c_key, v in value.items():
+                if col := col_lut.get(c_key):
+                    ws.write(row, col, v, self.r_row_std)
+

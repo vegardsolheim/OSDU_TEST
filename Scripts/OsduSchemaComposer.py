@@ -6,25 +6,34 @@ import uuid
 import pathlib
 import datetime
 import argparse
+import functools
 from typing import Union, Any
 
 from Scripts.Constants import Constants
-from Scripts.Logger import Logger
+from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.EntityInfo import EntityInfo
 from Scripts.Utility import Utility
 from Scripts.ChangeReport import ChangeReport
 from Scripts.ExcelProposalParser import ExcelProposalParser
 from Scripts.OsduSpellChecker import OsduSpellChecker
+from Scripts.EntityDependencies import EntityDependencies
 from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelationships
+from Scripts.VirtualProperties import VirtualProperties
+from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.Progress import Progress
 
 
 class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
 
-    def __init__(self):
+    @staticmethod
+    def arguments():
         parser = argparse.ArgumentParser(
-            description="Compose a complete OSDU compliant production schema(s).")
+            description="Compose complete OSDU compliant production schema(s).")
+        parser.add_argument('-app', action='store_true',
+                            help='Run the OsduComposer via a User Interface.',
+                            default=False)
         parser.add_argument('-e', type=str,
                             help='The entity name to compose (must match a file name with the same name); '
                                  'no argument: generate all schemas',
@@ -35,36 +44,46 @@ class OsduSchemaComposer(object):
         parser.add_argument('-force', action='store_true',
                             help='Force the re-parsing of all proposal workbooks, independent of timestamps.',
                             default=False)
-        arguments = parser.parse_args()
+        parser.add_argument('-orphans', action='store_true',
+                            help='Report types, which are not referenced by others (potential orphans).',
+                            default=False)
+        return parser.parse_args()
+
+    def __init__(self, arguments=None):
+        if arguments is None:
+            arguments = self.arguments()
+        self.recursion_level = 0
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
+        all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
+        Progress.SCHEMA_RANGE = len(all_files) if arguments.speculative else 2 * len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
-        self.entity_dependencies = dict()
+        self.entity_dependencies = {}
         self.example_matches = self.__get_fixed_example_matches()
         self.license_text = 'Error: License text not loaded'
         # load template and abstract resources
         self.side_car_targets = None
         self.side_car_type = ''
         self.side_car_gty = ''
-        self.schema = dict()
-        self.type_repo = dict()
-        self.type_manifests = list()
+        self.schema = {}
+        self.type_repo = {}
+        self.type_manifests = []
         self.template_schema = Utility.load_json(Utility.get_template_path(Constants.TEMPLATE, True))
         self.resources = Utility.load_json(Utility.get_authoring_path(Constants.RESOURCES, True))
         self.__set_license_text()
         self.__create_authoring_manifest_records()
         self.do_one = arguments.e is not None
         if self.do_one:
-            all_files = list()
-            for item in arguments.e.split(','):
-                all_files.append(Utility.get_authoring_path(item))
+            all_files = [
+                Utility.get_authoring_path(item) for item in arguments.e.split(',')
+            ]
         else:
             all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         self.__add_super_classes()
         for path in all_files:
-            self.inherited_from = list()
+            self.inherited_from = []
             self.raw_schema = Utility.load_json(path)
             self.schema = copy.deepcopy(self.template_schema)
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
@@ -84,6 +103,7 @@ class OsduSchemaComposer(object):
                 self.__test_derived_properties()
                 self.__check_spelling()
                 self.__decorate_relationships(self.schema)
+                self.__set_virtual_properties_default(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
                 inherited = self.schema.get(Constants.X_INHERITING_FROM, list())
                 inherited.extend(self.inherited_from)
@@ -99,22 +119,27 @@ class OsduSchemaComposer(object):
                     Constants.X_SCHEMA_SOURCE]
                 if register:
                     self.__register_type(target)
+                Progress.increment_schemas()
             else:
                 status = 'Failed:  '
                 Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
             print('{} {}'.format(status, Utility.get_relative_path(target)))
         self.__save_dependencies()
+        self.__check_and_record_reference_value_dependencies()
         self.__save_type_repo()
+        if arguments.orphans:
+            self.__check_for_orphans()
         ChangeReport(self.entity_dependencies)
+        if not arguments.speculative:
+            EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
         Logger.report()
         self.spell.export()
 
     def __must_treat_as_abstract(self) -> bool:
         if self.entity_info.group_type in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             return True
-        else:
-            generic = self.__make_generic_name(self.entity_info.group_type)
-            return generic == self.entity_info.entity_type
+        generic = self.__make_generic_name(self.entity_info.group_type)
+        return generic == self.entity_info.entity_type
 
     def __customize_abstract(self):
         self.schema = {Constants.LICENSE_KEY: self.license_text}
@@ -188,38 +213,46 @@ class OsduSchemaComposer(object):
 
     def __customize_type_record(self, schema: dict, data_record: dict,
                                 governance_model: str, governance_authorities: list):
-        natural_keys_dict = dict()
-        natural_keys = list()
+        natural_keys_dict = {}
+        natural_keys = []
         self.__extract_natural_keys(schema, natural_keys_dict)
-        if len(natural_keys_dict) > 0:
+        if natural_keys_dict:
             for key in sorted(natural_keys_dict.keys()):
                 natural_keys.append(natural_keys_dict[key])
         self.__customize_governance_authorities(governance_authorities)
-        if len(natural_keys) > 0:
+        if natural_keys:
             data_record['NaturalKeys'] = natural_keys
-        if len(governance_model) > 0 and (
-                Constants.is_schema_a_reference_data_type(schema) or governance_model != 'LOCAL'):
+        if governance_model != '' and (
+                (
+                        Constants.is_schema_a_reference_data_type(schema)
+                        or governance_model != 'LOCAL'
+                )
+        ):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
     def __kind_from_entity_info(entity_info: EntityInfo):
-        parts = list()
+        parts = []
         if entity_info.group_type_folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
         entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
 
-        schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                 entity_type, entity_info.major_version, entity_info.minor_version,
-                                                 entity_info.patch_version)
-        return schema_kind
+        return '{}:{}:{}:{}.{}.{}'.format(
+            Constants.DEFAULT_KIND_AUTHORITY,
+            Constants.WKS,
+            entity_type,
+            entity_info.major_version,
+            entity_info.minor_version,
+            entity_info.patch_version,
+        )
 
     @staticmethod
     def __kind_from_entity_file_name(entity: str, path: str):
         fnp = path.split(os.sep)[-1].split('.')
         if len(fnp) < 5:
             return None, None
-        entity_type_parts = list()
+        entity_type_parts = []
         folder = OsduSchemaComposer.__get_group_from_entity(path)
         if folder not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
             entity_type_parts.append(folder)
@@ -241,7 +274,7 @@ class OsduSchemaComposer(object):
 
     def __extract_natural_keys(self, schema: Union[dict, list, str], natural_keys: dict, nested_path=None):
         if nested_path is None:
-            nested_path = list()
+            nested_path = []
         if isinstance(schema, dict):
             self.__iterate_dict_and_extract(natural_keys, nested_path, schema)
         elif isinstance(schema, list):
@@ -285,16 +318,19 @@ class OsduSchemaComposer(object):
     def __make_manifest(record, record_kind):
         type_id = '{}:type{}Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, Constants.SEPARATOR_UNESCAPED,
                                             record['Name'])
-        manifest = {
+        return {
             Constants.SYS_ID: type_id,
             Constants.SYS_KIND: record_kind,
-            Constants.SYS_ACL: {'owners': [Constants.DATA_OWNERS_GROUP], 'viewers': [Constants.DATA_VIEWERS_GROUP]},
-            Constants.SYS_LEGAL: {'legaltags': Constants.LEGAL_TAGS,
-                                  'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES
-                                  },
-            Constants.SYS_DATA: record
+            Constants.SYS_ACL: {
+                'owners': [Constants.DATA_OWNERS_GROUP],
+                'viewers': [Constants.DATA_VIEWERS_GROUP],
+            },
+            Constants.SYS_LEGAL: {
+                'legaltags': Constants.LEGAL_TAGS,
+                'otherRelevantDataCountries': Constants.OTHER_RELEVANT_COUNTRIES,
+            },
+            Constants.SYS_DATA: record,
         }
-        return manifest
 
     def __save_dependencies(self):
         path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
@@ -303,7 +339,31 @@ class OsduSchemaComposer(object):
             self.entity_dependencies = Utility.load_json(path)  # load all
             for key, value in dependencies.items():
                 self.entity_dependencies[key] = value  # merge freshly processed
+        self.__mark_superseded_types()
         Utility.save_json(self.entity_dependencies, path, sort_keys=True)  # save
+
+    def __mark_superseded_types(self):
+        names = {}
+        for entity in self.entity_dependencies.keys():
+            name = Constants.entity_name_from_entity_version(entity)
+            item = names.get(name, [])
+            item.append(entity)
+            names[name] = item
+        for name, entities in names.items():
+            if len(entities) <= 1:
+                names[name] = []
+            else:
+                incremental_versions = sorted(entities,
+                                              key=functools.cmp_to_key(SemanticVersionComparison.compare))
+                incremental_versions = list(reversed(incremental_versions))
+                names[name] = incremental_versions
+
+        for entity, item in self.entity_dependencies.items():
+            name = Constants.entity_name_from_entity_version(entity)
+            versions = names.get(name, [])
+            if versions:
+                latest = versions[0]
+                item[Constants.SUPERSEDED_BY] = latest
 
     @staticmethod
     def __get_group_from_entity(entity: str):
@@ -330,7 +390,7 @@ class OsduSchemaComposer(object):
                 self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
         my_dependencies = list()
-        my_relations = list()
+        my_relations = []
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
@@ -360,13 +420,12 @@ class OsduSchemaComposer(object):
         elif isinstance(sc, str) and sc.count(':') >= 3:
             side_car_type = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
             side_car_gty = sc.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-            element = dict()
-            element[Constants.GROUP_TYPE_LABEL] = side_car_gty
+            element = {Constants.GROUP_TYPE_LABEL: side_car_gty}
             if side_car_type != Constants.ANY_OBJECT:
                 element[Constants.ENTITY_TYPE_LABEL] = side_car_type
             self.side_car_targets = [element]
 
-    def __process(self, raw, my_dependencies, my_relations, root='root', array=False):
+    def __process(self, raw, my_dependencies, my_relations, root='root', array=False, is_deprecated=False):
         cardinality = '1'
         if array:
             cardinality = Constants.CARDINALITY_MANY
@@ -374,7 +433,7 @@ class OsduSchemaComposer(object):
                 root += '[]'
         if isinstance(raw, dict):
             if Constants.D_REF in raw:
-                self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root)
+                self.__process_d_ref(cardinality, my_dependencies, my_relations, raw, root, is_deprecated)
             elif self.__is_relationship_pattern(raw) and root != Constants.SYS_ID:
                 # This reports relationships without ID or IDs
                 # if not (root.endswith('ID') or root.endswith('IDs')):
@@ -382,10 +441,11 @@ class OsduSchemaComposer(object):
                 #         'Warning: Non OSDU standard, property should end with ID: {}'.format(root))
                 self.__process_pattern(cardinality, my_relations, raw, root)
             else:
-                self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root)
+                self.__process_items_and_properties(array, my_dependencies, my_relations, raw, root, is_deprecated)
         elif isinstance(raw, list):
             for item in raw:
-                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf')
+                self.__process(item, my_dependencies, my_relations, root, array=array and root == 'oneOf',
+                               is_deprecated=is_deprecated)
 
     @staticmethod
     def __is_relationship_pattern(raw):
@@ -396,20 +456,18 @@ class OsduSchemaComposer(object):
                 is_relationship = True
         return is_relationship
 
-    def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root):
+    def __process_items_and_properties(self, array, my_dependencies, my_relations, raw, root, is_deprecated=False):
+        is_deprecated = is_deprecated or raw.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         for key, value in raw.items():
-            if array:
-                if key in [Constants.ITEMS,
-                           Constants.PROPERTIES]:  # not interesting sub-structure (JSON schema artefact)
-                    k = root
-                elif key == 'oneOf':
-                    k = key
-                else:
-                    k = '{}.{}'.format(root, key)  # keep the context
-            else:
+            if array and key in [Constants.ITEMS,
+                                 Constants.PROPERTIES]:  # not interested in sub-structure (JSON schema artefact)
+                k = root
+            elif array and key == 'oneOf' or not array:
                 k = key
+            else:
+                k = '{}.{}'.format(root, key)  # keep the context
             self.__process(value, my_dependencies, my_relations, k,
-                           array or self.__is_array(value) or key == Constants.ITEMS)
+                           array or self.__is_array(value) or key == Constants.ITEMS, is_deprecated)
 
     def __process_pattern(self, cardinality, my_relations, raw, root):
         typ = raw.get(Constants.TYPE)
@@ -420,7 +478,7 @@ class OsduSchemaComposer(object):
         if len(groups) == 0 and len(entities) == 0 and raw[Constants.PATTERN] != Constants.ANY_KIND_PATTERN_OPT_SEMVER:
             Logger.log_error_or_warning(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
-        for i in range(0, len(entities)):
+        for i in range(len(entities)):
             entity = entities[i]
             group = groups[i]
             path_check = Utility.get_authoring_path(entity, False)
@@ -441,7 +499,7 @@ class OsduSchemaComposer(object):
                         sc.get(Constants.ENTITY_TYPE_LABEL, '') == entity:
                     r[Constants.X_SIDE_CAR] = True
 
-    def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root):
+    def __process_d_ref(self, cardinality, my_dependencies, my_relations, raw, root, is_deprecated=False):
         value = raw[Constants.D_REF]
         if not value.startswith('#/definitions/'):  # ignore internal references
             parts = value.split('/')
@@ -452,9 +510,11 @@ class OsduSchemaComposer(object):
                     my_dependencies.append(entity)
                     self.__update_inherited_from(entity)
                 name = root
-                my_relations.append(
-                    {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
-                     'cardinality': cardinality})
+                relation = {'name': name, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'composition',
+                            'cardinality': cardinality}
+                if is_deprecated:
+                    relation['isDeprecated'] = True
+                my_relations.append(relation)
             else:
                 Logger.error_abort('Error: incorrect schema inclusion reference format: {}.'.format(value))
 
@@ -572,7 +632,7 @@ class OsduSchemaComposer(object):
                                              self.entity_info.minor_version, self.entity_info.patch_version)
 
     def __test_patterns(self):
-        patterns = dict()
+        patterns = {}
         self.__find_patterns(self.schema, patterns)
         for pattern, value in patterns.items():
             f = re.compile(pattern)
@@ -594,7 +654,7 @@ class OsduSchemaComposer(object):
             for info in infos:
                 pattern = derived_properties.name_to_pattern.get(rel_name)
                 groups, entities = Constants.unpack_pattern(pattern)
-                for i, entity in enumerate(entities):
+                for entity in entities:
                     self.__check_that_property_exists_in_target(entity, info)
                 if len(entities) == 0:
                     prp = info.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME).split('.')[-1]
@@ -607,7 +667,7 @@ class OsduSchemaComposer(object):
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_for)
         if len(paths) > 0:
             target_schema = Utility.load_json(paths[0])
-            prp_list = dict()
+            prp_list = {}
             self.__create_property_list(target_schema, '', prp_list)
             check = '.data.{}.{}'.format(
                 info.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY, ''), Constants.TYPE)
@@ -668,13 +728,12 @@ class OsduSchemaComposer(object):
         if isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
                 key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
-            result = cumulative_key
+            return cumulative_key
         elif isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
-            result = cumulative_key + '[]'
+            return cumulative_key + '[]'
         else:
-            result = cumulative_key + '.' + key
-        return result
+            return cumulative_key + '.' + key
 
     def __test_uom_hints(self):
         uom_hints = {Constants.PROPERTIES: list(), 'unitReferences': list()}
@@ -693,11 +752,12 @@ class OsduSchemaComposer(object):
         for p in property_candidates:
             if p.endswith(uom):
                 double_check = prp.replace(prp.split('.')[-1], uom) == p
-                if not double_check:
-                    Logger.log_error_or_warning(
-                        'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
-                        'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, p))
-                found = True
+                if double_check:
+                    found = True
+        if not found:
+            Logger.log_error_or_warning(
+                'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
+                'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, uom))
         return found
 
     def __check_spelling(self):
@@ -809,8 +869,7 @@ class OsduSchemaComposer(object):
         versions = entity_path.split('.')
         try:
             sem_version = '.' + '.'.join(versions[-3:])
-            result = entity_path.replace(sem_version, '')
-            return result
+            return entity_path.replace(sem_version, '')
         except (ValueError, IndexError) as err:
             Logger.error_abort(
                 'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
@@ -871,11 +930,11 @@ class OsduSchemaComposer(object):
     @staticmethod
     def assert_file_name_uniqueness():
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        unique_names = dict()
+        unique_names = {}
         for file in all_files:
             entity = os.path.basename(file).split('.')[0]
             if entity not in unique_names:
-                unique_names[entity] = list()
+                unique_names[entity] = []
             unique_names[entity].append(file)
         unique = True
         for key, value in unique_names.items():
@@ -911,6 +970,14 @@ class OsduSchemaComposer(object):
                 self.__decorate_relationships(fragment)
 
     @staticmethod
+    def __set_virtual_properties_default(schema: dict):
+        vp = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES)
+        if not vp:
+            vp = VirtualProperties.default_virtual_properties(schema)
+            if vp:
+                schema[Constants.OSDU_VIRTUAL_PROPERTIES] = vp
+
+    @staticmethod
     def __is_relationship_candidate(key, value):
         return (isinstance(value, dict) and key != Constants.SYS_ID) and Constants.PATTERN in value
 
@@ -921,7 +988,7 @@ class OsduSchemaComposer(object):
     def __create_authoring_manifest_records(self):
         group_type_names = ['master-data', 'reference-data', 'dataset', 'work-product', 'work-product-component']
         for group_type in group_type_names:
-            self.raw_schema = dict()
+            self.raw_schema = {}
             self.schema = copy.deepcopy(self.resources)
             self.entity_info = self.__get_manifest_entity_info(group_type)
             self.__customize()
@@ -949,10 +1016,11 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __authoring_folder_path(folder: str) -> list:
-        wp_path = [Constants.SCHEMA_ROOT]
-        wp_path.extend(copy.deepcopy(Constants.AUTHORING_FOLDER))
-        wp_path.append(folder)
-        return wp_path
+        return [
+            Constants.SCHEMA_ROOT,
+            *copy.deepcopy(Constants.AUTHORING_FOLDER),
+            folder,
+        ]
 
     def __customize_dataset(self):
         wp_path = self.__authoring_folder_path('abstract')
@@ -977,8 +1045,8 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __set_alternative_surrogate_key_pattern(schema):
-        candidate_keys = ['id', 'Datasets', 'DatasetIDs', 'ResourceID', 'Components']
         if isinstance(schema, dict):
+            candidate_keys = ['id', 'Datasets', 'ResourceID', 'Components']
             for k, v in schema.items():
                 if k in candidate_keys:
                     OsduSchemaComposer.__enable_surrogate_key_in_pattern(v)
@@ -1008,10 +1076,7 @@ class OsduSchemaComposer(object):
         if isinstance(target_data, dict):
             all_of = target_data.get(Constants.ALL_OF)
             keys = [Constants.TYPE, Constants.TITLE, Constants.DESCRIPTION, Constants.PROPERTIES]
-            item = dict()
-            for key, value in authoring_schema.items():
-                if key in keys:
-                    item[key] = value
+            item = {key: value for key, value in authoring_schema.items() if key in keys}
             all_of.append(item)
 
     @staticmethod
@@ -1030,17 +1095,15 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __make_generic_name(group_type: str) -> str:
-        name = ''
-        for part in group_type.split('-'):
-            name += part.title()
-        generic_name = Constants.GENERIC + name
-        return generic_name
+        name = ''.join(part.title() for part in group_type.split('-'))
+        return Constants.GENERIC + name
 
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
         f_name = '{}{}'.format(entity_info.entity_version(), Constants.JSON_EXTENSION)
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name)
-        return path
+        return os.path.join(
+            Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name
+        )
 
     def __customize_manifest_component_headers(self):
         self.schema[Constants.D_ID] = Constants.DOLLAR_ID.format(self.entity_info.group_type,
@@ -1050,3 +1113,168 @@ class OsduSchemaComposer(object):
         self.schema[Constants.TITLE] = self.entity_info.entity_type
         if self.entity_info.group_type in ['master-data', 'reference-data']:
             self.schema[Constants.REQUIRED].insert(0, 'id')  # add mandatory id for master and reference data
+
+    @staticmethod
+    def __is_reference_data_type(dependency: dict) -> bool:
+        dep = dependency.get('dependencies', [])
+        return any(d.startswith('AbstractReferenceType') for d in dep)
+
+    def __check_and_record_reference_value_dependencies(self):
+        ref_value_types = [
+            fn
+            for fn, dep in self.entity_dependencies.items()
+            if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
+               and self.__is_reference_data_type(dep)
+               and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
+        ]
+        ref_value_types = sorted(ref_value_types)  # deterministic start sequence
+        n_done = []
+        recursive_types = []
+        give_up = 0
+        swap = True
+        nof_tries = 5
+        while swap and give_up < nof_tries:
+            recursive_types.clear()
+            swap = False
+            give_up += 1
+            for i, key in enumerate(ref_value_types):
+                related_types = self.__get_reference_value_relations(key)
+                for dep in related_types:
+                    if (
+                            dep not in ref_value_types[:i]
+                            and dep not in n_done
+                            and key != dep
+                    ):
+                        n_done.append(dep)
+                        recursive_types.append([key, dep])
+                        swap = True
+                if key not in n_done:
+                    n_done.append(key)
+            ref_value_types = n_done
+            n_done = []
+        if give_up >= nof_tries:
+            msg = ''.join('\n  {}'.format(' - '.join(rt)) for rt in recursive_types)
+            print('Information: There are cyclic dependencies '
+                  'for there following reference value types: {}'.format(msg))
+        if Constants.REFERENCE_VALUES_REPO is None:
+            return
+        self.__save_reference_value_sequence(ref_value_types, recursive_types)
+
+    def __get_reference_value_relations(self, key: str) -> list:
+        rel_info = self.entity_dependencies.get(key).get('relations', [])
+        related_types = []
+        self.__related_types(rel_info, related_types, [])
+        return related_types
+
+    def __related_types(self, rel_info: list, related_types: list, visited: list):
+        self.recursion_level += 1
+        for rel in rel_info:
+            self.__search_related_types(rel.get('targetEntity', ''), related_types, visited)
+        self.recursion_level -= 1
+
+    def __search_related_types(self, target: str, related_ones: list, visited: list):
+        if target in visited:
+            return  # no recursion, please
+        visited.append(target)
+        if target in self.entity_dependencies:
+            grp = self.entity_dependencies.get(target).get('group', '')
+            dep = self.entity_dependencies.get(target).get('relations', [])
+            if (
+                    grp == Constants.REFERENCE_DATA_GROUP_TYPE
+                    and target in related_ones
+            ):
+                return
+            self.__related_types(dep, related_ones, visited)
+        else:
+            for fn, dep in self.entity_dependencies.items():
+                en = Constants.entity_name_from_entity_version(fn)
+                if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        dep.get('superseded_by', fn) == fn:  # only use the latest semantic version
+                    if fn not in related_ones:
+                        related_ones.insert(0, fn)
+                    else:
+                        break
+                    self.__related_types(dep.get('relations', []), related_ones, visited)
+
+    @staticmethod
+    def __merged_manifest_name(components: list) -> str:
+        elements = []
+        for name in sorted(components):
+            words = re.sub('([A-Z][a-z]+)', r' \1', re.sub('([A-Z]+)', r' \1', name)).split()
+            n = ''.join(word[0] for word in words if len(word) > 1)
+            elements.append(n)
+        return '_'.join(elements)
+
+    def __save_reference_value_sequence(self, ref_value_types: list, recursive_types: list):
+        merge = self.__create_dictionary_to_merge_recursive_manifests(recursive_types)
+        merged_manifests = {}
+        in_sequence = {}
+        merged_types = []
+        must_be_ordered = []
+        for key, values in merge.items():
+            name = self.__merged_manifest_name(values)
+            merged_manifests[key] = {'Components': sorted(values),
+                                     'MergedManifest': name}
+            for val in values:
+                if val not in merged_types:
+                    merged_types.append(val)
+            in_sequence[name] = False
+        sequence = []
+        for vt in ref_value_types:
+            if vt in merged_manifests:
+                mm = merged_manifests[vt]['MergedManifest']
+                if not in_sequence[mm]:
+                    sequence.append(mm)
+                    if mm not in must_be_ordered:
+                        must_be_ordered.append(mm)
+                    in_sequence[mm] = True
+            else:
+                if self.__must_be_sorted_for_internal_references(vt):
+                    must_be_ordered.append(vt)
+                sequence.append(vt)
+        dsc = 'This ManifestSequence template is generated by the schema repo\'s OsduSchemaComposer script.'
+        final = {'Description': dsc, 'MergedManifests': merged_manifests,
+                 'IngestionSequence': sequence,
+                 'ManifestsToBeInternallyOrdered': must_be_ordered}
+        path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
+                            Constants.REFERENCE_DATA_GROUP_TYPE, 'ReferenceValueTypeDependencies.json')
+        Utility.save_json(final, path)
+        print('Generated {}'.format(path))
+
+    def __must_be_sorted_for_internal_references(self, vt: str) -> bool:
+        related_ones = []
+        self.__search_related_types(vt, related_ones, [])
+        #  we are interested in self-references, external relationships are taken care of by the ingestion sequence.
+        return vt in related_ones
+
+    @staticmethod
+    def __create_dictionary_to_merge_recursive_manifests(recursive_types: list) -> dict:
+        merge = {}
+        for rt in recursive_types:
+            t0 = rt[0]
+            t1 = rt[1]
+            cyc = merge.get(t1, [])
+            if t0 not in cyc:
+                cyc.append(t0)
+            if t1 not in cyc:
+                cyc.append(t1)
+            merge[t1] = cyc
+            cyc = merge.get(t0, [])
+            if t1 not in cyc:
+                cyc.append(t1)
+            if t0 not in cyc:
+                cyc.append(t0)
+            merge[t0] = cyc
+        initial_merge = merge
+        for key, recursions in initial_merge.items():
+            cyc = recursions
+            for other_key, other_values in initial_merge.items():
+                if key in other_values:
+                    for other in other_values:
+                        if other not in cyc:
+                            cyc.append(other)
+        return merge
+
+    @staticmethod
+    def __check_for_orphans():
+        EntityDependencies.report_orphans()

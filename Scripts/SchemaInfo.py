@@ -13,7 +13,7 @@ class SchemaInfo(object):
         self.patch = int(versions[2])
 
     def get_info(self) -> dict:
-        si = {
+        return {
             "schemaIdentity": {
                 "authority": self.authority,
                 "source": self.source,
@@ -27,4 +27,3 @@ class SchemaInfo(object):
             "scope": "SHARED",
             "status": self.STATUS
         }
-        return si

@@ -5,6 +5,7 @@ import subprocess
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger
 from Scripts.Utility import Utility
+from Scripts.Logger import FatalOsduComposerException
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 
 
@@ -39,8 +40,7 @@ class BreakingChangeDetection(object):
                                    stderr=subprocess.PIPE)
         for line in process.stderr:
             sys.stdout.write(line.decode('utf-8'))
-            print('Something went seriously wrong')
-            exit(-1)
+            raise FatalOsduComposerException('Something went seriously wrong.\n{}'.format(line.decode('utf-8')))
         sys.stdout.flush()
         for line in process.stdout:
             response = line.decode('utf-8')

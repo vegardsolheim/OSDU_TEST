@@ -1,0 +1,995 @@
+<a name="TOC"></a> Previous Chapter: [Appendix B Glossary of Terms](91-Glossary.md)
+
+[[_TOC_]]
+
+# Appendix C Proposals
+
+This is relevant for Data Definitions workstream(s) in OSDU who intend to create new data types (synonyms: data objects,
+entities). Use the Proposal Excel workbook template to define specific properties in the new data type, relationship to
+another data type, which Group Type this new data type belongs to, etc.
+
+To create a new master-data--EntityType.1.0.0 Proposal workbook for example, use `ProposalGenerator.py` with the
+following option:
+
+```shell
+python ProposalGenerator.py -g master-data -e EntityType.1.0.0 
+```
+
+This will create new `EntityType.1.0.0.xlsx` Excel workbook in `\Proposals\master-data` directory.
+
+This document explains the use of different Group Types and what properties will be included.
+
+## Appendix C.1 Master Data (Facility)
+
+**Master Data (Facility)** Group Type includes `AbstractFacility` schema fragment. A facility is a grouping of equipment
+that is located within a specific geographic boundary or site and that is used in the context of energy-related
+activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer.
+Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or
+operated. (3)
+Industry definitions may vary and differ from this one. This schema fragment is included by Well, Wellbore, Rig, as well
+as Tank Batteries, Compression Stations, Storage Facilities, Wind Farms, Wind Turbines, Mining Facilities, etc., once
+these types are included in to the OSDU.
+
+In a Proposal Excel workbook, select `master-data/Facility` in the Group Type pull down menu:
+
+![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which is a facility) containing <code>AbstractFacility</code> schema fragment:</summary>
+
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.1.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Source": "TNO",
+    "NameAliases": [
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:WELL_NAME:"
+      },
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:Netherlands:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Country:"
+      },
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      }
+    ],
+    "SpatialLocation": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                622011.96,
+                5910706.37
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "FacilityID": "L15-FA-103",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
+    "FacilityOperators": [
+      {
+        "FacilityOperatorOrganisationID": "partition-id:master-data--Organisation:NAM:"
+      }
+    ],
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:SPUD:",
+        "EffectiveDateTime": "1992-10-04T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:DRILLING%20FINISH:",
+        "EffectiveDateTime": "1992-11-06T00:00:00"
+      }
+    ],
+    "DefaultVerticalMeasurementID": "Rotary Table",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "Rotary Table",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractFacility:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractFacility.1.0.0.md#table-of-abstractfacility-properties-version-100).
+
+## Appendix C.2 Master Data (Project)
+
+**Master Data (Project)** Group Type includes `AbstractProject` schema fragment. A Project is a business activity that
+consumes financial and human resources and produces (digital) work products.`
+
+In a Proposal Excel workbook, select `master-data/Project` in the Group Type pull down menu:
+
+![MasterDataProjectGroupType.png](Illustrations/10/MasterDataProjectGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of project-related data type containing <code>AbstractProject</code> schema fragment:</summary>
+
+<OsduImportJSON>[SeismicProcessingProject, Full record](../../Examples/master-data/SeismicProcessingProject.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "NameAliases": [
+      {
+        "AliasName": "Example AliasName",
+        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+      }
+    ],
+    "SpatialLocation": {
+      "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
+      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
+      "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
+      "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
+      "CoordinateQualityCheckRemarks": [
+        "Example CoordinateQualityCheckRemarks"
+      ],
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                12345.6,
+                12345.6
+              ],
+              "bbox": [
+                12345.6,
+                12345.6,
+                12345.6,
+                12345.6
+              ]
+            },
+            "bbox": [
+              12345.6,
+              12345.6,
+              12345.6,
+              12345.6
+            ]
+          }
+        ],
+        "bbox": [
+          12345.6,
+          12345.6,
+          12345.6,
+          12345.6
+        ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                12345.6,
+                12345.6
+              ],
+              "bbox": [
+                12345.6,
+                12345.6,
+                12345.6,
+                12345.6
+              ]
+            },
+            "bbox": [
+              12345.6,
+              12345.6,
+              12345.6,
+              12345.6
+            ]
+          }
+        ],
+        "bbox": [
+          12345.6,
+          12345.6,
+          12345.6,
+          12345.6
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
+      ],
+      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+    },
+    "VersionCreationReason": "Example VersionCreationReason",
+    "ProjectID": "Example External Project Identifier",
+    "ProjectName": "Example ProjectName",
+    "Purpose": "Example Purpose",
+    "ProjectBeginDate": "2020-02-13T09:13:15.55Z",
+    "ProjectEndDate": "2020-02-13T09:13:15.55Z",
+    "FundsAuthorizations": [
+      {
+        "AuthorizationID": "Example AuthorizationID",
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "FundsAmount": 12345.6,
+        "CurrencyID": "namespace:reference-data--Currency:AFN:"
+      }
+    ],
+    "ContractIDs": [
+      "namespace:master-data--Agreement:SomeUniqueAgreementID:"
+    ],
+    "Operator": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "Contractors": [
+      {
+        "ContractorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ContractorCrew": "Example ContractorCrew",
+        "ContractorTypeID": "namespace:reference-data--ContractorType:Record:"
+      }
+    ],
+    "Personnel": [
+      {
+        "PersonName": "Example PersonName",
+        "CompanyOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ProjectRoleID": "namespace:reference-data--ProjectRole:ProjMgr:"
+      }
+    ],
+    "ProjectSpecifications": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectSpecificationQuantity": 12345.6,
+        "ProjectSpecificationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectSpecificationIndicator": true,
+        "ProjectSpecificationText": "Example ProjectSpecificationText",
+        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
+      }
+    ],
+    "ProjectStates": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "ProjectStateTypeID": "namespace:reference-data--ProjectStateType:Prop:"
+      }
+    ],
+    "SeismicAcquisitionSurveys": [
+      "namespace:master-data--SeismicAcquisitionSurvey:SomeUniqueSeismicAcquisitionSurveyID:"
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractProject:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-properties-version-100).
+
+## Appendix C.3 SideCar
+
+- Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md).
+
+Data types such as [`osdu:wks:master-data--Well:1.0.0`](../../E-R/master-data/Well.1.0.0.md)
+and [`osdu:wks:master-data--Wellbore:1.0.0`](../../E-R/master-data/Wellbore.1.0.0.md)
+are of well-known master-data Group Type in OSDU. They are often used in a shared context for interoperability with
+other data types across multiple domains. Some domains may have a requirement to create domain-specific data types that
+extend the definition of an existing data type in a specific functional area without necessarily having to modify the
+already well-known data type. This is where the concept of "side-car" data type is introduced in OSDU.
+
+The shared context is captured by the 'main', domain-independent data types as schema definition. Bounded context by a
+domain is added by a side-car schema. The side-car data type extension refers to the shared context by id. This is
+illustrated in the following diagram:
+
+![DomainSpecificExtensionsSideCar.png](Illustrations/10/DomainSpecificExtensions.png)
+
+The center column shows the shared context. Domain-specific extensions are defined by the domains independently. Such
+extensions can use domain driven language, which may be ambiguous outside the bounded domain context.
+
+In a Proposal Excel workbook, select `master-data/SideCar` or `work-product-component/SideCar` in the Group Type pull
+down menu:
+
+![ProposalWorkbookSideCar.png](Illustrations/10/ProposalWorkbook.png)
+
+The Well Planning donation to OSDU has a couple of side-car data types, which are provided below as examples,
+e.g., [`osdu:wks:WellPlanningWell:1.0.0`](../../E-R/master-data/WellPlanningWell.1.0.0.md)
+and [`osdu:wks:WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
+
+### Appendix C.3.1 WellPlanningWell Side-Car Example
+
+This side-car data type contains the WellPlanning specific information for a Well. In this case, it is the additional
+data for the Well (Geopolitical information and operator information) that is not available from the main OSDU Well
+master-data Group Type.
+
+<details>
+
+<summary markdown="span">Example of .json schema record of <code>osdu:wks:WellPlanningWell:1.0.0</code> side-car data type containing the additional data for planning a well:</summary>
+
+<OsduImportJSON>[`osdu:wks:WellPlanningWell:1.0.0` side-car, Full record](../../Examples/WorkedExamples/WellPlanning/master-data/WellPlanningWell.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "Name": "Jorge_Well-01",
+    "WellID": "namespace:master-data--Well:920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454815323",
+    "TimeZone": "+00:00",
+    "ExtensionProperties": {
+      "Name": "Jorge_Well-01",
+      "NameLegal": "Jorge_Well-01",
+      "Field": "Big Field",
+      "Country": "United States of America (the)",
+      "Region": "Big Area",
+      "TimeZone": "+00:00",
+      "Operator": "Big Oil",
+      "StatusWell": "namespace:reference-data--WellStatus:abandoned:",
+      "PurposeWell": "namespace:reference-data--WellPurpose:unknown:",
+      "FluidWell": "namespace:reference-data--WellFluid:oil:",
+      "DirectionWell": "namespace:reference-data--WellDirection:huffnpuff:",
+      "GroundElevation": 982.98,
+      "WellDatum": [
+        {
+          "VerticalMeasurementID": "KB",
+          "VerticalMeasurement": 9.144000000000005,
+          "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:Elevation:",
+          "VerticalMeasurementDescription": "RKB"
+        },
+        {
+          "VerticalMeasurementID": "SL",
+          "VerticalMeasurementDescription": "Mean Sea Level"
+        },
+        {
+          "VerticalMeasurementID": "GL",
+          "VerticalMeasurement": 982.98,
+          "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:Elevation:",
+          "VerticalMeasurementDescription": "Ground Level"
+        }
+      ],
+      "WellLocation": [
+        {
+          "Coordinates": [
+            {
+              "y": 32.123457532416346,
+              "x": -103.98126039256375
+            }
+          ]
+        },
+        {
+          "Coordinates": [
+            {
+              "x": 870696.75,
+              "y": 912081.0
+            }
+          ]
+        },
+        {
+          "Coordinates": [
+            {
+              "y": 32.12358147091861,
+              "x": -103.98174563044829
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+### Appendix C.3.2 WellPlanningWellbore Side-Car Example
+
+This side-car data type contains the WellPlanning specific information for a Wellbore. In this case, it is the
+additional data for the Wellbore that is not available from the main OSDU Wellbore master-data Group Type. This includes
+links to the Definitive Trajectory, SurveyProgram, Targets, WellboreGeometry and the PPFGDataset for the job.
+
+<details>
+
+<summary markdown="span">Example of .json schema record of <code>osdu:wks:WellPlanningWellbore:1.0.0</code> side-car data type containing the additional data for planning a wellbore:</summary>
+
+<OsduImportJSON>[`osdu:wks:WellPlanningWellbore:1.0.0` side-car, Full record](../../Examples/WorkedExamples/WellPlanning/master-data/WellPlanningWellbore.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:planned:",
+    "WellboreID": "namespace:master-data--Wellbore:bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454816654",
+    "WellPlanningWellID": "namespace:master-data--WellPlanningWell:wp_well_920c7e6d-1e9f-496d-ba4f-fe5bf5503d57:1635454816060",
+    "SurveyProgramIDs": [
+      "namespace:master-data--SurveyProgram:sp_4b44b41a-6373-5373-8971-e16c99ec34f0:1635454828206"
+    ],
+    "TargetID": "namespace:master-data--GeometricTargetSet:056af576-8040-4ef9-9c88-f933f02a753a:1635454828841",
+    "WellboreMarkerSetID": "namespace:work-product-component--WellboreMarkerSet:019bf7c3-feb9-49e9-afb5-aa88a7175f3f:1635454827754",
+    "PPFGDatasetID": "namespace:work-product-component--PPFGDataset:ppfg_bfa6c73d-4b12-4980-be91-80ce7cdb3291:1635454829421"
+  }
+}
+```
+
+</details>
+
+## Appendix C.4 Master Data
+
+All **master-data** Group Type include `AbstractMaster` schema fragment.
+
+In a Proposal Excel workbook, select `master-data` in the Group Type pull down menu:
+
+![MasterDataGroupType.png](Illustrations/10/MasterDataGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "L15-FA-103" Well (which Group Type is master-data) containing <code>AbstractMaster</code> schema fragment:</summary>
+
+<OsduImportJSON>[Well.8816, Full record](../../Examples/WorkedExamples/WellboreTrajectory/master-data/Well.8816.2.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Source": "TNO",
+    "NameAliases": [
+      {
+        "AliasName": "L15-FA-103",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:WELL_NAME:"
+      },
+      {
+        "AliasName": "8816",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:UWI:"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:Netherlands:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:Country:"
+      },
+      {
+        "GeoPoliticalEntityID": "partition-id:master-data--GeoPoliticalEntity:L15:",
+        "GeoTypeID": "partition-id:reference-data--GeoPoliticalEntityType:BlockID:"
+      }
+    ],
+    "SpatialLocation": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1133:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031001\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * DMA-mean / UTM zone 31N [23031,1133]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1133\"},\"name\":\"ED_1950_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-87.0],PARAMETER[\\\"Y_Axis_Translation\\\",-98.0],PARAMETER[\\\"Z_Axis_Translation\\\",-121.0],AUTHORITY[\\\"EPSG\\\",1133]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPoint",
+              "coordinates": [
+                622011.96,
+                5910706.37
+              ]
+            }
+          }
+        ]
+      },
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                4.83073672457101,
+                53.32956038067355
+              ]
+            },
+            "properties": {}
+          }
+        ]
+      },
+      "AppliedOperations": [
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_1; 1 points successfully transformed"
+      ]
+    },
+    "FacilityID": "L15-FA-103",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:Well:",
+    "FacilityOperators": [
+      {
+        "FacilityOperatorOrganisationID": "partition-id:master-data--Organisation:NAM:"
+      }
+    ],
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:OFF:",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Technisch%20mislukt%20en%20sidetracked:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:SPUD:",
+        "EffectiveDateTime": "1992-10-04T00:00:00"
+      },
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:DRILLING%20FINISH:",
+        "EffectiveDateTime": "1992-11-06T00:00:00"
+      }
+    ],
+    "DefaultVerticalMeasurementID": "Rotary Table",
+    "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "Rotary Table",
+        "VerticalMeasurement": 42.51,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractMaster:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractMaster.1.0.0.md#table-of-abstract-master-properties-version-100).
+
+## Appendix C.5 Work Product Component
+
+All **work-product-component** Group Type include `AbstractWorkProductComponent` and `AbstractWPCGroupType` schema
+fragments.
+
+In a Proposal Excel workbook, select `work-product-component` in the Group Type pull down menu:
+
+![WorkProductComponentGroupType.png](Illustrations/10/WorkProductComponentGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of WellboreMarkerSetVerticalReferenceExplicit (which Group Type is work-product-component) containing <code>AbstractWorkProductComponent</code> schema fragment:</summary>
+
+<OsduImportJSON>[WellboreMarkerSetVerticalReferenceExplicit, Full record](../../Examples/WorkedExamples/_Guide/WellboreMarkerSetVerticalReferenceExplicit.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreID": "partition-id:master-data--Wellbore:AB1234-1:",
+    "VerticalMeasurement": {
+      "VerticalMeasurement": 80.0,
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
+      "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
+      "VerticalReferenceID": "GL-Original"
+    },
+    "Markers": [
+      {
+        "MarkerName": "OWC",
+        "MarkerMeasuredDepth": 12115.2
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractWorkProductComponent:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractWorkProductComponent.1.0.0.md#table-of-abstractworkproductcomponent-properties-version-100)
+.
+
+<details>
+
+<summary markdown="span">Example of .json schema record of WellboreTrajectory.8816.raw (which Group Type is work-product-component) containing <code>AbstractWPCGroupType</code> schema fragment:</summary>
+
+<OsduImportJSON>[WellboreTrajectory.8816.raw, Full record](../../Examples/WorkedExamples/WellboreTrajectory/work-product-component/WellboreTrajectory.8816.raw.1.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Name": "8816.csv",
+    "Description": "Wellbore Trajectory; the column with name HorizontalCRS contains the EPSG code for the 'grid', in which the column Azimuth is computed.",
+    "Datasets": [
+      "partition-id:dataset--File.Generic.CSV:7dee8cae-886a-4c68-b520-4eb26546e0cb:"
+    ],
+    "WellboreID": "partition-id:master-data--Wellbore:8816:",
+    "TopDepthMeasuredDepth": 22.0,
+    "BaseDepthMeasuredDepth": 2790.0,
+    "AzimuthReferenceType": "partition-id:reference-data--AzimuthReferenceType:GridNorth:",
+    "ProjectedCRSID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23095_EPSG::1133:",
+    "VerticalMeasurement": {},
+    "AvailableTrajectoryStationProperties": [
+      {
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:MD:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "Name": "MeasuredDepth"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:AzimuthGN:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
+        "Name": "Azimuth"
+      },
+      {
+        "TrajectoryStationPropertyTypeID": "partition-id:reference-data--TrajectoryStationPropertyType:Inclination:",
+        "StationPropertyUnitID": "partition-id:reference-data--UnitOfMeasure:dega:",
+        "Name": "Inclination"
+      },
+      {
+        "Name": "UWBI"
+      },
+      {
+        "Name": "AzimuthReference"
+      },
+      {
+        "Name": "HorizontalCRS"
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractWPCGroupType:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md#table-of-abstractwpcgrouptype-properties-version-100).
+
+### Appendix C.5.1 work-product-component/Activity
+
+In a Proposal Excel workbook, select `work-product-component/Activity` in the Group Type pull down menu:
+
+![WorkProductComponentActivityGroupType.png](Illustrations/10/WorkProductComponentActivityGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of Activity:Simple (which Group Type is work-product-component/Activity) containing <code>AbstractWPCActivity</code> schema fragment:</summary>
+
+<OsduImportJSON>[Activity:Simple, Full record](../../Examples/WorkedExamples/Activity/Activity_Simple.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Source": "Made-up Example",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "IsExtendedLoad": false,
+    "IsDiscoverable": true,
+    "Name": "Volume Above Contact Computation Activity",
+    "Description": "Example activity record demonstrating the 'compute volume above contact'.",
+    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "LineageAssertions": [
+      {
+        "ID": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
+      }
+    ],
+    "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
+    "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "Parameters": [
+      {
+        "Title": "Horizon Above Contact",
+        "Selection": "Selected by end-user",
+        "DataObjectParameter": "namespace:work-product-component--SeismicHorizon:H1-4ed87e4f-9919-4011-aa39-499953051cce:",
+        "ParameterKindID": "namespace:reference-data--ParameterKind:DataObject:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:"
+      },
+      {
+        "Title": "Contact Depth",
+        "Selection": "Selected by end-user",
+        "DataQuantityParameter": 1500.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Input:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m:"
+      },
+      {
+        "Title": "Volume above Contact",
+        "Selection": "Computed by the process",
+        "DataQuantityParameter": 8200.0,
+        "ParameterKindID": "namespace:reference-data--ParameterKind:Double:",
+        "ParameterRoleID": "namespace:reference-data--ParameterRole:Output:",
+        "DataQuantityParameterUOMID": "namespace:reference-data--UnitOfMeasure:m3:"
+      }
+    ],
+    "PriorActivityIDs": [
+      "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractWPCActivity:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractWPCActivity.1.0.0.md#table-of-abstractwpcactivity-properties-version-100).
+
+## Appendix C.6 Reference Data
+
+All **reference-data** Group Type include `AbstractReferenceType` schema fragment.
+
+In a Proposal Excel workbook, select `reference-data` in the Group Type pull down menu:
+
+![ReferenceDataGroupType.png](Illustrations/10/ReferenceDataGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "Phanerozoic Eon" chronostratigraphic unit (which Group Type is reference-data) containing <code>AbstractReferenceType</code> schema fragment:</summary>
+
+<OsduImportJSON>[ChronoStratigraphy:Phanerozoic, Full record](../../Examples/WorkedExamples/ChronoStratigraphy/records/Phanerozoic.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Name": "Phanerozoic",
+    "NameAlias": [
+      {
+        "AliasName": "Phanerozoic",
+        "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:UniqueIdentifier:",
+        "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:ICS:"
+      }
+    ],
+    "Description": "The Phanerozoic Eon [541.0-0.0]",
+    "Code": "Phanerozoic",
+    "AttributionAuthority": "ICS https://stratigraphy.org",
+    "AttributionPublication": "https://github.com/CSIRO-enviro-informatics/interactive-geological-timescale/tree/master/src/assets",
+    "AgeBegin": 541,
+    "AgeEnd": 0,
+    "ChildCodes": [
+      "Phanerozoic.Cenozoic",
+      "Phanerozoic.Mesozoic",
+      "Phanerozoic.Paleozoic"
+    ],
+    "Colour": "#A1D4E2",
+    "StratigraphicColumnRankUnitTypeID": "{{NAMESPACE}}:reference-data--StratigraphicColumnRankUnitType:Chronostratigraphic.Eonothem:",
+    "ParentIDs": [],
+    "Source": "Workbook Authoring/ChronoStratigraphy.1.0.0.xlsx; commit SHA 4aad0c73."
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractReferenceType:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractReferenceType.1.0.0.md#table-of-abstractreferencetype-properties-version-100).
+
+## Appendix C.7 Dataset
+
+All **dataset** Group Type include `AbstractDataset` schema fragment.
+
+In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
+
+![DatasetGroupType.png](Illustrations/10/DatasetGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "Dataset X221/15" CSV file (which Group Type is dataset) containing <code>AbstractDataset</code> schema fragment:</summary>
+
+<OsduImportJSON>[Dataset X221/15 CSV file, Full record](../../Examples/dataset/File.Image.PNG.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "Name": "Dataset X221/15",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "13245217273",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/1000.witsml",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/1000.witsml",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "1000.witsml",
+        "FileSize": "95463",
+        "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:application%2Fgeo%2Bjson:",
+        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+        "ChecksumAlgorithm": "SHA-256"
+      }
+    },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractDataset:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractDataset.1.0.0.md#table-of-abstractdataset-properties-version-100).
+
+Depending on whether the dataset is a File or a FileCollection (set of files), properties from respective
+dataset-specific schema fragment will also be included, which are provided below as examples.
+
+### Appendix C.7.1 dataset/File
+
+In a Proposal Excel workbook, select `dataset/File` in the Group Type pull down menu:
+
+![DatasetFileGroupType.png](Illustrations/10/DatasetFileGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "NPD-LithoChartNorthSea" PNG image file (which Group Type is dataset/File) containing <code>AbstractFile</code> schema fragment:</summary>
+
+<OsduImportJSON>[NPD-LithoChartNorthSea PNG image file, Full record](../../Examples/WorkedExamples/GeoReferencedImage/dataset/File.Image.PNG-Example.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
+    "Name": "NPD-LithoChartNorthSea",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "13245217273",
+    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:Image.PNG:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileSourceInfo": {
+        "FileSource": "s3://default_bucket/r1/data/provided/documents/geo-referenced-curtains/NPD-LithoChartNorthSea.png",
+        "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/geo-referenced-curtains/NPD-LithoChartNorthSea.png",
+        "PreloadFileCreateUser": "somebody@acme.org",
+        "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+        "PreloadFileModifyUser": "somebody.else@acme.org",
+        "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+        "Name": "NPD-LithoChartNorthSea.png",
+        "FileSize": "95463",
+        "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:image%2Fpng:",
+        "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+        "ChecksumAlgorithm": "SHA-256"
+      }
+    },
+    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractFile:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractFile.1.0.0.md#table-of-abstractfile-properties-version-100).
+
+### Appendix C.7.2 dataset/FileCollection
+
+In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type pull down menu:
+
+![DatasetFileCollectionGroupType.png](Illustrations/10/DatasetFileCollectionGroupType.png)
+
+<details>
+
+<summary markdown="span">Example of .json schema record of "Dataset X221/15" with multiple Bluware OpenVDS files (which Group Type is dataset/FileCollection) containing <code>AbstractFileCollection</code> schema fragment:</summary>
+
+<OsduImportJSON>[Dataset X221/15 with multiple Bluware OpenVDS file collection, Full record](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "Name": "Dataset X221/15",
+    "Description": "As originally delivered by ACME.com.",
+    "TotalSize": "13245217273",
+    "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
+    "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
+    "Endian": "BIG",
+    "DatasetProperties": {
+      "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
+      "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
+      "FileSourceInfos": [
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+          "Name": "vds-file-1",
+          "PreloadFileCreateUser": "somebody@acme.org",
+          "PreloadFileCreateDate": "2019-12-16T11:46:20.163Z",
+          "PreloadFileModifyUser": "somebody.else@acme.org",
+          "PreloadFileModifyDate": "2019-12-20T17:20:05.356Z",
+          "FileSize": "439452464",
+          "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+          "ChecksumAlgorithm": "MD5"
+        },
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-2",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-2",
+          "Name": "vds-file-2",
+          "PreloadFileCreateUser": "somebody@acme.org",
+          "PreloadFileCreateDate": "2019-12-16T11:50:40.321Z",
+          "PreloadFileModifyUser": "somebody.else@acme.org",
+          "PreloadFileModifyDate": "2019-12-20T17:59:03.456Z",
+          "FileSize": "433645463",
+          "Checksum": "204e9800998ecf8427ed41d8cd98f00b",
+          "ChecksumAlgorithm": "MD5"
+        }
+      ],
+      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "ImportTimeStamp": "2020-12-16T11:52:24.477Z",
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+A complete list of `osdu:wks:AbstractFileCollection:1.0.0` Properties (Version 1.0.0) can be found
+at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfilecollection-properties-version-100).
+
+---
+
+## Links
+
+1. Return to the [Beginning of the Chapter](#TOC)
+2. [Schema Usage Guide Table of Contents](../README.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

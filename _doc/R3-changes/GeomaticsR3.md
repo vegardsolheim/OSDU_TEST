@@ -126,7 +126,7 @@ The Geodesy API supports
 The current Geodesy API (powered by [Apache SIS](https://sis.apache.org/))
 consumes the "complete, self-contained, persistable reference strings" 
 containing ESRI WKT. It is independent of the CRS catalog until the
-WKT translation issues are resolved, see [Coupling to Geodetic API](#coupling_to_geodetic_api).
+WKT translation issues are resolved, see [Coupling to Geodetic API](#coupling-to-geodetic-api).
 
 ## Capabilities
 The API offers

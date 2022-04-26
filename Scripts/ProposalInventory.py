@@ -12,6 +12,10 @@ class ProposalInventory(object):
         pass
 
     @staticmethod
+    def reset():
+        ProposalInventory.PROPOSALS = None
+
+    @staticmethod
     def get_proposal(folder: str, entity: str) -> Union[str, None]:
         if ProposalInventory.PROPOSALS is None:
             ProposalInventory.PROPOSALS = ProposalInventory.__create_proposal_dictionary()
@@ -20,7 +24,7 @@ class ProposalInventory(object):
 
     @staticmethod
     def __create_proposal_dictionary() -> dict:
-        result = dict()
+        result = {}
         for path in ProposalInventory.__get_all_proposals():
             directory = os.path.dirname(path)
             base_name = os.path.basename(path)
@@ -33,7 +37,7 @@ class ProposalInventory(object):
     def __get_all_proposals():
         paths = Utility.find_files(Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT,
                                    search_expression='*' + Constants.EXCEL_EXTENSION)  # all .xlsx
-        proposals = list()
+        proposals = []
         for path in paths:
             entity = os.path.basename(path).replace(Constants.EXCEL_EXTENSION, '')
             if not Constants.skip_this(entity):

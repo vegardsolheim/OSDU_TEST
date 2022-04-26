@@ -41,12 +41,12 @@ The usage of explicit schema fragments is motivated by
    would be possible to combine a BasinID with a PlayTypeID.
 
 ## E-R for `AbstractGeoContext`
-![E-R AbstractGeoContext](../../E-R/reference-data/AbstractGeoContext.png)
+![E-R AbstractGeoContext](../../E-R/_diagrams/abstract/AbstractGeoContext.1.0.0.png)
 
 ## Usage
 The `SeismicTraceData` entity definition
 ([schema](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json), 
-[markdown](../../E-R/work-product-component/SeismicTraceData.md))
+[markdown](../../E-R/work-product-component/SeismicTraceData.1.0.0.md))
 has been prepared as example:
 
 ```json

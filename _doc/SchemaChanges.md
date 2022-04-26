@@ -29,7 +29,7 @@ Changes to the values (text) of the following JSON tags:
 1. `pattern`
 1. `$id`
 1. `$comment`
-1. any JSON extension tag starting with `x-osdu` 
+1. any JSON extension tag starting with `x-osdu`, **except `x-osdu-indexing`, which is generally regarded as a breaking change**.
 
 ## Permitted Changes for MINOR Version Increments
 

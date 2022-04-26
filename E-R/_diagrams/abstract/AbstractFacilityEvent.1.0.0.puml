@@ -20,6 +20,10 @@ package "AbstractFacilityEvent.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractFacilityEvent" <<abstract>>
    note top of "AbstractFacilityEvent" : Class evaluated\nin this E-R diagram
+   class "FacilityEventType" <<reference-data>>
+   "AbstractFacilityEvent" --> "1" "FacilityEventType" : "FacilityEventTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "FacilityEventType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

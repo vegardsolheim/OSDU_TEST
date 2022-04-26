@@ -28,6 +28,8 @@
   },
   "meta": [],
   "data": {
+    "Name": "Seismic Depth Conversion",
+    "Description": "A template for a seismic depth conversion work-step.",
     "Source": "Ian Adams, Shell",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
     "VersionCreationReason": "Demonstrate workflow design",

@@ -24,6 +24,13 @@ abstract class "AbstractBusinessRule" <<abstract>>
    "AbstractBusinessRule" --> "*" "QualityDataRuleSet" : "DataRuleSets[].DataRuleSetID"
    class "QualityDataRule" <<reference-data>>
    "QualityDataRuleSet" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "QualityDataRule" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
+   class "DataRulePurposeType" <<reference-data>>
+   "QualityDataRuleSet" --> "*" "DataRulePurposeType" : "DataRules[].DataRulePurposeClass"
+   "DataRulePurposeType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractBusinessRule" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

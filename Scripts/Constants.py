@@ -29,6 +29,9 @@ class Constants(object):
     TITLE = 'title'
     DESCRIPTION = 'description'
     ENUM = 'enum'
+    NAME = 'name'
+    VERSION = 'version'
+    GROUP = 'group'
     #
     JSON_EXTENSION = '.json'
     EXCEL_EXTENSION = '.xlsx'
@@ -43,6 +46,7 @@ class Constants(object):
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
+    MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
@@ -68,9 +72,13 @@ class Constants(object):
         'nested',
         'nested-allOf'
     ]
+    MIXED_GROUP_TYPES = 'Entity-derived group-type'
     SIDE_CAR = 'SideCar'
     NO_SYSTEM_PROPERTIES_GROUP_TYPES = ['abstract', 'manifest', 'data-collection']  # they are NOT group-types!
     GENERIC = 'Generic'
+    MASTER_DATA_GROUP_TYPE = GROUP_TYPES[0]
+    WP_GROUP_TYPE = GROUP_TYPES[1]
+    WPC_GROUP_TYPE = GROUP_TYPES[2]
     REFERENCE_DATA_GROUP_TYPE = GROUP_TYPES[3]  # watch that reference-data stays
     DATASET_DATA_GROUP_TYPE = GROUP_TYPES[5]  # watch that dataset stays
     TYPE_GROUP_TYPE = GROUP_TYPES[6]
@@ -81,6 +89,7 @@ class Constants(object):
     ANY_GROUP = 'any-group-type'
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
+    SUPERSEDED_BY = 'superseded_by'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'
@@ -113,12 +122,14 @@ class Constants(object):
     ANY_RECORD_ID_PATTERN = ':'.join([SRN_NAMESPACE_PREFIX_P, ANY_ENTITY_PATTERN, ANY_PATTERN, ANY_VERSION_OR_NONE])
     GROUP_TYPE_LABEL = 'GroupType'
     ENTITY_TYPE_LABEL = 'EntityType'
+    SIDE_CAR_TO_REF = 'SideCarToPropertyName'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
                         DESCRIPTION: "The data block containing the kind-specific payload. The actual schema "
                                      "is defined by the 'kind', resolvable via the Schema Service."}
+    DEPRECATED = 'DEPRECATED'
     # Manifest constants
     LEGAL_TAGS = ['{{LEGAL_TAG}}']
     OTHER_RELEVANT_COUNTRIES = [
@@ -145,6 +156,7 @@ class Constants(object):
     OSDU_ATTRIBUTION_PUBLICATION = 'x-osdu-attribution-publication'
     OSDU_ATTRIBUTION_REVISION = 'x-osdu-attribution-revision'
     OSDU_EXISTING_STANDARD = 'x-osdu-existing-standard'
+    OSDU_VIRTUAL_PROPERTIES = 'x-osdu-virtual-properties'
     X_GOVERNANCE_MODEL = 'x-osdu-governance-model'
     X_GOVERNANCE_AUTHORITIES = 'x-osdu-governance-authorities'
     X_NATURAL_KEY = 'x-osdu-natural-key'
@@ -152,6 +164,7 @@ class Constants(object):
     X_INHERITING_FROM = 'x-osdu-inheriting-from-kind'
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
+    ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
     ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
                     'AbstractProjectActivity': 'Activity',
                     'AbstractReferenceType': 'ReferenceType',
@@ -167,12 +180,32 @@ class Constants(object):
     SCHEMA_STATUS_PUBLISHED = 'PUBLISHED'
     SCHEMA_STATUS_DEVELOPMENT = 'DEVELOPMENT'
     COL_SEP = '|'
+    MASTER_DATA_FACILITY = 'master-data/Facility'
+    MASTER_DATA_PROJECT = 'master-data/Project'
+    MASTER_DATA_SIDE_CAR = 'master-data/SideCar'
+    VIRTUAL_DEFAULT_NAME = 'data.VirtualProperties.DefaultName'
+    VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
+    VIRTUAL_PRIORITY = 'priority'
+    PATH = 'path'
+    # frequently used
+    TOC_ANCHOR = '<a name="TOC"></a>'
+    BACK_TO_TOC = '[Back to TOC](#TOC)'
+
+    @staticmethod
+    def create_virtual_property_structure(p_type: str, priority: list) -> dict:
+        return {Constants.TYPE: p_type, Constants.VIRTUAL_PRIORITY: priority}
+
+    @staticmethod
+    def parse_virtual_property_dict(v_property: dict) -> Tuple[str, list]:
+        if not isinstance(v_property, dict):
+            return Constants.OBJECT, []
+        p_type = v_property.get(Constants.TYPE, Constants.OBJECT)
+        priorities = v_property.get(Constants.VIRTUAL_PRIORITY, [])
+        return p_type, priorities
 
     @staticmethod
     def skip_this(entity: str) -> bool:
-        if entity.startswith('ProposalTest') or entity == 'SchemaStatus':
-            return True
-        return False
+        return bool(entity.startswith('ProposalTest') or entity == 'SchemaStatus')
 
     @staticmethod
     def create_pattern(group_type: str, entity_type: str) -> str:
@@ -195,8 +228,8 @@ class Constants(object):
 
     @staticmethod
     def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
-        group_types = list()
-        entity_types = list()
+        group_types = []
+        entity_types = []
         if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN or \
                 in_pattern == Constants.ANY_KIND_PATTERN_OPT_SEMVER:
             return group_types, entity_types
@@ -205,7 +238,7 @@ class Constants(object):
             entity_types.append(Constants.ANY_OBJECT)
             return group_types, entity_types
         pattern = Constants.__remove_standard_elements(in_pattern)
-        if pattern != in_pattern and pattern != Constants.ANY_KIND_PATTERN:
+        if pattern not in [in_pattern, Constants.ANY_KIND_PATTERN]:
             if pattern.startswith('(') and pattern.endswith(')'):
                 pattern = pattern.replace('(', '').replace(')', '')
                 for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
@@ -223,17 +256,11 @@ class Constants(object):
     @staticmethod
     def __force_equal_length(group_types: list, entity_types: list) -> Tuple[list, list]:
         if len(group_types) < len(entity_types):
-            if len(group_types) == 0:
-                g = Constants.ANY_GROUP
-            else:
-                g = group_types[0]
+            g = group_types[0] if group_types else Constants.ANY_GROUP
             group_types.clear()
             group_types = [g] * len(entity_types)
         else:
-            if len(entity_types) == 0:
-                e = Constants.ANY_OBJECT
-            else:
-                e = entity_types[0]
+            e = entity_types[0] if entity_types else Constants.ANY_OBJECT
             entity_types.clear()
             entity_types = [e] * len(group_types)
         return group_types, entity_types
@@ -242,28 +269,33 @@ class Constants(object):
     def __remove_standard_elements(pattern: str) -> str:
         if Constants.SURROGATE_KEY in pattern:  # SURROGATE_KEY  '(surrogate-key:.+|'
             pattern = pattern.replace(Constants.SURROGATE_KEY, '').replace(')$', '$')
-        pattern = pattern.replace(Constants.SRN_NAMESPACE_PREFIX_P + ':', '').replace(
-            ':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
+        pattern = pattern.replace(
+            f'{Constants.SRN_NAMESPACE_PREFIX_P}:', ''
+        ).replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
+
         return pattern
 
     @staticmethod
     def __handle_wildcards(entity_type: str, part: int) -> str:
         any_values = [Constants.ANY_GROUP, Constants.ANY_OBJECT]
         element = entity_type.split(Constants.SLASH_SEPARATOR)[part]
-        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION_OR_NONE, '')
-        element = element.replace(':' + Constants.ANY_PATTERN + ':' + Constants.ANY_VERSION, '')
+        element = element.replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION_OR_NONE}', '')
+        element = element.replace(f':{Constants.ANY_PATTERN}:{Constants.ANY_VERSION}', '')
         element = element.replace(Constants.ANY_GROUP_ENTITY_PATTERN_PREFIX, Constants.WILDCARD)
         element = element.replace(Constants.ANY_GROUP_PATTERN, any_values[part])
         return element
 
     @staticmethod
     def __split_group_or_entity_options(pattern: str, part: int) -> list:
-        items = list()
+        items = []
         pattern = pattern.split(Constants.SLASH_SEPARATOR)[part]
         if pattern.startswith('(') and pattern.endswith(')'):
             pattern = pattern.replace('(', '').replace(')', '')
-            for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR):
-                items.append(Constants.__handle_wildcards(item, part))
+            items.extend(
+                Constants.__handle_wildcards(item, part)
+                for item in pattern.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+            )
+
         else:
             items.append(Constants.__handle_wildcards(pattern, part))
         return items
@@ -272,25 +304,17 @@ class Constants(object):
     def de_multiplex(group_type: str, entity_type: str) -> str:
         ng = group_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
         ne = entity_type.count(Constants.WORKBOOK_ARRAY_SEPARATOR)
-        if ng > 0 or ne > 0:
-            options = list()
-            n = max(ng, ne) + 1
-            lg = group_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
-            le = entity_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
-            for i in range(0, n):
-                if i >= len(lg):
-                    g = lg[-1]
-                else:
-                    g = lg[i]
-                if i >= len(le):
-                    e = le[-1]
-                else:
-                    e = le[i]
-                options.append(g + Constants.SLASH_SEPARATOR + e)
-            result = '({})'.format(Constants.WORKBOOK_ARRAY_SEPARATOR.join(options))
-        else:
-            result = group_type + Constants.SLASH_SEPARATOR + entity_type
-        return result
+        if ng <= 0 and ne <= 0:
+            return group_type + Constants.SLASH_SEPARATOR + entity_type
+        options = []
+        n = max(ng, ne) + 1
+        lg = group_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        le = entity_type.split(Constants.WORKBOOK_ARRAY_SEPARATOR)
+        for i in range(n):
+            g = lg[-1] if i >= len(lg) else lg[i]
+            e = le[-1] if i >= len(le) else le[i]
+            options.append(g + Constants.SLASH_SEPARATOR + e)
+        return f'({Constants.WORKBOOK_ARRAY_SEPARATOR.join(options)})'
 
     @staticmethod
     def create_dollar_ref(group_type, entity_type):
@@ -302,15 +326,15 @@ class Constants(object):
         decoration = None
         groups, entities = Constants.unpack_pattern(pattern)
         if len(groups) > 0 and len(entities) > 0:
-            decoration = list()
+            decoration = []
             for i, entity in enumerate(entities):  # the arrays have the same length
-                element = dict()
+                element = {}
                 group_type = groups[i]
                 if group_type != Constants.ANY_GROUP:
                     element[Constants.GROUP_TYPE_LABEL] = group_type
                     if entity != Constants.ANY_OBJECT:
                         element[Constants.ENTITY_TYPE_LABEL] = entity
-                if len(element) > 0:
+                if element:
                     decoration.append(copy.deepcopy(element))
         return decoration
 
@@ -321,9 +345,7 @@ class Constants(object):
     @staticmethod
     def formatted_comma_separated_list(schema: dict) -> str:
         if Constants.X_SUPPORTED_FORMATS in schema:
-            formats = list()
-            for fmt in schema[Constants.X_SUPPORTED_FORMATS]:
-                formats.append('`{}`'.format(fmt))
+            formats = [f'`{fmt}`' for fmt in schema[Constants.X_SUPPORTED_FORMATS]]
             return ', '.join(formats)
         return ''
 
@@ -342,8 +364,28 @@ class Constants(object):
         try:
             kind = schema[Constants.X_SCHEMA_SOURCE]
             if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
-                group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-                return group
+                return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def get_entity_type(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
+                return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1]
+            else:
+                return kind.split(':')[2]
+        except KeyError:
+            pass
+        return ''
+
+    @staticmethod
+    def get_semantic_version(schema: dict) -> str:
+        try:
+            kind = schema[Constants.X_SCHEMA_SOURCE]
+            return kind.split(':')[3]
         except KeyError:
             pass
         return ''
@@ -380,8 +422,8 @@ class Constants(object):
         try:
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
-            generic = '{}:{}:{}{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, group,
-                                          Constants.SEPARATOR_UNESCAPED)
+            generic = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{group}{Constants.SEPARATOR_UNESCAPED}'
+
             generic += Constants.get_generic_entity_name_for_group_type(group)
             if Constants.is_storage_kind(schema) and not kind.startswith(generic):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
@@ -400,8 +442,5 @@ class Constants(object):
 
     @staticmethod
     def entity_name_from_entity_version(entity_version: str) -> str:
-        result = entity_version
         parts = entity_version.split('.')
-        if len(parts) > 3:
-            result = '.'.join(parts[:-3])
-        return result
+        return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version

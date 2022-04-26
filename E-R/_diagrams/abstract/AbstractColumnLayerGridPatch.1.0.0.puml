@@ -1,0 +1,45 @@
+@startuml
+skinparam class {
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<Survey>> LightSkyBlue
+    BackgroundColor<<Dataset>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    packageStyle rectangle
+}
+package "AbstractColumnLayerGridPatch.1.0.0 Entity" <<rectangle>>
+{
+abstract class "AbstractColumnLayerGridPatch" <<abstract>>
+   note top of "AbstractColumnLayerGridPatch" : Class evaluated\nin this E-R diagram
+   class "KDirectionType" <<reference-data>>
+   "AbstractColumnLayerGridPatch" --> "1" "KDirectionType" : "KDirectionID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "KDirectionType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "PillarShapeType" <<reference-data>>
+   "AbstractColumnLayerGridPatch" --> "1" "PillarShapeType" : "PillarShapeID"
+   "PillarShapeType" *-- "1" "AbstractReferenceType" : "allOf"
+}
+package "Legend"  <<rectangle>> #EEEEEE {
+   abstract class "Super Type" <<Abstraction>>
+   class MasterDataEntity <<master-data>>
+   class WorkProductComponent <<work-product-component>>
+   abstract class AbstractEntity <<abstract>>
+   "Super Type" <|-- MasterDataEntity
+   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
+   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
+   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
+   class UnspecifiedEntity <<any-group-type>>
+   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
+   class ReferenceEntity << reference-data >>
+   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+}
+@enduml

@@ -29,7 +29,19 @@
   "ancestry": {
     "parents": []
   },
-  "meta": [],
+  "meta": [
+    {
+      "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "ParameterTypeDefaultValueQuantity",
+        "ParameterTypeMaximumValueQuantity",
+        "ParameterTypeMinimumValueQuantity"
+      ]
+    }
+  ],
   "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
@@ -40,6 +52,7 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Example Name",
     "NameAlias": [
       {
@@ -57,6 +70,7 @@
     "AttributionAuthority": "Example AttributionAuthority",
     "AttributionPublication": "Example AttributionPublication",
     "AttributionRevision": "Example AttributionRevision",
+    "CommitDate": "2021-02-08T21:36:40-05:00",
     "QuantityTypeID": "namespace:reference-data--UnitQuantity:API%20neutron:",
     "DefaultUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
     "ParameterTypeDefaultValueQuantity": 12345.6,

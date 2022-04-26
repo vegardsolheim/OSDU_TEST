@@ -20,6 +20,13 @@ package "AbstractDataset.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractDataset" <<abstract>>
    note top of "AbstractDataset" : Class evaluated\nin this E-R diagram
+   class "EncodingFormatType" <<reference-data>>
+   "AbstractDataset" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "EncodingFormatType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "SchemaFormatType" <<reference-data>>
+   "AbstractDataset" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
+   "SchemaFormatType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

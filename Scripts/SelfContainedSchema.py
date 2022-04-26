@@ -13,7 +13,7 @@ class SelfContainedSchema(object):
         self.dependencies = Utility.load_json(dp)
         self.fragments = fragments
         self.schema = schema
-        self.definitions = dict()
+        self.definitions = {}
 
     def create(self) -> dict:
         schema = self.__clean(self.schema, is_main=True)
@@ -48,7 +48,7 @@ class SelfContainedSchema(object):
     def __check_for_anonymous_objects(self, schema: dict, key: str):
         typ = schema.get(Constants.TYPE, '')
         title = schema.get(Constants.TITLE)
-        all_any_one_of = key in ['allOf', 'anyOf', 'oneOf']
+        all_any_one_of = key in {'allOf', 'anyOf', 'oneOf'}
         if typ == Constants.OBJECT and title is None and all_any_one_of and len(schema) > 1:
             keys = list(schema.keys())
             keys.extend(schema.get(Constants.PROPERTIES, dict()).keys())

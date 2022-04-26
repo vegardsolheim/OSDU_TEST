@@ -20,6 +20,10 @@ package "AbstractFacilityState.1.0.0 Entity" <<rectangle>>
 {
 abstract class "AbstractFacilityState" <<abstract>>
    note top of "AbstractFacilityState" : Class evaluated\nin this E-R diagram
+   class "FacilityStateType" <<reference-data>>
+   "AbstractFacilityState" --> "1" "FacilityStateType" : "FacilityStateTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "FacilityStateType" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

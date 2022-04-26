@@ -27,18 +27,24 @@
   "meta": [],
   "data": {
     "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:ExampleSchemaFormatType:",
-    "FileSize": 3859233985032,
+    "TotalSize": "3859233985032",
     "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ExampleEncodingFormatType:",
     "Endian": "BIG",
-    "LossyCompressionIndicator": true,
-    "CompressionMethodTypeID": "partition-id:reference-data/CompressionMethodType:ExampleCompressionMethodType:",
-    "CompressionLevel": 12345.6,
-    "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
     "VectorHeaderMapping": [],
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
       "IndexFilePath": "s3://default_bucket/opendes/data/vds-dataset/vds-dataset.index",
-      "FileSourceInfos": []
+      "FileSourceInfos": [
+        {
+          "FileSource": "s3://default_bucket/opendes/data/vds-dataset/vds-file-1",
+          "PreloadFilePath": "s3://staging-area/r7/raw-data/provided/documents/vds-file-1",
+          "Name": "vds-file-1",
+          "FileSize": "3859233985032",
+          "Checksum": "d41d8cd98f00b204e9800998ecf8427e",
+          "ChecksumAlgorithm": "MD5"
+        }
+      ],
+      "Checksum": "d41d8cd98f00b204e9800998ecf8427e"
     },
     "ExtensionProperties": {}
   }

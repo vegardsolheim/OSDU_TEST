@@ -7,18 +7,29 @@
 @startuml
 
 actor "Schema\nAuthor" as author
+collections "Proposal\nWorkbook" as proposal
 collections "Authoring\nSchema" as raw
 collections "schema\ntemplate" as template
 collections "abstract\nresources" as resources
 actor "OSDU schema\ncomposer" as composer
 collections "Generated\nSchema" as schema
 database "Dependencies\nRelationships" as dependencies
+database "Reference Values\nRepository" as ref_repo
 
 activate composer
-author --> composer : invoke script\n without argument (=all) single, or\n with -e AuthoringSchemaName (=single)
+author --> composer : invoke script\n use -h for available options
 
 loop over entities
-    composer --> raw : load raw schema
+    composer --> proposal : if one exists:\nParse the Excel proposal "Proposal Workbook"
+    activate proposal
+    proposal --> raw : store the\nparsed result as\nJSON schema\nin Authoring
+    activate raw
+    raw --> proposal
+    deactivate raw
+    proposal --> composer
+    deactivate proposal
+
+    composer --> raw : load Authoring JSON schema
     activate raw
     raw --> composer
     deactivate raw
@@ -38,7 +49,7 @@ loop over entities
 
     composer --> composer : extract name,\ntitle, group-type\nfrom raw schema
 
-    composer --> template : load schema template
+    composer --> template : load schema "Template.json"
     activate template
     template --> composer
     deactivate template
@@ -49,8 +60,9 @@ loop over entities
     resources --> composer
     deactivate resources
     composer --> composer : add abstract\nresources\nto template
-    composer --> composer : set GroupType
-    composer --> composer : add Authoring schema\nto Data
+    composer --> composer : add Authoring schema\nto "data" block
+
+    composer --> composer : check for\nspelling mistakes
 
     composer --> schema : save template\nas generated schema
     activate schema
@@ -64,6 +76,23 @@ composer --> dependencies : save dependencies and relationships
 activate dependencies
 dependencies --> composer
 deactivate dependencies
+
+
+composer --> composer : create\ntype--Type\ncatalog
+composer --> ref_repo : save type--Type catalog
+activate ref_repo
+ref_repo --> composer
+deactivate ref_repo
+
+composer --> composer : create\nreference value\ndependencies\nand loading sequence
+composer --> ref_repo : save nreference value dependencies and loading sequence
+activate ref_repo
+ref_repo --> composer
+deactivate ref_repo
+
+composer --> composer : if available:\ncheck the incremental changes\n(semantic version rules)\nagainst DD community mirror\nand report
+composer --> composer : optionally check\nfor orphan types\nand report
+
 composer --> author : success
 deactivate composer
 

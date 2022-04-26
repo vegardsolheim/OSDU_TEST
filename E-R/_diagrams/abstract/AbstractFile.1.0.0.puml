@@ -21,6 +21,10 @@ package "AbstractFile.1.0.0 Entity" <<rectangle>>
 abstract class "AbstractFile" <<abstract>>
    note top of "AbstractFile" : Class evaluated\nin this E-R diagram
    abstract class "AbstractFileSourceInfo" <<abstract>>
+   class "EncodingFormatType" <<reference-data>>
+   "AbstractFileSourceInfo" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
+   abstract class "AbstractReferenceType" <<abstract>>
+   "EncodingFormatType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractFile" *-- "1" "AbstractFileSourceInfo" : "FileSourceInfo"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

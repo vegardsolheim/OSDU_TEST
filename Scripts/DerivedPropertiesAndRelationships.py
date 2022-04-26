@@ -7,8 +7,8 @@ class DerivedPropertiesAndRelationships(object):
     DERIVE_PROPERTY_NAME = 'RelationshipPropertyName'
 
     def __init__(self):
-        self.name_to_pattern = dict()
-        self.derived_property_info = dict()
+        self.name_to_pattern = {}
+        self.derived_property_info = {}
 
     def add_property_name_to_pattern_lookup(self, property_name: str, pattern: str):
         self.name_to_pattern[property_name] = pattern
@@ -24,19 +24,17 @@ class DerivedPropertiesAndRelationships(object):
 
     @staticmethod
     def json_schema_to_proposal_cell(schema: Union[dict, None]) -> str:
-        if schema is not None:
-            relationship = schema.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME,
-                                      'UndefinedRelationshipName')
-            target_prp = schema.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY,
-                                    'UndefinedTargetPropertyName')
-            return 'Y:{}:{}'.format(relationship, target_prp)
-        else:
+        if schema is None:
             return 'N'
+        relationship = schema.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME,
+                                  'UndefinedRelationshipName')
+        target_prp = schema.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY,
+                                'UndefinedTargetPropertyName')
+        return f'Y:{relationship}:{target_prp}'
 
     @staticmethod
     def proposal_cell_to_json_schema(proposal: str) -> dict:
-        if proposal.startswith('Y:'):
-            proposal = proposal[2:]
+        proposal = proposal.removeprefix('Y:')
         relationship = proposal.split(':')[0]
         target_prp = proposal.split(':')[-1]
         return {DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME: relationship,

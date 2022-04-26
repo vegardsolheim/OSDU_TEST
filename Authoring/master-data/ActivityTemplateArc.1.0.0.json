@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ActivityTemplateArc.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ActivityTemplateArc",
-  "description": "An 'arc' establishing a link between ActivityTemplate input and output parameters.",
+  "description": "An 'arc' establishing a link between ActivityTemplate output and input parameters.",
   "type": "object",
   "allOf": [
     {
@@ -16,6 +16,11 @@
           "type": "string",
           "title": "Name",
           "description": "The name of this input/output parameter definition set."
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A detailed textual description of the activity template arc connecting inputs and outputs of workflows (ActivityTemplate)."
         },
         "OutputInputArcs": {
           "type": "array",
