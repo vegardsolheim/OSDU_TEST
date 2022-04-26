@@ -27,7 +27,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "WellboreID",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -55,7 +56,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerNameSet",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -83,7 +85,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerNameSetType",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -111,7 +114,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerAbbreviation",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -139,7 +143,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerShortName",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -167,7 +172,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerName",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -196,7 +202,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "FeatureType",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -224,7 +231,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "FeatureName",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -252,7 +260,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerStratUnitRemark",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -280,7 +289,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "GeologicalAge",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -309,7 +319,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerTypeID",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -337,7 +348,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "OrdinalSequenceNumber",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -365,7 +377,8 @@
         "ValueCount": 1,
         "ValueType": "boolean",
         "Code": "MarkerActiveIndicator",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -393,7 +406,8 @@
         "ValueCount": 1,
         "ValueType": "boolean",
         "Code": "CertifiedIndicator",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -421,7 +435,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "ConformityRelationship",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -454,7 +469,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "SurfaceDipAngle",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -483,7 +499,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "SurfaceDipAngleUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -512,7 +529,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "SurfaceDipAngleOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -545,7 +563,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "SurfaceDipAzimuth",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -573,7 +592,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "SurfaceDipAzimuthUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -602,7 +622,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "SurfaceDipAzimuthOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -630,7 +651,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "AzimuthNorthType",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -659,7 +681,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "AzimuthHorizontalCRS",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -687,7 +710,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "DominantLithology",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -715,7 +739,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerInterpreter",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -748,7 +773,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MissingThickness",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -776,7 +802,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MissingReason",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -804,7 +831,8 @@
         "ValueCount": 1,
         "ValueType": "boolean",
         "Code": "OverturnedIndicator",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -832,7 +860,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerDate",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -865,7 +894,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerMeasuredDepth",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -894,7 +924,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerMeasuredDepthUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -923,7 +954,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerMeasuredDepthOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -956,7 +988,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerTVD",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -985,7 +1018,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerTVDUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1014,7 +1048,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerTVDOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1043,7 +1078,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "TrajectoryIDForMarker",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1071,7 +1107,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "Qualifier",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1099,7 +1136,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "QualifierReason",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1127,7 +1165,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "Quality",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1155,7 +1194,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerPickRemark",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1183,7 +1223,8 @@
         "ValueCount": 1,
         "ValueType": "boolean",
         "Code": "RepeatMarkerIndicator",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1211,7 +1252,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "RepeatMarkerReason",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1239,7 +1281,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "Source",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1267,7 +1310,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerInterpretationMethod",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1295,7 +1339,8 @@
         "ValueCount": 1,
         "ValueType": "integer",
         "Code": "MarkersObservationNumber",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1324,7 +1369,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "ExistenceKind",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1357,7 +1403,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "PositiveVerticalDelta",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1383,7 +1430,8 @@
         "Name": "PositiveVerticalDeltaUOM",
         "Description": "The unit of measure describing the value in PositiveVerticalDelta.",
         "Code": "PositiveVerticalDeltaUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1412,7 +1460,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "PositiveVerticalDeltaOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1443,7 +1492,8 @@
         },
         "UnitQuantityID": "{{NAMESPACE}}:reference-data--UnitQuantity:length:",
         "Code": "NegativeVerticalDelta",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1472,7 +1522,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "NegativeVerticalDeltaUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1501,7 +1552,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "NegativeVerticalDeltaOUOM",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1530,7 +1582,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "VerticalMeasurementPath",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1559,7 +1612,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "VerticalMeasurementType",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1588,7 +1642,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "VerticalCRS",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1616,7 +1671,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "WellboreVerticalMeasurementID",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1649,7 +1705,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerX",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1682,7 +1739,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerY",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1711,7 +1769,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "MarkerXYCRS",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1739,7 +1798,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "WPCName",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1767,7 +1827,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "WPCDescription",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1795,7 +1856,8 @@
         "ValueCount": 1,
         "ValueType": "string",
         "Code": "WPCOriginalCreationDateTime",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA 24db711c."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     },
     {
@@ -1836,7 +1898,8 @@
         "ValueCount": 1,
         "ValueType": "number",
         "Code": "MarkerSubSeaVerticalDepth",
-        "Source": "Workbook Authoring/MarkerPropertyType.1.0.0.xlsx; commit SHA d02b9b5f."
+        "Source": "Workbook Published/MarkerPropertyType.1.0.0.xlsx; commit SHA 42cd3dfb.",
+        "CommitDate": "2021-08-02T08:11:14+00:00"
       }
     }
   ]

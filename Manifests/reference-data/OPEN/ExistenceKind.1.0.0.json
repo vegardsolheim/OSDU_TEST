@@ -26,7 +26,8 @@
         "Code": "Prototype",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -54,7 +55,8 @@
         "Code": "Planned",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -82,7 +84,8 @@
         "Code": "Actual",
         "AttributionAuthority": "OSDU",
         "Comment": "Proposed for Tubular (Well Delivery Schema)",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -109,7 +112,8 @@
         "Description": "The data describes a proposed implementation of object under study and/or analysis, subject to evolve - prior to being planned.",
         "Code": "Proposed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -136,7 +140,8 @@
         "Description": "The data described are no longer active.",
         "Code": "Inactive",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -163,7 +168,8 @@
         "Description": "The data are marked for disposal.",
         "Code": "MarkedForDisposal",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -190,7 +196,8 @@
         "Description": "The data describes a prediction or forecast.",
         "Code": "Predicted",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -217,7 +224,8 @@
         "Description": "The data is generated as a result of a simulation.",
         "Code": "Simulated",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/ExistenceKind.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

@@ -25,7 +25,8 @@
         "Description": "Curve associated to a sand dominant lithology",
         "Code": "Sand",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "Curve associated to a shale dominant lithology",
         "Code": "Shale",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "Curve associated to a carbonate dominant lithology",
         "Code": "Carbonate",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Curve associated to a salt dominant lithology",
         "Code": "Salt",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "Curve associated to a igneous rock dominant lithology",
         "Code": "Igneous",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "Curve associated to a composite lithology",
         "Code": "Composite",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/PPFGCurveLithoType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

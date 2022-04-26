@@ -29,7 +29,8 @@
         ],
         "Description": "Modern onshore wells, positioned with GPS; homogeneous geodetic control network.",
         "Code": "Length.LessThan1m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -60,7 +61,8 @@
         ],
         "Description": "Accurate offshore wells.",
         "Code": "Length.LessThan2m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -91,7 +93,8 @@
         ],
         "Description": "Modern onshore wells, positioned with GPS; traditional, inhomogeneous geodetic control network. Deepwater wells.",
         "Code": "Length.LessThan5m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -122,7 +125,8 @@
         ],
         "Description": "Unambiguous CRS, with inhomogeneous geodetic control network, but uncertainty of applied transformation. Or for example a GPS surface tie of the rig, but wellhead coordinates on seabed have a lower accuracy. Or for example USBL (ultra-short baseline) at 2000 m water depth (~ 0.5% of depth).",
         "Code": "Length.LessThan10m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -153,7 +157,8 @@
         ],
         "Description": "Unambiguous CRS, but uncertainty of applied transformation. Well locations digitized from a map scale 1:50,000.",
         "Code": "Length.LessThan25m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -184,7 +189,8 @@
         ],
         "Description": "Well survey e.g. in past with less accurate methods, e.g., offshore radio positioning for an exploration well in 1970.Well locations digitized from a map scale 1:100,000.",
         "Code": "Length.LessThan50m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -215,7 +221,8 @@
         ],
         "Description": "Legacy well surveyed with e.g. offshore radio positioning for an exploration well in 1970. Well locations digitized from a map scale 1:200,000.",
         "Code": "Length.LessThan100m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -246,7 +253,8 @@
         ],
         "Description": "Well survey with less accurate methods, e.g., offshore radio positioning for an exploration well early 1970s (e.g. Decca Main Chain). Ambiguity in CRS.",
         "Code": "Length.LessThan250m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -277,7 +285,8 @@
         ],
         "Description": "Ambiguity in CRSs, e.g. typical assigned to IHS data if not further confirmed.",
         "Code": "Length.LessThan500m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -308,7 +317,8 @@
         ],
         "Description": "Applicable to coordinates of which accuracy and quality cannot be verified.",
         "Code": "Length.GreaterThan500m",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -340,7 +350,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.1ms",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -372,7 +383,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.2ms",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -404,7 +416,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.10ms",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -436,7 +449,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.LessThan1s",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -468,7 +482,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.1s",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -500,7 +515,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.2s",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -532,7 +548,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.10s",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -564,7 +581,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.LessThan1min",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -596,7 +614,8 @@
         "Description": "Quantitative accuracy for time",
         "Code": "Time.1min",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -628,7 +647,8 @@
         "Description": "Quantitative accuracy for mass",
         "Code": "Mass.1g",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -660,7 +680,8 @@
         "Description": "Quantitative accuracy for mass",
         "Code": "Mass.10gr",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -692,7 +713,8 @@
         "Description": "Quantitative accuracy for mass",
         "Code": "Mass.1kg",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/QuantitativeAccuracyBand.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

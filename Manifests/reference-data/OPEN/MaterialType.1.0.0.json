@@ -22,12 +22,13 @@
       },
       "data": {
         "Name": "Steel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Steel' based material",
         "Code": "Steel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Steel",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -51,12 +52,13 @@
       },
       "data": {
         "Name": "Brass",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Brass' based material",
         "Code": "Brass",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Brass",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -80,12 +82,13 @@
       },
       "data": {
         "Name": "Monel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Monel' based material",
         "Code": "Monel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Monel",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -109,12 +112,13 @@
       },
       "data": {
         "Name": "StainlessSteel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'StainlessSteel' based material",
         "Code": "StainlessSteel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "StainlessSteel",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -138,12 +142,13 @@
       },
       "data": {
         "Name": "253525Cr32Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '253525Cr32Ni3Mo' based material",
         "Code": "253525Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "253525Cr32Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -167,12 +172,13 @@
       },
       "data": {
         "Name": "Super13Cr5Ni1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni1Mo' based material",
         "Code": "Super13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Super13Cr5Ni1Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -196,12 +202,13 @@
       },
       "data": {
         "Name": "9CrL80Casing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '9CrL80Casing&Tubing' based material",
         "Code": "9CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "9CrL80Casing%26Tubing",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -225,12 +232,13 @@
       },
       "data": {
         "Name": "SteelDrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelDrillCollar' based material",
         "Code": "SteelDrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelDrillCollar",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -254,12 +262,13 @@
       },
       "data": {
         "Name": "Super13Cr4Ni1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr4Ni1Mo' based material",
         "Code": "Super13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Super13Cr4Ni1Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -283,12 +292,13 @@
       },
       "data": {
         "Name": "Alloy25DrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Alloy25DrillCollar' based material",
         "Code": "Alloy25DrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Alloy25DrillCollar",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -312,12 +322,13 @@
       },
       "data": {
         "Name": "Alloy2827Cr31Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Alloy2827Cr31Ni4Mo' based material",
         "Code": "Alloy2827Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Alloy2827Cr31Ni4Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -341,12 +352,13 @@
       },
       "data": {
         "Name": "13Cr1Ni",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13Cr1Ni' based material",
         "Code": "13Cr1Ni",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "13Cr1Ni",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -370,12 +382,13 @@
       },
       "data": {
         "Name": "SuperDuplex26Cr6Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SuperDuplex26Cr6Ni3Mo' based material",
         "Code": "SuperDuplex26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SuperDuplex26Cr6Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -399,12 +412,13 @@
       },
       "data": {
         "Name": "SuperDuplex25Cr7Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SuperDuplex25Cr7Ni4Mo' based material",
         "Code": "SuperDuplex25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SuperDuplex25Cr7Ni4Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -428,12 +442,13 @@
       },
       "data": {
         "Name": "SteelLinePipeASTM",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLinePipeASTM' based material",
         "Code": "SteelLinePipeASTM",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelLinePipeASTM",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -457,12 +472,13 @@
       },
       "data": {
         "Name": "SteelCasing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelCasing&Tubing' based material",
         "Code": "SteelCasing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelCasing%26Tubing",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -486,12 +502,13 @@
       },
       "data": {
         "Name": "SteelDrillPipe",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelDrillPipe' based material",
         "Code": "SteelDrillPipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelDrillPipe",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -515,12 +532,13 @@
       },
       "data": {
         "Name": "SteelLinePipe",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLinePipe' based material",
         "Code": "SteelLinePipe",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelLinePipe",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -544,12 +562,13 @@
       },
       "data": {
         "Name": "SteelCoiledTubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelCoiledTubing' based material",
         "Code": "SteelCoiledTubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelCoiledTubing",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -573,12 +592,13 @@
       },
       "data": {
         "Name": "1515LCDrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '1515LCDrillCollar' based material",
         "Code": "1515LCDrillCollar",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "1515LCDrillCollar",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -602,12 +622,13 @@
       },
       "data": {
         "Name": "1515LC",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '1515LC' based material",
         "Code": "1515LC",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "1515LC",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -631,12 +652,13 @@
       },
       "data": {
         "Name": "CRAC27615Cr60Ni16Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'CRAC27615Cr60Ni16Mo' based material",
         "Code": "CRAC27615Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "CRAC27615Cr60Ni16Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -660,12 +682,13 @@
       },
       "data": {
         "Name": "13CrL80Casing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13CrL80Casing&Tubing' based material",
         "Code": "13CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "13CrL80Casing%26Tubing",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -689,12 +712,13 @@
       },
       "data": {
         "Name": "SteelLowAlloySteel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLowAlloySteel' based material",
         "Code": "SteelLowAlloySteel",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SteelLowAlloySteel",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -718,12 +742,13 @@
       },
       "data": {
         "Name": "13Cr",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13Cr' based material",
         "Code": "13Cr",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "13Cr",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -747,12 +772,13 @@
       },
       "data": {
         "Name": "Duplex25Cr7Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Duplex25Cr7Ni3Mo' based material",
         "Code": "Duplex25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Duplex25Cr7Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -776,12 +802,13 @@
       },
       "data": {
         "Name": "Super13Cr5Ni2Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni2Mo' based material",
         "Code": "Super13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Super13Cr5Ni2Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -805,12 +832,13 @@
       },
       "data": {
         "Name": "Super13Cr5Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni3Mo' based material",
         "Code": "Super13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Super13Cr5Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -834,12 +862,13 @@
       },
       "data": {
         "Name": "Duplex22Cr5Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Duplex22Cr5Ni3Mo' based material",
         "Code": "Duplex22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "Duplex22Cr5Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -863,12 +892,13 @@
       },
       "data": {
         "Name": "203522Cr35Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '203522Cr35Ni4Mo' based material",
         "Code": "203522Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "203522Cr35Ni4Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -892,12 +922,13 @@
       },
       "data": {
         "Name": "255025Cr50Ni6Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '255025Cr50Ni6Mo' based material",
         "Code": "255025Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "255025Cr50Ni6Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -921,12 +952,13 @@
       },
       "data": {
         "Name": "82521Cr42Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '82521Cr42Ni3Mo' based material",
         "Code": "82521Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "82521Cr42Ni3Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -950,12 +982,13 @@
       },
       "data": {
         "Name": "G322Cr50Ni7Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'G322Cr50Ni7Mo' based material",
         "Code": "G322Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "G322Cr50Ni7Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -979,12 +1012,13 @@
       },
       "data": {
         "Name": "9Cr1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '9Cr1Mo' based material",
         "Code": "9Cr1Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "9Cr1Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1008,12 +1042,13 @@
       },
       "data": {
         "Name": "CS",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'CS' based material",
         "Code": "CS",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "CS",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1037,12 +1072,13 @@
       },
       "data": {
         "Name": "SST",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SST' based material",
         "Code": "SST",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "SST",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1066,12 +1102,13 @@
       },
       "data": {
         "Name": "718",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '718' based material",
         "Code": "718",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "718",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1095,12 +1132,13 @@
       },
       "data": {
         "Name": "925",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '925' based material",
         "Code": "925",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "925",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1124,12 +1162,13 @@
       },
       "data": {
         "Name": "174PH",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '174PH' based material",
         "Code": "174PH",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "174PH",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1153,12 +1192,13 @@
       },
       "data": {
         "Name": "4140",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '4140' based material",
         "Code": "4140",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "4140",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1182,12 +1222,13 @@
       },
       "data": {
         "Name": "42Cr4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '42Cr4Mo' based material",
         "Code": "42Cr4Mo",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "42Cr4Mo",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1211,12 +1252,13 @@
       },
       "data": {
         "Name": "4140110",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '4140110' based material",
         "Code": "4140110",
         "AttributionAuthority": "OSDU",
         "Comment": "TubularComponentValue",
-        "ID": "4140110",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1245,13 +1287,14 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.",
         "Code": "Oil",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "ID": "Oil",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1280,17 +1323,18 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "The Gas Product Kind is a substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.",
+        "InactiveIndicator": true,
+        "Description": "The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.",
         "Code": "Gas",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "ID": "Gas",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MaterialType:GasCondensate",
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:Condensate",
       "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
       "acl": {
         "owners": [
@@ -1309,19 +1353,57 @@
         ]
       },
       "data": {
-        "Name": "Gas Condensate",
+        "Name": "Condensate",
         "NameAlias": [
           {
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Description": "The Gas Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.",
-        "Code": "GasCondensate",
+        "InactiveIndicator": true,
+        "Description": "The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.",
+        "Code": "Condensate",
         "AttributionAuthority": "The Open Group",
         "AttributionPublication": "OSDU Data Platform",
         "AttributionRevision": "Evergreen",
-        "ID": "GasCondensate",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Comment": "Dropped \"Gas\" prefix from the name",
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MaterialType:NonhydrocarbonGas",
+      "kind": "osdu:wks:reference-data--MaterialType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Nonhydrocarbon Gas",
+        "NameAlias": [
+          {
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "InactiveIndicator": true,
+        "Description": "The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.",
+        "Code": "NonhydrocarbonGas",
+        "AttributionAuthority": "The Open Group",
+        "AttributionPublication": "OSDU Data Platform",
+        "AttributionRevision": "Evergreen",
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1350,13 +1432,15 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Steam Product Kind is water in the gas phase.",
         "Code": "Steam",
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "Well Status & Classification",
         "AttributionRevision": "v3",
-        "ID": "Steam",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Comment": "Replaced \"type\" with \"kind\"",
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     },
     {
@@ -1390,8 +1474,9 @@
         "AttributionAuthority": "PPDM",
         "AttributionPublication": "Well Status & Classification",
         "AttributionRevision": "v3",
-        "ID": "Water",
-        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 5a58c30e."
+        "Comment": "Remove last sentence \"Water is denser than oil or gas.\"\nReplaced \"type\" with \"kind\"",
+        "Source": "Workbook Published/MaterialType.1.0.0.xlsx; commit SHA 6966496a.",
+        "CommitDate": "2021-06-22T16:46:22+00:00"
       }
     }
   ]

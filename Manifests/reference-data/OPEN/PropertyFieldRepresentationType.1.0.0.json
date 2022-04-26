@@ -24,7 +24,8 @@
         "Name": "Grid",
         "Description": "Regularized set of nodes positioned with constant spacing along every cartesian axis.",
         "Code": "Grid",
-        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6."
+        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.",
+        "CommitDate": "2021-02-08T21:35:15-05:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "Mesh",
         "Description": "Irregular cloud of discrete velocity nodes.",
         "Code": "Mesh",
-        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6."
+        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.",
+        "CommitDate": "2021-02-08T21:35:15-05:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "Profile",
         "Description": "Velocities specified at set of spatial locations and velocities vertically below this may be irregularly spaced, and different from each location.",
         "Code": "Profile",
-        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6."
+        "Source": "Workbook Published/PropertyFieldRepresentationType.1.0.0.xlsx; commit SHA 6375f0f6.",
+        "CommitDate": "2021-02-08T21:35:15-05:00"
       }
     }
   ]

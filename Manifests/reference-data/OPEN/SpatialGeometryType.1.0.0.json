@@ -28,7 +28,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -58,7 +59,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -86,7 +88,8 @@
         "Description": "Line, superseded by LineString.",
         "Code": "Line",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -114,7 +117,8 @@
         "Description": "MultiLine, superseded by MultiLineString.",
         "Code": "MultiLine",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -142,7 +146,8 @@
         "Description": "Geometry PolylineSegment defines a homogeneous segment of a Geometry Polyline. Each Geometry PolylineSegment shall be in, at most, one Geometry Polyline (adapted from ISO/TC 211). Superseded by LineString.",
         "Code": "MultiLine Segment",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -170,7 +175,8 @@
         "Description": "A Geometry Ring is a closed curve made of one or several Geometry Polylines connected in a cycle. The EndPoint of each Geometry Polyline in the sequence is the StartPoint of the next Geometry Polyline in the sequence (adapted from ISO/TC 211). Geometry Polylines in a Geometry Ring do not intersect each other. Superseded by Polygon and MultiPolygon.",
         "Code": "Ring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -200,7 +206,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -230,7 +237,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946, https://www.rfc-editor.org/errata/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -260,7 +268,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -290,7 +299,8 @@
         "AttributionAuthority": "IETF",
         "AttributionPublication": "The GeoJSON Format",
         "AttributionRevision": "https://tools.ietf.org/html/rfc7946",
-        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SpatialGeometryType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

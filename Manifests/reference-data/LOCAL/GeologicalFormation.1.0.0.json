@@ -31,7 +31,8 @@
         "Code": "Bakken",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -64,7 +65,8 @@
         "Code": "EagleFord",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://pubs.usgs.gov/of/1994/0461/report.pdf",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -97,7 +99,8 @@
         "Code": "Ekofisk",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.npd.no/en/facts/geology/lithostratigraphy/",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -130,7 +133,8 @@
         "Code": "Kingfisher.HeartMember",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -163,7 +167,8 @@
         "Code": "KingFisher",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -196,7 +201,8 @@
         "Code": "KingFisher.Shale",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://asud.ga.gov.au/search-stratigraphic-units",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -229,7 +235,8 @@
         "Code": "Lodgepole",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -262,7 +269,8 @@
         "Code": "VikingGroup.Melke",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -295,7 +303,8 @@
         "Code": "VikingGroup.Rogn",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -328,7 +337,8 @@
         "Code": "VikingGroup.Spekk",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -356,7 +366,8 @@
         "Code": "VikingGroup",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "http://nhm2.uio.no/norges/litho.html",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -384,7 +395,8 @@
         "Code": "VikingFormation",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -417,7 +429,8 @@
         "Code": "VikingASand",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -450,7 +463,8 @@
         "Code": "VikingBSand",
         "AttributionAuthority": "PPDM Members",
         "AttributionPublication": "https://ags.aer.ca/publication/alberta-table-formations",
-        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

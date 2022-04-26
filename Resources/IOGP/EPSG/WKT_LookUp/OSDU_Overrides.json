@@ -1,0 +1,42 @@
+[
+  {
+    "code": "8048",
+    "wkt": "GEOGTRAN[\"GDA94 to GDA2020 (1)\",GEOGCS[\"GCS_GDA_1994\",DATUM[\"D_GDA_1994\",SPHEROID[\"GRS_1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"6283\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"4283\"]],GEOGCS[\"GDA2020\",DATUM[\"GDA2020\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433],AUTHORITY[\"EPSG\",7844]],METHOD[\"Coordinate_Frame\"],PARAMETER[\"X_Axis_Translation\",0.06155],PARAMETER[\"Y_Axis_Translation\",-0.01087],PARAMETER[\"Z_Axis_Translation\",-0.04019],PARAMETER[\"X_Axis_Rotation\",-0.0394924],PARAMETER[\"Y_Axis_Rotation\",-0.0327221],PARAMETER[\"Z_Axis_Rotation\",-0.0328979],PARAMETER[\"Scale_Difference\",-9.994],AUTHORITY[\"EPSG\",\"8048\"]]",
+    "name": "GDA94 to GDA2020 (1)",
+    "comment": "Esri associated Egypt_1907_To_WGS_1984 with code 8048, which is a bug. Took the parameters from EPSG, scaled to Esri conventions."
+  },
+  {
+    "code": "2048",
+    "name": "Hartebeesthoek94_Lo19",
+    "wkt": "PROJCS[\"Hartebeesthoek94_Lo19\",GEOGCS[\"GCS_Hartebeesthoek_1994\",DATUM[\"D_Hartebeesthoek_1994\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",19.0],PARAMETER[\"Scale_Factor\",-1.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"ESRI\",102482]]",
+    "epsg_wkt": "PROJCS[\"Hartebeesthoek94 / Lo19\",GEOGCS[\"GCS_Hartebeesthoek_1994\",DATUM[\"D_Hartebeesthoek_1994\",SPHEROID[\"WGS_1984\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6148\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"4148\"]],PROJECTION[\"Transverse Mercator (South Orientated)\",AUTHORITY[\"EPSG\",\"17519\"]],PARAMETER[\"Latitude_Of_Origin\",0],PARAMETER[\"Central_Meridian\",19],PARAMETER[\"Scale_Factor\",1],PARAMETER[\"False_Easting\",0],PARAMETER[\"False_Northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Y\",west],AXIS[\"X\",south],AUTHORITY[\"EPSG\",\"2048\"]]",
+    "comment": "Esri does not support the method 'Transverse Mercator (South Orientated)'; Esri set Scale_Factor to -1"
+  },
+  {
+    "code": "2051",
+    "name": "Hartebeesthoek94_Lo25",
+    "wkt": "PROJCS[\"Hartebeesthoek94_Lo25\",GEOGCS[\"GCS_Hartebeesthoek_1994\",DATUM[\"D_Hartebeesthoek_1994\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",25.0],PARAMETER[\"Scale_Factor\",-1.0],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"ESRI\",102485]]",
+    "epsg_wkt": "PROJCS[\"Hartebeesthoek94 / Lo25\",GEOGCS[\"GCS_Hartebeesthoek_1994\",DATUM[\"D_Hartebeesthoek_1994\",SPHEROID[\"WGS_1984\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6148\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"4148\"]],PROJECTION[\"Transverse Mercator (South Orientated)\",AUTHORITY[\"EPSG\",\"17525\"]],PARAMETER[\"Latitude_Of_Origin\",0],PARAMETER[\"Central_Meridian\",25],PARAMETER[\"Scale_Factor\",1],PARAMETER[\"False_Easting\",0],PARAMETER[\"False_Northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Y\",west],AXIS[\"X\",south],AUTHORITY[\"EPSG\",\"2051\"]]",
+    "comment": "Esri does not support the method 'Transverse Mercator (South Orientated)'; Esri set Scale_Factor to -1"
+  },
+  {
+    "code": "9702",
+    "wkt": "GEOGCS[\"GCS_ETRS_1989\",DATUM[\"D_ETRS_1989\",SPHEROID[\"GRS_1980\",6378137.0,298.257222101]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]",
+    "epsg_wkt": "GEOGCS[\"ETRF2000-PL\",DATUM[\"ETRF2000 Poland\",SPHEROID[\"GRS_1980\",6378137,298.257222101,AUTHORITY[\"EPSG\",\"7019\"]],AUTHORITY[\"EPSG\",\"1305\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"9702\"]]",
+    "comment": "Transformation used in context of the BoundCRSs (1149) uses a different GCS compared to the EPSG. This override changes ETRF2000-PL to become ETRS89"
+  },
+  {
+    "code": "32434",
+    "name": "WGS 72BE / UTM zone 34N",
+    "epsg_wkt": "PROJCS[\"WGS 72BE / UTM zone 34N\",GEOGCS[\"GCS_WGS_1972_BE\",DATUM[\"D_WGS_1972_BE\",SPHEROID[\"WGS_1972\",6378135,298.26,AUTHORITY[\"EPSG\",\"7043\"]],AUTHORITY[\"EPSG\",\"6324\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"4324\"]],PROJECTION[\"Transverse_Mercator\",AUTHORITY[\"EPSG\",\"16034\"]],PARAMETER[\"Latitude_Of_Origin\",0],PARAMETER[\"Central_Meridian\",21],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"False_Easting\",500000],PARAMETER[\"False_Northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"E\",east],AXIS[\"N\",north],AUTHORITY[\"EPSG\",\"32434\"]]",
+    "wkt": "PROJCS[\"WGS_1972_BE_UTM_34N\",GEOGCS[\"GCS_WGS_1972_BE\",DATUM[\"D_WGS_1972_BE\",SPHEROID[\"WGS_1972\",6378135.0,298.26]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",21.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",32434]]",
+    "comment": "Handcrafted Esri WKT, behaves identically to EPSG WKT"
+  },
+  {
+    "code": "32449",
+    "name": "WGS_1972_BE_UTM_49N",
+    "epsg_wkt": "PROJCS[\"WGS 72BE / UTM zone 49N\",GEOGCS[\"GCS_WGS_1972_BE\",DATUM[\"D_WGS_1972_BE\",SPHEROID[\"WGS_1972\",6378135,298.26,AUTHORITY[\"EPSG\",\"7043\"]],AUTHORITY[\"EPSG\",\"6324\"]],PRIMEM[\"Greenwich\",0,AUTHORITY[\"EPSG\",\"8901\"]],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9102\"]],AXIS[\"Lat\",north],AXIS[\"Lon\",east],AUTHORITY[\"EPSG\",\"4324\"]],PROJECTION[\"Transverse_Mercator\",AUTHORITY[\"EPSG\",\"16049\"]],PARAMETER[\"Latitude_Of_Origin\",0],PARAMETER[\"Central_Meridian\",111],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"False_Easting\",500000],PARAMETER[\"False_Northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"E\",east],AXIS[\"N\",north],AUTHORITY[\"EPSG\",\"32449\"]]",
+    "wkt": "PROJCS[\"WGS_1972_BE_UTM_49N\",GEOGCS[\"GCS_WGS_1972_BE\",DATUM[\"D_WGS_1972_BE\",SPHEROID[\"WGS_1972\",6378135.0,298.26]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",111.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0],AUTHORITY[\"EPSG\",32449]]",
+    "comment": "Handcrafted Esri WKT, behaves identically to EPSG WKT"
+  }
+]

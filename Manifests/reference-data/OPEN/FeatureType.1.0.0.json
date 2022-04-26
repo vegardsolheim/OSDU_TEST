@@ -25,7 +25,8 @@
         "Description": "An intersection with the base or bottom of a layer or an interval.",
         "Code": "Base",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -52,7 +53,8 @@
         "Description": "An intersection the top or bottom of a layer or an interval.",
         "Code": "Top",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -79,7 +81,8 @@
         "Description": "An intersection with a fault, fracture or discontinuity. ",
         "Code": "Fault",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -106,7 +109,8 @@
         "Description": "Also known as seabed, is the bottom of the ocean.",
         "Code": "Seafloor",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -133,7 +137,8 @@
         "Description": "The location where the pore fluid changes from oil to water.",
         "Code": "OilWaterContact",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -160,7 +165,8 @@
         "Description": "The location where the pore fluid changes from gas to water.",
         "Code": "GasWaterContact",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     },
     {
@@ -187,7 +193,8 @@
         "Description": "The location where the pore fluid changes from gas to oil.",
         "Code": "GasOilContact",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34."
+        "Source": "Workbook Published/FeatureType.1.0.0.xlsx; commit SHA 38615b34.",
+        "CommitDate": "2021-02-25T09:18:48-05:00"
       }
     }
   ]

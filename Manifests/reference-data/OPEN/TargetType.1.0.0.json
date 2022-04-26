@@ -1,0 +1,150 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetType:Geological",
+      "kind": "osdu:wks:reference-data--TargetType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Geological",
+        "Description": "Geological",
+        "AttributionAuthority": "OSDU",
+        "ID": "Geological",
+        "Code": "Geological",
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetType:Drillers",
+      "kind": "osdu:wks:reference-data--TargetType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drillers",
+        "Description": "Drillers",
+        "AttributionAuthority": "OSDU",
+        "ID": "Drillers",
+        "Code": "Drillers",
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetType:Seismic",
+      "kind": "osdu:wks:reference-data--TargetType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic",
+        "Description": "Seismic",
+        "AttributionAuthority": "OSDU",
+        "ID": "Seismic",
+        "Code": "Seismic",
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetType:Other",
+      "kind": "osdu:wks:reference-data--TargetType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Other",
+        "Description": "Other",
+        "AttributionAuthority": "OSDU",
+        "ID": "Other",
+        "Code": "Other",
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TargetType:Unknown",
+      "kind": "osdu:wks:reference-data--TargetType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown",
+        "Description": "Unknown",
+        "AttributionAuthority": "OSDU",
+        "ID": "Unknown",
+        "Code": "Unknown",
+        "Source": "Workbook Published/TargetType.1.0.0.xlsx; commit SHA 951f2a10.",
+        "CommitDate": "2021-12-06T11:34:44+01:00"
+      }
+    }
+  ]
+}

@@ -24,7 +24,8 @@
         "Name": "BoxPin",
         "Description": "Component to component connection from 'BoxPin' type",
         "Code": "BoxPin",
-        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -50,7 +51,8 @@
         "Name": "PinBox",
         "Description": "Component to component connection from 'PinBox' type",
         "Code": "PinBox",
-        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -76,7 +78,8 @@
         "Name": "BoxBox",
         "Description": "Component to component connection from 'BoxBox' type",
         "Code": "BoxBox",
-        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -102,7 +105,8 @@
         "Name": "PinPin",
         "Description": "Component to component connection from 'PinPin' type",
         "Code": "PinPin",
-        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/TubularComponentPinBoxType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]

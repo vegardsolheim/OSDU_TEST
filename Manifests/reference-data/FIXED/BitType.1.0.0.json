@@ -1,0 +1,201 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:diamond",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Diamond",
+        "Description": "Diamond bit",
+        "Code": "diamond",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:diamond%20core",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Diamond Core",
+        "Description": "Diamond core bit",
+        "Code": "diamond core",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Insert Roller Cone",
+        "Description": "Insert roller cone bit",
+        "Code": "insert roller cone",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:PDC",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PDC",
+        "Description": "polycrystalline diamond compact fixed cutter bit",
+        "Code": "PDC",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:PDC%20core",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PDC Core",
+        "Description": "polycrystalline diamond compact core bit",
+        "Code": "PDC core",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:roller%20cone",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Roller Cone",
+        "Description": "Milled tooth roller cone bit",
+        "Code": "roller cone",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BitType:unknown",
+      "kind": "osdu:wks:reference-data--BitType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "unknown",
+        "Description": "The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate\n               value. Use of this value may result in rejection in some situations.",
+        "Code": "unknown",
+        "AttributionAuthority": "IADC",
+        "Source": "Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.",
+        "CommitDate": "2022-01-10T17:09:39+01:00"
+      }
+    }
+  ]
+}

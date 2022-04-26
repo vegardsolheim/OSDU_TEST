@@ -23,7 +23,8 @@
       "data": {
         "Name": "Casing",
         "Code": "Casing",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -48,7 +49,8 @@
       "data": {
         "Name": "Float Collar",
         "Code": "FloatCollar",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -73,7 +75,8 @@
       "data": {
         "Name": "Hangers",
         "Code": "Hangers",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -98,7 +101,8 @@
       "data": {
         "Name": "Polished Bore Receptacles",
         "Code": "PolishedBoreReceptacles",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -123,7 +127,8 @@
       "data": {
         "Name": "Packer",
         "Code": "Packer",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -148,7 +153,8 @@
       "data": {
         "Name": "Casing Scraper",
         "Code": "CasingScraper",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -173,7 +179,8 @@
       "data": {
         "Name": "Wellbore Equipment",
         "Code": "WellboreEquipment",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     },
     {
@@ -198,7 +205,8 @@
       "data": {
         "Name": "Unknown",
         "Code": "Unknown",
-        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417."
+        "Source": "Workbook Published/SectionType.1.0.0.xlsx; commit SHA c1d72417.",
+        "CommitDate": "2021-03-16T11:23:02+01:00"
       }
     }
   ]
