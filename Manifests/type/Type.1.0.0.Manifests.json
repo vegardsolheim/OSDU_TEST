@@ -3282,6 +3282,43 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:DataRuleDimensionType",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DataRuleDimensionType",
+        "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/DataRuleDimensionType.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:DataRulePurposeType",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -6455,12 +6492,12 @@
         "Name": "QualityDataRule",
         "Description": "Generic reference object quality rule",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRule.1.1.0.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "{{NAMESPACE}}:reference-data/OrganisationType:osdu"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -6492,13 +6529,18 @@
         "Name": "QualityDataRuleSet",
         "Description": "A set of data quality rules to assess a specific aspect in the trustworthiness of data.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/QualityDataRuleSet.2.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
         "GroupType": "reference-data",
-        "IsReferenceValueType": false,
+        "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "None"
-        ]
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -9615,8 +9657,8 @@
         "Name": "DataQuality",
         "Description": "This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DataQuality.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--DataQuality:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/DataQuality.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--DataQuality:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

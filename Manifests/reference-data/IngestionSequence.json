@@ -252,6 +252,12 @@
     "LastCommitDate": "2022-03-04T06:15:00-06:00"
   },
   {
+    "kind": "reference-data--DataRuleDimensionType:1.0.0",
+    "Key": "DataRuleDimensionType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json",
+    "LastCommitDate": "2022-03-24T10:01:35-05:00"
+  },
+  {
     "kind": "reference-data--DataRulePurposeType:1.0.0",
     "Key": "DataRulePurposeType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/DataRulePurposeType.1.0.0.json",
@@ -741,12 +747,6 @@
     "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
     "Key": "QualitativeSpatialAccuracyType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
-    "kind": "reference-data--QualityDataRule:1.0.0",
-    "Key": "QualityDataRule.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/QualityDataRule.1.0.0.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
