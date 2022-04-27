@@ -1253,7 +1253,7 @@ of analyses with references to the analysis records. This option is not worked o
 
 <summary markdown="span">RCA for Plug 10A, all conditions</summary>
 
-<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis)</OsduImportJSON>
+<OsduImportJSON>[RCA for Plug 10A (800 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis|Remarks)</OsduImportJSON>
 
 ```json
 {
@@ -1265,8 +1265,6 @@ of analyses with references to the analysis records. This option is not worked o
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.643,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
-      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
-      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
       "RCAMeasurements": [
         {
           "Conditions": {
@@ -1276,7 +1274,9 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4410.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 35.7,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
         },
         {
@@ -1286,18 +1286,20 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4340.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 35.4,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
         }
-      ],
-      "Remarks": [
-        {
-          "RemarkID": "Remark 1",
-          "Remark": "Mounted",
-          "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
-        }
       ]
-    }
+    },
+    "Remarks": [
+      {
+        "RemarkID": "Remark 1",
+        "Remark": "Mounted",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
+      }
+    ]
   }
 }
 ```
@@ -1322,7 +1324,9 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4410.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 35.7,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
         }
       ]
@@ -1337,12 +1341,27 @@ of analyses with references to the analysis records. This option is not worked o
 
 <summary markdown="span">RCA for Plug 10A, 1280 psi</summary>
 
-<OsduImportJSON>[RCA for Plug 10A (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RCAMeasurements[1])</OsduImportJSON>
+<OsduImportJSON>[RCA for Plug 10A (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-Core1-10A.json#only.data.RoutineCoreAnalysis.RCAMeasurements[1])</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "RCAMeasurements": {}
+    "RoutineCoreAnalysis": {
+      "RCAMeasurements": [
+        {
+          "Conditions": {
+            "Pressure": 1280,
+            "PressureMeasurementTypeID": "partition-id:reference-data--PressureMeasurementType:Overburden:",
+            "OtherConditions": []
+          },
+          "Permeability": 4340.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "Porosity": 35.4,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
+          "OtherMeasurements": []
+        }
+      ]
+    }
   }
 }
 ````
@@ -1417,7 +1436,7 @@ of analyses with references to the analysis records. This option is not worked o
 
 <summary markdown="span">RCA for Sidewall Core Sample 22, 1280 psi</summary>
 
-<OsduImportJSON>[RCA for Sidewall Core Sample 22 (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis)</OsduImportJSON>
+<OsduImportJSON>[RCA for Sidewall Core Sample 22 (1280 psi), Full record](./work-product-component/RockSampleAnalysis-kks1-SidewallCore22.json#only.data.AnalysisDate|TopDepth|DepthShiftsID|SampleOrientationID|RoutineCoreAnalysis|Remarks)</OsduImportJSON>
 
 ```json
 {
@@ -1429,8 +1448,6 @@ of analyses with references to the analysis records. This option is not worked o
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.621,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
-      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
-      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
       "RCAMeasurements": [
         {
           "Conditions": {
@@ -1439,18 +1456,20 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 2160.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 34.5,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
         }
-      ],
-      "Remarks": [
-        {
-          "RemarkID": "Remark 1",
-          "Remark": "Mounted",
-          "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
-        }
       ]
-    }
+    },
+    "Remarks": [
+      {
+        "RemarkID": "Remark 1",
+        "Remark": "Mounted",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
+      }
+    ]
   }
 }
 ````

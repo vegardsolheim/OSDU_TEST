@@ -241,7 +241,6 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Organisation" : "SampleOwnerID"
    "RockSampleAnalysis" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"
-   "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].Conditions.OtherConditions[].UnitOfMeasureID"
    "RockSampleAnalysis" --> "*" "UnitOfMeasure" : "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID"
    "RockSampleAnalysis" --> "1" "Organisation" : "AnalysisOrganisationID"
 }

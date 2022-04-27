@@ -156,8 +156,6 @@
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.621,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
-      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
-      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
       "RCAMeasurements": [
         {
           "Conditions": {
@@ -166,15 +164,10 @@
             "OtherConditions": []
           },
           "Permeability": 2160.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 34.5,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
-        }
-      ],
-      "Remarks": [
-        {
-          "RemarkID": "Remark 1",
-          "Remark": "Mounted",
-          "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
         }
       ]
     },
@@ -200,6 +193,13 @@
         "StringParameter": "The samples undergoing analysis were trimmed dry. Fifteen friable samples were mounted in nickel and Teflon with stainless steel screens. The samples were cleaned using hot tetrahydrofuran (THF) and toluene to remove residual hydrocarbons, and hot methanol to remove salts. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105°C to a constant weight +/- 0.02 g. After drying, the samples were cooled to room temperature in a desiccator, prior to analysis. Three samples with higher clay content were damaged in cleaning and subsequently unsuitable for permeability measurements.",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ],
+    "Remarks": [
+      {
+        "RemarkID": "Remark 1",
+        "Remark": "Mounted",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, page 634."
       }
     ],
     "ExtensionProperties": {}

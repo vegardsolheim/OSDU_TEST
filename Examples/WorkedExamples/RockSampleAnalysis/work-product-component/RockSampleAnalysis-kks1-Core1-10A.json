@@ -157,8 +157,6 @@
     "RoutineCoreAnalysis": {
       "GrainDensity": 2.643,
       "GrainDensityMeasurementTypeID": "partition-id:reference-data--GrainDensityMeasurementType:BoylesLaw:",
-      "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
-      "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
       "RCAMeasurements": [
         {
           "Conditions": {
@@ -168,7 +166,9 @@
             "OtherConditions": []
           },
           "Permeability": 4410.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 35.7,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
         },
         {
@@ -178,15 +178,10 @@
             "OtherConditions": []
           },
           "Permeability": 4340.0,
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
           "Porosity": 35.4,
+          "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
-        }
-      ],
-      "Remarks": [
-        {
-          "RemarkID": "Remark 1",
-          "Remark": "Mounted",
-          "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
         }
       ]
     },
@@ -212,6 +207,13 @@
         "StringParameter": "Horizontal samples (Suffix A) plugs were drilled and trimmed using chilled Nitrogen gas every 0.30m for routine core analysis (most of the samples were sleeved in nickel with steel screens). The horizontal plugs were cleaned of residual hydrocarbons and salts using warm THF, warm toluene and warm methanol respectively. Hydrocarbon removal was confirmed by gas chromatography analysis of the toluene, while salt removal was indicated by a negative reaction to silver nitrate in the methanol. After cleaning, the samples were dried in a convection oven at 105°C to a constant weight +/- 0.02 g. After drying, the samples were cooled down to room temperature in a desiccator, prior to analysis.",
         "ParameterKindID": "partition-id:reference-data--ParameterKind:String:",
         "ParameterRoleID": "partition-id:reference-data--ParameterRole:Input:"
+      }
+    ],
+    "Remarks": [
+      {
+        "RemarkID": "Remark 1",
+        "Remark": "Mounted",
+        "RemarkSource": "Kentish Knock South 1 Completion Report, page 453."
       }
     ],
     "ExtensionProperties": {}

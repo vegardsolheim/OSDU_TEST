@@ -11119,20 +11119,6 @@
       },
       {
         "cardinality": "*",
-        "name": "RCAMeasurements[].Conditions.OtherConditions[].UnitOfMeasureID",
-        "targetEntity": "UnitOfMeasure",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RCAMeasurements[].Conditions.OtherConditions[].ParameterTypeID",
-        "targetEntity": "ParameterType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
         "targetEntity": "UnitOfMeasure",
         "targetGroup": "reference-data",
@@ -11146,6 +11132,20 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].PermeabilityMeasurementTypeID",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].PorosityMeasurementTypeID",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "GrainDensityMeasurementTypeID",
         "targetEntity": "GrainDensityMeasurementType",
@@ -11154,15 +11154,8 @@
       },
       {
         "cardinality": "1",
-        "name": "PermeabilityMeasurementTypeID",
-        "targetEntity": "PermeabilityMeasurementType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "PorosityMeasurementTypeID",
-        "targetEntity": "PorosityMeasurementType",
+        "name": "SaturationMethodTypeID",
+        "targetEntity": "SaturationMethodType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -11336,6 +11329,29 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SaturationMethodType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SaturationMethodType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SaturationMethodType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

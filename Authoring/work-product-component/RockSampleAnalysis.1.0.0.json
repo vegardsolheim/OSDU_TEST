@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/work-product-component/RockSampleAnalysis.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "RockSampleAnalysis",
@@ -107,80 +107,33 @@
                     "properties": {
                       "Pressure": {
                         "type": "number",
+                        "title": "Pressure",
                         "description": "The pressure condition for the analysis.",
                         "x-osdu-frame-of-reference": "UOM:pressure"
                       },
                       "Temperature": {
                         "type": "number",
+                        "title": "Temperature",
                         "description": "The temperature condition for the analysis.",
                         "x-osdu-frame-of-reference": "UOM:thermodynamic temperature"
                       },
                       "PressureMeasurementTypeID": {
                         "type": "string",
+                        "title": "Pressure Measurement Type ID",
                         "description": "Identifies the environment where the pressure was measured. E.g. Ambient, Overburden",
                         "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PressureMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                       },
-                      "OtherConditions": {
-                        "type": "array",
-                        "description": "Other parameters  values involved in the analysis.",
-                        "x-osdu-indexing": {
-                          "type": "flattened"
-                        },
-                        "items": {
-                          "type": "object",
-                          "title": "AbstractSpecification",
-                          "description": "An array element of an analysis specifying the numeric, text or date-time value associated with a ParameterType.",
-                          "properties": {
-                            "EffectiveDateTime": {
-                              "type": "string",
-                              "description": "The date and time at which this specification becomes effective.",
-                              "format": "date-time"
-                            },
-                            "TerminationDateTime": {
-                              "type": "string",
-                              "description": "The first point in time when this specification is no longer in effect.",
-                              "format": "date-time"
-                            },
-                            "SpecificationQuantity": {
-                              "type": "number",
-                              "description": "The numeric value of the parameter.",
-                              "x-osdu-frame-of-reference": "UOM_via_property:UnitOfMeasureID"
-                            },
-                            "SpecificationDate": {
-                              "type": "string",
-                              "description": "The date value of the parameter.",
-                              "format": "date"
-                            },
-                            "SpecificationDateTime": {
-                              "type": "string",
-                              "description": "The date and time value of the parameter.",
-                              "format": "date-time"
-                            },
-                            "SpecificationIndicator": {
-                              "type": "boolean",
-                              "description": "The indicator value of the parameter."
-                            },
-                            "SpecificationText": {
-                              "type": "string",
-                              "description": "The text value of the parameter."
-                            },
-                            "SpecificationTime": {
-                              "type": "string",
-                              "description": "The time value of the parameter.",
-                              "format": "time"
-                            },
-                            "UnitOfMeasureID": {
-                              "type": "string",
-                              "description": "The unit for the quantity parameter, like metre (m in SI units system) for quantity Length.",
-                              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                            },
-                            "ParameterTypeID": {
-                              "type": "string",
-                              "description": "Parameter representing a property or characteristic.",
-                              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ParameterType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-                            }
-                          }
-                        }
+                      "MeanPressure": {
+                        "type": "number",
+                        "title": "Mean Pressure",
+                        "description": "The average pressure in which the gas permeability has been measured.",
+                        "x-osdu-frame-of-reference": "UOM:pressure"
+                      },
+                      "PorePressure": {
+                        "type": "number",
+                        "title": "Pore Pressure",
+                        "description": "The pressure of the fluid in the pore space.",
+                        "x-osdu-frame-of-reference": "UOM:pressure"
                       }
                     }
                   },
@@ -258,6 +211,48 @@
                         }
                       }
                     }
+                  },
+                  "Remarks": {
+                    "type": "array",
+                    "title": "Analysis Remarks",
+                    "description": "An array containing operational or quality comments pertaining to a rock sample analysis.",
+                    "x-osdu-indexing": {
+                      "type": "flattened"
+                    },
+                    "items": {
+                      "type": "object",
+                      "title": "Remark",
+                      "description": "An array containing narrative remarks pertaining to a rock sample analysis.",
+                      "properties": {
+                        "RemarkID": {
+                          "type": "string",
+                          "title": "Remark ID",
+                          "description": "A unique identifier for each remark record."
+                        },
+                        "Remark": {
+                          "type": "string",
+                          "title": "Remark",
+                          "description": "A descriptive comment for this remark."
+                        },
+                        "RemarkSource": {
+                          "type": "string",
+                          "title": "Remark Source",
+                          "description": "The person, vendor, interpreter or other provider of information."
+                        }
+                      }
+                    }
+                  },
+                  "PermeabilityMeasurementTypeID": {
+                    "type": "string",
+                    "title": "Permeability Measurement Type ID",
+                    "description": "The measurement type used to obtain the Permeability values.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PermeabilityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                  },
+                  "PorosityMeasurementTypeID": {
+                    "type": "string",
+                    "title": "Porosity Measurement Type ID",
+                    "description": "The measurement type used to obtain the Porosity values.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PorosityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                   }
                 }
               }
@@ -274,47 +269,35 @@
               "description": "The measurement type used to obtain the GrainDensity value.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GrainDensityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
-            "PermeabilityMeasurementTypeID": {
-              "type": "string",
-              "title": "Permeability Measurement Type ID",
-              "description": "The measurement type used to obtain the RCAMeasurements[].Permeability values.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PermeabilityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "SaturationOil": {
+              "type": "number",
+              "title": "Saturation Oil",
+              "description": "The fraction of oil volume compared to the total pore volume.",
+              "x-osdu-frame-of-reference": "UOM:volume per volume"
             },
-            "PorosityMeasurementTypeID": {
-              "type": "string",
-              "title": "Porosity Measurement Type ID",
-              "description": "The measurement type used to obtain the RCAMeasurements[].Porosity values.",
-              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PorosityMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "SaturationWater": {
+              "type": "number",
+              "title": "Saturation Water",
+              "description": "The fraction of water volume compared to the total pore volume.",
+              "x-osdu-frame-of-reference": "UOM:volume per volume"
             },
-            "Remarks": {
-              "type": "array",
-              "title": "Analysis Remarks",
-              "description": "An array containing operational or quality comments pertaining to a rock sample analysis.",
-              "x-osdu-indexing": {
-                "type": "flattened"
-              },
-              "items": {
-                "type": "object",
-                "title": "Remark",
-                "description": "An array containing narrative remarks pertaining to a rock sample analysis.",
-                "properties": {
-                  "RemarkID": {
-                    "type": "string",
-                    "title": "Remark ID",
-                    "description": "A unique identifier for each remark record."
-                  },
-                  "Remark": {
-                    "type": "string",
-                    "title": "Remark",
-                    "description": "A descriptive comment for this remark."
-                  },
-                  "RemarkSource": {
-                    "type": "string",
-                    "title": "Remark Source",
-                    "description": "The person, vendor, interpreter or other provider of information."
-                  }
-                }
-              }
+            "SaturationGas": {
+              "type": "number",
+              "title": "Saturation Gas",
+              "description": "The fraction of gas volume compared to the total pore volume.",
+              "x-osdu-frame-of-reference": "UOM:volume per volume"
+            },
+            "SaturationMethodTypeID": {
+              "type": "string",
+              "title": "Saturation Method Type ID",
+              "description": "The saturation method type, like Dean Stark, Retort, Karl Fischer.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SaturationMethodType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            },
+            "WeightOfSalt": {
+              "type": "number",
+              "title": "Weight Of Salt",
+              "description": "The weight of salt in the brine, needed in conjunction with SaturationWater.",
+              "x-osdu-frame-of-reference": "UOM:mass"
             }
           }
         },
@@ -335,6 +318,36 @@
             "TargetPropertyName": "SampleOrientationID"
           },
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SampleOrientationType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Remarks": {
+          "type": "array",
+          "title": "Analysis Remarks",
+          "description": "An array containing operational or quality comments pertaining to a rock sample analysis.",
+          "x-osdu-indexing": {
+            "type": "flattened"
+          },
+          "items": {
+            "type": "object",
+            "title": "Remark",
+            "description": "An array containing narrative remarks pertaining to a rock sample analysis.",
+            "properties": {
+              "RemarkID": {
+                "type": "string",
+                "title": "Remark ID",
+                "description": "A unique identifier for each remark record."
+              },
+              "Remark": {
+                "type": "string",
+                "title": "Remark",
+                "description": "A descriptive comment for this remark."
+              },
+              "RemarkSource": {
+                "type": "string",
+                "title": "Remark Source",
+                "description": "The person, vendor, interpreter or other provider of information."
+              }
+            }
+          }
         }
       }
     }

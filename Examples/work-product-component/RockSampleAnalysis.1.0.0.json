@@ -40,7 +40,6 @@
         "VerticalMeasurement.VerticalMeasurement",
         "TopDepth",
         "BottomDepth",
-        "RoutineCoreAnalysis.RCAMeasurements[0].Conditions.OtherConditions[0].SpecificationQuantity",
         "RoutineCoreAnalysis.RCAMeasurements[0].OtherMeasurements[0].SpecificationQuantity"
       ]
     },
@@ -50,7 +49,9 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
-        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.Pressure"
+        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.Pressure",
+        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.MeanPressure",
+        "RoutineCoreAnalysis.RCAMeasurements[].Conditions.PorePressure"
       ]
     },
     {
@@ -77,7 +78,10 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
-        "RoutineCoreAnalysis.RCAMeasurements[].Porosity"
+        "RoutineCoreAnalysis.RCAMeasurements[].Porosity",
+        "RoutineCoreAnalysis.SaturationOil",
+        "RoutineCoreAnalysis.SaturationWater",
+        "RoutineCoreAnalysis.SaturationGas"
       ]
     },
     {
@@ -87,6 +91,15 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
         "RoutineCoreAnalysis.GrainDensity"
+      ]
+    },
+    {
+      "kind": "Unit",
+      "name": "kg",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "propertyNames": [
+        "RoutineCoreAnalysis.WeightOfSalt"
       ]
     }
   ],
@@ -379,20 +392,8 @@
             "Pressure": 12345.6,
             "Temperature": 12345.6,
             "PressureMeasurementTypeID": "namespace:reference-data--PressureMeasurementType:Ambient:",
-            "OtherConditions": [
-              {
-                "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-                "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-                "SpecificationQuantity": 12345.6,
-                "SpecificationDate": "2020-02-13",
-                "SpecificationDateTime": "2020-02-13T09:13:15.55Z",
-                "SpecificationIndicator": true,
-                "SpecificationText": "Example SpecificationText",
-                "SpecificationTime": "2020-02-13",
-                "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-                "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
-              }
-            ]
+            "MeanPressure": 12345.6,
+            "PorePressure": 12345.6
           },
           "Permeability": 12345.6,
           "Porosity": 12345.6,
@@ -409,24 +410,36 @@
               "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
               "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
             }
-          ]
+          ],
+          "Remarks": [
+            {
+              "RemarkID": "Example Remark ID",
+              "Remark": "Example Remark",
+              "RemarkSource": "Example Remark Source"
+            }
+          ],
+          "PermeabilityMeasurementTypeID": "namespace:reference-data--PermeabilityMeasurementType:Air:",
+          "PorosityMeasurementTypeID": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:"
         }
       ],
       "GrainDensity": 12345.6,
       "GrainDensityMeasurementTypeID": "namespace:reference-data--GrainDensityMeasurementType:BoylesLaw:",
-      "PermeabilityMeasurementTypeID": "namespace:reference-data--PermeabilityMeasurementType:Air:",
-      "PorosityMeasurementTypeID": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:",
-      "Remarks": [
-        {
-          "RemarkID": "Example Remark ID",
-          "Remark": "Example Remark",
-          "RemarkSource": "Example Remark Source"
-        }
-      ]
+      "SaturationOil": 12345.6,
+      "SaturationWater": 12345.6,
+      "SaturationGas": 12345.6,
+      "SaturationMethodTypeID": "namespace:reference-data--SaturationMethodType:DeanStark:",
+      "WeightOfSalt": 12345.6
     },
     "LaboratoryName": "Example LaboratoryName",
     "AnalysisOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "SampleOrientationID": "namespace:reference-data--SampleOrientationType:Horizontal:",
+    "Remarks": [
+      {
+        "RemarkID": "Example Remark ID",
+        "Remark": "Example Remark",
+        "RemarkSource": "Example Remark Source"
+      }
+    ],
     "ExtensionProperties": {}
   }
 }
