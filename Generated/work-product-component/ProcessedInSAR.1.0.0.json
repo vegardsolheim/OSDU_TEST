@@ -112,7 +112,7 @@
               "type": "string",
               "title": "Application",
               "description": "Use or purpose of data acquisition. For example: Biomass estimation, Ship Detection, Vegetation monitoring, Geomorphology, CCS Storage monitoring, Oil & Gas field injection, Wellbore Casing Failure",
-              "example": "Vegetation monitoring",
+              "example": "namespace:reference-data--InSARApplication:VegetationMonitoring:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARApplication:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -131,6 +131,7 @@
               "type": "string",
               "title": "Satellite Mission",
               "description": "The name of the Satellite Mission that the individual Satellite belongs to. (See data.SatelliteName.) Examples include: Radarsat, Sentinel, COSMO-SkyMed, Kompsat",
+              "example": "namespace:reference-data--SatelliteMission:Sentinel:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SatelliteMission:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -148,7 +149,7 @@
             "WavelengthID": {
               "type": "string",
               "title": "Wavelength",
-              "description": "The wavelength of the satellite.  This is related to the Frequency Band property. (See data.FrequencyBandID.) Examples include: 150-300 mm, 75-150mm, 37.5-75mm",
+              "description": "The wavelength of the satellite. This is related to the Frequency Band property. (See data.FrequencyBandID.) Examples include: 150-300, 75-150, 37.5-75",
               "x-osdu-frame-of-reference": "UOM:length",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARWavelength:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
@@ -161,8 +162,8 @@
             "FrequencyBandID": {
               "type": "string",
               "title": "Frequency Band",
-              "description": "Image frequency band or resolution. For example: C / X / L / P. This is related to the wavelength",
-              "example": "X",
+              "description": "Image frequency band or resolution. For example: C / X / L / P. This is related to the wavelength. (See data.WavelengthID.)",
+              "example": "namespace:reference-data--InSARFrequencyBand:X:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARFrequencyBand:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -175,7 +176,7 @@
               "type": "string",
               "title": "Satellite Geometry",
               "description": "Geometry of the satellite which indicates the orbital path. For example in a Ascending geometry  the satellite is travelling North and imaging East. Descending is moving South and imaging West",
-              "example": "Ascending",
+              "example": "namespace:reference-data--SatelliteGeometry:Ascending:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SatelliteGeometry:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -188,7 +189,7 @@
               "type": "string",
               "title": "Imaging Mode ID",
               "description": "Imaging mode utilised. For example: Stripmap, Spotlight, ScanSAR, etc",
-              "example": "ScanSAR",
+              "example": "namespace:reference-data--InSARImageMode:ScanSAR:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARImageMode:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -256,7 +257,7 @@
               "type": "string",
               "title": "Service Company",
               "description": "Company or organisation who processed the data",
-              "example": "Dolphin",
+              "example": "namespace:master-data--Organisation:Dolphin:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -269,7 +270,7 @@
               "type": "string",
               "title": "ProcessingType",
               "description": "The type of processing used to produce the data set. For example: Coherence, Multilook, Interferometric SAR (InSAR), Differential (DInSAR), Polarimetric SAR (PolSAR), Polarimetric Interferometric SAR (PolInSAR), etc",
-              "example": "InSAR",
+              "example": "namespace:reference-data--InSARProcessingType:InSAR:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARProcessingType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -282,7 +283,7 @@
               "type": "string",
               "title": "Polarisation",
               "description": "Polarisation captures the longitudinal wave in a single plane. Two are commonly used, Horizontal (H), Vertical (V)  and combinations of the two. One represents the transmission and the  other the receiver. For example: VV, VH, HH, HV",
-              "example": "VH",
+              "example": "namespace:reference-data--InSARPolarisation:VH:",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARPolarisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
