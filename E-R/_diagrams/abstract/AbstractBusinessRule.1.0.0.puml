@@ -22,12 +22,16 @@ abstract class "AbstractBusinessRule" <<abstract>>
    note top of "AbstractBusinessRule" : Class evaluated\nin this E-R diagram
    class "QualityDataRuleSet" <<reference-data>>
    "AbstractBusinessRule" --> "*" "QualityDataRuleSet" : "DataRuleSets[].DataRuleSetID"
-   class "QualityDataRule" <<reference-data>>
-   "QualityDataRuleSet" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
    abstract class "AbstractReferenceType" <<abstract>>
-   "QualityDataRule" *-- "1" "AbstractReferenceType" : "allOf"
+   "QualityDataRuleSet" *-- "1" "AbstractReferenceType" : "allOf"
    abstract class "AbstractAliasNames" <<abstract>>
    "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
+   class "QualityDataRule" <<reference-data>>
+   "QualityDataRuleSet" --> "*" "QualityDataRule" : "DataRules[].DataRuleID"
+   "QualityDataRule" *-- "1" "AbstractReferenceType" : "allOf"
+   class "DataRuleDimensionType" <<reference-data>>
+   "QualityDataRule" --> "1" "DataRuleDimensionType" : "DataRuleDimensionTypeID"
+   "DataRuleDimensionType" *-- "1" "AbstractReferenceType" : "allOf"
    class "DataRulePurposeType" <<reference-data>>
    "QualityDataRuleSet" --> "*" "DataRulePurposeType" : "DataRules[].DataRulePurposeClass"
    "DataRulePurposeType" *-- "1" "AbstractReferenceType" : "allOf"
