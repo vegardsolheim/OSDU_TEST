@@ -77,23 +77,23 @@ multi-dialect/multilingual. This will address definitions as well as behavior du
 guided by configuration contexts and/or local override dialect/language indicators.
 
 Some Reference Data Object Type definitions and sets of object instances are supplied with the OSDU Data Platform
-[^foot1]. These are controlled for each Reference Data Object Type by the level of governance established by the OSDU
+[^1]. These are controlled for each Reference Data Object Type by the level of governance established by the OSDU
 Forum. The governance level for a particular Reference Data Object Type is defined in the schema definition for that
 entity using the JSON schema extension property `x-osdu-governance-model`. The levels are defined as follows:
 
 - Fixed: the values are pre-determined by agreement in the OSDU Forum
 
   This level of governance is usually used for reference data types that have short well-known lists and are highly
-  benefited by interoperability between companies, or are required for the proper operation of the Data Platform. [^foot2]
+  benefited by interoperability between companies, or are required for the proper operation of the Data Platform. [^2]
 
 - Open: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
 
   Custom values should not conflict with Forum values. This level of governance is used for Reference Data Object Types that
   will benefit from some amount of interoperability but also are uncontrolled enough that companies can add their own
-  values. [^foot3]
+  values. [^3]
 
 - Local: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
-  entity by way of example [^foot4]
+  entity by way of example [^4]
 
   Companies need to create their own value list. These reference data types have little benefit apart from
   interoperability, and agreed-upon values are hard to come by.
@@ -358,10 +358,10 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 ---
 Footnotes
-[^foot1]: The completeness of the OSDU Forum delivered sets depends on the governance model.
-[^foot2]: For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
-[^foot3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
+[^1]: The completeness of the OSDU Forum delivered sets depends on the governance model.
+[^2]: For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
+[^3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
 achieving platform and application interoperability. 
-[^foot4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
+[^4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
 for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
 Platform owners/operators to support their needs and foster interoperability. 
