@@ -358,10 +358,10 @@ necessarily drawn from the OSDU Forum-approved value lists.
 
 ---
 Footnotes
-[^foot1] The completeness of the OSDU Forum delivered sets depends on the governance model.
-[^foot2] For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
-[^foot3] For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
+[^foot1]: The completeness of the OSDU Forum delivered sets depends on the governance model.
+[^foot2]: For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
+[^foot3]: For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
 achieving platform and application interoperability. 
-[^foot4] The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
+[^foot4]: The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
 for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
 Platform owners/operators to support their needs and foster interoperability. 
