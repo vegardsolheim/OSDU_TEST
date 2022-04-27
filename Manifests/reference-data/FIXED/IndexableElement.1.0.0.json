@@ -783,6 +783,35 @@
         "Source": "Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA 285303df.",
         "CommitDate": "2022-01-06T09:31:36+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--IndexableElement:lines",
+      "kind": "osdu:wks:reference-data--IndexableElement:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "lines",
+        "Description": "Allows to select representation's lines",
+        "Code": "lines",
+        "AttributionAuthority": "Energistics",
+        "AttributionPublication": "From RESQML V2.2 RC1 Data Exchange format",
+        "Source": "Workbook Published/IndexableElement.1.0.0.xlsx; commit SHA ec6ac15c.",
+        "CommitDate": "2022-04-07T09:35:20+02:00"
+      }
     }
   ]
 }

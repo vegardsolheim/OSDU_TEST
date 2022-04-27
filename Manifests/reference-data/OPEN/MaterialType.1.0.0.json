@@ -22,6 +22,7 @@
       },
       "data": {
         "Name": "Steel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Steel' based material",
         "Code": "Steel",
         "AttributionAuthority": "OSDU",
@@ -51,6 +52,7 @@
       },
       "data": {
         "Name": "Brass",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Brass' based material",
         "Code": "Brass",
         "AttributionAuthority": "OSDU",
@@ -80,6 +82,7 @@
       },
       "data": {
         "Name": "Monel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Monel' based material",
         "Code": "Monel",
         "AttributionAuthority": "OSDU",
@@ -109,6 +112,7 @@
       },
       "data": {
         "Name": "StainlessSteel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'StainlessSteel' based material",
         "Code": "StainlessSteel",
         "AttributionAuthority": "OSDU",
@@ -138,6 +142,7 @@
       },
       "data": {
         "Name": "253525Cr32Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '253525Cr32Ni3Mo' based material",
         "Code": "253525Cr32Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -167,6 +172,7 @@
       },
       "data": {
         "Name": "Super13Cr5Ni1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni1Mo' based material",
         "Code": "Super13Cr5Ni1Mo",
         "AttributionAuthority": "OSDU",
@@ -196,6 +202,7 @@
       },
       "data": {
         "Name": "9CrL80Casing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '9CrL80Casing&Tubing' based material",
         "Code": "9CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
@@ -225,6 +232,7 @@
       },
       "data": {
         "Name": "SteelDrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelDrillCollar' based material",
         "Code": "SteelDrillCollar",
         "AttributionAuthority": "OSDU",
@@ -254,6 +262,7 @@
       },
       "data": {
         "Name": "Super13Cr4Ni1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr4Ni1Mo' based material",
         "Code": "Super13Cr4Ni1Mo",
         "AttributionAuthority": "OSDU",
@@ -283,6 +292,7 @@
       },
       "data": {
         "Name": "Alloy25DrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Alloy25DrillCollar' based material",
         "Code": "Alloy25DrillCollar",
         "AttributionAuthority": "OSDU",
@@ -312,6 +322,7 @@
       },
       "data": {
         "Name": "Alloy2827Cr31Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Alloy2827Cr31Ni4Mo' based material",
         "Code": "Alloy2827Cr31Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -341,6 +352,7 @@
       },
       "data": {
         "Name": "13Cr1Ni",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13Cr1Ni' based material",
         "Code": "13Cr1Ni",
         "AttributionAuthority": "OSDU",
@@ -370,6 +382,7 @@
       },
       "data": {
         "Name": "SuperDuplex26Cr6Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SuperDuplex26Cr6Ni3Mo' based material",
         "Code": "SuperDuplex26Cr6Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -399,6 +412,7 @@
       },
       "data": {
         "Name": "SuperDuplex25Cr7Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SuperDuplex25Cr7Ni4Mo' based material",
         "Code": "SuperDuplex25Cr7Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -428,6 +442,7 @@
       },
       "data": {
         "Name": "SteelLinePipeASTM",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLinePipeASTM' based material",
         "Code": "SteelLinePipeASTM",
         "AttributionAuthority": "OSDU",
@@ -457,6 +472,7 @@
       },
       "data": {
         "Name": "SteelCasing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelCasing&Tubing' based material",
         "Code": "SteelCasing&Tubing",
         "AttributionAuthority": "OSDU",
@@ -486,6 +502,7 @@
       },
       "data": {
         "Name": "SteelDrillPipe",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelDrillPipe' based material",
         "Code": "SteelDrillPipe",
         "AttributionAuthority": "OSDU",
@@ -515,6 +532,7 @@
       },
       "data": {
         "Name": "SteelLinePipe",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLinePipe' based material",
         "Code": "SteelLinePipe",
         "AttributionAuthority": "OSDU",
@@ -544,6 +562,7 @@
       },
       "data": {
         "Name": "SteelCoiledTubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelCoiledTubing' based material",
         "Code": "SteelCoiledTubing",
         "AttributionAuthority": "OSDU",
@@ -573,6 +592,7 @@
       },
       "data": {
         "Name": "1515LCDrillCollar",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '1515LCDrillCollar' based material",
         "Code": "1515LCDrillCollar",
         "AttributionAuthority": "OSDU",
@@ -602,6 +622,7 @@
       },
       "data": {
         "Name": "1515LC",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '1515LC' based material",
         "Code": "1515LC",
         "AttributionAuthority": "OSDU",
@@ -631,6 +652,7 @@
       },
       "data": {
         "Name": "CRAC27615Cr60Ni16Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'CRAC27615Cr60Ni16Mo' based material",
         "Code": "CRAC27615Cr60Ni16Mo",
         "AttributionAuthority": "OSDU",
@@ -660,6 +682,7 @@
       },
       "data": {
         "Name": "13CrL80Casing&Tubing",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13CrL80Casing&Tubing' based material",
         "Code": "13CrL80Casing&Tubing",
         "AttributionAuthority": "OSDU",
@@ -689,6 +712,7 @@
       },
       "data": {
         "Name": "SteelLowAlloySteel",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SteelLowAlloySteel' based material",
         "Code": "SteelLowAlloySteel",
         "AttributionAuthority": "OSDU",
@@ -718,6 +742,7 @@
       },
       "data": {
         "Name": "13Cr",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '13Cr' based material",
         "Code": "13Cr",
         "AttributionAuthority": "OSDU",
@@ -747,6 +772,7 @@
       },
       "data": {
         "Name": "Duplex25Cr7Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Duplex25Cr7Ni3Mo' based material",
         "Code": "Duplex25Cr7Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -776,6 +802,7 @@
       },
       "data": {
         "Name": "Super13Cr5Ni2Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni2Mo' based material",
         "Code": "Super13Cr5Ni2Mo",
         "AttributionAuthority": "OSDU",
@@ -805,6 +832,7 @@
       },
       "data": {
         "Name": "Super13Cr5Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Super13Cr5Ni3Mo' based material",
         "Code": "Super13Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -834,6 +862,7 @@
       },
       "data": {
         "Name": "Duplex22Cr5Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'Duplex22Cr5Ni3Mo' based material",
         "Code": "Duplex22Cr5Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -863,6 +892,7 @@
       },
       "data": {
         "Name": "203522Cr35Ni4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '203522Cr35Ni4Mo' based material",
         "Code": "203522Cr35Ni4Mo",
         "AttributionAuthority": "OSDU",
@@ -892,6 +922,7 @@
       },
       "data": {
         "Name": "255025Cr50Ni6Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '255025Cr50Ni6Mo' based material",
         "Code": "255025Cr50Ni6Mo",
         "AttributionAuthority": "OSDU",
@@ -921,6 +952,7 @@
       },
       "data": {
         "Name": "82521Cr42Ni3Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '82521Cr42Ni3Mo' based material",
         "Code": "82521Cr42Ni3Mo",
         "AttributionAuthority": "OSDU",
@@ -950,6 +982,7 @@
       },
       "data": {
         "Name": "G322Cr50Ni7Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'G322Cr50Ni7Mo' based material",
         "Code": "G322Cr50Ni7Mo",
         "AttributionAuthority": "OSDU",
@@ -979,6 +1012,7 @@
       },
       "data": {
         "Name": "9Cr1Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '9Cr1Mo' based material",
         "Code": "9Cr1Mo",
         "AttributionAuthority": "OSDU",
@@ -1008,6 +1042,7 @@
       },
       "data": {
         "Name": "CS",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'CS' based material",
         "Code": "CS",
         "AttributionAuthority": "OSDU",
@@ -1037,6 +1072,7 @@
       },
       "data": {
         "Name": "SST",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from 'SST' based material",
         "Code": "SST",
         "AttributionAuthority": "OSDU",
@@ -1066,6 +1102,7 @@
       },
       "data": {
         "Name": "718",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '718' based material",
         "Code": "718",
         "AttributionAuthority": "OSDU",
@@ -1095,6 +1132,7 @@
       },
       "data": {
         "Name": "925",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '925' based material",
         "Code": "925",
         "AttributionAuthority": "OSDU",
@@ -1124,6 +1162,7 @@
       },
       "data": {
         "Name": "174PH",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '174PH' based material",
         "Code": "174PH",
         "AttributionAuthority": "OSDU",
@@ -1153,6 +1192,7 @@
       },
       "data": {
         "Name": "4140",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '4140' based material",
         "Code": "4140",
         "AttributionAuthority": "OSDU",
@@ -1182,6 +1222,7 @@
       },
       "data": {
         "Name": "42Cr4Mo",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '42Cr4Mo' based material",
         "Code": "42Cr4Mo",
         "AttributionAuthority": "OSDU",
@@ -1211,6 +1252,7 @@
       },
       "data": {
         "Name": "4140110",
+        "InactiveIndicator": true,
         "Description": "Tubular Component made from '4140110' based material",
         "Code": "4140110",
         "AttributionAuthority": "OSDU",
@@ -1245,6 +1287,7 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Oil Product Kind is a mixture of hydrocarbon substances that occurs as a liquid at stock tank conditions.",
         "Code": "Oil",
         "AttributionAuthority": "The Open Group",
@@ -1280,6 +1323,7 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Gas Product Kind is a hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.",
         "Code": "Gas",
         "AttributionAuthority": "The Open Group",
@@ -1315,6 +1359,7 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Condensate Product Kind is a natural gas mixture that exists in a gas phase at reservoir conditions but condenses to a liquid phase as the gas temperature drops during production and processing.",
         "Code": "Condensate",
         "AttributionAuthority": "The Open Group",
@@ -1351,6 +1396,7 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Nonhydrocarbon Gas Product Kind is a non-hydrocarbon substance that exists as a vapor at reservoir conditions or flashes into a vapor during subsequent processing.",
         "Code": "NonhydrocarbonGas",
         "AttributionAuthority": "The Open Group",
@@ -1386,6 +1432,7 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
+        "InactiveIndicator": true,
         "Description": "The Steam Product Kind is water in the gas phase.",
         "Code": "Steam",
         "AttributionAuthority": "PPDM",
