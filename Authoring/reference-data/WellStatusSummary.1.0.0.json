@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
     "OSDU"
@@ -26,14 +26,6 @@
     {
       "type": "object",
       "properties": {
-        "PrimaryProductTypeIDs": {
-          "type": "array",
-          "description": "The list of primary product types permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.",
-          "items": {
-            "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellProductType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
-          }
-        },
         "PrimaryProductTypeID": {
           "type": "string",
           "description": "The primary product type permitted in this summary category. Product Type [Well Product Type] is the physical product(s) that can be attributed to any well component. A Primary Product Significance identifies the Product Type that is most significant.",
@@ -81,7 +73,7 @@
         },
         "PlayTypeID": {
           "type": "string",
-          "description": "The play type permitted in this summary category.",
+          "description": "Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PlayType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         }
       }

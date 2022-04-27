@@ -15969,13 +15969,6 @@
         "type": "composition"
       },
       {
-        "cardinality": "*",
-        "name": "PrimaryProductTypeIDs[]",
-        "targetEntity": "WellProductType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "1",
         "name": "PrimaryProductTypeID",
         "targetEntity": "WellProductType",

@@ -232,9 +232,8 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
    class "WellProductType" <<reference-data>>
-   "WellStatusSummary" --> "*" "WellProductType" : "PrimaryProductTypeIDs[]"
-   "WellProductType" *-- "1" "AbstractReferenceType" : "allOf"
    "WellStatusSummary" --> "1" "WellProductType" : "PrimaryProductTypeID"
+   "WellProductType" *-- "1" "AbstractReferenceType" : "allOf"
    "WellStatusSummary" --> "1" "WellProductType" : "SecondaryProductTypeID"
    "WellStatusSummary" --> "1" "WellProductType" : "TertiaryProductTypeID"
    "WellStatusSummary" --> "1" "WellProductType" : "ShowProductTypeID"
