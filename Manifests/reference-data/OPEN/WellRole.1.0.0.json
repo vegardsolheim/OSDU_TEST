@@ -26,8 +26,8 @@
         "Description": "In a Multiple Products injector, the injection alternates between products.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -55,8 +55,8 @@
         "Description": "In a Single Product injector, the injection does not alternate between products.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -84,8 +84,8 @@
         "Description": "Cyclic allows a well to alternate between the roles of Produce and Inject. A well with a qualifier of cyclic does not require regulatory approvals to change between producing and injecting.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -113,8 +113,8 @@
         "Description": "Simultaneous may be used when a well or a wellbore is simultaneously producing and injecting to and from the subsurface. This may be by a dual string installation, or by an annulus and production string combination.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -142,8 +142,8 @@
         "Description": "Disposal is for the purpose of permanent injection of a waste fluid into a reservoir.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -171,8 +171,8 @@
         "Description": "Observation is for the purpose of monitoring subsurface conditions.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -200,8 +200,8 @@
         "Description": "Relief is for the purpose of intersecting another well where control has been or may be lost (e.g. blowout).",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -229,8 +229,8 @@
         "Description": "Storage is for the purpose of injection and subsequent recovery of a fluid into / out of a reservoir.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -258,8 +258,8 @@
         "Description": "Supply is for the purpose of obtaining fluids for operations.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -287,8 +287,8 @@
         "Description": "A Role of Inject is to force fluids into the reservoir to enhance recovery of hydrocarbons.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -316,8 +316,8 @@
         "Description": "A facet value of No Role indicates the well or component does not have a current configuration that would accomplish any specific purpose.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -345,8 +345,8 @@
         "Description": "A Role of Produce is to extract products for commercial purposes.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -374,8 +374,8 @@
         "Description": "A Role of Produce/Inject can both produce and inject, either cyclically or simultaneously.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -403,8 +403,8 @@
         "Description": "A Role of Research describes a well drilled primarily with the intention of gathering data. The information may include stratigraphy, temperature gradient, or evaluation of new technologies.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -432,8 +432,8 @@
         "Description": "A Role of Service provides maintenance and monitoring; for example, fluid monitoring, blowout relief, borehole re-acquisition.",
         "AttributionAuthority": "PPDM WSC v3",
         "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
-        "Source": "Workbook Authoring/WellRole.1.0.0.xlsx; commit SHA 45b10f9e.",
-        "CommitDate": "2022-03-14T09:28:08+01:00"
+        "Source": "Workbook Published/WellRole.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     }
   ]

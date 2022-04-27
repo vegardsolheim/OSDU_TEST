@@ -30,8 +30,8 @@
         "Code": "Planning",
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Planning:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         "Code": "Drilling",
         "ConditionID": "{{NAMESPACE}}:reference-data--WellCondition:Active:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Constructing:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -102,8 +102,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -144,8 +144,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil.Light:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA e8a81fe9.",
-        "CommitDate": "2022-04-22T07:59:14+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -185,8 +185,8 @@
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Oil:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
         "ShowProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA e8a81fe9.",
-        "CommitDate": "2022-04-22T07:59:14+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -224,8 +224,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -264,8 +264,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -304,8 +304,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Inject:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -343,8 +343,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -378,8 +378,8 @@
         "FluidDirectionID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Static:",
         "LifecyclePhaseID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Research:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -417,8 +417,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -456,8 +456,8 @@
         ],
         "PrimaryProductTypeID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
         "RoleID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-        "Source": "Workbook Authoring/WellStatusSummary.1.0.0.xlsx; commit SHA 022fb056.",
-        "CommitDate": "2022-04-04T09:57:12+02:00"
+        "Source": "Workbook Published/WellStatusSummary.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     }
   ]
