@@ -1,3 +1,7 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # OSDU Schema Composition
 
 OSDU standard records require a number of top-level properties, which are mandated by OSDU. 
@@ -22,19 +26,118 @@ Goals:
   All suspected spelling mistakes are 
   [located here: `osdu-spelling.new.dictionary`](../Proposals/osdu-spelling.new.dictionary).
 * Change report (provided the environment to a local git clone of the community schema 
-  mirror is set up) The variable to set is:`COMMUNITY_SCHEMA_REPO`
+  mirror is set up) The variable to set is: `COMMUNITY_SCHEMA_REPO`
 
 These goals are achieved by running the [OsduSchemaComposer.py](../OsduSchemaComposer.py) 
 script. 
 
-If the script completes without serious errors, the documentation and E-R 
-diagrams can be updated by running the [ErAnalyzer.py](ErAnalyzer.md) script.
+Prior to the first execution, it is important to carry out the setup described in the [README.md](README.md). 
+Make sure the virtual environment is activated (see [2. Parse Proposals, Compose Schemas, Create Examples, Update Documentation](README.md#2-parse-proposals-compose-schemas-create-examples-update-documentation)) 
 
-Suspected spelling errors are saved in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
-This file excluded from `git`.
+Back to the [TOC](#TOC)
+
+# Launching OsduSchemaComposer -app
+
+The launch command is:
+
+```shell
+python OsduSchemaComposer.py -app
+```
+
+When the program is launched the first time, two 'paths' are requested by opening a directory selector:
+1. the location of the local copy of the [reference-values repository](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/tree/master), which is used to fetch the OSDU defined reference values for documentation and examples.
+2. the location of the local copy of the [community mirror repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master), which is used to compute the changes against.
+
+![OsduSchemaComposer App-Window](_illustrations/OsduSchemaComposer-AppWindow.png)
+
+The top section shows the active branches in the local schema and reference-values repositories. Due to the
+interdependencies, the branches, more often than not, go in pairs. The pairing is 'remembered' by the app (in a local
+file `.PairedRepositories.json`). Changing the schema branch will also activate the paired sibling branch. **_Note:_**
+This may fail due to uncommitted changes in either of the branches. This can only be repaired manually by committing sor
+shelving the uncommitted changes.
+
+The next controls are checkboxes regarding the proposal parsing:
+
+1. **Re-parse Proposal Workbooks** -
+   1. checked means **_all_** workbooks are parsed for schema generation. This option is generally slow and not required
+      during normal operation.
+   2. unchecked means **_only uncommitted workbooks_** are parsed. If a proposal was committed before the schema
+      generation was started, the checked option will make sure that the committed workbooks is re-parsed.
+
+2. **Proposal parsing is speculative**
+   1. checked means that proposed properties with status Pending or blank (=unreviewed) are included in the schema
+      definition.
+   2. unchecked means only **_Accepted_** properties are included in the schema definition.
+
+Back to the [TOC](#TOC)
+
+## Schema Generation Phases
+
+There are 4 phases, which can be enabled disables individually by checkboxes.
+
+1. **Run Schema Generation** is a button, which starts the processing. If the checkbox next to the button is
+
+   1. enabled, the proposal workbooks are parsed and converted to JSON schemas or schema fragments. Serious errors cause
+      the generation to stop. After fixing the root cause of the error, the Run Schema Generation can be restarted.
+      Suspected spelling errors are reported, but also saved in [`osdu-spelling-error-report.txt`](../osdu-spelling-error-report.txt).
+      This file excluded from `git`.
+   2. disabled, the schema generation is skipped (to be used when Worked Examples are created/worked on).
+
+2. **Examples** - If the checkbox next to the label is
+
+   1. enabled, then the worked examples are validated against the schema defined in the `kind` and the auto-generated
+      examples are produced. Detailed documentation in [Examples.md](Examples.md). 
+   2. disabled, then the example validation/creation is skipped. This is useful in the early phases of the schema
+      proposal work.
+
+3. **Documentation** - If the checkbox next to the label is
+
+   1. enabled, then the individual schema documentation pages, the links to examples, worked examples and migration
+      guides
+      are updated. More details in [ErAnalyzer.md](ErAnalyzer.md). 
+   2. disabled, then this step is skipped.
+
+4. **Guides/JSON Injection** - If the checkbox next to the label is
+
+   1. enabled, then the Schema Usage Guide is updated (potentially renumbering chapters), the glossary is re-built and
+      JSON schema or record fragments are inserted from example records (which have been validated(!) in step 2). 
+   2. disabled, then this step is skipped (This is appropriate if no changes occur in the examples or Usage Guide).
+
+Errors and warnings are written to the terminal. Error and warning _summaries_ are written into the Error and Warning
+Messages area. Schema validation failures are typically generating a large output. When such errors occur, it is best to
+run `python Examples.py -v <file-to-validate.json>`.
+
+Back to the [TOC](#TOC)
+
+# Additional Functions
+
+![OsduSchemaComposer App Functions](_illustrations/OsduSchemaComposer-Functions.png)
+
+1. **Report Orphan Types** <br>
+   This function lists all types, which are not referred to by any other type. For reference-data types, this is
+   considered an error. OSDU should not ship unused reference value types.
+2. **Analyse and report reference values schemas/workbooks/manifests** <br>
+   Report types, which do not have schema and workbook and manifest. Also report duplicate workbook and manifest files 
+   (Authoring/Published or FIXED/OPEN/LOCAL/Missing).
+3. **Validate Internal Links** <br>
+   This function scans all markdown documents and looks for relative links (inside the repository), including internal
+   header references. Broken links are reported.
+4. **Refresh Glossary and Usage Guide, validate Hyperlinks** <br>
+   Parse the Glossary resources [EntitySynonymMapping.csv](_doc/GlossaryAndIndexResources/EntitySynonymMapping.csv) and
+   [Glossary.xlsx](_doc/GlossaryAndIndexResources/Glossary.xlsx) and update the Glossary, re-number (if necessary) the
+   Schema Usage Guide chapter numbers. Validate Internal Links is automatically executed afterwards.
+5. **Create Reference Values workbooks for new reference-data schemas** <br>
+   This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
+   case a new reference-data type has been added. No action if no new schemas were created.
+6. **Create Remote Branch Report** <br>
+   Creates a report with links to issues, if available. Not needed in the schema generation and documentation seuquence.
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to
 `git`.
+
+Back to the [TOC](#TOC)
+
+# Command Line Usage
 
 ```shell script
 python OsduSchemaComposer.py -h
@@ -56,13 +159,13 @@ optional arguments:
                 orphans).
 ```
 
-# Environment Variables
+# Environment Variables (only for standalone usage)
 
 | Environment Variable Name | Description                                                                                                                                      |
 |---------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
 | COMMUNITY_SCHEMA_REPO     | path to a local copy of the [OSDU Community Schema GitLab Repository](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master). |
 
-### Error messages
+# Error messages
 
 | Error message                                                                                                                                     | reason                                                                                                                                                                                                                                 |
 |---------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -106,6 +209,9 @@ optional arguments:
 | Warning: Mismatch in group-type/folder {folder} ({proposal-workbook}.xlsx) versus {folder} ({schema-name}.json)                                   | Warning that the proposal is assigned to one group-type/folder while the produced schema is generated in another group-type/folder. Recommended: The workbook is located in the same folder name as the generated schema.              |
 | Warning for {proposal-workbook, sheet}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {PropertyName} | Warning - the property may have been intended as a relationship but at the moment it is just a string property because one of the relationship declarators are empty.                                                                  |
 
+Back to the [TOC](#TOC)
+
 # Schema Composition Sequence
 ![Successful sequence diagram for the script](_illustrations/OsduSchemaComposer.png) 
  
+Back to the [TOC](#TOC)
