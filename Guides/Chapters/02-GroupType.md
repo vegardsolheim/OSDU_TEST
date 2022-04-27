@@ -56,32 +56,44 @@ master data objects, they provide context to digital objects, but rather than tr
 interesting to just know and standardize their names, as in a controlled value list. They tend to refer to concepts that
 exist outside a company’s business processes. They have the following characteristics:
 
-- The catalog of objects grows very slowly
-- They are often “type” concepts
-- Their names and identities are often dictated by entities outside the company, such as standards organizations
-- Refer to Section 4.3.2 of the *OSDU Technical Standard* (
-  see [1.4 Available Resources](01-Introduction.md#14-available-resources))
+- The set of instance object names grows slowly (generally).
+- They are often “type” concepts, i.e., they are object types that mainly express a classification of another object
+  type.
+- Their names and identities may be defined by entities outside the company, such as organizations that are responsible
+  or are delegated responsibility for clarity in classifying Data Object Type concepts that they manage or own.
+- Refer to Section 4.3.2 of the *OSDU Technical Standard* 
+  (see [1.4 Available Resources](01-Introduction.md#14-available-resources))
   for a list of current entities; for example, AgreementType, DocumentType, ExistenceKind, FeatureType, LogType,
   MarkerType, ProjectRole, VelocityAnalysisMethod, and UnitOfMeasure
 
-Some reference data values are supplied with the OSDU Data Platform. These are controlled for each Reference Data Object
-Type by the level of governance established by the OSDU Forum. The governance level for a particular Reference Data
-Object Type is defined in the schema definition for that entity using the custom property `x-osdu-governance-model`. The
-levels are defined as follows:
+It is useful to note that like other Group Types, Reference Data Object Types are populated with objects (object
+instances) through data platform owner/operator data management policies and practices using applications/systems/tools
+fit for that purpose. A small subset of Reference Data Object Types are directly associated with the operation and
+behavior of the OSDU DP. In these cases, OSDU Data Platform related administrative tools or embedded specifications
+serve this purpose.
+
+It is an unavoidable requirement that some Reference (and maybe also some Master) Data Object Types become
+multi-dialect/multilingual. This will address definitions as well as behavior during app/Data Platform interactions 
+guided by configuration contexts and/or local override dialect/language indicators.
+
+Some Reference Data Object Type definitions and sets of object instances are supplied with the OSDU Data Platform
+[^foot1]. These are controlled for each Reference Data Object Type by the level of governance established by the OSDU
+Forum. The governance level for a particular Reference Data Object Type is defined in the schema definition for that
+entity using the JSON schema extension property `x-osdu-governance-model`. The levels are defined as follows:
 
 - Fixed: the values are pre-determined by agreement in the OSDU Forum
 
   This level of governance is usually used for reference data types that have short well-known lists and are highly
-  benefited by interoperability between companies, or are required for the proper operation of the system.
+  benefited by interoperability between companies, or are required for the proper operation of the Data Platform. [^foot2]
 
 - Open: a set of values agreed by the OSDU Forum, but companies may extend the list with custom values
 
-  Custom values should not conflict with Forum values. This level of governance is used for reference data types that
+  Custom values should not conflict with Forum values. This level of governance is used for Reference Data Object Types that
   will benefit from some amount of interoperability but also are uncontrolled enough that companies can add their own
-  values.
+  values. [^foot3]
 
 - Local: the OSDU Forum makes no declaration about the values, though it may provide a seed list to help explain the
-  entity by way of example
+  entity by way of example [^foot4]
 
   Companies need to create their own value list. These reference data types have little benefit apart from
   interoperability, and agreed-upon values are hard to come by.
@@ -98,8 +110,7 @@ a hash of the file using the MD5 digest expressed in 32 hexadecimal characters. 
   for specific file types will be developed. For example:
     - File.GeoJSON: a dataset schema for a circular shape position on earth.
     - FileCollection.SEGY: a dataset schema for seismic files in the SEGY Rev 0 Format
-      (
-      see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
+      (see [Appendix A.1 External Document References](../Chapters/90-References.md#appendix-a1-external-document-references))
       will be useful to include the specialized properties needed for reading non-standard variants.
 
 ## 2.4 Work Product Component
@@ -143,7 +154,7 @@ two or more separate files. These are some characteristics of work product compo
   original, leaving their status and identity ambiguous. The well-known entity, then, does not designate the
   authoritative record, but it designates a work product component that is preferred over similar objects. This is the
   case when the object has been through some assurance process that allows it to be labeled as superior, which is the
-  purpose of the `technicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
+  purpose of the `TechnicalAssurance` property (see [Chapter 6](06-LifecycleProperties.md)).
 
 - Work product components have artifacts
 
@@ -344,3 +355,13 @@ necessarily drawn from the OSDU Forum-approved value lists.
 1. Return to the [Beginning of the Chapter](#TOC)
 2. Next Chapter: [3 Vertical Measurements](03-VerticalMeasurements.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
+
+---
+Footnotes
+[^foot1] The completeness of the OSDU Forum delivered sets depends on the governance model.
+[^foot2] For **Fixed** governance, OSDU is obliged to provide the complete set of Reference Data Object Types.
+[^foot3] For **Open** governance the OSDU Forum a fairly complete set of Reference Data Object Types, with the purpose of 
+achieving platform and application interoperability. 
+[^foot4] The set of Reference Data Object Types provided by OSDU for **Local** governance may range from a set sufficient 
+for OSDU Forum release test cases to opportunistic sets that are believed by the Forum to be enablers for use by Data 
+Platform owners/operators to support their needs and foster interoperability. 
