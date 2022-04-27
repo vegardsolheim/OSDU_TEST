@@ -67,6 +67,7 @@ crosslines
 crosswell
 crs
 crsid
+csg
 csv
 ct
 ctg
@@ -203,6 +204,7 @@ k
 kb
 kickoff
 kirchhoff
+kompsat
 kr
 l
 lb
@@ -327,6 +329,7 @@ rev2
 rheological
 rheology
 rheometer
+risat
 riserless
 rms
 rop

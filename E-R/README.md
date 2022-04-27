@@ -295,7 +295,6 @@
 * [RiskResponseStatus.1.0.0](reference-data/RiskResponseStatus.1.0.0.md) &mdash; _Describes the status of the action such as In progress, done, cancelled…_
 * [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
 * [RiskType.1.0.0](reference-data/RiskType.1.0.0.md) &mdash; _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_
-* [Satellite.1.0.0](reference-data/Satellite.1.0.0.md) &mdash; _blah, blah Enter a meaningful description for Satellite._
 * [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _Enter a meaningful description for SatelliteGeometry._
 * [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
