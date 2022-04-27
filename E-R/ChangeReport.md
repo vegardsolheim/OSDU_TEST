@@ -552,3 +552,26 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       * [`AbstractSpatialLocation:1.1.0`](abstract/AbstractSpatialLocation.1.1.0.md), which is included by
         * [`AbstractMasterData:1.1.0`](abstract/AbstractMaster.1.1.0.md)
         * [`AbstractWorkProductComponent:1.1.0`](abstract/AbstractWorkProductComponent.1.1.0.md)
+4. **DataQuality** schema changes<br>
+   The previously defined Data Quality related schemas in OSDU were very basic, and therefore, have been updated to
+   include certain additional attributes to make the Business rule creation, execution, and score generation workflows
+   suitable for broader use cases.
+   1. `abstract`
+       1. [`osdu:wks:AbstractQualityMetric:1.1.0`](./abstract/AbstractQualityMetric.1.1.0.md) schema updated to
+           add `data.QualityMetric.MetadataScore` new property to allow storing of the score in % for the evaluated OSDU
+           data type record. [Migration Notes](../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md).
+   2. `reference-data`
+       1. [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](./reference-data/DataRuleDimensionType.1.0.0.md) -
+          this is a new reference-data type to be able to assess quality dimensions of the data and clearly distinguish
+          different Business rules, such as Accuracy, Availability, Completeness, Conformance, etc.
+       2. [`osdu:wks:reference-data--QualityDataRule:1.1.0`](./reference-data/QualityDataRule.1.1.0.md) schema updated
+          to support having DataRuleDimensionType associated with each Business rule. [Migration Notes](../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md).
+       3. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](./reference-data/QualityDataRuleSet.2.0.0.md) schema
+          updated to add [`osdu:wks:AbstractReferenceType:1.0.0`](./abstract/AbstractReferenceType.1.0.0.md) schema
+          fragment, which was missing in
+          previous [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](./reference-data/QualityDataRuleSet.1.0.0.md).
+          It also now supports specifying `data.EvaluatedKind` new property to be able to know
+          which OSDU data type this rule-set applies to. [Migration Notes](../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md).
+   3. `work-product-component`
+       1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md). 
+          [Migration Notes](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
