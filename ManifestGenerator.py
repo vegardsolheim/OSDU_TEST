@@ -108,6 +108,7 @@ class Constants(object):
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
     CHANGES_SINCE = 'Changes since:'
+    PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
 
     def __init__(self):
         value = os.getenv('SRN_NAMESPACE')
@@ -877,34 +878,37 @@ class ReferenceCatalogs(object):
     def scan_and_compare(self):
         count = 'Count'
         values = 'Values'
-        missing_ids = {}
-        changed_ids = {}
-        added___ids = {}
+        changed = "Changed Items"
+        dropped = 'Dropped Items'
+        new_one = 'New Items'
+        changes = {}
         for catalog, c_path in self.community.items():
             l_path = ReferenceCatalogs.FILES.get(catalog)
             if l_path is not None:
                 c_records = self.__load_catalog(c_path)
                 l_records = self.__load_catalog(l_path)
+                one_catalog = {}
                 for sys_id, c_record in c_records.items():
                     if sys_id not in l_records:
-                        missing = missing_ids.get(catalog, {count: 0, values: []})
+                        missing = one_catalog.get(dropped, {count: 0, values: []})
                         missing[count] += 1
                         missing[values].append(sys_id)
-                        missing_ids[catalog] = missing
+                        one_catalog[dropped] = missing
                     elif not ManifestGenerator.compare_records(l_records[sys_id], c_record):
-                        chg = changed_ids.get(catalog, {count: 0, values: []})
+                        chg = one_catalog.get(changed, {count: 0, values: []})
                         chg[count] += 1
                         chg[values].append(sys_id)
-                        changed_ids[catalog] = chg
+                        one_catalog[changed] = chg
                 for sys_id, l_record in l_records.items():
                     if sys_id not in c_records:
-                        added = added___ids.get(catalog, {count: 0, values: []})
+                        added = one_catalog.get(new_one, {count: 0, values: []})
                         added[count] += 1
                         added[values].append(sys_id)
-                        added___ids[catalog] = added
-        result = { 'Dropped Items': missing_ids, 'Changed Items': changed_ids, 'Added Items': added___ids}
+                        one_catalog[new_one] = added
+                if catalog and one_catalog:
+                    changes[catalog] = one_catalog
         path = os.path.join(Constants.ROOT, Constants.COMPARE_TO_AREA, 'ChangeDetails.json')
-        Constants.save_json(path, result)
+        Constants.save_json(path, changes, sort_keys=True)
 
     @staticmethod
     def look_up(catalog: str, value: str) -> str:
@@ -1417,7 +1421,7 @@ class ManifestGenerator(object):
         if key in url_lookup:
             wb_link.extend(
                 Constants.ARROW_LINK.format(
-                    'PPDM Association URL', link.replace(' ', '%20')
+                    Constants.PPDM_URL_NOTE, link.replace(' ', '%20')
                 )
                 for link in url_lookup.get(key, [])
             )
