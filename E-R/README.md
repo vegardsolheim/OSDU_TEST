@@ -183,10 +183,7 @@
 * [CoordinateReferenceSystem.1.1.0](reference-data/CoordinateReferenceSystem.1.1.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.1.0](reference-data/CoordinateTransformation.1.1.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
-* [CoreAnalysisType.1.0.0](reference-data/CoreAnalysisType.1.0.0.md) &mdash; _The classification of a CoreAnalysis._
-* [CorePlugType.1.0.0](reference-data/CorePlugType.1.0.0.md) &mdash; _The reference catalog member schema for core plug types._
 * [CorePreservationType.1.0.0](reference-data/CorePreservationType.1.0.0.md) &mdash; _The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
-* [CoringFluidType.1.0.0](reference-data/CoringFluidType.1.0.0.md) &mdash; _The CoreFluid classification, such as Oil Based or Water Based._
 * [Currency.1.0.0](reference-data/Currency.1.0.0.md) &mdash; _Used to describe the type of currencies._
 * [CurveIndexDimensionType.1.0.0](reference-data/CurveIndexDimensionType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...~~_
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
@@ -302,9 +299,6 @@
 * [RiskResponseStatus.1.0.0](reference-data/RiskResponseStatus.1.0.0.md) &mdash; _Describes the status of the action such as In progress, done, cancelled…_
 * [RiskSubCategory.1.0.0](reference-data/RiskSubCategory.1.0.0.md) &mdash; _The reference values for risk sub-categories following the WITSML standard._
 * [RiskType.1.0.0](reference-data/RiskType.1.0.0.md) &mdash; _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_
-* [RockSampleAnalysisFluidType.1.0.0](reference-data/RockSampleAnalysisFluidType.1.0.0.md) &mdash; _A RockSampleAnalysisFluid classification, such as Air, Brine, Helium, Mercury, Oil, etc._
-* [RockSampleAnalysisMethodType.1.0.0](reference-data/RockSampleAnalysisMethodType.1.0.0.md) &mdash; _A RockSampleAnalysisMethod classification, such as 'Amott', 'Klinkenberg', etc._
-* [RockSampleAnalysisType.1.0.0](reference-data/RockSampleAnalysisType.1.0.0.md) &mdash; _A RockSampleAnalysis type classification, e.g. Grain Density, Total Porosity, Grain Size Analysis, etc._
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._

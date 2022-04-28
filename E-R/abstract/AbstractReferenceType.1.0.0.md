@@ -78,10 +78,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | allOf | one |  |
-| Included by | [CoreAnalysisType.1.0.0](../reference-data/CoreAnalysisType.1.0.0.md) | allOf | one |  |
-| Included by | [CorePlugType.1.0.0](../reference-data/CorePlugType.1.0.0.md) | allOf | one |  |
 | Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |  |
-| Included by | [CoringFluidType.1.0.0](../reference-data/CoringFluidType.1.0.0.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [CurveSampleType.1.0.0](../reference-data/CurveSampleType.1.0.0.md) | allOf | one |  |
@@ -196,9 +193,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RiskResponseStatus.1.0.0](../reference-data/RiskResponseStatus.1.0.0.md) | allOf | one |  |
 | Included by | [RiskSubCategory.1.0.0](../reference-data/RiskSubCategory.1.0.0.md) | allOf | one |  |
 | Included by | [RiskType.1.0.0](../reference-data/RiskType.1.0.0.md) | allOf | one |  |
-| Included by | [RockSampleAnalysisFluidType.1.0.0](../reference-data/RockSampleAnalysisFluidType.1.0.0.md) | allOf | one |  |
-| Included by | [RockSampleAnalysisMethodType.1.0.0](../reference-data/RockSampleAnalysisMethodType.1.0.0.md) | allOf | one |  |
-| Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |
