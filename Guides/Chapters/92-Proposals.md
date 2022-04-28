@@ -326,7 +326,8 @@ at [here](../../E-R/abstract/AbstractProject.1.0.0.md#table-of-abstractproject-p
 
 ## Appendix C.3 SideCar
 
-- Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md).
+- Reference: [Domain Specific Extensions](../../_doc/DomainSpecificExtensions.md) (This link only works on the 
+  OSDU Forum Member GitLab).
 
 Data types such as [`osdu:wks:master-data--Well:1.0.0`](../../E-R/master-data/Well.1.0.0.md)
 and [`osdu:wks:master-data--Wellbore:1.0.0`](../../E-R/master-data/Wellbore.1.0.0.md)
@@ -985,6 +986,74 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
 
 A complete list of `osdu:wks:AbstractFileCollection:1.0.0` Properties (Version 1.0.0) can be found
 at [here](../../E-R/abstract/AbstractFileCollection.1.0.0.md#table-of-abstractfilecollection-properties-version-100).
+
+## Appendix C.8 Relationship Properties
+
+A relationship to another data object instance, persisted individually in the data platform with its own `kind` and 
+`id`, is defined with a 'decorated string' type in JSON. Relationships to a single target data object are represented 
+via a single `string`, relationships to multiple target data objects are represented by an `array` of type `string`.
+
+> **Note:** Relationships never require a version in the **RO Version** cell. ANy values specified will be silently 
+ignored.
+
+### Appendix C.8.1 Relationship to a Single Target
+
+![Proposal.Relationship.Single.png](Illustrations/10/Proposal.Relationship.Single.png)
+
+The **Type** is set to a JSON `string` property type. It is good practice to suffix the property name with `ID`, which 
+indicates that this property is holding a reference to another data record `id`.
+
+### Appendix C.8.2 Relationship to Multiple Targets
+
+![Proposal.Relationship.Multiple.png](Illustrations/10/Proposal.Relationship.Multiple.png)
+
+The **Type** is set to a JSON `array` property type with the **Format** set to the JSON `string` type. This will create
+a JSON schema structure of type `array` with items of type `string`.
+It is good practice to suffix the property name with `IDs` (plural!), which
+indicates that this property is holding references to another data record `id`s.
+
+### Appendix C.8.3 Relationship Target Type
+
+Proposals can identify a required data object type as relationship target. This is done via the cells in columns 
+labelled **Referenced Object** for the target entity type name and **RO Group Type** for the target group-type. 
+Wildcards `*` are permitted. The example below shows a common example, a relationship to a reference-data type. As a 
+consequence the `pattern` associated with this property will require the id string to contain the target type name 
+`reference-data--WellProductType`.
+
+![Proposal.Relationship.Single.Type.png](Illustrations/10/Proposal.Relationship.Single.Type.png)
+
+In some cases, it is desirable to create references to a number of optional target types:
+
+![Proposal.Relationship.Multiple.Types.png](Illustrations/10/Proposal.Relationship.Multiple.Types.png)
+
+In this case the names of the target object types are listed in the **Referenced Object** column and 
+the multiple names are separated by the pipe symbol `|`. The **RO Group Type** cell is set to the option 
+`Entity-derived group-type`.
+
+## Appendix C.9 Composition
+
+JSON schema fragments are of **Type** `object` — or if declared as arrays — **Type** `array` with item type `object` 
+set in column **Format**
+
+### Appendix C.9.1 Fragments included by `$ref`
+
+JSON schemas can be composed by reference to other schema fragments. The definition is similar to a relationship, only 
+that the **RO Group Type** is set to `abstract`. In this case it is required to specify the exact version of the schema 
+fragment in **RO Version**
+
+![Proposal.Composition.Fragment.png](Illustrations/10/Proposal.Composition.Fragment.png)
+
+In the example above the version 1.1.0 of the AbstractSpatialLocation is included by `$ref` under the property in 
+**Name**.
+
+### Appendix C.9.2 Composition by Nesting
+
+Another way of composition is by nested object definitions. This definition requires the **RO Group Type** to be set to
+`nested`. No **RO Version** is required, instead, a workbook sheet ('tab') with the name declared in **Referenced 
+Object** must be specified.
+
+![Proposal.Composition.NestedObject.png](Illustrations/10/Proposal.Composition.NestedObject.png)
+
 
 ---
 
