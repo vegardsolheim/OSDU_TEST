@@ -126,11 +126,11 @@ Back to the [TOC](#TOC)
    Parse the Glossary resources [EntitySynonymMapping.csv](GlossaryAndIndexResources/EntitySynonymMapping.csv) and
    [Glossary.xlsx](GlossaryAndIndexResources/Glossary.xlsx) and update the Glossary, re-number (if necessary) the
    Schema Usage Guide chapter numbers. Validate Internal Links is automatically executed afterwards.
-7. **Create Reference Values workbooks for new reference-data schemas** <br>
+5. **Create Reference Values workbooks for new reference-data schemas** <br>
    This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
    case a new reference-data type has been added. No action if no new schemas were created.
-8. **Create Remote Branch Report** <br>
-   Creates a report with links to issues, if available. Not needed in the schema generation and documentation seuquence.
+6. **Create Remote Branch Report** <br>
+   Creates a report with links to issues, if available. Not needed in the schema generation and documentation sequence.
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to
 `git`.
