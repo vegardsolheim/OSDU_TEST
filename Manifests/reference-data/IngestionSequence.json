@@ -240,27 +240,9 @@
     "LastCommitDate": "2022-04-13T18:29:10+02:00"
   },
   {
-    "kind": "reference-data--CoreAnalysisType:1.0.0",
-    "Key": "CoreAnalysisType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/CoreAnalysisType.1.0.0.json",
-    "LastCommitDate": "2021-06-17T14:22:00+02:00"
-  },
-  {
-    "kind": "reference-data--CorePlugType:1.0.0",
-    "Key": "CorePlugType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/CorePlugType.1.0.0.json",
-    "LastCommitDate": "2021-03-14T16:10:19+01:00"
-  },
-  {
     "kind": "reference-data--CorePreservationType:1.0.0",
     "Key": "CorePreservationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json",
-    "LastCommitDate": "2021-08-15T14:31:32+02:00"
-  },
-  {
-    "kind": "reference-data--CoringFluidType:1.0.0",
-    "Key": "CoringFluidType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/CoringFluidType.1.0.0.json",
     "LastCommitDate": "2021-08-15T14:31:32+02:00"
   },
   {
@@ -900,24 +882,6 @@
     "LastCommitDate": "2022-01-03T15:16:25+01:00"
   },
   {
-    "kind": "reference-data--RockSampleAnalysisFluidType:1.0.0",
-    "Key": "RockSampleAnalysisFluidType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisFluidType.1.0.0.json",
-    "LastCommitDate": "2021-10-07T10:13:48+02:00"
-  },
-  {
-    "kind": "reference-data--RockSampleAnalysisMethodType:1.0.0",
-    "Key": "RockSampleAnalysisMethodType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisMethodType.1.0.0.json",
-    "LastCommitDate": "2021-10-07T10:13:48+02:00"
-  },
-  {
-    "kind": "reference-data--RockSampleAnalysisType:1.0.0",
-    "Key": "RockSampleAnalysisType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/RockSampleAnalysisType.1.0.0.json",
-    "LastCommitDate": "2021-10-07T15:38:48+02:00"
-  },
-  {
     "kind": "reference-data--RockSampleType:1.0.0",
     "Key": "RockSampleType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json",
@@ -928,6 +892,12 @@
     "Key": "SampleOrientationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SampleOrientationType.1.0.0.json",
     "LastCommitDate": "2022-04-21T08:35:13+02:00"
+  },
+  {
+    "kind": "reference-data--SaturationMethodType:1.0.0",
+    "Key": "SaturationMethodType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json",
+    "LastCommitDate": "2022-04-27T09:22:01+02:00"
   },
   {
     "kind": "reference-data--SchemaFormatType:1.0.0",
