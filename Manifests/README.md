@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-04-27T07:22:01+00:00 UTC**
+**Youngest commit date for all manifests: 2022-04-28T14:41:13+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -82,7 +82,7 @@ There are some interdependencies between different reference value types, which 
 |GeoReferencedImageType:1.0.0|FIXED|Published|4|`ff7c0422`|Committed|&rarr; [GeoReferencedImageType.1.0.0.xlsx](../Published/GeoReferencedImageType.1.0.0.xlsx)|&rarr; [GeoReferencedImageType.1.0.0.json](reference-data/FIXED/GeoReferencedImageType.1.0.0.json) [72]|<tt>2021&#8209;12&#8209;10T07:42:03</tt>|
 |GeologicUnitShapeType:1.0.0|OPEN|Published|10|`285303df`|Committed|&rarr; [GeologicUnitShapeType.1.0.0.xlsx](../Published/GeologicUnitShapeType.1.0.0.xlsx)|&rarr; [GeologicUnitShapeType.1.0.0.json](reference-data/OPEN/GeologicUnitShapeType.1.0.0.json) [73]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
 |GeologicalFormation:1.0.0|LOCAL|Published|14|`c1d72417`|Committed|&rarr; [GeologicalFormation.1.0.0.xlsx](../Published/GeologicalFormation.1.0.0.xlsx)|&rarr; [GeologicalFormation.1.0.0.json](reference-data/LOCAL/GeologicalFormation.1.0.0.json) [74]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
-|GrainDensityMeasurementType:1.0.0|OPEN|Authoring|2|`7f582bd9`|Committed|&rarr; [GrainDensityMeasurementType.1.0.0.xlsx](../Authoring/GrainDensityMeasurementType.1.0.0.xlsx)|&rarr; [GrainDensityMeasurementType.1.0.0.json](reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) [75]|<tt>2022&#8209;04&#8209;22T08:55:49</tt>|
+|GrainDensityMeasurementType:1.0.0|OPEN|Authoring|2|`1a59e1a2`|Committed|&rarr; [GrainDensityMeasurementType.1.0.0.xlsx](../Authoring/GrainDensityMeasurementType.1.0.0.xlsx)|&rarr; [GrainDensityMeasurementType.1.0.0.json](reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) [75]|<tt>2022&#8209;04&#8209;28T14:41:13</tt>|
 |HeaderKeyName:1.0.0|OPEN|Published|24|`38615b34`|Committed|&rarr; [HeaderKeyName.1.0.0.xlsx](../Published/HeaderKeyName.1.0.0.xlsx)|&rarr; [HeaderKeyName.1.0.0.json](reference-data/OPEN/HeaderKeyName.1.0.0.json) [76]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |IjkCellFace:1.0.0|FIXED|Published|6|`e668e1c0`|Committed|&rarr; [IjkCellFace.1.0.0.xlsx](../Published/IjkCellFace.1.0.0.xlsx)|&rarr; [IjkCellFace.1.0.0.json](reference-data/FIXED/IjkCellFace.1.0.0.json) [77]|<tt>2022&#8209;01&#8209;25T10:50:16</tt>|
 |IndexableElement:1.0.0|FIXED|Published|28|`ec6ac15c`|Committed|&rarr; [IndexableElement.1.0.0.xlsx](../Published/IndexableElement.1.0.0.xlsx)|&rarr; [IndexableElement.1.0.0.json](reference-data/FIXED/IndexableElement.1.0.0.json) [78]|<tt>2022&#8209;04&#8209;07T07:35:20</tt>|
