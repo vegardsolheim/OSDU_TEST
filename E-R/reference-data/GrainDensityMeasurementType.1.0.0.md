@@ -102,8 +102,8 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Method used for measurement of Grain Density|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|Buoyancy|Buoyancy|Buoyancy|BUOYANC|Method used for measurement of Grain Density|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
+|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.  |Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.|2022-04-28T14:41:13+00:00|
+|Buoyancy|Buoyancy|Buoyancy|BUOYANC|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.|2022-04-28T14:41:13+00:00|
 
 
  
