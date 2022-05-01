@@ -199,7 +199,7 @@ class ProposalGenerator(object):
                     Pgc.REC_EXA
                 ] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, list()))}"
 
-            result[Pgc.REC_ACT] = 'No change'  # this is default
+            result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
             self.__set_flags(name, required, prp, result)
             self.__set_attribution_and_standard(prp, result)
             is_const = self.__make_constant(prp, result)
@@ -370,15 +370,22 @@ class ProposalGenerator(object):
                 result[Pgc.REC_RGT] = self.entity_prp[Pgc.HDR_GTY]
             else:
                 result[Pgc.REC_RGT] = ref.split('/')[1]
-            result[Pgc.REC_ROV] = self.__object_version_from_d_ref(ref)
+            result[Pgc.REC_ROV], comment = self.__object_version_from_d_ref(ref)
+            if comment:
+                result[Pgc.REC_ACM] = comment
+                result[Pgc.REC_ACT] = OsduProposalTemplate.UPDATE
 
-    def __object_version_from_d_ref(self, d_ref: str) -> str:
+    def __object_version_from_d_ref(self, d_ref: str) -> Tuple[str, Union[str, None]]:
         gt = d_ref.split('/')[1] if '/' in d_ref else Constants.ABSTRACT
+        comment = None
         current_version = '.'.join(d_ref.split('/')[-1].split('.')[-4:-1])
         if gt == Constants.ABSTRACT and self.new_version:  # no change unless a new version is requested
             fragment = '.'.join(d_ref.split('/')[-1].split('.')[:-4])
-            return self.included_fragments.get_latest_fragment_version(fragment)
-        return current_version
+            latest_version = self.included_fragments.get_latest_fragment_version(fragment)
+            if latest_version != current_version:
+                comment = f'Abstract schema fragment version updated from {current_version} to {latest_version}'
+                current_version = latest_version
+        return current_version, comment
 
     @staticmethod
     def __sdu_decode_d_ref(ref: str, result: dict):
