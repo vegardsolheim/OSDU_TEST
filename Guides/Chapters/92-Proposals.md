@@ -993,8 +993,8 @@ A relationship to another data object instance, persisted individually in the da
 `id`, is defined with a 'decorated string' type in JSON. Relationships to a single target data object are represented 
 via a single `string`, relationships to multiple target data objects are represented by an `array` of type `string`.
 
-> **Note:** Relationships never require a version in the **RO Version** cell. ANy values specified will be silently 
-ignored.
+> **Note:** Relationships never require a version in the **RO Version** cell. Any values specified will be silently
+> ignored.
 
 ### Appendix C.8.1 Relationship to a Single Target
 
@@ -1054,6 +1054,41 @@ Object** must be specified.
 
 ![Proposal.Composition.NestedObject.png](Illustrations/10/Proposal.Composition.NestedObject.png)
 
+### Appendix C.9.3 Schema Fragment Versioning, Updates
+
+All schema fragments in the abstract group or folder are versioned just like any other schema. Schemas make explicitly
+versioned references to such schema fragments. This protects composed schemas to be changes. However, composed schemas
+must be explicitly updated to include newer schema fragment versions.
+
+The **_Included Schema Fragments_** sheet in the proposal workbooks controls the main, group-type specific versioning. 
+The figure below shows an example.
+
+![Proposal.IncludedFragments.png](Illustrations/10/Proposal.IncludedFragments.png)
+
+The example above shows the result of a proposal derived from an existing schema, here 
+
+```shell
+python ProposalGenerator.py -e Wellbore.1.0.0 -v 1.1.0
+```
+
+It takes the Wellbore.1.0.0 and proposes and 'opportunistic' upgrade to version 1.1.0 by picking up the latest versions 
+of each used schema fragment. The schema fragments included by the Group Type setting in the header are marked as 
+_Used_. Updated fragments are suffixed by the transition information, here _Used, updated from 1.0.0 to 1.1.0_.
+
+The Group Type selection determines, which of the schema fragments listed are actually used, e.g.:
+
+![MasterDataFacilityGroupType.png](Illustrations/10/MasterDataFacilityGroupType.png)
+
+Details are described above in sections [Appendix C.1 Master Data (Facility)](#appendix-c1-master-data-facility), 
+[Appendix C.2 Master Data (Project)](#appendix-c2-master-data-project), 
+[Appendix C.4 Master Data](#appendix-c4-master-data),
+[Appendix C.5 Work Product Component](#appendix-c5-work-product-component),
+[Appendix C.6 Reference Data](#appendix-c6-reference-data) and
+[Appendix C.7 Dataset](#appendix-c7-dataset)
+
+Ordinary schema fragments are referenced in the columns **Referenced Object**, **RO Version**, **RO Group Type**. In 
+the update example with Wellbore.1.1.0, updated versions are marked in the **Action** column as _Update_ and in the 
+**Additional Comments** with information which version transition happened, for example, _Abstract schema fragment version updated from 1.0.0 to 1.1.0_.  
 
 ---
 
