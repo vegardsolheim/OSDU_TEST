@@ -1,7 +1,18 @@
+import os
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+
+
 class SchemaInfo(object):
-    STATUS = 'DEVELOPMENT'
+    DEVELOPMENT = 'DEVELOPMENT'
+    SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
+    __SCHEMA_AUTHORITY = 'osdu'
+    __INTERNAL_AUTHORITY = 'osdu'
+    __STATUS_DICT = {}
 
     def __init__(self, kind: str):
+        if not SchemaInfo.__STATUS_DICT:
+            SchemaInfo.__STATUS_DICT = self.__load_schema_status_settings()
         self.kind = kind
         parts = kind.split(':')
         self.authority = parts[0]
@@ -12,7 +23,23 @@ class SchemaInfo(object):
         self.minor = int(versions[1])
         self.patch = int(versions[2])
 
+    @staticmethod
+    def set_schema_authority(authority: str):
+        SchemaInfo.__SCHEMA_AUTHORITY = authority or SchemaInfo.__INTERNAL_AUTHORITY
+
+    @staticmethod
+    def reset():
+        SchemaInfo.__STATUS_DICT = {}
+
+    @staticmethod
+    def __load_schema_status_settings() -> dict:
+        settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
+                                SchemaInfo.SCHEMA_STATUS_SETTINGS)
+        return Utility.load_json(settings)
+
     def get_info(self) -> dict:
+        key = self.kind.replace(f'{SchemaInfo.__SCHEMA_AUTHORITY}:', f'{SchemaInfo.__INTERNAL_AUTHORITY}:')
+        status = SchemaInfo.__STATUS_DICT.get(key, SchemaInfo.DEVELOPMENT)
         return {
             "schemaIdentity": {
                 "authority": self.authority,
@@ -25,5 +52,5 @@ class SchemaInfo(object):
             },
             "createdBy": "OSDU Data Definition Group",
             "scope": "SHARED",
-            "status": self.STATUS
+            "status": status
         }

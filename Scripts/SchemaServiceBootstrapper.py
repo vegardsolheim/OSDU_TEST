@@ -22,17 +22,17 @@ class SchemaServiceBootstrapper(object):
                             help='The schema authority or data-partition, which becomes the first part of the kind.'
                                  ' no argument: {{schema-authority}} as variable',
                             default='{{schema-authority}}')
-        parser.add_argument('-p', action='store_true', help='PUBLISHED Schema Status (default false=DEVELOPMENT)',
-                            default=False)
         parser.add_argument('-l', type=str,
                             help='The name of the load_sequence file version (default 1.0.0)',
                             default='1.0.0')
 
         arguments = parser.parse_args()
-        self.custom_wks = arguments.a + ':wks:'
+        SchemaInfo.reset()
+        SchemaInfo.set_schema_authority(arguments.a)
+        self.custom_wks = f'{arguments.a}:wks:'
         self.load_seq_path = os.path.join(Constants.SCHEMA_ROOT, *self.TARGET_FOLDERS,
-                                          'load_sequence.{}.json'.format(arguments.l))
-        SchemaInfo.STATUS = 'PUBLISHED' if arguments.p else 'DEVELOPMENT'
+                                          f'load_sequence.{arguments.l}.json')
+
         dp = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DEPENDENCIES)
         self.dependencies = Utility.load_json(dp)
 
@@ -41,8 +41,6 @@ class SchemaServiceBootstrapper(object):
             if self.__do_not_skip_me(os.path.basename(path)):
                 schema = Utility.load_json(path)
                 self.__swap_file_reference_with_kind(schema)
-                #  scs = SelfContainedSchema(schema, dict())
-                #  schema = scs.create()
                 schema_info = self.__make_schema_info(schema)
                 self.__save_bootstrap_file(schema_info, schema, path)
         self.__build_dependency_list()
@@ -73,13 +71,12 @@ class SchemaServiceBootstrapper(object):
         ok = True
         for value in majors.values():
             if len(value) > 1:
-                for i in range(1,len(value)):
+                for i in range(1, len(value)):
                     i1 = value[i - 1]
                     i2 = value[i]
                     cmp = SemanticVersionComparison.compare(i1, i2)
                     if cmp <= 0:
-                        Logger.log_error_or_warning(
-                            "Error: higher incremental versions should go first {}, {}".format(i1, i2))
+                        Logger.log_error_or_warning(f"Error: higher incremental versions should go first {i1}, {i2}")
                     ok = ok and cmp > 0
 
     @staticmethod
