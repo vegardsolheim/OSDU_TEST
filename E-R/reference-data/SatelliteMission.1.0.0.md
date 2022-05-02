@@ -11,6 +11,7 @@ The reference value type defining the satellite mission and the operational peri
 * Link to &rarr; [Proposal workbook SatelliteMission.1.0.0.xlsx](../../Proposals/reference-data/SatelliteMission.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SatelliteMission.1.0.0.json](../../Authoring/reference-data/SatelliteMission.1.0.0.json)
 * Link to &rarr; [Generated Schema SatelliteMission.1.0.0.json](../../Generated/reference-data/SatelliteMission.1.0.0.json)
+* Link to &rarr; [Example Record SatelliteMission.1.0.0.json](../../Examples/reference-data/SatelliteMission.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -103,6 +104,14 @@ The reference value type defining the satellite mission and the operational peri
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | SatelliteMissionID | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram SatelliteMission
+ 
+![SatelliteMission.1.0.0](../_diagrams/reference-data/SatelliteMission.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

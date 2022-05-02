@@ -11,6 +11,7 @@ Enter a meaningful description for InSARWavelength.
 * Link to &rarr; [Proposal workbook InSARWavelength.1.0.0.xlsx](../../Proposals/reference-data/InSARWavelength.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema InSARWavelength.1.0.0.json](../../Authoring/reference-data/InSARWavelength.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARWavelength.1.0.0.json](../../Generated/reference-data/InSARWavelength.1.0.0.json)
+* Link to &rarr; [Example Record InSARWavelength.1.0.0.json](../../Examples/reference-data/InSARWavelength.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -100,6 +101,14 @@ Enter a meaningful description for InSARWavelength.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | WavelengthID | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram InSARWavelength
+ 
+![InSARWavelength.1.0.0](../_diagrams/reference-data/InSARWavelength.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
