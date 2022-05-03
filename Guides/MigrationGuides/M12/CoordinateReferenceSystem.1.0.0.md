@@ -1,3 +1,7 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # Migration to `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`
 
 Migrating  [`osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0`](../../../E-R/reference-data/CoordinateReferenceSystem.1.0.0.md)
@@ -14,6 +18,8 @@ means adding new properties only. The `Extent.Description` can now be populated 
 
 In a related change for the reference values ([internal GitLab #119](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/119))
 the reference values are improved for the extents, which adds value for discovery by `data.PreferredUsage`.
+
+[Back to TOC](#TOC)
 
 ### PreferredUsage for items with multiple Usage records
 
@@ -42,6 +48,8 @@ original Usages are taken as per GeoRepository but are not relevant to search.
 }
 ```
 </details>
+
+[Back to TOC](#TOC)
 
 ### Population rules for BoundCRS PreferredUsage:
 
@@ -210,10 +218,14 @@ note the fact in the PreferredUsage name: `(from coordinate reference system, no
 
 </details>
 
+[Back to TOC](#TOC)
+
 ### Wgs84Coordinates
 
 The extent of a CoordinateReferenceSystem is added as GeoJSON in `data.Wgs84Coordinates`. An example
 with [illustration is provided here](CoordinateTransformation.1.0.0.md#polygons).
+
+[Back to TOC](#TOC)
 
 ---
 

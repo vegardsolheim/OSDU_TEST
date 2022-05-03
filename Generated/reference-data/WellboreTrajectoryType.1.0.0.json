@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
   "title": "WellboreTrajectoryType",
-  "description": "The general path of a wellbore from surface to target or total depth in the vertical plane.",
+  "description": "Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted.",
   "type": "object",
   "properties": {
     "id": {
