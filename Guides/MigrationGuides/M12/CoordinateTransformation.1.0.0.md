@@ -1,3 +1,7 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
 # Migration to `osdu:wks:reference-data--CoordinateTransformation:1.1.0`
 
 Migrating  [`osdu:wks:reference-data--CoordinateTransformation:1.0.0`](../../../E-R/reference-data/CoordinateTransformation.1.0.0.md)
@@ -9,6 +13,8 @@ means adding one new property `data.Wgs84Coordinates`. OSDU reference values wil
 | Property             | Value Type                | Description                                                                                                                                                                                                                                                                                                                                                                                                                       | Migration Instructions                                                                                                                                             |
 |----------------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | data.Wgs84Coordinate | AbstractFeatureCollection | The 2-dimensional bounding box derived from the extent (Polygon or MultiPolygon) based on WGS 84 (EPSG:4326). The schema of this substructure is identical to the GeoJSON FeatureCollection https://geojson.org/schema/FeatureCollection.json. The coordinate sequence follows GeoJSON standard, i.e. longitude, latitude. CoordinateTransformations with an extent crossing the anti-meridian are represented by a MultiPolygon. | Extent derived bounding box, provided for the OSDU example CRSs and CTs                                                                                            |
+
+[Back to TOC](#TOC)
 
 ## Polygons
 
@@ -100,6 +106,7 @@ anti-meridian a MultiPolygon is used. The latter case is illustrated below.
 
 </details>
 
+[Back to TOC](#TOC)
 
 ---
 
