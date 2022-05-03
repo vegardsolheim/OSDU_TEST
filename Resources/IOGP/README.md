@@ -55,23 +55,55 @@ The following command provides the help:
 
 ```shell
 python EpsgManifestGenerator.py -h
-usage: EpsgManifestGenerator.py [-h] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME] [-code_space CODE_SPACE] [-url URL] [-source SOURCE] [-start_from START_FROM] [-save_after SAVE_AFTER]
+usage: EpsgManifestGenerator.py [-h] [-url URL] [-doAnyCRSs DOANYCRSS] [-doWgs84CRSs DOWGS84CRSS] [-doCTs DOCTS]
+                                [-doBoundCRSs DOBOUNDCRSS] [-crs CRS] [-trf TRF] [-ebcrsname EBCRSNAME]
+                                [-code_space CODE_SPACE] [-source SOURCE] [-start_from START_FROM]
+                                [-save_after SAVE_AFTER] [-check] [-workbook]
 
-Given a an EPSG code or codes, create a late-bound CRS (only -crs defined) or a transformation (only -trf defined) or an early-bound CRS, binding -trf to -crs.The GeoRepository url is defaulted to https://apps.epsg.org/api/v1/
+The EpsgManifestGenerator creates or augments OSDU reference data manifests for CoordinatedReferenceSystem (CRS)
+and CoordinateTransformation (CT) while retrieving from an EPSG standard GeoRepository service. Different
+operational modes are available: 1) via keyword queries against CRSs, BoundCRSs and CTs; 2) via a workbook
+containing the CRS, CT and BoundCRS specifications for the 'desired catalog'; or 3) given individual EPSG code
+or codes, to create a late-bound CRS (only -crs defined) or a transformation (only -trf defined) or an early-
+bound CRS, binding -trf to -crs.The GeoRepository url is defaulted to https://apps.epsg.org/api/v1/
 
 optional arguments:
   -h, --help            show this help message and exit
-  -crs CRS              The EPSG code of the CRS
-  -trf TRF              The EPSG Code of the Transformation
-  -ebcrsname EBCRSNAME  The name of the BoundCRS. Only meaningful if both -crs and -trf are set. Default: BoundCRS name is set according to EPSG recommendation.
-  -code_space CODE_SPACE
-                        The Code space for non-EPSG data
   -url URL              The url to the GeoRepository API (including a trailing "/").
-  -source SOURCE        the absolute path to the standard workbook with geospatial definitions. Only active without -crs and/or -trf options.Default: CRS_CT_EBCRS_list_OSDU.xlsx
+  -doAnyCRSs DOANYCRSS  Create any CRSs as defined in the GeoRepository - requires a value "*" for all or a
+                        keyword search query value. Caution: this option creates a large number of records
+                        unless, e.g., a narrow code range is specified via the keyword query. An absent
+                        -doAnyCRSs argument does not alter the catalog result.
+  -doWgs84CRSs DOWGS84CRSS
+                        Create WGS 84 based CRSs as defined in the GeoRepository - requires a value "*" for all
+                        or a keyword search query value.An absent -doWgs84CRSs argument does not alter the
+                        catalog result.
+  -doCTs DOCTS          Create CoordinateTransformation (CT) as defined in the GeoRepository - requires a value
+                        "*" for "all" or a keyword search query value. An absent -doCTs argument does not alter
+                        the catalog result.
+  -doBoundCRSs DOBOUNDCRSS
+                        Create BoundCRSs as defined in the GeoRepository - requires a value "*" for "all" or a
+                        keyword search query value. An absent -doBoundCRSs argument does not alter the catalog
+                        result.
+  -crs CRS              Single CRS catalog augmentation; the EPSG code of the CRS
+  -trf TRF              Single CT catalog augmentation; the EPSG Code of the Transformation
+  -ebcrsname EBCRSNAME  Only meaningful with bot -crs and -trf defined. The name of the BoundCRS. Only
+                        meaningful if both -crs and -trf are set. Default: BoundCRS name is set according to
+                        EPSG recommendation.
+  -code_space CODE_SPACE
+                        The Code space for non-EPSG data, unless specified via GeoRepository
+  -source SOURCE        the absolute path to the standard workbook with geospatial definitions. Only active
+                        without -crs and/or -trf options.Default: CRS_CT_EBCRS_list_OSDU.xlsx in the OSDU
+                        folder, which also defines the expected workbook format.
   -start_from START_FROM
-                        Skip this number of rows (the count combines CRS, CT, BoundCRS sheet rows).
+                        Only with used in combination with -source. Skip this number of rows (the count combines
+                        CRS, CT, BoundCRS sheet rows). Default 0.
   -save_after SAVE_AFTER
-                        Records get merged; save after N created records.
+                        Only with used in combination with -source. Records get merged; save after N created
+                        records. For large catalogs intermediate merge operations take some time. Default: 2500.
+  -check                Cross-check catalog content against the desired catalog. Only active with -source and
+                        without -crs and/or -trf options. Default False.
+  -workbook             DEPRECATED: Transfer definitions to the workbook, default False.
 ```
 
 [Back to TOC](#TOC)
@@ -110,11 +142,49 @@ the defaults don't have to be changed.
 
 [Back to TOC](#TOC)
 
+## GeoRepository based Population
+
+Other useful ways to populate the CoordinateReferenceSystem and CoordinateReferenceSystem catalogs is to rely on the 
+RESTful GeoRepository service API. The following options are available
+
+### -doAnyCRSs (with keyword query)
+
+This argument transfers any CRSs in the `CoordRefSystem` category matching the keyword query.
+
+> 1. Example: `-doAnyCRSs "[code]>23027+[code]<23039"` for a code range query - but any keyword queries are permitted.
+> 2. Example: `-doAnyCRSs "*"` for all defined `CoordRefSystem` - **Warning:** this creates a large catalog.
+
+### -doWgs84CRSs (with keyword query)
+
+This argument transfers any CRSs in the `CoordRefSystem` category, which have WGS 84 in their name and are either 
+EPSG 4326 or use EPSG 4326 as BaseCRS.
+
+> 1. Example: `-doWgs84CRSs "[code]>32600+[code]<32661"` for a code range query - but any keyword queries are permitted.
+> 2. Example: `-doWgs84CRSs "*"` for all WGS 84 based `CoordRefSystem`.
+
+### -doCTs (with keyword query)
+
+This argument transfers `Transformations` and `ConcatenatedOperations` into the catalog. The same keyword search is 
+applied to both transformation categories.
+
+> 1. Example: `-doCTs "[code]>1611+[code]<1614"` for a code range query - but any keyword queries are permitted.
+> 2. Example: `-doCTs "*"` for all `Transformations` and `ConcatenatedOperations` - **Warning:** this creates a large catalog.
+
+### -doBoundCRSs (with keyword query)
+
+This is perhaps the most useful of the keyword based query options in context of custom GeoRepository instances. The 
+public GeoRepository does not have any `BoundCoordRefSystem` defined and will not alter the catalog content.
+
+> 1. Example: `-doBoundCRSs "[code]>400000000"` for a code range query - but any keyword queries are permitted.
+> 2. Example: `-doBoundCRSs "*"` for all `BoundCoordRefSystem`.
+
+[Back to TOC](#TOC)
+
 ## Output
 
 The resulting items are added to the manifest files:
 * [`CoordinateReferenceSystem.1.1.0.json`](Manifests/reference-data/CoordinateReferenceSystem.1.1.0.json)
-* [`CoordinateTransformation.1.0.0.json`](Manifests/reference-data/CoordinateTransformation.1.1.0.json)
+* [`CoordinateTransformation.1.1.0.json`](Manifests/reference-data/CoordinateTransformation.1.1.0.json)
 
 Note that there are interdependencies between the manifests above. The OSDU reference-value `ManifestGenerator.py` on the
 root level of this repository runs a merging and sorting process such that the base CRSs are created/ingested first,
@@ -122,3 +192,301 @@ then transformations, then bound CRSs. `ManifestGenerator.py` creates the final,
 in [CRS_CT.json](../../Manifests/reference-data/LOCAL/CRS_CT.json)
 
 [Back to TOC](#TOC)
+
+# Notes
+
+This section describes the heuristics how `PreferredUsage` and `Extent`s are determined, in particular for BoundCRSs. 
+
+## PreferredUsage for items with multiple Usage records
+
+In case more than one object in Usages merge the extents and concatenate name/descriptions for traceability. The
+resulting bounding box includes all usage extents. The resulting extent is only for search purposes (bounding box). The
+original Usages are taken as per GeoRepository but are not relevant to search.
+
+<details><summary>Example for a PreferredUsage based on multiple objects in the Usage array <code>BoundProjected:EPSG::3106_EPSG::15779</code>.</summary>
+
+```json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "BoundingBoxEastBoundLongitude": 92.67,
+      "BoundingBoxNorthBoundLatitude": 26.64,
+      "BoundingBoxSouthBoundLatitude": 18.56,
+      "BoundingBoxWestBoundLongitude": 88.01,
+      "Description": "Multiple usages/extents merged [(Bangladesh - onshore. [3217]), (Bangladesh - onshore and offshore. [1041])]",
+      "Name": "Multiple usages/extents merged [(Bangladesh - onshore [3217]), (Bangladesh [1041])]"
+    },
+    "Name": "Multiple usages/extents merged [(Bangladesh - onshore [3217]), (Bangladesh [1041])] (from coordinate reference system (same extent as transformation))",
+    "Scope": {
+      "Name": "Multiple usages/extents merged [(Engineering survey, topographic mapping. [1142]), (Oil and gas exploration and production. [1136])]"
+    }
+  }
+}
+```
+
+</details>
+
+## Population rules for BoundCRS PreferredUsage:
+
+**_Case 1:_** If the extent bbox of the CRS is fully contained in the extent.bbox of the CT then use the CRS.bbox and
+its extent.description. The preferred usage name contains `(from bound transformation)`.
+
+<details><summary>Example for a BoundCRS which has a CRS box contained by the CT's bbox <code>BoundGeographic2D:EPSG::4202_EPSG::1108</code>.</summary>
+
+```json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 2575
+      },
+      "BoundingBoxEastBoundLongitude": 153.69,
+      "BoundingBoxNorthBoundLatitude": -9.86,
+      "BoundingBoxSouthBoundLatitude": -43.7,
+      "BoundingBoxWestBoundLongitude": 112.85,
+      "Description": "Australia - Australian Capital Territory; New South Wales; Northern Territory; Queensland; South Australia; Tasmania; Western Australia; Victoria.",
+      "Name": "Australia - onshore"
+    },
+    "Name": "Australia - onshore (from bound transformation)",
+    "Scope": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1027
+      },
+      "Name": "Geodesy."
+    }
+  }
+}
+```
+
+</details>
+
+**_Case 2:_** If the extent.bbox of the CT is fully contained in the extent.bbox of the CRS then use the CT.bbox and its
+extent.description. The preferred usage name contains `(from coordinate reference system)`.
+
+<details><summary> Example for a BoundCRS which has a CT box contained by the CRS's bbox <code>BoundGeographic2D:EPSG::4209_EPSG::1113</code>.</summary>
+
+```json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1276
+      },
+      "BoundingBoxEastBoundLongitude": 35.93,
+      "BoundingBoxNorthBoundLatitude": -8.19,
+      "BoundingBoxSouthBoundLatitude": -26.88,
+      "BoundingBoxWestBoundLongitude": 19.99,
+      "Description": "Botswana; Malawi; Zambia; Zimbabwe.",
+      "Name": "Africa - Botswana, Malawi, Zambia, Zimbabwe"
+    },
+    "Name": "Africa - Botswana, Malawi, Zambia, Zimbabwe (from coordinate reference system)",
+    "Scope": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1027
+      },
+      "Name": "Geodesy."
+    }
+  }
+}
+```
+
+</details>
+
+**_Case 3:_** If they are identical, don't repeat yourself, don't concatenate. The preferred usage name
+contains `(from coordinate reference system (same extent as transformation))`.
+
+<details><summary> Example for a BoundCRS for which the  CRS and CT have the same <code>BoundGeographic2D:EPSG::4213_EPSG::15849</code>.</summary>
+
+```json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 2771
+      },
+      "BoundingBoxEastBoundLongitude": 14.9,
+      "BoundingBoxNorthBoundLatitude": 16.7,
+      "BoundingBoxSouthBoundLatitude": 12.8,
+      "BoundingBoxWestBoundLongitude": 7.81,
+      "Description": "Niger - southeast",
+      "Name": "Niger - southeast"
+    },
+    "Name": "Niger - southeast (from coordinate reference system (same extent as transformation))",
+    "Scope": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1027
+      },
+      "Name": "Geodesy."
+    }
+  }
+}
+```
+
+</details>
+
+**_Case 4:_** BoundCRSs with overlapping extents of CRS and CT use bbox intersections; in this case concatenate names
+and descriptions, however in a way that the related sources become traceable. The extent AuthorityCode is dropped.
+
+<details><summary> Example for a BoundCRS where the CRS and CT extents overlap, <code>BoundProjected:EPSG::23031_EPSG::1311</code>.</summary>
+
+````json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "BoundingBoxEastBoundLongitude": 6.01,
+      "BoundingBoxNorthBoundLatitude": 63.89,
+      "BoundingBoxSouthBoundLatitude": 47.42,
+      "BoundingBoxWestBoundLongitude": 0.0,
+      "Description": "Description intersection between CRS and CT 'Europe - between 0\u00b0E and 6\u00b0E - Andorra; Denmark (North Sea); Germany offshore; Netherlands offshore; Norway including Svalbard - onshore and offshore; Spain - onshore (mainland and Balearic Islands); United Kingdom (UKCS) offshore.' (CRS) and 'Denmark - offshore North Sea; Ireland - offshore; Netherlands - offshore; United Kingdom - UKCS offshore.' (CT) [1634,2342]",
+      "Name": "Extent intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - common offshore' (CT) [1634,2342]"
+    },
+    "Name": "Usage intersection between CRS and CT 'Europe - 0\u00b0E to 6\u00b0E and ED50 by country' (CRS) and 'Europe - common offshore' (CT) [6394,8232]",
+    "Scope": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1142
+      },
+      "Name": "Engineering survey, topographic mapping."
+    }
+  }
+}
+````
+
+</details>
+
+**_Case 5:_** BoundCRSs with non-overlapping extents contributed by CRS and CT - in this case take the CRS extent, but
+note the fact in the PreferredUsage name: `(from coordinate reference system, no overlap with transformation)`.
+
+<details><summary> Example for a BoundCRS where the CRS and CT do not overlap <code>BoundGeographic2D:EPSG::4201_EPSG::1104</code></summary>
+
+````json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1271
+      },
+      "BoundingBoxEastBoundLongitude": 47.99,
+      "BoundingBoxNorthBoundLatitude": 22.24,
+      "BoundingBoxSouthBoundLatitude": 3.4,
+      "BoundingBoxWestBoundLongitude": 21.82,
+      "Description": "Eritrea; Ethiopia; South Sudan; Sudan.",
+      "Name": "Africa - Eritrea, Ethiopia, South Sudan and Sudan"
+    },
+    "Name": "Africa - Eritrea, Ethiopia, South Sudan and Sudan (from coordinate reference system, no overlap with transformation)",
+    "Scope": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 1027
+      },
+      "Name": "Geodesy."
+    }
+  }
+}
+````
+
+</details>
+
+[Back to TOC](#TOC)
+
+## Support Spatial Discovery
+
+The `CoordinateReferenceSystem` and `CoordinateTransformation` schema have been further extended with a 
+`data.Wgs84Coordinates` property containing GeoJSON FeatureCollections of type Polygon for normal bounding boxes and 
+MultiPolygon for extents crossing the
+anti-meridian.
+
+![AntiMeridian.png](../../ChangeLogs/M12/Illustrations/AntiMeridian.png)
+
+<details><summary>Example for a BoundCRS with its bounding box crossing the anti-meridian <code>BoundProjected:EPSG::3851_EPSG::1565</code></summary>
+
+```json
+{
+  "PreferredUsage": {
+    "Extent": {
+      "AuthorityCode": {
+        "Authority": "EPSG",
+        "Code": 3593
+      },
+      "BoundingBoxEastBoundLongitude": -171.2,
+      "BoundingBoxNorthBoundLatitude": -25.88,
+      "BoundingBoxSouthBoundLatitude": -55.95,
+      "BoundingBoxWestBoundLongitude": 160.6,
+      "Description": "New Zealand - offshore.",
+      "Name": "New Zealand - offshore"
+    }
+  },
+  "Wgs84Coordinates": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {},
+        "geometry": {
+          "type": "MultiPolygon",
+          "coordinates": [
+            [
+              [
+                [
+                  160.6,
+                  -55.95
+                ],
+                [
+                  180.0,
+                  -55.95
+                ],
+                [
+                  180.0,
+                  -25.88
+                ],
+                [
+                  160.6,
+                  -25.88
+                ],
+                [
+                  160.6,
+                  -55.95
+                ]
+              ],
+              [
+                [
+                  -180.0,
+                  -55.95
+                ],
+                [
+                  -171.2,
+                  -55.95
+                ],
+                [
+                  -171.2,
+                  -25.88
+                ],
+                [
+                  -180.0,
+                  -25.88
+                ],
+                [
+                  -180.0,
+                  -55.95
+                ]
+              ]
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
+```
+
+</details>
+
+[Back to TOC](#TOC)
+

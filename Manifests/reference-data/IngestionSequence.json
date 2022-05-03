@@ -231,7 +231,7 @@
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2022-04-05T07:38:10+02:00"
+    "LastCommitDate": "2022-04-13T18:29:10+02:00"
   },
   {
     "kind": "reference-data--Currency:1.0.0",
@@ -250,6 +250,12 @@
     "Key": "CurveSampleType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/CurveSampleType.1.0.0.json",
     "LastCommitDate": "2022-03-04T06:15:00-06:00"
+  },
+  {
+    "kind": "reference-data--DataRuleDimensionType:1.0.0",
+    "Key": "DataRuleDimensionType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json",
+    "LastCommitDate": "2022-03-24T10:01:35-05:00"
   },
   {
     "kind": "reference-data--DataRulePurposeType:1.0.0",
@@ -741,12 +747,6 @@
     "kind": "reference-data--QualitativeSpatialAccuracyType:1.0.0",
     "Key": "QualitativeSpatialAccuracyType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/QualitativeSpatialAccuracyType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
-    "kind": "reference-data--QualityDataRule:1.0.0",
-    "Key": "QualityDataRule.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/QualityDataRule.1.0.0.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
