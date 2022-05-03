@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowUsageType:SeismicProcessing",
+      "kind": "osdu:wks:reference-data--WorkflowUsageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Processing",
+        "Description": "Workflows related to seismic processing.",
+        "Code": "SeismicProcessing",
+        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowUsageType:SeismicInterpretation",
+      "kind": "osdu:wks:reference-data--WorkflowUsageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Interpretation",
+        "Description": "Workflows related to seismic interpretation.",
+        "Code": "SeismicInterpretation",
+        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}

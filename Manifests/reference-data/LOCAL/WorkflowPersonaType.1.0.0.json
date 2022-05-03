@@ -1,0 +1,57 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowPersonaType:SeismicProcessor",
+      "kind": "osdu:wks:reference-data--WorkflowPersonaType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Processor",
+        "Description": "Persona engaged with seismic processing.",
+        "Code": "SeismicProcessor",
+        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowPersonaType:SeismicInterpreter",
+      "kind": "osdu:wks:reference-data--WorkflowPersonaType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Seismic Interpreter",
+        "Description": "Persona engaged with seismic interpretation.",
+        "Code": "SeismicInterpreter",
+        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}
