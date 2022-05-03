@@ -45,6 +45,14 @@ Describes a record's overall suitability for general business consumption based 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
+# E-R Diagram AbstractTechnicalAssurance
+ 
+![AbstractTechnicalAssurance.1.0.0](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.png)
+ 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
 # About the Report
  
 The report presents the un-wrapped schema, i.e. any schema fragment inclusions are chased and included. The nested structure of the schema is represented by a "." notation. Example:
