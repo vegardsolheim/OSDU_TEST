@@ -22,15 +22,16 @@
       },
       "data": {
         "Name": "Vertical",
-        "Description": "\t\nA wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.\n\nAlthough a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.\n\nA Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]",
         "Code": "Vertical",
-        "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "Does not deviate significantly from the vertical plane.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Directional",
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined",
       "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
       "acl": {
         "owners": [
@@ -49,12 +50,107 @@
         ]
       },
       "data": {
-        "Name": "Directional",
-        "Description": "A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]",
-        "Code": "Directional",
-        "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Name": "Inclined",
+        "Code": "Inclined",
+        "Description": "Deviates significantly from the vertical plane but is not Horizontal.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined.DeepInclined",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inclined.Deep Inclined",
+        "Code": "Inclined.DeepInclined",
+        "Description": "The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined.SlantHole",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inclined.Slant Hole",
+        "Code": "Inclined.SlantHole",
+        "Description": "The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Inclined.SType",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Inclined.S-type",
+        "NameAlias": [
+          {
+            "AliasName": "S-shaped",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          }
+        ],
+        "Code": "Inclined.SType",
+        "Description": "An S-type hole has an S-shaped path.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     },
     {
@@ -78,11 +174,157 @@
       },
       "data": {
         "Name": "Horizontal",
-        "Description": "A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]",
         "Code": "Horizontal",
-        "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.",
-        "CommitDate": "2021-02-25T09:18:48-05:00"
+        "Description": "A general L-shape and a significant distance near the terminus is generally perpendicular to the vertical plane.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Horizontal.Level",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal.Level",
+        "Code": "Horizontal.Level",
+        "Description": "A Level Horizontal wellbore is approximately 90 degrees from the heel to the toe.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Horizontal.ToeDown",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal.Toe-down",
+        "Code": "Horizontal.ToeDown",
+        "Description": "A Toe-down Horizontal wellbore is inclined slightly downwards from the heel to the toe.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Horizontal.ToeUp",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal.Toe-up",
+        "Code": "Horizontal.ToeUp",
+        "Description": "A Toe-up Horizontal wellbore is inclined slightly upwards from the heel to the toe.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Horizontal.Undulating",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Horizontal.Undulating",
+        "Code": "Horizontal.Undulating",
+        "Description": "An Undulating Horizontal wellbore has a wave-like shape from the heel to the toe. This value overrides Toe-up, Toe-down or Level.",
+        "AttributionAuthority": "PPDM WSC v3",
+        "AttributionPublication": "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WellboreTrajectoryType:Directional",
+      "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Directional",
+        "Code": "Directional",
+        "InactiveIndicator": true,
+        "Description": "A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation.",
+        "AttributionAuthority": "PPDM Members",
+        "Source": "Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.",
+        "CommitDate": "2022-04-27T12:05:47+02:00"
       }
     }
   ]
