@@ -31,6 +31,10 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[]|nested|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|Columns[].FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractColumnBasedTable:1.0.0](abstract/AbstractColumnBasedTable.1.0.0.md)|ColumnValues[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractCommonResources:1.0.0](abstract/AbstractCommonResources.1.0.0.md)|TechnicalAssurance[]|nested|-|
+|&rarr; [osdu:wks:AbstractCommonResources:1.0.0](abstract/AbstractCommonResources.1.0.0.md)|TechnicalAssurance[].Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractCommonResources:1.0.0](abstract/AbstractCommonResources.1.0.0.md)|TechnicalAssurance[].AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractCommonResources:1.0.0](abstract/AbstractCommonResources.1.0.0.md)|TechnicalAssurance[].RestrictedUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityOperators[]|nested|-|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityNameAliases[]|object (default)|Deprecated|
 |&rarr; [osdu:wks:AbstractFacility:1.0.0](abstract/AbstractFacility.1.0.0.md)|FacilityStates[]|nested|-|
@@ -58,6 +62,9 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:AbstractReferencePropertyType:1.1.0](abstract/AbstractReferencePropertyType.1.1.0.md)|FacetIDs[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractReferenceType:1.0.0](abstract/AbstractReferenceType.1.0.0.md)|NameAlias[]|nested|-|
 |&rarr; [osdu:wks:AbstractRepresentation:1.0.0](abstract/AbstractRepresentation.1.0.0.md)|IndexableElementCount[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractTechnicalAssurance:1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md)|Reviewers[]|object (default)|-|
+|&rarr; [osdu:wks:AbstractTechnicalAssurance:1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md)|AcceptableUsage[]|flattened|-|
+|&rarr; [osdu:wks:AbstractTechnicalAssurance:1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md)|RestrictedUsage[]|flattened|-|
 |&rarr; [osdu:wks:AbstractVectorHeaderMapping:1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md)|VectorHeaderMapping[]|object (default)|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[]|nested|-|
 |&rarr; [osdu:wks:AbstractWPCActivity:1.0.0](abstract/AbstractWPCActivity.1.0.0.md)|Parameters[].Keys[]|object (default)|-|
@@ -660,6 +667,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--WellStatusSummary:1.0.0](reference-data/WellStatusSummary.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WellboreTrajectoryType:1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--WordFormatType:1.0.0](reference-data/WordFormatType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WorkflowPersonaType:1.0.0](reference-data/WorkflowPersonaType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--WorkflowUsageType:1.0.0](reference-data/WorkflowUsageType.1.0.0.md)|data.NameAlias[]|nested|-|
 
 [Back to TOC](#TOC)
 
