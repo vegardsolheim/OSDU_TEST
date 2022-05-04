@@ -59,18 +59,10 @@ Properties shared with all master-data schema instances.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
-| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
- 
-# AbstractMaster.1.1.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
+| Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
