@@ -3,11 +3,12 @@
 
 [[_TOC_]]
 
-# FacilityStateType 
-A general classification of the functional capability of a constructed object at a point in time.
+# FacilityStateType [Status: Accepted]
+Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityStateType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Governance Authorities: PPDM
+* Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook FacilityStateType.1.0.0.xlsx](../../Proposals/reference-data/FacilityStateType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0.json](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0.json](../../Generated/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityStateType.1.0.0.json](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -74,7 +75,16 @@ A general classification of the functional capability of a constructed object at
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of FacilityStateType Data Properties, Section ExtensionProperties
+## 4. Table of FacilityStateType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of FacilityStateType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -111,6 +121,7 @@ A general classification of the functional capability of a constructed object at
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | LifecyclePhaseID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
