@@ -3,23 +3,23 @@
 
 [[_TOC_]]
 
-# SampleStorageFacility [Status: Pending]
-A facility for core and rock or fluid sample storage.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SampleStorageFacility:1.0.0`
+# StorageFacility [Status: Accepted]
+A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--StorageFacility:1.0.0`
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook SampleStorageFacility.1.0.0.xlsx](../../Proposals/master-data/SampleStorageFacility.1.0.0.xlsx)
-* Link to &rarr; [Authoring Schema SampleStorageFacility.1.0.0.json](../../Authoring/master-data/SampleStorageFacility.1.0.0.json)
-* Link to &rarr; [Generated Schema SampleStorageFacility.1.0.0.json](../../Generated/master-data/SampleStorageFacility.1.0.0.json)
-* Link to &rarr; [Example Record SampleStorageFacility.1.0.0.json](../../Examples/master-data/SampleStorageFacility.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook StorageFacility.1.0.0.xlsx](../../Proposals/master-data/StorageFacility.1.0.0.xlsx)
+* Link to &rarr; [Authoring Schema StorageFacility.1.0.0.json](../../Authoring/master-data/StorageFacility.1.0.0.json)
+* Link to &rarr; [Generated Schema StorageFacility.1.0.0.json](../../Generated/master-data/StorageFacility.1.0.0.json)
+* Link to &rarr; [Example Record StorageFacility.1.0.0.json](../../Examples/master-data/StorageFacility.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of SampleStorageFacility System Properties (Version 1.0.0)
+## 1. Table of StorageFacility System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-SampleStorageFacility:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--SampleStorageFacility:d61c8eaa-a451-570f-b416-b21ed4a2bf13|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--SampleStorageFacility:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:master-data\-\-StorageFacility:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:master-data--StorageFacility:7cb3613b-4a45-5b38-966f-3a8467cca2de|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:master-data--StorageFacility:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -41,7 +41,7 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of SampleStorageFacility Data Properties, Section AbstractCommonResources
+## 2. Table of StorageFacility Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,7 +50,7 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of SampleStorageFacility Data Properties, Section AbstractMaster
+## 3. Table of StorageFacility Data Properties, Section AbstractMaster
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -93,7 +93,7 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of SampleStorageFacility Data Properties, Section AbstractFacility
+## 4. Table of StorageFacility Data Properties, Section AbstractFacility
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -137,16 +137,17 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of SampleStorageFacility Data Properties, Section IndividualProperties
+## 5. Table of StorageFacility Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+|data.Address| |string|optional|Address|A string holding the complete address.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 6. Table of SampleStorageFacility Data Properties, Section ExtensionProperties
+## 6. Table of StorageFacility Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -155,11 +156,11 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# SampleStorageFacility.1.0.0 Usage
+# StorageFacility.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractSampleStorageLocation.1.0.0](../abstract/AbstractSampleStorageLocation.1.0.0.md) | StorageFacilityID | one |  |
+| Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageFacilityID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -169,9 +170,9 @@ A facility for core and rock or fluid sample storage.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram SampleStorageFacility
+# E-R Diagram StorageFacility
  
-![SampleStorageFacility.1.0.0](../_diagrams/master-data/SampleStorageFacility.1.0.0.png)
+![StorageFacility.1.0.0](../_diagrams/master-data/StorageFacility.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

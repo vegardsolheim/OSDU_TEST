@@ -1585,29 +1585,6 @@
       }
     ]
   },
-  "AbstractSampleStorageLocation.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractSampleStorageLocation",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractSampleStorageLocation:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "StorageFacilityID",
-        "targetEntity": "SampleStorageFacility",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "StorageOrganisationID",
-        "targetEntity": "Organisation",
-        "targetGroup": "master-data",
-        "type": "relation"
-      }
-    ]
-  },
   "AbstractSpatialLocation.1.0.0": {
     "dependencies": [
       "AbstractAnyCrsFeatureCollection.1.0.0",
@@ -1737,6 +1714,29 @@
         "name": "VerticalCoordinateReferenceSystemID",
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "AbstractStorageLocation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractStorageLocation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractStorageLocation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -11052,7 +11052,7 @@
     "dependencies": [
       "AbstractMaster.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
-      "AbstractSampleStorageLocation.1.0.0"
+      "AbstractStorageLocation.1.0.0"
     ],
     "entity_name": "RockSample",
     "group": "master-data",
@@ -11104,7 +11104,7 @@
       {
         "cardinality": "*",
         "name": "SampleStorageLocations[]",
-        "targetEntity": "AbstractSampleStorageLocation.1.0.0",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -11332,32 +11332,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "SampleStorageFacility.1.0.0": {
-    "dependencies": [
-      "AbstractMaster.1.0.0",
-      "AbstractFacility.1.0.0"
-    ],
-    "entity_name": "SampleStorageFacility",
-    "group": "master-data",
-    "inherited_from": [],
-    "kind": "osdu:wks:master-data--SampleStorageFacility:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -13305,6 +13279,32 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "StorageFacility.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "StorageFacility",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--StorageFacility:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

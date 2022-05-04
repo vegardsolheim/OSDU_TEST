@@ -89,7 +89,7 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core Library, Department of Mines and Petroleum, Carlisle, WA",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
         "EffectiveDateTime": "2013-02-02"
       }

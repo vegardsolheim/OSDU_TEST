@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# GrainDensityMeasurementType [Status: Pending]
+# GrainDensityMeasurementType [Status: Accepted]
 The kind of grain density measurement, which is applied in, e.g. routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`
 * Governance Authorities: OSDU
@@ -102,8 +102,8 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.  |Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.|2022-04-28T14:41:13+00:00|
-|Buoyancy|Buoyancy|Buoyancy|BUOYANC|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.|2022-04-28T14:41:13+00:00|
+|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Buoyancy|Buoyancy|Buoyancy|BUOYANC|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

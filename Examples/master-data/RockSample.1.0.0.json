@@ -199,10 +199,11 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "namespace:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageFacilityID": "namespace:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
         "StorageOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13",
-        "TerminationDateTime": "2020-02-13"
+        "TerminationDateTime": "2020-02-13",
+        "SampleIdentifier": "Example SampleIdentifier"
       }
     ],
     "SampleRemarks": [

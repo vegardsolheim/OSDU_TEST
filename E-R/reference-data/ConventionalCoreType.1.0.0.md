@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ConventionalCoreType [Status: Pending]
+# ConventionalCoreType [Status: Accepted]
 A reference value type for Conventional Cores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConventionalCoreType:1.0.0`
 * Governance Authorities: OSDU
@@ -102,8 +102,8 @@ A reference value type for Conventional Cores.
 
 |`id` with prefix `namespace:reference-data--ConventionalCoreType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ConventionalCore|ConventionalCore|Conventional Core|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.|2022-03-31T12:14:54+02:00|
-|DropCore|DropCore|Drop Core|DROP, <br>Piston Core|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.|2022-03-31T12:14:54+02:00|
+|ConventionalCore|ConventionalCore|Conventional Core|CONV|Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|DropCore|DropCore|Drop Core|DROP, <br>Piston Core|Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

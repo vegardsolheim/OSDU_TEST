@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# CorePreservationType [Status: Pending]
+# CorePreservationType [Status: Accepted]
 The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePreservationType:1.0.0`
 * Governance Authorities: OSDU
@@ -102,12 +102,12 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|ClingWrap|ClingWrap|Cling-wrap|Core wrapped in plastic or cling wrap|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
-|FoamInjected|FoamInjected|Foam-injected|Core injected with foam|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
-|Gypsum|Gypsum|Gypsum|Core injected with Gypsum.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
-|ResinCoated|ResinCoated|Resin-coated|Core coated in resin|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
-|Standard|Standard|Standard |Non-preserved, standard core.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
-|WaxSealed|WaxSealed|Wax-sealed|Core sealed in wax, either with or without inner barrel.|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA c2c2f72c.|2021-08-15T14:31:32+02:00|
+|ClingWrap|ClingWrap|Cling-wrap|Core wrapped in plastic or cling wrap|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|FoamInjected|FoamInjected|Foam-injected|Core injected with foam|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Gypsum|Gypsum|Gypsum|Core injected with Gypsum.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|ResinCoated|ResinCoated|Resin-coated|Core coated in resin|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Standard|Standard|Standard |Non-preserved, standard core.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|WaxSealed|WaxSealed|Wax-sealed|Core sealed in wax, either with or without inner barrel.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

@@ -694,7 +694,7 @@ and `BottomDepth` are set to the same value.
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13"
       }
@@ -795,7 +795,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2013-02-13"
       }
@@ -899,7 +899,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2013-02-02"
       }
@@ -992,7 +992,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core Library, Department of Mines and Petroleum, Carlisle, WA",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:DepartmentOfMinesAndPetroleum-CoreLibrary-CarlisleWA:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
         "EffectiveDateTime": "2013-02-02"
       }
@@ -1079,7 +1079,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core and Cuttings Repository, GeoScience Australia, Symonston ACT",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:GeoScienceAustralia:",
         "EffectiveDateTime": "2013-02-02"
       }
@@ -1166,7 +1166,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
         "EffectiveDateTime": "2013-02-02"
       }

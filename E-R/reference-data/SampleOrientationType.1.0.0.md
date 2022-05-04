@@ -3,11 +3,11 @@
 
 [[_TOC_]]
 
-# SampleOrientationType [Status: Pending]
+# SampleOrientationType [Status: Accepted]
 The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOrientationType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: OPEN
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/SampleOrientationType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SampleOrientationType.1.0.0.json](../../Authoring/reference-data/SampleOrientationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleOrientationType.1.0.0.json](../../Generated/reference-data/SampleOrientationType.1.0.0.json)
@@ -96,16 +96,16 @@ The sample orientation direction, which describes the core sample's relationship
 # Reference Values for SampleOrientationType.1.0.0
 
 * Status: Authoring
-* Governance: OPEN
+* Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SampleOrientationType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Axial|Axial|Axial|The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.|2022-04-21T08:35:13+02:00|
-|Horizontal|Horizontal|Horizontal|The rock sample is oriented parallel to bedding plane.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.|2022-04-21T08:35:13+02:00|
-|Unknown|Unknown|Unknown|The rock sample orientation is unknown.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.|2022-04-21T08:35:13+02:00|
-|Vertical|Vertical|Vertical|The rock sample is oriented perpendicular to the bedding plane.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA a5ebded0.|2022-04-21T08:35:13+02:00|
+|AxialPerpendicular|AxialPerpendicular|Axial Perpendicular|The rock sample is oriented perpendicular to the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Axial|Axial|Axial|The rock sample is oriented along the drilling direction, not aligned with the bedding plane as in Horizontal and Vertical.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Horizontal|Horizontal|Horizontal|The rock sample is oriented parallel to bedding plane.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Vertical|Vertical|Vertical|The rock sample is oriented perpendicular to the bedding plane.|OSDU Petrophysics|Workbook Authoring/SampleOrientationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

@@ -1,6 +1,6 @@
 {
-  "id": "namespace:master-data--SampleStorageFacility:d61c8eaa-a451-570f-b416-b21ed4a2bf13",
-  "kind": "osdu:wks:master-data--SampleStorageFacility:1.0.0",
+  "id": "namespace:master-data--StorageFacility:7cb3613b-4a45-5b38-966f-3a8467cca2de",
+  "kind": "osdu:wks:master-data--StorageFacility:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -197,6 +197,7 @@
         "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
       }
     ],
+    "Address": "Example Address",
     "ExtensionProperties": {}
   }
 }

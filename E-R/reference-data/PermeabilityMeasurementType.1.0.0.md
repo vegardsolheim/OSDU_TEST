@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# PermeabilityMeasurementType [Status: Pending]
+# PermeabilityMeasurementType [Status: Accepted]
 The kind of permeability measurement applied in, e.g., routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`
 * Governance Authorities: OSDU
@@ -102,11 +102,11 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 
 |`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Air|Air|Air|AIR|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|Klinkenberg|Klinkenberg|Klinkenberg|KLINK|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|Probe|Probe|Probe|PROBE|Method used for measurement of  Permeability|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|Relative.SteadyState|Relative.SteadyState|Relative - Steady state|STEAD_STATE|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|Relative.UnsteadyState|Relative.UnsteadyState|Relative - Unsteady state|UNST_STATE|Method used for measurement of Permeability|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
+|Air|Air|Air|AIR|Method used for measurement of Permeability|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Klinkenberg|Klinkenberg|Klinkenberg|KLINK|Method used for measurement of Permeability|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Probe|Probe|Probe|PROBE|Method used for measurement of  Permeability|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Relative.SteadyState|Relative.SteadyState|Relative - Steady state|STEAD_STATE|Method used for measurement of Permeability|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Relative.UnsteadyState|Relative.UnsteadyState|Relative - Unsteady state|UNST_STATE|Method used for measurement of Permeability|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

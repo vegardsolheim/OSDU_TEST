@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# PorosityMeasurementType [Status: Pending]
+# PorosityMeasurementType [Status: Accepted]
 The kind of porosity measurement applied in, e.g., routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PorosityMeasurementType:1.0.0`
 * Governance Authorities: OSDU
@@ -102,8 +102,8 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrineSaturation|BrineSaturation|Brine Saturation|BRINE|Method used for measurement of Porosity|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
-|HeliumInjection|HeliumInjection|Helium Injection|HELIUM|Method used for measurement of Porosity|Shell|OSDU Model Donation|DD-2022|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.|2022-04-22T10:55:49+02:00|
+|BrineSaturation|BrineSaturation|Brine Saturation|BRINE|Method used for measurement of Porosity|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|HeliumInjection|HeliumInjection|Helium Injection|HELIUM|Method used for measurement of Porosity|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  

@@ -89,7 +89,7 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Chevron Sample Store, Perth, WA",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:Chevron-SampleStore-Perth-WA:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:Chevron-SampleStore-Perth-WA:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:ChevronAustraliaPtyLtd:",
         "EffectiveDateTime": "2013-02-02"
       }

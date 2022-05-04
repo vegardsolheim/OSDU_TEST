@@ -287,13 +287,6 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--RockSample:1.0.0](master-data/RockSample.1.0.0.md)|data.SampleRemarks[]|flattened|-|
 |&rarr; [osdu:wks:master-data--RockVolumeFeature:1.0.0](master-data/RockVolumeFeature.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--RockVolumeFeature:1.0.0](master-data/RockVolumeFeature.1.0.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.NameAliases[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.GeoContexts[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityStates[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilityEvents[]|nested|-|
-|&rarr; [osdu:wks:master-data--SampleStorageFacility:1.0.0](master-data/SampleStorageFacility.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0](master-data/Seismic2DInterpretationSet.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|
@@ -370,6 +363,13 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md)|data.ProjectStates[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md)|data.Parameters[]|nested|-|
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md)|data.Parameters[].Keys[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilityOperators[]|nested|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilityNameAliases[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilityStates[]|nested|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilityEvents[]|nested|-|
+|&rarr; [osdu:wks:master-data--StorageFacility:1.0.0](master-data/StorageFacility.1.0.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|

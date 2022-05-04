@@ -89,7 +89,7 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Core and Cuttings Repository, GeoScience Australia, Symonston ACT",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:GeoScienceAustralia-CoreAndCuttingsRepository-SymonstonACT:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:GeoScienceAustralia:",
         "EffectiveDateTime": "2013-02-02"
       }

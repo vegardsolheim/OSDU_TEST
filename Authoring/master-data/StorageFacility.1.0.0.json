@@ -1,9 +1,9 @@
 {
-  "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/master-data/SampleStorageFacility.1.0.0.json",
+  "x-osdu-review-status": "Accepted",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/StorageFacility.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "SampleStorageFacility",
-  "description": "A facility for core and rock or fluid sample storage.",
+  "title": "StorageFacility",
+  "description": "A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
@@ -32,7 +32,13 @@
     },
     {
       "type": "object",
-      "properties": {}
+      "properties": {
+        "Address": {
+          "type": "string",
+          "title": "Address",
+          "description": "A string holding the complete address."
+        }
+      }
     }
   ]
 }

@@ -100,7 +100,7 @@
     "SampleStorageLocations": [
       {
         "StorageLocationDescription": "Example StorageLocationDescription",
-        "StorageFacilityID": "partition-id:master-data--SampleStorageFacility:SomeUniqueSampleStorageFacilityID:",
+        "StorageFacilityID": "partition-id:master-data--StorageFacility:SomeUniqueStorageFacilityID:",
         "StorageOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2013-02-13"
       }

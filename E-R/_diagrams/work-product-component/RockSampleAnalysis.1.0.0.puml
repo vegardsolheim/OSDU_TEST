@@ -231,13 +231,13 @@ class "RockSampleAnalysis" <<work-product-component>>
    "RockSample" --> "1" "Coring" : "CoringID"
    "RockSample" --> "1" "RockSample" : "ParentSampleID"
    "RockSample" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
-   abstract class "AbstractSampleStorageLocation" <<abstract>>
-   "RockSample" *-- "*" "AbstractSampleStorageLocation" : "SampleStorageLocations[]"
-   class "SampleStorageFacility" <<master-data>>
-   "AbstractSampleStorageLocation" --> "1" "SampleStorageFacility" : "StorageFacilityID"
-   "SampleStorageFacility" *-- "1" "AbstractMaster" : "allOf"
-   "SampleStorageFacility" *-- "1" "AbstractFacility" : "allOf"
-   "AbstractSampleStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
+   abstract class "AbstractStorageLocation" <<abstract>>
+   "RockSample" *-- "*" "AbstractStorageLocation" : "SampleStorageLocations[]"
+   class "StorageFacility" <<master-data>>
+   "AbstractStorageLocation" --> "1" "StorageFacility" : "StorageFacilityID"
+   "StorageFacility" *-- "1" "AbstractMaster" : "allOf"
+   "StorageFacility" *-- "1" "AbstractFacility" : "allOf"
+   "AbstractStorageLocation" --> "1" "Organisation" : "StorageOrganisationID"
    "RockSample" --> "1" "Organisation" : "SampleOwnerID"
    "RockSampleAnalysis" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RockSampleAnalysis" --> "1" "WellLog" : "DepthShiftsID"

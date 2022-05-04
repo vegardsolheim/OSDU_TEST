@@ -3,11 +3,11 @@
 
 [[_TOC_]]
 
-# PressureMeasurementType [Status: Pending]
+# PressureMeasurementType [Status: Accepted]
 The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PressureMeasurementType:1.0.0`
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/PressureMeasurementType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PressureMeasurementType.1.0.0.json](../../Authoring/reference-data/PressureMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema PressureMeasurementType.1.0.0.json](../../Generated/reference-data/PressureMeasurementType.1.0.0.json)
@@ -96,14 +96,14 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 # Reference Values for PressureMeasurementType.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Ambient|Ambient|Ambient|AMB|Ambient Conditions (STP)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.|2022-04-22T17:37:43+02:00|
-|Overburden|Overburden|Overburden|OBD|Overburden or stressed Conditions (Reservoir T/P)|Shell|OSDU Model Donation|DD-2021|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA b53b639c.|2022-04-22T17:37:43+02:00|
+|Ambient|Ambient|Ambient|AMB|Ambient Conditions (STP)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Overburden|Overburden|Overburden|OBD|Overburden or stressed Conditions (Reservoir T/P)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 
 
  
