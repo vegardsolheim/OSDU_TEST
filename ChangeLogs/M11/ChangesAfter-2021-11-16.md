@@ -4,6 +4,44 @@
 
 # Reference Value Changes
 
+## `osdu:wks:reference-data--WellBusinessIntention:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Appraise|2022-02-11|New value|
+|Develop|2022-02-11|New value|
+|Explore|2022-02-11|New value|
+|Extend|2022-02-11|New value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellInterestType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Yes|2022-02-24|New Value|
+|Yes.FinancialOperated|2022-02-24|New Value|
+|Yes.FinancialNonOperated|2022-02-24|New Value|
+|Yes.Obligatory|2022-02-24|New Value|
+|Yes.Technical|2022-02-24|New Value|
+|No|2022-02-24|New Value|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
+
+|Record `id` | Date | Change Note |
+|---|---|---|
+|Inclined.DoubleKickOff|2022-02-10|Changed from Directional to inclined|
+|Inclined.SlantHole|2022-02-10|Added Hierarchy and additional comment|
+|Inclined.SType|2022-02-10|Added Hierarchy and additional comment|
+|Horizontal.Level|2022-02-10|Added Hierarchy and additional comment|
+|Horizontal.ToeDown|2022-02-10|Added Hierarchy and additional comment|
+|Horizontal.ToeUp|2022-02-10|Added Hierarchy and additional comment|
+|Horizontal.Undulating|2022-02-10|Added Hierarchy and additional comment|
+
+[Back to TOC](#TOC)
+
 ## `osdu:wks:reference-data--AzimuthReferenceType:1.0.0`
 
 |Record `id` | Date | Change Note |

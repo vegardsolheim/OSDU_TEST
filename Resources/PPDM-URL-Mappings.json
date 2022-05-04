@@ -20,11 +20,17 @@
   "DataRuleDimensionType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
   ],
+  "FacilityStateType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
+  ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
   ],
   "OperatingEnvironment.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Operating Environment"
+  ],
+  "PlayType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Play_Type"
   ],
   "ProcessingParameterType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Processing Parameter Type"
@@ -46,5 +52,31 @@
   ],
   "VerticalMeasurementType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Datum Type"
+  ],
+  "WellBusinessIntention.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
+  ],
+  "WellBusinessIntentionOutcome.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Outcome"
+  ],
+  "WellCondition.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Condition"
+  ],
+  "WellFluidDirection.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Fluid Direction"
+  ],
+  "WellInterestType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Interest"
+  ],
+  "WellProductType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Product Type"
+  ],
+  "WellRole.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Role"
+  ],
+  "WellboreTrajectoryType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname= Well_Profile_Type",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx",
+    "https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx"
   ]
 }

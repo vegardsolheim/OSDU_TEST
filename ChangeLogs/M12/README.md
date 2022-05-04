@@ -340,7 +340,7 @@ All 353 CoordinateTransformation records are revised.
 
 # IndexableElement
 
-One new value was added: `lines`. It supports counting the number of lines in a representation of type 
+One new value was added: `lines`. It supports counting the number of lines in a representation of type
 `reference-data--RepresentationType:Polyline`.
 
 [Back to TOC](#TOC)
@@ -356,7 +356,35 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 * **WellProductType**: Product Type [Well Product Type] is the physical product(s) that can be attributed to any well
   component.
 
-* [Back to TOC](#TOC)
+# WellInterestType
+
+The reference values are now sourced from PPDM, [details here](../M11/ChangesAfter-2021-11-16.md#osduwksreference-data-wellinteresttype100).
+
+[Back to TOC](#TOC)
+
+# Governance Mode Changes
+
+## FacilityStateType LOCAL &rarr; OPEN
+
+Changed from LOCAL to OPEN, Values are sourced from PPDM. All 5 values continue to be deployed, however, the
+descriptions have been updated. Operators should validate whether any of the new values collide with existing extensions
+or overlap with the new values.
+
+## PlayType LOCAL &rarr; OPEN
+
+Changed from LOCAL to OPEN, Values are sourced from PPDM. New facets have been introduced. Operators should validate
+whether any of the new values collide with existing extensions or overlap with the new values. One
+value, `CarbonCaptureStorage`, has been deprecated in favour of `CarbonCaptureAndStorage`.
+
+## WellboreTrajectoryType LOCAL &rarr; OPEN
+
+Changed from LOCAL to OPEN, Values are sourced from PPDM. Previously, only three values Directional, Horizontal and
+Vertical were defined and deployed by OSDU. PPDM delivers 10 new values with much greater definition. Operators should
+validate whether any of the new values collide with existing extensions or overlap with the new values.
+
+One value, `Directional` has been marked as deprecated and should be replaced by the synonym `Inclined`.
+
+[Back to TOC](#TOC)
 
 # DataRuleDimensionType
 
