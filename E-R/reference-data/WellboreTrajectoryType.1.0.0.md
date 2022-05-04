@@ -4,10 +4,11 @@
 [[_TOC_]]
 
 # WellboreTrajectoryType [Status: Accepted]
-The general path of a wellbore from surface to target or total depth in the vertical plane.
+Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Migration Guide** to schema kind [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/WellboreTrajectoryType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0.json](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
@@ -97,14 +98,22 @@ The general path of a wellbore from surface to target or total depth in the vert
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|Directional|Directional|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation. If the intention or actual final result was to drill a directional well, this facet value should be used. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Horizontal|Horizontal|Horizontal|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered at a constant angle or varying angle in the target formation with an angle greater than 80 degrees from vertical. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Vertical|Vertical|Vertical|	 A wellbore path drilled into the earth with the intent to remain at 0 degrees and does not intentionally exceed an inclination of 5 degrees from vertical at any measured survey point in the wellbore.  Although a Vertical Wellbore may have some natural drift, the target is beneath the well origin and the top and bottom hole are intended to have the same location. A wellbore path may deviate more than 5 degrees, for example, because of the dip of a drilled formation. The intended trajectory of a wellbore may not be part of its permanent record, so the final trajectory should be used in classifying the wellbore.  A Vertical wellbore is often the first or main wellbore in a wellset. [PPDM]|PPDM|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--WellboreTrajectoryType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Directional|Directional|Directional|A wellbore path that is drilled into the earth and is guided, purposeful, and deliberately steered with greater than 5 degrees deviation is a Directional wellbore. A wellbore path may deviate 5 or more degrees, for example, because of the dip of a drilled formation.|PPDM Members|-|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|True|
+|Horizontal.Level|Horizontal.Level|Horizontal.Level|A Level Horizontal wellbore is approximately 90 degrees from the heel to the toe.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Horizontal.ToeDown|Horizontal.ToeDown|Horizontal.Toe-down|A Toe-down Horizontal wellbore is inclined slightly downwards from the heel to the toe.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Horizontal.ToeUp|Horizontal.ToeUp|Horizontal.Toe-up|A Toe-up Horizontal wellbore is inclined slightly upwards from the heel to the toe.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Horizontal.Undulating|Horizontal.Undulating|Horizontal.Undulating|An Undulating Horizontal wellbore has a wave-like shape from the heel to the toe. This value overrides Toe-up, Toe-down or Level.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Horizontal|Horizontal|Horizontal|A general L-shape and a significant distance near the terminus is generally perpendicular to the vertical plane.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Inclined.DeepInclined|Inclined.DeepInclined|Inclined.Deep Inclined|The wellbore is vertical for a significant distance near the surface and deviates from vertical before the terminus.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Inclined.SType|Inclined.SType|Inclined.S-type|An S-type hole has an S-shaped path.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|S-shaped|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|-|
+|Inclined.SlantHole|Inclined.SlantHole|Inclined.Slant Hole|The wellbore deviates from vertical for a significant distance near the surface. The path near the terminus may be deviated or vertical.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Inclined|Inclined|Inclined|Deviates significantly from the vertical plane but is not Horizontal.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
+|Vertical|Vertical|Vertical|Does not deviate significantly from the vertical plane.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/WellboreTrajectoryType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|None|None|None|-|
 
 
  
@@ -119,6 +128,8 @@ The general path of a wellbore from surface to target or total depth in the vert
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

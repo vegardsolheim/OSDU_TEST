@@ -200,6 +200,14 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   class "Rig" <<master-data>>
+   "Well" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
+   class "RigType" <<reference-data>>
+   "Rig" --> "1" "RigType" : "TypeRig"
+   "RigType" *-- "1" "AbstractReferenceType" : "allOf"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
@@ -207,6 +215,37 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    class "WellInterestType" <<reference-data>>
    "Well" --> "1" "WellInterestType" : "InterestTypeID"
    "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "WellBusinessIntention" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   "WellRole" *-- "1" "AbstractReferenceType" : "allOf"
+   "Well" --> "*" "WellInterestType" : "HistoricalInterests[].InterestTypeID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   "WellCondition" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "WellBusinessIntentionOutcome" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "WellStatusSummary" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WellProductType" <<reference-data>>
+   "WellStatusSummary" --> "1" "WellProductType" : "PrimaryProductTypeID"
+   "WellProductType" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellStatusSummary" --> "1" "WellProductType" : "SecondaryProductTypeID"
+   "WellStatusSummary" --> "1" "WellProductType" : "TertiaryProductTypeID"
+   "WellStatusSummary" --> "1" "WellProductType" : "ShowProductTypeID"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "WellFluidDirection" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "WellStatusSummary" --> "1" "PlayType" : "PlayTypeID"
+   "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
@@ -245,6 +284,19 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "MaterialType" *-- "1" "AbstractReferenceType" : "allOf"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Wellbore" --> "1" "WellRole" : "RoleID"
+   "Wellbore" --> "1" "WellInterestType" : "InterestTypeID"
+   "Wellbore" --> "*" "WellInterestType" : "HistoricalInterests[].InterestTypeID"
+   "Wellbore" --> "1" "WellboreTrajectoryType" : "WellboreTrajectoryTypeID"
+   "Wellbore" --> "1" "WellProductType" : "PrimaryProductTypeID"
+   "Wellbore" --> "1" "WellProductType" : "SecondaryProductTypeID"
+   "Wellbore" --> "1" "WellProductType" : "TertiaryProductTypeID"
+   "Wellbore" --> "1" "WellProductType" : "ShowProductTypeID"
+   "Wellbore" --> "1" "WellCondition" : "ConditionID"
+   "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
