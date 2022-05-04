@@ -29,11 +29,11 @@
         ],
         "Description": "Grain density is calculated by using the expansion of gas and Boyle's law to determine the grain volume and a scale for mass.  ",
         "Code": "BoylesLaw",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.",
-        "CommitDate": "2022-04-28T14:41:13+00:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -64,11 +64,11 @@
         ],
         "Description": "A technique for measuring the\u00a0bulk volume\u00a0of a\u00a0core\u00a0sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.",
         "Code": "Buoyancy",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA 1a59e1a2.",
-        "CommitDate": "2022-04-28T14:41:13+00:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     }
   ]

@@ -30,11 +30,11 @@
         "ID": "CORE",
         "Description": "Standard or conventional cylindrical continuous core, typically stored in 1-metre lengths",
         "Code": "Core",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -66,11 +66,11 @@
         "ID": "CUTT",
         "Description": "Drill cuttings, created from the disintegration of rock by a standard drill bit.",
         "Code": "Cuttings",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -102,11 +102,11 @@
         "ID": "CSLAB",
         "Description": "Core half-moon or slice section cut vertically along the length of the core",
         "Code": "CoreSlab",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -138,11 +138,11 @@
         "ID": "PLUG",
         "Description": "Cylindrical small core plug cut from conventional core.  Core plugs are typically 7cm long and 2.5cm wide.",
         "Code": "CorePlug",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -174,11 +174,11 @@
         "ID": "CCHIP",
         "Description": "A small piece of core, either taken directly form the core or from the end of the core plug or sidewall core.",
         "Code": "CoreChip",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -210,11 +210,11 @@
         "ID": "SLIDE",
         "Description": "Any part of the core, sidewall core, or cuttings that have been prepared and mounted onto a glass slide for analysis.  Examples include petrology and biostratigraphy.",
         "Code": "Slides",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 9448781b.",
-        "CommitDate": "2021-09-24T12:53:42+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -240,11 +240,11 @@
         "Name": "Outcrop Sample",
         "Description": "A sample taken from an outcrop.",
         "Code": "OutcropSample",
-        "AttributionAuthority": "OSDU",
-        "AttributionPublication": "Petrophysics DDSC",
-        "AttributionRevision": "DD-2021",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -270,8 +270,11 @@
         "Name": "ConventionalCoring.WholeCore",
         "Description": "The sample a whole recovered core; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.WholeCore",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -297,8 +300,11 @@
         "Name": "ConventionalCoring.WholeCore.Preserved",
         "Description": "The sample is a whole recovered core in preserved state; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.WholeCore.Preserved",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -324,8 +330,11 @@
         "Name": "ConventionalCoring.Slabbed.Preserved",
         "Description": "The sample is a conventional core, which has been slabbed and preserved; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Slabbed.Preserved",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -351,8 +360,11 @@
         "Name": "ConventionalCoring.Slabbed",
         "Description": "The sample is a conventional core, which has been slabbed; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Slabbed",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -378,8 +390,11 @@
         "Name": "ConventionalCoring.CorePlug.Horizontal",
         "Description": "The sample is obtained by cutting a horizontally oriented plug (perpendicular to the drilling direction). The core (the parent RockSample)  originates from ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.CorePlug.Horizontal",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -405,8 +420,11 @@
         "Name": "ConventionalCoring.CorePlug.Vertical",
         "Description": "The sample is obtained by cutting a vertically oriented plug (parallel to the drilling direction). The core (the parent RockSample)  originates from ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.CorePlug.Vertical",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -432,8 +450,11 @@
         "Name": "ConventionalCoring.CorePlug.Offcut",
         "Description": "The sample is cut off of a core (the parent RockSample)  originating from ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.CorePlug.Offcut",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -459,8 +480,11 @@
         "Name": "ConventionalCoring, CorePlug, MicroPlug",
         "Description": "The sample is micro plug cut from a core plug (the parent RockSample)  originating from ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.CorePlug.MicroPlug",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -486,8 +510,11 @@
         "Name": "ConventionalCoring.Chip",
         "Description": "The sample is a core chip from ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Chip",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -513,8 +540,11 @@
         "Name": "ConventionalCoring.DropCore.Geotechnical",
         "Description": "The sample is obtained by a drop core containing shallow sediments for geotechnical purposes.  if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.DropCore.Geotechnical",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -540,8 +570,11 @@
         "Name": "ConventionalCoring.Crushed",
         "Description": "The sample consists of crushed parts of a core obtained by ConventionalCoring; if a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Crushed",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -567,8 +600,11 @@
         "Name": "Cuttings, Washed and Dried",
         "Description": "The sample consists of washed and dried cuttings.",
         "Code": "Cuttings.WashedAndDried",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -594,8 +630,11 @@
         "Name": "Cuttings, unwashed ",
         "Description": "The sample consists of unwashed cuttings.",
         "Code": "Cuttings.Unwashed ",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -621,8 +660,11 @@
         "Name": "Cuttings, Sample Tray",
         "Description": "Cuttings on a sample tray.",
         "Code": "Cuttings.SampleTray",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -648,8 +690,11 @@
         "Name": "Cuttings, Crushed",
         "Description": "The sample consists of crushed cuttings.",
         "Code": "Cuttings.Crushed",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -675,8 +720,11 @@
         "Name": "Slide, Palynological",
         "Description": "Sample prepared as slide for palynological studies.",
         "Code": "Slide.Palynological",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -702,8 +750,11 @@
         "Name": "Slide, Palaeontological",
         "Description": "Sample prepared as slide for paleontological studies.",
         "Code": "Slide.Palaeontological",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -729,8 +780,11 @@
         "Name": "Slide, ThinSection",
         "Description": "Sample prepared as a thin section for microscopic studies.",
         "Code": "Slide.ThinSection",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -756,8 +810,11 @@
         "Name": "Slide, PolishedSection",
         "Description": "Sample prepared as a polished section.",
         "Code": "Slide.PolishedSection",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -783,8 +840,11 @@
         "Name": "SidewallCoring, Mechanical",
         "Description": "A sample obtained by mechanical sidewall coring; if a Coring is in context, the related Coring must be of type SidewallCoring and have the type RotarySidewallCore.",
         "Code": "SidewallCoring.Mechanical",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 4a8710ef.",
-        "CommitDate": "2022-03-31T16:25:10+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -810,8 +870,11 @@
         "Name": "SidewallCoring, Percussion",
         "Description": "A sample obtained by percussion sidewall coring; if a Coring is in context, the related Coring must be of type SidewallCoring and have the type PercussionSidewallCore.",
         "Code": "SidewallCoring.Percussion",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 4a8710ef.",
-        "CommitDate": "2022-03-31T16:25:10+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -837,8 +900,11 @@
         "Name": "SidewallCoring, Trimmed",
         "Description": "A trimmed plug obtained by SidewallCoring; if a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
         "Code": "SidewallCoring.Trimmed",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -864,8 +930,11 @@
         "Name": "SidewallCoring, Crushed",
         "Description": "A sample of crushed material obtained by SidewallCoring; if a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
         "Code": "SidewallCoring.Crushed",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5e86960e.",
-        "CommitDate": "2022-03-31T16:07:45+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     }
   ]

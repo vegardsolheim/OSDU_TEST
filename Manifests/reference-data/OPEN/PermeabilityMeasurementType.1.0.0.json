@@ -29,11 +29,11 @@
         ],
         "Description": "Method used for measurement of Permeability",
         "Code": "Air",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
-        "CommitDate": "2022-04-22T10:55:49+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -64,11 +64,11 @@
         ],
         "Description": "Method used for measurement of Permeability",
         "Code": "Klinkenberg",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
-        "CommitDate": "2022-04-22T10:55:49+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -99,11 +99,11 @@
         ],
         "Description": "Method used for measurement of  Permeability",
         "Code": "Probe",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
-        "CommitDate": "2022-04-22T10:55:49+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -134,11 +134,11 @@
         ],
         "Description": "Method used for measurement of Permeability",
         "Code": "Relative.SteadyState",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
-        "CommitDate": "2022-04-22T10:55:49+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -169,11 +169,11 @@
         ],
         "Description": "Method used for measurement of Permeability",
         "Code": "Relative.UnsteadyState",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 7f582bd9.",
-        "CommitDate": "2022-04-22T10:55:49+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     }
   ]

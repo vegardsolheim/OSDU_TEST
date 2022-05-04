@@ -29,11 +29,11 @@
         ],
         "Description": "Standard or routine cylindrical continuous core, typically cut in 2.375-5.5 inch diameters, and in 6 or 9 metre core barrel lengths.",
         "Code": "ConventionalCore",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.",
-        "CommitDate": "2022-03-31T12:14:54+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     },
     {
@@ -67,11 +67,11 @@
         ],
         "Description": "Shallow sediment cores typically collected for geo-technical reasons, for example, rig stability or rig leg penetration.",
         "Code": "DropCore",
-        "AttributionAuthority": "Shell",
-        "AttributionPublication": "OSDU Model Donation",
-        "AttributionRevision": "DD-2022",
-        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA 752f3d14.",
-        "CommitDate": "2022-03-31T12:14:54+02:00"
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/ConventionalCoreType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
       }
     }
   ]

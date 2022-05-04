@@ -225,7 +225,7 @@
     "kind": "reference-data--ConventionalCoreType:1.0.0",
     "Key": "ConventionalCoreType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json",
-    "LastCommitDate": "2022-03-31T12:14:54+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--UnitOfMeasure:1.0.0",
@@ -243,7 +243,7 @@
     "kind": "reference-data--CorePreservationType:1.0.0",
     "Key": "CorePreservationType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json",
-    "LastCommitDate": "2021-08-15T14:31:32+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--Currency:1.0.0",
@@ -453,7 +453,7 @@
     "kind": "reference-data--GrainDensityMeasurementType:1.0.0",
     "Key": "GrainDensityMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-04-28T14:41:13+00:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--HeaderKeyName:1.0.0",
@@ -687,7 +687,7 @@
     "kind": "reference-data--PermeabilityMeasurementType:1.0.0",
     "Key": "PermeabilityMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-04-22T10:55:49+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--PersonnelOrganisationRole:1.0.0",
@@ -729,13 +729,13 @@
     "kind": "reference-data--PorosityMeasurementType:1.0.0",
     "Key": "PorosityMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-04-22T10:55:49+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--PressureMeasurementType:1.0.0",
     "Key": "PressureMeasurementType.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/PressureMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-04-22T17:37:43+02:00"
+    "FileName": "Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json",
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--ProcessingParameterType:1.0.0",
@@ -885,13 +885,13 @@
     "kind": "reference-data--RockSampleType:1.0.0",
     "Key": "RockSampleType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json",
-    "LastCommitDate": "2022-03-31T16:25:10+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--SampleOrientationType:1.0.0",
     "Key": "SampleOrientationType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SampleOrientationType.1.0.0.json",
-    "LastCommitDate": "2022-04-21T08:35:13+02:00"
+    "FileName": "Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--SaturationMethodType:1.0.0",
@@ -1035,7 +1035,7 @@
     "kind": "reference-data--SidewallCoreType:1.0.0",
     "Key": "SidewallCoreType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json",
-    "LastCommitDate": "2022-03-31T12:14:54+02:00"
+    "LastCommitDate": "2022-05-04T11:24:04+02:00"
   },
   {
     "kind": "reference-data--SpatialGeometryType:1.0.0",
