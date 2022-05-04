@@ -39,6 +39,7 @@
     * [3.3.3 From Another Entity](Chapters/03-VerticalMeasurements.md#333-from-another-entity)
     * [3.3.4 JSON Example](Chapters/03-VerticalMeasurements.md#334-json-example)
     * [3.3.5 From Another Entity and With Local Offsets](Chapters/03-VerticalMeasurements.md#335-from-another-entity-and-with-local-offsets)
+  * [3.4 Recommendations, Best Practice](Chapters/03-VerticalMeasurements.md#34-recommendations-best-practice)
 * [4 Frame of Reference](Chapters/04-FrameOfReference.md#4-frame-of-reference)
   * [4.1 Challenge](Chapters/04-FrameOfReference.md#41-challenge)
     * [4.1.1 Normalization](Chapters/04-FrameOfReference.md#411-normalization)

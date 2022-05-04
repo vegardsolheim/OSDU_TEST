@@ -383,20 +383,40 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 `data.VerticalMeasurement` ('MarkerSet'). The cumulative height from MSL is 'MarkerSet' 383.7 ft, which is 5.2 ft above
 **KB-Reentry**.
 
-> **Recommendation**
->
+## 3.4 Recommendations, Best Practice
+
+Data with incomplete or absent vertical references are unreliable and cannot be trusted. Complete `VerticalMeasurements`
+/ `VerticalMeasurement` are essential for data quality.
+
 > * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
   reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
-> * Avoid chained vertical references where possible. Processing chained vertical references by all consumers is
-  error-prone.
+>   * If values are absent the following defaults are to be assumed: 
+>     * absent `VerticalCRSID` and `VerticalReferenceID` (unchained, unreferenced VerticalMeasurement) — assume Mean Sea
+Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"`.
+>     * absent numeric value in VerticalMeasurement — assume `0.0` (no relative offset).
+> * **Avoid complex or unnecessary chained vertical references** where possible. Generally single-level chains are
+    sufficient, e.g. KellyBushing &rarr; GroundLevel with elevation from MSL should be sufficient. Justification:
+    Processing chained vertical references by all consumers is error-prone.
+> * **Fallback** procedures in case `VerticalMeasurements` / `VerticalMeasurement` are not populated (indicating data quality issues):
+>   * Absent or empty `data.VerticalMeasurement` in work-product-components like WellLog, WellboreTrajectory:
+>     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, or
+>     * the first member in `data.VerticalMeasurements[]` if available, 
+>     * else, navigate to the parent **Well** via data.WellID and use the Well's 
+>       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, or 
+>       * the first member in `data.VerticalMeasurements[]` if available, 
+>       * else, assume offset `0.0` from `MSL`, which unlikely to be correct.
 > * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
   work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
   Wellbore's `data.DefinitiveTrajectoryID` is assumed.
-> * Use the same vertical units, if possible.
+> * Always declare `VerticalMeasurementPathID` to indicate the direction of measurement (elevation `ELEV` or depth `MD`, `TVD`).
+>   * If absent, assume `ELEV` as elevation for vertical references.
+> * **Use the same vertical CRS**, if possible.
+> * **Use the same vertical units**, if possible.
 > * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),
   also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
   unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
+
 
 ---
 
