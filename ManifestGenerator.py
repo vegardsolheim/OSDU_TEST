@@ -609,6 +609,7 @@ class PPDMWorkbook(object):
     ADMIN_ONLY = 'ADMIN ONLY'
     VST_REJECTED = 'Rejected'
     VST_DEPRECATED = 'Deprecated'
+    VST_DUPLICATE = 'Duplicate/Alias'
     NAME1 = HDR[0]
     NAME2 = HDR[1]
     NAME3 = HDR[2]
@@ -745,7 +746,7 @@ class PPDMWorkbook(object):
             elif self.look_up[cell.column] in [self.DESCRIPTION, self.DEFINITION]:
                 record[WorkbookReader.DEFAULT_PRP[WorkbookReader.DESCRIPTION]] = value
             elif self.look_up[cell.column] == self.VALUE_STATUS:
-                if value == self.VST_REJECTED:
+                if value in [self.VST_REJECTED, self.VST_DUPLICATE]:
                     record = {}
                     break
                 elif value == self.VST_DEPRECATED:
