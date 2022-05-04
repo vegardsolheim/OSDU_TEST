@@ -24,7 +24,8 @@
         "Name": "Seismic Processor",
         "Description": "Persona engaged with seismic processing.",
         "Code": "SeismicProcessor",
-        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
       }
     },
     {
@@ -50,7 +51,35 @@
         "Name": "Seismic Interpreter",
         "Description": "Persona engaged with seismic interpretation.",
         "Code": "SeismicInterpreter",
-        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowPersonaType:All",
+      "kind": "osdu:wks:reference-data--WorkflowPersonaType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "All",
+        "Description": "All personas, without any limitations.",
+        "Code": "All",
+        "Source": "Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
       }
     }
   ]

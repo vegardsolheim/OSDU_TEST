@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-04-27T10:05:47+00:00 UTC**
+**Youngest commit date for all manifests: 2022-05-04T07:17:30+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -220,3 +220,5 @@ There are some interdependencies between different reference value types, which 
 |WellStatusSummary:1.0.0|LOCAL|Published|12|`f15fa6a4`|Committed|&rarr; [WellStatusSummary.1.0.0.xlsx](../Published/WellStatusSummary.1.0.0.xlsx)|&rarr; [WellStatusSummary.1.0.0.json](reference-data/LOCAL/WellStatusSummary.1.0.0.json) [206]|<tt>2022&#8209;04&#8209;27T10:05:47</tt>|
 |WellboreTrajectoryType:1.0.0|OPEN|Published|11|`f15fa6a4`|Committed|&rarr; [WellboreTrajectoryType.1.0.0.xlsx](../Published/WellboreTrajectoryType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=%20Well_Profile_Type)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/PPDM/Well_Status_Classification.aspx)|&rarr; [WellboreTrajectoryType.1.0.0.json](reference-data/OPEN/WellboreTrajectoryType.1.0.0.json) [207]|<tt>2022&#8209;04&#8209;27T10:05:47</tt>|
 |WordFormatType:1.0.0|OPEN|Published|13|`38615b34`|Committed|&rarr; [WordFormatType.1.0.0.xlsx](../Published/WordFormatType.1.0.0.xlsx)|&rarr; [WordFormatType.1.0.0.json](reference-data/OPEN/WordFormatType.1.0.0.json) [208]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
+|WorkflowPersonaType:1.0.0|LOCAL|Authoring|3|`ac692cc8`|Committed|&rarr; [WorkflowPersonaType.1.0.0.xlsx](../Authoring/WorkflowPersonaType.1.0.0.xlsx)|&rarr; [WorkflowPersonaType.1.0.0.json](reference-data/LOCAL/WorkflowPersonaType.1.0.0.json) [209]|<tt>2022&#8209;05&#8209;04T07:17:30</tt>|
+|WorkflowUsageType:1.0.0|LOCAL|Authoring|3|`ac692cc8`|Committed|&rarr; [WorkflowUsageType.1.0.0.xlsx](../Authoring/WorkflowUsageType.1.0.0.xlsx)|&rarr; [WorkflowUsageType.1.0.0.json](reference-data/LOCAL/WorkflowUsageType.1.0.0.json) [210]|<tt>2022&#8209;05&#8209;04T07:17:30</tt>|

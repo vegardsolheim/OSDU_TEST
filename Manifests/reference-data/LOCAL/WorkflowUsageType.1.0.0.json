@@ -24,7 +24,8 @@
         "Name": "Seismic Processing",
         "Description": "Workflows related to seismic processing.",
         "Code": "SeismicProcessing",
-        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
       }
     },
     {
@@ -50,7 +51,35 @@
         "Name": "Seismic Interpretation",
         "Description": "Workflows related to seismic interpretation.",
         "Code": "SeismicInterpretation",
-        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet."
+        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--WorkflowUsageType:All",
+      "kind": "osdu:wks:reference-data--WorkflowUsageType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "All",
+        "Description": "All workflows without limitations.",
+        "Code": "All",
+        "Source": "Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.",
+        "CommitDate": "2022-05-04T09:17:30+02:00"
       }
     }
   ]
