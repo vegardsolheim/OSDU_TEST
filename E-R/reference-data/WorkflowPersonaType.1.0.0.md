@@ -97,13 +97,14 @@ Name of the role or personas that the record is technical assurance value is val
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below shows all 2 values in the reference-values repository's manifest.
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet.|
-|SeismicProcessor|SeismicProcessor|Seismic Processor|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WorkflowPersonaType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|All|All|All|All personas, without any limitations.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicInterpreter|SeismicInterpreter|Seismic Interpreter|Persona engaged with seismic interpretation.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicProcessor|SeismicProcessor|Seismic Processor|Persona engaged with seismic processing.|Workbook Authoring/WorkflowPersonaType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
 
 
  

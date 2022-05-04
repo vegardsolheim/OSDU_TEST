@@ -97,13 +97,14 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below shows all 2 values in the reference-values repository's manifest.
+* The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Description|Source|
-|-----|-----|-----|-----|-----|
-|SeismicInterpretation|SeismicInterpretation|Seismic Interpretation|Workflows related to seismic interpretation.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet.|
-|SeismicProcessing|SeismicProcessing|Seismic Processing|Workflows related to seismic processing.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA No SHA yet.|
+|`id` with prefix `namespace:reference-data--WorkflowUsageType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|All|All|All|All workflows without limitations.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicInterpretation|SeismicInterpretation|Seismic Interpretation|Workflows related to seismic interpretation.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
+|SeismicProcessing|SeismicProcessing|Seismic Processing|Workflows related to seismic processing.|Workbook Authoring/WorkflowUsageType.1.0.0.xlsx; commit SHA ac692cc8.|2022-05-04T09:17:30+02:00|
 
 
  
