@@ -1,6 +1,7 @@
 import os
 import json
 import argparse
+import warnings
 from typing import Union, Tuple
 # noinspection PyPep8Naming
 import xlsxwriter.worksheet as WS
@@ -605,6 +606,7 @@ class ProposalGenerator(object):
         print(self.UPDATE_MESSAGE.format(fn, self.workbook_path))
 
     def __read_workbook(self, source):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=source, data_only=True)
         sheets = wb.sheetnames
         for sheet in sheets:
