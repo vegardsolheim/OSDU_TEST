@@ -150,6 +150,7 @@
   * [Appendix C.9 Composition](Chapters/92-Proposals.md#appendix-c9-composition)
     * [Appendix C.9.1 Fragments included by `$ref`](Chapters/92-Proposals.md#appendix-c91-fragments-included-by-$ref)
     * [Appendix C.9.2 Composition by Nesting](Chapters/92-Proposals.md#appendix-c92-composition-by-nesting)
+    * [Appendix C.9.3 Schema Fragment Versioning, Updates](Chapters/92-Proposals.md#appendix-c93-schema-fragment-versioning-updates)
 
 # Appendix
 
