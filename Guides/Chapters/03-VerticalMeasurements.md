@@ -399,12 +399,10 @@ Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::57
     Processing chained vertical references by all consumers is error-prone.
 > * **Fallback** procedures in case `VerticalMeasurements` / `VerticalMeasurement` are not populated (indicating data quality issues):
 >   * Absent or empty `data.VerticalMeasurement` in work-product-components like WellLog, WellboreTrajectory:
->     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, or
->     * the first member in `data.VerticalMeasurements[]` if available, 
+>     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
 >     * else, navigate to the parent **Well** via data.WellID and use the Well's 
->       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, or 
->       * the first member in `data.VerticalMeasurements[]` if available, 
->       * else, assume offset `0.0` from `MSL`, which unlikely to be correct.
+>       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
+>       * else, assume offset `0.0` from `MSL`, which is unlikely to be correct.
 > * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
   work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
