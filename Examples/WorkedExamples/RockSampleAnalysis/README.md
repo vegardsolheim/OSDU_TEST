@@ -1005,6 +1005,72 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
 
 </details>
 
+Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle, WA. this is declared in the 
+`data.SampleStorageLocations[0]`, which relates to the StorageFacility as in this example:
+
+<details> 
+
+<summary markdown="span">Storage Facility "Perth Core Library"</summary>
+
+<OsduImportJSON>[StorageFacility, Full record](./master-data/StorageFacility-CoreLibrary-CarlisleWA.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "NameAliases": [],
+    "GeoContexts": [
+      {
+        "GeoPoliticalEntityID": "namespace:master-data--GeoPoliticalEntity:Australia:",
+        "GeoTypeID": "namespace:reference-data--GeoPoliticalEntityType:Country:"
+      }
+    ],
+    "SpatialLocation": {
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                115.92684232529491,
+                -31.982747883989525
+              ]
+            }
+          }
+        ]
+      },
+      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+    },
+    "FacilityID": "Perth Core Library",
+    "FacilityTypeID": "namespace:reference-data--FacilityType:Storage:",
+    "FacilityOperators": [
+      {
+        "FacilityOperatorID": "Department of Mines and Petroleum",
+        "FacilityOperatorOrganisationID": "namespace:master-data--Organisation:DepartmentOfMinesAndPetroleum:"
+      }
+    ],
+    "InitialOperatorID": "namespace:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
+    "CurrentOperatorID": "namespace:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
+    "DataSourceOrganisationID": "namespace:master-data--Organisation:DepartmentOfMinesAndPetroleum:",
+    "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
+    "FacilityName": "Perth Core Library",
+    "FacilityStates": [
+      {
+        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Operating:"
+      }
+    ],
+    "FacilityEvents": [],
+    "FacilitySpecifications": [],
+    "Address": "37 Harris St, Carlisle WA 6101, Australia",
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
 <details>
 
 <summary markdown="span">Cuttings 2425-2430 interval, Set C (68C)</summary>
