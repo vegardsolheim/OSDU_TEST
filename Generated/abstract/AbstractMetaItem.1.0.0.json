@@ -12,6 +12,7 @@
       "properties": {
         "kind": {
           "title": "UOM Reference Kind",
+          "type": "string",
           "description": "The kind of reference, 'Unit' for FrameOfReferenceUOM.",
           "const": "Unit"
         },
@@ -63,6 +64,7 @@
       "properties": {
         "kind": {
           "title": "CRS Reference Kind",
+          "type": "string",
           "description": "The kind of reference, constant 'CRS' for FrameOfReferenceCRS.",
           "const": "CRS"
         },
@@ -114,6 +116,7 @@
       "properties": {
         "kind": {
           "title": "DateTime Reference Kind",
+          "type": "string",
           "description": "The kind of reference, constant 'DateTime', for FrameOfReferenceDateTime.",
           "const": "DateTime"
         },
@@ -153,6 +156,7 @@
       "properties": {
         "kind": {
           "title": "AzimuthReference Reference Kind",
+          "type": "string",
           "description": "The kind of reference, constant 'AzimuthReference', for FrameOfReferenceAzimuthReference.",
           "const": "AzimuthReference"
         },
