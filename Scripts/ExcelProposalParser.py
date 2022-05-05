@@ -2,6 +2,7 @@ import os
 import copy
 import json
 import openpyxl
+import warnings
 from typing import Union, Tuple
 
 from Scripts.Constants import Constants
@@ -62,6 +63,7 @@ class ExcelProposalParser(object):
         self.is_side_car = False  # reset
         print(f'Working with {self.current_workbook}')
         self.group_type = os.path.basename(os.path.dirname(file))
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=file, data_only=True)
         main_entities = []
         self.named_objects = {}
