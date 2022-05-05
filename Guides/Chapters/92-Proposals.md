@@ -17,7 +17,19 @@ python ProposalGenerator.py -g master-data -e EntityType.1.0.0
 
 This will create new `EntityType.1.0.0.xlsx` Excel workbook in `\Proposals\master-data` directory.
 
-This document explains the use of different Group Types and what properties will be included.
+Another usage is the creation of a proposal based on an existing schema. This will pre-populate the proposal with the 
+properties as they are defined in the existing schema. Assuming the `osdu:wks:master-data--EntityType:1.0.0` exists in 
+the schema repository, the command to create a proposal for the 1.1.0 version is:
+
+```shell
+python ProposalGenerator.py -g master-data -e EntityType.1.0.0 -v 1.1.0
+```
+
+This document explains the use of different Group Types and what schema fragments will be included given the different
+group-type and group-type specializations settings. There is one schema fragment, which is included in **_all_** schema
+variants and that is [AbstractCommonResources](../../E-R/abstract/AbstractCommonResources.1.0.0.md). The exact version 
+of the fragment being included is explained in the later section 
+[Appendix C.9.3 Schema Fragment Versioning, Updates](#appendix-c93-schema-fragment-versioning-updates).
 
 ## Appendix C.1 Master Data (Facility)
 
