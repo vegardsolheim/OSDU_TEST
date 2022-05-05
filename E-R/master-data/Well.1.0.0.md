@@ -7,6 +7,8 @@
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.0.0`
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md)
+* **Migration Guide** from schema kind [`osdu:wks:master-data--Well:1.0.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
 * Link to &rarr; [Authoring Schema Well.1.0.0.json](../../Authoring/master-data/Well.1.0.0.json)
 * Link to &rarr; [Generated Schema Well.1.0.0.json](../../Generated/master-data/Well.1.0.0.json)
 * Link to &rarr; [Example Record Well.1.0.0.json](../../Examples/master-data/Well.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -122,7 +124,7 @@ The origin of a set of wellbores.
 |_data.FacilityStates[]_|_[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md)_|_object_|_optional_|_AbstractFacilityState_|_The history of life cycle states the facility has been through. Fragment Description: The life cycle status of a facility at some point in time._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FacilityStates[].EffectiveDateTime|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md)|string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FacilityStates[].TerminationDateTime|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md)|string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.FacilityStates[].FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md)|string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|<code>^[\w\-\.]+:reference-data\-\-FacilityStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.FacilityStates[].FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityState.1.0.0](../abstract/AbstractFacilityState.1.0.0.md)|string|optional|Facility State Type Id|Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].|<code>^[\w\-\.]+:reference-data\-\-FacilityStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.FacilityEvents[]_|_[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityEvent.1.0.0](../abstract/AbstractFacilityEvent.1.0.0.md)_|_object_|_optional_|_AbstractFacilityEvent_|_A list of key facility events. Fragment Description: A significant occurrence in the life of a facility, which often changes its state, or the state of one of its components. It can describe a point-in-time (event) or a time interval of a specific type (FacilityEventType)._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.FacilityEvents[].FacilityEventTypeID &rarr; [FacilityEventType](../reference-data/FacilityEventType.1.0.0.md)|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityEvent.1.0.0](../abstract/AbstractFacilityEvent.1.0.0.md)|string|optional|Facility Event Type Id|The facility event type is a picklist. Examples: 'Permit', 'Spud', 'Abandon', etc.|<code>^[\w\-\.]+:reference-data\-\-FacilityEventType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityEventType](../reference-data/FacilityEventType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FacilityEvents[].EffectiveDateTime|[AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) [AbstractFacilityEvent.1.0.0](../abstract/AbstractFacilityEvent.1.0.0.md)|string|optional|Effective Date Time|The date and time at which the event took place or takes effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -188,12 +190,14 @@ The origin of a set of wellbores.
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Side-Car extension | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | WellID | one |  |
 | Referred to by | [Wellbore.1.0.0](Wellbore.1.0.0.md) | WellID | one |  |
+| Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | WellID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

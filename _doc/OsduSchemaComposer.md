@@ -130,7 +130,7 @@ Back to the [TOC](#TOC)
    This will create OSDU style reference value workbooks in the related reference-values repository (Authoring) in the
    case a new reference-data type has been added. No action if no new schemas were created.
 6. **Create Remote Branch Report** <br>
-   Creates a report with links to issues, if available. Not needed in the schema generation and documentation seuquence.
+   Creates a report with links to issues, if available. Not needed in the schema generation and documentation sequence.
 
 Finally, add any new entities created in Authoring, Generated and E-R folders to
 `git`.

@@ -1,4 +1,5 @@
 {
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractFacilityState.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractFacilityState",
@@ -6,20 +7,20 @@
   "type": "object",
   "properties": {
     "EffectiveDateTime": {
-      "description": "The date and time at which the facility state becomes effective.",
       "type": "string",
+      "description": "The date and time at which the facility state becomes effective.",
       "format": "date-time",
       "x-osdu-frame-of-reference": "DateTime"
     },
     "TerminationDateTime": {
-      "description": "The date and time at which the facility state is no longer in effect.",
       "type": "string",
+      "description": "The date and time at which the facility state is no longer in effect.",
       "format": "date-time",
       "x-osdu-frame-of-reference": "DateTime"
     },
     "FacilityStateTypeID": {
-      "description": "The facility life cycle state from planning to abandonment.",
       "type": "string",
+      "description": "Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].",
       "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-FacilityStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
     }
   }

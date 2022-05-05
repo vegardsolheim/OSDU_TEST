@@ -147,6 +147,14 @@
   * [Appendix C.7 Dataset](Chapters/92-Proposals.md#appendix-c7-dataset)
     * [Appendix C.7.1 dataset/File](Chapters/92-Proposals.md#appendix-c71-datasetfile)
     * [Appendix C.7.2 dataset/FileCollection](Chapters/92-Proposals.md#appendix-c72-datasetfilecollection)
+  * [Appendix C.8 Relationship Properties](Chapters/92-Proposals.md#appendix-c8-relationship-properties)
+    * [Appendix C.8.1 Relationship to a Single Target](Chapters/92-Proposals.md#appendix-c81-relationship-to-a-single-target)
+    * [Appendix C.8.2 Relationship to Multiple Targets](Chapters/92-Proposals.md#appendix-c82-relationship-to-multiple-targets)
+    * [Appendix C.8.3 Relationship Target Type](Chapters/92-Proposals.md#appendix-c83-relationship-target-type)
+  * [Appendix C.9 Composition](Chapters/92-Proposals.md#appendix-c9-composition)
+    * [Appendix C.9.1 Fragments included by `$ref`](Chapters/92-Proposals.md#appendix-c91-fragments-included-by-$ref)
+    * [Appendix C.9.2 Composition by Nesting](Chapters/92-Proposals.md#appendix-c92-composition-by-nesting)
+    * [Appendix C.9.3 Schema Fragment Versioning, Updates](Chapters/92-Proposals.md#appendix-c93-schema-fragment-versioning-updates)
 
 # Appendix
 

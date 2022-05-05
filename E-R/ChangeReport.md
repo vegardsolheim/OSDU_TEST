@@ -520,18 +520,25 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 
 # Snapshot 2022-03-18 (towards M12)
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
-1. **Earth Modeling/Reservoir**<br>
+1. **Cross-cutting Changes**<br>
+   The use of `const` in schemas is problematic. The `const` keyword is not supported in Open API Specification (OAS3).
+   The indexer code expects a `type` keyword to figure out _what_ to index. This milestone adds a `type` keyword in
+   addition to `const`, which is redundant from a schema perspective, however, compatible with non-breaking schema
+   change if the `const` keyword stays. The affected schema fragments are 
+   [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
+   [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
+2. **Earth Modeling/Reservoir**<br>
    Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
    the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
    following new types are introduced:
    1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
    2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
-2. **Geodetic Catalog**<br>
+3. **Geodetic Catalog**<br>
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
    1. [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md).
    1. [`osdu:wks:reference-data--CoordinateTransformation:1.1.0`](../E-R/reference-data/CoordinateTransformation.1.1.0.md): [change description](../Guides/MigrationGuides/M12/CoordinateTransformation.1.0.0.md).
-3. **UnitOfMeasure References** from `AbstractAnyCrsFeatureCollection`<br>
+4. **UnitOfMeasure References** from `AbstractAnyCrsFeatureCollection`<br>
    The [ADR - Change of CRS Catalog and Convert Services to dynamically read CRS/CT reference data using Record Id](https://community.opengroup.org/osdu/platform/system/home/-/issues/94)
    plans to use the GeoJSON-like fragment `AbstractAnyCrsFeatureCollection` in the `/convertGeoJson` endpoint.
    The `AbstractAnyCrsFeatureCollection` was missing a relationship to UnitOfMeasure for the vertical unit if the data
@@ -552,3 +559,60 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       * [`AbstractSpatialLocation:1.1.0`](abstract/AbstractSpatialLocation.1.1.0.md), which is included by
         * [`AbstractMasterData:1.1.0`](abstract/AbstractMaster.1.1.0.md)
         * [`AbstractWorkProductComponent:1.1.0`](abstract/AbstractWorkProductComponent.1.1.0.md)
+5. **DataQuality** schema changes<br>
+   The previously defined Data Quality related schemas in OSDU were very basic, and therefore, have been updated to
+   include certain additional attributes to make the Business rule creation, execution, and score generation workflows
+   suitable for broader use cases.
+   1. `abstract`
+       1. [`osdu:wks:AbstractQualityMetric:1.1.0`](./abstract/AbstractQualityMetric.1.1.0.md) schema updated to
+           add `data.QualityMetric.MetadataScore` new property to allow storing of the score in % for the evaluated OSDU
+           data type record. [Migration Notes](../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md).
+   2. `reference-data`
+       1. [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](./reference-data/DataRuleDimensionType.1.0.0.md) -
+          this is a new reference-data type to be able to assess quality dimensions of the data and clearly distinguish
+          different Business rules, such as Accuracy, Availability, Completeness, Conformance, etc.
+       2. [`osdu:wks:reference-data--QualityDataRule:1.1.0`](./reference-data/QualityDataRule.1.1.0.md) schema updated
+          to support having DataRuleDimensionType associated with each Business rule. [Migration Notes](../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md).
+       3. [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](./reference-data/QualityDataRuleSet.2.0.0.md) schema
+          updated to add [`osdu:wks:AbstractReferenceType:1.0.0`](./abstract/AbstractReferenceType.1.0.0.md) schema
+          fragment, which was missing in
+          previous [`osdu:wks:reference-data--QualityDataRuleSet:1.0.0`](./reference-data/QualityDataRuleSet.1.0.0.md).
+          It also now supports specifying `data.EvaluatedKind` new property to be able to know
+          which OSDU data type this rule-set applies to. [Migration Notes](../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md).
+   3. `work-product-component`
+       1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md). 
+          [Migration Notes](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
+5 **Well Status and Classification V3 (PPDM)**
+   4. **_Changed reference-data types_**
+      1. [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../E-R/reference-data/FacilityStateType.1.0.0.md) changed
+         from LOCAL to OPEN governance and sourced from PPDM. No migration needed since all the codes remain only with
+         PPDM quality
+         descriptions.
+      2. [`osdu:wks:reference-data--PlayType:1.0.0`](../E-R/reference-data/PlayType.1.0.0.md) changed from LOCAL to 
+         OPEN governance and sourced from PPDM. [Migration notes](../Guides/MigrationGuides/M12/PlayType.1.0.0.md).
+      3. [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../E-R/reference-data/WellboreTrajectoryType.1.0.0.md), 
+         now sourced from PPDM. [Migration notes](../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md).
+      4. [`osdu:wks:reference-data--WellInterestType:1.0.0`](../E-R/reference-data/WellInterestType.1.0.0.md) changed 
+         from LOCAL to OPEN governance and sourced from PPDM. 
+         [Migration notes](../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md).
+   5. **_New Schema Versions_**
+      1. [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../E-R/reference-data/WellBusinessIntention.1.0.0.md), 
+         a new reference-data type introduced by Well Status and Classification.
+      2. [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md), 
+         a new reference-data type introduced by Well Status and Classification.
+      3. [`osdu:wks:reference-data--WellCondition:1.0.0`](../E-R/reference-data/WellCondition.1.0.0.md), 
+         a new reference-data type introduced by Well Status and Classification.
+      4. [`osdu:wks:reference-data--WellProductType:1.0.0`](../E-R/reference-data/WellProductType.1.0.0.md), 
+         superseding MaterialType, which is now deprecated due to previously mixed usage by well product and tubular 
+         component types.
+      5. [`osdu:wks:reference-data--WellRole:1.0.0`](../E-R/reference-data/WellRole.1.0.0.md), 
+         a new reference-data type introduced by Well Status and Classification.
+      6. [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../E-R/reference-data/WellStatusSummary.1.0.0.md), a new
+         summary configuration, which allows custom combinations of standard Well Status and Classification states.
+   6. **_Main master-data changes for Well and Wellbore_**
+      1. [`osdu:wks:master-data--Well:1.1.0`](../E-R/master-data/Well.1.1.0.md) with new properties for Well Status
+         and Classification V3 (PPDM). 
+         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
+      2. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
+         Status and Classification V3 (PPDM). 
+         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`. 
