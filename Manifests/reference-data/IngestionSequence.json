@@ -687,7 +687,7 @@
     "kind": "reference-data--PermeabilityMeasurementType:1.0.0",
     "Key": "PermeabilityMeasurementType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-05-04T11:24:04+02:00"
+    "LastCommitDate": "2022-05-06T11:46:17+02:00"
   },
   {
     "kind": "reference-data--PersonnelOrganisationRole:1.0.0",

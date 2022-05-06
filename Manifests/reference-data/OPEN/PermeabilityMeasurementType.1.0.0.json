@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Air",
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Gas",
       "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -21,19 +21,19 @@
         ]
       },
       "data": {
-        "Name": "Air",
+        "Name": "Gas",
         "NameAlias": [
           {
-            "AliasName": "AIR"
+            "AliasName": "GAS"
           }
         ],
-        "Description": "Method used for measurement of Permeability",
-        "Code": "Air",
+        "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects of the gas (principally Klinkenberg and Forchheimer)",
+        "Code": "Gas",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 965f0e5c.",
+        "CommitDate": "2022-05-06T11:46:17+02:00"
       }
     },
     {
@@ -62,13 +62,13 @@
             "AliasName": "KLINK"
           }
         ],
-        "Description": "Method used for measurement of Permeability",
+        "Description": "Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)",
         "Code": "Klinkenberg",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
+        "CommitDate": "2022-05-06T11:11:47+02:00"
       }
     },
     {
@@ -97,17 +97,17 @@
             "AliasName": "PROBE"
           }
         ],
-        "Description": "Method used for measurement of  Permeability",
+        "Description": "(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity ",
         "Code": "Probe",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
+        "CommitDate": "2022-05-06T11:11:47+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Relative.SteadyState",
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:SteadyState",
       "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -126,23 +126,23 @@
         ]
       },
       "data": {
-        "Name": "Relative - Steady state",
+        "Name": "Steady state",
         "NameAlias": [
           {
             "AliasName": "STEAD_STATE"
           }
         ],
-        "Description": "Method used for measurement of Permeability",
-        "Code": "Relative.SteadyState",
+        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied \u2206P at the ends of the sample",
+        "Code": "SteadyState",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
+        "CommitDate": "2022-05-06T11:11:47+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:Relative.UnsteadyState",
+      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:UnsteadyState",
       "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
       "acl": {
         "owners": [
@@ -161,19 +161,19 @@
         ]
       },
       "data": {
-        "Name": "Relative - Unsteady state",
+        "Name": "Unsteady state",
         "NameAlias": [
           {
             "AliasName": "UNST_STATE"
           }
         ],
-        "Description": "Method used for measurement of Permeability",
-        "Code": "Relative.UnsteadyState",
+        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)",
+        "Code": "UnsteadyState",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
+        "CommitDate": "2022-05-06T11:11:47+02:00"
       }
     }
   ]

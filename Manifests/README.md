@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-05-04T09:24:04+00:00 UTC**
+**Youngest commit date for all manifests: 2022-05-06T09:46:17+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -121,7 +121,7 @@ There are some interdependencies between different reference value types, which 
 |ParameterKind:1.0.0|OPEN|Published|6|`030c2d9c`|Committed|&rarr; [ParameterKind.1.0.0.xlsx](../Published/ParameterKind.1.0.0.xlsx)|&rarr; [ParameterKind.1.0.0.json](reference-data/OPEN/ParameterKind.1.0.0.json) [111]|<tt>2021&#8209;06&#8209;15T11:10:32</tt>|
 |ParameterRole:1.0.0|OPEN|Published|10|`030c2d9c`|Committed|&rarr; [ParameterRole.1.0.0.xlsx](../Published/ParameterRole.1.0.0.xlsx)|&rarr; [ParameterRole.1.0.0.json](reference-data/OPEN/ParameterRole.1.0.0.json) [112]|<tt>2021&#8209;06&#8209;15T11:10:32</tt>|
 |ParameterType:1.0.0|OPEN|Published|2|`38615b34`|Committed|&rarr; [ParameterType.1.0.0.xlsx](../Published/ParameterType.1.0.0.xlsx)|&rarr; [ParameterType.1.0.0.json](reference-data/OPEN/ParameterType.1.0.0.json) [113]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
-|PermeabilityMeasurementType:1.0.0|OPEN|Authoring|5|`cd2f620a`|Committed|&rarr; [PermeabilityMeasurementType.1.0.0.xlsx](../Authoring/PermeabilityMeasurementType.1.0.0.xlsx)|&rarr; [PermeabilityMeasurementType.1.0.0.json](reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) [114]|<tt>2022&#8209;05&#8209;04T09:24:04</tt>|
+|PermeabilityMeasurementType:1.0.0|OPEN|Authoring|5|`965f0e5c`|Committed|&rarr; [PermeabilityMeasurementType.1.0.0.xlsx](../Authoring/PermeabilityMeasurementType.1.0.0.xlsx)|&rarr; [PermeabilityMeasurementType.1.0.0.json](reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) [114]|<tt>2022&#8209;05&#8209;06T09:46:17</tt>|
 |PersonnelOrganisationRole:1.0.0|FIXED|Published|5|`f5dc1f98`|Committed|&rarr; [PersonnelOrganisationRole.1.0.0.xlsx](../Published/PersonnelOrganisationRole.1.0.0.xlsx)|&rarr; [PersonnelOrganisationRole.1.0.0.json](reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json) [115]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
 |PersonnelServiceType:1.0.0|FIXED|Published|13|`f5dc1f98`|Committed|&rarr; [PersonnelServiceType.1.0.0.xlsx](../Published/PersonnelServiceType.1.0.0.xlsx)|&rarr; [PersonnelServiceType.1.0.0.json](reference-data/FIXED/PersonnelServiceType.1.0.0.json) [116]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
 |PetroleumSystemElementType:1.0.0|LOCAL|Published|4|`38615b34`|Committed|&rarr; [PetroleumSystemElementType.1.0.0.xlsx](../Published/PetroleumSystemElementType.1.0.0.xlsx)|&rarr; [PetroleumSystemElementType.1.0.0.json](reference-data/LOCAL/PetroleumSystemElementType.1.0.0.json) [117]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
