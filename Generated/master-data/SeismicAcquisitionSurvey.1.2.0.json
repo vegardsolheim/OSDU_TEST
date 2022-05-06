@@ -238,7 +238,7 @@
                   "VesselName": {
                     "type": "string",
                     "title": "Vessel Name",
-                    "description": "Name of the source vessel (may be the same as the receiver)."
+                    "description": "Name of the source vessel (may be the same as the receiver).  In the case of a VSP, this may be a platform or rig."
                   },
                   "ShotpointSpacing": {
                     "type": "number",
@@ -345,7 +345,7 @@
                   "VesselName": {
                     "type": "string",
                     "title": "Vessel Name",
-                    "description": "Name of the receiver vessel (may be the same as the source)."
+                    "description": "Name of the receiver vessel (may be the same as the source).  In the case of a VSP, this may be a platform or rig."
                   },
                   "CableCount": {
                     "type": "integer",
@@ -432,6 +432,10 @@
                   }
                 }
               }
+            },
+            "VerticalMeasurement": {
+              "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+              "description": "The vertical measurement reference for VSP surveys, which defines the vertical reference datum for the measured depths."
             }
           },
           "title": "IndividualProperties"
@@ -454,7 +458,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

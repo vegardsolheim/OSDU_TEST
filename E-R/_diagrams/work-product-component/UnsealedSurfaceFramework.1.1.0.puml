@@ -426,6 +426,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
    "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "ReceiverConfigurations[].WellboreID"
+   "SeismicAcquisitionSurvey" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "SeismicProcessingProject" <<master-data>>
    "SeismicTraceData" --> "1" "SeismicProcessingProject" : "ProcessingProjectID"
    "SeismicProcessingProject" *-- "1" "AbstractMaster" : "allOf"

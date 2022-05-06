@@ -11072,7 +11072,8 @@
     "dependencies": [
       "AbstractMaster.1.1.0",
       "AbstractProject.1.0.0",
-      "AbstractProjectActivity.1.0.0"
+      "AbstractProjectActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "SeismicAcquisitionSurvey",
     "group": "master-data",
@@ -11164,6 +11165,13 @@
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ],
     "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
