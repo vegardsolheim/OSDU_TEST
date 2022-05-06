@@ -1310,7 +1310,7 @@ of analyses with references to the analysis records. This option is not worked o
 #### General Information Plug 10A
 
 1. The letter A means Horizontal plug, report page 26 &rarr; `SampleOrientationType:Horizontal`.
-2. Permeability measurement type is given in page 452 "...Steady-state Air permeability..." &rarr; `PermeabilityMeasurementType:Air`.
+2. Permeability measurement type is given in page 452 "...Steady-state Air permeability..." &rarr; `PermeabilityMeasurementType:Gas`.
 3. Grain density measurement type is implied by CoreLab's CMS-300™ &rarr; `GrainDensityMeasurementType:BoylesLaw` (page 452).
 4. Porosity measurement type is implied by CoreLab's Ultrapore-300™ &rarr; `PorosityMeasurementType:HeliumInjection` (page 452).
 5. Pressure measurement type (in conditions) given as confining stress &rarr; `PressureMeasurementType:Overburden`
@@ -1340,7 +1340,7 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4410.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.7,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
@@ -1352,7 +1352,7 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4340.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.4,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
@@ -1390,7 +1390,7 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4410.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.7,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
@@ -1421,7 +1421,7 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 4340.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.4,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
@@ -1492,7 +1492,7 @@ of analyses with references to the analysis records. This option is not worked o
 #### General Information SidewallCore Sample 22
 
 1. The report page 631 says "Permeability, horz, steady state" assuming this means &rarr; `SampleOrientationType:Horizontal`.
-2. Permeability measurement type is given in page 634 SS Kair  &rarr; `PermeabilityMeasurementType:Air`.
+2. Permeability measurement type is given in page 634 SS Kair  &rarr; `PermeabilityMeasurementType:Gas`.
 3. Grain density measurement type is unclear page 632 assuming the same as for the core plugs  &rarr; `GrainDensityMeasurementType:BoylesLaw`.
 4. Porosity measurement type is implied by CoreLab's Ultrapore™, page 633 &rarr; `PorosityMeasurementType:HeliumInjection`.
 5. Pressure measurement type (in conditions) given as confining stress &rarr; `PressureMeasurementType:Overburden`, page 634
@@ -1522,7 +1522,7 @@ of analyses with references to the analysis records. This option is not worked o
             "OtherConditions": []
           },
           "Permeability": 2160.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 34.5,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []

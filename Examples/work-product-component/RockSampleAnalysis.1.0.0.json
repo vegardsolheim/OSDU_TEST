@@ -418,7 +418,7 @@
               "RemarkSource": "Example Remark Source"
             }
           ],
-          "PermeabilityMeasurementTypeID": "namespace:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "namespace:reference-data--PermeabilityMeasurementType:Gas:",
           "PorosityMeasurementTypeID": "namespace:reference-data--PorosityMeasurementType:BrineSaturation:"
         }
       ],

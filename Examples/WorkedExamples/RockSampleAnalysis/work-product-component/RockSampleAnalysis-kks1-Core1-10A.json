@@ -166,7 +166,7 @@
             "OtherConditions": []
           },
           "Permeability": 4410.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.7,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
@@ -178,7 +178,7 @@
             "OtherConditions": []
           },
           "Permeability": 4340.0,
-          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Air:",
+          "PermeabilityMeasurementTypeID": "partition-id:reference-data--PermeabilityMeasurementType:Gas:",
           "Porosity": 35.4,
           "PorosityMeasurementTypeID": "partition-id:reference-data--PorosityMeasurementType:HeliumInjection:",
           "OtherMeasurements": []
