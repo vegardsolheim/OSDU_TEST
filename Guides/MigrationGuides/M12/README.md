@@ -64,6 +64,11 @@ Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md)
    2. Wellbore's `PrimaryMaterialTypeID` &rarr; [`MaterialType:1.0.0`](./WellProductType.1.0.0.md) superseded
       by `PrimaryProductTypeID` &rarr; [`WellProductType:1.0.0`](./WellProductType.1.0.0.md).
 
+## Seismic Domain, VSP Acquisition
+
+A new minor version of SeismicAcquisitionSurvey is provided supporting the Vertical Seismic Profiling with relationships
+to source and receiver configurations relating to wellbores. Details about the additional properties can be found in 
+this [SeismicAcquisitionSurvey migration page](./SeismicAcquisitionSurvey.1.1.0.md).
 
 # Links
 
