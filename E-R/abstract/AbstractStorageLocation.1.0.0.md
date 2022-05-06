@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # AbstractStorageLocation [Status: Accepted]
-A record about the a storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description).
+A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractStorageLocation:1.0.0`
 * Link to &rarr; [Proposal workbook AbstractStorageLocation.1.0.0.xlsx](../../Proposals/abstract/AbstractStorageLocation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractStorageLocation.1.0.0.json](../../Authoring/abstract/AbstractStorageLocation.1.0.0.json)

@@ -5,7 +5,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:AbstractStorageLocation:1.0.0",
   "title": "AbstractStorageLocation",
-  "description": "A record about the a storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description).",
+  "description": "A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description).",
   "type": "object",
   "properties": {
     "StorageLocationDescription": {
