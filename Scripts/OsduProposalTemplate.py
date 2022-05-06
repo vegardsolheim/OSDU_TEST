@@ -23,6 +23,9 @@ class OsduProposalTemplate(object):
     LAST_ROW = 'last_row'
     SHEET = 'sheet'
     RECORDS = 'records'
+    ACTIONS = ['Add', 'Update', 'Remove', 'Move', 'No Change']
+    UPDATE = ACTIONS[1]
+    NO_CHANGE = ACTIONS[4]
     DERIVED_C_NO = 25  # this is column Z, where the formula should be in the cell instead of the value
     ADDITIONAL_EMPTY_ROWS = 100
 
@@ -274,7 +277,7 @@ class OsduProposalTemplate(object):
 
     def __make_named_ranges(self):
         named_ranges = {
-            'Action': {'options': ['Add', 'Update', 'Remove', 'Move', 'No Change'], 'column': 0},
+            'Action': {'options': self.ACTIONS, 'column': 0},
             'Priority': {'options': ['High', 'Medium', 'Low'], 'column': 2},
             'State': {'options': ['Accepted', 'Rejected', 'Deferred', 'Pending'], 'column': 4},
             'GroupType': {'options': Pgc.GROUP_TYPES, 'column': 6},

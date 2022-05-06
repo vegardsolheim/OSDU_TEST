@@ -3,6 +3,7 @@ import os
 import re
 import pathlib
 import openpyxl
+import warnings
 import csv
 from typing import Tuple, Union
 from Scripts.Utility import Utility
@@ -434,6 +435,7 @@ class Glossary(object):
     def __read_glossary_xlsx(self) -> list:
         items = []
         path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_XLSX)
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         if self.SHEET_NAME in wb.sheetnames:
             header = {}
@@ -535,10 +537,10 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|`', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|_\*\*|\*\*_|\*\*|`', '', anchor)
 
 
 if __name__ == '__main__':
+    ValidateInternalLinks().validate()
     Glossary()
     UsageGuide()
-    ValidateInternalLinks().validate()

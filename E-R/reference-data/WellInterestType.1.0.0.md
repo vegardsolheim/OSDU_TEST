@@ -3,11 +3,13 @@
 
 [[_TOC_]]
 
-# WellInterestType 
-Used to describe the type of well interests.
+# WellInterestType [Status: Accepted]
+Well Business Interest [Well Interest Type] describes whether a company currently considers a well entity or its data to be a real or planned asset, and if so, the nature of and motivation for that company's interest.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellInterestType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Migration Guide** to schema kind [`osdu:wks:reference-data--WellInterestType:1.0.0`](../../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md)
+* Link to &rarr; [Proposal workbook WellInterestType.1.0.0.xlsx](../../Proposals/reference-data/WellInterestType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellInterestType.1.0.0.json](../../Authoring/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellInterestType.1.0.0.json](../../Generated/reference-data/WellInterestType.1.0.0.json)
 * Link to &rarr; [Example Record WellInterestType.1.0.0.json](../../Examples/reference-data/WellInterestType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -74,7 +76,16 @@ Used to describe the type of well interests.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of WellInterestType Data Properties, Section ExtensionProperties
+## 4. Table of WellInterestType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of WellInterestType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -115,6 +126,10 @@ Used to describe the type of well interests.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | InterestTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

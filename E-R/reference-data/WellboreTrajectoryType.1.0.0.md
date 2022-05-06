@@ -4,10 +4,11 @@
 [[_TOC_]]
 
 # WellboreTrajectoryType [Status: Accepted]
-The general path of a wellbore from surface to target or total depth in the vertical plane.
+Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Migration Guide** to schema kind [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellboreTrajectoryType.1.0.0.xlsx](../../Proposals/reference-data/WellboreTrajectoryType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreTrajectoryType.1.0.0.json](../../Authoring/reference-data/WellboreTrajectoryType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectoryType.1.0.0.json](../../Generated/reference-data/WellboreTrajectoryType.1.0.0.json)
@@ -127,6 +128,8 @@ The general path of a wellbore from surface to target or total depth in the vert
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TrajectoryTypeID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

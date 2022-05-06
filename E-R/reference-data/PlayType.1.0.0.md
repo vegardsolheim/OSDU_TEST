@@ -3,11 +3,13 @@
 
 [[_TOC_]]
 
-# PlayType 
-The focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.
+# PlayType [Status: Accepted]
+Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discovery and includes the related activities for the development and production of the reservoir.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PlayType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Governance Authorities: PPDM
+* Reference value type, governance model: OPEN
+* **Migration Guide** to schema kind [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
+* Link to &rarr; [Proposal workbook PlayType.1.0.0.xlsx](../../Proposals/reference-data/PlayType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PlayType.1.0.0.json](../../Authoring/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlayType.1.0.0.json](../../Generated/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Example Record PlayType.1.0.0.json](../../Examples/reference-data/PlayType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -74,7 +76,16 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of PlayType Data Properties, Section ExtensionProperties
+## 4. Table of PlayType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of PlayType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -121,6 +132,7 @@ The focus or area conducive to hydrocarbon discovery and includes the related ac
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |  |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PlayTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

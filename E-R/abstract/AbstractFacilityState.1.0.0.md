@@ -3,9 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractFacilityState 
+# AbstractFacilityState [Status: Accepted]
 The life cycle status of a facility at some point in time.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityState:1.0.0`
+* Link to &rarr; [Proposal workbook AbstractFacilityState.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityState.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractFacilityState.1.0.0.json](../../Authoring/abstract/AbstractFacilityState.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityState.1.0.0.json](../../Generated/abstract/AbstractFacilityState.1.0.0.json)
  
@@ -17,7 +18,7 @@ The life cycle status of a facility at some point in time.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the facility state becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the facility state is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|The facility life cycle state from planning to abandonment.|<code>^[\w\-\.]+:reference-data\-\-FacilityStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|FacilityStateTypeID &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)| |string|optional|Facility State Type Id|Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].|<code>^[\w\-\.]+:reference-data\-\-FacilityStateType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [FacilityStateType](../reference-data/FacilityStateType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
