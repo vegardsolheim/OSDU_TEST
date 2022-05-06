@@ -27,13 +27,13 @@
             "AliasName": "BRINE"
           }
         ],
-        "Description": "Method used for measurement of Porosity",
+        "Description": "Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.  ",
         "Code": "BrineSaturation",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 79749e3e.",
+        "CommitDate": "2022-05-05T12:55:54+00:00"
       }
     },
     {
@@ -62,13 +62,13 @@
             "AliasName": "HELIUM"
           }
         ],
-        "Description": "Method used for measurement of Porosity",
+        "Description": "Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.  ",
         "Code": "HeliumInjection",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 79749e3e.",
+        "CommitDate": "2022-05-05T12:55:54+00:00"
       }
     }
   ]
