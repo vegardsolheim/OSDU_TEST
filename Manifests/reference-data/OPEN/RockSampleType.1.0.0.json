@@ -27,13 +27,13 @@
             "AliasName": "Core"
           }
         ],
-        "Description": "A whole, slabbed or preserved recovered cylindrical sample of rock. Conventional cores are typically 2.375 to 5.5 inch [6 to 14 cm] in diameter and cut in 6 or 9 metre barrel lengths. The sample length (see SampleLength) and diameter (see SampleDiameter) should be captured if possible. The IsCoreSlabbbed flag and sample preservation status (see PreservationTypeID) should be completed if applicable. \nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "A whole, slabbed or preserved recovered cylindrical sample of rock. Conventional cores are typically 2.375 to 5.5 inch [6 to 14 cm] in diameter and cut in 6 or 9 metre barrel lengths. The sample length (see RockSample data.SampleLength) and diameter (see RockSample data.SampleDiameter) should be captured if possible. The IsCoreSlabbed flag and sample preservation status (see RockSample data.PreservationTypeID) should be completed if applicable. \nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCore",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 5844151d.",
+        "CommitDate": "2022-05-07T10:21:36+02:00"
       }
     },
     {
@@ -62,13 +62,13 @@
             "AliasName": "Chips"
           }
         ],
-        "Description": "Small fragments of rock chips or pieces broken from a conventional core sample (see ConventionalCore). The sample interval (see SampleInterval) and weight (see SampleWeight) shoud be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "Small fragments of rock chips or pieces broken from a conventional core sample (see ConventionalCore). The sample interval (see RockSample data.SampleInterval) and weight (see RockSample data.SampleWeight) shoud be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Chip",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -97,13 +97,13 @@
             "AliasName": "Crushings"
           }
         ],
-        "Description": "Crushed rock taken from a conventional core sample (see ConventionalCore). The sample interval (see SampleInterval) and weight (See SampleWeight) shoud be captured if possible. Crushed samples can be generated to various levels of granularity and are commonly used for particle size analysis, geochemistry, fluid typing or clay typing.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "Crushed rock taken from a conventional core sample (see ConventionalCore). The sample interval (see RockSample data.SampleInterval) and weight (see RockSample data.SampleWeight) shoud be captured if possible. Crushed samples can be generated to various levels of granularity and are commonly used for particle size analysis, geochemistry, fluid typing or clay typing.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "ConventionalCoring.Crushed",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -132,13 +132,13 @@
             "AliasName": "Plug"
           }
         ],
-        "Description": "A small cylindrical rock sample cut or drilled from a conventional core (see ConventionalCore). Core plugs are typically 1 to 1-1/2 inch [2.5 to 3.8 cm] in diameter and 1 to 2 inch. [2.5 to 5 cm] in length. The core plug orientation (see SampleOrientationID), length (see SampleLength) and diameter (see SampleDiameter) should be captured if possible. If anaylised complete the IsPlugCleaned flag.\nCore plugs are typically packaged to prevent grain loss in nickel foil, aluminium foil, teflon tape with stainless steel screens. \nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "A small cylindrical rock sample cut or drilled from a conventional core (see ConventionalCore). Core plugs are typically 1 to 1-1/2 inch [2.5 to 3.8 cm] in diameter and 1 to 2 inch. [2.5 to 5 cm] in length. The core plug orientation (see RockSample data.SampleOrientationID), length (see RockSample data.SampleLength) and diameter (see RockSample data.SampleDiameter) should be captured if possible. If analyzed complete the RockSample data.IsPlugCleaned flag.\nCore plugs are typically packaged to prevent grain loss in nickel foil, aluminium foil, teflon tape with stainless steel screens. \nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "CorePlug",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -167,13 +167,13 @@
             "AliasName": "Microplug"
           }
         ],
-        "Description": "A small cylindrical rock sample cut or drilled from the core plug sample (see CorePlug). Micro plugs are typically 1 to 3mm in diameter and 20mm in length and used for micro CT measurements. The plug orientation (see SampleOrientationID), length (see SampleLength) and diameter (see SampleDiameter) should be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "A small cylindrical rock sample cut or drilled from the core plug sample (see CorePlug). Micro plugs are typically 1 to 3mm in diameter and 20mm in length and used for micro CT measurements. The plug orientation (see RockSample data.SampleOrientationID), length (see RockSample data.SampleLength) and diameter (see RockSample data.SampleDiameter) should be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "CorePlug.MicroPlug",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -202,13 +202,13 @@
             "AliasName": "Offcut"
           }
         ],
-        "Description": "A small portion of rock cut from a core plug sample (see CorePlug). Trims are yypically used for generating slides and analysis. Also known as a offcut or a slice. The sample weight (see SampleWeight) should be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
+        "Description": "A small portion of rock cut from a core plug sample (see CorePlug). Trims are typically used for generating slides and analysis. Also known as a offcut or a slice. The sample weight (see RockSample data.SampleWeight) should be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type ConventionalCoring.",
         "Code": "CorePlug.Trim",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -237,13 +237,13 @@
             "AliasName": "Ditch Cuttings"
           }
         ],
-        "Description": "Small pieces of rock broken away due to the action of the bit teeth during drilling. Cuttings can be washed and dried, unwashed (see AreCuttingsWashedAndDried flag) and collected in trays for lithological descriptions (see Cuttings.SampleTray). The cuttings interval (see SampleInterval) and weight (See SampleWeight) shoud be captured if possible.\nCuttings are screened out of the liquid mud system at the  shakers and are monitored for composition, size, shape, color, texture, hydrocarbon content and other properties by the mud engineer at the rig site.",
+        "Description": "Small pieces of rock broken away due to the action of the bit teeth during drilling. Cuttings can be washed and dried, unwashed (see RockSample data.AreCuttingsWashedAndDried flag) and collected in trays for lithological descriptions (see Cuttings.SampleTray). The cuttings interval (see RockSample data.SampleInterval) and weight (see RockSample data.SampleWeight) shoud be captured if possible.\nCuttings are screened out of the liquid mud system at the  shakers and are monitored for composition, size, shape, color, texture, hydrocarbon content and other properties by the mud engineer at the rig site.",
         "Code": "Cuttings",
         "AttributionAuthority": "OSDU Petrophysics | SLB Oilfield Glossary",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -267,13 +267,13 @@
       },
       "data": {
         "Name": "Cuttings.Crushed",
-        "Description": "Crushed rock taken from cutting samples (see Cuttings). The sample interval (see SampleInterval) and weight (see SampleWeight) shoud be captured if possible. Depending upon the purpose of the sample, crushed cuttings may be from either washed and dried or unwashed samples. Samples are commonly used for particle size analysis, geochemistry, fluid typing or clay typing.",
+        "Description": "Crushed rock taken from cutting samples (see Cuttings). The sample interval (see RockSample data.SampleInterval) and weight (see RockSample data.SampleWeight) shoud be captured if possible. Depending upon the purpose of the sample, crushed cuttings may be from either washed and dried or unwashed samples. Samples are commonly used for particle size analysis, geochemistry, fluid typing or clay typing.",
         "Code": "Cuttings.Crushed",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -337,13 +337,13 @@
             "AliasName": "SWC"
           }
         ],
-        "Description": "A cylindrical sample of rock taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical methods (see SidewallCoreType).  The sample length (see SampleLength) and diameter (see SampleDiameter) should be captured if possible. Sample preservation status (see PreservationTypeID) should be completed if applicable. \nIf a Coring is in context, the related Coring must be of type SidewallCoring",
+        "Description": "A cylindrical sample of rock taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical methods (see SidewallCoreType).  The sample length (see RockSample data.SampleLength) and diameter (see RockSample data.SampleDiameter) should be captured if possible. Sample preservation status (see RockSample data.PreservationTypeID) should be completed if applicable. \nIf a Coring is in context, the related Coring must be of type SidewallCoring",
         "Code": "SidewallCore",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -367,13 +367,13 @@
       },
       "data": {
         "Name": "SidewallCore.Crushed",
-        "Description": "Crushed rock taken from a Sidewall Core sample (see SidewallCore).  The sample interval (See SampleInterval) and weight (See SampleWeight) shoud be captured if possible. Crushed samples can be generated to various levels of granularity, and is commonly used for particle size analysis, geochemistry, fluid typing or clay typing.\nIf a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
+        "Description": "Crushed rock taken from a Sidewall Core sample (see SidewallCore).  The sample interval (see RockSample data.SampleInterval) and weight (see RockSample data.SampleWeight) shoud be captured if possible. Crushed samples can be generated to various levels of granularity, and is commonly used for particle size analysis, geochemistry, fluid typing or clay typing.\nIf a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
         "Code": "SidewallCore.Crushed",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -402,13 +402,13 @@
             "AliasName": "Offcut"
           }
         ],
-        "Description": "A portion of rock cut from a Sidewall Core sample (see SidewallCore) and typically used for generating slides and microscopic analysis. Also known as an offcut or a slice. The sample weight (see SampleWeight) shoud be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
+        "Description": "A portion of rock cut from a Sidewall Core sample (see SidewallCore) and typically used for generating slides and microscopic analysis. Also known as an offcut or a slice. The sample weight (see RockSample data.SampleWeight) shoud be captured if possible.\nIf a Coring record is related to this rock sample, the related Coring must be of type SidewallCoring.",
         "Code": "SidewallCore.Trim",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -472,13 +472,13 @@
             "AliasName": "Paly"
           }
         ],
-        "Description": "Slide sample prepared for palynological studies ",
+        "Description": "Slide sample prepared for palynological studies.",
         "Code": "Slide.Palynological",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -502,13 +502,13 @@
       },
       "data": {
         "Name": "Slide.PolishedSection",
-        "Description": "Slide sample prepared as a polished section for Scanning Electron Microscopy (SEM)",
+        "Description": "Slide sample prepared as a polished section for Scanning Electron Microscopy (SEM).",
         "Code": "Slide.PolishedSection",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     },
     {
@@ -562,13 +562,13 @@
       },
       "data": {
         "Name": "Outcrop",
-        "Description": "A sample taken from an outcrop. The sample length (see SampleLength), diameter (see SampleDiameter), weight (see SampleWeight) and sample preservation status (see PreservationTypeID) should be captured if applicable. ",
+        "Description": "A sample taken from an outcrop. The sample length (see RockSample data.SampleLength), diameter (see RockSample data.SampleDiameter), weight (see RockSample data.SampleWeight) and sample preservation status (see RockSample data.PreservationTypeID) should be captured if applicable. ",
         "Code": "Outcrop",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.16",
-        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 09ada912.",
-        "CommitDate": "2022-05-07T09:58:40+02:00"
+        "Source": "Workbook Authoring/RockSampleType.1.0.0.xlsx; commit SHA 2f957eb1.",
+        "CommitDate": "2022-05-07T10:17:17+02:00"
       }
     }
   ]

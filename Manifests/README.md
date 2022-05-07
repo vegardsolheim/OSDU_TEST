@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-05-07T07:58:40+00:00 UTC**
+**Youngest commit date for all manifests: 2022-05-07T08:21:36+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -156,7 +156,7 @@ There are some interdependencies between different reference value types, which 
 |RiskResponseStatus:1.0.0|OPEN|Published|6|`951f2a10`|Committed|&rarr; [RiskResponseStatus.1.0.0.xlsx](../Published/RiskResponseStatus.1.0.0.xlsx)|&rarr; [RiskResponseStatus.1.0.0.json](reference-data/OPEN/RiskResponseStatus.1.0.0.json) [146]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskSubCategory:1.0.0|FIXED|Published|111|`951f2a10`|Committed|&rarr; [RiskSubCategory.1.0.0.xlsx](../Published/RiskSubCategory.1.0.0.xlsx)|&rarr; [RiskSubCategory.1.0.0.json](reference-data/FIXED/RiskSubCategory.1.0.0.json) [147]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |RiskType:1.0.0|FIXED|Published|5|`6d56d60b`|Committed|&rarr; [RiskType.1.0.0.xlsx](../Published/RiskType.1.0.0.xlsx)|&rarr; [RiskType.1.0.0.json](reference-data/FIXED/RiskType.1.0.0.json) [148]|<tt>2022&#8209;01&#8209;03T14:16:25</tt>|
-|RockSampleType:1.0.0|OPEN|Authoring|17|`09ada912`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Authoring/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [149]|<tt>2022&#8209;05&#8209;07T07:58:40</tt>|
+|RockSampleType:1.0.0|OPEN|Authoring|17|`5844151d`|Committed|&rarr; [RockSampleType.1.0.0.xlsx](../Authoring/RockSampleType.1.0.0.xlsx)|&rarr; [RockSampleType.1.0.0.json](reference-data/OPEN/RockSampleType.1.0.0.json) [149]|<tt>2022&#8209;05&#8209;07T08:21:36</tt>|
 |SampleOrientationType:1.0.0|FIXED|Authoring|4|`cd2f620a`|Committed|&rarr; [SampleOrientationType.1.0.0.xlsx](../Authoring/SampleOrientationType.1.0.0.xlsx)|&rarr; [SampleOrientationType.1.0.0.json](reference-data/FIXED/SampleOrientationType.1.0.0.json) [150]|<tt>2022&#8209;05&#8209;04T09:24:04</tt>|
 |SaturationMethodType:1.0.0|OPEN|Authoring|3|`348dd031`|Committed|&rarr; [SaturationMethodType.1.0.0.xlsx](../Authoring/SaturationMethodType.1.0.0.xlsx)|&rarr; [SaturationMethodType.1.0.0.json](reference-data/OPEN/SaturationMethodType.1.0.0.json) [151]|<tt>2022&#8209;04&#8209;27T07:22:01</tt>|
 |SchemaFormatType:1.0.0|OPEN|Published|17|`0b45bd77`|Committed|&rarr; [SchemaFormatType.1.0.0.xlsx](../Published/SchemaFormatType.1.0.0.xlsx)|&rarr; [SchemaFormatType.1.0.0.json](reference-data/OPEN/SchemaFormatType.1.0.0.json) [152]|<tt>2022&#8209;03&#8209;17T15:49:05</tt>|

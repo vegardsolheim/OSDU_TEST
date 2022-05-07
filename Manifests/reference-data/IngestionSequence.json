@@ -885,7 +885,7 @@
     "kind": "reference-data--RockSampleType:1.0.0",
     "Key": "RockSampleType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json",
-    "LastCommitDate": "2022-05-07T09:58:40+02:00"
+    "LastCommitDate": "2022-05-07T10:21:36+02:00"
   },
   {
     "kind": "reference-data--SampleOrientationType:1.0.0",
