@@ -582,7 +582,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    3. `work-product-component`
        1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md). 
           [Migration Notes](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
-5 **Well Status and Classification V3 (PPDM)**
+5. **Well Status and Classification V3 (PPDM)**
    4. **_Changed reference-data types_**
       1. [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../E-R/reference-data/FacilityStateType.1.0.0.md) changed
          from LOCAL to OPEN governance and sourced from PPDM. No migration needed since all the codes remain only with
