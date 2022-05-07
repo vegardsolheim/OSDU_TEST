@@ -5698,7 +5698,7 @@
       },
       "data": {
         "Name": "OrganisationType",
-        "Description": "Used to describe the type of organisations.",
+        "Description": "A general category of an enterprise,  government or other industrial group.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/OrganisationType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--OrganisationType:1.0.0",
