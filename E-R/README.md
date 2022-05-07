@@ -244,7 +244,7 @@
 * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._
 * [OrderingCriteriaType.1.0.0](reference-data/OrderingCriteriaType.1.0.0.md) &mdash; _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_
-* [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _Used to describe the type of organisations._
+* [OrganisationType.1.0.0](reference-data/OrganisationType.1.0.0.md) &mdash; _A general category of an enterprise,  government or other industrial group._
 * [PPFGContextType.1.0.0](reference-data/PPFGContextType.1.0.0.md) &mdash; _Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)_
 * [PPFGCurveFamily.1.0.0](reference-data/PPFGCurveFamily.1.0.0.md) &mdash; _The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measured - such Pore Pressure in Shale_
 * [PPFGCurveLithoType.1.0.0](reference-data/PPFGCurveLithoType.1.0.0.md) &mdash; _Reflects the lithological unit a PPFG curve is representing_
