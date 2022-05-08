@@ -96,12 +96,14 @@ are represented in three different units, `us`, `ms` and `s`.
 
 > **Recommendation 1**<br>
 > This demonstrates the power of the `meta[]` section. For the benefit of the consumers, it is, however, strongly
-> recommended reducing the complexity by using the _same_ units for the _same_ measurements in one and the _same_
-> record.
+> recommended reducing the complexity by using the _same_ units for the _same_ measurements (or UnitQuantity) in one 
+> and the _same_ record.
 
 > **Recommendation 2**<br>
 > If an inhomogeneous frame of reference is required, then omit the explicit `UnitOfMeasure` relationships in the
-> record - in the example the `TraceDomainUOM` is not present. This avoids confusion.
+> record - in the example the `TraceDomainUOM` (see schema for 
+> [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.1.0.md)) is not present. 
+> This avoids confusion.
 
 ### 4.1.2 Data Consistency and Validation
 
@@ -132,8 +134,9 @@ i.e., to which context the property is sensitive. The following contexts are des
 #### 4.2.1.1 Unit of Measure Schema
 
 Properties sensitive to a unit of measure context are marked with "`x-osdu-frame-of-reference`": "`UOM`". This indicates
-the sensitivity to the normalizer. A given data record will contain a unit of measure reference to this property name
-providing the detailed context. The schema can further constrain the context by adding a `UnitQuantity`;
+the 'frame of reference' sensitivity to the normalizer[^1]. A given data record will contain a unit of measure reference
+to this property name providing the detailed context. The schema can further constrain the context by adding
+a `UnitQuantity`;
 
 <details>
 
@@ -197,6 +200,25 @@ separate CRS contexts. The schema marks properties to be CRS context-sensitive b
 CRS axis order but follows the rule X = Easting/Westing/Longitude, Y = Northing/Southing/Latitude, Z-Depth (downwards
 increasing), and Z-Height (upwards increasing). A counter allows the grouping of multiple tuples.
 
+OSDU well-known schemas use a standardized data structure, which does not require the CRS meta declarations. Instead, a 
+modified GeoJSON structure, [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md), 
+is used, which contains the CRS description and/or reference to `reference-data--CoordinateReferenceSystem` embedded. 
+This structure fits the CRS converter service API's end-point `/convertGeoJson`, see the 
+[respective API specification](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json).
+
+[AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) use the coordinate order 
+of GeoJSON, independent of the CRS's coordinate system axis order:
+
+1. Easting/Westing/Longitude
+2. Northing/Southing/Latitude
+3. (optionally) elevation or depth, depending on the `VerticalCoordinateReferenceSystemID`.<br>
+   **Note:** The correct treatment of 3D or 2D+1D coordinates is limited by the support of the CRS conversion service.
+   At the time of writing this is limited to unit conversion and no proper vertical transformations. The data
+   structures, however, are prepared to support any future capabilities of the CRS conversion service.
+
+Non-standard, custom schemas may, however, use individually named coordinate properties matching, e.g., imported data 
+structures. Here the `meta` can still provide frame of reference context, like for units.
+
 <details>
 <summary markdown="span">An example set is presented below:</summary>
 
@@ -238,14 +260,17 @@ properties Longitude, Latitude, and Height are grouped by "`x-osdu-frame-of-refe
 tuple. The sequence is controlled by the :X, :Y, and :Z-Height.
 
 A given data record will contain a CRS reference to these property names providing the detailed context; see FoR in the
-Storage Record below:
+Storage Record, see 
+[4.2.2.2 Coordinate Reference System (CRS) as meta Element](#4222-coordinate-reference-system-crs-as-meta-element) 
+below.
 
-**Special Case**: The canonical OSDU schemas generally avoid individual coordinate values. The `AbstractSpatialLocation`
-, for example, refers to GeoJSON (`AbstractFeatureCollection`) for the World Geodetic System (WGS) 84[^1] object
-geometries and a self-contained `AbstractAnyCrsFeatureCollection`. GeoJSON does not require an explicit CRS context
-since GeoJSON is referring to WGS 84 by definition. `AbstractAnyCrsFeatureCollection` carries the CRS definition inside
-the structure, which is also directly consumed by the OSDU geodetic engine implementation (CRS converter helper service)
-.
+**Special Case**: The canonical OSDU schemas generally avoid individual coordinate values. The 
+`AbstractSpatialLocation`, for example, refers to GeoJSON (`AbstractFeatureCollection`) for the World Geodetic System 
+(WGS) 84[^2] object geometries and a self-contained `AbstractAnyCrsFeatureCollection`. GeoJSON does not require an 
+explicit CRS context since GeoJSON is referring to WGS 84 by definition. `AbstractAnyCrsFeatureCollection` carries the 
+CRS definition inside the structure, which is also directly consumed by the OSDU geodetic engine implementation 
+(CRS converter helper service, see 
+[Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services)).
 
 #### 4.2.1.3 DateTime Schema
 
@@ -303,7 +328,7 @@ and `CoordinateReferenceSystem`. The following contexts are described:
 
 #### 4.2.2.1 Unit of Measure as meta Element
 
-The `meta` array item `kind` is Unit.
+The `meta` array item `kind` is `Unit`.
 
 <details>
 
@@ -387,7 +412,12 @@ in `unitOfMeasureID` and the one named in `persistableReference`. Note that the 
 
 #### 4.2.2.2 Coordinate Reference System (CRS) as meta Element
 
-The `meta` array item `kind` is CRS.
+The `meta` array item `kind` is `CRS`. **Note** that such declarations are not in use for well-known OSDU schemas. These 
+schemas use a structure [AbstractAnyCrsFeatureCollection](../../E-R/abstract/AbstractAnyCrsFeatureCollection.1.1.0.md),
+which include references to `reference-data--CoordinateReferenceSystem` records. Similarly, vertical references are 
+defined explicitly via a schema fragment, 
+[AbstractFacilityVerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md). More details in
+section [3. Vertical Measurements](03-VerticalMeasurements.md#33-vertical-measurement-usage).
 
 <details>
 
@@ -400,7 +430,7 @@ The `meta` array item `kind` is CRS.
   "meta": [
     {
       "kind": "CRS",
-      "name": "WGS 84 / UTM zone 15N [32615]",
+      "name": "WGS 84 / UTM zone 15N",
       "persistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32615\"},\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"name\":\"WGS_1984_UTM_Zone_15N\",\"wkt\":\"PROJCS[\\\"WGS_1984_UTM_Zone_15N\\\",GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-93.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",32615]]\"}",
       "coordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Projected:EPSG::32615:",
       "propertyNames": [
@@ -456,7 +486,7 @@ Records can declare values to be:
 The `persistableReference` contains the format string for the date or `DateTime` – and a time zone encoding
 for `DateTimes`. Time zones are encoded as follows:
 
-- For data in UTC
+- For data in UTC (see also  [ISO 8601 - Wikipedia](https://en.wikipedia.org/wiki/ISO_8601))
 - With UTC offset; this is “UTC” or the serialized Windows `TimeZoneInfo`
 
 <details>
@@ -500,7 +530,7 @@ The date ambiguity is resolved by the `persistableReference` with embedded `form
 
 #### 4.2.2.4 Azimuth Reference as meta Element
 
-The `meta` array item `kind` is the Azimuth reference. The normalizer does not act on this reference yet. The definition
+The `meta` array item `kind` is the `AzimuthReference`. The normalizer does not act on this reference yet. The definition
 follows the same pattern as for the other `meta` specializations.
 
 <details>
@@ -528,10 +558,11 @@ OSDU ships a comprehensive list of `CoordinateReferenceSystem` (CRS) and `Coordi
 records. Operators reserve the right to use different names and customized definitions for the "same" coordinate
 reference systems or transformations, which means replace the example catalog provided by OSDU with operator curated
 content. This is permitted because `reference-data--CoordinateReferenceSystem`
-and `reference-data--CoordinateTransformation` are under LOCAL governance.
+and `reference-data--CoordinateTransformation` are under LOCAL governance. It is good practice, though, to keep the 
+original standard names provided by EPSG[^3] for (late-bound) CRSs and CTs.
 
 It is however desirable for interoperability to recognize standard CRSs and CTs across environments governed by
-different operators. A standard for the creation of record `id`s is introduced to achieve this.
+different operators. A standard for the creation of record `id`s is defined to achieve this.
 
 #### 4.2.3.1 Record `id`, `data.ID` for CoordinateReferenceSystem
 
@@ -680,4 +711,7 @@ diagram looks like this:
 
 ---
 Footnotes
-[^1]: For more information about WGS 84, please refer to: https://en.wikipedia.org/wiki/World_Geodetic_System.
+[^1]: Currently, the Storage service does **_not_** evaluate the schema indicated by the record `kind`. The schema,
+however is populated such that a schema frame of reference evaluation **_can_** be performed.
+[^2]: For more information about WGS 84, please refer to: https://en.wikipedia.org/wiki/World_Geodetic_System.
+[^3]: For EPSG, see [The EPSG Geodetic Parameter Set](https://epsg.org/home.html) and [IOGP Geomatics](https://www.iogp.org/geomatics/).
