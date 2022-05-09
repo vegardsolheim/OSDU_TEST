@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--OrganisationType:1.0.0",
   "title": "OrganisationType",
-  "description": "Used to describe the type of organisations.",
+  "description": "A general category of an enterprise,  government or other industrial group.",
   "type": "object",
   "properties": {
     "id": {

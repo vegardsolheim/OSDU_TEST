@@ -311,9 +311,7 @@
     ]
   },
   "AbstractCommonResources.1.0.0": {
-    "dependencies": [
-      "AbstractTechnicalAssurance.1.0.0"
-    ],
+    "dependencies": [],
     "entity_name": "AbstractCommonResources",
     "group": "abstract",
     "inherited_from": [],
@@ -367,13 +365,6 @@
         "targetEntity": "TechnicalAssuranceType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "TechnicalAssurance[]",
-        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -1766,59 +1757,6 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
-      }
-    ]
-  },
-  "AbstractTechnicalAssurance.1.0.0": {
-    "dependencies": [
-      "AbstractContact.1.0.0"
-    ],
-    "entity_name": "AbstractTechnicalAssurance",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractTechnicalAssurance:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "TechnicalAssuranceID",
-        "targetEntity": "TechnicalAssuranceType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Reviewers[]",
-        "targetEntity": "AbstractContact.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "*",
-        "name": "AcceptableUsage[].WorkflowUsage",
-        "targetEntity": "WorkflowUsageType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "AcceptableUsage[].WorkflowPersona",
-        "targetEntity": "WorkflowPersonaType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RestrictedUsage[].WorkflowUsage",
-        "targetEntity": "WorkflowUsageType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "RestrictedUsage[].WorkflowPersona",
-        "targetEntity": "WorkflowPersonaType",
-        "targetGroup": "reference-data",
-        "type": "relation"
       }
     ]
   },
@@ -17111,52 +17049,6 @@
         "targetEntity": "LineageRelationshipType",
         "targetGroup": "reference-data",
         "type": "relation"
-      }
-    ]
-  },
-  "WorkflowPersonaType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "WorkflowPersonaType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--WorkflowPersonaType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
-  "WorkflowUsageType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "WorkflowUsageType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--WorkflowUsageType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   }
