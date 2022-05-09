@@ -307,7 +307,7 @@
                   "SourceWellboreID": {
                     "type": "string",
                     "title": "Source Wellbore ID",
-                    "description": "Business natural key or code of the Wellbore to which this record belongs",
+                    "description": "The relationship to the wellbore, in which the source or sources are located.",
                     "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -319,13 +319,13 @@
                   "SourceArrayMinDepth": {
                     "type": "number",
                     "title": "Source Minimum Depth",
-                    "description": "Minimum depth of Sources in a wellbore",
+                    "description": "Minimum depth of Sources in a wellbore. Used in conjunction with VSP acquisition.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "SourceArrayMaxDepth": {
                     "type": "number",
                     "title": "Receiver Maximum Depth",
-                    "description": "Maximum depth of receivers in a wellbore",
+                    "description": "Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   }
                 }
@@ -407,7 +407,7 @@
                   "WellboreID": {
                     "type": "string",
                     "title": "Wellbore",
-                    "description": "Business natural key or code of the Wellbore to which this record belongs",
+                    "description": "The relationship to the wellbore, in which the receivers are located. Used in conjunction with VSP acquisition.",
                     "x-osdu-attribution-authority": "OSDU",
                     "x-osdu-attribution-revision": "evergreen",
                     "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
@@ -421,13 +421,13 @@
                   "WellboreReceiverMinDepth": {
                     "type": "number",
                     "title": "Wellbore Receiver Minimum Depth",
-                    "description": "Minimum depth of receivers in a wellbore",
+                    "description": "Minimum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   },
                   "WellboreReceiverMaxDepth": {
                     "type": "number",
                     "title": "Wellbore Receiver Maximum Depth",
-                    "description": "Maximum depth of receivers in a wellbore",
+                    "description": "Maximum depth of receivers in a wellbore. Used in conjunction with VSP acquisition.",
                     "x-osdu-frame-of-reference": "UOM:length"
                   }
                 }
