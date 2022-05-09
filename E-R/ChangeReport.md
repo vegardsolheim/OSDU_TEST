@@ -582,8 +582,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    3. `work-product-component`
        1. [`osdu:wks:work-product-component--DataQuality:1.1.0`](./work-product-component/DataQuality.1.1.0.md). 
           [Migration Notes](../Guides/MigrationGuides/M12/DataQuality.1.0.0.md).
-5. **Well Status and Classification V3 (PPDM)**
-   4. **_Changed reference-data types_**
+6. **Well Status and Classification V3 (PPDM)**
+   1. **_Changed reference-data types_**
       1. [`osdu:wks:reference-data--FacilityStateType:1.0.0`](../E-R/reference-data/FacilityStateType.1.0.0.md) changed
          from LOCAL to OPEN governance and sourced from PPDM. No migration needed since all the codes remain only with
          PPDM quality
@@ -595,7 +595,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       4. [`osdu:wks:reference-data--WellInterestType:1.0.0`](../E-R/reference-data/WellInterestType.1.0.0.md) changed 
          from LOCAL to OPEN governance and sourced from PPDM. 
          [Migration notes](../Guides/MigrationGuides/M12/WellInterestType.1.0.0.md).
-   5. **_New Schema Versions_**
+   2. **_New Schema Versions_**
       1. [`osdu:wks:reference-data--WellBusinessIntention:1.0.0`](../E-R/reference-data/WellBusinessIntention.1.0.0.md), 
          a new reference-data type introduced by Well Status and Classification.
       2. [`osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`](../E-R/reference-data/WellBusinessIntentionOutcome.1.0.0.md), 
@@ -609,10 +609,15 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
          a new reference-data type introduced by Well Status and Classification.
       6. [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../E-R/reference-data/WellStatusSummary.1.0.0.md), a new
          summary configuration, which allows custom combinations of standard Well Status and Classification states.
-   6. **_Main master-data changes for Well and Wellbore_**
+   3. **_Main master-data changes for Well and Wellbore_**
       1. [`osdu:wks:master-data--Well:1.1.0`](../E-R/master-data/Well.1.1.0.md) with new properties for Well Status
          and Classification V3 (PPDM). 
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
       2. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
          Status and Classification V3 (PPDM). 
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`. 
+7. **Seismic Domain, VSP Acquisition** 
+   * Extension of the [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) 
+     to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the 
+     depth range for sources and receivers. There is no migration effort expected because only new features are 
+     enabled. Details in the [SeismicAcquisitionSurvey migration page](../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md).
