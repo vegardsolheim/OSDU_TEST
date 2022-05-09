@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # OrganisationType 
-Used to describe the type of organisations.
+A general category of an enterprise,  government or other industrial group.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrganisationType:1.0.0`
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
@@ -85,9 +85,9 @@ Used to describe the type of organisations.
 
 # Reference Values for OrganisationType.1.0.0
 
-* Status: Published
+* Status: Authoring
 * Governance: OPEN
-* The table below shows all 13 values in the reference-values repository's manifest.
+* The table below shows all 14 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
@@ -101,7 +101,8 @@ Used to describe the type of organisations.
 |Government|Government|Government Agency|-|The governing authority of a political unit or an  agent of the government|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Government|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|
 |IndustryOrganization|IndustryOrganization|Industry Organization|True|Association or industry companies|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
 |NationalEnterprise|NationalEnterprise|National Enterprise|-|An entity that operates in the business sphere and is owned by a government.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
-|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-Governmental Organization|-|A not-for-profit entity generally independent of government.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA b5c9022c.|2022-05-05T15:59:10+02:00|NGO, <br>Civil Society|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-Governmental Organization|-|A not-for-profit entity generally independent of government.|PPDM Members|Workbook Authoring/OrganisationType.1.0.0.xlsx; commit SHA 982af41e.|2022-05-04T16:44:20+02:00|NGO, <br>Civil Society|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-Governmental Organization|True|Non-profit group that functions independently of any government.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|NGO|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|
 |OrganisationUnit|OrganisationUnit|Organization Unit|True|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Business Unit|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
 |OrganizationUnit|OrganizationUnit|Organization Unit|-|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Business Unit|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
 |Proprietorship|Proprietorship|Sole Proprietorship|-|A business enterprise with no legal distinction between the owner and the enterprise.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Proprietorship|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|
