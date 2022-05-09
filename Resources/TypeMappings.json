@@ -183,6 +183,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
   },
+  "R_SEIS_PROC_PARM_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ProcessingParameterType"
+  },
   "R_STRAT_NAME_SET_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "BasinType"
