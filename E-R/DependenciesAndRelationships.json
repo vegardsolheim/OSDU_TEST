@@ -11321,7 +11321,7 @@
       },
       {
         "cardinality": "*",
-        "name": "SourceConfigurations[].SourceWellbore",
+        "name": "SourceConfigurations[].SourceWellboreID",
         "targetEntity": "Wellbore",
         "targetGroup": "master-data",
         "type": "relation"

@@ -239,7 +239,7 @@ class "SeismicAcquisitionSurvey" <<master-data>>
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProject" : "allOf"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractProjectActivity" : "allOf"
    "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
-   "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "SourceConfigurations[].SourceWellbore"
+   "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "SourceConfigurations[].SourceWellboreID"
    "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "ReceiverConfigurations[].WellboreID"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
 }

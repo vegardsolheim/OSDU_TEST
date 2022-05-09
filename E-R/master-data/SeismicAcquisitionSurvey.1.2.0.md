@@ -12,6 +12,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.2.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.2.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.2.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.2.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -205,7 +206,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 |data.SourceConfigurations[].SourceArraySweepFreqMax| |number|optional|Source Array Sweep Frequency Maximum|Maximum frequency of the vibroseis source.|(No pattern)|(No format)|UOM:frequency|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArraySweepLength| |number|optional|Source Array Sweep Length|Length of the vibroseis source sweep.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].Remarks| |string|optional|Remarks|Text remarks regarding the Seismic source configuration.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.SourceConfigurations[].SourceWellbore &rarr; [Wellbore](Wellbore.1.1.0.md)| |string|optional|Wellbore|Business natural key or code of the Wellbore to which this record belongs|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.SourceConfigurations[].SourceWellboreID &rarr; [Wellbore](Wellbore.1.1.0.md)| |string|optional|Source Wellbore ID|Business natural key or code of the Wellbore to which this record belongs|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMinDepth| |number|optional|Source Minimum Depth|Minimum depth of Sources in a wellbore|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.SourceConfigurations[].SourceArrayMaxDepth| |number|optional|Receiver Maximum Depth|Maximum depth of receivers in a wellbore|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.ReceiverConfigurations[]_| |_object_|_optional_|_SeismicReceiverConfiguration_|_The seismic receiver configurations used for this acquisition project. Fragment Description: Parameters characterizing the seismic receiver configuration._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|

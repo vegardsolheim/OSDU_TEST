@@ -151,7 +151,7 @@ class "SeismicProcessingProject" <<master-data>>
    class "OperatingEnvironment" <<reference-data>>
    "SeismicAcquisitionSurvey" --> "1" "OperatingEnvironment" : "OperatingEnvironmentID"
    class "Wellbore" <<master-data>>
-   "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "SourceConfigurations[].SourceWellbore"
+   "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "SourceConfigurations[].SourceWellboreID"
    "Wellbore" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractFacility" <<abstract>>
    "Wellbore" *-- "1" "AbstractFacility" : "allOf"

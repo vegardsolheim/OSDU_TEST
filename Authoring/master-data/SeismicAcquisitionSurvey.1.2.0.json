@@ -205,9 +205,9 @@
                 "title": "Remarks",
                 "description": "Text remarks regarding the Seismic source configuration."
               },
-              "SourceWellbore": {
+              "SourceWellboreID": {
                 "type": "string",
-                "title": "Wellbore",
+                "title": "Source Wellbore ID",
                 "description": "Business natural key or code of the Wellbore to which this record belongs",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
               },
