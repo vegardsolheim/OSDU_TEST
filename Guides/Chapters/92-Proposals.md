@@ -167,7 +167,32 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssurance": [
+      {
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+        "Reviewers": [
+          {
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "Name": "Example Name"
+          }
+        ],
+        "AcceptableUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
+          }
+        ],
+        "RestrictedUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+          }
+        ],
+        "EffectiveDate": "2020-02-13",
+        "Comment": "This is free form text from reviewer, e.g. restrictions on use"
+      }
+    ],
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
@@ -186,7 +211,7 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
       "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Confirmed:",
+      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Assumed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -842,7 +867,32 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssurance": [
+      {
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+        "Reviewers": [
+          {
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "Name": "Example Name"
+          }
+        ],
+        "AcceptableUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
+          }
+        ],
+        "RestrictedUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+          }
+        ],
+        "EffectiveDate": "2020-02-13",
+        "Comment": "This is free form text from reviewer, e.g. restrictions on use"
+      }
+    ],
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
@@ -950,7 +1000,32 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssurance": [
+      {
+        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+        "Reviewers": [
+          {
+            "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+            "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+            "Name": "Example Name"
+          }
+        ],
+        "AcceptableUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
+          }
+        ],
+        "RestrictedUsage": [
+          {
+            "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
+            "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
+          }
+        ],
+        "EffectiveDate": "2020-02-13",
+        "Comment": "This is free form text from reviewer, e.g. restrictions on use"
+      }
+    ],
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
