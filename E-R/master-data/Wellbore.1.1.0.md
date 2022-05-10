@@ -12,6 +12,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Link to &rarr; [Authoring Schema Wellbore.1.1.0.json](../../Authoring/master-data/Wellbore.1.1.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.1.0.json](../../Generated/master-data/Wellbore.1.1.0.json)
 * Link to &rarr; [Example Record Wellbore.1.1.0.json](../../Examples/master-data/Wellbore.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -258,6 +259,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |
