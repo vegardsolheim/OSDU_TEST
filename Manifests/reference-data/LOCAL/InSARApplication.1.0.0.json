@@ -27,11 +27,11 @@
             "AliasName": "Biomass "
           }
         ],
-        "Description": "Biomass Estimation",
+        "Description": "Biomass estimation",
         "Code": "Biomass",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.",
-        "CommitDate": "2022-05-02T11:55:22+08:00"
+        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.",
+        "CommitDate": "2022-05-10T16:42:42+08:00"
       }
     },
     {
@@ -60,11 +60,11 @@
             "AliasName": "Ships"
           }
         ],
-        "Description": "Ship Detection",
+        "Description": "Ship detection",
         "Code": "ShipDetection",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.",
-        "CommitDate": "2022-05-02T11:55:22+08:00"
+        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.",
+        "CommitDate": "2022-05-10T16:42:42+08:00"
       }
     },
     {
@@ -93,11 +93,11 @@
             "AliasName": "Vegetation-Monitoring"
           }
         ],
-        "Description": "Vegetation Monitoring",
+        "Description": "Vegetation monitoring",
         "Code": "VegetationMonitoring",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.",
-        "CommitDate": "2022-05-02T11:55:22+08:00"
+        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.",
+        "CommitDate": "2022-05-10T16:42:42+08:00"
       }
     },
     {
@@ -153,21 +153,21 @@
         ]
       },
       "data": {
-        "Name": "CCS Storage Monitoring",
+        "Name": "CCS Monitoring",
         "NameAlias": [
           {
-            "AliasName": "CCS"
+            "AliasName": "CO2 Injection"
           }
         ],
-        "Description": "CCS Storage Monitoring",
+        "Description": "CCS and CO2 injection monitoring",
         "Code": "CCS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.",
-        "CommitDate": "2022-05-02T11:55:22+08:00"
+        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.",
+        "CommitDate": "2022-05-10T16:42:42+08:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--InSARApplication:Injection",
+      "id": "{{NAMESPACE}}:reference-data--InSARApplication:OilAndGas",
       "kind": "osdu:wks:reference-data--InSARApplication:1.0.0",
       "acl": {
         "owners": [
@@ -192,11 +192,11 @@
             "AliasName": "Injection"
           }
         ],
-        "Description": "Oil & Gas Field Injection",
-        "Code": "Injection",
+        "Description": "Oil & Gas field injection",
+        "Code": "OilAndGas",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.",
-        "CommitDate": "2022-05-02T11:55:22+08:00"
+        "Source": "Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.",
+        "CommitDate": "2022-05-10T16:42:42+08:00"
       }
     },
     {

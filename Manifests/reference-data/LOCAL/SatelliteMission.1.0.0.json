@@ -22,11 +22,16 @@
       },
       "data": {
         "Name": "RADARSAT",
+        "OperationalPeriod": [
+          {
+            "StartYear": 1995
+          }
+        ],
         "Description": "RADARSAT ",
         "Code": "RADARSAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -50,11 +55,17 @@
       },
       "data": {
         "Name": "ENVISAT",
+        "OperationalPeriod": [
+          {
+            "EndYear": 2012,
+            "StartYear": 2002
+          }
+        ],
         "Description": "ENVISAT",
         "Code": "ENVISAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -77,16 +88,21 @@
         ]
       },
       "data": {
-        "Name": "Sentinel",
+        "Name": "Sentinel-1",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2014
+          }
+        ],
         "Description": "Sentinel",
         "Code": "Sentinel",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TerraSAR-X",
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TerraSARX",
       "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
       "acl": {
         "owners": [
@@ -106,15 +122,20 @@
       },
       "data": {
         "Name": "TerraSAR-X",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2007
+          }
+        ],
         "Description": "TerraSAR-X",
-        "Code": "TerraSAR-X",
+        "Code": "TerraSARX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TanDEM-X",
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TanDEMX",
       "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
       "acl": {
         "owners": [
@@ -134,11 +155,16 @@
       },
       "data": {
         "Name": "TanDEM-X",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2010
+          }
+        ],
         "Description": "TanDEM-X",
-        "Code": "TanDEM-X",
+        "Code": "TanDEMX",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -162,11 +188,16 @@
       },
       "data": {
         "Name": "COSMO-SkyMed",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2007
+          }
+        ],
         "Description": "COSMO-SkyMed",
         "Code": "COSMOSkyMed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -190,11 +221,16 @@
       },
       "data": {
         "Name": "COSMO-SkyMed Second Generation",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2019
+          }
+        ],
         "Description": "COSMO-SkyMed Second Generation",
         "Code": "COSMOSkyMedSecondGeneration",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -218,11 +254,16 @@
       },
       "data": {
         "Name": "ALOS",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2006
+          }
+        ],
         "Description": "ALOS",
         "Code": "ALOS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -246,11 +287,17 @@
       },
       "data": {
         "Name": "ERS",
+        "OperationalPeriod": [
+          {
+            "EndYear": 2011,
+            "StartYear": 1991
+          }
+        ],
         "Description": "ERS",
         "Code": "ERS",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -274,11 +321,16 @@
       },
       "data": {
         "Name": "KOMPSAT",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2013
+          }
+        ],
         "Description": "KOMPSAT",
         "Code": "KOMPSAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     },
     {
@@ -302,11 +354,16 @@
       },
       "data": {
         "Name": "RISAT",
+        "OperationalPeriod": [
+          {
+            "StartYear": 2009
+          }
+        ],
         "Description": "RISAT",
         "Code": "RISAT",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.",
-        "CommitDate": "2022-05-10T09:23:26+02:00"
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.",
+        "CommitDate": "2022-05-10T17:01:34+08:00"
       }
     }
   ]
