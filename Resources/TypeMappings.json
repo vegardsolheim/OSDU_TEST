@@ -103,6 +103,14 @@
     "AliasName": "PPDM List Name",
     "OSDU": "OperatingEnvironment"
   },
+  "Organisation Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "OrganisationType"
+  },
+  "Organization Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "OrganisationType"
+  },
   "Play Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "PlayType"
@@ -130,6 +138,10 @@
   "Quantitative Accuracy Band": {
     "AliasName": "PPDM List Name",
     "OSDU": "QuantitativeAccuracyBand"
+  },
+  "R_BA_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "OrganisationType"
   },
   "R_CONT_PROVISION_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -168,6 +180,10 @@
     "OSDU": "DataRuleDimensionType"
   },
   "R_SEIS_PROC_PARM": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "ProcessingParameterType"
+  },
+  "R_SEIS_PROC_PARM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
   },

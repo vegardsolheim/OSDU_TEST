@@ -10,6 +10,7 @@ import pathlib
 import urllib
 import fnmatch
 import argparse
+import warnings
 from Resources.OSDU.UnitOfMeasureConfiguration.UoMConfigurations import UoMConfigurations
 from typing import Union, Tuple
 
@@ -385,8 +386,11 @@ class OrderManifestForReferentialIntegrity(object):
 
 class OsduSpellChecker(object):
     SYMBOLS = [',', '.', ';', '[', ']', '{', '}', '(', ')', '-', '_', '°', '&', '@', '#', '/', '|', '\\', '!', '+', '$',
-               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^']
+               "'", '"', '=', '<', '>', '?', ':', '%', '*', '“', '”', '…', '–', '~', '^', '’', '‘']
     GUID = '[a-fA-F0-9]{8}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{4}-[a-fA-F0-9]{12}'
+    KNOWN_MISTAKES = {'DataRuleDimensionType': ['dimentsions'],
+                      'ResourceLifecycleStatus': ['recieved'],
+                      'LogCurveType': ['reciever', 'receiverd']}
 
     def __init__(self):
         self.is_guid_f = re.compile(self.GUID)
@@ -418,7 +422,18 @@ class OsduSpellChecker(object):
             for word in words:
                 split_words.extend(OsduSpellChecker.__camel_case_split(word))
             errors = self.spell.unknown(split_words)
+            errors = self.__filter_known_errors(errors)
             self.word_list.update(errors)
+        return errors
+
+    def __filter_known_errors(self, errors: set) -> set:
+        if not errors:
+            return errors
+        for k, known_errors in self.KNOWN_MISTAKES.items():
+            if self.context.startswith(k):
+                for ke in known_errors:
+                    if ke in errors:
+                        errors.remove(ke)
         return errors
 
     def __is_guid(self, text: str) -> bool:
@@ -793,9 +808,12 @@ class PPDMWorkbook(object):
     def __add_change_log(value, key: str, record: dict):
         upd = record.get(Constants.CHANGE_LOG, {})
         value = value.date().isoformat() if isinstance(value, datetime.datetime) else value
-        value = value.replace('\n', '<br>')
-        upd[key] = value
-        record[Constants.CHANGE_LOG] = upd
+        if isinstance(value, str):
+            value = value.replace('\n', '<br>')
+            upd[key] = value
+            record[Constants.CHANGE_LOG] = upd
+        else:
+            print(f'Error in date parsing: {record.get(Constants.SYS_ID, "error-id")}')
 
 
 class IntegrityTest(object):
@@ -1045,6 +1063,7 @@ class ManifestGenerator(object):
                 d[Constants.MANIFEST] = m_file
                 continue
             if d and Constants.PATH in d:
+                warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
                 print(f'Reading {os.path.basename(d[Constants.PATH])}...')
                 path = d[Constants.PATH]
                 reader = WorkbookReader(path,
@@ -1786,16 +1805,20 @@ class GitScanner(object):
         self.repo = Repo()
         print('Generating commit SHA look-up.')
         self.commit_lut = self.__make_sha_look_up()
-        print('Scanning repository', end='')
+        print('Scanning repository')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
         self.untracked_or_uncommitted = False
         self.active_branch = self.repo.active_branch
         self.uncommitted = [item.a_path for item in self.repo.index.diff(None)]
+        count = 0
         for (_path, _stage), entry in self.repo.index.entries.items():
             folder, workbook = self.__get_folder_and_workbook(_path)
             if folder and workbook:
                 if workbook not in Constants.EXCLUDED_WORKBOOKS:
                     print('.', end='')
+                    count += 1
+                    if count % 50 == 0:
+                        print('')
                     sys.stdout.flush()
                     data = self.data.get(workbook, dict())
                     data[folder] = {}
