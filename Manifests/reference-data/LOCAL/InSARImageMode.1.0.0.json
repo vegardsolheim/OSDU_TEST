@@ -53,8 +53,8 @@
         "Description": "An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area.\n",
         "Code": "Spotlight",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 4997fea4.",
-        "CommitDate": "2022-05-09T16:24:23+08:00"
+        "Source": "Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.",
+        "CommitDate": "2022-05-10T07:43:13+02:00"
       }
     },
     {

@@ -4602,14 +4602,14 @@
       },
       "data": {
         "Name": "InSARApplication",
-        "Description": "Enter a meaningful description for InSARApplication.",
+        "Description": "The primary business application of the InSAR data set",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARApplication.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--InSARApplication:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -4639,20 +4639,20 @@
       },
       "data": {
         "Name": "InSARFrequencyBand",
-        "Description": "Enter a meaningful description for InSARFrequencyBand.",
+        "Description": "The reference value type defining the frequency band of the radar used for the image acquisition",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARFrequencyBand.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -4676,14 +4676,14 @@
       },
       "data": {
         "Name": "InSARImageMode",
-        "Description": "Enter a meaningful description for InSARImageMode.",
+        "Description": "The reference value type defining the radar imaging mode utilised for image acquisition",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARImageMode.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--InSARImageMode:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -4713,20 +4713,20 @@
       },
       "data": {
         "Name": "InSARPolarisation",
-        "Description": "Enter a meaningful description for InSARPolarisation.",
+        "Description": "the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARPolarisation.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--InSARPolarisation:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "FIXED"
       }
     },
     {
@@ -4750,51 +4750,14 @@
       },
       "data": {
         "Name": "InSARProcessingType",
-        "Description": "Enter a meaningful description for InSARProcessingType.",
+        "Description": "Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARProcessingType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--InSARProcessingType:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "LOCAL"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:type--Type:InSARWavelength",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "InSARWavelength",
-        "Description": "Enter a meaningful description for InSARWavelength.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/InSARWavelength.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--InSARWavelength:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -7378,20 +7341,20 @@
       },
       "data": {
         "Name": "SatelliteGeometry",
-        "Description": "Enter a meaningful description for SatelliteGeometry.",
+        "Description": "the reference value type defining the orbit or flight direction of the satellite over the image area",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SatelliteGeometry.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--SatelliteGeometry:1.0.0",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "OSDU"
         ],
         "NaturalKeys": [
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -7428,7 +7391,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "OPEN"
+        "GovernanceModel": "LOCAL"
       }
     },
     {
