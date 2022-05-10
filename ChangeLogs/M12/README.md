@@ -362,6 +362,7 @@ One new value was added: `lines`. It supports counting the number of lines in a 
 * **ObligationType** — reference values are now sourced from PPDM. Value definitions/descriptions have been updated.
 * **OrganisationType**  — reference values are now sourced from PPDM. Details can be found in [ChangesAfter-2022-03-18](ChangesAfter-2022-03-18.md#osduwksreference-data-organisationtype100).
 * **PlayType** — reference values are now sourced from PPDM. Details can be found in [ChangesAfter-2022-03-18](ChangesAfter-2022-03-18.md#osduwksreference-data-playtype100).
+* **ProcessingParameterType** — reference values are now sourced from PPDM.
 * **ProspectType** — reference values are now sourced from PPDM. Some codes were deprecated and standard values were 
   added. Details can be found in 
   [ChangesAfter-2022-03-28](ChangesAfter-2022-03-18.md#osduwksreference-data-prospecttype100).
