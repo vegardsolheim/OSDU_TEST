@@ -1,0 +1,313 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:RADARSAT",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RADARSAT",
+        "Description": "RADARSAT ",
+        "Code": "RADARSAT",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:ENVISAT",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ENVISAT",
+        "Description": "ENVISAT",
+        "Code": "ENVISAT",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:Sentinel",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sentinel",
+        "Description": "Sentinel",
+        "Code": "Sentinel",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TerraSAR-X",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TerraSAR-X",
+        "Description": "TerraSAR-X",
+        "Code": "TerraSAR-X",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:TanDEM-X",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "TanDEM-X",
+        "Description": "TanDEM-X",
+        "Code": "TanDEM-X",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:COSMOSkyMed",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COSMO-SkyMed",
+        "Description": "COSMO-SkyMed",
+        "Code": "COSMOSkyMed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:COSMOSkyMedSecondGeneration",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "COSMO-SkyMed Second Generation",
+        "Description": "COSMO-SkyMed Second Generation",
+        "Code": "COSMOSkyMedSecondGeneration",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:ALOS",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ALOS",
+        "Description": "ALOS",
+        "Code": "ALOS",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:ERS",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ERS",
+        "Description": "ERS",
+        "Code": "ERS",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:KOMPSAT",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KOMPSAT",
+        "Description": "KOMPSAT",
+        "Code": "KOMPSAT",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SatelliteMission:RISAT",
+      "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RISAT",
+        "Description": "RISAT",
+        "Code": "RISAT",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    }
+  ]
+}

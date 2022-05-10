@@ -1,0 +1,313 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:P",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "P",
+        "Description": "230MHz-1GHz",
+        "Code": "P",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:L",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "L",
+        "Description": "1-2 GHz",
+        "Code": "L",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:S",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "S",
+        "Description": "2-4 GHz",
+        "Code": "S",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:C",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "C",
+        "Description": "4 - 8 GHz",
+        "Code": "C",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:X",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "X",
+        "Description": "8 - 12.5 GHz",
+        "Code": "X",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:Ku",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ku",
+        "Description": "12.5-18 GHz",
+        "Code": "Ku",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:K",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "K",
+        "Description": "18-26.5 GHz",
+        "Code": "K",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:Ka",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ka",
+        "Description": "26.5-40 GHz",
+        "Code": "Ka",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:V",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "V",
+        "Description": "40-75 GHz",
+        "Code": "V",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:W",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "W",
+        "Description": "75-110 GHz",
+        "Code": "W",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--InSARFrequencyBand:Millimeter",
+      "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Millimeter",
+        "Description": "110-300 GHz",
+        "Code": "Millimeter",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.",
+        "CommitDate": "2022-05-09T16:24:23+08:00"
+      }
+    }
+  ]
+}
