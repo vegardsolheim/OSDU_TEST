@@ -117,8 +117,6 @@ class "ProcessedInSAR" <<work-product-component>>
    "ProcessedInSAR" --> "1" "InSARApplication" : "ApplicationID"
    class "SatelliteMission" <<reference-data>>
    "ProcessedInSAR" --> "1" "SatelliteMission" : "SatelliteMissionID"
-   class "InSARWavelength" <<reference-data>>
-   "ProcessedInSAR" --> "1" "InSARWavelength" : "WavelengthID"
    class "InSARFrequencyBand" <<reference-data>>
    "ProcessedInSAR" --> "1" "InSARFrequencyBand" : "FrequencyBandID"
    class "SatelliteGeometry" <<reference-data>>

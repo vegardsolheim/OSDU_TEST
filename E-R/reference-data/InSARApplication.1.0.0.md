@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# InSARApplication [Status: Pending]
-Enter a meaningful description for InSARApplication.
+# InSARApplication [Status: Accepted]
+The primary business application of the InSAR data set
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARApplication:1.0.0`
-* Governance Authorities: SomeAuthority
+* Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook InSARApplication.1.0.0.xlsx](../../Proposals/reference-data/InSARApplication.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema InSARApplication.1.0.0.json](../../Authoring/reference-data/InSARApplication.1.0.0.json)

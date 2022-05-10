@@ -3,11 +3,11 @@
 
 [[_TOC_]]
 
-# InSARPolarisation [Status: Pending]
-Enter a meaningful description for InSARPolarisation.
+# InSARPolarisation [Status: Accepted]
+the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARPolarisation:1.0.0`
-* Governance Authorities: SomeAuthority
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook InSARPolarisation.1.0.0.xlsx](../../Proposals/reference-data/InSARPolarisation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema InSARPolarisation.1.0.0.json](../../Authoring/reference-data/InSARPolarisation.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARPolarisation.1.0.0.json](../../Generated/reference-data/InSARPolarisation.1.0.0.json)
@@ -96,7 +96,7 @@ Enter a meaningful description for InSARPolarisation.
 # Reference Values for InSARPolarisation.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
+* Governance: FIXED
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 

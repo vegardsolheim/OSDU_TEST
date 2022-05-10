@@ -53,12 +53,12 @@
           "description": "Name of the individual satellite belonging to the Satellite Mission. (See data.SatelliteMissionID.)\nExamples include: RADARSAT-1, SENTINEL-1C,  SENTINEL-1B, COSMO-4, CSG-3, KOMPSAT-6, RISAT-2B",
           "example": "Sentinel-1C"
         },
-        "WavelengthID": {
-          "type": "string",
+        "Wavelength": {
+          "type": "number",
           "title": "Wavelength",
-          "description": "The wavelength of the satellite. This is related to the Frequency Band property. (See data.FrequencyBandID.) Examples include: 150-300, 75-150, 37.5-75",
-          "x-osdu-frame-of-reference": "UOM:length",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-InSARWavelength:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "description": "The wavelength of the radar. This is related to the Frequency Band property (see data.FrequencyBandID). Examples include: 37.5, 50.5, 75",
+          "example": 37.5,
+          "x-osdu-frame-of-reference": "UOM:length"
         },
         "FrequencyBandID": {
           "type": "string",

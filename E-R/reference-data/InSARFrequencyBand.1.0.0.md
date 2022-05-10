@@ -3,11 +3,11 @@
 
 [[_TOC_]]
 
-# InSARFrequencyBand [Status: Pending]
-Enter a meaningful description for InSARFrequencyBand.
+# InSARFrequencyBand [Status: Accepted]
+The reference value type defining the frequency band of the radar used for the image acquisition
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARFrequencyBand:1.0.0`
-* Governance Authorities: SomeAuthority
-* Reference value type, governance model: LOCAL
+* Governance Authorities: OSDU
+* Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook InSARFrequencyBand.1.0.0.xlsx](../../Proposals/reference-data/InSARFrequencyBand.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema InSARFrequencyBand.1.0.0.json](../../Authoring/reference-data/InSARFrequencyBand.1.0.0.json)
 * Link to &rarr; [Generated Schema InSARFrequencyBand.1.0.0.json](../../Generated/reference-data/InSARFrequencyBand.1.0.0.json)
@@ -96,7 +96,7 @@ Enter a meaningful description for InSARFrequencyBand.
 # Reference Values for InSARFrequencyBand.1.0.0
 
 * Status: Authoring
-* Governance: LOCAL
+* Governance: FIXED
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 

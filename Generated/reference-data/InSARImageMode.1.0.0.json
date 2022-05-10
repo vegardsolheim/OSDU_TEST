@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--InSARImageMode:1.0.0",
   "title": "InSARImageMode",
-  "description": "Enter a meaningful description for InSARImageMode.",
+  "description": "The reference value type defining the radar imaging mode utilised for image acquisition",
   "type": "object",
   "properties": {
     "id": {
@@ -119,10 +119,10 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-model": "LOCAL",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

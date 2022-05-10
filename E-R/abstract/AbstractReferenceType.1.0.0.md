@@ -120,7 +120,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [InSARImageMode.1.0.0](../reference-data/InSARImageMode.1.0.0.md) | allOf | one |  |
 | Included by | [InSARPolarisation.1.0.0](../reference-data/InSARPolarisation.1.0.0.md) | allOf | one |  |
 | Included by | [InSARProcessingType.1.0.0](../reference-data/InSARProcessingType.1.0.0.md) | allOf | one |  |
-| Included by | [InSARWavelength.1.0.0](../reference-data/InSARWavelength.1.0.0.md) | allOf | one |  |
 | Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |

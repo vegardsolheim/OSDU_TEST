@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# InSARImageMode [Status: Pending]
-Enter a meaningful description for InSARImageMode.
+# InSARImageMode [Status: Accepted]
+The reference value type defining the radar imaging mode utilised for image acquisition
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARImageMode:1.0.0`
-* Governance Authorities: SomeAuthority
+* Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook InSARImageMode.1.0.0.xlsx](../../Proposals/reference-data/InSARImageMode.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema InSARImageMode.1.0.0.json](../../Authoring/reference-data/InSARImageMode.1.0.0.json)
@@ -103,7 +103,7 @@ Enter a meaningful description for InSARImageMode.
 |`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
 |ScanSAR|ScanSAR|ScanSAR|An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.|OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.|2022-05-10T07:43:13+02:00|
-|Spotlight|Spotlight|Spotlight|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area. |OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Spotlight|Spotlight|Spotlight|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area. |OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.|2022-05-10T07:43:13+02:00|
 |Stripmap|Stripmap|Stripmap|An imaging mode where the radar has fixed pointing direction and creates a continuous image over the flight line of the satellite. Typically medium resolution|OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.|2022-05-10T07:43:13+02:00|
 
 

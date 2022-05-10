@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--InSARProcessingType:1.0.0",
   "title": "InSARProcessingType",
-  "description": "Enter a meaningful description for InSARProcessingType.",
+  "description": "Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired",
   "type": "object",
   "properties": {
     "id": {
@@ -119,10 +119,10 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
-  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "OPEN",
   "x-osdu-governance-authorities": [
-    "SomeAuthority"
+    "OSDU"
   ],
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {

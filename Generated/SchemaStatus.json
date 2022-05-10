@@ -207,7 +207,6 @@
   "osdu:wks:reference-data--InSARImageMode:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--InSARPolarisation:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--InSARProcessingType:1.0.0": "DEVELOPMENT",
-  "osdu:wks:reference-data--InSARWavelength:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--IndexableElement:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--InterpolationMethod:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--KDirectionType:1.0.0": "DEVELOPMENT",

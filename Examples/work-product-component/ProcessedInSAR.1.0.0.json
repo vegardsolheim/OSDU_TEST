@@ -32,6 +32,16 @@
   "meta": [
     {
       "kind": "Unit",
+      "name": "m",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "propertyNames": [
+        "Wavelength",
+        "GroundResolution"
+      ]
+    },
+    {
+      "kind": "Unit",
       "name": "m2",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m2\",\"baseMeasurement\":{\"ancestry\":\"L2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m2:",
@@ -55,15 +65,6 @@
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
         "IncidenceAngle"
-      ]
-    },
-    {
-      "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-      "propertyNames": [
-        "GroundResolution"
       ]
     },
     {
@@ -307,7 +308,7 @@
     "ReferenceIdentifier": "R-001",
     "SatelliteMissionID": "namespace:reference-data--SatelliteMission:Sentinel:",
     "SatelliteName": "Sentinel-1C",
-    "WavelengthID": "namespace:reference-data--InSARWavelength:Microwaves%20%28P%20Band%20Frequency%29:",
+    "Wavelength": 37.5,
     "FrequencyBandID": "namespace:reference-data--InSARFrequencyBand:X:",
     "SatelliteGeometryID": "namespace:reference-data--SatelliteGeometry:Ascending:",
     "ImagingModeID": "namespace:reference-data--InSARImageMode:ScanSAR:",
