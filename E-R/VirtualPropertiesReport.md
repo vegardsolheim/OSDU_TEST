@@ -67,6 +67,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0](master-data/Seismic3DInterpretationSet.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0](master-data/SeismicAcquisitionSurvey.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
+|&rarr; [osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0](master-data/SeismicAcquisitionSurvey.1.2.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.0.0](master-data/SeismicProcessingProject.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SeismicProcessingProject:1.1.0](master-data/SeismicProcessingProject.1.1.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
