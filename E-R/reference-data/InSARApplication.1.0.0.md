@@ -93,6 +93,31 @@ Enter a meaningful description for InSARApplication.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for InSARApplication.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 10 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|Biomass|Biomass|Biomass Estimation|Biomass |Biomass Estimation|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|CCS|CCS|CCS Storage Monitoring|CCS|CCS Storage Monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|Geomorphology|Geomorphology|Geomorphology|Geomorphology|Geomorphology|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|IceFlow|IceFlow|Ice flow|Ice flows|Ice flow|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|Injection|Injection|Oil &amp; Gas Field Injection|Injection|Oil &amp; Gas Field Injection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|ShipDetection|ShipDetection|Ship Detection|Ships|Ship Detection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|Tectonic|Tectonic|Tectonic|Tectonics|Tectonic|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation Monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|Volcanology|Volcanology|Volcanology|Volcanology|Volcanology|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing |Wellbore Casing Failure|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # InSARApplication.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

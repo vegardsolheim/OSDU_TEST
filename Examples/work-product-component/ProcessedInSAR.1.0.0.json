@@ -307,7 +307,7 @@
     "ReferenceIdentifier": "R-001",
     "SatelliteMissionID": "namespace:reference-data--SatelliteMission:Sentinel:",
     "SatelliteName": "Sentinel-1C",
-    "WavelengthID": "namespace:reference-data--InSARWavelength:SomeUniqueInSARWavelengthID:",
+    "WavelengthID": "namespace:reference-data--InSARWavelength:Microwaves%20%28P%20Band%20Frequency%29:",
     "FrequencyBandID": "namespace:reference-data--InSARFrequencyBand:X:",
     "SatelliteGeometryID": "namespace:reference-data--SatelliteGeometry:Ascending:",
     "ImagingModeID": "namespace:reference-data--InSARImageMode:ScanSAR:",

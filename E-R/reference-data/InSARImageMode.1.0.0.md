@@ -93,6 +93,24 @@ Enter a meaningful description for InSARImageMode.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for InSARImageMode.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--InSARImageMode:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ScanSAR|ScanSAR|ScanSAR|An imaging mode which collects adjacent, slightly overlapping coverage at different ranges and then processes these into one image or scene. Typically low resolution and wide image area.|OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.|2022-05-10T07:43:13+02:00|
+|Spotlight|Spotlight|Spotlight|An imaging mode where the he radar beam is steered to increase the illumination time over the required scene area. Typically high resolution and smaller image area. |OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Stripmap|Stripmap|Stripmap|An imaging mode where the radar has fixed pointing direction and creates a continuous image over the flight line of the satellite. Typically medium resolution|OSDU|Workbook Authoring/InSARImageMode.1.0.0.xlsx; commit SHA 5648a1ed.|2022-05-10T07:43:13+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # InSARImageMode.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

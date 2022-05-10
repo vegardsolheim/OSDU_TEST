@@ -96,6 +96,32 @@ The reference value type defining the satellite mission and the operational peri
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SatelliteMission.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|ALOS|ALOS|ALOS|ALOS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|COSMO-SkyMed Second Generation|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|COSMOSkyMed|COSMOSkyMed|COSMO-SkyMed|COSMO-SkyMed|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|ENVISAT|ENVISAT|ENVISAT|ENVISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|ERS|ERS|ERS|ERS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|KOMPSAT|KOMPSAT|KOMPSAT|KOMPSAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|RADARSAT|RADARSAT|RADARSAT|RADARSAT |OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|RISAT|RISAT|RISAT|RISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Sentinel|Sentinel|Sentinel|Sentinel|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|TanDEM-X|TanDEM-X|TanDEM-X|TanDEM-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|TerraSAR-X|TerraSAR-X|TerraSAR-X|TerraSAR-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SatelliteMission.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

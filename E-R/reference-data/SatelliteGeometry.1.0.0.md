@@ -93,6 +93,24 @@ Enter a meaningful description for SatelliteGeometry.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SatelliteGeometry.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Ascending|Ascending|Ascending|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Descending|Descending|Descending|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4fc404e9.|2022-05-10T07:56:06+02:00|
+|GeoStationary|GeoStationary|GeoStationary|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SatelliteGeometry.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

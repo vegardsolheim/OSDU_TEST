@@ -93,6 +93,32 @@ Enter a meaningful description for InSARWavelength.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for InSARWavelength.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--InSARWavelength:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Microwaves%20%28C%20Band%20Frequency%29|Microwaves (C Band Frequency)|Microwaves (C Band Frequency)|37.5-75mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28K%20Band%20Frequency%29|Microwaves (K Band Frequency)|Microwaves (K Band Frequency)|11.3-16.7mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28Ka%20Band%20Frequency%29|Microwaves (Ka Band Frequency)|Microwaves (Ka Band Frequency)|7.5-11.3mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28Ku%20Band%20Frequency%29|Microwaves (Ku Band Frequency)|Microwaves (Ku Band Frequency)|16.7-24mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28L%20Band%20Frequency%29|Microwaves (L Band Frequency)|Microwaves (L Band Frequency)|150-300 mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28P%20Band%20Frequency%29|Microwaves (P Band Frequency)|Microwaves (P Band Frequency)|300-1300mm|OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28S%20Band%20Frequency%29|Microwaves (S Band Frequency)|Microwaves (S Band Frequency)|75-150mm|OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Microwaves%20%28X%20Band%20Frequency%29|Microwaves (X Band Frequency)|Microwaves (X Band Frequency)|24-37.5mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Millimeter%20waves%20%28Millimeter%20Band%20Frequency%29|Millimeter waves (Millimeter Band Frequency)|Millimeter waves (Millimeter Band Frequency)|1.0-2.73mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 23535745.|2022-05-10T07:49:27+02:00|
+|Millimeter%20waves%20%28V%20Band%20Frequency%29|Millimeter waves (V Band Frequency)|Millimeter waves (V Band Frequency)|4.0-7.5mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Millimeter%20waves%20%28W%20Band%20Frequency%29|Millimeter waves (W Band Frequency)|Millimeter waves (W Band Frequency)|2.73-4.0mm |OSDU|Workbook Authoring/InSARWavelength.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # InSARWavelength.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

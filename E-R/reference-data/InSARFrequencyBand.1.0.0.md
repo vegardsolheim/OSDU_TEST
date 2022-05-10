@@ -93,6 +93,32 @@ Enter a meaningful description for InSARFrequencyBand.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for InSARFrequencyBand.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 11 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|C|C|C|4 - 8 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Ka|Ka|Ka|26.5-40 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Ku|Ku|Ku|12.5-18 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|K|K|K|18-26.5 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|L|L|L|1-2 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|Millimeter|Millimeter|Millimeter|110-300 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|P|P|P|230MHz-1GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|S|S|S|2-4 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|V|V|V|40-75 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|W|W|W|75-110 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+|X|X|X|8 - 12.5 GHz|OSDU|Workbook Authoring/InSARFrequencyBand.1.0.0.xlsx; commit SHA 4997fea4.|2022-05-09T16:24:23+08:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # InSARFrequencyBand.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
