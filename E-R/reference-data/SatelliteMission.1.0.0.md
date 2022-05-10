@@ -103,19 +103,19 @@ The reference value type defining the satellite mission and the operational peri
 * The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|ALOS|ALOS|ALOS|ALOS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|COSMO-SkyMed Second Generation|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|COSMOSkyMed|COSMOSkyMed|COSMO-SkyMed|COSMO-SkyMed|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|ENVISAT|ENVISAT|ENVISAT|ENVISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|ERS|ERS|ERS|ERS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|KOMPSAT|KOMPSAT|KOMPSAT|KOMPSAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|RADARSAT|RADARSAT|RADARSAT|RADARSAT |OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|RISAT|RISAT|RISAT|RISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|Sentinel|Sentinel|Sentinel|Sentinel|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|TanDEM-X|TanDEM-X|TanDEM-X|TanDEM-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
-|TerraSAR-X|TerraSAR-X|TerraSAR-X|TerraSAR-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA 9bdf253a.|2022-05-10T09:23:26+02:00|
+|`id` with prefix `namespace:reference-data--SatelliteMission:`|Code|Name|OperationalPeriod[].StartYear|Description|AttributionAuthority|Source|CommitDate|OperationalPeriod[].EndYear|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ALOS|ALOS|ALOS|2006|ALOS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|COSMOSkyMedSecondGeneration|COSMOSkyMedSecondGeneration|COSMO-SkyMed Second Generation|2019|COSMO-SkyMed Second Generation|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|COSMOSkyMed|COSMOSkyMed|COSMO-SkyMed|2007|COSMO-SkyMed|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|ENVISAT|ENVISAT|ENVISAT|2002|ENVISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|2012|
+|ERS|ERS|ERS|1991|ERS|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|2011|
+|KOMPSAT|KOMPSAT|KOMPSAT|2013|KOMPSAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|RADARSAT|RADARSAT|RADARSAT|1995|RADARSAT |OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|RISAT|RISAT|RISAT|2009|RISAT|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|Sentinel|Sentinel|Sentinel-1|2014|Sentinel|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|TanDEMX|TanDEMX|TanDEM-X|2010|TanDEM-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
+|TerraSARX|TerraSARX|TerraSAR-X|2007|TerraSAR-X|OSDU|Workbook Authoring/SatelliteMission.1.0.0.xlsx; commit SHA c0f39116.|2022-05-10T17:01:34+08:00|None|
 
 
  

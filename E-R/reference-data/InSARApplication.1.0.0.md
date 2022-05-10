@@ -102,14 +102,14 @@ The primary business application of the InSAR data set
 
 |`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Biomass|Biomass|Biomass Estimation|Biomass |Biomass Estimation|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
-|CCS|CCS|CCS Storage Monitoring|CCS|CCS Storage Monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|Biomass|Biomass|Biomass Estimation|Biomass |Biomass estimation|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.|2022-05-10T16:42:42+08:00|
+|CCS|CCS|CCS Monitoring|CO2 Injection|CCS and CO2 injection monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.|2022-05-10T16:42:42+08:00|
 |Geomorphology|Geomorphology|Geomorphology|Geomorphology|Geomorphology|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
 |IceFlow|IceFlow|Ice flow|Ice flows|Ice flow|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
-|Injection|Injection|Oil &amp; Gas Field Injection|Injection|Oil &amp; Gas Field Injection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
-|ShipDetection|ShipDetection|Ship Detection|Ships|Ship Detection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|OilAndGas|OilAndGas|Oil &amp; Gas Field Injection|Injection|Oil &amp; Gas field injection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.|2022-05-10T16:42:42+08:00|
+|ShipDetection|ShipDetection|Ship Detection|Ships|Ship detection|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.|2022-05-10T16:42:42+08:00|
 |Tectonic|Tectonic|Tectonic|Tectonics|Tectonic|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
-|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation Monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
+|VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation monitoring|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA ab967183.|2022-05-10T16:42:42+08:00|
 |Volcanology|Volcanology|Volcanology|Volcanology|Volcanology|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
 |WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing |Wellbore Casing Failure|OSDU|Workbook Authoring/InSARApplication.1.0.0.xlsx; commit SHA 58634dbc.|2022-05-02T11:55:22+08:00|
 
