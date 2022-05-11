@@ -97,14 +97,16 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
 
 * Status: Authoring
 * Governance: OPEN
-* The table below shows all 6 values in the reference-values repository's manifest.
+* The table below shows all 8 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--CorePreservationType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |ClingWrap|ClingWrap|Cling-wrap|Core wrapped in plastic or cling wrap|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Cryogenic|Cryogenic|Cryogenic|Core is maintained at a freezing condition typically for saturated fluids.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 |FoamInjected|FoamInjected|Foam-injected|Core injected with foam|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 |Gypsum|Gypsum|Gypsum|Core injected with Gypsum.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|MineralOil|MineralOil|Mineral Oil|Preserved in mineral oil typically for shale samples reserved for rock mechanics|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 |ResinCoated|ResinCoated|Resin-coated|Core coated in resin|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 |Standard|Standard|Standard |Non-preserved, standard core.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
 |WaxSealed|WaxSealed|Wax-sealed|Core sealed in wax, either with or without inner barrel.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
