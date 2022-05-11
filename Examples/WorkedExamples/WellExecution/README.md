@@ -54,6 +54,35 @@ than being stored in the Operations Report directly.
 > referencing the customer, stewarding company and team, total authorized costs and target days should be associated 
 > with the WellActivity object.
 
+```json
+{
+  "data": {
+   "StartDateTime": "2020-01-22T06:00:00.00Z",
+    "EndDateTime": "2020-02-23T00:00:00.00Z",
+    "WellboreID": "namespace:master-data--Wellbore:123456:",
+    "WellAlias": {
+      "Identifier": "MN_ABC_2",
+      "Description": "GSK",
+      "Authority": "Mobil Producing KMM"
+    },
+     "WellboreAlias": [
+      {
+        "Identifier": "MN_ABC_2.1",
+        "Description": "GSK",
+        "Authority": "Mobil Production KMM"
+      }
+     ],
+    "Customer": "DC",
+    "StewardingCompany": "DC",
+    "StewardingCompanyTeam": "KMM",
+    "TotalCost": 32967,
+    "TotalDays": 5.98,
+    "TotalNPT": 0.00,
+    "CostDay": 2945,
+  }
+}
+```
+
 [Back to TOC](#TOC)
 
 ## Status Info
@@ -61,6 +90,23 @@ than being stored in the Operations Report directly.
 Status Info contains information related to the overall period that the report covers. Start and end depths, report
 summary and anticipated activity for the next report period, personnel counts and key contacts, and other status summary
 information goes here.
+
+```json
+{
+"data": {
+"StatusInfo": 
+{
+"StatusDateTime": "2020-01-22T06:00:00.00Z",
+"Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
+"Forecast24Hr": "Continue GSK well plug installation procedure.",
+"Rig": "Slickline Unit",
+"ElapsedTimeStart": 2.00,
+"Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234",
+ }
+}
+}
+```
+
 
 [Back to TOC](#TOC)
 
@@ -76,6 +122,83 @@ object is definitely NOT restricted to just drilling operations.
 
 > **_NOTE:_** Proprietary activity codes specific to a given operator may be cross-referenced to individual activity 
 > entries using the ProprietaryActivityCode object.
+
+```json
+{
+"data": {
+"DrillActivity": [
+{
+   "StartDateTime": "2020-01-22T06:00:00.00Z",
+   "EndDateTime": "2020-01-22T08:00:00.00Z",
+   "Duration": "2020-02-22T02:00:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L6:",
+   "IsProductive": true,
+   "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video.",
+},
+
+{
+   "StartDateTime": "2020-01-22T08:00:00.00Z",
+   "EndDateTime": "2020-01-22T10:45:00.00Z",
+   "Duration": "2020-02-22T02:75:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L?:",
+   "IsProductive": true,
+   "Comments": "Waited on surfer on other operations.",
+},
+{
+   "StartDateTime": "2020-01-22T10:45:00.00Z",
+   "EndDateTime": "2020-01-22T11:30:00.00Z",
+   "Duration": "2020-02-22T00:45:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L6:",
+   "IsProductive": true,
+   "Comments": "Personnel transited from AA to CC via BB. ",
+},
+{
+   "StartDateTime": "2020-01-22T11:30:00.00Z",
+   "EndDateTime": "2020-01-22T11:45:00.00Z",
+   "Duration": "2020-02-22T00:15:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L?:",
+   "IsProductive": true,
+   "Comments": "Held tool box talk. ",
+},
+
+{
+   "StartDateTime": "2020-01-22T11:45:00.00Z",
+   "EndDateTime": "2020-01-22T15:45:00.00Z",
+   "Duration": "2020-02-22T04:00:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L?:",
+   "IsProductive": true,
+   "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP=150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool 		OD 		Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft). ",
+},
+
+{
+   "StartDateTime": "2020-01-22T15:45:00.00Z",
+   "EndDateTime": "2020-01-22T16:45:00.00Z",
+   "Duration": "2020-02-22T01:00:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L?:",
+   "IsProductive": true,
+   "Comments": "RIH w/2.25” gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. ",
+},
+{
+   "StartDateTime": "2020-01-22T16:45:00.00Z",
+   "EndDateTime": "2020-01-22T18:00:00.00Z",
+   "Duration": "2020-02-22T01:00:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L6:",
+   "IsProductive": true,
+   "Comments": "Personnel transited from CC to AA via BB." ,
+},
+{
+   "StartDateTime": "2020-01-22T18:00:00.00Z",
+   "EndDateTime": "2020-01-22T06:00:00.00Z",
+   "Duration": "2020-02-22T01:00:00.00Z",
+   "ActivityCodeID": "namespace:reference-data--ActivityCode:L?:",
+   "IsProductive": true,
+   "Comments": "Shutdown for night. ",
+},
+]
+}
+}
+```
+
 
 [Back to TOC](#TOC)
 
@@ -107,6 +230,29 @@ While high-level personnel data is captured on the StatusInfo object, some organ
 headcounts and hours by organization or by service type. The Personnel object allows for this more detailed capture of
 personnel info.
 
+```json
+{
+"data": {
+"Personnel": [
+      {
+        "OrganizationID": "namespace:master-data--Organisation:1:",
+        "HeadCount": 1,
+        "TotalTime": 0.00,
+        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Harry - Days Offshore - 21 Service"
+      },
+      {
+        "OrganizationID": "namespace:master-data--Organisation:2:",
+        "HeadCount": 4,
+        "TotalTime": 0.00,
+        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Slickline - Days Offshore: 10"
+      }
+    ],
+}
+}
+```
+
 [Back to TOC](#TOC)
 
 ## Job Contact
@@ -114,6 +260,26 @@ personnel info.
 Some organizations capture contact information for key personnel on site and include this detail on an Operations Report
 so that the information is on hand should these contacts need to be reached by phone or email. This information may be
 captured in the Job Contact object.
+
+ ```json
+{
+"data": {
+"JobContact": [
+      {
+        "PhoneNumber": "1-222-555-7777",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:Well Operations Supt:",
+        "Name": "Benson"
+      },
+      {
+        "PhoneNumber": "1-222-555-8888",
+        "RoleTypeID": "namespace:reference-data--ContactRoleType:Wells Engineer:",
+        "Name": "Stephen"
+      }
+    ],
+}
+}
+```
+
 
 [Back to TOC](#TOC)
 
@@ -162,6 +328,19 @@ The Cost object is used to capture daily one-off and recurring costs for an oper
 The HSE object is used to track key safety statistics, operating pressures, and inspection and safety meeting dates. It
 is used to track Incident Free days, but is NOT for capturing details of a safety incident; for this, the Incident
 object should be used.
+
+```json
+{
+"data": {
+"HSE": [
+      {
+        "Comments": "Safety Topic: Exercise",
+      }
+    ],
+}
+}
+```
+
 
 [Back to TOC](#TOC)
 
