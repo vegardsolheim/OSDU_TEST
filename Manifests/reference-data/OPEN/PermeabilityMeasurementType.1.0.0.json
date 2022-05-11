@@ -27,7 +27,7 @@
             "AliasName": "GAS"
           }
         ],
-        "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects of the gas (principally Klinkenberg and Forchheimer)",
+        "Description": "The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.",
         "Code": "Gas",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
@@ -99,76 +99,6 @@
         ],
         "Description": "(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity ",
         "Code": "Probe",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
-        "CommitDate": "2022-05-06T11:11:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:SteadyState",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Steady state",
-        "NameAlias": [
-          {
-            "AliasName": "STEAD_STATE"
-          }
-        ],
-        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is steady (no change with time) for a constant applied \u2206P at the ends of the sample",
-        "Code": "SteadyState",
-        "AttributionAuthority": "OSDU Petrophysics",
-        "AttributionPublication": "OSDU reference-values repository",
-        "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.",
-        "CommitDate": "2022-05-06T11:11:47+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PermeabilityMeasurementType:UnsteadyState",
-      "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Unsteady state",
-        "NameAlias": [
-          {
-            "AliasName": "UNST_STATE"
-          }
-        ],
-        "Description": "A physical condition in permeability measurement in which the flow rate of fluid passing through the core sample is not steady (changes with time)",
-        "Code": "UnsteadyState",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",

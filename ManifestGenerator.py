@@ -1296,7 +1296,9 @@ class ManifestGenerator(object):
                 'Proposal {} Spelling [{}]: {}'.format(Constants.SPELL.context, record_id, ', '.join(errors)))
 
     @staticmethod
-    def __extract_array_elements(value: str) -> list:
+    def __extract_array_elements(value: Union[str, int, float]) -> list:
+        if isinstance(value, int) or isinstance(value, float):
+            return [value]
         if value.startswith('[') and value.endswith(']'):  # typed json serialized array
             return json.loads(value)
         else:

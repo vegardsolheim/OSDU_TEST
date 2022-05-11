@@ -22,11 +22,11 @@
       },
       "data": {
         "Name": "Dean Stark",
-        "Description": "A method for the measurement of fluid saturations in a core sample by distillation extraction. The water in the sample is vaporized by boiling solvent, then condensed and collected in a calibrated trap. This gives the volume of water in the sample. The solvent is also condensed, then flows back over the sample and extracts the oil. Extraction continues for a minimum of two days until the extracted solvent is clean or the sample shows no more fluorescence. The weight of the sample is measured before and after extraction. Then the volume of oil is calculated from the loss in weight of the sample minus the weight of the water removed from it. Saturations are calculated from the volumes.",
+        "Description": "A method for the measurement of fluid saturations in a core sample by distillation extraction.",
         "Code": "DeanStark",
         "AttributionPublication": "Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA 348dd031.",
-        "CommitDate": "2022-04-27T09:22:01+02:00"
+        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
+        "CommitDate": "2022-05-11T07:39:26+02:00"
       }
     },
     {
@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "Retort",
-        "Description": "A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. The sample is crushed and weighed before being placed in the retort. It is then heated in stages or directly to 650 degC [1200 degF] during which the fluids are vaporized, collected, condensed and separated. Plateaus in the rise of the cumulative water volume with temperature are sometimes analyzed to indicate when free water, surface clay-bound water and interlayer clay-bound water have been driven off. The volumes of water and oil are measured directly, but corrections are needed to account for alterations in the oil. The volume of gas also is needed for accurate results. This is measured on a separate, adjacent sample by injecting mercury under pressure and measuring the volume absorbed. Before injection, the sample is weighed and its bulk volume determined by mercury displacement. The total pore volume is then the sum of the volumes of gas, oil and water. The saturation of each component is the ratio of its volume to the total pore volume.",
+        "Description": "A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. ",
         "Code": "Retort",
         "AttributionPublication": "Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA 348dd031.",
-        "CommitDate": "2022-04-27T09:22:01+02:00"
+        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
+        "CommitDate": "2022-05-11T07:39:26+02:00"
       }
     },
     {
@@ -78,11 +78,10 @@
       },
       "data": {
         "Name": "Karl Fischer",
-        "Description": "A method to determine water saturation by titration named after Karl Fischer.",
+        "Description": "Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.",
         "Code": "KarlFischer",
-        "AttributionPublication": "Wikipedia https://en.wikipedia.org/wiki/Karl_Fischer_titration",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA 348dd031.",
-        "CommitDate": "2022-04-27T09:22:01+02:00"
+        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
+        "CommitDate": "2022-05-11T07:39:26+02:00"
       }
     }
   ]

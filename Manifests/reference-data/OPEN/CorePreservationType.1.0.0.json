@@ -180,6 +180,66 @@
         "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.",
         "CommitDate": "2022-05-04T11:24:04+02:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:MineralOil",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mineral Oil",
+        "Description": "Preserved in mineral oil typically for shale samples reserved for rock mechanics",
+        "Code": "MineralOil",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:Cryogenic",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cryogenic",
+        "Description": "Core is maintained at a freezing condition typically for saturated fluids.",
+        "Code": "Cryogenic",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.",
+        "CommitDate": "2022-05-04T11:24:04+02:00"
+      }
     }
   ]
 }
