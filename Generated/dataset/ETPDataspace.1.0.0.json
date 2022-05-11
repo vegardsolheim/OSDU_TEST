@@ -123,7 +123,7 @@
                   "description": "ETP 1.2 canonical URI for Dataspace. Mandatory and controlled by a pattern given by the ETP documentation ^eml:\\/\\/\\/(?:dataspace\\('(?<dataspace>[^']*?(?:''[^']*?)*)'\\))?$",
                   "format": "uri",
                   "example": "eml:///dataspace('/folder-name/project-name')",
-                  "pattern": "^eml:\\/\\/\\/(?:dataspace\\('(?P<dataspace>[^']*?(?:''[^']*?)*)'\\))?$"
+                  "pattern": "^eml:\\/\\/\\/(?:dataspace\\('(?:[^']*?(?:''[^']*?)*)'\\))?$"
                 }
               },
               "required": [
