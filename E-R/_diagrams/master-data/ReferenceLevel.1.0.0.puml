@@ -165,8 +165,7 @@ class "ReferenceLevel" <<master-data>>
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
-   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
    class "WellBusinessIntention" <<reference-data>>
    "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    class "WellRole" <<reference-data>>
@@ -182,12 +181,15 @@ class "ReferenceLevel" <<master-data>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
    "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
