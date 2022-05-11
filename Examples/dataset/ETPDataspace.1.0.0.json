@@ -47,10 +47,11 @@
     "EncodingFormatTypeID": "namespace:reference-data--EncodingFormatType:text%2Fcsv:",
     "SchemaFormatTypeID": "namespace:reference-data--SchemaFormatType:CWLS%20LAS3:",
     "Endian": "BIG",
-    "DatasetProperties": {},
-    "ServerURL": "http://etp_server.mylocation.com",
-    "Path": "/folder-name/project-name",
-    "URI": "eml:///dataspace('/folder-name/project-name')",
+    "DatasetProperties": {
+      "ServerURL": "http://etp_server.mylocation.com",
+      "Path": "/folder-name/project-name",
+      "URI": "eml:///dataspace('/folder-name/project-name')"
+    },
     "ExtensionProperties": {}
   }
 }

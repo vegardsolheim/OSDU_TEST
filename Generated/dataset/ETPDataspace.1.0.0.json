@@ -99,30 +99,40 @@
         {
           "type": "object",
           "properties": {
-            "ServerURL": {
-              "type": "string",
-              "title": "ServerURL",
-              "description": "The location of the ETP server over the web containing the Dataspace. Optional, only if the ETP server is located outside of an OSDU instance",
-              "format": "uri",
-              "example": "http://etp_server.mylocation.com"
-            },
-            "Path": {
-              "type": "string",
-              "title": "Path",
-              "description": "The unique location associated with the Dataspace, which is used to construct the Dataspace\u2019s URI. Optional",
-              "example": "/folder-name/project-name"
-            },
-            "URI": {
-              "type": "string",
-              "title": "URI",
-              "description": "ETP 1.2 canonical URI for Dataspace. Mandatory and controlled by a pattern given by the ETP documentation ^eml:\\/\\/\\/(?:dataspace\\('(?<dataspace>[^']*?(?:''[^']*?)*)'\\))?$",
-              "format": "uri",
-              "example": "eml:///dataspace('/folder-name/project-name')",
-              "pattern": "^eml:\\/\\/\\/(?:dataspace\\('(?P<dataspace>[^']*?(?:''[^']*?)*)'\\))?$"
+            "DatasetProperties": {
+              "type": "object",
+              "description": "The dataset specific properties for ETPDataspace.",
+              "title": "DatasetProperties",
+              "properties": {
+                "ServerURL": {
+                  "type": "string",
+                  "title": "ServerURL",
+                  "description": "The location of the ETP server over the web containing the Dataspace. Optional, only if the ETP server is located outside of an OSDU instance",
+                  "format": "uri",
+                  "example": "http://etp_server.mylocation.com"
+                },
+                "Path": {
+                  "type": "string",
+                  "title": "Path",
+                  "description": "The unique location associated with the Dataspace, which is used to construct the Dataspace\u2019s URI. Optional",
+                  "example": "/folder-name/project-name"
+                },
+                "URI": {
+                  "type": "string",
+                  "title": "URI",
+                  "description": "ETP 1.2 canonical URI for Dataspace. Mandatory and controlled by a pattern given by the ETP documentation ^eml:\\/\\/\\/(?:dataspace\\('(?<dataspace>[^']*?(?:''[^']*?)*)'\\))?$",
+                  "format": "uri",
+                  "example": "eml:///dataspace('/folder-name/project-name')",
+                  "pattern": "^eml:\\/\\/\\/(?:dataspace\\('(?P<dataspace>[^']*?(?:''[^']*?)*)'\\))?$"
+                }
+              },
+              "required": [
+                "URI"
+              ]
             }
           },
           "required": [
-            "URI"
+            "DatasetProperties"
           ],
           "title": "IndividualProperties"
         },
