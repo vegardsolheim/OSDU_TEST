@@ -59,8 +59,8 @@
     },
     "VerticalReferenceEntityID": {
       "type": "string",
-      "description": "Used in conjunction with VerticalReferenceID: This relationship identifies in which Wellbore or Well record the VerticalReferenceID is expected to be found. This option allows a central management of vertical measurements (specifically zero depth points (ZDP)).",
-      "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Well|master-data\\-\\-Wellbore):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+      "description": "This relationship identifies the alternative entity the VerticalReferenceID is found in, when not referencing a measurement contained within its own array; for example, a wellbore referencing a vertical measurement from its parent well.",
+      "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Wellbore|master-data\\-\\-Well|master-data\\-\\-Rig):[\\w\\-\\.\\:\\%]+:[0-9]*$"
     },
     "VerticalMeasurementDescription": {
       "type": "string",

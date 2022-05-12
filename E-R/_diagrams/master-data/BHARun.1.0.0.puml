@@ -181,6 +181,14 @@ class "BHARun" <<master-data>>
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+   abstract class "AbstractWellboreDrillingReason" <<abstract>>
+   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
+   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
+   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
+   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
+   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
    class "WellBusinessIntention" <<reference-data>>
    "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
@@ -197,14 +205,7 @@ class "BHARun" <<master-data>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
-   abstract class "AbstractWellboreDrillingReason" <<abstract>>
-   "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
-   "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
-   "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
-   "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
-   "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>

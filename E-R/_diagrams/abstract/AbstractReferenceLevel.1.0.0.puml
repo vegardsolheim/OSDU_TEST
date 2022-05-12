@@ -229,6 +229,9 @@ abstract class "AbstractReferenceLevel" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+   "Wellbore" --> "1" "Rig" : "RigID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
    class "WellInterestType" <<reference-data>>
    "Well" --> "1" "WellInterestType" : "InterestTypeID"
@@ -263,9 +266,7 @@ abstract class "AbstractReferenceLevel" <<abstract>>
    "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    "WellStatusSummary" --> "1" "PlayType" : "PlayTypeID"
-   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
-   "Wellbore" --> "1" "Rig" : "RigID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    class "DrillingReasonType" <<reference-data>>
