@@ -13,6 +13,7 @@ from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
 from EPSG import EsriWkt
+from EsriWktDynamicGenerator import EsriWktDynamicGenerator
 from SphericalBox import SphericalBox2, Point2
 
 
@@ -880,6 +881,8 @@ class EpsgManifestGenerator(object):
     LATEST_VERSION_ID = '{}:'
     LAST_MODIFIED = datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
     USAGE_REPORT = {'FromCT': 0, 'FromCRS': 0, 'Intersection': 0, 'Identical': 0, 'NoOverlap': 0}
+    CRS = 'crs'
+    CT = 'ct'
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -1918,6 +1921,16 @@ class EpsgManifestGenerator(object):
                 lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
+        else:
+            wkt = EsriWktDynamicGenerator.get_esri_for_crs(EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+            if wkt is not None:
+                name = wkt.split(',')[0].split('"')[1].strip('\\')
+                auth_code = PersistableReference.AuthorityCode(authority, code)
+                lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
+                                                       auth_code, self.PR_VERSION)
+                pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
+
+                print("pr", pr)
         return pr
 
     def __create_s_trf_pr(self, authority: str, code: str,
@@ -1949,6 +1962,15 @@ class EpsgManifestGenerator(object):
                     auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                        auth_code, self.PR_VERSION)
+            else:
+                wkt = EsriWktDynamicGenerator.get_esri_for_ct(EpsgManifestGenerator.CT,
+                                                     GeoRepository.GEO_REPOSITORY_URL_ROOT, code)
+                if wkt is not None:
+                    name = wkt.split(',')[0].split('"')[1].strip('\\')
+                    auth_code = PersistableReference.AuthorityCode(authority, code)
+                    pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
+                                                           auth_code, self.PR_VERSION)
+                    print("pr", pr)
         if pr:
             return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
         return None
