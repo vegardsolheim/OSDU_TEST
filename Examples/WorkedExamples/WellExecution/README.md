@@ -558,6 +558,25 @@ This object may be relocated to be with the Well object in a future release.
 }
 ```    
 
+<details>
+
+<summary markdown="span"><code>WellAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellAlias)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellAlias": {
+      "Identifier": "MN_ABC_2",
+      "Description": "GSK",
+      "Authority": "Mobil Producing KMM"
+    }
+  }
+}
+```
+</details>
+
 [Back to TOC](#TOC)
 
 ## Wellbore Alias
@@ -576,6 +595,27 @@ This object may be relocated to be with the Wellbore object in a future release.
   }
 }
 ```
+
+<details>
+
+<summary markdown="span"><code>WellboreAlias.Identifier</code> = MN_ABC_2.1 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreAlias)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellboreAlias": [
+      {
+        "Identifier": "MN_ABC_2.1",
+        "Description": "GSK",
+        "Authority": "Mobil Producing KMM"
+      }
+    ]
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)
 
