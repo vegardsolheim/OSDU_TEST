@@ -32,6 +32,24 @@ class SchemaInfo(object):
         SchemaInfo.__STATUS_DICT = {}
 
     @staticmethod
+    def get_schema_status(kind: str) -> str:
+        if status := SchemaInfo.get_schema_status_dictionary().get(kind):
+            return status
+        return SchemaInfo.DEVELOPMENT
+
+    @staticmethod
+    def get_schema_status_dictionary() -> dict:
+        if not SchemaInfo.__STATUS_DICT:
+            SchemaInfo.__STATUS_DICT = SchemaInfo.__load_schema_status_settings()
+        return SchemaInfo.__STATUS_DICT
+
+    @staticmethod
+    def save_schema_status_dictionary(dictionary: dict):
+        settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
+                                SchemaInfo.SCHEMA_STATUS_SETTINGS)
+        Utility.save_json(dictionary, settings, sort_keys=True)
+
+    @staticmethod
     def __load_schema_status_settings() -> dict:
         settings = os.path.join(Constants.SCHEMA_ROOT, *Constants.GENERATED_FOLDER,
                                 SchemaInfo.SCHEMA_STATUS_SETTINGS)
