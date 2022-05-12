@@ -97,7 +97,7 @@ information goes here.
 
 <details>
 
-<summary markdown="span">Status Info for <code>Rig</code> = Slickline Unit JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StatusInfo</code> for <code>Rig</code> = Slickline Unit JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StatusInfo)</OsduImportJSON>
 
