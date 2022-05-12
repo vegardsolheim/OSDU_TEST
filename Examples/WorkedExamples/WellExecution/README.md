@@ -431,7 +431,7 @@ captured in the Job Contact object.
 
 <details>
 
-<summary markdown="span">Job Contact information for Key Personnel On Site JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>JobContact</code> information for Key Personnel On Site JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.JobContact)</OsduImportJSON>
 
