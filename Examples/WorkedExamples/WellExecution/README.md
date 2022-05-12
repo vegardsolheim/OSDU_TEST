@@ -429,6 +429,31 @@ captured in the Job Contact object.
 }
 ```
 
+<details>
+
+<summary markdown="span">Job Contact information for Key Personnel On Site JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.JobContact)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "JobContact": [
+      {
+        "PhoneNumber": "1-222-555-7777",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:TechnicalSupport:",
+        "Name": "Benson"
+      },
+      {
+        "PhoneNumber": "1-222-555-8888",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:SeniorObserver:",
+        "Name": "Stephen"
+      }
+    ]
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)
 
