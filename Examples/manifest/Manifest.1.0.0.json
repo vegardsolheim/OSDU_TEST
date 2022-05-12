@@ -53,33 +53,7 @@
         "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
-        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssurance": [
-          {
-            "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-            "Reviewers": [
-              {
-                "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-                "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-                "Name": "Example Name"
-              }
-            ],
-            "AcceptableUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
-              }
-            ],
-            "RestrictedUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
-              }
-            ],
-            "EffectiveDate": "2020-02-13",
-            "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-          }
-        ]
+        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
       }
     }
   ],
@@ -136,33 +110,7 @@
         "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
-        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssurance": [
-          {
-            "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-            "Reviewers": [
-              {
-                "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-                "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-                "Name": "Example Name"
-              }
-            ],
-            "AcceptableUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
-              }
-            ],
-            "RestrictedUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
-              }
-            ],
-            "EffectiveDate": "2020-02-13",
-            "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-          }
-        ]
+        "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:"
       }
     }
   ],
@@ -220,32 +168,6 @@
         "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
         "Source": "Example Data Source",
         "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-        "TechnicalAssurance": [
-          {
-            "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-            "Reviewers": [
-              {
-                "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-                "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-                "Name": "Example Name"
-              }
-            ],
-            "AcceptableUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
-              }
-            ],
-            "RestrictedUsage": [
-              {
-                "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-                "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
-              }
-            ],
-            "EffectiveDate": "2020-02-13",
-            "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-          }
-        ],
         "Components": [
           "surrogate-key:wpc-id-1"
         ],
@@ -507,7 +429,19 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssurance": [
+          "Datasets": [
+            "surrogate-key:file-1"
+          ],
+          "Artefacts": [
+            {
+              "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
+              "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
+              "ResourceID": "surrogate-key:file-2"
+            }
+          ],
+          "IsExtendedLoad": true,
+          "IsDiscoverable": true,
+          "TechnicalAssurances": [
             {
               "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
               "Reviewers": [
@@ -532,19 +466,7 @@
               "EffectiveDate": "2020-02-13",
               "Comment": "This is free form text from reviewer, e.g. restrictions on use"
             }
-          ],
-          "Datasets": [
-            "surrogate-key:file-1"
-          ],
-          "Artefacts": [
-            {
-              "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-              "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-              "ResourceID": "surrogate-key:file-2"
-            }
-          ],
-          "IsExtendedLoad": true,
-          "IsDiscoverable": true
+          ]
         }
       }
     ],
@@ -602,32 +524,6 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssurance": [
-            {
-              "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-              "Reviewers": [
-                {
-                  "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-                  "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-                  "Name": "Example Name"
-                }
-              ],
-              "AcceptableUsage": [
-                {
-                  "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-                  "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
-                }
-              ],
-              "RestrictedUsage": [
-                {
-                  "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-                  "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
-                }
-              ],
-              "EffectiveDate": "2020-02-13",
-              "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-            }
-          ],
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",
@@ -690,32 +586,6 @@
           "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
           "Source": "Example Data Source",
           "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-          "TechnicalAssurance": [
-            {
-              "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
-              "Reviewers": [
-                {
-                  "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
-                  "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-                  "Name": "Example Name"
-                }
-              ],
-              "AcceptableUsage": [
-                {
-                  "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicProcessing:",
-                  "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
-                }
-              ],
-              "RestrictedUsage": [
-                {
-                  "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
-                  "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
-                }
-              ],
-              "EffectiveDate": "2020-02-13",
-              "Comment": "This is free form text from reviewer, e.g. restrictions on use"
-            }
-          ],
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",

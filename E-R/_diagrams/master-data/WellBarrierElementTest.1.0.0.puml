@@ -176,6 +176,11 @@ class "WellBarrierElementTest" <<master-data>>
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractTechnicalAssurance" <<abstract>>
+   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
+   abstract class "AbstractContact" <<abstract>>
+   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
@@ -356,9 +361,7 @@ class "WellBarrierElementTest" <<master-data>>
    "Risk" *-- "1" "AbstractMaster" : "allOf"
    class "RiskResponseStatus" <<reference-data>>
    "Risk" --> "*" "RiskResponseStatus" : "Preventions[].Status"
-   abstract class "AbstractContact" <<abstract>>
    "Risk" *-- "*" "AbstractContact" : "Preventions[].Responsibles[]"
-   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
    class "RiskConsequenceCategory" <<reference-data>>
    "Risk" --> "1" "RiskConsequenceCategory" : "ConsequenceCategoryID"
    class "RiskConsequenceSubCategory" <<reference-data>>

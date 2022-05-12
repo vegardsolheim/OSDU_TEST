@@ -40,7 +40,19 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssurance": [
+    "Datasets": [
+      "surrogate-key:.+"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
+        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
+        "ResourceID": "surrogate-key:.+"
+      }
+    ],
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "TechnicalAssurances": [
       {
         "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
         "Reviewers": [
@@ -65,18 +77,6 @@
         "EffectiveDate": "2020-02-13",
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
-    ],
-    "Datasets": [
-      "surrogate-key:.+"
-    ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "surrogate-key:.+"
-      }
-    ],
-    "IsExtendedLoad": true,
-    "IsDiscoverable": true
+    ]
   }
 }

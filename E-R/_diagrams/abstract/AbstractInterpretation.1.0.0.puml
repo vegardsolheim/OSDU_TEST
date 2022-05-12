@@ -89,6 +89,9 @@ abstract class "AbstractInterpretation" <<abstract>>
    class "SpatialGeometryType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
    "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractMaster" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    class "GeoPoliticalEntityType" <<reference-data>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -153,6 +156,23 @@ abstract class "AbstractInterpretation" <<abstract>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
    "ArtefactRole" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractTechnicalAssurance" <<abstract>>
+   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
+   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
+   abstract class "AbstractContact" <<abstract>>
+   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
+   class "ContactRoleType" <<reference-data>>
+   "AbstractContact" --> "1" "ContactRoleType" : "RoleTypeID"
+   "ContactRoleType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
+   class "WorkflowUsageType" <<reference-data>>
+   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "AcceptableUsage[].WorkflowUsage"
+   "WorkflowUsageType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "WorkflowPersonaType" <<reference-data>>
+   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "AcceptableUsage[].WorkflowPersona"
+   "WorkflowPersonaType" *-- "1" "AbstractReferenceType" : "allOf"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "RestrictedUsage[].WorkflowUsage"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "RestrictedUsage[].WorkflowPersona"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "LocalBoundaryFeature" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"

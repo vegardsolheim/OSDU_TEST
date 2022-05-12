@@ -311,9 +311,7 @@
     ]
   },
   "AbstractCommonResources.1.0.0": {
-    "dependencies": [
-      "AbstractTechnicalAssurance.1.0.0"
-    ],
+    "dependencies": [],
     "entity_name": "AbstractCommonResources",
     "group": "abstract",
     "inherited_from": [],
@@ -367,13 +365,6 @@
         "targetEntity": "TechnicalAssuranceType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "TechnicalAssurance[]",
-        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
       }
     ]
   },
@@ -1140,6 +1131,13 @@
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by": "AbstractMaster.1.1.0"
@@ -1175,6 +1173,13 @@
         "targetEntity": "AbstractSpatialLocation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by": "AbstractMaster.1.1.0"
@@ -1947,7 +1952,9 @@
     ]
   },
   "AbstractWPCGroupType.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractTechnicalAssurance.1.0.0"
+    ],
     "entity_name": "AbstractWPCGroupType",
     "group": "abstract",
     "inherited_from": [],
@@ -1973,6 +1980,13 @@
         "targetEntity": "AnyObject",
         "targetGroup": "dataset",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -6671,7 +6685,8 @@
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
-      "AbstractCommonResources.1.0.0"
+      "AbstractCommonResources.1.0.0",
+      "AbstractTechnicalAssurance.1.0.0"
     ],
     "entity_name": "GenericWorkProductComponent",
     "group": "manifest",
@@ -6719,6 +6734,13 @@
         "targetEntity": "ArtefactRole",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },

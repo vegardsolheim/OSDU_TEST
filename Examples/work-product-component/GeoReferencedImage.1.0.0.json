@@ -61,7 +61,19 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssurance": [
+    "Datasets": [
+      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+    ],
+    "Artefacts": [
+      {
+        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
+        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
+        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
+      }
+    ],
+    "IsExtendedLoad": true,
+    "IsDiscoverable": true,
+    "TechnicalAssurances": [
       {
         "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
         "Reviewers": [
@@ -87,18 +99,6 @@
         "Comment": "This is free form text from reviewer, e.g. restrictions on use"
       }
     ],
-    "Datasets": [
-      "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-    ],
-    "Artefacts": [
-      {
-        "RoleID": "namespace:reference-data--ArtefactRole:AdaptedContent:",
-        "ResourceKind": "namespace:source_name:group_type--IndividualType:0.0.0",
-        "ResourceID": "namespace:dataset--AnyDataset:SomeUniqueAnyDatasetID:"
-      }
-    ],
-    "IsExtendedLoad": true,
-    "IsDiscoverable": true,
     "Name": "Example Name",
     "Description": "Example Description",
     "CreationDateTime": "2020-02-13T09:13:15.55Z",

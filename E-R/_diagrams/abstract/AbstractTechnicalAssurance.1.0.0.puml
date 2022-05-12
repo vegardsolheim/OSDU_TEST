@@ -93,6 +93,9 @@ abstract class "AbstractTechnicalAssurance" <<abstract>>
    class "SpatialGeometryType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
    "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractMaster" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    class "GeoPoliticalEntityType" <<reference-data>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -136,9 +139,7 @@ abstract class "AbstractTechnicalAssurance" <<abstract>>
    "Prospect" --> "1" "ProspectType" : "ProspectTypeID"
    "ProspectType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
-   class "TechnicalAssuranceType" <<reference-data>>
    "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
-   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
    class "WorkflowUsageType" <<reference-data>>
    "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "AcceptableUsage[].WorkflowUsage"
