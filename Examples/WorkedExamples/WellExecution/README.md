@@ -212,7 +212,7 @@ object is definitely NOT restricted to just drilling operations.
 
 <details>
 
-<summary markdown="span">Listing of All 8 Drill Activities JSON Schema Fragment Example</summary>
+<summary markdown="span">Listing of All <code>DrillActivity</code> JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.DrillActivity)</OsduImportJSON>
 
@@ -295,7 +295,7 @@ object is definitely NOT restricted to just drilling operations.
 
 <details>
 
-<summary markdown="span">Drill Activity for <code>ActivityCodeID</code> = Runinslicklinetodepth_driftr_ds_cs_cw_wcic JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>DrillActivity</code> for <code>ActivityCodeID</code> = Runinslicklinetodepth_driftr_ds_cs_cw_wcic JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.DrillActivity[5])</OsduImportJSON>
 
