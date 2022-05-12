@@ -37,7 +37,9 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | VerticalMeasurement | one |  |
+| Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | VerticalMeasurement | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
+| Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SeismicReferenceElevation | one |  |
@@ -45,6 +47,7 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SeismicReferenceElevation | one |  |
 | Included by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | VerticalMeasurements[].allOf | one |  |
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | VerticalMeasurements[].allOf | one |  |
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.0.0](../work-product-component/WellboreMarkerSet.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | VerticalMeasurement | one |  |

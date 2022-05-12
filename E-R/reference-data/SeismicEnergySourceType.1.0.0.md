@@ -112,6 +112,8 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

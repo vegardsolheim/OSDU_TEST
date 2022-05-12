@@ -42,6 +42,34 @@ to make the Business rule creation, execution, and score generation workflows su
 
 Details of the overall usage of different Data Quality schemas are available in [WorkedExamples](../../../Examples/WorkedExamples/DataQuality/README.md).
 
+## Well Status and Classification
+
+The alignment with PPDM Well Status and Classification led to the following extensions and migrations
+
+### Well
+
+Migration instructions [`Well:1.0.0` to `Well:1.1.0`](Well.1.0.0.md).
+
+### Wellbore
+
+Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md).
+
+### Reference Values, Migration Instructions
+
+1. **_Governance Change:_** 
+   1. [`PlayType:1.0.0`](PlayType.1.0.0.md);
+   2. [`WellboreTrajectoryType`](WellboreTrajectoryType.1.0.0.md)
+2. **_Value Changes_** and value migration 
+   1. [`WellInterestType:1.0.0`](WellInterestType.1.0.0.md).
+   2. Wellbore's `PrimaryMaterialTypeID` &rarr; [`MaterialType:1.0.0`](./WellProductType.1.0.0.md) superseded
+      by `PrimaryProductTypeID` &rarr; [`WellProductType:1.0.0`](./WellProductType.1.0.0.md).
+
+## Seismic Domain, VSP Acquisition
+
+A new minor version of SeismicAcquisitionSurvey is provided supporting the Vertical Seismic Profiling with relationships
+to source and receiver configurations relating to wellbores. Details about the additional properties can be found in 
+this [SeismicAcquisitionSurvey migration page](./SeismicAcquisitionSurvey.1.1.0.md).
+
 # Links
 
 * [Back to Migration Guides](../README.md)
