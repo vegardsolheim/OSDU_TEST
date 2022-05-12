@@ -372,6 +372,36 @@ personnel info.
 }
 ```
 
+<details>
+
+<summary markdown="span"><code>Personnel</code> data as captured in Status Info JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Personnel)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Personnel": [
+      {
+        "OrganizationID": "namespace:master-data--Organisation:1:",
+        "HeadCount": 1,
+        "TotalTime": 0.0,
+        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Harry - Days Offshore - 21 Service"
+      },
+      {
+        "OrganizationID": "namespace:master-data--Organisation:2:",
+        "HeadCount": 4,
+        "TotalTime": 0.0,
+        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Slickline - Days Offshore: 10"
+      }
+    ]
+  }
+}
+```
+</details>
+
 [Back to TOC](#TOC)
 
 ## Job Contact
