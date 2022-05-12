@@ -515,6 +515,24 @@ object should be used.
 }
 ```
 
+<details>
+
+<summary markdown="span">HSE related to Safety Topic: Exercise JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.HSE)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "HSE": [
+      {
+        "Comments": "Safety Topic: Exercise"
+      }
+    ]
+  }
+}
+```
+</details>
 
 [Back to TOC](#TOC)
 
