@@ -95,6 +95,29 @@ information goes here.
 }
 ```
 
+<details>
+
+<summary markdown="span">Status Info for <code>Rig</code> = Slickline Unit JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StatusInfo)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "StatusInfo": [
+      {
+        "StatusDateTime": "2020-01-22T06:00:00.00Z",
+        "Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
+        "Forecast24Hr": "Continue GSK well plug installation procedure.",
+        "Rig": "Slickline Unit",
+        "Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234"
+      }
+    ]
+  }
+}
+```
+</details>
+
 
 [Back to TOC](#TOC)
 
