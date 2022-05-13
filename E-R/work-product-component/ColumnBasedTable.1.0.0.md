@@ -6,6 +6,7 @@
 # ColumnBasedTable [Status: Accepted]
 A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ColumnBasedTable:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ColumnBasedTable.1.0.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.0.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.0.0.json)

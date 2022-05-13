@@ -6,6 +6,7 @@
 # DataRulePurposeType [Status: Accepted]
 Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRulePurposeType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/DataRulePurposeType.1.0.0.xlsx)

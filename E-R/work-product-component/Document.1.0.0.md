@@ -6,6 +6,7 @@
 # Document 
 A document can be any document that is required to be stored in an electronic format. Examples of this could be daily drilling reports, drilling schematics, or material quality analysis reports.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Document:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `pdf`, `csv`, `txt`, `docx`, `xlsx`
 * Link to &rarr; [Authoring Schema Document.1.0.0.json](../../Authoring/work-product-component/Document.1.0.0.json)

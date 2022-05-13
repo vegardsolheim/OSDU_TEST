@@ -6,6 +6,7 @@
 # OSDURegion 
 Used to describe the OSDU regions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OSDURegion:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema OSDURegion.1.0.0.json](../../Authoring/reference-data/OSDURegion.1.0.0.json)

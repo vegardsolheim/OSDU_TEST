@@ -6,6 +6,7 @@
 # PlannedCementJob [Status: Accepted]
 A single cement job description for the purpose of planning.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PlannedCementJob:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook PlannedCementJob.1.0.0.xlsx](../../Proposals/master-data/PlannedCementJob.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PlannedCementJob.1.0.0.json](../../Authoring/master-data/PlannedCementJob.1.0.0.json)

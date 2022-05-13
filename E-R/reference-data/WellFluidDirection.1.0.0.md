@@ -6,6 +6,7 @@
 # WellFluidDirection [Status: Accepted]
 Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead stream. The facet value can change over the life of the well.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellFluidDirection:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellFluidDirection.1.0.0.xlsx](../../Proposals/reference-data/WellFluidDirection.1.0.0.xlsx)

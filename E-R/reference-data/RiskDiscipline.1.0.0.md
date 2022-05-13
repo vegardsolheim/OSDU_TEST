@@ -6,6 +6,7 @@
 # RiskDiscipline [Status: Accepted]
 Organisational unit accountable for maintaining appropriate focus on a risk and its management and for appropriate consultation with stakeholders
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskDiscipline:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook RiskDiscipline.1.0.0.xlsx](../../Proposals/reference-data/RiskDiscipline.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # GeoReferencedImage [Status: Accepted]
 An image representation which contains a coordinate reference system or relates the image map or aerial photo image to a coordinate reference system. With this reference it is possible to compute world coordinates for each image pixel position. The mapping from pixel to world coordinates is often provided by companion file, a so-called world file, see: https://en.wikipedia.org/wiki/World_file.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeoReferencedImage:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GeoReferencedImage.1.0.0.xlsx](../../Proposals/work-product-component/GeoReferencedImage.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeoReferencedImage.1.0.0.json](../../Authoring/work-product-component/GeoReferencedImage.1.0.0.json)

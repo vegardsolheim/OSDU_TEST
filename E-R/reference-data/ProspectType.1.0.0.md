@@ -6,6 +6,7 @@
 # ProspectType 
 A kind of potential trap that must be evaluated by drilling to determine whether it contains commercial quantities of petroleum.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProspectType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProspectType.1.0.0.json](../../Authoring/reference-data/ProspectType.1.0.0.json)

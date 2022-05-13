@@ -6,6 +6,7 @@
 # AdditiveType [Status: Accepted]
 Items added to cement slurry or cement spacers, washes and fluids
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AdditiveType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook AdditiveType.1.0.0.xlsx](../../Proposals/reference-data/AdditiveType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # FileCollection.Generic [Status: Accepted]
 The generic file collection template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.Generic:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook FileCollection.Generic.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Generic.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FileCollection.Generic.1.0.0.json](../../Authoring/dataset/FileCollection.Generic.1.0.0.json)

@@ -6,6 +6,7 @@
 # FacilityType [Status: Accepted]
 Used to identify and describe the type of facility. A facility is a grouping of equipment that is located within a specific geographic boundary or site and that is used in the context of energy-related activities such as exploration, extraction, generation, storage, processing, disposal, supply, or transfer. Clarifications: (1) A facility may be surface or subsurface located. (2) Usually facility equipment is commonly owned or operated. (3) Industry definitions may vary and differ from this one.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook FacilityType.1.0.0.xlsx](../../Proposals/reference-data/FacilityType.1.0.0.xlsx)

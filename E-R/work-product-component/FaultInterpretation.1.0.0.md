@@ -6,6 +6,7 @@
 # FaultInterpretation [Status: Accepted]
 Geologic information associated to fault-related objects  (marker, fault sticks, modeled objects like triangulated surface)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook FaultInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/FaultInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FaultInterpretation.1.0.0.json](../../Authoring/work-product-component/FaultInterpretation.1.0.0.json)

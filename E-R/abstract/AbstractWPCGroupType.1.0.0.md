@@ -6,6 +6,7 @@
 # AbstractWPCGroupType 
 Generic reference object containing the universal group-type properties of a Work Product Component for inclusion in data type specific Work Product Component objects
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCGroupType:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractWPCGroupType.1.0.0.json](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWPCGroupType.1.0.0.json](../../Generated/abstract/AbstractWPCGroupType.1.0.0.json)
  

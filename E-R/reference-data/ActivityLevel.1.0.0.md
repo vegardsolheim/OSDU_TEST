@@ -6,6 +6,7 @@
 # ActivityLevel [Status: Accepted]
 Proposed reference values: L1, L2, L3, L4, L5, L6
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityLevel:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ActivityLevel.1.0.0.xlsx](../../Proposals/reference-data/ActivityLevel.1.0.0.xlsx)

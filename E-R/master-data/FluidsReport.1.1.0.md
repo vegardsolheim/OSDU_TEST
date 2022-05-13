@@ -6,6 +6,7 @@
 # FluidsReport [Status: Accepted]
 Used to capture an analysis of the drilling mud.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsReport:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** to schema kind [`osdu:wks:master-data--FluidsReport:1.1.0`](../../Guides/MigrationGuides/M11/FluidsReport.1.0.0.md)
 * Link to &rarr; [Proposal workbook FluidsReport.1.1.0.xlsx](../../Proposals/master-data/FluidsReport.1.1.0.xlsx)

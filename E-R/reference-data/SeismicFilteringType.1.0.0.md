@@ -6,6 +6,7 @@
 # SeismicFilteringType 
 Class of final applied filters, for ex. high cut, low cut, spiking deconvolution, multiple elimination.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicFilteringType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicFilteringType.1.0.0.json](../../Authoring/reference-data/SeismicFilteringType.1.0.0.json)

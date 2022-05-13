@@ -6,6 +6,7 @@
 # VelocityModeling 
 An earth model describing seismic velocities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--VelocityModeling:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `SEGY`, `OpenVDS`, `OpenZGY`
 * Link to &rarr; [Authoring Schema VelocityModeling.1.0.0.json](../../Authoring/work-product-component/VelocityModeling.1.0.0.json)

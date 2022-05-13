@@ -6,6 +6,7 @@
 # DepositionGeometryType [Status: Accepted]
 The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DepositionGeometryType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook DepositionGeometryType.1.0.0.xlsx](../../Proposals/reference-data/DepositionGeometryType.1.0.0.xlsx)

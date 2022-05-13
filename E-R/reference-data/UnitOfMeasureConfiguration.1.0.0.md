@@ -6,6 +6,7 @@
 # UnitOfMeasureConfiguration [Status: Accepted]
 A UnitOfMeasure configuration allowing to associate preferred units and default units to specific UnitQuantity values. UnitQuantity provides the full list of units, UnitOfMeasureConfiguration scopes the lists to a domain's/app's/user's requirements.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook UnitOfMeasureConfiguration.1.0.0.xlsx](../../Proposals/reference-data/UnitOfMeasureConfiguration.1.0.0.xlsx)

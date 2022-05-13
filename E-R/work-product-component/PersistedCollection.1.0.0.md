@@ -6,6 +6,7 @@
 # PersistedCollection [Status: Accepted]
 A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--PersistedCollection:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** to schema kind [`osdu:wks:work-product-component--PersistedCollection:1.0.0`](../../Guides/MigrationGuides/M09/PersistedCollection.1.0.0.md)
 * Link to &rarr; [Proposal workbook PersistedCollection.1.0.0.xlsx](../../Proposals/work-product-component/PersistedCollection.1.0.0.xlsx)

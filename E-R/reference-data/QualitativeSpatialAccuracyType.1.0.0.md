@@ -6,6 +6,7 @@
 # QualitativeSpatialAccuracyType 
 The level of confidence that the spatial feature is correctly located.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualitativeSpatialAccuracyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema QualitativeSpatialAccuracyType.1.0.0.json](../../Authoring/reference-data/QualitativeSpatialAccuracyType.1.0.0.json)

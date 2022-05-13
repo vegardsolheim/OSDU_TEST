@@ -6,6 +6,7 @@
 # QualityDataRule [Status: Accepted]
 Generic reference object quality rule
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRule:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide** to schema kind [`osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)

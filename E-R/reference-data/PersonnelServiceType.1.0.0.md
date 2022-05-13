@@ -6,6 +6,7 @@
 # PersonnelServiceType [Status: Accepted]
 Type of drilling service that a person can perform
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PersonnelServiceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook PersonnelServiceType.1.0.0.xlsx](../../Proposals/reference-data/PersonnelServiceType.1.0.0.xlsx)

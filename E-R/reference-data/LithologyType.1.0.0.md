@@ -6,6 +6,7 @@
 # LithologyType [Status: Accepted]
 Geological description for the type of lithology
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithologyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook LithologyType.1.0.0.xlsx](../../Proposals/reference-data/LithologyType.1.0.0.xlsx)

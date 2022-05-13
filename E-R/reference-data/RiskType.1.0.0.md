@@ -6,6 +6,7 @@
 # RiskType [Status: Accepted]
 Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook RiskType.1.0.0.xlsx](../../Proposals/reference-data/RiskType.1.0.0.xlsx)

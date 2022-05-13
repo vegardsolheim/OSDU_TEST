@@ -6,6 +6,7 @@
 # ReasonTripType [Status: Accepted]
 BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Drill Stem Failure
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ReasonTripType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook ReasonTripType.1.0.0.xlsx](../../Proposals/reference-data/ReasonTripType.1.0.0.xlsx)

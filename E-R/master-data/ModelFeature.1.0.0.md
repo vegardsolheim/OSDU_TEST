@@ -6,6 +6,7 @@
 # ModelFeature [Status: Accepted]
 A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ModelFeature:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ModelFeature.1.0.0.xlsx](../../Proposals/master-data/ModelFeature.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ModelFeature.1.0.0.json](../../Authoring/master-data/ModelFeature.1.0.0.json)

@@ -6,6 +6,7 @@
 # EarthModelInterpretation [Status: Accepted]
 A single, consistent interpretation of an entire earth model.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--EarthModelInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook EarthModelInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/EarthModelInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema EarthModelInterpretation.1.0.0.json](../../Authoring/work-product-component/EarthModelInterpretation.1.0.0.json)

@@ -11,6 +11,7 @@ Interpretation of a sequence of geologic units actually observed (interpreted)  
 It is typically based on a stratigraphic column rank but can include more units (example intrusive bodies), duplicated units (repeated sequence along a well or lines), or less units (Eroded or non-deposited).
 An ordering criteria indicates the reason for the order (age, apparent depth or measured depth).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GeologicUnitOccurrenceInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeologicUnitOccurrenceInterpretation.1.0.0.json](../../Authoring/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json)

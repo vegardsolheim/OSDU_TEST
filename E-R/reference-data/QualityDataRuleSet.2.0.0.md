@@ -6,6 +6,7 @@
 # QualityDataRuleSet [Status: Accepted]
 A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--QualityDataRuleSet:2.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide** to schema kind [`osdu:wks:reference-data--QualityDataRuleSet:2.0.0`](../../Guides/MigrationGuides/M12/QualityDataRuleSet.1.0.0.md)

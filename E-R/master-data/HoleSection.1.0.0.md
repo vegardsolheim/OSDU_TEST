@@ -6,6 +6,7 @@
 # HoleSection [Status: Accepted]
 A section of a wellbore of a constant diameter
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--HoleSection:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook HoleSection.1.0.0.xlsx](../../Proposals/master-data/HoleSection.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema HoleSection.1.0.0.json](../../Authoring/master-data/HoleSection.1.0.0.json)

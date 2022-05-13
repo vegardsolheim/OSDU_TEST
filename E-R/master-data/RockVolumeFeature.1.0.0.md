@@ -6,6 +6,7 @@
 # RockVolumeFeature [Status: Accepted]
 A volume of rock that is identified based on some specific attribute, like its mineral content or other physical characteristic. It exists typically in the scope of a model.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--RockVolumeFeature:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook RockVolumeFeature.1.0.0.xlsx](../../Proposals/master-data/RockVolumeFeature.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema RockVolumeFeature.1.0.0.json](../../Authoring/master-data/RockVolumeFeature.1.0.0.json)

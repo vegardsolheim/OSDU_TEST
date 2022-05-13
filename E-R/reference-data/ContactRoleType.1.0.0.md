@@ -6,6 +6,7 @@
 # ContactRoleType [Status: Accepted]
 Role of the contact within the associated organisation, such as Account owner, Sales Representative, Technical Support, Project Manager, Party Chief, Client Representative, Senior Observer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ContactRoleType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook ContactRoleType.1.0.0.xlsx](../../Proposals/reference-data/ContactRoleType.1.0.0.xlsx)

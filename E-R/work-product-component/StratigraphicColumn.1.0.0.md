@@ -6,6 +6,7 @@
 # StratigraphicColumn [Status: Accepted]
 Representation describing the vertical location of rock units in a particular area
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicColumn:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * Link to &rarr; [Proposal workbook StratigraphicColumn.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicColumn.1.0.0.xlsx)

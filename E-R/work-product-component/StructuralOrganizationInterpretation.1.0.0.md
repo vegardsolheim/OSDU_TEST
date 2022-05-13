@@ -6,6 +6,7 @@
 # StructuralOrganizationInterpretation [Status: Accepted]
 Structural Model Interpretations related to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook StructuralOrganizationInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StructuralOrganizationInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema StructuralOrganizationInterpretation.1.0.0.json](../../Authoring/work-product-component/StructuralOrganizationInterpretation.1.0.0.json)

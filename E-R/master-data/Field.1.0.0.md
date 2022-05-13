@@ -6,6 +6,7 @@
 # Field 
 A mineral deposit that has been exploited for commercial purposes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Field:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema Field.1.0.0.json](../../Authoring/master-data/Field.1.0.0.json)
 * Link to &rarr; [Generated Schema Field.1.0.0.json](../../Generated/master-data/Field.1.0.0.json)

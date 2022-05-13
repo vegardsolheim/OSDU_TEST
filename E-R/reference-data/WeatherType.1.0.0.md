@@ -6,6 +6,7 @@
 # WeatherType [Status: Accepted]
 Type of weather observed during the operations reporting period
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WeatherType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook WeatherType.1.0.0.xlsx](../../Proposals/reference-data/WeatherType.1.0.0.xlsx)

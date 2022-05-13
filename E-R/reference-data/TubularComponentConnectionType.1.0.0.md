@@ -6,6 +6,7 @@
 # TubularComponentConnectionType 
 Used to describe the type of tubular component connections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentConnectionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentConnectionType.1.0.0.json](../../Authoring/reference-data/TubularComponentConnectionType.1.0.0.json)

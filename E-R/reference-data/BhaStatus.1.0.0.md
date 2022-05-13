@@ -6,6 +6,7 @@
 # BhaStatus [Status: Accepted]
 The status of the Bottom Hole Assembly. Proposed reference values: final, progress, plan, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BhaStatus:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook BhaStatus.1.0.0.xlsx](../../Proposals/reference-data/BhaStatus.1.0.0.xlsx)

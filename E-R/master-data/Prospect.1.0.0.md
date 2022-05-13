@@ -6,6 +6,7 @@
 # Prospect [Status: Accepted]
 A named area or location, likely containing commercial deposits of a mineral, that is a candidate for extraction.  This normally means a candidate drilling location..
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Prospect:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Prospect.1.0.0.xlsx](../../Proposals/master-data/Prospect.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema Prospect.1.0.0.json](../../Authoring/master-data/Prospect.1.0.0.json)

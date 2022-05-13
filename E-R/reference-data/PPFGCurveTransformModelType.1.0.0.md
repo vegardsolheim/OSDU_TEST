@@ -6,6 +6,7 @@
 # PPFGCurveTransformModelType 
 Name of the empirical calibrated model used for pressure calculation from a petrophysical curve (sonic or resistivity logs) - such as "Eaton" and  "Bowers",... 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveTransformModelType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveTransformModelType.1.0.0.json](../../Authoring/reference-data/PPFGCurveTransformModelType.1.0.0.json)

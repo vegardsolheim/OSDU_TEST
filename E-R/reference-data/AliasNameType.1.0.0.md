@@ -6,6 +6,7 @@
 # AliasNameType 
 Used to describe the type of name aliases.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AliasNameType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AliasNameType.1.0.0.json](../../Authoring/reference-data/AliasNameType.1.0.0.json)

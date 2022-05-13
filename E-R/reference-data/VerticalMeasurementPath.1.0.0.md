@@ -6,6 +6,7 @@
 # VerticalMeasurementPath 
 The type of vertical distance of a point in a well relative to a defined reference point.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)

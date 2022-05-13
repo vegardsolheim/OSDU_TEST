@@ -6,6 +6,7 @@
 # PersonnelOrganisationRole [Status: Accepted]
 Type of Organisational Role that a person can perform
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PersonnelOrganisationRole:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook PersonnelOrganisationRole.1.0.0.xlsx](../../Proposals/reference-data/PersonnelOrganisationRole.1.0.0.xlsx)

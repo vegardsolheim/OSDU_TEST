@@ -6,6 +6,7 @@
 # FormationPressureTestType [Status: Accepted]
 FIT, LOT, XLOT etc. Proposed reference values: Formation Integrity Test, Leak Off Test, Extended Leak Off Test
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FormationPressureTestType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook FormationPressureTestType.1.0.0.xlsx](../../Proposals/reference-data/FormationPressureTestType.1.0.0.xlsx)

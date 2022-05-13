@@ -6,6 +6,7 @@
 # RiskSubCategory [Status: Accepted]
 The reference values for risk sub-categories following the WITSML standard.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskSubCategory:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: WITSML
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook RiskSubCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskSubCategory.1.0.0.xlsx)

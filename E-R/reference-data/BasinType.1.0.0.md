@@ -6,6 +6,7 @@
 # BasinType 
 A geologic region where an accumulation of deposited sediments has depressed or is preserved within the crust.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BasinType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema BasinType.1.0.0.json](../../Authoring/reference-data/BasinType.1.0.0.json)

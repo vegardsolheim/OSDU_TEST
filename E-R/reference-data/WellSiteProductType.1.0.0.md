@@ -6,6 +6,7 @@
 # WellSiteProductType [Status: Accepted]
 Type of product produced in context of the well site.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellSiteProductType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellSiteProductType.1.0.0.xlsx](../../Proposals/reference-data/WellSiteProductType.1.0.0.xlsx)

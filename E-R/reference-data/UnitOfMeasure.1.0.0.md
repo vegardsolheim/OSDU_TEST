@@ -6,6 +6,7 @@
 # UnitOfMeasure 
 Used to describe the unit of measures.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--UnitOfMeasure:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0.json](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)

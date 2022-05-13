@@ -6,6 +6,7 @@
 # File.CompressedVectorHeaders [Status: Accepted]
 A File type carrying compression and vector header mapping information.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.CompressedVectorHeaders.1.0.0.xlsx](../../Proposals/dataset/File.CompressedVectorHeaders.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema File.CompressedVectorHeaders.1.0.0.json](../../Authoring/dataset/File.CompressedVectorHeaders.1.0.0.json)

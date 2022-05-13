@@ -6,6 +6,7 @@
 # FluidRheologicalModelType [Status: Accepted]
 Mathematical model used in cement calculations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidRheologicalModelType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook FluidRheologicalModelType.1.0.0.xlsx](../../Proposals/reference-data/FluidRheologicalModelType.1.0.0.xlsx)

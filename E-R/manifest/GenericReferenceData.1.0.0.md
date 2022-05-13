@@ -6,6 +6,7 @@
 # GenericReferenceData 
 An auto-generated placeholder schema representing reference-data group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GenericReferenceData:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema GenericReferenceData.1.0.0.json](../../Authoring/manifest/GenericReferenceData.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericReferenceData.1.0.0.json](../../Generated/manifest/GenericReferenceData.1.0.0.json)
 * Link to &rarr; [Example Record GenericReferenceData.1.0.0.json](../../Examples/manifest/GenericReferenceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

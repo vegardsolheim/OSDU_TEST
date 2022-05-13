@@ -6,6 +6,7 @@
 # Organisation 
 A legal or administrative body, institution, or company, or any of its divisions.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Organisation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Organisation:1.1.0`](Organisation.1.1.0.md)
 * **Migration Guide** to schema kind [`osdu:wks:master-data--Organisation:1.0.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)

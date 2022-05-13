@@ -6,6 +6,7 @@
 # AnisotropyType 
 Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AnisotropyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AnisotropyType.1.0.0.json](../../Authoring/reference-data/AnisotropyType.1.0.0.json)

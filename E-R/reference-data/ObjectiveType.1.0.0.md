@@ -6,6 +6,7 @@
 # ObjectiveType 
 Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ObjectiveType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0.json](../../Authoring/reference-data/ObjectiveType.1.0.0.json)

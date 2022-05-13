@@ -6,6 +6,7 @@
 # CellShapeType [Status: Accepted]
 An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CellShapeType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook CellShapeType.1.0.0.xlsx](../../Proposals/reference-data/CellShapeType.1.0.0.xlsx)

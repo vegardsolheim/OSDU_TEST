@@ -6,6 +6,7 @@
 # MudClass [Status: Accepted]
 The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MudClass:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook MudClass.1.0.0.xlsx](../../Proposals/reference-data/MudClass.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # AbstractFacilitySpecification 
 A property, characteristic, or attribute about a facility that is not described explicitly elsewhere.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilitySpecification:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractFacilitySpecification.1.0.0.json](../../Authoring/abstract/AbstractFacilitySpecification.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilitySpecification.1.0.0.json](../../Generated/abstract/AbstractFacilitySpecification.1.0.0.json)
  

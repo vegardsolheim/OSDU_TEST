@@ -6,6 +6,7 @@
 # LithoStratigraphy [Status: Accepted]
 Name of lithostratigraphy, regionally dependent
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LithoStratigraphy:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook LithoStratigraphy.1.0.0.xlsx](../../Proposals/reference-data/LithoStratigraphy.1.0.0.xlsx)

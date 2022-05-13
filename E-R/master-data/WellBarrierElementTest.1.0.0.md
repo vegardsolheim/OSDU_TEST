@@ -6,6 +6,7 @@
 # WellBarrierElementTest [Status: Accepted]
 Describes a complete sequence to test for the Well Integrity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellBarrierElementTest:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook WellBarrierElementTest.1.0.0.xlsx](../../Proposals/master-data/WellBarrierElementTest.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellBarrierElementTest.1.0.0.json](../../Authoring/master-data/WellBarrierElementTest.1.0.0.json)

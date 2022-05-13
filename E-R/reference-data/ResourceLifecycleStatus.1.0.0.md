@@ -6,6 +6,7 @@
 # ResourceLifecycleStatus 
 Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ResourceLifecycleStatus:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema ResourceLifecycleStatus.1.0.0.json](../../Authoring/reference-data/ResourceLifecycleStatus.1.0.0.json)

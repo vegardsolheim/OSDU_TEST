@@ -6,6 +6,7 @@
 # ColumnShapeType [Status: Accepted]
 An enumeration for column shape types based on RESQML, i.e. triangular, quadrilateral, polygonal.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ColumnShapeType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ColumnShapeType.1.0.0.xlsx](../../Proposals/reference-data/ColumnShapeType.1.0.0.xlsx)

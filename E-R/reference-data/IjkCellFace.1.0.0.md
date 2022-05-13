@@ -6,6 +6,7 @@
 # IjkCellFace [Status: Accepted]
 An enumeration of the face of a cell in an IJK grid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IjkCellFace:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook IjkCellFace.1.0.0.xlsx](../../Proposals/reference-data/IjkCellFace.1.0.0.xlsx)

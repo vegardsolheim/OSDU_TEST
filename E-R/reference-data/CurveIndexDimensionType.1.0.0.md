@@ -7,6 +7,7 @@
 DEPRECATED: (not used anywhere) Describes the physical dimension a curve index is defined from - can be Depth, Time, Counter,...
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CurveIndexDimensionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CurveIndexDimensionType.1.0.0.json](../../Authoring/reference-data/CurveIndexDimensionType.1.0.0.json)

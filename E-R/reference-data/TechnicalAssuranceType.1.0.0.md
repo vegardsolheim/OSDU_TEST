@@ -6,6 +6,7 @@
 # TechnicalAssuranceType [Status: Accepted]
 The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/TechnicalAssuranceType.1.0.0.xlsx)

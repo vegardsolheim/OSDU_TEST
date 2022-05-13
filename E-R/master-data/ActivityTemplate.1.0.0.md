@@ -6,6 +6,7 @@
 # ActivityTemplate [Status: Accepted]
 Description of one type of activity, e.g., a work-step in a workflow.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplate:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ActivityTemplate.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplate.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ActivityTemplate.1.0.0.json](../../Authoring/master-data/ActivityTemplate.1.0.0.json)

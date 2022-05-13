@@ -6,6 +6,7 @@
 # CompressionMethodType 
 A scheme for packing data into a smaller digital space.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CompressionMethodType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema CompressionMethodType.1.0.0.json](../../Authoring/reference-data/CompressionMethodType.1.0.0.json)

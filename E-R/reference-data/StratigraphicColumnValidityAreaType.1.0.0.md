@@ -6,6 +6,7 @@
 # StratigraphicColumnValidityAreaType [Status: Accepted]
 Member where the custom stratigraphic column has been produced.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicColumnValidityAreaType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook StratigraphicColumnValidityAreaType.1.0.0.xlsx](../../Proposals/reference-data/StratigraphicColumnValidityAreaType.1.0.0.xlsx)

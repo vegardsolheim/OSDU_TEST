@@ -6,6 +6,7 @@
 # StratigraphicRoleType [Status: Accepted]
 The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicRoleType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook StratigraphicRoleType.1.0.0.xlsx](../../Proposals/reference-data/StratigraphicRoleType.1.0.0.xlsx)
