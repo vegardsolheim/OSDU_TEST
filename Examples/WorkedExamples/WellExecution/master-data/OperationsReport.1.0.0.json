@@ -320,7 +320,7 @@
       "Duration": "2020-02-22T00:15:00.00Z",
       "ActivityCodeID": "partition_id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
       "IsProductive": true,
-      "Comments": "Held tool box talk. "
+      "Comments": "Held tool box talk."
    },
    {
       "StartDateTime": "2020-01-22T11:45:00.00Z",
@@ -342,7 +342,7 @@
       "StartDateTime": "2020-01-22T16:45:00.00Z",
       "EndDateTime": "2020-01-22T18:00:00.00Z",
       "Duration": "2020-02-22T01:00:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
+      "ActivityCodeID": "partition_id:reference-data--ActivityCode:d_cw_wcic:",
       "IsProductive": true,
       "Comments": "Personnel transited from CC to AA via BB."
    },
