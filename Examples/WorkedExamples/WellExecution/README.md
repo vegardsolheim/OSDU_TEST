@@ -8,7 +8,7 @@
 This is what a typical operations report might look like:
 ![Example of an Operations Report](Illustrations/OpsReportExample.png)
 
-# Typical Usage
+## Typical Usage
 
 An Operations Report is primarily intended to be used as a daily report for drilling or well maintenance activities,
 although it is flexible to use for any time duration and for other work activities beyond drilling or well maintenance.
