@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ETPDataspace [Status: Pending]
+# ETPDataspace [Status: Accepted]
 Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ETPDataspace:1.0.0`
 * Governance Authorities: OSDU
