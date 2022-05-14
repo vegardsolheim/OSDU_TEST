@@ -19,6 +19,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
       {
@@ -27,6 +28,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
       {
@@ -35,6 +37,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
       {
@@ -43,6 +46,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
       }
     ]
