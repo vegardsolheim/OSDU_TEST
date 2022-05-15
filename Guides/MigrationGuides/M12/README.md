@@ -64,6 +64,14 @@ Migration instructions [`Wellbore:1.0.0` to `Wellbore:1.1.0`](Wellbore.1.0.0.md)
    2. Wellbore's `PrimaryMaterialTypeID` &rarr; [`MaterialType:1.0.0`](./WellProductType.1.0.0.md) superseded
       by `PrimaryProductTypeID` &rarr; [`WellProductType:1.0.0`](./WellProductType.1.0.0.md).
 
+## VerticalMeasurements, References across Records
+
+The `AbstractFacilityVerticalMeasurement` has been augmented with a new relationship, `VerticalReferenceEntityID`, to
+the 'parent' record, which contains the `data.VerticalMeasurement[]` element with `VerticalMeasurementID`
+== `VerticalReferenceEntityID`.
+
+Further information in [`AbstractFacilityVerticalMeasurement:1.0.0`](AbstractFacilityVerticalMeasurement.1.0.0.md).
+
 ## Seismic Domain, VSP Acquisition
 
 A new minor version of SeismicAcquisitionSurvey is provided supporting the Vertical Seismic Profiling with relationships
