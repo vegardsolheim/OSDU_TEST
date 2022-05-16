@@ -648,8 +648,8 @@ what conditions the sample was taken.
 
 [Back to TOC](#TOC)
 
-## Worked Examples
-For examples of how these objects are represented within OSDU, here are some populated examples:
+## BHARun Worked Example
+The following is an example of BHARun:
   
 <details>
 
@@ -667,8 +667,5 @@ For examples of how these objects are represented within OSDU, here are some pop
 </details>
 
 
- 
-
-- OperationsReport:1.0.0 - [(will be provided in a later milestone)](./master-data/OperationsReport.1.0.0.json)
 
 [Back to TOC](#TOC)
