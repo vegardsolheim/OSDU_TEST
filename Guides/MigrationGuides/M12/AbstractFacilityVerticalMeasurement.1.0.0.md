@@ -12,6 +12,25 @@ The relationships are exemplified by the following figure:
 
 ![VerticalReferenceEntity](../../Chapters/Illustrations/03/VerticalReferenceEntity.png)
 
+
+## Case 1: No References
+
+In case of vertical measurement definitions without any references to external `data.VerticalMeasurements[]` members 
+then **_no migration is required_**.
+
+## Case 2: Internal References
+
+In case of vertical measurement definitions with internal references, i.e., `VerticalReferenceID` referring to members 
+in the same record, no mandatory migration is required, however, for clarity it is **_recommended to populate_** the 
+`VerticalReferenceEntityID` with the record `id`, followed by the version separator colon.
+
+## Case 3: External References, Migration
+
+In case of vertical measurement definitions with internal references, i.e., `VerticalReferenceID` referring to members 
+in another record, e.g., a `VerticalReferenceID` in a WellLog's `data.VerticalMeasurement` that refers to an element in 
+`data.VerticalMeasurements[]` parent Well, then the `VerticalReferenceEntityID` relationship **_must be populated_** with the 
+Well's `id`.
+
 Further guidance is provided in the [Schema Usage Guide](../../Chapters/03-VerticalMeasurements.md#34-recommendations-best-practice).
 
 ---
