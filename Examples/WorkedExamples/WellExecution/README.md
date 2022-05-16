@@ -82,6 +82,170 @@ Here is the comment for End Date Time
 }
 ```
 
+<details>
+
+<summary markdown="span">"Main" JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "StartDateTime": "2020-01-22T06:00:00.00Z",
+    "EndDateTime": "2020-02-23T00:00:00.00Z",
+    "DrillActivity": [
+      {
+        "StartDateTime": "2020-01-22T06:00:00.00Z",
+        "EndDateTime": "2020-01-22T08:00:00.00Z",
+        "Duration": "2020-02-22T02:00:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
+        "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
+        "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
+        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
+        "IsProductive": true,
+        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
+      },
+      {
+        "StartDateTime": "2020-01-22T08:00:00.00Z",
+        "EndDateTime": "2020-01-22T10:45:00.00Z",
+        "Duration": "2020-02-22T02:75:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:wait:",
+        "IsProductive": true,
+        "Comments": "Waited on surfer on other operations."
+      },
+      {
+        "StartDateTime": "2020-01-22T10:45:00.00Z",
+        "EndDateTime": "2020-01-22T11:30:00.00Z",
+        "Duration": "2020-02-22T00:45:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:m_cw_wcic:",
+        "IsProductive": true,
+        "Comments": "Personnel transited from AA to CC via BB. "
+      },
+      {
+        "StartDateTime": "2020-01-22T11:30:00.00Z",
+        "EndDateTime": "2020-01-22T11:45:00.00Z",
+        "Duration": "2020-02-22T00:15:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
+        "IsProductive": true,
+        "Comments": "Held tool box talk."
+      },
+      {
+        "StartDateTime": "2020-01-22T11:45:00.00Z",
+        "EndDateTime": "2020-01-22T15:45:00.00Z",
+        "Duration": "2020-02-22T04:00:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
+        "IsProductive": true,
+        "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft)."
+      },
+      {
+        "StartDateTime": "2020-01-22T15:45:00.00Z",
+        "EndDateTime": "2020-01-22T16:45:00.00Z",
+        "Duration": "2020-02-22T01:00:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
+        "IsProductive": true,
+        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
+      },
+      {
+        "StartDateTime": "2020-01-22T16:45:00.00Z",
+        "EndDateTime": "2020-01-22T18:00:00.00Z",
+        "Duration": "2020-02-22T01:00:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:d_cw_wcic:",
+        "IsProductive": true,
+        "Comments": "Personnel transited from CC to AA via BB."
+      },
+      {
+        "StartDateTime": "2020-01-22T18:00:00.00Z",
+        "EndDateTime": "2020-01-22T06:00:00.00Z",
+        "Duration": "2020-02-22T01:00:00.00Z",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:shutdown:",
+        "IsProductive": true,
+        "Comments": "Shutdown for night. "
+      }
+    ],
+    "WellboreID": "partition-id:master-data--Wellbore:GSK:",
+    "WellAlias": {
+      "Identifier": "MN_ABC_2",
+      "Description": "GSK",
+      "Authority": "Producing KMM"
+    },
+    "WellboreAlias": [
+      {
+        "Identifier": "MN_ABC_2",
+        "Description": "GSK",
+        "Authority": "Producing KMM"
+      }
+    ],
+    "StatusInfo": [
+      {
+        "StatusDateTime": "2020-01-22T06:00:00.00Z",
+        "Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
+        "Forecast24Hr": "Continue GSK well plug installation procedure.",
+        "Rig": "Slickline Unit",
+        "Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234"
+      }
+    ],
+    "FluidsIDs": [
+      "partition-id:master-data--FluidsReport:SomeUniqueFluidsReportID:"
+    ],
+    "PorePressure": [
+      "partition-id:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+    ],
+    "TimedComments": [
+      {
+        "Comment": "Example Comment",
+        "CommentTime": "2020-02-13T09:13:15.55Z"
+      }
+    ],
+    "CustomerId": "partition-id:master-data--Organisation:4:",
+    "StewardingCompanyID": "partition-id:master-data--Organisation:2:",
+    "StewardingCompanyTeamID": "partition-id:master-data--Organisation:3:",
+    "Personnel": [
+      {
+        "OrganizationID": "partition-id:master-data--Organisation:1:",
+        "HeadCount": 1,
+        "TotalTime": 0.0,
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Harry - Days Offshore - 21 Service"
+      },
+      {
+        "OrganizationID": "partition-id:master-data--Organisation:2:",
+        "HeadCount": 4,
+        "TotalTime": 0.0,
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
+        "Comments": "Slickline - Days Offshore: 10"
+      }
+    ],
+    "HSE": [
+      {
+        "Comments": "Safety Topic: Exercise"
+      }
+    ],
+    "JobContact": [
+      {
+        "PhoneNumber": "1-222-555-7777",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:TechnicalSupport:",
+        "Name": "Benson"
+      },
+      {
+        "PhoneNumber": "1-222-555-8888",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:SeniorObserver:",
+        "Name": "Stephen"
+      }
+    ],
+    "CostDay": 2945,
+    "Customer": "DC",
+    "StewardingCompany": "DC",
+    "StewardingCompanyTeam": "KMM",
+    "Forecast24Hr": "Continue GSK well plug installation procedure",
+    "TotalCost": 32967,
+    "TotalDays": 5.98,
+    "TotalNPT": 0.0,
+    "Name": "SDFN"
+  }
+}
+```
+</details>
+
 [Back to TOC](#TOC)
 
 #### Status Info
@@ -234,10 +398,10 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T06:00:00.00Z",
         "EndDateTime": "2020-01-22T08:00:00.00Z",
         "Duration": "2020-02-22T02:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-        "TypeActivityClassID": "namespace:reference-data--DrillingActivityClassType:planned:",
-        "ActivityOutcomeID": "namespace:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "namespace:reference-data--ActivityOutcomeDetail:success:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
+        "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
+        "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
+        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "IsProductive": true,
         "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
       },
@@ -245,7 +409,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T08:00:00.00Z",
         "EndDateTime": "2020-01-22T10:45:00.00Z",
         "Duration": "2020-02-22T02:75:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:wait:",
         "IsProductive": true,
         "Comments": "Waited on surfer on other operations."
       },
@@ -253,7 +417,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T10:45:00.00Z",
         "EndDateTime": "2020-01-22T11:30:00.00Z",
         "Duration": "2020-02-22T00:45:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:m_cw_wcic:",
         "IsProductive": true,
         "Comments": "Personnel transited from AA to CC via BB. "
       },
@@ -261,15 +425,15 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T11:30:00.00Z",
         "EndDateTime": "2020-01-22T11:45:00.00Z",
         "Duration": "2020-02-22T00:15:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "IsProductive": true,
-        "Comments": "Held tool box talk. "
+        "Comments": "Held tool box talk."
       },
       {
         "StartDateTime": "2020-01-22T11:45:00.00Z",
         "EndDateTime": "2020-01-22T15:45:00.00Z",
         "Duration": "2020-02-22T04:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
         "IsProductive": true,
         "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft)."
       },
@@ -277,7 +441,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T15:45:00.00Z",
         "EndDateTime": "2020-01-22T16:45:00.00Z",
         "Duration": "2020-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
         "IsProductive": true,
         "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
       },
@@ -285,7 +449,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T16:45:00.00Z",
         "EndDateTime": "2020-01-22T18:00:00.00Z",
         "Duration": "2020-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:d_cw_wcic:",
         "IsProductive": true,
         "Comments": "Personnel transited from CC to AA via BB."
       },
@@ -293,7 +457,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T18:00:00.00Z",
         "EndDateTime": "2020-01-22T06:00:00.00Z",
         "Duration": "2020-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:cnds_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:shutdown:",
         "IsProductive": true,
         "Comments": "Shutdown for night. "
       }
@@ -317,7 +481,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2020-01-22T15:45:00.00Z",
         "EndDateTime": "2020-01-22T16:45:00.00Z",
         "Duration": "2020-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
         "IsProductive": true,
         "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
       }
@@ -393,17 +557,17 @@ personnel info.
   "data": {
     "Personnel": [
       {
-        "OrganizationID": "namespace:master-data--Organisation:1:",
+        "OrganizationID": "partition-id:master-data--Organisation:1:",
         "HeadCount": 1,
         "TotalTime": 0.0,
-        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
         "Comments": "Harry - Days Offshore - 21 Service"
       },
       {
-        "OrganizationID": "namespace:master-data--Organisation:2:",
+        "OrganizationID": "partition-id:master-data--Organisation:2:",
         "HeadCount": 4,
         "TotalTime": 0.0,
-        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
         "Comments": "Slickline - Days Offshore: 10"
       }
     ]
@@ -580,7 +744,7 @@ This object may be relocated to be with the Well object in a future release.
     "WellAlias": {
       "Identifier": "MN_ABC_2",
       "Description": "GSK",
-      "Authority": "Mobil Producing KMM"
+      "Authority": "Producing KMM"
     }
   }
 }
@@ -617,9 +781,9 @@ This object may be relocated to be with the Wellbore object in a future release.
   "data": {
     "WellboreAlias": [
       {
-        "Identifier": "MN_ABC_2.1",
+        "Identifier": "MN_ABC_2",
         "Description": "GSK",
-        "Authority": "Mobil Producing KMM"
+        "Authority": "Producing KMM"
       }
     ]
   }
