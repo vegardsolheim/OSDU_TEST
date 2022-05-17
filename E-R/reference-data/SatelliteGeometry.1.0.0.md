@@ -95,16 +95,16 @@ the reference value type defining the orbit or flight direction of the satellite
 
 # Reference Values for SatelliteGeometry.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SatelliteGeometry:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Ascending|Ascending|Ascending|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4fc404e9.|2022-05-10T07:56:06+02:00|
-|Descending|Descending|Descending|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4fc404e9.|2022-05-10T07:56:06+02:00|
-|GeoStationary|GeoStationary|GeoStationary|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Authoring/SatelliteGeometry.1.0.0.xlsx; commit SHA 4fc404e9.|2022-05-10T07:56:06+02:00|
+|Ascending|Ascending|Ascending|The satellite is travelling South to North and imaging to the East|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Descending|Descending|Descending|The satellite is travelling North to South and imaging to the West|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|GeoStationary|GeoStationary|GeoStationary|The orbital period of the satellite is equal to Earth&#x27;s rotational period, one sidereal day. Appears motionless.|OSDU|Workbook Published/SatelliteGeometry.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  

@@ -628,3 +628,14 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
      to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the 
      depth range for sources and receivers. There is no migration effort expected because only new features are 
      enabled. Details in the [SeismicAcquisitionSurvey migration page](../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md).
+8. **ProcessedInSAR** provided by the Carbon Capture and Storage work-stream.<br>
+   This milestone introduces a work-product-component for ProcessedInSAR measurements: "Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time"
+   1. [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0`](../E-R/work-product-component/ProcessedInSAR.1.0.0.md) 
+      as the main new entity type,<br>supported by the following reference value types:
+   2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../E-R/reference-data/InSARApplication.1.0.0.md) (LOCAL governance)
+   3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../E-R/reference-data/InSARFrequencyBand.1.0.0.md) (FIXED governance)
+   4. [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../E-R/reference-data/InSARImageMode.1.0.0.md) (LOCAL governance)
+   5. [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../E-R/reference-data/InSARPolarisation.1.0.0.md) (FIXED governance)
+   6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../E-R/reference-data/InSARProcessingType.1.0.0.md) (OPEN governance)
+   7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../E-R/reference-data/SatelliteGeometry.1.0.0.md) (OPEN governance)
+   8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../E-R/reference-data/SatelliteMission.1.0.0.md) (LOCAL governance)
