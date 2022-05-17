@@ -13,6 +13,7 @@ The tables below list entity types with spatial location information and/or name
 ## dataset
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|
+|&rarr; [osdu:wks:dataset--ETPDataspace:1.0.0](dataset/ETPDataspace.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.Generic:1.0.0](dataset/File.Generic.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:dataset--File.GeoJSON:1.0.0](dataset/File.GeoJSON.1.0.0.md) |  - | data.Name | No location defined in schema|

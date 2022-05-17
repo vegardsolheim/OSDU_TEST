@@ -521,18 +521,25 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-03-18 (towards M12)
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
 1. **Cross-cutting Changes**<br>
-   The use of `const` in schemas is problematic. The `const` keyword is not supported in Open API Specification (OAS3).
-   The indexer code expects a `type` keyword to figure out _what_ to index. This milestone adds a `type` keyword in
-   addition to `const`, which is redundant from a schema perspective, however, compatible with non-breaking schema
-   change if the `const` keyword stays. The affected schema fragments are 
-   [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
-   [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
-2. **Earth Modeling/Reservoir**<br>
-   Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
-   the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
-   following new types are introduced:
-   1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
-   2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+   1. The use of `const` in schemas is problematic.<br>
+      The `const` keyword is not supported in Open API Specification (OAS3). The indexer code expects a `type` keyword
+      to figure out _what_ to index. This milestone adds a `type` keyword in addition to `const`, which is redundant
+      from a schema perspective, however, compatible with non-breaking schema change if the `const` keyword stays. The
+      affected schema fragments are
+      * [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
+      * [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
+   2. New Keys properties in [AbstractActivityParameter](abstract/AbstractActivityParameter.1.0.0.md):
+      1. `IntegerParameterKey`: Integer value from "ParameterKey" parameter, associated with this parameter. Example: {"ParameterKey": "index", "StringParameterKey: 2}.
+      2. `StringParameterKey`: String value from "ParameterKey" parameter, associated with this parameter. Can be used to associate with parameter values of type string or data quantity. In the later case, the string representation of the quantity value will be used. Example: {"ParameterKey": "facies", "StringParameterKey: "shale"}, {"ParameterKey":"depth", "StringParameterKey":"1545.43m"}
+2. **Earth Modeling/Reservoir**
+   1. Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
+      the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
+      following new types are introduced:
+      1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
+      2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+   2. **ETPDataspace**
+      1. [osdu:wks:dataset--ETPDataspace:1.0.0](../E-R/dataset/ETPDataspace.1.0.0.md) describes the location and
+         attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above
 3. **Geodetic Catalog**<br>
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.

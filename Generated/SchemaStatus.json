@@ -64,6 +64,7 @@
   "osdu:wks:AbstractWorkProductComponent:1.1.0": "DEVELOPMENT",
   "osdu:wks:DataCollection:1.0.0": "DEVELOPMENT",
   "osdu:wks:Manifest:1.0.0": "DEVELOPMENT",
+  "osdu:wks:dataset--ETPDataspace:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.Generic:1.0.0": "DEVELOPMENT",
   "osdu:wks:dataset--File.GeoJSON:1.0.0": "DEVELOPMENT",

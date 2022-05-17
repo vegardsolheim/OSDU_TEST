@@ -75,6 +75,7 @@ cts
 curation
 d
 datasets
+dataspace
 datetime
 datums
 dayrate
@@ -109,6 +110,7 @@ ecd
 ed50
 elev
 ellipsoids
+eml
 emw
 endian
 endianness
@@ -121,6 +123,7 @@ epsg
 erathem
 erosional
 esri
+etp
 extensible
 f
 facies
