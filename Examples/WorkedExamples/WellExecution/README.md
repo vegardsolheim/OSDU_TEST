@@ -58,15 +58,15 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StartDateTime)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "StartDateTime": "2022-01-22T06:00:00.00Z"
- }
+  "data": {
+    "StartDateTime": "2022-01-22T06:00:00.00Z"
+  }
 }
 ```
 </details>
@@ -74,15 +74,15 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>EndDateTime</code> = 2022-01-23T06:00:00.00Z JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>EndDateTime</code> = 2022-01-23T06:00:00.00Z JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.EndDateTime)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "EndDateTime": "2022-01-23T06:00:00.00Z"
- }
+  "data": {
+    "EndDateTime": "2022-02-23T00:00:00.00Z"
+  }
 }
 ```
 </details>
@@ -90,45 +90,45 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>WellboreID</code> = GSK JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellboreID</code> = GSK JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreID)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "WellboreID": "namespace:master-data--Wellbore:GSK:"
- }
+  "data": {
+    "WellboreID": "partition-id:master-data--Wellbore:GSK:"
+  }
 }
 ```
 </details>
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>Customer</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Customer</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "Customer": "DC"
- }
+  "data": {
+    "Customer": "DC"
+  }
 }
 ```
 </details>
  
 <details>
 
-<summary markdown="span"><code>data</code> for <code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "StewardingCompany": "DC"
- }
+  "data": {
+    "StewardingCompany": "DC"
+  }
 }
 ```
 </details>
@@ -136,45 +136,45 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "StewardingCompanyTeam": "KMM"
- }
+  "data": {
+    "StewardingCompanyTeam": "KMM"
+  }
 }
 ```
 </details>
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>TotalCost</code> = 32967 JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>TotalCost</code> = 32967 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalCost)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "TotalCost": 32967
- }
+  "data": {
+    "TotalCost": 32967
+  }
 }
 ```
 </details>
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>TotalDays</code> = 5.98 JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>TotalDays</code> = 5.98 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalDays)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "TotalDays": 5.98
- }
+  "data": {
+    "TotalDays": 5.98
+  }
 }
 ```
 
@@ -183,15 +183,15 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>TotalNPT</code> = 0.00 JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>TotalNPT</code> = 0.00 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalNPT)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "TotalNPT": 0.00
- }
+  "data": {
+    "TotalNPT": 0.0
+  }
 }
 ```
 
@@ -199,15 +199,15 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>CostDay</code> = 2945 JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>CostDay</code> = 2945 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.CostDay)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "CostDay": 2945
- }
+  "data": {
+    "CostDay": 2945
+  }
 }
 ```
 
@@ -215,15 +215,15 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>data</code> for <code>Name</code> = SDFN JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Name</code> = SDFN JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Name)</OsduImportJSON>
 
 ```json
 {
-"data": {
-   "Name": "SDFN"
- }
+  "data": {
+    "Name": "SDFN"
+  }
 }
 ```
 
@@ -303,7 +303,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2022-01-22T10:45:00.00Z",
         "EndDateTime": "2022-01-22T11:30:00.00Z",
         "Duration": "2022-02-22T00:45:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:m_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
         "IsProductive": true,
         "Comments": "Personnel transited from AA to CC via BB. "
       },
@@ -335,7 +335,7 @@ object is definitely NOT restricted to just drilling operations.
         "StartDateTime": "2022-01-22T16:45:00.00Z",
         "EndDateTime": "2022-01-22T18:00:00.00Z",
         "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:d_cw_wcic:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
         "IsProductive": true,
         "Comments": "Personnel transited from CC to AA via BB."
       }
