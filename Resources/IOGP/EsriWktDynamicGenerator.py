@@ -98,6 +98,19 @@ class EsriWktDynamicGenerator(object):
             if method_name == EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B:
                 esri_wkt_output = re.sub('Hotine_Oblique_Mercator_Azimuth_Center', 'Rectified_Skew_Orthomorphic_Center',
                                          esri_wkt_output, flags=re.IGNORECASE)
+                xy_plain_rotation_parameter = ogc_wkt_output.split(',')[39].split('"')[1]
+                if xy_plain_rotation_parameter == 'Angle from Rectified to Skew Grid':
+                    xy_plain_rotation_parameter = '"XY_Plane_Rotation"'
+                    xy_plain_rotation = ogc_wkt_output.split(',')[40].split('"')[0]
+                    modified_xy_plain_rotation = xy_plain_rotation_parameter + ',' + xy_plain_rotation
+                    final_xy_plain_rotation = 'PARAMETER[' + modified_xy_plain_rotation + ']]'
+                    esri_wkt_output = ','.join([esri_wkt_output[:-1], final_xy_plain_rotation])
+
+            if method_name == EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP:
+                esri_wkt_output = re.sub('Lambert_Conformal_Conic', 'Lambert_Conformal_Conic_1SP',
+                                         esri_wkt_output, flags=re.IGNORECASE)
+                esri_wkt_output = esri_wkt_output.replace('PARAMETER["Standard_Parallel_1",28.5000000000003],', '')
+
             authority_value = ','.join(ogc_wkt_output.split(',')[-2:])
             if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
                 [esri_wkt_output[:-1], authority_value])
@@ -148,5 +161,3 @@ class EsriWktDynamicGenerator(object):
 
 if __name__ == '__main__':
     EsriWktDynamicGenerator()
-# EsriWktDynamicGenerator().get_esri_for_crs("crs",'https://geodetic-registry.shell.com/api/v1/','50147')
-# EsriWktDynamicGenerator().get_esri_for_ct("ct",'https://geodetic-registry.shell.com/api/v1/','1133')
