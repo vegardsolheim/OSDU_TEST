@@ -11,9 +11,9 @@
   "description": "Describes a record's overall suitability for general business consumption based on level of trust.",
   "type": "object",
   "properties": {
-    "TechnicalAssuranceID": {
+    "TechnicalAssuranceTypeID": {
       "type": "string",
-      "title": "Technical Assurance ID",
+      "title": "Technical Assurance Type ID",
       "description": "Describes a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single \"preferred\" or \"definitive\" record by comparison with other records.",
       "example": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
       "x-osdu-attribution-authority": "The Open Group",
@@ -178,7 +178,7 @@
     }
   },
   "required": [
-    "TechnicalAssuranceID"
+    "TechnicalAssuranceTypeID"
   ],
   "x-osdu-inheriting-from-kind": []
 }

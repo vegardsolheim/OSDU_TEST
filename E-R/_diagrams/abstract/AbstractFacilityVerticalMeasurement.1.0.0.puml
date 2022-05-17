@@ -45,7 +45,7 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    abstract class "AbstractTechnicalAssurance" <<abstract>>
    "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
    class "TechnicalAssuranceType" <<reference-data>>
-   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
+   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
    "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    abstract class "AbstractContact" <<abstract>>
    "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"

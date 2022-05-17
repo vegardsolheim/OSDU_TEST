@@ -140,7 +140,7 @@ abstract class "AbstractWPCGroupType" <<abstract>>
    "Prospect" --> "1" "ProspectType" : "ProspectTypeID"
    "ProspectType" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractGeoProspectContext" --> "1" "ProspectType" : "GeoTypeID"
-   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
+   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
    "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
    class "WorkflowUsageType" <<reference-data>>
    "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "AcceptableUsage[].WorkflowUsage"

@@ -158,7 +158,7 @@ abstract class "AbstractInterpretation" <<abstract>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
    abstract class "AbstractTechnicalAssurance" <<abstract>>
    "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
-   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceID"
+   "AbstractTechnicalAssurance" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
    abstract class "AbstractContact" <<abstract>>
    "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
    class "ContactRoleType" <<reference-data>>

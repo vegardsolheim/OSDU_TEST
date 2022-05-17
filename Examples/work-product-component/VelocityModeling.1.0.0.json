@@ -74,7 +74,7 @@
     "IsDiscoverable": true,
     "TechnicalAssurances": [
       {
-        "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
+        "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Trusted:",
         "Reviewers": [
           {
             "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
