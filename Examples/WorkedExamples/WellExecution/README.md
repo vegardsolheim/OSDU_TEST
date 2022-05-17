@@ -71,7 +71,7 @@ End Date/Time for the report
 ```json
 {
 "data": {
-   "StartDateTime": "2022-01-22T06:00:00.00Z"
+   "EndDateTime": "2022-01-23T06:00:00.00Z"
  }
 }
 ```
