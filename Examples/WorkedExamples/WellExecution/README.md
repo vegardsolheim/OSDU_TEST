@@ -45,7 +45,7 @@ for this purpose.
 
 ### Operations Report Elements
 
-#### Top Level
+#### Main
 
 Primarily for identifying the Start and End Date/Time for the report and relationships to other master objects. Some of
 the "header" information on an Operations Report will be sourced from the corresponding Well or Wellbore object rather
@@ -56,8 +56,12 @@ than being stored in the Operations Report directly.
 > referencing the customer, stewarding company and team, total authorized costs and target days should be associated 
 > with the WellActivity object.
 
-##### Start Date Time
-Start Date/Time for the report
+<details>
+
+<summary markdown="span"><code>data</code> for <code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StartDateTime)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -65,9 +69,15 @@ Start Date/Time for the report
  }
 }
 ```
+</details>
 
-##### End Date Time
-End Date/Time for the report
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>EndDateTime</code> = 2022-01-23T06:00:00.00Z JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.EndDateTime)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -75,8 +85,15 @@ End Date/Time for the report
  }
 }
 ```
+</details>
 
-##### Wellbore Object
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>WellboreID</code> = GSK JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreID)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -84,8 +101,14 @@ End Date/Time for the report
  }
 }
 ```
+</details>
 
-##### Customer
+<details>
+
+<summary markdown="span"><code>data</code> for <code>Customer</code> = DC JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -93,8 +116,14 @@ End Date/Time for the report
  }
 }
 ```
+</details>
+ 
+<details>
 
-##### Stewarding Company
+<summary markdown="span"><code>data</code> for <code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -102,8 +131,15 @@ End Date/Time for the report
  }
 }
 ```
+</details>
 
-##### Stewarding Company Team
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -111,8 +147,14 @@ End Date/Time for the report
  }
 }
 ```
+</details>
 
-##### Total Cost
+<details>
+
+<summary markdown="span"><code>data</code> for <code>TotalCost</code> = 32967 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalCost)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -120,8 +162,14 @@ End Date/Time for the report
  }
 }
 ```
+</details>
 
-##### Total Days
+<details>
+
+<summary markdown="span"><code>data</code> for <code>TotalDays</code> = 5.98 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalDays)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -130,7 +178,15 @@ End Date/Time for the report
 }
 ```
 
-##### Total NPT
+</details>
+
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>TotalNPT</code> = 0.00 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalNPT)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -139,7 +195,14 @@ End Date/Time for the report
 }
 ```
 
-##### Cost Day
+</details>
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>CostDay</code> = 2945 JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.CostDay)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -148,7 +211,14 @@ End Date/Time for the report
 }
 ```
 
-##### Name
+</details>
+
+<details>
+
+<summary markdown="span"><code>data</code> for <code>Name</code> = SDFN JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Name)</OsduImportJSON>
+
 ```json
 {
 "data": {
@@ -157,187 +227,8 @@ End Date/Time for the report
 }
 ```
 
-```json
-{
-  "data": {
-   "StartDateTime": "2022-01-22T06:00:00.00Z",
-    "EndDateTime": "2022-01-23T00:00:00.00Z",
-    "WellboreID": "namespace:master-data--Wellbore:GSK:",
-    "Customer": "DC",
-    "StewardingCompany": "DC",
-    "StewardingCompanyTeam": "KMM",
-    "TotalCost": 32967,
-    "TotalDays": 5.98,
-    "TotalNPT": 0.00,
-    "CostDay": 2945,
-    "Name": "SDFN"
-  }
-}
-```
-
-<details>
-
-<summary markdown="span">"Main" JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "StartDateTime": "2022-01-22T06:00:00.00Z",
-    "EndDateTime": "2022-02-23T00:00:00.00Z",
-    "DrillActivity": [
-      {
-        "StartDateTime": "2022-01-22T06:00:00.00Z",
-        "EndDateTime": "2022-01-22T08:00:00.00Z",
-        "Duration": "2022-02-22T02:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-        "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
-        "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
-        "IsProductive": true,
-        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
-      },
-      {
-        "StartDateTime": "2022-01-22T08:00:00.00Z",
-        "EndDateTime": "2022-01-22T10:45:00.00Z",
-        "Duration": "2022-02-22T02:75:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:wait:",
-        "IsProductive": true,
-        "Comments": "Waited on surfer on other operations."
-      },
-      {
-        "StartDateTime": "2022-01-22T10:45:00.00Z",
-        "EndDateTime": "2022-01-22T11:30:00.00Z",
-        "Duration": "2022-02-22T00:45:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:m_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Personnel transited from AA to CC via BB. "
-      },
-      {
-        "StartDateTime": "2022-01-22T11:30:00.00Z",
-        "EndDateTime": "2022-01-22T11:45:00.00Z",
-        "Duration": "2022-02-22T00:15:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Held tool box talk."
-      },
-      {
-        "StartDateTime": "2022-01-22T11:45:00.00Z",
-        "EndDateTime": "2022-01-22T15:45:00.00Z",
-        "Duration": "2022-02-22T04:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft)."
-      },
-      {
-        "StartDateTime": "2022-01-22T15:45:00.00Z",
-        "EndDateTime": "2022-01-22T16:45:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
-      },
-      {
-        "StartDateTime": "2022-01-22T16:45:00.00Z",
-        "EndDateTime": "2022-01-22T18:00:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:d_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Personnel transited from CC to AA via BB."
-      },
-      {
-        "StartDateTime": "2022-01-22T18:00:00.00Z",
-        "EndDateTime": "2022-01-22T06:00:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:shutdown:",
-        "IsProductive": true,
-        "Comments": "Shutdown for night. "
-      }
-    ],
-    "WellboreID": "partition-id:master-data--Wellbore:GSK:",
-    "WellAlias": {
-      "Identifier": "MN_ABC_2",
-      "Description": "GSK",
-      "Authority": "Producing KMM"
-    },
-    "WellboreAlias": [
-      {
-        "Identifier": "MN_ABC_2",
-        "Description": "GSK",
-        "Authority": "Producing KMM"
-      }
-    ],
-    "StatusInfo": [
-      {
-        "StatusDateTime": "2022-01-22T06:00:00.00Z",
-        "Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
-        "Forecast24Hr": "Continue GSK well plug installation procedure.",
-        "Rig": "Slickline Unit",
-        "Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234"
-      }
-    ],
-    "FluidsIDs": [
-      "partition-id:master-data--FluidsReport:SomeUniqueFluidsReportID:"
-    ],
-    "PorePressure": [
-      "partition-id:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
-    ],
-    "TimedComments": [
-      {
-        "Comment": "Example Comment",
-        "CommentTime": "2022-02-13T09:13:15.55Z"
-      }
-    ],
-    "CustomerId": "partition-id:master-data--Organisation:4:",
-    "StewardingCompanyID": "partition-id:master-data--Organisation:2:",
-    "StewardingCompanyTeamID": "partition-id:master-data--Organisation:3:",
-    "Personnel": [
-      {
-        "OrganizationID": "partition-id:master-data--Organisation:1:",
-        "HeadCount": 1,
-        "TotalTime": 0.0,
-        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Harry - Days Offshore - 21 Service"
-      },
-      {
-        "OrganizationID": "partition-id:master-data--Organisation:2:",
-        "HeadCount": 4,
-        "TotalTime": 0.0,
-        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Slickline - Days Offshore: 10"
-      }
-    ],
-    "HSE": [
-      {
-        "Comments": "Safety Topic: Exercise"
-      }
-    ],
-    "JobContact": [
-      {
-        "PhoneNumber": "1-222-555-7777",
-        "RoleTypeID": "partition-id:reference-data--ContactRoleType:TechnicalSupport:",
-        "Name": "Benson"
-      },
-      {
-        "PhoneNumber": "1-222-555-8888",
-        "RoleTypeID": "partition-id:reference-data--ContactRoleType:SeniorObserver:",
-        "Name": "Stephen"
-      }
-    ],
-    "CostDay": 2945,
-    "Customer": "DC",
-    "StewardingCompany": "DC",
-    "StewardingCompanyTeam": "KMM",
-    "Forecast24Hr": "Continue GSK well plug installation procedure",
-    "TotalCost": 32967,
-    "TotalDays": 5.98,
-    "TotalNPT": 0.0,
-    "Name": "SDFN"
-  }
-}
-```
 </details>
+
 
 [Back to TOC](#TOC)
 
@@ -347,20 +238,6 @@ Status Info contains information related to the overall period that the report c
 summary and anticipated activity for the next report period, personnel counts and key contacts, and other status summary
 information goes here.
 
-```json
-{
-"data": {
-"StatusInfo": 
-{
-    "StatusDateTime": "2022-01-22T06:00:00.00Z",
-    "Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
-    "Forecast24Hr": "Continue GSK well plug installation procedure.",
-    "Rig": "Slickline Unit",
-    "Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234"
- }
-}
-}
-```
 
 <details>
 
@@ -401,82 +278,6 @@ object is definitely NOT restricted to just drilling operations.
 > **_NOTE:_** Proprietary activity codes specific to a given operator may be cross-referenced to individual activity 
 > entries using the ProprietaryActivityCode object.
 
-```json
-{
-"data": {
-"DrillActivity": [
-{
-        "StartDateTime": "2022-01-22T06:00:00.00Z",
-        "EndDateTime": "2022-01-22T08:00:00.00Z",
-        "Duration": "2022-02-22T02:00:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-        "TypeActivityClassID": "namespace:reference-data--DrillingActivityClassType:planned:",
-        "ActivityOutcomeID": "namespace:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "namespace:reference-data--ActivityOutcomeDetail:success:",
-        "IsProductive": true,
-        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
-      },
-      {
-        "StartDateTime": "2022-01-22T08:00:00.00Z",
-        "EndDateTime": "2022-01-22T10:45:00.00Z",
-        "Duration": "2022-02-22T02:75:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Waited on surfer on other operations."
-     },
-     {
-        "StartDateTime": "2022-01-22T10:45:00.00Z",
-        "EndDateTime": "2022-01-22T11:30:00.00Z",
-        "Duration": "2022-02-22T00:45:00.00Z",
-        "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Personnel transited from AA to CC via BB. "
-     },
-     {
-      "StartDateTime": "2022-01-22T11:30:00.00Z",
-      "EndDateTime": "2022-01-22T11:45:00.00Z",
-      "Duration": "2022-02-22T00:15:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-      "IsProductive": true,
-      "Comments": "Held tool box talk. "
-   },
-   {
-      "StartDateTime": "2022-01-22T11:45:00.00Z",
-      "EndDateTime": "2022-01-22T15:45:00.00Z",
-      "Duration": "2022-02-22T04:00:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
-      "IsProductive": true,
-      "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft)."
-   },
-   {
-      "StartDateTime": "2022-01-22T15:45:00.00Z",
-      "EndDateTime": "2022-01-22T16:45:00.00Z",
-      "Duration": "2022-02-22T01:00:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
-      "IsProductive": true,
-      "Comments": "RIH w/2.25” gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
-   },
-   {
-      "StartDateTime": "2022-01-22T16:45:00.00Z",
-      "EndDateTime": "2022-01-22T18:00:00.00Z",
-      "Duration": "2022-02-22T01:00:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:m_cw_wcic:",
-      "IsProductive": true,
-      "Comments": "Personnel transited from CC to AA via BB."
-   },
-   {
-      "StartDateTime": "2022-01-22T18:00:00.00Z",
-      "EndDateTime": "2022-01-22T06:00:00.00Z",
-      "Duration": "2022-02-22T01:00:00.00Z",
-      "ActivityCodeID": "partition_id:reference-data--ActivityCode:cnds_cw_wcic:",
-      "IsProductive": true,
-      "Comments": "Shutdown for night. "
-   }
-],
-}
-}
-```
-
 <details>
 
 <summary markdown="span">Listing of All <code>DrillActivity</code> JSON Schema Fragment Example</summary>
@@ -497,14 +298,6 @@ object is definitely NOT restricted to just drilling operations.
         "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "IsProductive": true,
         "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
-      },
-      {
-        "StartDateTime": "2022-01-22T08:00:00.00Z",
-        "EndDateTime": "2022-01-22T10:45:00.00Z",
-        "Duration": "2022-02-22T02:75:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:wait:",
-        "IsProductive": true,
-        "Comments": "Waited on surfer on other operations."
       },
       {
         "StartDateTime": "2022-01-22T10:45:00.00Z",
@@ -545,45 +338,12 @@ object is definitely NOT restricted to just drilling operations.
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:d_cw_wcic:",
         "IsProductive": true,
         "Comments": "Personnel transited from CC to AA via BB."
-      },
-      {
-        "StartDateTime": "2022-01-22T18:00:00.00Z",
-        "EndDateTime": "2022-01-22T06:00:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:shutdown:",
-        "IsProductive": true,
-        "Comments": "Shutdown for night. "
       }
     ]
   }
 }
 ```
 </details>
-
-<details>
-
-<summary markdown="span"><code>DrillActivity</code> for <code>ActivityCodeID</code> = Runinslicklinetodepth_driftr_ds_cs_cw_wcic JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.DrillActivity[5])</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "DrillActivity": [
-      {
-        "StartDateTime": "2022-01-22T15:45:00.00Z",
-        "EndDateTime": "2022-01-22T16:45:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
-      }
-    ]
-  }
-}
-```
-</details>
-
 
 
 [Back to TOC](#TOC)
@@ -616,28 +376,6 @@ While high-level personnel data is captured on the StatusInfo object, some organ
 headcounts and hours by organization or by service type. The Personnel object allows for this more detailed capture of
 personnel info.
 
-```json
-{
-"data": {
-"Personnel": [
-      {
-        "OrganizationID": "namespace:master-data--Organisation:1:",
-        "HeadCount": 1,
-        "TotalTime": 0.00,
-        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Harry - Days Offshore - 21 Service"
-      },
-      {
-        "OrganizationID": "namespace:master-data--Organisation:2:",
-        "HeadCount": 4,
-        "TotalTime": 0.00,
-        "ServiceType": "namespace:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Slickline - Days Offshore: 10"
-      }
-    ],
-}
-}
-```
 
 <details>
 
@@ -676,25 +414,6 @@ personnel info.
 Some organizations capture contact information for key personnel on site and include this detail on an Operations Report
 so that the information is on hand should these contacts need to be reached by phone or email. This information may be
 captured in the Job Contact object.
-
- ```json
-{
-"data": {
-"JobContact": [
-      {
-        "PhoneNumber": "1-222-555-7777",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:Well Operations Supt:",
-        "Name": "Benson"
-      },
-      {
-        "PhoneNumber": "1-222-555-8888",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:Wells Engineer:",
-        "Name": "Stephen"
-      }
-    ],
-}
-}
-```
 
 <details>
 
@@ -770,17 +489,6 @@ The HSE object is used to track key safety statistics, operating pressures, and 
 is used to track Incident Free days, but is NOT for capturing details of a safety incident; for this, the Incident
 object should be used.
 
-```json
-{
-"data": {
-"HSE": [
-      {
-        "Comments": "Safety Topic: Exercise",
-      }
-    ],
-}
-}
-```
 
 <details>
 
@@ -813,17 +521,6 @@ reporting period.
 #### Well Alias
 
 This object may be relocated to be with the Well object in a future release.
-```json
-{
-"data": {
-    "WellAlias": {
-      "Identifier": "MN_ABC_2",
-      "Description": "GSK",
-      "Authority": "Mobil Producing KMM"
-    },
-  }
-}
-```    
 
 <details>
 
@@ -850,18 +547,6 @@ This object may be relocated to be with the Well object in a future release.
 
 This object may be relocated to be with the Wellbore object in a future release.
 
-```json
-{
-"data": {
-    "WellboreAlias": [
-      {
-        "Identifier": "MN_ABC_2.1",
-        "Description": "GSK",
-        "Authority": "Mobil Producing KMM"
-      }
-  }
-}
-```
 
 <details>
 
