@@ -9721,7 +9721,7 @@
   "ProcessedInSAR.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.0.0"
+      "AbstractWorkProductComponent.1.1.0"
     ],
     "entity_name": "ProcessedInSAR",
     "group": "work-product-component",
@@ -9743,7 +9743,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.0.0",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

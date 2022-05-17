@@ -11,12 +11,33 @@
   "title": "Processed InSAR",
   "description": "Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
       "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
     },
     {
-      "$ref": "../abstract/AbstractWorkProductComponent.1.0.0.json"
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
     },
     {
       "type": "object",
