@@ -550,7 +550,7 @@ This object may be relocated to be with the Wellbore object in a future release.
 
 <details>
 
-<summary markdown="span"><code>WellboreAlias.Identifier</code> = MN_ABC_2.1 JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellboreAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreAlias)</OsduImportJSON>
 
