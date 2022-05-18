@@ -160,8 +160,8 @@ abstract class "AbstractGridRepresentation" <<abstract>>
    class "WorkflowPersonaType" <<reference-data>>
    "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "AcceptableUsage[].WorkflowPersona"
    "WorkflowPersonaType" *-- "1" "AbstractReferenceType" : "allOf"
-   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "RestrictedUsage[].WorkflowUsage"
-   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "RestrictedUsage[].WorkflowPersona"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "UnacceptableUsage[].WorkflowUsage"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "UnacceptableUsage[].WorkflowPersona"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "EarthModelInterpretation" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"

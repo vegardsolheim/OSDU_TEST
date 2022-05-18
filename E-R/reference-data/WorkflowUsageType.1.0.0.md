@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# WorkflowUsageType [Status: Pending]
+# WorkflowUsageType [Status: Accepted]
 Describes the workflows that the technical assurance value is valid or not valid for.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WorkflowUsageType:1.0.0`
 * Governance Authorities: OSDU
@@ -116,7 +116,7 @@ Describes the workflows that the technical assurance value is valid or not valid
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | AcceptableUsage[].WorkflowUsage | many (as array) |  |
-| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | RestrictedUsage[].WorkflowUsage | many (as array) |  |
+| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | UnacceptableUsage[].WorkflowUsage | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

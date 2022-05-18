@@ -148,8 +148,8 @@ abstract class "AbstractWPCGroupType" <<abstract>>
    class "WorkflowPersonaType" <<reference-data>>
    "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "AcceptableUsage[].WorkflowPersona"
    "WorkflowPersonaType" *-- "1" "AbstractReferenceType" : "allOf"
-   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "RestrictedUsage[].WorkflowUsage"
-   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "RestrictedUsage[].WorkflowPersona"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowUsageType" : "UnacceptableUsage[].WorkflowUsage"
+   "AbstractTechnicalAssurance" --> "*" "WorkflowPersonaType" : "UnacceptableUsage[].WorkflowPersona"
    class "dataset/AnyObject" <<dataset>>
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
    class "ArtefactRole" <<reference-data>>

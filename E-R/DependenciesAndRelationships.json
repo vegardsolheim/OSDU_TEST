@@ -1834,14 +1834,14 @@
       },
       {
         "cardinality": "*",
-        "name": "RestrictedUsage[].WorkflowUsage",
+        "name": "UnacceptableUsage[].WorkflowUsage",
         "targetEntity": "WorkflowUsageType",
         "targetGroup": "reference-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "RestrictedUsage[].WorkflowPersona",
+        "name": "UnacceptableUsage[].WorkflowPersona",
         "targetEntity": "WorkflowPersonaType",
         "targetGroup": "reference-data",
         "type": "relation"

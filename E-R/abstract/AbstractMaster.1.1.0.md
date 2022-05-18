@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# Abstract Master [Status: Pending]
+# Abstract Master [Status: Accepted]
 Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.1.0`
 * **Migration Guide** to schema kind [`osdu:wks:AbstractMaster:1.1.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)

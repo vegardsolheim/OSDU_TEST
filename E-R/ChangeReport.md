@@ -538,6 +538,22 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
           1. see the fragment documentation [AbstractFacilityVerticalMeasurement](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
           2. see the [migration guide](../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md),
           3. see [Schema Usage Guide](../Guides/Chapters/03-VerticalMeasurements.md) with updated recommendations. 
+   4. Revision of **Technical Assurance**<br>It is paramount for the data platform to capture context for further usage
+      of data. Originally `data.TechnicalAssuranceID` was added for that purpose in `AbstractCommonResources`. This
+      provides insufficient details whether a particular data item is accepted for usage or not. Therefore, the
+      TechnicalAssuranceID in `AbstractCommonResources` was deprecated. Instead:
+       1. The new [AbstractTechnicalAssurance](abstract/AbstractTechnicalAssurance.1.0.0.md) was created, which combines
+          the technical assurance classification with 'acceptable usage' and 'unacceptable usage', including review documentation.
+       2. [AbstractWPCGroupType](abstract/AbstractWPCGroupType.1.0.0.md) is then extended to include an array
+          of `AbstractTechnicalAssurance` to provide the usage guidance and context.
+       3. Considering that 'mastering' master data is different, only a single reference TechnicalAssuranceTypeID is added to [AbstractMaster](abstract/AbstractMaster.1.1.0.md).
+       4. Finally, two reference value types are added. The governance for M12 is set to LOCAL because of the lists just
+          have example values and no comprehensive list of values. The intended governance for the two reference value
+          lists is OPEN to enable sharing accepted and unaccepted usage for workflows and user roles. The two lists are:
+          1. [WorkflowUsageType](reference-data/WorkflowUsageType.1.0.0.md) Describes the workflows that the technical
+             assurance value is valid or not valid for.
+          2. [WorkflowPersonaType](reference-data/WorkflowPersonaType.1.0.0.md) Name of the role or personas that the
+             record is technical assurance value is valid or not valid for.
 2. **Earth Modeling/Reservoir**
    1. Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
       the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The

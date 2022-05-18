@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# OSDU Common Resources [Status: Pending]
+# OSDU Common Resources [Status: Accepted]
 Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCommonResources:1.0.0`
 * **Migration Guide** to schema kind [`osdu:wks:AbstractCommonResources:1.0.0`](../../Guides/MigrationGuides/M10/AbstractCommonResources.1.0.0.md)
