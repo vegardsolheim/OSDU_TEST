@@ -240,6 +240,96 @@
         "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA cd2f620a.",
         "CommitDate": "2022-05-04T11:24:04+02:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:ClingWrapWaxSealed",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cling-wrap and Wax-sealed",
+        "Description": "Combination of cling-wrap and wax-sealed. Will be cling-wrapped first such as plastic cling-wrap. ",
+        "Code": "ClingWrapWaxSealed",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA dd32f63b.",
+        "CommitDate": "2022-05-18T10:37:27+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:FoilWrapWaxSealed",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Foil-wrap and Wax-sealed",
+        "Description": "Combination of foil-wrap and wax-sealed. Will be foil-wrapped first such as aluminum foil. ",
+        "Code": "FoilWrapWaxSealed",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA dd32f63b.",
+        "CommitDate": "2022-05-18T10:37:27+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--CorePreservationType:TeflonEncapsulation",
+      "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Teflon Encapsulation",
+        "Description": "Sample is wrapped in a teflon sleeve with a screen on one or both ends. ",
+        "Code": "TeflonEncapsulation",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Authoring/CorePreservationType.1.0.0.xlsx; commit SHA dd32f63b.",
+        "CommitDate": "2022-05-18T10:37:27+02:00"
+      }
     }
   ]
 }
