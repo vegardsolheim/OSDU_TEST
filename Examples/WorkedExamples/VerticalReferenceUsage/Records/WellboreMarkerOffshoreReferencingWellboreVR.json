@@ -4,7 +4,8 @@
   "data": {
     "WellboreID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
     "VerticalMeasurement": {
-      "VerticalReferenceID": "DF 25 m"
+      "VerticalReferenceID": "DF 25 m",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:"
     },
     "Markers": [
       {
