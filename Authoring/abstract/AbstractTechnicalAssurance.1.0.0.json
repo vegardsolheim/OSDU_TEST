@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
@@ -81,9 +81,9 @@
         }
       }
     },
-    "RestrictedUsage": {
+    "UnacceptableUsage": {
       "type": "array",
-      "title": "Restricted Usage",
+      "title": "Unacceptable Usage",
       "description": "List of workflows and/or personas that the technical assurance value is not valid for (e.g., This data is not trusted for seismic interpretation)",
       "example": [
         {
@@ -99,7 +99,7 @@
       "x-osdu-attribution-revision": "1.0.0",
       "items": {
         "type": "object",
-        "title": "RestrictedUsage",
+        "title": "UnacceptableUsage",
         "description": "Describes the workflows and/or personas that the technical assurance value is not valid for (e.g., This data has a technical assurance property of \"trusted\", but it is not suitable for Seismic Interpretation).",
         "properties": {
           "WorkflowUsage": {

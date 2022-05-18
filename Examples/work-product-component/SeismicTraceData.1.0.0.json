@@ -126,7 +126,7 @@
             "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicProcessor:"
           }
         ],
-        "RestrictedUsage": [
+        "UnacceptableUsage": [
           {
             "WorkflowUsage": "namespace:reference-data--WorkflowUsageType:SeismicInterpretation:",
             "WorkflowPersona": "namespace:reference-data--WorkflowPersonaType:SeismicInterpreter:"
