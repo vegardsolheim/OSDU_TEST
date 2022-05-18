@@ -33,6 +33,8 @@ The schema fragment got extended by a `VerticalReferenceEntityID` indicating whe
 
 Further details about the revision of Technical Assurance (introduced in M10) in these pages:
 * [AbstractCommonResources:1.0.0](AbstractCommonResources.1.0.0.md) — deprecation of `TechnicalAssuranceID`
+* [AbstractMaster:1.0.0 and 1.1.0](AbstractMaster.1.0.0.md) — added `TechnicalAssuranceTypeID`
+* [AbstractWPCGroupType:1.0.0](AbstractWPCGroupType.1.0.0.md) - added array of `TechnicalAssurances[]`
 
 ## MaterialType Deprecation
 
