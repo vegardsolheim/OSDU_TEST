@@ -1282,5 +1282,17 @@
     "Key": "WordFormatType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WordFormatType.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--WorkflowPersonaType:1.0.0",
+    "Key": "WorkflowPersonaType.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json",
+    "LastCommitDate": "2022-05-04T09:17:30+02:00"
+  },
+  {
+    "kind": "reference-data--WorkflowUsageType:1.0.0",
+    "Key": "WorkflowUsageType.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json",
+    "LastCommitDate": "2022-05-04T09:17:30+02:00"
   }
 ]
