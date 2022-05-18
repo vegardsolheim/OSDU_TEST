@@ -531,6 +531,13 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    2. New Keys properties in [AbstractActivityParameter](abstract/AbstractActivityParameter.1.0.0.md):
       1. `IntegerParameterKey`: Integer value from "ParameterKey" parameter, associated with this parameter. Example: {"ParameterKey": "index", "StringParameterKey: 2}.
       2. `StringParameterKey`: String value from "ParameterKey" parameter, associated with this parameter. Can be used to associate with parameter values of type string or data quantity. In the later case, the string representation of the quantity value will be used. Example: {"ParameterKey": "facies", "StringParameterKey: "shale"}, {"ParameterKey":"depth", "StringParameterKey":"1545.43m"}
+   3. `AbstractFacilityVerticalMeasurement`<br> This schema fragment is included as part of the `data.VerticalMeasurements[]` array in Well and Wellbore, as well as in numerous work-product-component and mater-data types, which hold vertical measurements/references. 
+       1. In order to support **_shared_** vertical references via the `VerticalReferenceID` property,
+          a `VerticalReferenceEntityID` has been added to declare the record where the `VerticalReferenceID` is to be
+          looked up. For further details
+          1. see the fragment documentation [AbstractFacilityVerticalMeasurement](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
+          2. see the [migration guide](../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md),
+          3. see [Schema Usage Guide](../Guides/Chapters/03-VerticalMeasurements.md) with updated recommendations. 
 2. **Earth Modeling/Reservoir**
    1. Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
       the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
@@ -539,7 +546,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
    2. **ETPDataspace**
       1. [osdu:wks:dataset--ETPDataspace:1.0.0](../E-R/dataset/ETPDataspace.1.0.0.md) describes the location and
-         attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above
+         attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above.
 3. **Geodetic Catalog**<br>
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
