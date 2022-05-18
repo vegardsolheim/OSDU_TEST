@@ -28,7 +28,6 @@
   },
   "meta": [],
   "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "Name": "Top Sleipner",
     "Description": "Top Sleipner boundary surface interpretation.",
