@@ -11,6 +11,7 @@ Definition of a drilling rig.
 * Link to &rarr; [Authoring Schema Rig.1.0.0.json](../../Authoring/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Generated Schema Rig.1.0.0.json](../../Generated/master-data/Rig.1.0.0.json)
 * Link to &rarr; [Example Record Rig.1.0.0.json](../../Examples/master-data/Rig.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -163,6 +164,7 @@ Definition of a drilling rig.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md) | VerticalReferenceEntityID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -20,9 +20,9 @@ also uses some special properties that reference the structure – `DefaultVerti
 and `DefaultVerticalMeasurementID`.
 
 <details>
-<summary markdown="span">master-data--Wellbore Schema Fragment</summary>
+<summary markdown="span">master-data--Wellbore Schema Fragment with <code>VerticalMeasurements[]</code> </summary>
 
-The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.0.0.md).
+The full documentation and access to schemas see [Wellbore](../../E-R/master-data/Wellbore.1.1.0.md).
 
 ```json
 {
@@ -51,6 +51,18 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
                   "VerticalMeasurementID": {
                     "description": "The ID for a distinct vertical measurement within the Wellbore VerticalMeasurements array so that it may be referenced by other vertical measurements if necessary.",
                     "type": "string"
+                  },
+                  "RigID": {
+                    "type": "string",
+                    "title": "Rig ID",
+                    "description": "The relationship to the rig, which was used while this vertical measurement was in active use.",
+                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Rig:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "master-data",
+                        "EntityType": "Rig"
+                      }
+                    ]
                   }
                 }
               },
@@ -71,25 +83,25 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
       "type": "object",
       "properties": {
         "EffectiveDateTime": {
-          "description": "The date and time at which a vertical measurement instance becomes effective.",
           "type": "string",
+          "description": "The date and time at which a vertical measurement instance becomes effective.",
           "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
         },
         "VerticalMeasurement": {
-          "description": "The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.",
           "type": "number",
+          "description": "The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.",
           "x-osdu-frame-of-reference": "UOM_via_property:VerticalMeasurementUnitOfMeasureID"
         },
         "TerminationDateTime": {
-          "description": "The date and time at which a vertical measurement instance is no longer in effect.",
           "type": "string",
+          "description": "The date and time at which a vertical measurement instance is no longer in effect.",
           "format": "date-time",
           "x-osdu-frame-of-reference": "DateTime"
         },
         "VerticalMeasurementTypeID": {
-          "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
           "type": "string",
+          "description": "Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -99,8 +111,8 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "VerticalMeasurementPathID": {
-          "description": "Specifies Measured Depth, True Vertical Depth, or Elevation.",
           "type": "string",
+          "description": "Specifies Measured Depth, True Vertical Depth, or Elevation.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementPath:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -110,8 +122,8 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "VerticalMeasurementSourceID": {
-          "description": "Specifies Driller vs Logger.",
           "type": "string",
+          "description": "Specifies Driller vs Logger.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-VerticalMeasurementSource:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -121,8 +133,8 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "WellboreTVDTrajectoryID": {
-          "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
           "type": "string",
+          "description": "Specifies what directional survey or wellpath was used to calculate the TVD.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellboreTrajectory:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -132,8 +144,8 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "VerticalMeasurementUnitOfMeasureID": {
-          "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
           "type": "string",
+          "description": "The unit of measure for the vertical measurement. If a unit of measure and a vertical CRS are provided, the unit of measure provided is taken over the unit of measure from the CRS.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-UnitOfMeasure:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -143,8 +155,8 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "VerticalCRSID": {
-          "description": "A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.",
           "type": "string",
+          "description": "A vertical coordinate reference system defines the origin for height or depth values. It is expected that either VerticalCRSID or VerticalReferenceID reference is provided in a given vertical measurement array object, but not both.",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-CoordinateReferenceSystem:[\\w\\-\\.\\:\\%]+:[0-9]*$",
           "x-osdu-relationship": [
             {
@@ -154,12 +166,31 @@ The full documentation and access to schemas see [Wellbore](../../E-R/master-dat
           ]
         },
         "VerticalReferenceID": {
-          "description": "The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must be the VerticalMeasurementID for another vertical measurement array element in this resource or its parent facility, and as a chain of measurements, they must resolve ultimately to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both.",
-          "type": "string"
+          "type": "string",
+          "description": "The reference point from which the relative vertical measurement is made. This is only populated if the measurement has no VerticalCRSID specified. The value entered must match the VerticalMeasurementID for another vertical measurement array element in Wellbore or Well or in a related parent facility. The relationship should be  declared explicitly in VerticalReferenceEntityID. Any chain of measurements must ultimately resolve to a Vertical CRS. It is expected that a VerticalCRSID or a VerticalReferenceID is provided in a given vertical measurement array object, but not both."
+        },
+        "VerticalReferenceEntityID": {
+          "type": "string",
+          "description": "This relationship identifies the alternative entity the VerticalReferenceID is found in, when not referencing a measurement contained within its own array; for example, a wellbore referencing a vertical measurement from its parent well.",
+          "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-Wellbore|master-data\\-\\-Well):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+          "x-osdu-relationship": [
+            {
+              "GroupType": "master-data",
+              "EntityType": "Wellbore"
+            },
+            {
+              "GroupType": "master-data",
+              "EntityType": "Well"
+            },
+            {
+              "GroupType": "master-data",
+              "EntityType": "Rig"
+            }
+          ]
         },
         "VerticalMeasurementDescription": {
-          "description": "Text which describes a vertical measurement in detail.",
-          "type": "string"
+          "type": "string",
+          "description": "Text which describes a vertical measurement in detail."
         }
       }
     }
@@ -183,6 +214,8 @@ also not meant to describe the detailed wellbore schematic, as that is a special
 
 ### 3.2.2 Structure
 
+#### 3.2.2.1 Vertical Measurements in Facilities (Well, Wellbore, Rig, ...)
+
 A vertical measurement is a member of an array of vertical measurements associated with a facility such as a wellbore.
 Each measurement consists of properties which describe the context and content of the measurement: its position in the
 facility, what the position is referenced to, what it is a measurement of, whether the measurement is vertical or along
@@ -190,6 +223,8 @@ the path (and which path description), the units of measure, and so on. The `Ver
 what facility operation resulted in the measurement. This is typically used in Wellbore to define whether the depth came
 from the Driller’s drill string estimate or the Logger’s wireline estimate. Note that most properties in the OSDU schema
 are optional.
+
+#### 3.2.2.2 VerticalMeasurementID
 
 The measurement is identified by a `VerticalMeasurementID`. This is an arbitrary name, number (as string), or other
 string that is unique among all the vertical measurements within that facility. Although this is a free text string,
@@ -199,7 +234,8 @@ The `VerticalMeasurementID` should:
 
 * Be concise: it will likely appear as a label in data entry applications, so it needs to be clearly readable by humans.
   <br>In order to guarantee uniqueness, a company might choose to use a GUID or other computer identifier, but this may
-  make it harder to use and understand when the ID is being used in another entity that references the Wellbore array.
+  make it harder to use and understand when the ID is being used in another entity that references the
+  Wellbore's `VerticalMeasurements[]` array.
 * Be descriptive: it needs to distinguish between similar measurements to avoid confusion where data managers need to be
   careful about selecting the right value
 * Avoid company jargon: its meaning needs to be clear if it is part of a data trade
@@ -209,6 +245,18 @@ Each measurement is referenced to some starting point. The starting point may ei
 identified by its `VerticalMeasurementID` via the `VerticalReferenceID`, or by a proper geodetic datum as specified in
 the `VerticalCRSID`.
 
+#### 3.2.2.3 VerticalReferenceID, VerticalReferenceEntityID
+
+![VerticalReferenceEntity](Illustrations/03/VerticalReferenceEntity.png)
+
+Figure "Vertical Reference by Entity Relationships"
+
+The figure above shows how `VerticalMeasurementID` references can be made using the
+`VerticalReferenceID`. `VerticalReferenceID` **_should_** be paired with a `VerticalReferenceEntityID` clearly defining
+the entity, which contains a `data.VerticalMeasurements[]` array element with `VerticalMeasurementID`
+== `VerticalReferenceID`. If the `VerticalReferenceID` is present without a `VerticalReferenceEntityID`, then
+the `VerticalReferenceEntityID` is by definition the record itself.
+
 The meaning of the other properties should be evident from their descriptions, although one is worthy of note.
 The `VerticalMeasurementPathID` is not a concept typically separated out on its own. Most traditional data models have
 separate properties for measured depths, true vertical depths, or elevations. Here, they are mixed together, and it is
@@ -217,6 +265,19 @@ the position of the seabed. This could be either designated as a water depth, wh
 mudline, which is an Elevation. The True Vertical Depth is a positive number, and the Elevation is a negative number.
 The sense of direction is explained in the definition of `VerticalMeasurement`. Both are most likely referenced to the
 Mean Sea Level (MSL) through the `VerticalCRSID`.
+
+#### 3.2.2.4 Vertical Measurement in Work-Product-Components
+
+WellLog, WellboreMarkerSet, WellboreTrajectory, for example, do **_not_** contain an array of vertical measurement like
+facilities but a single `data.VerticalMeasurement`. This structure is the same as an element in the
+facility's `data.VerticalMeasurements[]`, an
+[AbstractFacilityVerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md).
+Work-product-components do not contain a vertical measurement identifier but may refer to a `VerticalMeasurementID` via
+the `VerticalReferenceID`. The WellLog in the figure "_Vertical Reference by Entity Relationships_" above exemplified
+this.
+
+Work-product-components can contain absolute references, independent of the 'facility' they belong to, or by reference
+as in the figure "_Vertical Reference by Entity Relationships_" above.
 
 ## 3.3 Vertical Measurement Usage
 
@@ -261,7 +322,7 @@ re-create their own datum points. This ensures integrity in the vertical measure
 
 For example, the wellbore marker lists the measured depths for which geologic formation tops intersect the wellbore. To
 give meaning to the depths, the set carries a `VerticalReferenceID` property, which is the name of the entry in the
-Wellbore’s `VerticalMeasurements` array to which the marker-measured depths are referenced, such as the KB. There is no
+Wellbore’s `data.VerticalMeasurements[]` array to which the marker-measured depths are referenced, such as the KB. There is no
 need to specify the datum elevation and its geodetic reference in all the marker sets that make use of it. The identity
 of the single entry in the Wellbore’s array is sufficient to locate all the measured depths in the marker set.
 
@@ -271,14 +332,16 @@ Here is a scenario with an example following.
 
 ![BoreholeSketchVerticalMeasurements.png](Illustrations/03/BoreholeSketchVerticalMeasurements.png)
 
-There are four references recorded, all eventually referencing the VerticalCRS::5714 as the Vertical Reference Surface 
-(VRS) in the figure:
+There are four references recorded, all eventually referencing the VerticalCRS::5714 as the Vertical Reference Surface
+(VRS) in the figure (The example uses human-readable names for `VerticalMeasurementID`, however, using GUIDs would
+reduce the risk of duplicate `VerticalMeasurementID` keys.):
 
 1. **KB-Original**, an elevation (i.e. a height, positive upwards), 380.2 ft above the Mean Sea Level (MSL) represented
    as VerticalCRS::5714.
 2. **GL-Original**, an elevation, 303.7 ft above the MSL represented as VerticalCRS::5714.
 3. **TD-Original**, a measured driller's depth (i.e. downwards positive), which uses **KB-Original** 380.2 as zero depth
-   point (ZDP).
+   point (ZDP). It is good practice to identify the source entity defining the vertical measurement reference
+   via `VerticalReferenceEntityID`, here the wellbore itself.
 4. **KB-Reentry**, an elevation, 378.5 ft above the Mean Sea Level (MSL) represented as VerticalCRS::5714.
 
 This scenario translates into the following record fragment:
@@ -289,14 +352,20 @@ This scenario translates into the following record fragment:
 More complete examples are provided in context
 of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTrajectory/README.md).
 
-<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#data.VerticalMeasurements[1])</OsduImportJSON>
+<OsduImportJSON>[Excerpt of a Wellbore record replicating the figure above](../../Examples/WorkedExamples/_Guide/WellboreVerticalMeasurementFragment.json#only.data.VerticalMeasurements[])</OsduImportJSON>
 
 ```json
 {
-  "id": "partition-id:master-data--Wellbore:AB1234-1",
-  "kind": "osdu:wks:master-data--Wellbore:1.0.0",
   "data": {
     "VerticalMeasurements": [
+      {
+        "VerticalMeasurementID": "KB-Original",
+        "VerticalMeasurement": 380.2,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
       {
         "VerticalMeasurementID": "GL-Original",
         "VerticalMeasurement": 303.7,
@@ -304,16 +373,27 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      {
+        "VerticalMeasurementID": "TD-Original",
+        "VerticalMeasurement": 12479.0,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
+        "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
+        "VerticalReferenceID": "KB-Original",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
+      },
+      {
+        "VerticalMeasurementID": "KB-Reentry",
+        "VerticalMeasurement": 378.5,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
+        "EffectiveDateTime": "2019-11-16"
       }
     ]
-  },
-  "acl": {
-    "owners": [],
-    "viewers": []
-  },
-  "legal": {
-    "legaltags": [],
-    "otherRelevantDataCountries": []
   }
 }
 ```
@@ -336,7 +416,9 @@ be [found here](../../Examples/WorkedExamples/WellboreMarkerSet/README.md).
 {
   "data": {
     "VerticalMeasurement": {
-      "VerticalReferenceID": "KB-Reentry"
+      "VerticalReferenceID": "KB-Reentry",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:",
+      "VerticalMeasurement": 0
     }
   }
 }
@@ -371,7 +453,8 @@ recorded within the marker:
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
-      "VerticalReferenceID": "GL-Original"
+      "VerticalReferenceID": "GL-Original",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
     }
   }
 }
@@ -383,17 +466,38 @@ The same wellbore marker at 12110 ft from Original-GL would then appear at 12115
 `data.VerticalMeasurement` ('MarkerSet'). The cumulative height from MSL is 'MarkerSet' 383.7 ft, which is 5.2 ft above
 **KB-Reentry**.
 
-> **Recommendation**
->
+## 3.4 Recommendations, Best Practice
+
+Data with incomplete or absent vertical references are unreliable and cannot be trusted. Complete `VerticalMeasurements`
+/ `VerticalMeasurement` are essential for data quality.
+
 > * When using chained `VerticalMeasurements` as vertical references, make sure that they **_always_** end in an absolute
   reference, i.e., a populated  `VerticalCRSID`, acting as Vertical Reference Surface (VRS).
-> * Avoid chained vertical references where possible. Processing chained vertical references by all consumers is
-  error-prone.
+>   * If values are absent the following defaults are to be assumed: 
+>     * absent `VerticalCRSID` and `VerticalReferenceID` (unchained, unreferenced VerticalMeasurement) — assume Mean Sea
+Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"`.
+>     * absent numeric value in VerticalMeasurement — assume `0.0` (no relative offset).
+> * **Avoid complex or unnecessary chained vertical references** where possible. Generally single-level chains are
+    sufficient, e.g. KellyBushing &rarr; GroundLevel with elevation from MSL should be sufficient. Justification:
+    Processing chained vertical references by all consumers is error-prone.
+> * When using "**shared vertical references**" in a facility, e.g., a Well, make sure the `VerticalReferenceID` is paired
+    with a `VerticalReferenceEntityID` indicating which record the `VerticalMeasurementID` == `VerticalReferenceID` is
+    found. If the `VerticalReferenceEntityID` value is absent, the `VerticalMeasurementID` == `VerticalReferenceID`
+    element must be found in the same record.
+> * **Fallback** procedures in case `VerticalMeasurements` / `VerticalMeasurement` are not populated (indicating data quality issues):
+>   * Absent or empty `data.VerticalMeasurement` in work-product-components like WellLog, WellboreTrajectory:
+>     * navigate to the parent **Wellbore** via `WellboreID` and use `data.DefaultVerticalMeasurementID` to identify the `data.VerticalMeasurements[]` member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
+>     * else, navigate to the parent **Well** via data.WellID and use the Well's 
+>       * `data.DefaultVerticalMeasurementID` to identify the data.VerticalMeasurements[] member where `VerticalMeasurementID` is equal to `data.DefaultVerticalMeasurementID`, 
+>       * else, assume offset `0.0` from `MSL`, which is unlikely to be correct.
 > * It is good practice indicating the WellboreTrajectory, which is used for MD &rarr; TVD conversions in
   the `data.VerticalMeasurements[].WellboreTVDTrajectoryID` or `data.VerticalMeasurement.WellboreTVDTrajectoryID` for
   work-product-components, if true vertical data are included in th context. If no such relationship is declared, the
   Wellbore's `data.DefinitiveTrajectoryID` is assumed.
-> * Use the same vertical units, if possible.
+> * Always declare `VerticalMeasurementPathID` to indicate the direction of measurement (elevation `ELEV` or depth `MD`, `TVD`).
+>   * If absent, assume `ELEV` as elevation for vertical references.
+> * **Use the same vertical CRS**, if possible.
+> * **Use the same vertical units**, if possible.
 > * Despite explicit definitions of the vertical units inside the data structures (`VerticalMeasurementUnitOfMeasureID`),
   also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
   unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
