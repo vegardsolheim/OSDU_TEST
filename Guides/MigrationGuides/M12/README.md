@@ -24,6 +24,16 @@ More details in
 [CoordinateTransformation:1.1.0](../../../E-R/reference-data/CoordinateTransformation.1.1.0.md) is created to support
 spatial discovery of transformations. More [details here](CoordinateTransformation.1.0.0.md).
 
+## AbstractFacilityVerticalMeasurement
+
+The schema fragment got extended by a `VerticalReferenceEntityID` indicating where to look for the 
+`VerticalReferenceID`. Further details on this [migration page](AbstractFacilityVerticalMeasurement.1.0.0.md).
+
+## Technical Assurance Revision
+
+Further details about the revision of Technical Assurance (introduced in M10) in these pages:
+* [AbstractCommonResources:1.0.0](AbstractCommonResources.1.0.0.md) — deprecation of `TechnicalAssuranceID`
+
 ## MaterialType Deprecation
 
 MaterialType has been used for different purposes leaving us with a mixture of well product types and tubular materials.
