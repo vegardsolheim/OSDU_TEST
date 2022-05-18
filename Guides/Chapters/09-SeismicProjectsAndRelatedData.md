@@ -20,7 +20,7 @@ related to them, usually as the outcome of the activity, and typically by observ
 
 ## 9.2 Seismic Acquisition Survey
 
-The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.1.0.md) is the activity of fielding
+The [Seismic Acquisition Survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) is the activity of fielding
 personnel and material to record seismic data; that is, to observe the elastic response of the earth. The outcome is
 field seismic data plus a number of ancillary products that provide context to the seismic data, such as navigation
 files and observer logs. Navigation files, it should be noted, describe the layout of the surface equipment (energy
@@ -29,6 +29,10 @@ projects have will then refer to the bounding area of the acquisition footprint.
 been defined, the intent is that the Acquisition survey for 2D encompasses all the lines in a single program; that is,
 the single deployment by an operator to record one area of investigation with a consistent set of personnel and
 parameters.
+
+Recently, SeismicAcquisitionSurvey has been extended to support Vertical Seismic Profiles (VSP). Details are 
+demonstrated in the worked example section for 
+[Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md). 
 
 ## 9.3 Seismic Processing Project
 
@@ -68,7 +72,7 @@ Figure 1.
 - A Processing project reflects all the Acquisition surveys that contribute to it so that merged volumes can maintain
   their provenance
 - A [trace dataset](../../E-R/work-product-component/SeismicTraceData.1.1.0.md) may relate to
-  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.1.0.md) if there is only one or a chief one,
+  its [Acquisition survey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) if there is only one or a chief one,
   but a merged dataset needs to rely on its relation to
   the [Processing project](../../E-R/master-data/SeismicProcessingProject.1.1.0.md)
 

@@ -202,6 +202,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |  |
+| Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularComponent.1.0.0](TubularComponent.1.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [TubularComponent.1.1.0](TubularComponent.1.1.0.md) | ParentAssemblyID | one |  |

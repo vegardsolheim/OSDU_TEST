@@ -249,13 +249,10 @@ abstract class "AbstractReferenceLevel" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   class "TrajectoryStationPropertyType" <<reference-data>>
-   "WellboreTrajectory" --> "*" "TrajectoryStationPropertyType" : "AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID"
-   "TrajectoryStationPropertyType" *-- "1" "AbstractReferenceType" : "allOf"
-   abstract class "AbstractReferencePropertyType" <<abstract>>
-   "TrajectoryStationPropertyType" *-- "1" "AbstractReferencePropertyType" : "allOf"
-   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
-   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+   "Wellbore" --> "1" "Rig" : "RigID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
    class "WellInterestType" <<reference-data>>
    "Well" --> "1" "WellInterestType" : "InterestTypeID"
    "WellInterestType" *-- "1" "AbstractReferenceType" : "allOf"
@@ -289,8 +286,7 @@ abstract class "AbstractReferenceLevel" <<abstract>>
    "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    "WellStatusSummary" --> "1" "PlayType" : "PlayTypeID"
-   "Wellbore" --> "1" "Rig" : "RigID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    class "DrillingReasonType" <<reference-data>>
@@ -301,6 +297,13 @@ abstract class "AbstractReferenceLevel" <<abstract>>
    "Wellbore" --> "1" "WellboreTrajectoryType" : "TrajectoryTypeID"
    "WellboreTrajectoryType" *-- "1" "AbstractReferenceType" : "allOf"
    "Wellbore" --> "1" "WellboreTrajectory" : "DefinitiveTrajectoryID"
+   class "TrajectoryStationPropertyType" <<reference-data>>
+   "WellboreTrajectory" --> "*" "TrajectoryStationPropertyType" : "AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID"
+   "TrajectoryStationPropertyType" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractReferencePropertyType" <<abstract>>
+   "TrajectoryStationPropertyType" *-- "1" "AbstractReferencePropertyType" : "allOf"
+   "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
+   "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "GeologicalFormation" *-- "1" "AbstractReferenceType" : "allOf"
