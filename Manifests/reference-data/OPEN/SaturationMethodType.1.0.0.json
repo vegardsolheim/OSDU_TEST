@@ -25,8 +25,8 @@
         "Description": "A method for the measurement of fluid saturations in a core sample by distillation extraction.",
         "Code": "DeanStark",
         "AttributionPublication": "Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/d/dean-stark_extraction",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
-        "CommitDate": "2022-05-11T07:39:26+02:00"
+        "Source": "Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.",
+        "CommitDate": "2022-05-19T15:16:22+02:00"
       }
     },
     {
@@ -53,8 +53,8 @@
         "Description": "A technique for measuring the fluid saturations in a core sample by heating the sample and measuring the volumes of water and oil driven off. ",
         "Code": "Retort",
         "AttributionPublication": "Schlumberger Oilfield Glossary: https://glossary.oilfield.slb.com/en/terms/r/retort_method",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
-        "CommitDate": "2022-05-11T07:39:26+02:00"
+        "Source": "Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.",
+        "CommitDate": "2022-05-19T15:16:22+02:00"
       }
     },
     {
@@ -80,8 +80,8 @@
         "Name": "Karl Fischer",
         "Description": "Method for determining fluid saturations by means of titration using solvents, typically methanol and toluene.",
         "Code": "KarlFischer",
-        "Source": "Workbook Authoring/SaturationMethodType.1.0.0.xlsx; commit SHA a939130f.",
-        "CommitDate": "2022-05-11T07:39:26+02:00"
+        "Source": "Workbook Published/SaturationMethodType.1.0.0.xlsx; commit SHA c5c4b73e.",
+        "CommitDate": "2022-05-19T15:16:22+02:00"
       }
     }
   ]

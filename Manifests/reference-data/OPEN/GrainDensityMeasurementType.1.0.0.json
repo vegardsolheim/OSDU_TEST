@@ -32,8 +32,8 @@
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Published/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
+        "CommitDate": "2022-05-19T15:16:22+02:00"
       }
     },
     {
@@ -67,8 +67,8 @@
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.",
-        "CommitDate": "2022-05-04T11:24:04+02:00"
+        "Source": "Workbook Published/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.",
+        "CommitDate": "2022-05-19T15:16:22+02:00"
       }
     }
   ]
