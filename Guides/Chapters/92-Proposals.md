@@ -625,7 +625,8 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
-      "VerticalReferenceID": "GL-Original"
+      "VerticalReferenceID": "GL-Original",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
     },
     "Markers": [
       {

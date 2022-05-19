@@ -488,6 +488,7 @@ class "GenericProperty" <<work-product-component>>
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -495,33 +496,35 @@ class "GenericProperty" <<work-product-component>>
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
-   class "WellBusinessIntention" <<reference-data>>
    "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   class "WellRole" <<reference-data>>
    "Wellbore" --> "1" "WellRole" : "RoleID"
-   class "WellCondition" <<reference-data>>
    "Wellbore" --> "1" "WellCondition" : "ConditionID"
-   class "WellFluidDirection" <<reference-data>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
-   class "WellBusinessIntentionOutcome" <<reference-data>>
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
-   class "WellStatusSummary" <<reference-data>>
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
-   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
-   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
-   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
-   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "Well" --> "1" "WellRole" : "RoleID"
-   "Well" --> "1" "WellCondition" : "ConditionID"
-   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
-   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
    "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "ReceiverConfigurations[].WellboreID"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "SeismicProcessingProject" <<master-data>>

@@ -71,6 +71,7 @@ crosslines
 crosswell
 crs
 crsid
+csg
 csv
 ct
 ctg
@@ -78,6 +79,7 @@ cts
 curation
 d
 datasets
+dataspace
 datetime
 datums
 dayrate
@@ -113,6 +115,7 @@ ecoene
 ed50
 elev
 ellipsoids
+eml
 emw
 endian
 endianness
@@ -125,6 +128,7 @@ epsg
 erathem
 erosional
 esri
+etp
 extensible
 f
 facies
@@ -210,6 +214,7 @@ kb
 kickoff
 kirchhoff
 klinkenberg
+kompsat
 kr
 l
 lb
@@ -341,6 +346,7 @@ rev2
 rheological
 rheology
 rheometer
+risat
 riserless
 rm
 rms

@@ -103,8 +103,8 @@ class ChangeReport(object):
                 self.lines.append(chg_schema)
             else:
                 status_cty = '-'
-                new_schema = self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
-                                                 status_loc, status_cty)
+                new_schema = self.TBL_FMT.format(fixed_kind, f'**New schema**{sem_version_report}', status_loc, status_cty)
+
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
         self.__add_summary_changed_and_new(summary_new, summary_chg)

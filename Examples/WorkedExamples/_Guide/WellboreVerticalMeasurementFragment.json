@@ -44,7 +44,8 @@
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
-        "VerticalReferenceID": "KB-Original"
+        "VerticalReferenceID": "KB-Original",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
       },
       {
         "VerticalMeasurementID": "KB-Reentry",
