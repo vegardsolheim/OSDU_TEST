@@ -1235,6 +1235,7 @@ bimodal
 binning
 binset
 biochronozone
+biostrat
 biostratigraphic
 biostratigraphy
 biot
@@ -1449,6 +1450,7 @@ bujqc
 bulkley
 bullnose
 bundstone
+buoyanc
 bupr
 buqc
 burdigalian
@@ -1546,6 +1548,7 @@ capc
 capitanian
 capla
 caplacanada
+cappress
 capwell
 carbonates
 carbonatite
@@ -1826,6 +1829,7 @@ cementcasingstubotheractivities
 cementcasingtiebackotheractivities
 cementitious
 cementlinerotheractivities
+cemexp
 cemm
 cemo
 cemr
@@ -1862,6 +1866,7 @@ centoff
 centralising
 centralizer
 centralizers
+centrif
 centsta
 ceql
 cerex
@@ -2977,6 +2982,7 @@ ddr
 ddrate
 ddrx
 ddry
+ddsc
 ddsp
 ddt
 ddv
@@ -3257,6 +3263,7 @@ dipr
 dipshape
 diptype
 dirlwd
+disaggregated
 disambiguate
 disconformity
 disconnectkillchokelines
@@ -4181,6 +4188,7 @@ epersi
 eperso
 epez
 ephi
+epifluorescent
 epithermal
 epmf
 epor
@@ -4228,6 +4236,7 @@ eqlz
 eqmw
 eqn
 equalising
+equil
 equilibration
 equinor
 equivalentmeasurement
@@ -4846,6 +4855,7 @@ flbm
 flbs
 flc
 flch
+flcomp
 flcp
 fld
 fldden
@@ -4979,6 +4989,7 @@ footcandle
 footwall
 forc
 forcheimer
+forchheimer
 forearc
 foreland
 forex
@@ -5097,6 +5108,7 @@ freg
 frep
 frev
 frf
+frfactor
 frg
 frgi
 fric
@@ -5217,6 +5229,7 @@ fthn
 fthv
 fthx
 ftim
+ftir
 ftm
 ftmd
 ftmp
@@ -5382,6 +5395,7 @@ gelation
 genv
 geobiology
 geobody
+geochemistry
 geochronologic
 geochronological
 geodesy
@@ -5403,6 +5417,7 @@ geomorphology
 geoshare
 geosteering
 geostress
+geotechnical
 geotiff
 gete
 gf
@@ -5554,6 +5569,8 @@ gradm
 gradmode
 gradx
 grafm
+grainden
+grainsize
 grainstone
 gral
 gralfm
@@ -6116,6 +6133,7 @@ hpdp
 hpdssp
 hpef
 hpel
+hperm
 hpes
 hpf
 hpfg
@@ -6323,6 +6341,7 @@ hydril
 hydrocarb
 hydrolog
 hydrophilic
+hydros
 hydroxylapatite
 hydrpres
 hydtelbtemp
@@ -6528,6 +6547,8 @@ imaxm
 imaxx
 imb
 imbc
+imbcappress
+imbibition
 imbricate
 imd
 imea
@@ -6649,6 +6670,7 @@ interfacial
 interfault
 interferometry
 intergranular
+interlayer
 interoperability
 interpolated
 interporosity
@@ -7455,6 +7477,7 @@ lppo
 lpr
 lprli
 lps
+lpsa
 lpsg
 lpuf
 lpws
@@ -7913,6 +7936,7 @@ micronesia
 micronewton
 microohm
 micropascal
+microplug
 micropoise
 micropound
 microradian
@@ -7972,6 +7996,7 @@ mincalorientx
 mindia
 mindw
 mineable
+mineralog
 minf
 minilog
 minima
@@ -9017,6 +9042,7 @@ oerr
 oersted
 offcb
 offchart
+offcut
 offdp
 offei
 offg
@@ -9268,6 +9294,7 @@ paifr
 paist
 paiv
 paivo
+palaeontological
 palau
 palcp
 paleoarchean
@@ -9275,6 +9302,7 @@ paleocene
 paleogene
 paleoproterozoic
 paleozoic
+palynological
 pamb
 pamc
 pamh
@@ -9512,7 +9540,12 @@ pesd
 pesdh
 pesi
 petcom
+petrographic
+petrography
+petrology
 petrophysical
+petrophysics
+petrophysicw
 petrowiki
 pettijohn
 peue
@@ -10249,6 +10282,7 @@ psup
 psur
 psus
 psw
+pswc
 psx
 psxo
 pt
@@ -10891,6 +10925,7 @@ qwfl
 qwmn
 qwmx
 qwt
+qxrd
 qzsi
 r
 raa
@@ -11295,6 +11330,7 @@ resdensity
 resh
 resi
 residualpct
+resind
 resisitivity
 resisitvity
 resistivities
@@ -12014,6 +12050,7 @@ rsvl
 rsw
 rswa
 rswb
+rswc
 rsxz
 rsyx
 rszref
@@ -12323,11 +12360,13 @@ satb
 satc
 satdensity
 satdev
+satexp
 satf
 satg
 satn
 satrot
 satt
+saturations
 satus
 sazimc
 sb
@@ -12893,6 +12932,8 @@ sklv
 skno
 skx
 sl
+slabbed
+slabbing
 slackoff
 slak
 slan
@@ -14785,6 +14826,7 @@ unsetmechanicalplug
 unsetpacker
 unsmooth
 unsmoothed
+unst
 unstacked
 untaken
 untd
@@ -14843,6 +14885,7 @@ urzm
 usam
 usbi
 usbl
+usbm
 usec
 usez
 usf
@@ -15079,6 +15122,7 @@ vp
 vpap
 vpar
 vpc
+vperm
 vpmd
 vpos
 vpot
@@ -15327,6 +15371,7 @@ weltst
 wenlock
 wetea
 weti
+wettab
 wettability
 weva
 wf
@@ -15400,6 +15445,7 @@ whirldx
 whitehouse
 whitepapers
 whndx
+wholebore
 whp
 whsr
 wht
@@ -15976,4 +16022,5 @@ zł
 ₵
 ₸
 ₹
+∆p
 ﷼
