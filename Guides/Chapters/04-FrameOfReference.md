@@ -417,7 +417,7 @@ schemas use a structure [AbstractAnyCrsFeatureCollection](../../E-R/abstract/Abs
 which include references to `reference-data--CoordinateReferenceSystem` records. Similarly, vertical references are 
 defined explicitly via a schema fragment, 
 [AbstractFacilityVerticalMeasurement](../../E-R/abstract/AbstractFacilityVerticalMeasurement.1.0.0.md). More details in
-section [3. Vertical Measurements](03-VerticalMeasurements.md#33-vertical-measurement-usage).
+section [3.3 Vertical Measurement Usage](03-VerticalMeasurements.md#33-vertical-measurement-usage).
 
 <details>
 
