@@ -632,13 +632,13 @@
             "AliasName": "Crushed"
           }
         ],
-        "Description": "Sample of crushed rock from unidentified sample",
+        "Description": "Sample of crushed rock from an unidentified sample. This reference value is only to be used when the parent rock sample type (Conventional vs Sidewall vs Cuttings, e.g.) is unknown. If it is known, use the other appropriate reference value.",
         "Code": "Crushed",
         "AttributionAuthority": "OSDU Petrophysics",
         "AttributionPublication": "OSDU reference-values repository",
         "AttributionRevision": "OSDU M12 0.15",
-        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA c5c4b73e.",
-        "CommitDate": "2022-05-19T15:16:22+02:00"
+        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA 2728787e.",
+        "CommitDate": "2022-05-19T17:22:09+02:00"
       }
     },
     {
@@ -704,6 +704,126 @@
         "AttributionRevision": "OSDU M12 0.15",
         "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA c5c4b73e.",
         "CommitDate": "2022-05-19T15:16:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleType:Trim",
+      "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Trim",
+        "Description": "Sample of a plug end trim from an unidentified sample. This reference value is only to be used when the parent rock sample type (Conventional vs Sidewall, e.g.) is unknown. If it is known, use the other appropriate reference value. ",
+        "Code": "Trim",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA 2728787e.",
+        "CommitDate": "2022-05-19T17:22:09+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleType:Plug",
+      "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Plug",
+        "Description": "Sample of a plug from an unidentified sample. This reference value is only to be used when the parent rock sample type (Conventional vs Sidewall, e.g.) is unknown. If it is known, use the other appropriate reference value.",
+        "Code": "Plug",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA 2728787e.",
+        "CommitDate": "2022-05-19T17:22:09+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleType:Chip",
+      "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chip",
+        "Description": "Sample of a chip from an unidentified sample. This reference value is only to be used when the parent rock sample type (Conventional vs Sidewall, e.g.) is unknown. If it is known, use the other appropriate reference value. ",
+        "Code": "Chip",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA 2728787e.",
+        "CommitDate": "2022-05-19T17:22:09+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--RockSampleType:MicroPlug",
+      "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "MicroPlug",
+        "Description": "Sample of a microplug from an unidentified sample. This reference value is only to be used when the parent rock sample type (Conventional vs Sidewall, e.g.) is unknown. If it is known, use the other appropriate reference value. ",
+        "Code": "MicroPlug",
+        "AttributionAuthority": "OSDU Petrophysics",
+        "AttributionPublication": "OSDU reference-values repository",
+        "AttributionRevision": "OSDU M12 0.15",
+        "Source": "Workbook Published/RockSampleType.1.0.0.xlsx; commit SHA 2728787e.",
+        "CommitDate": "2022-05-19T17:22:09+02:00"
       }
     }
   ]
