@@ -95,15 +95,15 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
 
 # Reference Values for PorosityMeasurementType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PorosityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BrineSaturation|BrineSaturation|Brine Saturation|BRINE|Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 79749e3e.|2022-05-05T12:55:54+00:00|
-|HeliumInjection|HeliumInjection|Helium Injection|HELIUM|Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PorosityMeasurementType.1.0.0.xlsx; commit SHA 79749e3e.|2022-05-05T12:55:54+00:00|
+|BrineSaturation|BrineSaturation|Brine Saturation|BRINE|Method for measuring the pore volume directly using brine as the saturating fluid divided by a bulk volume measurement.  Brine will saturate the connected pore volume generally connected for primary depletion, as well as not causing the in situ clays to swell.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|HeliumInjection|HeliumInjection|Helium Injection|HELIUM|Method for measuring the pore volume directly using helium as the saturating fluid divided by a bulk volume measurement.  With the smaller molecule, additional isolated pore volumes will be included in the volume.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PorosityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

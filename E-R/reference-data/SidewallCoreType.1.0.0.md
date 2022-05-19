@@ -95,15 +95,15 @@ A reference value type for Sidewall Cores.
 
 # Reference Values for SidewallCoreType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SidewallCoreType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|PercussionSidewallCore|PercussionSidewallCore|Percussion Sidewall Core|PSWC|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
-|RotarySidewallCore|RotarySidewallCore|Rotary Sidewall Core|Mechanical Sidewall Core, <br>RSWC, <br>MSCT|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/SidewallCoreType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|PercussionSidewallCore|PercussionSidewallCore|Percussion Sidewall Core|PSWC|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are explosively cut and thus generally more damaged.  Cores are typically up to 4.5cm long and 2.5cm wide.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/SidewallCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|RotarySidewallCore|RotarySidewallCore|Rotary Sidewall Core|Mechanical Sidewall Core, <br>RSWC, <br>MSCT|Cylindrical sidewall core acquired using a wireline logging tool.  Cores are mechanically extracted and thus generally less damaged.  Cores are typically up to 5cm long and 2.5cm wide.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/SidewallCoreType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

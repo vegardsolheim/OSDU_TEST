@@ -95,16 +95,16 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 
 # Reference Values for PermeabilityMeasurementType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PermeabilityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Gas|Gas|Gas|GAS|The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 965f0e5c.|2022-05-06T11:46:17+02:00|
-|Klinkenberg|Klinkenberg|Klinkenberg|KLINK|Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.|2022-05-06T11:11:47+02:00|
-|Probe|Probe|Probe|PROBE|(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA 0bbf216e.|2022-05-06T11:11:47+02:00|
+|Gas|Gas|Gas|GAS|The property of rock samples that allows the passage of a gas (air, nitrogen, or helium) through the body in the presence of a differential pressure and usually should be corrected for non-Darcy effects.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Klinkenberg|Klinkenberg|Klinkenberg|KLINK|Slippage-corrected gas permeability by either several measurements of gas permeability at different mean pressure and extrapolation to infinite pressure or measuring one single gas permeability and using a empirical correlation (e.g., Jones, 1987)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Probe|Probe|Probe|PROBE|(Or Profile) Highly resolved measurements of permeability which is performed on slabbed cores especially in formations where conventional plug analysis cannot adequately capture the degree of heterogeneity |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PermeabilityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

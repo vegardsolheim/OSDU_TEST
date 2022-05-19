@@ -95,15 +95,15 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
 
 # Reference Values for GrainDensityMeasurementType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--GrainDensityMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
-|Buoyancy|Buoyancy|Buoyancy|BUOYANC|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|BoylesLaw|BoylesLaw|Boyles Law|BOYLE|Grain density is calculated by using the expansion of gas and Boyle&#x27;s law to determine the grain volume and a scale for mass.  |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Buoyancy|Buoyancy|Buoyancy|BUOYANC|A technique for measuring the bulk volume of a core sample by submerging it in a bath of mercury or other liquid and observing the increase in weight of the bath, following Archimedes principle.|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/GrainDensityMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  

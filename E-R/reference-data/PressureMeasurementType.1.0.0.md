@@ -95,15 +95,15 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 
 # Reference Values for PressureMeasurementType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PressureMeasurementType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|AttributionRevision|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|Ambient|Ambient|Ambient|AMB|Ambient Conditions (STP)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
-|Overburden|Overburden|Overburden|OBD|Overburden or stressed Conditions (Reservoir T/P)|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Authoring/PressureMeasurementType.1.0.0.xlsx; commit SHA cd2f620a.|2022-05-04T11:24:04+02:00|
+|Ambient|Ambient|Ambient|AMB|Ambient Conditions at standard temperature and pressure|OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PressureMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
+|Overburden|Overburden|Overburden|OBD|Overburden or net confining stress conditions (Reservoir temperature/pressure) |OSDU Petrophysics|OSDU reference-values repository|OSDU M12 0.15|Workbook Published/PressureMeasurementType.1.0.0.xlsx; commit SHA c5c4b73e.|2022-05-19T15:16:22+02:00|
 
 
  
