@@ -65,6 +65,7 @@
 * [AbstractSpatialReference.1.0.0](abstract/AbstractSpatialReference.1.0.0.md) &mdash; _A schema fragment providing a spatial reference context, i.e. relationship(s) to CoordinateReferenceSystem instances and persistable reference strings (self-contained, engine consumable CRS definitions)._
 * [AbstractStorageLocation.1.0.0](abstract/AbstractStorageLocation.1.0.0.md) &mdash; _A record about the storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom (organisation), when (dates) and how (description)._
 * [AbstractSystemProperties.1.0.0](abstract/AbstractSystemProperties.1.0.0.md) &mdash; _System properties to be injected at root level by the OsduSchemaComposer script._
+* [AbstractTechnicalAssurance.1.0.0](abstract/AbstractTechnicalAssurance.1.0.0.md) &mdash; _Describes a record's overall suitability for general business consumption based on level of trust._
 * [AbstractUnstructuredColumnLayerGridPatch.1.0.0](abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are only organized by column. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractUnstructuredGridPatch.1.0.0](abstract/AbstractUnstructuredGridPatch.1.0.0.md) &mdash; _Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid._
 * [AbstractVectorHeaderMapping.1.0.0](abstract/AbstractVectorHeaderMapping.1.0.0.md) &mdash; _Array of objects which define the meaning and format of a tabular structure used in a binary file as a header.  The initial use case is the trace headers of a SEG-Y file.  Note that some of this information may be repeated in the SEG-Y EBCDIC header._
@@ -385,6 +386,8 @@
 * [WellStatusSummary.1.0.0](reference-data/WellStatusSummary.1.0.0.md) &mdash; _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WordFormatType.1.0.0](reference-data/WordFormatType.1.0.0.md) &mdash; _Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float._
+* [WorkflowPersonaType.1.0.0](reference-data/WorkflowPersonaType.1.0.0.md) &mdash; _Name of the role or personas that the record is technical assurance value is valid or not valid for._
+* [WorkflowUsageType.1.0.0](reference-data/WorkflowUsageType.1.0.0.md) &mdash; _Describes the workflows that the technical assurance value is valid or not valid for._
 ## "type" Schemas
 * [Type.1.0.0](type/Type.1.0.0.md) &mdash; _The generic type entity._
 ## "work-product-component" Schemas
