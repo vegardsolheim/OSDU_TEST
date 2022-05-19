@@ -649,7 +649,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
 9. **Rock Sample Analysis**<br>
    This milestone introduces types to support first level of Coring, RockSample and RockSampleAnalysis, focussing on 
    supporting Routine Core Analysis (RCA). The following types are introduced:
-   9. New **master-data** types
+   1. New **master-data** types
       1. [`osdu:wks:master-data--Coring:1.0.0`](./master-data/Coring.1.0.0.md) _The activity of acquiring a core from
          within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample
          of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are
@@ -659,10 +659,10 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
          outcrop or Well. It can be core, sample cut from core, cutting, outcrop, slide etc_
       3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
          facility for e.g., core and rock or fluid samples, seismic tapes, etc._
-   10. New work-product-component type
+   2. New work-product-component type
        1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) _
           The meta-data about a rock sample analysis related to core or outcrop rock samples._
-   11. New reference-data types
+   3. New reference-data types
        1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
           reference value type for Conventional Cores._
        2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](./reference-data/CorePreservationType.1.0.0.md) _The
@@ -684,7 +684,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
           method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
        10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](./reference-data/SidewallCoreType.1.0.0.md) _A reference
            value type for Sidewall Cores._
-   12. New schema fragment
-        1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
+   4. New schema fragment
+      1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
            storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom 
            (organisation), when (dates) and how (description)._

@@ -93,25 +93,6 @@ the reference value type defining the radar polarisation utilised for the image 
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for InSARPolarisation.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 4 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--InSARPolarisation:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|HH|HH|HH|Horizonal Horizonal|Horizontally transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|HV|HV|HV|Horizonal Vertical|Horizontally transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VH|VH|VH|Vertical Horizonal|Vertically transmitted waves that are received back at the sensor horizontally|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|VV|VV|VV|Vertical Vertical|Vertically transmitted waves that are received back at the sensor vertically|OSDU|Workbook Published/InSARPolarisation.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # InSARPolarisation.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

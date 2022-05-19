@@ -76,6 +76,7 @@
 ## "data-collection" Schemas
 * [DataCollection.1.0.0](data-collection/DataCollection.1.0.0.md) &mdash; _Transient collection of object references used e.g. to exchange context between running applications. DataCollection is not intended to be persisted._
 ## "dataset" Schemas
+* [ETPDataspace.1.0.0](dataset/ETPDataspace.1.0.0.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) &mdash; _A File type carrying compression and vector header mapping information._
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md) &mdash; _The Generic File template._
 * [File.GeoJSON.1.0.0](dataset/File.GeoJSON.1.0.0.md) &mdash; _GeoJSON is an open standard format designed for representing simple geographical features, optionally along with their non-spatial attributes. It is based on the JSON format; the schema is available via https://geojson.org/schema/FeatureCollection.json. The features include points, line strings, polygons, and multi-part collections of these types. Coordinates are exclusively expressed in EPSG::4326._
@@ -226,6 +227,11 @@
 * [GrainDensityMeasurementType.1.0.0](reference-data/GrainDensityMeasurementType.1.0.0.md) &mdash; _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
+* [InSARApplication.1.0.0](reference-data/InSARApplication.1.0.0.md) &mdash; _The primary business application of the InSAR data set_
+* [InSARFrequencyBand.1.0.0](reference-data/InSARFrequencyBand.1.0.0.md) &mdash; _The reference value type defining the frequency band of the radar used for the image acquisition_
+* [InSARImageMode.1.0.0](reference-data/InSARImageMode.1.0.0.md) &mdash; _The reference value type defining the radar imaging mode utilised for image acquisition_
+* [InSARPolarisation.1.0.0](reference-data/InSARPolarisation.1.0.0.md) &mdash; _the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave._
+* [InSARProcessingType.1.0.0](reference-data/InSARProcessingType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
 * [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md) &mdash; _Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways._
 * [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
@@ -304,6 +310,8 @@
 * [RiskType.1.0.0](reference-data/RiskType.1.0.0.md) &mdash; _Proposed reference values: risk, event, near miss, best practice, lessons learned, other, unknown_
 * [RockSampleType.1.0.0](reference-data/RockSampleType.1.0.0.md) &mdash; _The classification of rock samples._
 * [SampleOrientationType.1.0.0](reference-data/SampleOrientationType.1.0.0.md) &mdash; _The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction._
+* [SatelliteGeometry.1.0.0](reference-data/SatelliteGeometry.1.0.0.md) &mdash; _the reference value type defining the orbit or flight direction of the satellite over the image area_
+* [SatelliteMission.1.0.0](reference-data/SatelliteMission.1.0.0.md) &mdash; _The reference value type defining the satellite mission and the operational period_
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
@@ -410,6 +418,7 @@
 * [PPFGDataset.1.0.0](work-product-component/PPFGDataset.1.0.0.md) &mdash; _Pore Pressure and Fracture (Pressure) Gradient (PPFG) data describes the predicted (Pre-drill) and actual (Post-drill) depth-related variations in overburden stress, pore pressure, fracture pressure and minimum principal stress within a wellbore and conveys the range of uncertainty in these values given various plausible geological scenarios. PPFG predictions are fundamental inputs for well design and construction and estimates of pore and fracture pressure are typically provided to the well planning and execution teams._
 * [PersistedCollection.1.0.0](work-product-component/PersistedCollection.1.0.0.md) &mdash; _A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s)._
 * [PlannedLithology.1.0.0](work-product-component/PlannedLithology.1.0.0.md) &mdash; _Describes the sequence of expected lithologic intervals for the Wellbore_
+* [ProcessedInSAR.1.0.0](work-product-component/ProcessedInSAR.1.0.0.md) &mdash; _Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time_
 * [ReservoirCompartmentInterpretation.1.0.0](work-product-component/ReservoirCompartmentInterpretation.1.0.0.md) &mdash; _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._
 * [RockFluidOrganizationInterpretation.1.0.0](work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) &mdash; _A collection of RockFluid unit interpretations which are part of a same organization i.e. which are inter related._
 * [RockFluidUnitInterpretation.1.0.0](work-product-component/RockFluidUnitInterpretation.1.0.0.md) &mdash; _A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase._

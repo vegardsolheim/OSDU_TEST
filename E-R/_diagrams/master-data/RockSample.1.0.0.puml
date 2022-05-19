@@ -158,6 +158,10 @@ class "RockSample" <<master-data>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+   "Wellbore" --> "1" "Rig" : "RigID"
+   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
    class "WellBusinessIntention" <<reference-data>>
    "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    class "WellRole" <<reference-data>>
@@ -173,8 +177,7 @@ class "RockSample" <<master-data>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
-   "Wellbore" --> "1" "Rig" : "RigID"
-   "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"

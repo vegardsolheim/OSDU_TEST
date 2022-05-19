@@ -93,32 +93,6 @@ The reference value type defining the frequency band of the radar used for the i
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for InSARFrequencyBand.1.0.0
-
-* Status: Published
-* Governance: FIXED
-* The table below shows all 11 values in the reference-values repository's manifest.
-
-
-|`id` with prefix `namespace:reference-data--InSARFrequencyBand:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|C|C|C|4 - 8 GHz; 37.5-75mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Ka|Ka|Ka|26.5-40 GHz; 7.5-11.3mm wavelength range  |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Ku|Ku|Ku|12.5-18 GHz; 16.7-24mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|K|K|K|18-26.5 GHz; 11.3-16.7mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|L|L|L|1-2 GHz; 150-300 mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|Millimeter|Millimeter|Millimeter|110-300 GHz; 1.0-2.73mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|P|P|P|230 MHz-1GHz; 300-1300mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|S|S|S|2-4 GHz; 75-150mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|V|V|V|40-75 GHz; 4.0-7.5mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|W|W|W|75-110 GHz; 2.73-4.0mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|X|X|X|8 - 12.5 GHz; 24-37.5mm wavelength range |OSDU|Workbook Published/InSARFrequencyBand.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
 # InSARFrequencyBand.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

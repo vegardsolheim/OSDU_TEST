@@ -182,7 +182,9 @@
           {
             "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
             "TimeIndexParameterKey": "2020-02-13",
-            "ParameterKey": "Example Internal Parameter Key"
+            "ParameterKey": "Example Internal Parameter Key",
+            "IntegerParameterKey": 2,
+            "StringParameterKey": "Example String Parameter Key"
           }
         ],
         "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",

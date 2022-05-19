@@ -11,6 +11,7 @@ Information about a series of drilling activities.
 * Link to &rarr; [Authoring Schema OperationsReport.1.0.0.json](../../Authoring/master-data/OperationsReport.1.0.0.json)
 * Link to &rarr; [Generated Schema OperationsReport.1.0.0.json](../../Generated/master-data/OperationsReport.1.0.0.json)
 * Link to &rarr; [Example Record OperationsReport.1.0.0.json](../../Examples/master-data/OperationsReport.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
