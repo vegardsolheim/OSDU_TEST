@@ -122,10 +122,13 @@ class EsriWktDynamicGenerator(object):
                     esri_wkt_output.insert(-3, '["XY_Plane_Rotation", {}], '.format(xy_plain_rotation_parameter))
                     esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
 
-                # EPSG method LAMBERT_CONIC_CONFORMAL_1SP has 6 parameters. However, the ESRI method
-                # "Lambert_Conformal_Conic" which is mapped by pyproj only has 5.
-                # We need to remove "PARAMETER["Standard_Parallel_1", ..." until its closing square bracket
-                # from the string.
+                # The EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
+                # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
+                # ESRI, with a repeated parameter 'Standard_Parallel_1'.
+                # This works in the Esri projection engine (pe.dll) but not in Apache SIS used in OSDU.
+                # Therefore, in SIS and ESRI we should use the method 'Lambert_Conformal_Conic_1SP' which has the
+                # 5 EPSG parameters.The following code changes the projection method name and removes the superfluous
+                # parameter 'Standard_Parallel_1'
 
                 if method_name == EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP:
                     esri_wkt_output = re.sub('Lambert_Conformal_Conic', 'Lambert_Conformal_Conic_1SP',
