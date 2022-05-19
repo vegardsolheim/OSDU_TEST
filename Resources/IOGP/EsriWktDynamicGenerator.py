@@ -39,7 +39,8 @@ class Logger(object):
 
 class EsriWktDynamicGenerator(object):
     CRS = 'crs'
-    ROOT_CRS = 'PROJCS'
+    ROOT_PROJ_CRS = 'PROJCS'
+    ROOT_GEOGCS_CRS = 'GEOGCS'
     AUTHORITY = 'AUTHORITY'
     WKT1_ESRI = 'WKT1_ESRI'
     LAMBERT_CONIC_CONFORMAL_1SP = 'Lambert Conic Conformal (1SP)'
@@ -48,6 +49,8 @@ class EsriWktDynamicGenerator(object):
     LAMBERT_CONIC_CONFORMAL_2SP = 'Lambert Conic Conformal (2SP)'
     HOTLINE_OBLIQUE_MERCATOR_VARIANT_B = 'Hotine Oblique Mercator (variant B)'
     ALBERS_EQUAL_AREA = 'Albers Equal Area'
+    PROJECTION = 'PROJECTION'
+    PARAMETER = 'PARAMETER'
 
     # The method is used to get the ogc wkt output for the crs or ct code from the passed base url.
     @staticmethod
@@ -79,48 +82,79 @@ class EsriWktDynamicGenerator(object):
     # ogc to esri format for crs code.
     @staticmethod
     def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str):
-        method_name = ogc_wkt_output.split(',')[24].split('"')[1]
+        # getting the root name for the ogc wkt output
         root_name = ogc_wkt_output.split(',')[0].split('[')[0]
-        if (not ((EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP in ogc_wkt_output) or
-                 (EsriWktDynamicGenerator.TRANSVERSE_MERCATOR in ogc_wkt_output) or
-                 (EsriWktDynamicGenerator.MERCATOR_VARIANT_A in ogc_wkt_output) or
-                 (EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_2SP in ogc_wkt_output) or
-                 (EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
-                 (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output)) and root_name ==
-                EsriWktDynamicGenerator.ROOT_CRS):
+        if root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS:
+            # fetching the method name for the Projection CRS
+            method_name = ogc_wkt_output.split(EsriWktDynamicGenerator.PROJECTION)[1].split(',')[0]. \
+                replace('[', '').replace('"', '')
+            # checking if the projection method name is valid for esri wkt generation
+            if (not ((EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.TRANSVERSE_MERCATOR in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.MERCATOR_VARIANT_A in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_2SP in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output)) and
+                    root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS):
+                Logger.log_error_or_warning(
+                    'Not a valid Projection Method !!! ' + method_name)
+                return
+            else:
+                converted_crs = CRS.from_wkt(ogc_wkt_output)
+                esri_wkt_output = converted_crs.to_wkt(version=EsriWktDynamicGenerator.WKT1_ESRI)
+
+                # EPSG method HOTLINE_OBLIQUE_MERCATOR_VARIANT_B has 7 parameters. However, the ESRI method
+                # "Hotine_Oblique_Mercator_Azimuth_Center" which is mapped by pyproj only has 6. These methods are
+                # equivalent if the parameter "angle from rectified to skew grid" ("XY_Plane_Rotation" in ESRI) is
+                # equal to the "azimuth of initial line" ("Azimuth" in ESRI). If not, then ESRI method
+                # 'Rectified_Skew_Orthomorphic_Center' should be used, which has these 7 parameters. The following
+                # block of code changes the method name and inserts the missing (7th) parameter.
+
+                if method_name == EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B:
+                    esri_wkt_output = re.sub('Hotine_Oblique_Mercator_Azimuth_Center',
+                                             'Rectified_Skew_Orthomorphic_Center',
+                                             esri_wkt_output, flags=re.IGNORECASE)
+                    ogc_parameters = ogc_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
+                    for parameter in ogc_parameters:
+                        if 'Angle from Rectified to Skew Grid' in parameter:
+                            xy_plain_rotation_parameter = parameter.split(',')[1]
+                    esri_wkt_output = esri_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
+                    esri_wkt_output.insert(-3, '["XY_Plane_Rotation", {}], '.format(xy_plain_rotation_parameter))
+                    esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
+
+                # EPSG method LAMBERT_CONIC_CONFORMAL_1SP has 6 parameters. However, the ESRI method
+                # "Lambert_Conformal_Conic" which is mapped by pyproj only has 5.
+                # We need to remove "PARAMETER["Standard_Parallel_1", ..." until its closing square bracket
+                # from the string.
+
+                if method_name == EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP:
+                    esri_wkt_output = re.sub('Lambert_Conformal_Conic', 'Lambert_Conformal_Conic_1SP',
+                                             esri_wkt_output, flags=re.IGNORECASE)
+                    esri_wkt_output_split_by_parameter = esri_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
+                    esri_wkt_output_array = []
+                    for split_value in esri_wkt_output_split_by_parameter:
+                        if not 'Standard_Parallel_1' in split_value:
+                            esri_wkt_output_array.append(split_value)
+                    # Put the string back together with the field removed
+                    esri_wkt_output_parameter_removed = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output_array)
+                    # But... if the parameter was the last in the list then too much got removed and we need to
+                    # put that back.This relies on '],' after the PARAMETER (without a space before the comma).
+                    if 'Standard_Parallel_1' in split_value:
+                        esri_wkt_output_parameter_removed += '],'.join(split_value.split('],')[1:])
+                    esri_wkt_output = esri_wkt_output_parameter_removed
+                authority_value = ','.join(ogc_wkt_output.split(',')[-2:])
+                if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
+                    [esri_wkt_output[:-1], authority_value])
+                return esri_wkt_output
+
+        elif root_name == EsriWktDynamicGenerator.ROOT_GEOGCS_CRS:
             Logger.log_error_or_warning(
-                'Not a valid Projection Method !!! ' + method_name)
+                'Root Name is not PROJECTION , so skipping for custom esri wkt generation !!!')
             return
-
-        else:
-            converted_crs = CRS.from_wkt(ogc_wkt_output)
-            esri_wkt_output = converted_crs.to_wkt(version=EsriWktDynamicGenerator.WKT1_ESRI)
-            if method_name == EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B:
-                esri_wkt_output = re.sub('Hotine_Oblique_Mercator_Azimuth_Center', 'Rectified_Skew_Orthomorphic_Center',
-                                         esri_wkt_output, flags=re.IGNORECASE)
-                xy_plain_rotation_parameter = ogc_wkt_output.split(',')[39].split('"')[1]
-                if xy_plain_rotation_parameter == 'Angle from Rectified to Skew Grid':
-                    xy_plain_rotation_parameter = '"XY_Plane_Rotation"'
-                    xy_plain_rotation = ogc_wkt_output.split(',')[40].split('"')[0]
-                    modified_xy_plain_rotation = xy_plain_rotation_parameter + ',' + xy_plain_rotation
-                    final_xy_plain_rotation = 'PARAMETER[' + modified_xy_plain_rotation + ']]'
-                    esri_wkt_output = ','.join([esri_wkt_output[:-1], final_xy_plain_rotation])
-
-            if method_name == EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP:
-                esri_wkt_output = re.sub('Lambert_Conformal_Conic', 'Lambert_Conformal_Conic_1SP',
-                                         esri_wkt_output, flags=re.IGNORECASE)
-                esri_wkt_output = esri_wkt_output.replace('PARAMETER["Standard_Parallel_1",28.5000000000003],', '')
-
-            authority_value = ','.join(ogc_wkt_output.split(',')[-2:])
-            if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
-                [esri_wkt_output[:-1], authority_value])
-            print('final esri_wkt_output value after applying conversion', esri_wkt_output)
-            return esri_wkt_output
 
     # The method is used for doing the wkt string conversion from ogc to esri format for ct code.
     @staticmethod
     def generate_esri_wkt_formatted_output_ct(ogc_wkt_output: str):
-        print('original ogc_wkt_output' + ogc_wkt_output)
         esri_wkt_output = ogc_wkt_output
         esri_wkt_output = esri_wkt_output.replace(' ', '_')
         esri_wkt_output = esri_wkt_output.replace('/', '')
@@ -137,7 +171,6 @@ class EsriWktDynamicGenerator(object):
         authority_value = ','.join(esri_wkt_output.split(',')[-2:])
         if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
             [esri_wkt_output[:-1], authority_value])
-        print('final esri_wkt_output value after applying conversion', esri_wkt_output)
         return esri_wkt_output
 
     @staticmethod
