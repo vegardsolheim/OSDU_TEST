@@ -284,6 +284,7 @@ agrr
 agt
 agtk
 agtm
+agupubs
 ahazi
 ahbfr
 ahcdb
@@ -1004,6 +1005,7 @@ backreamcasingtodepth
 backreamtodepth
 backreamtubingtodepth
 backreef
+backscattering
 bactericide
 badf
 badh
@@ -1014,6 +1016,7 @@ bahraini
 bajocian
 bakcground
 bakken
+bamler
 bandpass
 barbuda
 bargefloor
@@ -2114,6 +2117,7 @@ clndsp
 clnk
 closelowercompletionisolationvalve
 closelubricatorvalve
+cloude
 clp
 cls
 clsa
@@ -3030,6 +3034,7 @@ decomissioning
 deconvolution
 deconvolve
 deconvolved
+decorrelation
 decp
 decrement
 decs
@@ -4071,6 +4076,7 @@ ekob
 ekoc
 ekod
 ekofisk
+elachi
 elanmodels
 elasticsearch
 elcr
@@ -4160,6 +4166,7 @@ enum
 env
 envd
 enviro
+envisat
 envo
 envu
 eoarchean
@@ -5406,6 +5413,7 @@ geomech
 geomechanical
 geomechanics
 geomechnanics
+geomorphology
 geoshare
 geosteering
 geostress
@@ -5789,6 +5797,7 @@ haq
 hardeq
 hardhx
 harseq
+hartl
 hasc
 haue
 hauterivian
@@ -5936,6 +5945,7 @@ hgn
 hgns
 hgr
 hgs
+hh
 hhmmss
 hhp
 hhps
@@ -6442,6 +6452,7 @@ idx
 idy
 ieee
 ieeefloat
+ieeexplore
 ieno
 ienp
 iesd
@@ -6657,6 +6668,7 @@ interbedded
 intercrystal
 interfacial
 interfault
+interferometry
 intergranular
 interlayer
 interoperability
@@ -6693,6 +6705,8 @@ iodu
 ioff
 iogp
 ioni
+iop
+iopscience
 ipba
 ipd
 ipdp
@@ -6882,6 +6896,7 @@ j
 jackdownrig
 jackupballastrigpreloadspudcans
 jackuptoworkingheight
+jb
 jbox
 jboxchoke
 jboxhorn
@@ -7053,6 +7068,7 @@ knvo
 kohm
 koil
 komatiitic
+kompsat
 kop
 koruna
 kp
@@ -8140,6 +8156,7 @@ montserrat
 monzogabbro
 moog
 mopf
+moreira
 moscovian
 mossotti
 motorâ
@@ -8373,7 +8390,9 @@ mue
 muhh
 mulit
 multicomponent
+multifrequency
 multigain
+multilook
 multiplexed
 multiplexer
 multiplicative
@@ -9113,6 +9132,7 @@ onepetro
 onesb
 onlap
 onlapping
+onlinelibrary
 onv
 onver
 onvo
@@ -9291,6 +9311,7 @@ pamp
 panb
 panc
 panx
+papathanassiou
 papc
 papd
 paprcorr
@@ -9862,6 +9883,9 @@ poir
 poirq
 poirx
 poiry
+polarimetric
+polarimetry
+polarizations
 polishdresstestlinertop
 polishdresstestlinertoprunotheractivities
 polycrystalline
@@ -10936,6 +10960,7 @@ racvh
 racvl
 racvsh
 racvsl
+radarsat
 radcen
 radi
 radially
@@ -11274,6 +11299,7 @@ refrig
 refrozen
 regex
 regr
+reigber
 reim
 relaxivity
 releasecrossflowtool
@@ -11587,6 +11613,7 @@ ripd
 ripm
 rird
 rirm
+risat
 risf
 riss
 rixd
@@ -12325,8 +12352,10 @@ saptelpres
 sapteltemp
 saptemp
 saraband
+sarabandi
 sard
 sarlog
+sarx
 satb
 satc
 satdensity
@@ -12402,6 +12431,8 @@ sc
 scal
 scandium
 scap
+scatterer
+scatterers
 scau
 scbhc
 scbl
@@ -13555,6 +13586,7 @@ strf
 strh
 strikeslip
 stringweight
+stripmap
 striptank
 strl
 strn
@@ -13747,6 +13779,7 @@ tadqc
 tagcementplug
 tajikistan
 talp
+tandfonline
 tanx
 tapres
 taucb
@@ -13962,6 +13995,7 @@ tgas
 tgauss
 tgbcmdecho
 tgc
+tgei
 tgr
 tgra
 tgrad
@@ -14706,6 +14740,7 @@ uiwa
 ujcd
 ukooa
 ukrt
+ulaby
 ulay
 ulcl
 ulds
@@ -15196,6 +15231,7 @@ vuoy
 vusf
 vuv
 vuwa
+vv
 vvg
 vvgc
 vvgt
@@ -15465,6 +15501,7 @@ wofti
 wonti
 wopt
 wordian
+workflows
 workover
 wp
 wpal
