@@ -235,6 +235,7 @@ necessarily drawn from the OSDU Forum-approved value lists.
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
         "VerticalReferenceID": "Example VerticalReferenceID",
+        "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
         "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
       }
     ]

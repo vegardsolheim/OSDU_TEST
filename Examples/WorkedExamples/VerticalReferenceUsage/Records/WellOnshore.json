@@ -13,8 +13,8 @@
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
       {
-        "VerticalMeasurementID": "GL 984.3 ft",
-        "VerticalMeasurement": 984.3,
+        "VerticalMeasurementID": "GL 984.25 ft",
+        "VerticalMeasurement": 984.25,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
@@ -25,9 +25,9 @@
   "meta": [
     {
       "kind": "Unit",
-      "name": "m",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
+      "name": "ft",
+      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
+      "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
         "VerticalMeasurements[].VerticalMeasurement"
       ]
