@@ -24,6 +24,7 @@ class MarkdownJsonFragmentMerger(object):
     @staticmethod
     def all_markdowns_to_check_for_merging() -> list:
         markdowns = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, '*.md')
+        markdowns.extend(Utility.find_files(Constants.MIGRATION_FOLDER, Constants.SCHEMA_ROOT, '*.md'))
         markdowns.extend(Utility.find_files(UsageGuide.GUIDE_CHAPTERS, Constants.SCHEMA_ROOT, '*.md'))
         return markdowns
 
@@ -33,8 +34,7 @@ class MarkdownJsonFragmentMerger(object):
             MarkdownJsonFragmentMerger.__CURRENT_MD = md_path
             with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
-            fragments = MarkdownJsonFragmentMerger.__extract_fragment_references(content)
-            if fragments:
+            if fragments := MarkdownJsonFragmentMerger.__extract_fragment_references(content):
                 new_content = MarkdownJsonFragmentMerger.__process(md_path, content, fragments)
                 with open(md_path, "w", encoding=Constants.UTF8) as f:
                     f.write(new_content)
@@ -45,8 +45,7 @@ class MarkdownJsonFragmentMerger(object):
         result = []
         blocks = content.split(MarkdownJsonFragmentMerger.DETAILS_END)
         for block in blocks:
-            fragments = MarkdownJsonFragmentMerger.FRAGMENT_RE.findall(block)
-            if fragments:
+            if fragments := MarkdownJsonFragmentMerger.FRAGMENT_RE.findall(block):
                 result.append(fragments[0])
         return result
 
@@ -78,14 +77,14 @@ class MarkdownJsonFragmentMerger(object):
             for k, v in some_json.items():
                 excerpt[k] = v
             return json.dumps(excerpt, indent=2)
-        except (json.JSONDecodeError, IndexError, ValueError) as err:
-            Logger.log_error_or_warning('Error in {}:  {}'.format(MarkdownJsonFragmentMerger.__CURRENT_MD, str(err)))
+        except (IndexError, ValueError) as err:
+            Logger.log_error_or_warning(f'Error in {MarkdownJsonFragmentMerger.__CURRENT_MD}:  {str(err)}')
+
             return content
 
     @staticmethod
     def __extract_mandatory_system_properties(json_content: dict, cumulative_path: str) -> dict:
-        de_clutter = cumulative_path.startswith(MarkdownJsonFragmentMerger.__ONLY)
-        if de_clutter:
+        if cumulative_path.startswith(MarkdownJsonFragmentMerger.__ONLY):
             return {}
         result = {}
         for key in ['id', 'kind', 'data', 'acl', 'legal']:
@@ -152,7 +151,8 @@ class MarkdownJsonFragmentMerger(object):
             parts[1] = MarkdownJsonFragmentMerger.DETAILS_END.join(details)
             return search.join(parts)
         else:
-            Logger.log_error_or_warning('Error: Duplicate OsduImportJSON instructions: {}'.format(search))
+            Logger.log_error_or_warning(f'Error: Duplicate OsduImportJSON instructions: {search}')
+
         return content  # unchanged
 
 
