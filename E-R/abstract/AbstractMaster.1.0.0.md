@@ -97,6 +97,7 @@ Properties shared with all master-data schema instances.
 | Included by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.0.0](../master-data/SeismicProcessingProject.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.1.0](../master-data/SeismicProcessingProject.1.1.0.md) | allOf | one |  |
+| Included by | [StorageFacility.1.0.0](../master-data/StorageFacility.1.0.0.md) | allOf | one |  |
 | Included by | [SurveyProgram.1.0.0](../master-data/SurveyProgram.1.0.0.md) | allOf | one |  |
 | Included by | [Well.1.0.0](../master-data/Well.1.0.0.md) | allOf | one |  |
 | Included by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | allOf | one |  |

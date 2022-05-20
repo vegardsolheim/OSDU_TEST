@@ -59,10 +59,10 @@ class ExampleGenerator(object):
             {'kind': prp['kind'], 'path': prp['key'][6:]}
             for prp in self.all_properties
             if 'kind' in prp
-            and 'path' in prp
-            and (
-                prp['key'].startswith('.data.') or prp['key'].startswith('.Data.')
-            )
+               and 'path' in prp
+               and (
+                       prp['key'].startswith('.data.') or prp['key'].startswith('.Data.')
+               )
         ]
 
         return {'kind': self.__schema_id, 'schema': schema}
@@ -238,23 +238,23 @@ class ExampleGenerator(object):
     @staticmethod
     def __is_base_type_array_item(schema_fragment):
         return (
-            isinstance(schema_fragment, dict)
-            and Constants.TYPE in schema_fragment
-            and Constants.ITEMS in schema_fragment
-            and schema_fragment[Constants.TYPE] == Constants.ARRAY
-            and Constants.TYPE in schema_fragment[Constants.ITEMS]
-            and schema_fragment[Constants.ITEMS][Constants.TYPE]
-            in ExampleGenerator.basic_types
+                isinstance(schema_fragment, dict)
+                and Constants.TYPE in schema_fragment
+                and Constants.ITEMS in schema_fragment
+                and schema_fragment[Constants.TYPE] == Constants.ARRAY
+                and Constants.TYPE in schema_fragment[Constants.ITEMS]
+                and schema_fragment[Constants.ITEMS][Constants.TYPE]
+                in ExampleGenerator.basic_types
         )
 
     @staticmethod
     def __is_array_array_item(schema_fragment) -> bool:
         return (
-            isinstance(schema_fragment, dict)
-            and Constants.TYPE in schema_fragment
-            and Constants.ITEMS in schema_fragment
-            and schema_fragment[Constants.TYPE] == Constants.ARRAY
-            and Constants.TYPE in schema_fragment[Constants.ITEMS]
+                isinstance(schema_fragment, dict)
+                and Constants.TYPE in schema_fragment
+                and Constants.ITEMS in schema_fragment
+                and schema_fragment[Constants.TYPE] == Constants.ARRAY
+                and Constants.TYPE in schema_fragment[Constants.ITEMS]
         )
 
     @staticmethod
@@ -274,9 +274,9 @@ class ExampleGenerator(object):
     @staticmethod
     def __is_object_type_array_all_of_item(schema_fragment) -> bool:
         return (
-            isinstance(schema_fragment, dict)
-            and Constants.ITEMS in schema_fragment
-            and Constants.ALL_OF in schema_fragment[Constants.ITEMS]
+                isinstance(schema_fragment, dict)
+                and Constants.ITEMS in schema_fragment
+                and Constants.ALL_OF in schema_fragment[Constants.ITEMS]
         )
 
     @staticmethod

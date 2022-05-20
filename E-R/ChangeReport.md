@@ -645,7 +645,7 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
       2. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
          Status and Classification V3 (PPDM). 
-         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`. 
+         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
 7. **Seismic Domain, VSP Acquisition** 
    * Extension of the [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) 
      to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the 
@@ -662,3 +662,45 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
    6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../E-R/reference-data/InSARProcessingType.1.0.0.md) (OPEN governance)
    7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../E-R/reference-data/SatelliteGeometry.1.0.0.md) (OPEN governance)
    8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../E-R/reference-data/SatelliteMission.1.0.0.md) (LOCAL governance)
+9. **Rock Sample Analysis**<br>
+   This milestone introduces types to support first level of Coring, RockSample and RockSampleAnalysis, focussing on 
+   supporting Routine Core Analysis (RCA). The following types are introduced:
+   1. New **master-data** types
+      1. [`osdu:wks:master-data--Coring:1.0.0`](./master-data/Coring.1.0.0.md) _The activity of acquiring a core from
+         within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample
+         of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are
+         taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion
+         or mechanical drilling._
+      2. [`osdu:wks:master-data--RockSample:1.0.0`](./master-data/RockSample.1.0.0.md) _A rock sample retrieved from an
+         outcrop or Well. It can be core, sample cut from core, cutting, outcrop, slide etc_
+      3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
+         facility for e.g., core and rock or fluid samples, seismic tapes, etc._
+   2. New work-product-component type
+       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) _
+          The meta-data about a rock sample analysis related to core or outcrop rock samples._
+   3. New reference-data types
+       1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
+          reference value type for Conventional Cores._
+       2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](./reference-data/CorePreservationType.1.0.0.md) _The
+          core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
+       3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](./reference-data/GrainDensityMeasurementType.1.0.0.md) 
+          _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
+       4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](./reference-data/PermeabilityMeasurementType.1.0.0.md) 
+          _The kind of permeability measurement applied in, e.g., routine core analysis._
+       5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](./reference-data/PorosityMeasurementType.1.0.0.md)
+          _The kind of porosity measurement applied in, e.g., routine core analysis._
+       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) _
+          The enumeration for PressureMeasurement types like Ambient or Overburden._
+       7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](./reference-data/RockSampleType.1.0.0.md) _The classification
+          of rock samples._
+       8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](./reference-data/SampleOrientationType.1.0.0.md) _The
+          sample orientation direction, which describes the core sample's relationship to the bedding or drilling
+          direction._
+       9. [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](./reference-data/SaturationMethodType.1.0.0.md) _The
+          method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
+       10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](./reference-data/SidewallCoreType.1.0.0.md) _A reference
+           value type for Sidewall Cores._
+   4. New schema fragment
+      1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
+           storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom 
+           (organisation), when (dates) and how (description)._
