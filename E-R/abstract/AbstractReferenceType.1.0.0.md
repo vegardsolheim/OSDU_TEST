@@ -74,10 +74,12 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [CompressionMethodType.1.0.0](../reference-data/CompressionMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [ContactRoleType.1.0.0](../reference-data/ContactRoleType.1.0.0.md) | allOf | one |  |
 | Included by | [ContractorType.1.0.0](../reference-data/ContractorType.1.0.0.md) | allOf | one |  |
+| Included by | [ConventionalCoreType.1.0.0](../reference-data/ConventionalCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.0.0](../reference-data/CoordinateReferenceSystem.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.0.0](../reference-data/CoordinateTransformation.1.0.0.md) | allOf | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | allOf | one |  |
+| Included by | [CorePreservationType.1.0.0](../reference-data/CorePreservationType.1.0.0.md) | allOf | one |  |
 | Included by | [Currency.1.0.0](../reference-data/Currency.1.0.0.md) | allOf | one |  |
 | Included by | [CurveIndexDimensionType.1.0.0](../reference-data/CurveIndexDimensionType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [CurveSampleType.1.0.0](../reference-data/CurveSampleType.1.0.0.md) | allOf | one |  |
@@ -114,8 +116,14 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GeoReferencedImageType.1.0.0](../reference-data/GeoReferencedImageType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
+| Included by | [GrainDensityMeasurementType.1.0.0](../reference-data/GrainDensityMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
+| Included by | [InSARApplication.1.0.0](../reference-data/InSARApplication.1.0.0.md) | allOf | one |  |
+| Included by | [InSARFrequencyBand.1.0.0](../reference-data/InSARFrequencyBand.1.0.0.md) | allOf | one |  |
+| Included by | [InSARImageMode.1.0.0](../reference-data/InSARImageMode.1.0.0.md) | allOf | one |  |
+| Included by | [InSARPolarisation.1.0.0](../reference-data/InSARPolarisation.1.0.0.md) | allOf | one |  |
+| Included by | [InSARProcessingType.1.0.0](../reference-data/InSARProcessingType.1.0.0.md) | allOf | one |  |
 | Included by | [IndexableElement.1.0.0](../reference-data/IndexableElement.1.0.0.md) | allOf | one |  |
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
@@ -154,12 +162,15 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ParameterKind.1.0.0](../reference-data/ParameterKind.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterRole.1.0.0](../reference-data/ParameterRole.1.0.0.md) | allOf | one |  |
 | Included by | [ParameterType.1.0.0](../reference-data/ParameterType.1.0.0.md) | allOf | one |  |
+| Included by | [PermeabilityMeasurementType.1.0.0](../reference-data/PermeabilityMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [PersonnelOrganisationRole.1.0.0](../reference-data/PersonnelOrganisationRole.1.0.0.md) | allOf | one |  |
 | Included by | [PersonnelServiceType.1.0.0](../reference-data/PersonnelServiceType.1.0.0.md) | allOf | one |  |
 | Included by | [PetroleumSystemElementType.1.0.0](../reference-data/PetroleumSystemElementType.1.0.0.md) | allOf | one |  |
 | Included by | [PillarShapeType.1.0.0](../reference-data/PillarShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [PlayType.1.0.0](../reference-data/PlayType.1.0.0.md) | allOf | one |  |
 | Included by | [PlugType.1.0.0](../reference-data/PlugType.1.0.0.md) | allOf | one |  |
+| Included by | [PorosityMeasurementType.1.0.0](../reference-data/PorosityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [PressureMeasurementType.1.0.0](../reference-data/PressureMeasurementType.1.0.0.md) | allOf | one |  |
 | Included by | [ProcessingParameterType.1.0.0](../reference-data/ProcessingParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [ProjectRole.1.0.0](../reference-data/ProjectRole.1.0.0.md) | allOf | one |  |
 | Included by | [ProjectStateType.1.0.0](../reference-data/ProjectStateType.1.0.0.md) | allOf | one |  |
@@ -188,6 +199,11 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RiskResponseStatus.1.0.0](../reference-data/RiskResponseStatus.1.0.0.md) | allOf | one |  |
 | Included by | [RiskSubCategory.1.0.0](../reference-data/RiskSubCategory.1.0.0.md) | allOf | one |  |
 | Included by | [RiskType.1.0.0](../reference-data/RiskType.1.0.0.md) | allOf | one |  |
+| Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
+| Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
+| Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
+| Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
+| Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionType.1.0.0](../reference-data/SeismicAcquisitionType.1.0.0.md) | allOf | one |  |
@@ -210,6 +226,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphicSchemaType.1.0.0](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
+| Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialGeometryType.1.0.0](../reference-data/SpatialGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SpatialParameterType.1.0.0](../reference-data/SpatialParameterType.1.0.0.md) | allOf | one |  |
 | Included by | [StandardsOrganisation.1.0.0](../reference-data/StandardsOrganisation.1.0.0.md) | allOf | one |  |
@@ -259,6 +276,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WellStatusSummary.1.0.0](../reference-data/WellStatusSummary.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectoryType.1.0.0](../reference-data/WellboreTrajectoryType.1.0.0.md) | allOf | one |  |
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
+| Included by | [WorkflowPersonaType.1.0.0](../reference-data/WorkflowPersonaType.1.0.0.md) | allOf | one |  |
+| Included by | [WorkflowUsageType.1.0.0](../reference-data/WorkflowUsageType.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,6 +8,7 @@ abcd
 accuracies
 affine
 alkalinity
+amott
 anhydrite
 anisotropy
 annulus
@@ -17,13 +18,16 @@ asar
 asg
 auth
 autotracked
+avg
 azr
 b
+baid
 barite
 bbox
 bha
 bicubic
 binning
+biodegraded
 bioevent
 biostratigraphic
 biostratigraphy
@@ -67,6 +71,7 @@ crosslines
 crosswell
 crs
 crsid
+csg
 csv
 ct
 ctg
@@ -106,6 +111,7 @@ easting
 ebc
 ebcdic
 ecd
+ecoene
 ed50
 elev
 ellipsoids
@@ -137,6 +143,7 @@ ft
 g
 geobodies
 geobody
+geochemical
 geochronologic
 geochronological
 geoco
@@ -206,6 +213,8 @@ k
 kb
 kickoff
 kirchhoff
+klinkenberg
+kompsat
 kr
 l
 lb
@@ -220,11 +229,13 @@ lithology
 lithostratigraphic
 lithostratigraphy
 lossy
+lpsa
 ls
 ltlp
 lwd
 m
 maasp
+maceral
 mappable
 mappings
 max
@@ -268,6 +279,7 @@ npt
 ogc
 openhole
 optionally
+orig
 orthorhombic
 osdu
 ovds
@@ -277,6 +289,7 @@ p
 p50
 p6
 packoffs
+paleocene
 parameterization
 parameterized
 params
@@ -293,11 +306,13 @@ phv
 picklist
 pk
 placeholder
+plc
 plugback
 pm
 png
 pob
 polarimetric
+polycrystalline
 polyhedra
 polyline
 poststack
@@ -313,6 +328,7 @@ prj
 proj
 projjson
 prototyped
+pswc
 pv
 pvt
 pwls
@@ -330,12 +346,15 @@ rev2
 rheological
 rheology
 rheometer
+risat
 riserless
+rm
 rms
 rop
 rpm
 rrggbb
 rs
+rswc
 rulebase
 ruleset
 s
@@ -353,6 +372,7 @@ shapefile
 shotpoint
 shp
 shx
+slabbed
 slackoff
 slb
 southing
@@ -377,6 +397,8 @@ subcode
 submitter
 subnodes
 subrepresentation
+subsample
+subsamples
 subsea
 superclass
 sv
@@ -415,9 +437,11 @@ uad
 uint
 unconformable
 underbalance
+undrilled
 unevaluated
 unihead
 unitless
+unordered
 uo
 uom
 uomi
@@ -429,6 +453,7 @@ utc
 utils
 utm
 uuid
+uwbi
 v
 v0
 vds

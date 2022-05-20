@@ -167,7 +167,6 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
@@ -273,6 +272,7 @@ In a Proposal Excel workbook, select `master-data/Project` in the Group Type pul
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "ProjectID": "Example External Project Identifier",
     "ProjectName": "Example ProjectName",
     "Purpose": "Example Purpose",
@@ -625,7 +625,8 @@ In a Proposal Excel workbook, select `work-product-component` in the Group Type 
       "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
-      "VerticalReferenceID": "GL-Original"
+      "VerticalReferenceID": "GL-Original",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:"
     },
     "Markers": [
       {
@@ -842,7 +843,6 @@ In a Proposal Excel workbook, select `dataset` in the Group Type pull down menu:
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
@@ -950,7 +950,6 @@ In a Proposal Excel workbook, select `dataset/FileCollection` in the Group Type 
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Dataset X221/15",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",

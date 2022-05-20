@@ -521,18 +521,48 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-03-18 (towards M12)
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
 1. **Cross-cutting Changes**<br>
-   The use of `const` in schemas is problematic. The `const` keyword is not supported in Open API Specification (OAS3).
-   The indexer code expects a `type` keyword to figure out _what_ to index. This milestone adds a `type` keyword in
-   addition to `const`, which is redundant from a schema perspective, however, compatible with non-breaking schema
-   change if the `const` keyword stays. The affected schema fragments are 
-   [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
-   [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
-2. **Earth Modeling/Reservoir**<br>
-   Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
-   the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
-   following new types are introduced:
-   1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
-   2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+   1. The use of `const` in schemas is problematic.<br>
+      The `const` keyword is not supported in Open API Specification (OAS3). The indexer code expects a `type` keyword
+      to figure out _what_ to index. This milestone adds a `type` keyword in addition to `const`, which is redundant
+      from a schema perspective, however, compatible with non-breaking schema change if the `const` keyword stays. The
+      affected schema fragments are
+      * [AbstractGeoFieldContext](../Generated/abstract/AbstractGeoFieldContext.1.0.0.json#L22) and 
+      * [AbstractMetaItem](../Generated/abstract/AbstractMetaItem.1.0.0.json#L15) in four different places.
+   2. New Keys properties in [AbstractActivityParameter](abstract/AbstractActivityParameter.1.0.0.md):
+      1. `IntegerParameterKey`: Integer value from "ParameterKey" parameter, associated with this parameter. Example: {"ParameterKey": "index", "StringParameterKey: 2}.
+      2. `StringParameterKey`: String value from "ParameterKey" parameter, associated with this parameter. Can be used to associate with parameter values of type string or data quantity. In the later case, the string representation of the quantity value will be used. Example: {"ParameterKey": "facies", "StringParameterKey: "shale"}, {"ParameterKey":"depth", "StringParameterKey":"1545.43m"}
+   3. `AbstractFacilityVerticalMeasurement`<br> This schema fragment is included as part of the `data.VerticalMeasurements[]` array in Well and Wellbore, as well as in numerous work-product-component and mater-data types, which hold vertical measurements/references. 
+       1. In order to support **_shared_** vertical references via the `VerticalReferenceID` property,
+          a `VerticalReferenceEntityID` has been added to declare the record where the `VerticalReferenceID` is to be
+          looked up. For further details
+          1. see the fragment documentation [AbstractFacilityVerticalMeasurement](abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)
+          2. see the [migration guide](../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md),
+          3. see [Schema Usage Guide](../Guides/Chapters/03-VerticalMeasurements.md) with updated recommendations. 
+   4. Revision of **Technical Assurance**<br>It is paramount for the data platform to capture context for further usage
+      of data. Originally `data.TechnicalAssuranceID` was added for that purpose in `AbstractCommonResources`. This
+      provides insufficient details whether a particular data item is accepted for usage or not. Therefore, the
+      TechnicalAssuranceID in `AbstractCommonResources` was deprecated. Instead:
+       1. The new [AbstractTechnicalAssurance](abstract/AbstractTechnicalAssurance.1.0.0.md) was created, which combines
+          the technical assurance classification with 'acceptable usage' and 'unacceptable usage', including review documentation.
+       2. [AbstractWPCGroupType](abstract/AbstractWPCGroupType.1.0.0.md) is then extended to include an array
+          of `AbstractTechnicalAssurance` to provide the usage guidance and context.
+       3. Considering that 'mastering' master data is different, only a single reference TechnicalAssuranceTypeID is added to [AbstractMaster](abstract/AbstractMaster.1.1.0.md).
+       4. Finally, two reference value types are added. The governance for M12 is set to LOCAL because of the lists just
+          have example values and no comprehensive list of values. The intended governance for the two reference value
+          lists is OPEN to enable sharing accepted and unaccepted usage for workflows and user roles. The two lists are:
+          1. [WorkflowUsageType](reference-data/WorkflowUsageType.1.0.0.md) Describes the workflows that the technical
+             assurance value is valid or not valid for.
+          2. [WorkflowPersonaType](reference-data/WorkflowPersonaType.1.0.0.md) Name of the role or personas that the
+             record is technical assurance value is valid or not valid for.
+2. **Earth Modeling/Reservoir**
+   1. Added support for 'faulted reservoirs' by introducing reservoir compartments and voidage groups. More details in
+      the [Worked Examples section](../Examples/WorkedExamples/Reservoir%20Data/ReservoirCompartments/README.md). The
+      following new types are introduced:
+      1. [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md): defining compartments, which link `StratigraphicUnitInterpretation`s to `RockFluidUnitInterpretation` 'members'.
+      2. [`osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`](../E-R/work-product-component/VoidageGroupInterpretation.1.0.0.md): a collection of `ReservoirCompartmentInterpretation`, `RockFluidOrganizationInterpretation` and `GeologicUnitOrganizationInterpretationIDs`.
+   2. **ETPDataspace**
+      1. [osdu:wks:dataset--ETPDataspace:1.0.0](../E-R/dataset/ETPDataspace.1.0.0.md) describes the location and
+         attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above.
 3. **Geodetic Catalog**<br>
    New versions for CoordinateReferenceSystem and CoordinateTransformation are created to add missing extent description
    and bounding box Wgs84Coordinates GeoJSON to enable spatial discovery.
@@ -615,9 +645,62 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
          * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
       2. [`osdu:wks:master-data--Wellbore:1.1.0`](../E-R/master-data/Wellbore.1.1.0.md) with new properties for Well
          Status and Classification V3 (PPDM). 
-         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`. 
+         * `data.VerticalMeasurements[]` got extended by an optional relationship to `Rig`.
 7. **Seismic Domain, VSP Acquisition** 
    * Extension of the [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md) 
      to record the Wellbore relationships in the SourceConfigurations and ReceiverConfigurations, as well as the 
      depth range for sources and receivers. There is no migration effort expected because only new features are 
      enabled. Details in the [SeismicAcquisitionSurvey migration page](../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md).
+8. **ProcessedInSAR** provided by the Carbon Capture and Storage work-stream.<br>
+   This milestone introduces a work-product-component for ProcessedInSAR measurements: "Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time"
+   1. [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0`](../E-R/work-product-component/ProcessedInSAR.1.0.0.md) 
+      as the main new entity type,<br>supported by the following reference value types:
+   2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../E-R/reference-data/InSARApplication.1.0.0.md) (LOCAL governance)
+   3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../E-R/reference-data/InSARFrequencyBand.1.0.0.md) (FIXED governance)
+   4. [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../E-R/reference-data/InSARImageMode.1.0.0.md) (LOCAL governance)
+   5. [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../E-R/reference-data/InSARPolarisation.1.0.0.md) (FIXED governance)
+   6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../E-R/reference-data/InSARProcessingType.1.0.0.md) (OPEN governance)
+   7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../E-R/reference-data/SatelliteGeometry.1.0.0.md) (OPEN governance)
+   8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../E-R/reference-data/SatelliteMission.1.0.0.md) (LOCAL governance)
+9. **Rock Sample Analysis**<br>
+   This milestone introduces types to support first level of Coring, RockSample and RockSampleAnalysis, focussing on 
+   supporting Routine Core Analysis (RCA). The following types are introduced:
+   1. New **master-data** types
+      1. [`osdu:wks:master-data--Coring:1.0.0`](./master-data/Coring.1.0.0.md) _The activity of acquiring a core from
+         within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample
+         of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are
+         taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion
+         or mechanical drilling._
+      2. [`osdu:wks:master-data--RockSample:1.0.0`](./master-data/RockSample.1.0.0.md) _A rock sample retrieved from an
+         outcrop or Well. It can be core, sample cut from core, cutting, outcrop, slide etc_
+      3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
+         facility for e.g., core and rock or fluid samples, seismic tapes, etc._
+   2. New work-product-component type
+       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) _
+          The meta-data about a rock sample analysis related to core or outcrop rock samples._
+   3. New reference-data types
+       1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
+          reference value type for Conventional Cores._
+       2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](./reference-data/CorePreservationType.1.0.0.md) _The
+          core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._
+       3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](./reference-data/GrainDensityMeasurementType.1.0.0.md) 
+          _The kind of grain density measurement, which is applied in, e.g. routine core analysis._
+       4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](./reference-data/PermeabilityMeasurementType.1.0.0.md) 
+          _The kind of permeability measurement applied in, e.g., routine core analysis._
+       5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](./reference-data/PorosityMeasurementType.1.0.0.md)
+          _The kind of porosity measurement applied in, e.g., routine core analysis._
+       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) _
+          The enumeration for PressureMeasurement types like Ambient or Overburden._
+       7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](./reference-data/RockSampleType.1.0.0.md) _The classification
+          of rock samples._
+       8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](./reference-data/SampleOrientationType.1.0.0.md) _The
+          sample orientation direction, which describes the core sample's relationship to the bedding or drilling
+          direction._
+       9. [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](./reference-data/SaturationMethodType.1.0.0.md) _The
+          method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
+       10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](./reference-data/SidewallCoreType.1.0.0.md) _A reference
+           value type for Sidewall Cores._
+   4. New schema fragment
+      1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
+           storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom 
+           (organisation), when (dates) and how (description)._

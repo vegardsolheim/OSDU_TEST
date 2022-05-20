@@ -50,7 +50,6 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
@@ -156,6 +155,7 @@
       "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
+    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Example Name",
     "Description": "Example Description",
     "Parameters": [
@@ -181,7 +181,9 @@
             {
               "ObjectParameterKey": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
               "TimeIndexParameterKey": "2020-02-13",
-              "ParameterKey": "Example Internal Parameter Key"
+              "ParameterKey": "Example Internal Parameter Key",
+              "IntegerParameterKey": 2,
+              "StringParameterKey": "Example String Parameter Key"
             }
           ],
           "DataObjectParameter": "namespace:any-group-type--AnyIndividualType:SomeUniqueAnyIndividualTypeID:",
