@@ -6,6 +6,7 @@
 # InterpolationMethod 
 Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InterpolationMethod:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema InterpolationMethod.1.0.0.json](../../Authoring/reference-data/InterpolationMethod.1.0.0.json)

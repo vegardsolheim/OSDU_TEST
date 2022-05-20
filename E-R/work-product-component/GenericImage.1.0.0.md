@@ -6,6 +6,7 @@
 # GenericImage [Status: Accepted]
 A generic image work-product-component, which associates an image dataset, typically a JPEG, PNG or TIFF file to a master-data or work-product-component item. GenericImage should not be used for geo-referenced images or core images, which have their own dedicated types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericImage:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GenericImage.1.0.0.xlsx](../../Proposals/work-product-component/GenericImage.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GenericImage.1.0.0.json](../../Authoring/work-product-component/GenericImage.1.0.0.json)

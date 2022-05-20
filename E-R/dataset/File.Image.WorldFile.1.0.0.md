@@ -6,6 +6,7 @@
 # File.Image.WorldFile [Status: Accepted]
 A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF containing the original pixel to 'world' coordinate transformation instructions. Typical file extensions are .jgw, .j2w, .pgw, .tfw, depending on the image type in context.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.WorldFile:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.Image.WorldFile.1.0.0.xlsx](../../Proposals/dataset/File.Image.WorldFile.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema File.Image.WorldFile.1.0.0.json](../../Authoring/dataset/File.Image.WorldFile.1.0.0.json)

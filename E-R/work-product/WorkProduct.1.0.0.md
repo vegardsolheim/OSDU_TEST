@@ -6,6 +6,7 @@
 # WorkProduct 
 A collection of work product components such as might be produced by a business activity and which is delivered to the data platform for loading.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product--WorkProduct:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Authoring Schema WorkProduct.1.0.0.json](../../Authoring/work-product/WorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkProduct.1.0.0.json](../../Generated/work-product/WorkProduct.1.0.0.json)

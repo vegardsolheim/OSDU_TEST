@@ -6,6 +6,7 @@
 # BitDullCode [Status: Accepted]
 The IADC bit dull codes
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BitDullCode:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook BitDullCode.1.0.0.xlsx](../../Proposals/reference-data/BitDullCode.1.0.0.xlsx)

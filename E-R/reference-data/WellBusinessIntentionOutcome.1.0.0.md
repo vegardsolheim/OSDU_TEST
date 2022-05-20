@@ -6,6 +6,7 @@
 # WellBusinessIntentionOutcome [Status: Accepted]
 Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellBusinessIntentionOutcome.1.0.0.xlsx](../../Proposals/reference-data/WellBusinessIntentionOutcome.1.0.0.xlsx)

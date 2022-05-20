@@ -6,6 +6,7 @@
 # TimeSeries [Status: Accepted]
 Stores an ordered list of times, for example used for time-dependent properties (saturation) or geometries (varying reservoir geometry through time).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TimeSeries:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook TimeSeries.1.0.0.xlsx](../../Proposals/work-product-component/TimeSeries.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema TimeSeries.1.0.0.json](../../Authoring/work-product-component/TimeSeries.1.0.0.json)

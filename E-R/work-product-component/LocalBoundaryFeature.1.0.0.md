@@ -6,6 +6,7 @@
 # LocalBoundaryFeature [Status: Accepted]
 An interface between two geological objects, such as horizons and faults in the scope of a model. It is a surface object. The scope can be widened by establishing a relationship to a master-data--BoundaryFeature instance.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalBoundaryFeature:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook LocalBoundaryFeature.1.0.0.xlsx](../../Proposals/work-product-component/LocalBoundaryFeature.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LocalBoundaryFeature.1.0.0.json](../../Authoring/work-product-component/LocalBoundaryFeature.1.0.0.json)

@@ -6,6 +6,7 @@
 # InSARFrequencyBand [Status: Accepted]
 The reference value type defining the frequency band of the radar used for the image acquisition
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARFrequencyBand:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook InSARFrequencyBand.1.0.0.xlsx](../../Proposals/reference-data/InSARFrequencyBand.1.0.0.xlsx)

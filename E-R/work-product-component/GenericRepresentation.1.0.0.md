@@ -6,6 +6,7 @@
 # GenericRepresentation [Status: Accepted]
 1D or 2D representations of Geologic Objects such as fault sticks, horizon surfaces, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GenericRepresentation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GenericRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/GenericRepresentation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GenericRepresentation.1.0.0.json](../../Authoring/work-product-component/GenericRepresentation.1.0.0.json)

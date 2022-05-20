@@ -6,6 +6,7 @@
 # ProjectStateType 
 The Project life cycle state from planning to completion.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProjectStateType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProjectStateType.1.0.0.json](../../Authoring/reference-data/ProjectStateType.1.0.0.json)

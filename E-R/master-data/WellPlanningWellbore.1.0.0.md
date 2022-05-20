@@ -8,6 +8,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * **This is a side-car object**, which delivers bounded context for the domain, extending:
    * `osdu:wks:master-data--Wellbore:*.*.*` &rarr; [Wellbore](Wellbore.1.1.0.md) via relationship property `WellboreID`
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellPlanningWellbore:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook WellPlanningWellbore.1.0.0.xlsx](../../Proposals/master-data/WellPlanningWellbore.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellPlanningWellbore.1.0.0.json](../../Authoring/master-data/WellPlanningWellbore.1.0.0.json)

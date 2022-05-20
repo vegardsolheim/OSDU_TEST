@@ -6,6 +6,7 @@
 # SealedSurfaceFramework [Status: Accepted]
 Sealed structural model representations associated to geometric elements such as faults, horizons, and intrusions on a scale of meters to kilometers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook SealedSurfaceFramework.1.0.0.xlsx](../../Proposals/work-product-component/SealedSurfaceFramework.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SealedSurfaceFramework.1.0.0.json](../../Authoring/work-product-component/SealedSurfaceFramework.1.0.0.json)

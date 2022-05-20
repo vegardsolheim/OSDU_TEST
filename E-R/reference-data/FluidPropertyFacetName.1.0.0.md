@@ -6,6 +6,7 @@
 # FluidPropertyFacetName [Status: Accepted]
 Reference list of facet names, includes items such as such as  Minimum, Maximum  and Average
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPropertyFacetName:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook FluidPropertyFacetName.1.0.0.xlsx](../../Proposals/reference-data/FluidPropertyFacetName.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # AquiferInterpretation [Status: Accepted]
 An interpretation of a RockVolumeFeature as water-bearing rocks
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--AquiferInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook AquiferInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/AquiferInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AquiferInterpretation.1.0.0.json](../../Authoring/work-product-component/AquiferInterpretation.1.0.0.json)

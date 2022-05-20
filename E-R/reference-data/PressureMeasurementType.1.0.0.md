@@ -6,6 +6,7 @@
 # PressureMeasurementType [Status: Accepted]
 The enumeration for PressureMeasurement types like Ambient or Overburden.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PressureMeasurementType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PressureMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/PressureMeasurementType.1.0.0.xlsx)

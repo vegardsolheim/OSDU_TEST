@@ -6,6 +6,7 @@
 # WorkflowUsageType [Status: Accepted]
 Describes the workflows that the technical assurance value is valid or not valid for.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WorkflowUsageType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook WorkflowUsageType.1.0.0.xlsx](../../Proposals/reference-data/WorkflowUsageType.1.0.0.xlsx)

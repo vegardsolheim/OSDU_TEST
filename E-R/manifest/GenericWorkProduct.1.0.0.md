@@ -6,6 +6,7 @@
 # GenericWorkProduct 
 An auto-generated placeholder schema representing work-product group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product--GenericWorkProduct:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema GenericWorkProduct.1.0.0.json](../../Authoring/manifest/GenericWorkProduct.1.0.0.json)
 * Link to &rarr; [Generated Schema GenericWorkProduct.1.0.0.json](../../Generated/manifest/GenericWorkProduct.1.0.0.json)
 * Link to &rarr; [Example Record GenericWorkProduct.1.0.0.json](../../Examples/manifest/GenericWorkProduct.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

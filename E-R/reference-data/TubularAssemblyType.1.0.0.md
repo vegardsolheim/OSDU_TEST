@@ -6,6 +6,7 @@
 # TubularAssemblyType 
 Used to describe the type of tubular assemblies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularAssemblyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyType.1.0.0.json)

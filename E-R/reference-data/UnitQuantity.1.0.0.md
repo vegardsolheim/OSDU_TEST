@@ -6,6 +6,7 @@
 # UnitQuantity 
 A single unit quantity class representing a superclass of mutually comparable quantity kinds. The class may or may not represent a recognized quantity kind (i.e., it may logically be abstract).  Quantities of the same class will have the same quantity dimension.  However, quantities of the same dimension are not necessarily of the same class. The term "unit quantity class" is intended to have the same general  meaning as the term "kind of quantity" as defined by the  "International vocabulary of meteorology - Basic and general concepts and associated terms (VIM)" (JCGM 200:2008) https://www.bipm.org/utils/common/documents/jcgm/JCGM_200_2012.pdf.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--UnitQuantity:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema UnitQuantity.1.0.0.json](../../Authoring/reference-data/UnitQuantity.1.0.0.json)

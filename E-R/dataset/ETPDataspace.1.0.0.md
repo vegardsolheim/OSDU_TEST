@@ -6,6 +6,7 @@
 # ETPDataspace [Status: Accepted]
 Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ETPDataspace:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ETPDataspace.1.0.0.xlsx](../../Proposals/dataset/ETPDataspace.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ETPDataspace.1.0.0.json](../../Authoring/dataset/ETPDataspace.1.0.0.json)

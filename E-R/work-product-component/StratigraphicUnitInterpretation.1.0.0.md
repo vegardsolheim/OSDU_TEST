@@ -6,6 +6,7 @@
 # StratigraphicUnitInterpretation [Status: Accepted]
 One of potentially many boundary interpretations as a single consistent description of a local boundary feature. An interpretation is subjective and very strongly tied to the intellectual activity of the project team members.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicUnitInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * Link to &rarr; [Proposal workbook StratigraphicUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/StratigraphicUnitInterpretation.1.0.0.xlsx)

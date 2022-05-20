@@ -6,6 +6,7 @@
 # MarkerType 
 Used to describe the type of markers.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MarkerType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema MarkerType.1.0.0.json](../../Authoring/reference-data/MarkerType.1.0.0.json)

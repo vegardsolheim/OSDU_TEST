@@ -6,6 +6,7 @@
 # ProcessingParameterType 
 A variable that can be changed independently and often arbitrarily between calculations but which remains constant during any calculation. (SEG)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ProcessingParameterType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProcessingParameterType.1.0.0.json](../../Authoring/reference-data/ProcessingParameterType.1.0.0.json)

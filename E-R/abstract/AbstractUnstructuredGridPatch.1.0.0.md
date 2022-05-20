@@ -6,6 +6,7 @@
 # AbstractUnstructuredGridPatch [Status: Accepted]
 Definition of a collection of polyhedra which are not organized in any dimension. Only an abstract group type in order to be reused in GPGrid.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractUnstructuredGridPatch:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractUnstructuredGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractUnstructuredGridPatch.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Authoring/abstract/AbstractUnstructuredGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractUnstructuredGridPatch.1.0.0.json](../../Generated/abstract/AbstractUnstructuredGridPatch.1.0.0.json)

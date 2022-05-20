@@ -6,6 +6,7 @@
 # LinerType 
 This reference table describes the type of liner used in the borehole. For example, slotted, gravel packed or pre-perforated etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LinerType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LinerType.1.0.0.json](../../Authoring/reference-data/LinerType.1.0.0.json)

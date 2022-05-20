@@ -6,6 +6,7 @@
 # FaultSystem [Status: Accepted]
 A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultSystem:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** to schema kind [`osdu:wks:work-product-component--FaultSystem:1.1.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Proposal workbook FaultSystem.1.1.0.xlsx](../../Proposals/work-product-component/FaultSystem.1.1.0.xlsx)

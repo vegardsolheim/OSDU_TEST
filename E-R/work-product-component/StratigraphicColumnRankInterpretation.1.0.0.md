@@ -6,6 +6,7 @@
 # StratigraphicColumnRankInterpretation [Status: Accepted]
 A global hierarchy containing an ordered list of stratigraphic unit interpretations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](StratigraphicColumnRankInterpretation.1.1.0.md)

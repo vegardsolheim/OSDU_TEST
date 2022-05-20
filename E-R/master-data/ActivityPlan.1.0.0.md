@@ -6,6 +6,7 @@
 # ActivityPlan [Status: Accepted]
 Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ActivityPlan.1.0.0.xlsx](../../Proposals/master-data/ActivityPlan.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ActivityPlan.1.0.0.json](../../Authoring/master-data/ActivityPlan.1.0.0.json)

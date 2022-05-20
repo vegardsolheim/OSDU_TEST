@@ -6,6 +6,7 @@
 # SubRepresentation [Status: Accepted]
 An ordered list of indexable elements and/or indexable element pairs of existing representations
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SubRepresentation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook SubRepresentation.1.0.0.xlsx](../../Proposals/work-product-component/SubRepresentation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SubRepresentation.1.0.0.json](../../Authoring/work-product-component/SubRepresentation.1.0.0.json)

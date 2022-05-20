@@ -6,6 +6,7 @@
 # SeismicHorizon [Status: Accepted]
 A set of picks related to seismic processing geometry which define a surface.  The geometry used is referenced by the Interpretation Project.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--SeismicHorizon:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`, `csv`
 * **Migration Guide** to schema kind [`osdu:wks:work-product-component--SeismicHorizon:1.1.0`](../../Guides/MigrationGuides/M11/SeismicHorizon.1.0.0.md)

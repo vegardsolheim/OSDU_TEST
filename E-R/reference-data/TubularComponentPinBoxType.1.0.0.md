@@ -6,6 +6,7 @@
 # TubularComponentPinBoxType 
 The type of collar used to couple the tubular with another tubing string.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentPinBoxType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentPinBoxType.1.0.0.json](../../Authoring/reference-data/TubularComponentPinBoxType.1.0.0.json)

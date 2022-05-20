@@ -6,6 +6,7 @@
 # WellboreTrajectoryType [Status: Accepted]
 Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Migration Guide** to schema kind [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../../Guides/MigrationGuides/M12/WellboreTrajectoryType.1.0.0.md)

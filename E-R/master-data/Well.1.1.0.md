@@ -6,6 +6,7 @@
 # Well [Status: Accepted]
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** to schema kind [`osdu:wks:master-data--Well:1.1.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)
 * Link to &rarr; [Proposal workbook Well.1.1.0.xlsx](../../Proposals/master-data/Well.1.1.0.xlsx)

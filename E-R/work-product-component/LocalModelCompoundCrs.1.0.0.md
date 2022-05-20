@@ -6,6 +6,7 @@
 # LocalModelCompoundCrs [Status: Accepted]
 This WPC intends to be a placeholder for storing metadata about the CRS in a Reservoir study. No attribute is present yet but could be added in next releases. The main intent is for now to be able to reference the same CRS (whatever how it is defined) from several representations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook LocalModelCompoundCrs.1.0.0.xlsx](../../Proposals/work-product-component/LocalModelCompoundCrs.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema LocalModelCompoundCrs.1.0.0.json](../../Authoring/work-product-component/LocalModelCompoundCrs.1.0.0.json)

@@ -6,6 +6,7 @@
 # PropertyNameType 
 Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PropertyNameType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0.json](../../Authoring/reference-data/PropertyNameType.1.0.0.json)

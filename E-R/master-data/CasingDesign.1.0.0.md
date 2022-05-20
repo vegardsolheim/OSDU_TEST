@@ -6,6 +6,7 @@
 # CasingDesign [Status: Accepted]
 The design of the Casing in a wellbore
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--CasingDesign:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook CasingDesign.1.0.0.xlsx](../../Proposals/master-data/CasingDesign.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema CasingDesign.1.0.0.json](../../Authoring/master-data/CasingDesign.1.0.0.json)

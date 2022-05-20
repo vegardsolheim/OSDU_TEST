@@ -6,6 +6,7 @@
 # FluidsProgram [Status: Accepted]
 Description of the fluids program design
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--FluidsProgram:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook FluidsProgram.1.0.0.xlsx](../../Proposals/master-data/FluidsProgram.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FluidsProgram.1.0.0.json](../../Authoring/master-data/FluidsProgram.1.0.0.json)

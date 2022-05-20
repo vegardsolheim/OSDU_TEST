@@ -6,6 +6,7 @@
 # ActivityType 
 Used to describe the type of activity the data results - such as RunActivity, PullActivity,...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ActivityType.1.0.0.json](../../Authoring/reference-data/ActivityType.1.0.0.json)

@@ -6,6 +6,7 @@
 # CollectionPurpose [Status: Accepted]
 A governed purpose code for collections, e.g. 'Flow simulation output properties', 'Study', or similar.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CollectionPurpose:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook CollectionPurpose.1.0.0.xlsx](../../Proposals/reference-data/CollectionPurpose.1.0.0.xlsx)

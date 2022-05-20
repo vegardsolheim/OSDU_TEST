@@ -6,6 +6,7 @@
 # FacetType [Status: Accepted]
 Enumerations of the type of qualifier that applies to a property type to provide additional context about the nature of the property. For example, may include conditions, direction, qualifiers, or statistics. Facets are used in RESQML to provide qualifiers to existing property types, which minimizes the need to create specialized property types.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacetType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook FacetType.1.0.0.xlsx](../../Proposals/reference-data/FacetType.1.0.0.xlsx)

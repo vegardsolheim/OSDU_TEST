@@ -6,6 +6,7 @@
 # RockFluidUnitInterpretation [Status: Accepted]
 A type of rock fluid feature-interpretation , this class identifies a rock fluid feature by its phase.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU, Energistics
 * Supported formats: `RESQML`
 * Link to &rarr; [Proposal workbook RockFluidUnitInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/RockFluidUnitInterpretation.1.0.0.xlsx)

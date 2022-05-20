@@ -6,6 +6,7 @@
 # Currency 
 Used to describe the type of currencies.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--Currency:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: ISO
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema Currency.1.0.0.json](../../Authoring/reference-data/Currency.1.0.0.json)

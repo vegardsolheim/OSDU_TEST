@@ -6,6 +6,7 @@
 # ActivityTemplateArc [Status: Accepted]
 An 'arc' establishing a link between ActivityTemplate output and input parameters.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityTemplateArc:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ActivityTemplateArc.1.0.0.xlsx](../../Proposals/master-data/ActivityTemplateArc.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ActivityTemplateArc.1.0.0.json](../../Authoring/master-data/ActivityTemplateArc.1.0.0.json)

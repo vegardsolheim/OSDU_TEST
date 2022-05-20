@@ -6,6 +6,7 @@
 # StorageFacility [Status: Accepted]
 A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--StorageFacility:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook StorageFacility.1.0.0.xlsx](../../Proposals/master-data/StorageFacility.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema StorageFacility.1.0.0.json](../../Authoring/master-data/StorageFacility.1.0.0.json)

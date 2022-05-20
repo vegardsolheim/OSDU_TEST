@@ -10,6 +10,7 @@ from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class ChangeReport(object):
@@ -17,7 +18,6 @@ class ChangeReport(object):
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
-    SCHEMA_STATUS_PATH = [Constants.GENERATED_FOLDER[0], 'SchemaStatus.json']
     TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
     TBL_SEP = ['----', '----', '----', '----']
     TBL_FMT = '|{}|{}|{}|{}|'
@@ -176,12 +176,10 @@ class ChangeReport(object):
             text_file.writelines(''.join(content))
 
     def __load_schema_status(self) -> dict:
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
-        return Utility.load_json(path) if os.path.exists(path) else dict()
+        return SchemaInfo.get_schema_status_dictionary()
 
     def __save_schema_status(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
-        Utility.save_json(self.schema_status, path, sort_keys=True)
+        SchemaInfo.save_schema_status_dictionary(self.schema_status)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])

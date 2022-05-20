@@ -6,6 +6,7 @@
 # OSDUJsonExtensions 
 These records build the catalog of OSDU JSON extensions tags, which are known to the system.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema OSDUJsonExtensions.1.0.0.json](../../Authoring/reference-data/OSDUJsonExtensions.1.0.0.json)

@@ -6,6 +6,7 @@
 # Activity [Status: Accepted]
 Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Activity.1.0.0.xlsx](../../Proposals/work-product-component/Activity.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema Activity.1.0.0.json](../../Authoring/work-product-component/Activity.1.0.0.json)

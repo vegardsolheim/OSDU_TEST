@@ -6,6 +6,7 @@
 # WellboreIntervalSet [Status: Accepted]
 Define the geologic unit (including stratigraphic units) or fluid intervals along the wellbore, independent or based on markers  (defined in one or several WellboreMarkerSets).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--WellboreIntervalSet:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook WellboreIntervalSet.1.0.0.xlsx](../../Proposals/work-product-component/WellboreIntervalSet.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreIntervalSet.1.0.0.json](../../Authoring/work-product-component/WellboreIntervalSet.1.0.0.json)

@@ -6,6 +6,7 @@
 # TubularUmbilicalType 
 Used to describe the type of tubular umbilical.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularUmbilicalType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularUmbilicalType.1.0.0.json](../../Authoring/reference-data/TubularUmbilicalType.1.0.0.json)

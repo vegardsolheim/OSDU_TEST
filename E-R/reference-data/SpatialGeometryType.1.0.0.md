@@ -6,6 +6,7 @@
 # SpatialGeometryType 
 Used to describe the type of spatial geometries.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SpatialGeometryType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SpatialGeometryType.1.0.0.json](../../Authoring/reference-data/SpatialGeometryType.1.0.0.json)

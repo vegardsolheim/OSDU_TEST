@@ -6,6 +6,7 @@
 # File.Generic [Status: Accepted]
 The Generic File template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Generic:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)

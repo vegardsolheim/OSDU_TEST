@@ -6,6 +6,7 @@
 # LogType 
 Used to describe the type of logs.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LogType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LogType.1.0.0.json](../../Authoring/reference-data/LogType.1.0.0.json)

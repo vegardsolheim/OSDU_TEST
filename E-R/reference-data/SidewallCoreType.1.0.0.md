@@ -6,6 +6,7 @@
 # SidewallCoreType [Status: Accepted]
 A reference value type for Sidewall Cores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SidewallCoreType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook SidewallCoreType.1.0.0.xlsx](../../Proposals/reference-data/SidewallCoreType.1.0.0.xlsx)

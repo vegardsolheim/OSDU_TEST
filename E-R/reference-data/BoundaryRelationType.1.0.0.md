@@ -6,6 +6,7 @@
 # BoundaryRelationType [Status: Accepted]
 Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BoundaryRelationType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook BoundaryRelationType.1.0.0.xlsx](../../Proposals/reference-data/BoundaryRelationType.1.0.0.xlsx)

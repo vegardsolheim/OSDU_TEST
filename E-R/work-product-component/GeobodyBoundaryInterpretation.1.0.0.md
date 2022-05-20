@@ -6,6 +6,7 @@
 # GeobodyBoundaryInterpretation [Status: Accepted]
 Geologic information associated to geobody boundary-related objects  (marker, seismic picks, modeled objects like triangulated surface)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeobodyBoundaryInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GeobodyBoundaryInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/GeobodyBoundaryInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeobodyBoundaryInterpretation.1.0.0.json](../../Authoring/work-product-component/GeobodyBoundaryInterpretation.1.0.0.json)

@@ -6,6 +6,7 @@
 # ActivityOutcome [Status: Accepted]
 Possible outcomes from a drilling activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityOutcome:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ActivityOutcome.1.0.0.xlsx](../../Proposals/reference-data/ActivityOutcome.1.0.0.xlsx)

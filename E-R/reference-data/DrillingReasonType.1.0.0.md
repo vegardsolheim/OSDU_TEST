@@ -6,6 +6,7 @@
 # DrillingReasonType 
 Used to describe the type of drilling reasons.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DrillingReasonType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema DrillingReasonType.1.0.0.json](../../Authoring/reference-data/DrillingReasonType.1.0.0.json)

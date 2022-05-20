@@ -6,6 +6,7 @@
 # DataRuleDimensionType [Status: Accepted]
 A set of data quality rules to assess a specific aspect in the trustworthiness of data.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRuleDimensionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/DataRuleDimensionType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # ActivityCode [Status: Accepted]
 ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityCode:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ActivityCode.1.0.0.xlsx](../../Proposals/reference-data/ActivityCode.1.0.0.xlsx)

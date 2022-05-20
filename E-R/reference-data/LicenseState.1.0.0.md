@@ -6,6 +6,7 @@
 # LicenseState 
 The record's license state. Typical values are: "Proprietary", "Licensed", "Unlicensed".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LicenseState:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema LicenseState.1.0.0.json](../../Authoring/reference-data/LicenseState.1.0.0.json)

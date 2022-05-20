@@ -6,6 +6,7 @@
 # ConventionalCoreType [Status: Accepted]
 A reference value type for Conventional Cores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConventionalCoreType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ConventionalCoreType.1.0.0.xlsx](../../Proposals/reference-data/ConventionalCoreType.1.0.0.xlsx)

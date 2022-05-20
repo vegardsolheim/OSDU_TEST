@@ -6,6 +6,7 @@
 # CoordinateReferenceSystem 
 Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * **Migration Guide** to schema kind [`osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0`](../../Guides/MigrationGuides/M12/CoordinateReferenceSystem.1.0.0.md)

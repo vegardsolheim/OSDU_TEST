@@ -6,6 +6,7 @@
 # ReferenceLevel [Status: Accepted]
 A reference level or horizontal reference surface, which can be re-used by many other entities. The area of use is indicated by data.SpatialLocation - as a polygon or as a point if used in context of a Well or Wellbore.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ReferenceLevel:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ReferenceLevel.1.0.0.xlsx](../../Proposals/master-data/ReferenceLevel.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ReferenceLevel.1.0.0.json](../../Authoring/master-data/ReferenceLevel.1.0.0.json)

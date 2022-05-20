@@ -6,6 +6,7 @@
 # ParameterType 
 Used to describe the type of parameters.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ParameterType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ParameterType.1.0.0.json](../../Authoring/reference-data/ParameterType.1.0.0.json)

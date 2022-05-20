@@ -6,6 +6,7 @@
 # VelocityAnalysisMethod 
 Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VelocityAnalysisMethod:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityAnalysisMethod.1.0.0.json](../../Authoring/reference-data/VelocityAnalysisMethod.1.0.0.json)

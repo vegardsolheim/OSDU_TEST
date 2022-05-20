@@ -6,6 +6,7 @@
 # BitType [Status: Accepted]
 The IADC list of Bit Types
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BitType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook BitType.1.0.0.xlsx](../../Proposals/reference-data/BitType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # Risk [Status: Accepted]
 Possible risk potentially encountered during the run of a drilling program or a single string run.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Risk:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Risk.1.0.0.xlsx](../../Proposals/master-data/Risk.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema Risk.1.0.0.json](../../Authoring/master-data/Risk.1.0.0.json)

@@ -6,6 +6,7 @@
 # WellActivityProgramType [Status: Accepted]
 Type of well activity program. Can be "Primary" or "Contingency"
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityProgramType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellActivityProgramType.1.0.0.xlsx](../../Proposals/reference-data/WellActivityProgramType.1.0.0.xlsx)

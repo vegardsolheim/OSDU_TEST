@@ -6,6 +6,7 @@
 # AbstractIjkGridFlowSimulationBoundaryConnection [Status: Accepted]
 This structure intends to define the reservoir boundary connection in an IJK grid such as aquifer connection. It can be reused in various Ijk Grid flow simulation related representations which need some boundary connections.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.xlsx](../../Proposals/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.json](../../Authoring/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.json](../../Generated/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.json)

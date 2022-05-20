@@ -6,6 +6,7 @@
 # KDirectionType [Status: Accepted]
 An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--KDirectionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/KDirectionType.1.0.0.xlsx)

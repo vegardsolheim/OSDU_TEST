@@ -6,6 +6,7 @@
 # SeismicReceiverType [Status: Accepted]
 A catalog member defining a receiver type in seismic data acquisition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicReceiverType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SeismicReceiverType.1.0.0.xlsx](../../Proposals/reference-data/SeismicReceiverType.1.0.0.xlsx)

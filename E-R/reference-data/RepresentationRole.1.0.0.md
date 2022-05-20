@@ -6,6 +6,7 @@
 # RepresentationRole [Status: Accepted]
 A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RepresentationRole:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook RepresentationRole.1.0.0.xlsx](../../Proposals/reference-data/RepresentationRole.1.0.0.xlsx)

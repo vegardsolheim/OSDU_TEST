@@ -6,6 +6,7 @@
 # OrganisationType 
 A general category of an enterprise,  government or other industrial group.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrganisationType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0.json](../../Authoring/reference-data/OrganisationType.1.0.0.json)

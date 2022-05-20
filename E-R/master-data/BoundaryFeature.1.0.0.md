@@ -6,6 +6,7 @@
 # BoundaryFeature [Status: Accepted]
 An interface between two geological objects, such as horizons and faults. It is a surface object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--BoundaryFeature:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook BoundaryFeature.1.0.0.xlsx](../../Proposals/master-data/BoundaryFeature.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema BoundaryFeature.1.0.0.json](../../Authoring/master-data/BoundaryFeature.1.0.0.json)

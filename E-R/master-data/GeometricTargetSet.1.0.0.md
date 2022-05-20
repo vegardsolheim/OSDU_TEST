@@ -6,6 +6,7 @@
 # GeometricTargetSet [Status: Accepted]
 Targets (in the geometrical point of view) for a drilling plan
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--GeometricTargetSet:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook GeometricTargetSet.1.0.0.xlsx](../../Proposals/master-data/GeometricTargetSet.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema GeometricTargetSet.1.0.0.json](../../Authoring/master-data/GeometricTargetSet.1.0.0.json)

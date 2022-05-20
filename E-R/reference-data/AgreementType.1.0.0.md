@@ -6,6 +6,7 @@
 # AgreementType 
 A kind of document, record or other publication containing the terms of an agreed understanding, undertaking, contract or mutual consent between two or more parties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AgreementType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema AgreementType.1.0.0.json](../../Authoring/reference-data/AgreementType.1.0.0.json)

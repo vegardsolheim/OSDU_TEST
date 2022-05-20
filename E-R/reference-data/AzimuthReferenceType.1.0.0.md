@@ -6,6 +6,7 @@
 # AzimuthReferenceType 
 The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AzimuthReferenceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema AzimuthReferenceType.1.0.0.json](../../Authoring/reference-data/AzimuthReferenceType.1.0.0.json)

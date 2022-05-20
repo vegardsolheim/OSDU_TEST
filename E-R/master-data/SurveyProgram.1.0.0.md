@@ -6,6 +6,7 @@
 # SurveyProgram [Status: Accepted]
 Describes the non-contextual content of an OSDU Survey Program object.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--SurveyProgram:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook SurveyProgram.1.0.0.xlsx](../../Proposals/master-data/SurveyProgram.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema SurveyProgram.1.0.0.json](../../Authoring/master-data/SurveyProgram.1.0.0.json)

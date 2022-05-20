@@ -6,6 +6,7 @@
 # FacilityStateType [Status: Accepted]
 Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityStateType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook FacilityStateType.1.0.0.xlsx](../../Proposals/reference-data/FacilityStateType.1.0.0.xlsx)

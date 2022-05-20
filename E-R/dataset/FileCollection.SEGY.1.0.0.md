@@ -6,6 +6,7 @@
 # FileCollection.SEGY [Status: Accepted]
 A generic representation for  SEGY dataset represented as set of files, e.g. representing original tape reels.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGY:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook FileCollection.SEGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FileCollection.SEGY.1.0.0.json](../../Authoring/dataset/FileCollection.SEGY.1.0.0.json)

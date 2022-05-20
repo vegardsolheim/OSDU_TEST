@@ -6,6 +6,7 @@
 # FaultThrowType [Status: Accepted]
 Classification of the fault throw type, e.g. reverse, normal etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FaultThrowType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook FaultThrowType.1.0.0.xlsx](../../Proposals/reference-data/FaultThrowType.1.0.0.xlsx)

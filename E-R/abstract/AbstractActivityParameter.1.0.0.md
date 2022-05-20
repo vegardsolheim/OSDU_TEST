@@ -7,6 +7,7 @@
 General parameter value used in one instance of activity.
 [Without inheritance, combined specializations.]
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractActivityParameter:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractActivityParameter.1.0.0.xlsx](../../Proposals/abstract/AbstractActivityParameter.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractActivityParameter.1.0.0.json](../../Authoring/abstract/AbstractActivityParameter.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractActivityParameter.1.0.0.json](../../Generated/abstract/AbstractActivityParameter.1.0.0.json)

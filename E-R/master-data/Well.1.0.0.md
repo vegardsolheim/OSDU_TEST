@@ -6,6 +6,7 @@
 # Well 
 The origin of a set of wellbores.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Well:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--Well:1.1.0`](Well.1.1.0.md)
 * **Migration Guide** from schema kind [`osdu:wks:master-data--Well:1.0.0`](../../Guides/MigrationGuides/M12/Well.1.0.0.md)

@@ -6,6 +6,7 @@
 # HorizonInterpretation [Status: Accepted]
 Geologic information associated to horizon-related object types (marker, seismic picks, modeled objects etc…)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--HorizonInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook HorizonInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/HorizonInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema HorizonInterpretation.1.0.0.json](../../Authoring/work-product-component/HorizonInterpretation.1.0.0.json)

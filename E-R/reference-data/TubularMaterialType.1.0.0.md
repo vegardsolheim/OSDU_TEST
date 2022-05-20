@@ -6,6 +6,7 @@
 # TubularMaterialType [Status: Accepted]
 The general or specific description of the material used to make tubular goods (casing, pipe, etc.)
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularMaterialType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook TubularMaterialType.1.0.0.xlsx](../../Proposals/reference-data/TubularMaterialType.1.0.0.xlsx)

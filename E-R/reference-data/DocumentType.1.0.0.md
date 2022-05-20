@@ -6,6 +6,7 @@
 # DocumentType 
 A piece of printed or electronic material containing communication or evidence that is intended for persistent or permanent record.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DocumentType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)

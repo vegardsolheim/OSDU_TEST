@@ -6,6 +6,7 @@
 # PPFGCurveMainFamily 
 Reflects the Geological Physical Quantity measured within the PPFG Curve - can be 'Pore Pressure', 'FractureGradient', 'HorizontalStress'...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveMainFamily:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMainFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveMainFamily.1.0.0.json)

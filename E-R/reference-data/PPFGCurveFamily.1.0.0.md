@@ -6,6 +6,7 @@
 # PPFGCurveFamily 
 The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measured - such Pore Pressure in Shale
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveFamily:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveFamily.1.0.0.json](../../Authoring/reference-data/PPFGCurveFamily.1.0.0.json)

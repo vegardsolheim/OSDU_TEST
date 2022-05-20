@@ -6,6 +6,7 @@
 # WellActivityPhaseType [Status: Accepted]
 Key milestones in a well activity program, usually based on the major sections of the well or non well-related work
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityPhaseType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellActivityPhaseType.1.0.0.xlsx](../../Proposals/reference-data/WellActivityPhaseType.1.0.0.xlsx)

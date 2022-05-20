@@ -6,6 +6,7 @@
 # InSARProcessingType [Status: Accepted]
 Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARProcessingType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook InSARProcessingType.1.0.0.xlsx](../../Proposals/reference-data/InSARProcessingType.1.0.0.xlsx)

@@ -2,7 +2,6 @@ import os
 import re
 import html
 import json
-import parse
 import pathlib
 from typing import Tuple
 
@@ -20,6 +19,7 @@ from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class Report(object):
@@ -221,6 +221,9 @@ class Report(object):
     @staticmethod
     def __report_type_meta(schema: dict) -> list:
         lines = []
+        if kind := schema.get(Constants.X_SCHEMA_SOURCE):
+            status = SchemaInfo.get_schema_status(kind)
+            lines.append(f'* Schema status: {status}')
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)

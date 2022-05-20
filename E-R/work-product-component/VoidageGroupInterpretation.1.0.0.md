@@ -6,6 +6,7 @@
 # VoidageGroupInterpretation [Status: Accepted]
 A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--VoidageGroupInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics RESQML2.2
 * Link to &rarr; [Proposal workbook VoidageGroupInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/VoidageGroupInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema VoidageGroupInterpretation.1.0.0.json](../../Authoring/work-product-component/VoidageGroupInterpretation.1.0.0.json)

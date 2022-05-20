@@ -6,6 +6,7 @@
 # PPFGCurveProcessingType 
 Describes the level of processing each PPFG curve went through
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveProcessingType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveProcessingType.1.0.0.json](../../Authoring/reference-data/PPFGCurveProcessingType.1.0.0.json)

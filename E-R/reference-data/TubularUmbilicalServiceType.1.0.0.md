@@ -6,6 +6,7 @@
 # TubularUmbilicalServiceType 
 Used to describe the service the umbilical is designed for (such as "Standard", "H2S Sour Service",...).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularUmbilicalServiceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularUmbilicalServiceType.1.0.0.json](../../Authoring/reference-data/TubularUmbilicalServiceType.1.0.0.json)
