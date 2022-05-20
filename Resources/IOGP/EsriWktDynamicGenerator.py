@@ -1,8 +1,8 @@
 # The EsriWktDynamicGenerator.py class is used for dynamically generating the WKT for the persistent reference string
-# for Shell custom CRS and CT for OSDU by substitution of OGC WKT GeoRepository output.
-# It is an independent simple implementation for a subset of methods.This class will be integrated with the
+# for custom CRS and CT by substitution of OGC WKT GeoRepository output returned by a GeoRepository API.
+# It is an independent simple implementation for a subset of methods. This class will be integrated with the
 # EpsgManifestGenerator.py class for generating the Esri Wkt for the persistent reference string where there is
-# no lookup found for the CRS and CT codes.
+# no lookup found for a given CRS or CT code.
 
 import re
 import requests
@@ -39,19 +39,19 @@ class Logger(object):
 
 class EsriWktDynamicGenerator(object):
     CRS = 'crs'
-    ROOT_PROJ_CRS = 'PROJCS'
+    ROOT_PROJ_CRS   = 'PROJCS'
     ROOT_GEOGCS_CRS = 'GEOGCS'
-    AUTHORITY = 'AUTHORITY'
-    WKT1_ESRI = 'WKT1_ESRI'
-    LAMBERT_CONIC_CONFORMAL_1SP = 'Lambert Conic Conformal (1SP)'
-    TRANSVERSE_MERCATOR = 'Transverse Mercator'
-    MERCATOR_VARIANT_A = 'Mercator (variant A)'
-    LAMBERT_CONIC_CONFORMAL_2SP = 'Lambert Conic Conformal (2SP)'
-    HOTLINE_OBLIQUE_MERCATOR_VARIANT_B = 'Hotine Oblique Mercator (variant B)'
-    ALBERS_EQUAL_AREA = 'Albers Equal Area'
-    LAMBERT_CYLINDRICAL_EQUAL_AREA = 'Lambert Cylindrical Equal Area'
-    PROJECTION = 'PROJECTION'
-    PARAMETER = 'PARAMETER'
+    PROJECTION      = 'PROJECTION'
+    PARAMETER       = 'PARAMETER'
+    AUTHORITY       = 'AUTHORITY'
+    WKT1_ESRI       = 'WKT1_ESRI'
+    LAMBERT_CONIC_CONFORMAL_1SP       = 'Lambert Conic Conformal (1SP)'
+    TRANSVERSE_MERCATOR               = 'Transverse Mercator'
+    MERCATOR_VARIANT_A                = 'Mercator (variant A)'
+    LAMBERT_CONIC_CONFORMAL_2SP       = 'Lambert Conic Conformal (2SP)'
+    HOTINE_OBLIQUE_MERCATOR_VARIANT_B = 'Hotine Oblique Mercator (variant B)'
+    ALBERS_EQUAL_AREA                 = 'Albers Equal Area'
+    LAMBERT_CYLINDRICAL_EQUAL_AREA    = 'Lambert Cylindrical Equal Area'
     ANGLE_FROM_RECTIFIED_TO_SKEW_GRID = 'Angle from Rectified to Skew Grid'
 
     # The method is used to get the ogc wkt output for the crs or ct code from the passed base url.
@@ -87,15 +87,15 @@ class EsriWktDynamicGenerator(object):
         # getting the root name for the ogc wkt output
         root_name = ogc_wkt_output.split(',')[0].split('[')[0]
         if root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS:
-            # fetching the method name for the Projection CRS
+            # Fetching the method name for the Projection CRS
             method_name = ogc_wkt_output.split(EsriWktDynamicGenerator.PROJECTION)[1].split(',')[0]. \
                 replace('[', '').replace('"', '')
-            # checking if the projection method name is valid for esri wkt generation
+            # Checking if the projection method name is valid for esri wkt generation
             if (not ((EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_1SP in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.TRANSVERSE_MERCATOR in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.MERCATOR_VARIANT_A in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_2SP in ogc_wkt_output) or
-                     (EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.HOTINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA in ogc_wkt_output)) and
                     root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS):
@@ -106,14 +106,14 @@ class EsriWktDynamicGenerator(object):
                 converted_crs = CRS.from_wkt(ogc_wkt_output)
                 esri_wkt_output = converted_crs.to_wkt(version=EsriWktDynamicGenerator.WKT1_ESRI)
 
-                # EPSG method HOTLINE_OBLIQUE_MERCATOR_VARIANT_B has 7 parameters. However, the ESRI method
+                # EPSG method 'Hotine Oblique Mercator (Variant B)' has 7 parameters. However, the ESRI method
                 # "Hotine_Oblique_Mercator_Azimuth_Center" which is mapped by pyproj only has 6. These methods are
                 # equivalent if the parameter "angle from rectified to skew grid" ("XY_Plane_Rotation" in ESRI) is
                 # equal to the "azimuth of initial line" ("Azimuth" in ESRI). If not, then ESRI method
                 # 'Rectified_Skew_Orthomorphic_Center' should be used, which has these 7 parameters. The following
                 # block of code changes the method name and inserts the missing (7th) parameter.
 
-                if method_name == EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B:
+                if method_name == EsriWktDynamicGenerator.HOTINE_OBLIQUE_MERCATOR_VARIANT_B:
                     esri_wkt_output = re.sub('Hotine_Oblique_Mercator_Azimuth_Center',
                                              'Rectified_Skew_Orthomorphic_Center',
                                              esri_wkt_output, flags=re.IGNORECASE)
@@ -128,7 +128,8 @@ class EsriWktDynamicGenerator(object):
                             Logger.log_error_or_warning(
                                 'No XY_Plane_Rotation value found for crs code!!! '+code_value)
                             return
-                # The EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
+
+                # EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
                 # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
                 # ESRI, with a repeated parameter 'Standard_Parallel_1'.
                 # This works in the Esri projection engine (pe.dll) but not in Apache SIS used in OSDU.
@@ -152,10 +153,12 @@ class EsriWktDynamicGenerator(object):
                         esri_wkt_output_parameter_removed += '],'.join(split_value.split('],')[1:])
                     esri_wkt_output = esri_wkt_output_parameter_removed
 
+                # EPSG method 'Lambert Cylindrical Equal Area' is called 'Cylindrical_Equal_Area' in ESRI:
                 if method_name == EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA:
                     esri_wkt_output = re.sub('Cylindrical_Equal_Area', 'Lambert Cylindrical Equal Area',
                                              esri_wkt_output, flags=re.IGNORECASE)
 
+                # Append the WKT AUTHORITY to ESRI WKT by extracting it from the OGC string:
                 authority_value = ','.join(ogc_wkt_output.split(',')[-2:])
                 if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
                     [esri_wkt_output[:-1], authority_value])
@@ -201,7 +204,7 @@ class EsriWktDynamicGenerator(object):
         if ogc_wkt_ct_output is not None:
             return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output,code_value)
         else:
-            Logger.log_error_or_warning("No Coordinate Transformation System can be found for code:" + code_value)
+            Logger.log_error_or_warning("No Coordinate Transformation can be found for code:" + code_value)
             return None
 
 
