@@ -49,8 +49,10 @@ class EsriWktDynamicGenerator(object):
     LAMBERT_CONIC_CONFORMAL_2SP = 'Lambert Conic Conformal (2SP)'
     HOTLINE_OBLIQUE_MERCATOR_VARIANT_B = 'Hotine Oblique Mercator (variant B)'
     ALBERS_EQUAL_AREA = 'Albers Equal Area'
+    LAMBERT_CYLINDRICAL_EQUAL_AREA = 'Lambert Cylindrical Equal Area'
     PROJECTION = 'PROJECTION'
     PARAMETER = 'PARAMETER'
+    ANGLE_FROM_RECTIFIED_TO_SKEW_GRID = 'Angle from Rectified to Skew Grid'
 
     # The method is used to get the ogc wkt output for the crs or ct code from the passed base url.
     @staticmethod
@@ -81,7 +83,7 @@ class EsriWktDynamicGenerator(object):
     # The method is used for checking the accepted projection methods and doing the wkt string conversion from
     # ogc to esri format for crs code.
     @staticmethod
-    def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str):
+    def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str,code_value: str):
         # getting the root name for the ogc wkt output
         root_name = ogc_wkt_output.split(',')[0].split('[')[0]
         if root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS:
@@ -94,10 +96,11 @@ class EsriWktDynamicGenerator(object):
                      (EsriWktDynamicGenerator.MERCATOR_VARIANT_A in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.LAMBERT_CONIC_CONFORMAL_2SP in ogc_wkt_output) or
                      (EsriWktDynamicGenerator.HOTLINE_OBLIQUE_MERCATOR_VARIANT_B in ogc_wkt_output) or
-                     (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output)) and
+                     (EsriWktDynamicGenerator.ALBERS_EQUAL_AREA in ogc_wkt_output) or
+                     (EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA in ogc_wkt_output)) and
                     root_name == EsriWktDynamicGenerator.ROOT_PROJ_CRS):
                 Logger.log_error_or_warning(
-                    'Not a valid Projection Method !!! ' + method_name)
+                    'No WKT generated: Projection method not supported: ' + method_name)
                 return
             else:
                 converted_crs = CRS.from_wkt(ogc_wkt_output)
@@ -116,12 +119,15 @@ class EsriWktDynamicGenerator(object):
                                              esri_wkt_output, flags=re.IGNORECASE)
                     ogc_parameters = ogc_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
                     for parameter in ogc_parameters:
-                        if 'Angle from Rectified to Skew Grid' in parameter:
+                        if EsriWktDynamicGenerator.ANGLE_FROM_RECTIFIED_TO_SKEW_GRID in parameter:
                             xy_plain_rotation_parameter = parameter.split(',')[1]
-                    esri_wkt_output = esri_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
-                    esri_wkt_output.insert(-3, '["XY_Plane_Rotation", {}], '.format(xy_plain_rotation_parameter))
-                    esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
-
+                            esri_wkt_output = esri_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
+                            esri_wkt_output.insert(-3, '["XY_Plane_Rotation",{}], '.format(xy_plain_rotation_parameter))
+                            esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
+                        else:
+                            Logger.log_error_or_warning(
+                                'No XY_Plane_Rotation value found for crs code!!! '+code_value)
+                            return
                 # The EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
                 # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
                 # ESRI, with a repeated parameter 'Standard_Parallel_1'.
@@ -145,19 +151,23 @@ class EsriWktDynamicGenerator(object):
                     if 'Standard_Parallel_1' in split_value:
                         esri_wkt_output_parameter_removed += '],'.join(split_value.split('],')[1:])
                     esri_wkt_output = esri_wkt_output_parameter_removed
+
+                if method_name == EsriWktDynamicGenerator.LAMBERT_CYLINDRICAL_EQUAL_AREA:
+                    esri_wkt_output = re.sub('Cylindrical_Equal_Area', 'Lambert Cylindrical Equal Area',
+                                             esri_wkt_output, flags=re.IGNORECASE)
+
                 authority_value = ','.join(ogc_wkt_output.split(',')[-2:])
                 if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
                     [esri_wkt_output[:-1], authority_value])
                 return esri_wkt_output
 
-        elif root_name == EsriWktDynamicGenerator.ROOT_GEOGCS_CRS:
-            Logger.log_error_or_warning(
-                'Root Name is not PROJECTION , so skipping for custom esri wkt generation !!!')
+        else:
+            print('No WKT generated: Not a projected CRS:'+code_value)
             return
 
     # The method is used for doing the wkt string conversion from ogc to esri format for ct code.
     @staticmethod
-    def generate_esri_wkt_formatted_output_ct(ogc_wkt_output: str):
+    def generate_esri_wkt_formatted_output_ct(ogc_wkt_output: str,code_value: str):
         esri_wkt_output = ogc_wkt_output
         esri_wkt_output = esri_wkt_output.replace(' ', '_')
         esri_wkt_output = esri_wkt_output.replace('/', '')
@@ -180,7 +190,7 @@ class EsriWktDynamicGenerator(object):
     def get_esri_for_crs(key: str, url: str, code_value: str):
         ogc_wkt_crs_output = EsriWktDynamicGenerator.get_wkt_from_url(key, url, code_value)
         if ogc_wkt_crs_output is not None:
-            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt_crs_output)
+            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_crs(ogc_wkt_crs_output,code_value)
         else:
             Logger.log_error_or_warning("No Coordinate Reference System can be found for code:" + code_value)
             return None
@@ -189,7 +199,7 @@ class EsriWktDynamicGenerator(object):
     def get_esri_for_ct(key: str, url: str, code_value: str):
         ogc_wkt_ct_output = EsriWktDynamicGenerator.get_wkt_from_url(key, url, code_value)
         if ogc_wkt_ct_output is not None:
-            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output)
+            return EsriWktDynamicGenerator.generate_esri_wkt_formatted_output_ct(ogc_wkt_ct_output,code_value)
         else:
             Logger.log_error_or_warning("No Coordinate Transformation System can be found for code:" + code_value)
             return None
