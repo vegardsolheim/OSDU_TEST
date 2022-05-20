@@ -17,6 +17,7 @@ class MigrationGuideInventory(object):
     TO_SCHEMA = 'to schema kind'
     INVENTORY = None
     INLINE_LINK_RE = re.compile(r'\[([^\]]+)\]\(([^)]+)\)')
+    NUMBER = '\d+'
 
     def __init__(self):
         self.kinds = {}
@@ -36,14 +37,13 @@ class MigrationGuideInventory(object):
         MigrationGuideInventory.INVENTORY = None
 
     @staticmethod
-    def get_migration_guide(in_kind: str, ref_path: str) -> Tuple[Union[str, None], Union[str, None]]:
+    def get_migration_guide(in_kind: str) -> Tuple[Union[str, None], Union[str, None]]:
         kind = in_kind
-        if in_kind == Constants.SYSTEM_PROPERTIES_KIND:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
             kind = 'osdu:wks:AbstractSystemProperties:1.0.0'
         if MigrationGuideInventory.INVENTORY is None:
             MigrationGuideInventory()
-        guide = MigrationGuideInventory.INVENTORY.get(kind)
-        if guide:
+        if guide := MigrationGuideInventory.INVENTORY.get(kind):
             for key, guide_md in guide.items():
                 return key, guide_md
         return None, None
@@ -85,7 +85,7 @@ class MigrationGuideInventory(object):
         sem_ver = '.'.join(versions[-3:])
         k_part = [Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS]
         if group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
-            entity = '{}{}{}'.format(group, Constants.SEPARATOR_UNESCAPED, entity)
+            entity = f'{group}{Constants.SEPARATOR_UNESCAPED}{entity}'
         k_part.extend([entity, sem_ver])
         return ':'.join(k_part)
 
@@ -98,10 +98,19 @@ class MigrationGuideInventory(object):
                 if kind is not None:
                     if kind not in self.kinds:
                         self.kinds[kind] = {}
+                    elif key in self.kinds[kind]:
+                        md = self.__find_highest_milestone(self.kinds[kind][key], md)
                     self.kinds[kind][key] = md
+
+    @staticmethod
+    def __find_highest_milestone(md1: str, md2: str) -> str:
+        d1 = os.path.basename(os.path.dirname(md1))
+        d2 = os.path.basename(os.path.dirname(md2))
+        if re.findall(MigrationGuideInventory.NUMBER, d1) > re.findall(MigrationGuideInventory.NUMBER, d2):
+            return md1
+        return md2
 
 
 if __name__ == '__main__':
-
     MigrationGuideInventory()
-    s_f, md = MigrationGuideInventory.get_migration_guide('osdu:wks:work-product-component--WellLog:1.0.0', )
+    s_f, md = MigrationGuideInventory.get_migration_guide('osdu:wks:AbstractCommonResources:1.0.0')

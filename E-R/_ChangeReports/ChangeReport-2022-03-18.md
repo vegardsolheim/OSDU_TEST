@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 375-VerticalReferenceEntityID</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 371-technical-assurance</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-03-18 16:43:13+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|15cd6cd4c83194c8a96d57db0ef3e2cca443a163|_To be updated manually when publishing to the community repository._|
@@ -25,7 +25,7 @@
 |&rarr; [`osdu:wks:AbstractBusinessRule:1.0.0`](../abstract/AbstractBusinessRule.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractColumnBasedTable:1.0.0`](../abstract/AbstractColumnBasedTable.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractColumnLayerGridPatch:1.0.0`](../abstract/AbstractColumnLayerGridPatch.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](../abstract/AbstractCommonResources.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](../abstract/AbstractCommonResources.1.0.0.md)|Changes: Differences: Different values for TechnicalAssuranceID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCompressionInfo:1.0.0`](../abstract/AbstractCompressionInfo.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractContact:1.0.0`](../abstract/AbstractContact.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractCoordinates:1.0.0`](../abstract/AbstractCoordinates.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -54,7 +54,7 @@
 |&rarr; [`osdu:wks:AbstractInterpretation:1.0.0`](../abstract/AbstractInterpretation.1.0.0.md)|Changes: Differences: Different values for FeatureID.pattern; <br />Different array length; current schema 6, baseline 3; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractLegalParentList:1.0.0`](../abstract/AbstractLegalParentList.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractLegalTags:1.0.0`](../abstract/AbstractLegalTags.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractMaster:1.0.0`](../abstract/AbstractMaster.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractMaster:1.0.0`](../abstract/AbstractMaster.1.0.0.md)|Changes: Differences: TechnicalAssuranceTypeID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractMaster:1.1.0`](../abstract/AbstractMaster.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractMetaItem:1.0.0`](../abstract/AbstractMetaItem.1.0.0.md)|Changes: Differences: type added to baseline schema; <br />type added to baseline schema; <br />type added to baseline schema; <br />type added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractPersistableReference:1.0.0`](../abstract/AbstractPersistableReference.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
@@ -71,11 +71,12 @@
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.0.0`](../abstract/AbstractSpatialLocation.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.1.0`](../abstract/AbstractSpatialLocation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractSpatialReference:1.0.0`](../abstract/AbstractSpatialReference.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.0.0`](../abstract/AbstractTechnicalAssurance.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractUnstructuredColumnLayerGridPatch:1.0.0`](../abstract/AbstractUnstructuredColumnLayerGridPatch.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractUnstructuredGridPatch:1.0.0`](../abstract/AbstractUnstructuredGridPatch.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractVectorHeaderMapping:1.0.0`](../abstract/AbstractVectorHeaderMapping.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWPCActivity:1.0.0`](../abstract/AbstractWPCActivity.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](../abstract/AbstractWPCGroupType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](../abstract/AbstractWPCGroupType.1.0.0.md)|Changes: Differences: Datasets.description added to baseline schema; <br />description removed from current schema; <br />items.title added to baseline schema; <br />items.description added to baseline schema; <br />TechnicalAssurances added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWellboreDrillingReason:1.0.0`](../abstract/AbstractWellboreDrillingReason.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../abstract/AbstractWorkProductComponent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractWorkProductComponent:1.1.0`](../abstract/AbstractWorkProductComponent.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
@@ -114,7 +115,7 @@
 |&rarr; [`osdu:wks:master-data--GenericMasterData:1.0.0`](../manifest/GenericMasterData.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--GenericReferenceData:1.0.0`](../manifest/GenericReferenceData.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:work-product--GenericWorkProduct:1.0.0`](../manifest/GenericWorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
-|&rarr; [`osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`](../manifest/GenericWorkProductComponent.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`](../manifest/GenericWorkProductComponent.1.0.0.md)|Changes: Differences: Datasets.description added to baseline schema; <br />description removed from current schema; <br />items.title added to baseline schema; <br />items.description added to baseline schema; <br />TechnicalAssurances added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:Manifest:1.0.0`](../manifest/Manifest.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
 
 # `master-data` Schemas
@@ -398,6 +399,8 @@
 |&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellboreTrajectoryType:1.0.0`](../reference-data/WellboreTrajectoryType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--WordFormatType:1.0.0`](../reference-data/WordFormatType.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0`](../reference-data/WorkflowPersonaType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WorkflowUsageType:1.0.0`](../reference-data/WorkflowUsageType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 
 # `type` Schemas
 
@@ -485,17 +488,21 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of Changed Schemas
-**Number of changed Schemas: 26**
+**Number of changed Schemas: 30**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:AbstractActivityParameter:1.0.0`](../abstract/AbstractActivityParameter.1.0.0.md)|Changes: Differences: Different values for items.description; <br />TimeIndexParameterKey.description added to baseline schema; <br />IntegerParameterKey added to baseline schema; <br />StringParameterKey added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractCommonResources:1.0.0`](../abstract/AbstractCommonResources.1.0.0.md)|Changes: Differences: Different values for TechnicalAssuranceID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityState:1.0.0`](../abstract/AbstractFacilityState.1.0.0.md)|Changes: Differences: Different values for FacilityStateTypeID.description|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|Changes: Differences: Different values for VerticalReferenceID.description; <br />VerticalReferenceEntityID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractGeoFieldContext:1.0.0`](../abstract/AbstractGeoFieldContext.1.0.0.md)|Changes: Differences: type added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractInterpretation:1.0.0`](../abstract/AbstractInterpretation.1.0.0.md)|Changes: Differences: Different values for FeatureID.pattern; <br />Different array length; current schema 6, baseline 3; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractMaster:1.0.0`](../abstract/AbstractMaster.1.0.0.md)|Changes: Differences: TechnicalAssuranceTypeID added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:AbstractMetaItem:1.0.0`](../abstract/AbstractMetaItem.1.0.0.md)|Changes: Differences: type added to baseline schema; <br />type added to baseline schema; <br />type added to baseline schema; <br />type added to baseline schema|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:AbstractWPCGroupType:1.0.0`](../abstract/AbstractWPCGroupType.1.0.0.md)|Changes: Differences: Datasets.description added to baseline schema; <br />description removed from current schema; <br />items.title added to baseline schema; <br />items.description added to baseline schema; <br />TechnicalAssurances added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:dataset--File.Image.WorldFile:1.0.0`](../dataset/File.Image.WorldFile.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
+|&rarr; [`osdu:wks:work-product-component--GenericWorkProductComponent:1.0.0`](../manifest/GenericWorkProductComponent.1.0.0.md)|Changes: Differences: Datasets.description added to baseline schema; <br />description removed from current schema; <br />items.title added to baseline schema; <br />items.description added to baseline schema; <br />TechnicalAssurances added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|Changes: Differences: SideCarToPropertyName added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|Changes: Differences: SideCarToPropertyName added to baseline schema|DEVELOPMENT|DEVELOPMENT|
 |&rarr; [`osdu:wks:reference-data--ActualIndicatorType:1.0.0`](../reference-data/ActualIndicatorType.1.0.0.md)|Changes: Differences: Different values for description|DEVELOPMENT|DEVELOPMENT|
@@ -517,7 +524,7 @@
 |&rarr; [`osdu:wks:work-product-component--StructuralOrganizationInterpretation:1.0.0`](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md)|Changes: Differences: Different values for FeatureID.pattern; <br />Different array length; current schema 2, baseline 1; <br />Different values for x-osdu-relationship.GroupType; <br />Different values for x-osdu-relationship.EntityType|DEVELOPMENT|DEVELOPMENT|
  
 # Summary of New Schemas
-**Number of new Schemas: 34**
+**Number of new Schemas: 37**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -525,6 +532,7 @@
 |&rarr; [`osdu:wks:AbstractMaster:1.1.0`](../abstract/AbstractMaster.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractQualityMetric:1.1.0`](../abstract/AbstractQualityMetric.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractSpatialLocation:1.1.0`](../abstract/AbstractSpatialLocation.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:AbstractTechnicalAssurance:1.0.0`](../abstract/AbstractTechnicalAssurance.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:AbstractWorkProductComponent:1.1.0`](../abstract/AbstractWorkProductComponent.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.0`](../dataset/ETPDataspace.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../master-data/SeismicAcquisitionSurvey.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
@@ -550,6 +558,8 @@
 |&rarr; [`osdu:wks:reference-data--WellProductType:1.0.0`](../reference-data/WellProductType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellRole:1.0.0`](../reference-data/WellRole.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--WellStatusSummary:1.0.0`](../reference-data/WellStatusSummary.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0`](../reference-data/WorkflowPersonaType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--WorkflowUsageType:1.0.0`](../reference-data/WorkflowUsageType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--DataQuality:1.1.0`](../work-product-component/DataQuality.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ProcessedInSAR:1.0.0`](../work-product-component/ProcessedInSAR.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:work-product-component--ReservoirCompartmentInterpretation:1.0.0`](../work-product-component/ReservoirCompartmentInterpretation.1.0.0.md)|**New schema**|DEVELOPMENT|-|

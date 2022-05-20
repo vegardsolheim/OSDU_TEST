@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "Name": "Smith Bank",
     "GeoContexts": [

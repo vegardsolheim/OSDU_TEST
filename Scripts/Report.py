@@ -688,7 +688,7 @@ class Report(object):
 
     @staticmethod
     def __add_migration_note(kind, md_path, lines):
-        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
+        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind)
         if what and migration_guide:
             rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
             lines.append(f'* **Migration Guide** {what} [`{kind}`]({rel_g_md})')

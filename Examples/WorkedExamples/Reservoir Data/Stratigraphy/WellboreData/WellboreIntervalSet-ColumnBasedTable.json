@@ -55,7 +55,6 @@
     }
   ],
   "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "Name": "Wellbore 15/3-7 Intervals from Gudrun Formation tops",
     "Description": "WellboreIntervalSet with embedded ColumnBasedTable as property container.",
