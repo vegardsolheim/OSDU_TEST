@@ -502,6 +502,7 @@ Level `"partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::57
   also declare the vertical units in the `meta[]` block. The normalizer is using those declarations as the basis for
   unit of measure normalization. More details in the [Frame of Reference section](04-FrameOfReference.md).
 
+
 ---
 
 ## Links
