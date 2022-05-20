@@ -293,8 +293,8 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                   |
 |----------------------------|-------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                         |
-| `Acceptable Usage`         | `WorkflowUsage`: Any <br>`WorkflowPersona`: Any |
-| `Unacceptable Use`         | None                                            | 
+| `AcceptableUsage`          | `WorkflowUsage`: Any <br>`WorkflowPersona`: Any |
+| `UnacceptableUsage`        | None                                            | 
 
 * **Business Unit B**: Well and Wellbore PersistedCollections
 
@@ -303,8 +303,8 @@ The technical assurance would be associated with each set of data as shown below
 | Property                   | Example Value                                                                                                    |
 |----------------------------|------------------------------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Suitable                                                                                                         |
-| `Acceptable Usage`         | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
-| `Unacceptable Use`         | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
+| `AcceptableUsage`          | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
+| `UnacceptableUsage`        | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
 
 If a subsequent collection is created that includes data from both business units, the Technical Assurance for the entire dataset would be the same as the least trusted – in this case, Business Unit B.
 
@@ -327,8 +327,8 @@ Only 1 of the 45 volumes were identified or recommended for this use.  Since the
 | Property                   | Example Value                                                                      |
 |----------------------------|------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                                                            |
-| `Acceptable Usage`         | `WorkflowUsage`: Seismic Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
-| `Unacceptable Use`         | `WorkflowUsage`: None                                                              |
+| `AcceptableUsage`          | `WorkflowUsage`: Seismic Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
+| `UnacceptableUsage`        | `WorkflowUsage`: None                                                              |
 
 Using the PersistentCollection method could also be used, but in this example likely would have required unnecessary overhead. 
 
@@ -340,8 +340,8 @@ Only 6 of the 45 seismic volumes are recommended for this use and were indicated
 | Property                   | Example Value                                                            |
 |----------------------------|--------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                                                  |
-| `Acceptable Usage`         | `WorkflowUsage`: DHI Analysis <br>`WorkflowPersona`: Seismic Interpreter |
-| `Unacceptable Use`         | `WorkflowUsage`: None                                                    |
+| `AcceptableUsage`          | `WorkflowUsage`: DHI Analysis <br>`WorkflowPersona`: Seismic Interpreter |
+| `UnacceptableUsage`        | `WorkflowUsage`: None                                                    |
 
 **Use Case 3**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and
 finalized for stratigraphic analysis to compute the thickness of the reservoirs.
@@ -356,8 +356,8 @@ on a PersistentCollection record.
 | Property                   | Example Value                                                                                |
 |----------------------------|----------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                                                                      |
-| `Acceptable Usage`         | `WorkflowUsage`: Stratigraphic Analysis<br> `WorkflowPersona`: Seismic Interpreter           |
-| `Unacceptable Use`         | `WorkflowUsage`: Regional Surfaces Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
+| `AcceptableUsage`          | `WorkflowUsage`: Stratigraphic Analysis<br> `WorkflowPersona`: Seismic Interpreter           |
+| `UnacceptableUsage`        | `WorkflowUsage`: Regional Surfaces Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
 
 If we can distinguish a context of trust of what the data should be used for, we can make it easier on the person
 receiving the data to know which ones to use for their job role or activity.
@@ -387,8 +387,8 @@ wellbore markers.
 | Property                   | Example Value                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                                                                    |
-| `Acceptable Usage`         | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
-| `Unacceptable Use`         | `WorkflowUsage`: None                                                                      |
+| `AcceptableUsage`          | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
+| `UnacceptableUsage`        | `WorkflowUsage`: None                                                                      |
 
 **Use Case 2**: The drilling operations geologist wants to use only the final set of raw logs that were delivered after
 the last log run.
@@ -401,8 +401,8 @@ recommended to be used by the Stratigrapher for wellbore stratigraphy.
 | Property                   | Example Value                                                                              |
 |----------------------------|--------------------------------------------------------------------------------------------|
 | `TechnicalAssuranceTypeID` | Trusted                                                                                    |
-| `Acceptable Usage`         | `WorkflowUsage`: Final Drilling Report <br>`WorkflowPersona`: Operations Geologist         |
-| `Unacceptable Use`         | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
+| `AcceptableUsage`          | `WorkflowUsage`: Final Drilling Report <br>`WorkflowPersona`: Operations Geologist         |
+| `UnacceptableUsage`        | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
 
 ---
 
