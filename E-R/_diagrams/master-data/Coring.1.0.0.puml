@@ -139,6 +139,11 @@ class "Coring" <<master-data>>
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   abstract class "AbstractTechnicalAssurance" <<abstract>>
+   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
+   abstract class "AbstractContact" <<abstract>>
+   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
    abstract class "AbstractWorkProductComponent" <<abstract>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
