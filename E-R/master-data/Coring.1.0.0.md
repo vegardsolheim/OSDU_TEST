@@ -6,6 +6,7 @@
 # Coring [Status: Accepted]
 The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Coring:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Coring.1.0.0.xlsx](../../Proposals/master-data/Coring.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema Coring.1.0.0.json](../../Authoring/master-data/Coring.1.0.0.json)

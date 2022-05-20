@@ -6,6 +6,7 @@
 # SaturationMethodType [Status: Accepted]
 The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SaturationMethodType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SaturationMethodType.1.0.0.xlsx](../../Proposals/reference-data/SaturationMethodType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # SampleOrientationType [Status: Accepted]
 The sample orientation direction, which describes the core sample's relationship to the bedding or drilling direction.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SampleOrientationType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/SampleOrientationType.1.0.0.xlsx)

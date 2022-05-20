@@ -6,6 +6,7 @@
 # PermeabilityMeasurementType [Status: Accepted]
 The kind of permeability measurement applied in, e.g., routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PermeabilityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/PermeabilityMeasurementType.1.0.0.xlsx)

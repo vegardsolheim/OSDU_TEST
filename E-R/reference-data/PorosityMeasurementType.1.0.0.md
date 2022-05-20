@@ -6,6 +6,7 @@
 # PorosityMeasurementType [Status: Accepted]
 The kind of porosity measurement applied in, e.g., routine core analysis.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PorosityMeasurementType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PorosityMeasurementType.1.0.0.xlsx](../../Proposals/reference-data/PorosityMeasurementType.1.0.0.xlsx)

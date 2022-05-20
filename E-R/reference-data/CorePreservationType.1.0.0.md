@@ -6,6 +6,7 @@
 # CorePreservationType [Status: Accepted]
 The core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CorePreservationType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook CorePreservationType.1.0.0.xlsx](../../Proposals/reference-data/CorePreservationType.1.0.0.xlsx)

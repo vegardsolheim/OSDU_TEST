@@ -6,6 +6,7 @@
 # WorkflowPersonaType [Status: Accepted]
 Name of the role or personas that the record is technical assurance value is valid or not valid for.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WorkflowPersonaType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook WorkflowPersonaType.1.0.0.xlsx](../../Proposals/reference-data/WorkflowPersonaType.1.0.0.xlsx)

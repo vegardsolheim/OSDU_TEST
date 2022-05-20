@@ -6,6 +6,7 @@
 # RockSampleAnalysis [Status: Accepted]
 The meta-data about a rock sample analysis related to core or outcrop rock samples.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook RockSampleAnalysis.1.0.0.xlsx](../../Proposals/work-product-component/RockSampleAnalysis.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema RockSampleAnalysis.1.0.0.json](../../Authoring/work-product-component/RockSampleAnalysis.1.0.0.json)

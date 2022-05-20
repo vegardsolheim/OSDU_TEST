@@ -6,6 +6,7 @@
 # AbstractTechnicalAssurance [Status: Accepted]
 Describes a record's overall suitability for general business consumption based on level of trust.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractTechnicalAssurance:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractTechnicalAssurance.1.0.0.xlsx](../../Proposals/abstract/AbstractTechnicalAssurance.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractTechnicalAssurance.1.0.0.json](../../Authoring/abstract/AbstractTechnicalAssurance.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractTechnicalAssurance.1.0.0.json](../../Generated/abstract/AbstractTechnicalAssurance.1.0.0.json)

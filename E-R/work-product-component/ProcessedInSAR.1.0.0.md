@@ -6,6 +6,7 @@
 # ProcessedInSAR [Status: Accepted]
 Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ProcessedInSAR:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `shp`, `tiff`, `pdf`, `csv`
 * Link to &rarr; [Proposal workbook ProcessedInSAR.1.0.0.xlsx](../../Proposals/work-product-component/ProcessedInSAR.1.0.0.xlsx)

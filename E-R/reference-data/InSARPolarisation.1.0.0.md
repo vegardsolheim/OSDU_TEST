@@ -6,6 +6,7 @@
 # InSARPolarisation [Status: Accepted]
 the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--InSARPolarisation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook InSARPolarisation.1.0.0.xlsx](../../Proposals/reference-data/InSARPolarisation.1.0.0.xlsx)
