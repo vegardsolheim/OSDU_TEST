@@ -195,53 +195,92 @@ separation and suggests that more work is needed to clarify usage.
 information; it can indicate data-providing entities like an organization, a data system, an application, or a
 combination of them
 
-### 6.2.6 Technical Assurance
+## 6.3 Technical Assurance
 
-A property for Technical Assurance was added in M10 and enhanced in M12.  Technical Assurance describes the record's overall suitability for general business consumption based on data quality. Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.
+A property for Technical Assurance was added in M10 and enhanced in M12. Technical Assurance describes the record's
+overall suitability for general business consumption based on data quality. Technical Assurance values are not intended
+to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.
 
-Technical Assurance provides a standard set of reference values that describe various levels of quality and confidence in the data. It is important to note that Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated, then one can assume the data has not been evaluated or its quality is unknown (i.e., equals Unevaluated). Governance of the reference values is FIXED.  Refer to the Table 1 below for a full list of reference values. 
+Technical Assurance provides a standard set of reference values that describe various levels of quality and confidence
+in the data. It is important to note that Certified is the highest classification of suitable quality, any further
+change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value
+is not populated, then one can assume the data has not been evaluated or its quality is unknown (i.e., equals
+Unevaluated). Governance of the reference values is FIXED. Refer to the Table 1 below for a full list of reference
+values.
 
-| Name | Description |
-|-------------| -----|
-|Certified | A record can be used with high confidence for general business use, and it has undergone extensive quality verification to have met or exceeded defined business requirements. Confirmation may be associated with an auditable business process. |
-|Trusted | A record can be used with high confidence for general business use due to its high level of known quality.
-| Suitable | A record has been deemed acceptable for general business use due to its adequate level of known quality even though it may contain minor quality issues. Use does not pose a significant business risk. |
- Unsuitable | A record has been deemed unacceptable for general business use due to known or assumed quality issues. Use can pose a business risk. |
- Unevaluated | A record's quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. "Unevaluated" is used as the "absent value" for Technical Assurance. |
+| Name        | Description                                                                                                                                                                                                                                       |
+|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Certified   | A record can be used with high confidence for general business use, and it has undergone extensive quality verification to have met or exceeded defined business requirements. Confirmation may be associated with an auditable business process. |
+| Trusted     | A record can be used with high confidence for general business use due to its high level of known quality.                                                                                                                                        |
+| Suitable    | A record has been deemed acceptable for general business use due to its adequate level of known quality even though it may contain minor quality issues. Use does not pose a significant business risk.                                           |
+| Unsuitable  | A record has been deemed unacceptable for general business use due to known or assumed quality issues. Use can pose a business risk.                                                                                                              |
+| Unevaluated | A record's quality and suitability for business use has not been assessed by a data quality process or otherwise assumed. "Unevaluated" is used as the "absent value" for Technical Assurance.                                                    |
  
-Table 1. Technical Assurance reference values as of M12 in order of highest to lowest in data quality.
+**Table 1**. Technical Assurance reference values as of M12 in order of highest to lowest in data quality.
 
-The `data.TechnicalAssuranceID` value is a relationship to
-an [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md).
+The above values are used in `data.TechnicalAssuranceTypeID` (master-data)
+and `data.TechnicalAssurances[].TechnicalAssuranceTypeID` (work-product-component). The values represent relationships 
+to [`osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`](../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md)
+records.
 
-#### 6.2.6.1 Changes with M12
-Starting with M12, Technical Assurance was enhanced to provide greater context for the Technical Assurance values assigned to Work Product Components (interpreted data products), while maintaining simplicity for Master data objects, which are less volatile in their life cycle.  
+### 6.3.1 Changes with M12
+
+Starting with M12, Technical Assurance was enhanced to provide greater context for the Technical Assurance values
+assigned to Work Product Components (interpreted data products), while maintaining simplicity for Master data objects,
+which are less volatile in their life cycle.  
 The following changes were made in M12 to achieve this:
-1.	Deprecated `TechnicalAssuranceID` in `AbstractCommonResources` (schema).
-2.	Added `TechnicalAssuranceTypeID` to `AbstractMaster` (versions 1.0.0 and 1.1.0, same change to both). This reflects the different style of ‘mastering’ for master-data. We do not need the full context here as we would want to have with work-product-components.
-3.	Added `TechnicalAssurances[]` to `AbstractWPCGroupType`, which is included by all work-product-components.  This is an array of type `AbstractTechnicalAssurance`. 
 
-#### 6.2.6.3 Assigning Technical Assurance on Work Product Components
-Similar to Master data, preserving the determination of Technical Assurance for Work Product Components (WPCs) can be achieved using the same methods noted above.  The primary difference between Technical Assurance on Master data vs. Work Product Components is that Technical Assurance on WPCs enable the preservation of additional context for the determination for the Technical Assurance value.  This can help the consumer of the data consumer (e.g. geologist, reservoir engineer) better understand what the assessed quality is and be aware of any limitations or conditions that the assessment may have. For example, a seismic volume could have a Technical Assurance value of “Trusted” and the Acceptable Use indicated for “Seismic Processing”.  This would imply that the quality of the data has been assessed high (based on the Trusted Technical Assurance value) and the data is fit for use for seismic processing, but not necessarily for other uses. 
+1. Deprecated `TechnicalAssuranceID` in [`AbstractCommonResources`](../../E-R/abstract/AbstractCommonResources.1.0.0.md) 
+   (schema) (added with M10).
+2. Added `TechnicalAssuranceTypeID` to `AbstractMaster` (versions [1.0.0](../../E-R/abstract/AbstractMaster.1.0.0.md) 
+   and [1.1.0](../../E-R/abstract/AbstractMaster.1.1.0.md), same change to both). This reflects
+   the different style of ‘mastering’ for master-data. We do not need the full context here as we would want to have
+   with work-product-components.
+3. Added `TechnicalAssurances[]` to `AbstractWPCGroupType`, which is included by all work-product-components. This is an
+   array of type [`AbstractTechnicalAssurance`](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md).
+
+### 6.3.2 Assigning Technical Assurance on Work Product Components
+
+Similar to Master data, preserving the determination of Technical Assurance for Work Product Components (WPCs) can be
+achieved using the same methods noted above. The primary difference between Technical Assurance on Master data vs. Work
+Product Components is that Technical Assurance on WPCs enable the preservation of additional context for the
+determination for the Technical Assurance value. This can help the consumer of the data consumer (e.g. geologist,
+reservoir engineer) better understand what the assessed quality is and be aware of any limitations or conditions that
+the assessment may have. For example, a seismic volume could have a Technical Assurance value of “Trusted” and the
+Acceptable Use indicated for “Seismic Processing”. This would imply that the quality of the data has been assessed
+high (based on the Trusted Technical Assurance value) and the data is fit for use for seismic processing, but not
+necessarily for other uses.
 
 Additional context that can be captured with Technical Assurance on WPCs:
-*	'Reviewers' - One or more reviewers (roles and/or individuals) that contributed to the Technical Assurance determination  
-*	'AcceptableUse' & 'UnacceptableUse' - suggested workflows that the Technical Assurance value supports or should not be assumed to be acceptable for (e.g., Trace data is “Trusted” for seismic processing and use with seismic processors, but the Technical Assurance value of Trusted does not imply the data is trusted for general seismic interpretation).
-*	'EffectiveDate' - Date for when the Technical Assurance value was determined   
-*	'Comment' - Any additional context for the determination of Technical Assurance 
 
-#### 6.2.6.4 Example Use Cases
-Below are a few example use cases on when providing additional context for Technical Assurance could be needed.  They are not intended to represent every use case.
+* **'Reviewers'** - One or more reviewers (roles and/or individuals) that contributed to the Technical Assurance
+  determination
+* **'AcceptableUse'** & **'UnacceptableUse'** - suggested workflows that the Technical Assurance value supports or should not be
+  assumed to be acceptable for (e.g., Trace data is “Trusted” for seismic processing and use with seismic processors,
+  but the Technical Assurance value of Trusted does not imply the data is trusted for general seismic interpretation).
+* **'EffectiveDate'** - Date for when the Technical Assurance value was determined
+* **'Comment'** - Any additional context for the determination of Technical Assurance
 
-##### Example 1: Well and wellbore data
+### 6.3.3 Example Use Cases
+
+Below are a few example use cases on when providing additional context for Technical Assurance could be needed. They are
+not intended to represent every use case.
+
+#### 6.3.3.1 Example: Well and wellbore data
+
 In large organizations, the well and wellbore metadata may vary in quality from business unit to business unit.  
 
 Let’s consider a simple example with two business units:
-- Business Unit A: The well and wellbore data is of high quality, with all records including accurate surface locations, wellbore depths, and other metadata.
-- Business Unit B: All the wells and wellbores have records associated with them, but much of the metadata is of dubious quality.
 
-**Use Case 1**: The company is generating a list of all wells that the company operates.  In this case, the data from both Business Units A and B would be acceptable.  
-**Use Case 2**: The company is generating a map of all the wells it operates and the surface locations of each. In this case, Business Unit A’s data would be acceptable, but Business Unit B’s data would not.
+- Business Unit A: The well and wellbore data is of high quality, with all records including accurate surface locations,
+  wellbore depths, and other metadata.
+- Business Unit B: All the wells and wellbores have records associated with them, but much of the metadata is of dubious
+  quality.
+
+**Use Case 1**: The company is generating a list of all wells that the company operates. In this case, the data from
+both Business Units A and B would be acceptable.  
+**Use Case 2**: The company is generating a map of all the wells it operates and the surface locations of each. In this
+case, Business Unit A’s data would be acceptable, but Business Unit B’s data would not.
 
 In the above scenarios, the data would be captured in Persisted Collections by business unit. 
 
@@ -250,38 +289,46 @@ The technical assurance would be associated with each set of data as shown below
 * **Business Unit A**: Well and Wellbore PersistedCollections
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:Any `WorkflowPersona`: Any|
-|`Unacceptable Use`| None| 
+
+| Property                   | Example Value                                   |
+|----------------------------|-------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                         |
+| `Acceptable Usage`         | `WorkflowUsage`: Any <br>`WorkflowPersona`: Any |
+| `Unacceptable Use`         | None                                            | 
 
 * **Business Unit B**: Well and Wellbore PersistedCollections
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Suitable |
-|`Acceptable Usage`|`WorkflowUsage`:Global Well Count reporting `WorkflowPersona`: Any|
-|`Unacceptable Use`|`WorkflowUsage`:Well location mapping, Well trajectory planning, collision avoidance `WorkflowPersona`: Any|
+
+| Property                   | Example Value                                                                                                    |
+|----------------------------|------------------------------------------------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Suitable                                                                                                         |
+| `Acceptable Usage`         | `WorkflowUsage`: Global Well Count reporting <br>`WorkflowPersona`: Any                                          |
+| `Unacceptable Use`         | `WorkflowUsage`: Well location mapping, Well trajectory planning, collision avoidance <br>`WorkflowPersona`: Any |
 
 If a subsequent collection is created that includes data from both business units, the Technical Assurance for the entire dataset would be the same as the least trusted – in this case, Business Unit B.
 
-##### Example 2: Seismic Processing to Seismic Interpretation
-In large organizations, there may be a handoff or delivery of data from one persona (role/function/discipline) to another persona. Let’s consider a simple example of the following two personas:
-* **Persona A**: A seismic processor generates 100 seismic volumes for a particular survey based on different scenarios and parameters. 45 are considered high quality volumes with trusted metadata (history, spatial navigation, etc.). 
-* **Persona B**: A seismic interpreter is ready to receive and interpret on trusted seismic volumes, but the volumes that should be used are dependent upon the activity or workflow.
+#### 6.3.3.2 Example: Seismic Processing to Seismic Interpretation
+
+In large organizations, there may be a handoff or delivery of data from one persona (role/function/discipline) to
+another persona. Let’s consider a simple example of the following two personas:
+
+* **Persona A**: A seismic processor generates 100 seismic volumes for a particular survey based on different scenarios
+  and parameters. 45 are considered high quality volumes with trusted metadata (history, spatial navigation, etc.).
+* **Persona B**: A seismic interpreter is ready to receive and interpret on trusted seismic volumes, but the volumes
+  that should be used are dependent upon the activity or workflow.
 
 **Use Case 1**: The seismic interpreter wants to use the latest seismic volume that has been generated, QC’d, and finalized for general seismic interpretation (full stack volume).
 
 Only 1 of the 45 volumes were identified or recommended for this use.  Since there is only one volume, or record, we could achieve this by updating the Work Product Component record with: 
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:Seismic Interpretation `WorkflowPersona`: Seismic Interpreter|
-|`Unacceptable Use`|`WorkflowUsage`:None |
+
+| Property                   | Example Value                                                                      |
+|----------------------------|------------------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                                                            |
+| `Acceptable Usage`         | `WorkflowUsage`: Seismic Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
+| `Unacceptable Use`         | `WorkflowUsage`: None                                                              |
 
 Using the PersistentCollection method could also be used, but in this example likely would have required unnecessary overhead. 
 
@@ -289,57 +336,73 @@ Using the PersistentCollection method could also be used, but in this example li
 Only 6 of the 45 seismic volumes are recommended for this use and were indicated by the following Technical Assurance update on a PersistentCollection record.
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:DHI Analysis `WorkflowPersona`: Seismic Interpreter|
-|`Unacceptable Use`|`WorkflowUsage`:None |
 
-**Use Case 3**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and finalized for stratigraphic analysis to compute the thickness of the reservoirs. 
+| Property                   | Example Value                                                            |
+|----------------------------|--------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                                                  |
+| `Acceptable Usage`         | `WorkflowUsage`: DHI Analysis <br>`WorkflowPersona`: Seismic Interpreter |
+| `Unacceptable Use`         | `WorkflowUsage`: None                                                    |
 
-Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid Stack for example) and although the seismic volumes capture the thicknesses of reservoirs, they are not recommended for general seismic interpretation for creating regional horizons/surfaces. This was indicated by the following Technical Assurance update on a PersistentCollection record.
+**Use Case 3**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and
+finalized for stratigraphic analysis to compute the thickness of the reservoirs.
+
+Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid Stack for example) and
+although the seismic volumes capture the thicknesses of reservoirs, they are not recommended for general seismic
+interpretation for creating regional horizons/surfaces. This was indicated by the following Technical Assurance update
+on a PersistentCollection record.
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:Stratigraphic Analysis `WorkflowPersona`: Seismic Interpreter|
-|`Unacceptable Use`|`WorkflowUsage`:Regional Surfaces Interpretation `WorkflowPersona`: Seismic Interpreter|
 
-If we can distinguish a context of trust of what the data should be used for, we can make it easier on the person receiving the data to know which ones to use for their job role or activity. 
+| Property                   | Example Value                                                                                |
+|----------------------------|----------------------------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                                                                      |
+| `Acceptable Usage`         | `WorkflowUsage`: Stratigraphic Analysis<br> `WorkflowPersona`: Seismic Interpreter           |
+| `Unacceptable Use`         | `WorkflowUsage`: Regional Surfaces Interpretation<br> `WorkflowPersona`: Seismic Interpreter |
 
-#### Example 3: Raw Well Logs to Interpreted Well Logs
-In large organizations, there may be a handoff or delivery of data from one persona (role/function/discipline) to another persona. Let’s consider a simple example across three personas:
+If we can distinguish a context of trust of what the data should be used for, we can make it easier on the person
+receiving the data to know which ones to use for their job role or activity.
 
-* **Persona A**: A drilling operations geologist defines what raw logs will be delivered. 100 raw logs are brought into the company with the proper meta-data, depth, and location with over half coming from separate log runs.
+#### 6.3.3.3 Example: Raw Well Logs to Interpreted Well Logs
+
+In large organizations, there may be a handoff or delivery of data from one persona (role/function/discipline) to
+another persona. Let’s consider a simple example across three personas:
+
+* **Persona A**: A drilling operations geologist defines what raw logs will be delivered. 100 raw logs are brought into
+  the company with the proper meta-data, depth, and location with over half coming from separate log runs.
 * **Persona B**: A petrophysicist processes raw logs into 25 new interpreted well logs.
-* **Persona C**: A stratigratpher is ready to use trusted well logs in their project for defining stratigraphic surfaces using wellbore markers (“tops”). 
+* **Persona C**: A stratigrapher is ready to use trusted well logs in their project for defining stratigraphic surfaces
+  using wellbore markers (“tops”).
 
-Which logs should be used by each persona? If no trust context is defined within Technical Assurance, all 125 logs might be assumed to be trusted and available for use. 
+Which logs should be used by each persona? If no trust context is defined within Technical Assurance, all 125 logs might
+be assumed to be trusted and available for use.
 
-**Use Case 1**: The stratigrapher wants to interpret stratigraphic surfaces using wellbore markers, but only needs to use the petrophysicist’s main suite of interpreted logs for this purpose. 
+**Use Case 1**: The stratigrapher wants to interpret stratigraphic surfaces using wellbore markers, but only needs to
+use the petrophysicist’s main suite of interpreted logs for this purpose.
 
-Only 15 interpreted logs are designated as trusted for the stratigrapher to use for picking stratigraphic surfaces using wellbore markers.
-
-*Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:Wellbore Stratigraphy Interpretation `WorkflowPersona`: Stratigrapher|
-|`Unacceptable Use`|`WorkflowUsage`:None
-
-**Use Case 2**: The drilling operations geologist wants to use only the final set of raw logs that were delivered after the last log run.
-
-Only 50 raw logs are designated as the final set trusted for the operations geologist to use. These raw logs are not recommended to be used by the Stratigrapher for wellbore stratigraphy.
+Only 15 interpreted logs are designated as trusted for the stratigrapher to use for picking stratigraphic surfaces using
+wellbore markers.
 
 *Technical Assurance*:
-|Property| Example Value|
-|---|---|
-|`TechnicalAssuranceTypeID` | Trusted |
-|`Acceptable Usage`|`WorkflowUsage`:Final Drilling Report `WorkflowPersona`: Operations Geologist|
-|`Unacceptable Use`|`WorkflowUsage`:Wellbore Stratigraphy Interpretation `WorkflowPersona`: Stratigrapher|
 
+| Property                   | Example Value                                                                              |
+|----------------------------|--------------------------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                                                                    |
+| `Acceptable Usage`         | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
+| `Unacceptable Use`         | `WorkflowUsage`: None                                                                      |
 
+**Use Case 2**: The drilling operations geologist wants to use only the final set of raw logs that were delivered after
+the last log run.
+
+Only 50 raw logs are designated as the final set trusted for the operations geologist to use. These raw logs are not
+recommended to be used by the Stratigrapher for wellbore stratigraphy.
+
+*Technical Assurance*:
+
+| Property                   | Example Value                                                                              |
+|----------------------------|--------------------------------------------------------------------------------------------|
+| `TechnicalAssuranceTypeID` | Trusted                                                                                    |
+| `Acceptable Usage`         | `WorkflowUsage`: Final Drilling Report <br>`WorkflowPersona`: Operations Geologist         |
+| `Unacceptable Use`         | `WorkflowUsage`: Wellbore Stratigraphy Interpretation <br>`WorkflowPersona`: Stratigrapher |
 
 ---
 
