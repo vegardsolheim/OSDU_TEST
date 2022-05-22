@@ -5,6 +5,8 @@ auto-appended when the community schema mirror site changes (new snapshot). The 
 https://community.opengroup.org/osdu/data/data-definitions/-/tree/master. Additional comments can be added after the
 link to the auto-generated change report.
 
+---
+
 # Snapshot 2021-04-01
 
 Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-2021-04-01.md).
@@ -16,6 +18,8 @@ Detailed report of changes _after_ [2021-04-01](./_ChangeReports/ChangeReport-20
        CompanyName:CurveMnemonic leaving 392 records out because they were dropped. Now duplicate records with the same
        CompanyName:CurveMnemonic are suffixed by a counter, e.g. CompanyName:CurveMnemonic:3 for the third occurrence of
        this CompanyName:CurveMnemonic in the incoming raw "PWLS v3.0 Logs.xlsx" Curves sheet
+
+---
 
 # Snapshot 2021-04-29
 
@@ -73,6 +77,8 @@ Detailed report of changes _after_ [2021-04-29](./_ChangeReports/ChangeReport-20
    allows defaulting, customizations and personalization (this is driven by application logic of course) and a common
    persistence mechanism. See
    [`osdu:wks:reference-data--UnitOfMeasureConfiguration:1.0.0`](../E-R/reference-data/UnitOfMeasureConfiguration.1.0.0.md).
+
+---
 
 # Snapshot 2021-07-29 (towards M09)
 
@@ -147,6 +153,8 @@ Detailed report of changes _after_ [2021-07-29](./_ChangeReports/ChangeReport-20
     2. Added `data.Description` to
        [`osdu:wks:master-data--ActivityTemplateArc:1.0.0`](./master-data/ActivityTemplateArc.1.0.0.md). It is expected
        that this type is not in widespread use; therefore the minor version is not incremented.
+
+---
 
 # Snapshot 2021-11-09 (towards M10)
 
@@ -403,7 +411,10 @@ Detailed report of changes _after_ [2021-11-09](./_ChangeReports/ChangeReport-20
         27. [`osdu:wks:work-product-component--UnstructuredColumnLayerGridRepresentation:1.0.0`](./work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md)
         28. [`osdu:wks:work-product-component--UnstructuredGridRepresentation:1.0.0`](./work-product-component/UnstructuredGridRepresentation.1.0.0.md)
 
-# Snapshot 2022-01-14 (towards M11)
+---
+
+# Snapshot 2022-01-14 (towards M11
+
 Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-2022-01-14.md).
 
 1. **Earth Modeling/Reservoir**
@@ -517,9 +528,12 @@ Detailed report of changes _after_ [2022-01-14](./_ChangeReports/ChangeReport-20
     4. [WellboreTrajectory.1.1.0](../Examples/WorkedExamples/WellboreTrajectory/README.md)
     5. [WellLog.1.1.0](../Examples/WorkedExamples/WellLog/README.md)
 
+---
 
 # Snapshot 2022-03-18 (towards M12)
+
 Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-2022-03-18.md).
+
 1. **Cross-cutting Changes**<br>
    1. The use of `const` in schemas is problematic.<br>
       The `const` keyword is not supported in Open API Specification (OAS3). The indexer code expects a `type` keyword
@@ -704,3 +718,9 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       1. [`osdu:wks:AbstractStorageLocation:1.0.0`](./abstract/AbstractStorageLocation.1.0.0.md) _A record about the
            storage location of an item, e.g. a rock or fluid sample, seismic tape, where (facility), by whom 
            (organisation), when (dates) and how (description)._
+
+---
+
+# Snapshot 2022-05-20 (towards M13)
+
+Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-2022-05-20.md).
