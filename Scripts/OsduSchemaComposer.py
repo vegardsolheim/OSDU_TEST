@@ -1279,7 +1279,6 @@ class OsduSchemaComposer(object):
                             cyc.append(other)
         return merge
 
-
-@staticmethod
-def __check_for_orphans():
-    EntityDependencies.report_orphans()
+    @staticmethod
+    def __check_for_orphans():
+        EntityDependencies.report_orphans()

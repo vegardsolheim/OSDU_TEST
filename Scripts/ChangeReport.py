@@ -90,7 +90,8 @@ class ChangeReport(object):
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+                self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
+                                   self.TBL_FMT.format(*self.TBL_SEP)])
 
                 last_gty = gty
             fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
@@ -103,7 +104,8 @@ class ChangeReport(object):
                 self.lines.append(chg_schema)
             else:
                 status_cty = '-'
-                new_schema = self.TBL_FMT.format(fixed_kind, f'**New schema**{sem_version_report}', status_loc, status_cty)
+                new_schema = self.TBL_FMT.format(fixed_kind, f'**New schema**{sem_version_report}', status_loc,
+                                                 status_cty)
 
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
@@ -168,10 +170,12 @@ class ChangeReport(object):
         search_lnk = f'Detailed report of changes _after_ ' \
                      f'[{self.last_upd}](./{self.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
-            if line.startswith(search_hdr) and i + 1 < len(content) and content[i + 1].startswith(search_lnk):
+            if line.startswith(search_hdr) and \
+                    ((i + 1 < len(content) and (content[i + 1].startswith(search_lnk))) or \
+                     (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
         content.extend(
-            ['\n', '\n', search_hdr + '\n', search_lnk + '\n'])  # add a header and link to the new change report
+            ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
