@@ -1,0 +1,215 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:CORE",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core",
+        "NameAlias": [
+          {
+            "AliasName": "CORE"
+          }
+        ],
+        "ID": "CORE",
+        "Description": "Standard or conventional cylindrical continuous core, typically stored in 1-metre lengths",
+        "Code": "Core",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:CUTT",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cuttings",
+        "NameAlias": [
+          {
+            "AliasName": "CUTT"
+          }
+        ],
+        "ID": "CUTT",
+        "Description": "Drill cuttings, created from the disintegration of rock by a standard drill bit.",
+        "Code": "Cuttings",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:CSLAB",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Slab",
+        "NameAlias": [
+          {
+            "AliasName": "CSLAB"
+          }
+        ],
+        "ID": "CSLAB",
+        "Description": "Core half-moon or slice section cut vertically along the length of the core",
+        "Code": "CoreSlab",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:PLUG",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Plug",
+        "NameAlias": [
+          {
+            "AliasName": "PLUG"
+          }
+        ],
+        "ID": "PLUG",
+        "Description": "Cylindrical small core plug cut from conventional core.  Core plugs are typically 7cm long and 2.5cm wide.",
+        "Code": "CorePlug",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:CCHIP",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Core Chip",
+        "NameAlias": [
+          {
+            "AliasName": "CCHIP"
+          }
+        ],
+        "ID": "CCHIP",
+        "Description": "A small piece of core, either taken directly form the core or from the end of the core plug or sidewall core.",
+        "Code": "CoreChip",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SampleType:SLIDE",
+      "kind": "osdu:wks:reference-data--SampleType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slides",
+        "NameAlias": [
+          {
+            "AliasName": "SLIDE"
+          }
+        ],
+        "ID": "SLIDE",
+        "Description": "Any part of the core, sidewall core, or cuttings that have been prepared and mounted onto a glass slide for analysis.  Examples include petrology and biostratigraphy.",
+        "Code": "Slides",
+        "AttributionAuthority": "Shell",
+        "AttributionPublication": "OSDU Model Donation",
+        "AttributionRevision": "DD-2021",
+        "Source": "Workbook Authoring/SampleType.1.0.0.xlsx; commit SHA c2c2f72c."
+      }
+    }
+  ]
+}

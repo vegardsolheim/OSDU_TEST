@@ -415,3 +415,56 @@ Also known as Data Quality Dimensions. This new reference value type is about th
 |DataRuleDimensionType:1.0.0|OPEN|&rarr; [DataRuleDimensionType.1.0.0.xlsx](../../Published/DataRuleDimensionType.1.0.0.xlsx)|&rarr; [DataRuleDimensionType.1.0.0.json](../../Manifests/reference-data/OPEN/DataRuleDimensionType.1.0.0.json) |
 
 [Back to TOC](#TOC)
+
+# Carbon Capture and Storage
+
+This work-stream introduced the following new reference value lists:
+
+2. [`osdu:wks:reference-data--InSARApplication:1.0.0`](../../Manifests/reference-data/LOCAL/InSARApplication.1.0.0.json)<br>(LOCAL governance)
+3. [`osdu:wks:reference-data--InSARFrequencyBand:1.0.0`](../../Manifests/reference-data/FIXED/InSARFrequencyBand.1.0.0.json)<br>(FIXED governance)
+4. [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../../Manifests/reference-data/LOCAL/InSARImageMode.1.0.0.json)<br>(LOCAL governance)
+5. [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../../Manifests/reference-data/FIXED/InSARPolarisation.1.0.0.json)<br>(FIXED governance)
+6. [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../../Manifests/reference-data/OPEN/InSARProcessingType.1.0.0.json)<br>(OPEN governance)
+7. [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../../Manifests/reference-data/OPEN/SatelliteGeometry.1.0.0.json)<br>(OPEN governance)
+8. [`osdu:wks:reference-data--SatelliteMission:1.0.0`](../../Manifests/reference-data/LOCAL/SatelliteMission.1.0.0.json)<br>(LOCAL governance)
+
+[Back to TOC](#TOC)
+
+# Coring, RockSample, RockSampleAnalysis
+
+The Petrophysics work-stream contributed a number of new reference value lists:
+
+1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](../../Manifests/reference-data/FIXED/ConventionalCoreType.1.0.0.json) _A
+   reference value type for Conventional Cores._<br>(FIXED governance)
+2. [`osdu:wks:reference-data--CorePreservationType:1.0.0`](../../Manifests/reference-data/OPEN/CorePreservationType.1.0.0.json) _The
+   core preservation classification type, such as Wax-sealed, Resin-coated, Cling-wrap, etc._<br>(OPEN governance)
+3. [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) 
+   _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>(OPEN governance)
+4. [`osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) 
+   _The kind of permeability measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
+5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PorosityMeasurementType.1.0.0.json)
+   _The kind of porosity measurement applied in, e.g., routine core analysis._<br>(OPEN governance)
+6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](../../Manifests/reference-data/OPEN/PressureMeasurementType.1.0.0.json) _
+   The enumeration for PressureMeasurement types like Ambient or Overburden._<br>(OPEN governance)
+7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](../../Manifests/reference-data/OPEN/RockSampleType.1.0.0.json) _The classification
+   of rock samples._<br>(OPEN governance)
+8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../../Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json) _The
+   sample orientation direction, which describes the core sample's relationship to the bedding or drilling
+   direction._<br>(FIXED governance)
+9. [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../../Manifests/reference-data/OPEN/SaturationMethodType.1.0.0.json) _The
+   method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._<br>(OPEN governance)
+10. [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../../Manifests/reference-data/FIXED/SidewallCoreType.1.0.0.json) _A reference
+    value type for Sidewall Cores._ <br>(FIXED governance)
+
+[Back to TOC](#TOC)
+
+# Technical Assurance
+
+The revision of technical assurance in M12 provides richer context for acceptable and unacceptable usage. The following  
+
+1. [`osdu:wks:reference-data--WorkflowPersonaType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowPersonaType.1.0.0.json) 
+   _Name of the role or personas that the record is technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
+1. [`osdu:wks:reference-data--WorkflowUsageType:1.0.0`](../../Manifests/reference-data/LOCAL/WorkflowUsageType.1.0.0.json) 
+   _Describes the workflows that the technical assurance value is valid or not valid for._<br>(Currently LOCAL, in M13 or later OPEN)
+
+[Back to TOC](#TOC)
