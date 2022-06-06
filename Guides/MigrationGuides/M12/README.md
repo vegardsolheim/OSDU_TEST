@@ -90,21 +90,6 @@ A new minor version of SeismicAcquisitionSurvey is provided supporting the Verti
 to source and receiver configurations relating to wellbores. Details about the additional properties can be found in 
 this [SeismicAcquisitionSurvey migration page](./SeismicAcquisitionSurvey.1.1.0.md).
 
-## CCS Domian, ProcessedInSAR 
-
-This milestone introduces a work-product-component for ProcessedInSAR measurements: "Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface or ground deformation from satellite radar image data over time"
-
-1. osdu:wks:work-product-component--ProcessedInSAR:1.0.0
-   as the main new entity type
-   
-2. Supported by the following reference value types:
-   -  osdu:wks:reference-data--InSARApplication:1.0.0 (LOCAL governance)
-   -  osdu:wks:reference-data--InSARFrequencyBand:1.0.0 (FIXED governance)
-   -  osdu:wks:reference-data--InSARImageMode:1.0.0 (LOCAL governance)
-   -  osdu:wks:reference-data--InSARPolarisation:1.0.0 (FIXED governance)
-   -  osdu:wks:reference-data--InSARProcessingType:1.0.0 (OPEN governance)
-   -  osdu:wks:reference-data--SatelliteGeometry:1.0.0 (OPEN governance)
-   -  osdu:wks:reference-data--SatelliteMission:1.0.0 (LOCAL governance)
 
 # Links
 
