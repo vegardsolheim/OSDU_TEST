@@ -6,6 +6,7 @@
 # ConnectedDataSourceType [Status: Accepted]
 Reference value for the specific nature of source system, service, application, or other, a given workflow establishes a connection to.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ConnectedDataSourceType:1.0.0`
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook ConnectedDataSourceType.1.0.0.xlsx](../../Proposals/reference-data/ConnectedDataSourceType.1.0.0.xlsx)

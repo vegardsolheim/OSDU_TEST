@@ -6,6 +6,7 @@
 # SecuritySchemeType [Status: Pending]
 A type of security scheme, such as OAuth2, used to generate access credentials to a resource.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SecuritySchemeType:1.0.0`
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SecuritySchemeType.1.0.0.xlsx](../../Proposals/reference-data/SecuritySchemeType.1.0.0.xlsx)

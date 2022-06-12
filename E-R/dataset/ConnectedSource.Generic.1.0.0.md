@@ -6,6 +6,7 @@
 # ConnectedSource.Generic [Status: Pending]
 The dataset linked to a connected source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:1.0.0`
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ConnectedSource.Generic.1.0.0.xlsx](../../Proposals/dataset/ConnectedSource.Generic.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ConnectedSource.Generic.1.0.0.json](../../Authoring/dataset/ConnectedSource.Generic.1.0.0.json)

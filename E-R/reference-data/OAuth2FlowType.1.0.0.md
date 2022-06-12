@@ -6,6 +6,7 @@
 # OAuth2FlowType [Status: Pending]
 Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OAuth2FlowType:1.0.0`
+* Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook OAuth2FlowType.1.0.0.xlsx](../../Proposals/reference-data/OAuth2FlowType.1.0.0.xlsx)
