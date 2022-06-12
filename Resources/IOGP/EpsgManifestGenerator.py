@@ -13,6 +13,7 @@ from EPSG import CoordinateReferenceSystem
 from EPSG import CoordinateTransformation
 from EPSG import PersistableReference
 from EPSG import EsriWkt
+from EsriWktDynamicGenerator import EsriWktDynamicGenerator
 from SphericalBox import SphericalBox2, Point2
 
 
@@ -880,6 +881,8 @@ class EpsgManifestGenerator(object):
     LATEST_VERSION_ID = '{}:'
     LAST_MODIFIED = datetime.datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
     USAGE_REPORT = {'FromCT': 0, 'FromCRS': 0, 'Intersection': 0, 'Identical': 0, 'NoOverlap': 0}
+    CRS = 'crs'
+    CT = 'ct'
 
     def __init__(self):
         parser = argparse.ArgumentParser(
@@ -1542,7 +1545,7 @@ class EpsgManifestGenerator(object):
                 self.units.look_up_id(horizontal_unit_symbol))
             data.coordinate_system.vertical_axis_unit_id = self.__latest_version(
                 self.units.look_up_id(vertical_unit_symbol))
-            data.persistable_reference = self.__create_lb_pr(data.code_space, code)
+            data.persistable_reference = self.__create_lb_pr(data.code_space, code, data.kind)
             if self.__is_this_item_deprecated(code, crs.get('Deprecations'), GeoRepository.CRS):
                 data.inactive_indicator = True
             record = self.__create_manifest_record(self.CRS_KIND, data.id, data)
@@ -1907,7 +1910,7 @@ class EpsgManifestGenerator(object):
             method.name = method_in.get(EpsgManifestGenerator.NAME_KEY)
         return method
 
-    def __create_lb_pr(self, authority: str, code: str) -> Union[str, None]:
+    def __create_lb_pr(self, authority: str, code: str , kind: str) -> Union[str, None]:
         pr = None
         info = self.esri.LOOKUP_CRS.get(code)
         if info is not None:
@@ -1918,6 +1921,15 @@ class EpsgManifestGenerator(object):
                 lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
                                                        auth_code, self.PR_VERSION)
                 pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
+        else:
+            if kind == 'projected':
+                wkt = EsriWktDynamicGenerator.get_esri_for_crs(EpsgManifestGenerator.CRS,GeoRepository.GEO_REPOSITORY_URL_ROOT,code)
+                if wkt is not None:
+                    name = wkt.split(',')[0].split('"')[1].strip('\\')
+                    auth_code = PersistableReference.AuthorityCode(authority, code)
+                    lb = PersistableReference.LateBoundCRS(name, PersistableReference.HorzLateBoundCRSType.LBC, wkt,
+                                                           auth_code, self.PR_VERSION)
+                    pr = json.dumps(lb.to_dict(), sort_keys=True, separators=(',', ':'))
         return pr
 
     def __create_s_trf_pr(self, authority: str, code: str,
@@ -1949,6 +1961,14 @@ class EpsgManifestGenerator(object):
                     auth_code = PersistableReference.AuthorityCode(authority, code)
                     pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
                                                        auth_code, self.PR_VERSION)
+            else:
+                wkt = EsriWktDynamicGenerator.get_esri_for_ct(EpsgManifestGenerator.CT,
+                                                     GeoRepository.GEO_REPOSITORY_URL_ROOT, code)
+                if wkt is not None:
+                    name = wkt.split(',')[0].split('"')[1].strip('\\')
+                    auth_code = PersistableReference.AuthorityCode(authority, code)
+                    pr = PersistableReference.SingleCT(name, PersistableReference.SingleCTType.ST, wkt,
+                                                           auth_code, self.PR_VERSION)
         if pr:
             return json.dumps(pr.to_dict(), sort_keys=True, separators=(',', ':'))
         return None
