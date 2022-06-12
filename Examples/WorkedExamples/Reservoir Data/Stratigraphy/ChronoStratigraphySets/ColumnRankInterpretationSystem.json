@@ -41,7 +41,6 @@
       "namespace-id:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Jurassic:",
       "namespace-id:reference-data--ChronoStratigraphy:Phanerozoic.Mesozoic.Triassic:"
     ],
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "GeoContexts": [
       {

@@ -6,6 +6,7 @@
 # AbstractSpatialLocation [Status: Accepted]
 A geographic object which can be described by a set of points.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractSpatialLocation:1.1.0`
+* Schema status: PUBLISHED
 * **Migration Guide** to schema kind [`osdu:wks:AbstractSpatialLocation:1.1.0`](../../Guides/MigrationGuides/M12/AbstractSpatialLocation.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractSpatialLocation.1.1.0.xlsx](../../Proposals/abstract/AbstractSpatialLocation.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractSpatialLocation.1.1.0.json](../../Authoring/abstract/AbstractSpatialLocation.1.1.0.json)
@@ -39,6 +40,8 @@ A geographic object which can be described by a set of points.
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | SpatialLocation | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialPoint | one |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | SpatialArea | one |  |
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ProjectedBottomHoleLocation | one |  |
+| Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

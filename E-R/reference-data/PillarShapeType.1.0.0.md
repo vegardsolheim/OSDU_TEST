@@ -6,6 +6,7 @@
 # PillarShapeType [Status: Accepted]
 An enumeration of the pillar shape type based on the RESQML model, i.e., vertical, straight, curved.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PillarShapeType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook PillarShapeType.1.0.0.xlsx](../../Proposals/reference-data/PillarShapeType.1.0.0.xlsx)

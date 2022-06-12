@@ -3,6 +3,7 @@ import os
 import re
 import pathlib
 import openpyxl
+import warnings
 import csv
 from typing import Tuple, Union
 from Scripts.Utility import Utility
@@ -133,13 +134,14 @@ class UsageGuide(object):
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
-            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())
+            link_to_next = f'Next Chapter: {self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())}'
+
         elif idx == len(self.base_names) - 1:
             look_for = os.path.basename(self.base_names[idx - 1])
             previous_title, previous_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
-            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title,
-                                                                          pathlib.Path(rel_path).as_posix())
+            link_to_previous = f'Previous Chapter: {self.MD_LINK.format(previous_title, pathlib.Path(rel_path).as_posix())}'
+
             link_to_next = link_to_guide_toc
         else:
             look_for = os.path.basename(self.base_names[idx - 1])
@@ -147,10 +149,11 @@ class UsageGuide(object):
             look_for = os.path.basename(self.base_names[idx + 1])
             next_title, next_md = self.__get_title_and_full_path(headers, look_for)
             rel_path = Utility.get_relative_path(previous_md, os.path.dirname(md_path))
-            link_to_previous = 'Previous Chapter: ' + self.MD_LINK.format(previous_title,
-                                                                          pathlib.Path(rel_path).as_posix())
+            link_to_previous = f'Previous Chapter: {self.MD_LINK.format(previous_title, pathlib.Path(rel_path).as_posix())}'
+
             rel_path = Utility.get_relative_path(next_md, os.path.dirname(md_path))
-            link_to_next = 'Next Chapter: ' + self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())
+            link_to_next = f'Next Chapter: {self.MD_LINK.format(next_title, pathlib.Path(rel_path).as_posix())}'
+
         return link_to_guide_toc, link_to_next, link_to_previous
 
     @staticmethod
@@ -326,7 +329,8 @@ class GlossaryItem(object):
         references = []
         if self.see_also() is not None:
             target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
-            references.append('&rarr; _See also_ ' + UsageGuide.MD_LINK.format(self.see_also(), target) + '.')
+            references.append(f'&rarr; _See also_ {UsageGuide.MD_LINK.format(self.see_also(), target)}.')
+
         if self.related_objects() is not None:
             md_links = []
             for item in self.related_objects().split():
@@ -351,12 +355,15 @@ class Glossary(object):
     MD_KIND_LOOKUP = None
     GLOSSARY_PATH = None
     LINK_TO_INDEX = '<LINK TO INDEX>'
+    GROUP_TYPES = [Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
+                   Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE]
 
     def __init__(self):
         Glossary.MD_KIND_LOOKUP = EntityTypeToMarkdown()
         Glossary.GLOSSARY_PATH = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
         self.glossary_items = self.__read_glossary_xlsx()
         self.glossary_items.extend(self.__read_glossary_csv())
+        self.glossary_items.extend(self.__entity_type_list())
         self.__create_glossary()
 
     def __create_glossary(self):
@@ -381,7 +388,7 @@ class Glossary(object):
         for term in sorted(terms, key=str.casefold):
             if term.upper()[0] != letter:
                 letter = term.upper()[0]
-                toc_line += ' ' + UsageGuide.MD_LINK.format(letter, '#' + letter.lower())
+                toc_line += ' ' + UsageGuide.MD_LINK.format(letter, f'#{letter.lower()}')
                 lines.extend(['', self.LINK_TO_INDEX, '', f'## {letter}', ''])
             indent = '  ' if len(terms[term]) > 1 else ''
             target = '-'.join(ValidateInternalLinks.clean_anchor(term).split())
@@ -431,9 +438,42 @@ class Glossary(object):
                     items.append(GlossaryItem(record))
         return items
 
+    def __entity_type_list(self) -> list:
+        headers = ['Term', 'MappingKind', 'OSDU-Entities', 'Explanation', 'RelatedObjects']
+        items = []
+        for key, js_path in Glossary.MD_KIND_LOOKUP.entity_json.items():
+            gt = os.path.basename(os.path.dirname(js_path))
+            if key[-1:].isalpha() and gt in self.GROUP_TYPES:
+                schema = Utility.load_json(js_path)
+                if description := schema.get(Constants.DESCRIPTION):
+                    if description.startswith(Constants.DEPRECATED):
+                        continue
+                    term = self.__beautify_type_name(key)
+                    item = {headers[0]: term, headers[1]: 'Synonym',
+                            headers[2]: f'OSDU entity type **{key}** in group-type {gt}',
+                            headers[3]: f'Description: _{description.strip()}_',
+                            headers[4]: f'{gt}{Constants.SEPARATOR_UNESCAPED}{key}'}
+                    items.append(GlossaryItem(item))
+        return items
+
+    @staticmethod
+    def __beautify_type_name(text: str) -> str:
+        words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text).split(' ')
+        final = []
+        for word in words:
+            capitalized = True
+            for c in word:
+                capitalized = capitalized and c.capitalize() == c
+            if capitalized:
+                final.append(word)
+            else:
+                final.append(word.title())
+        return ' '.join(final)
+
     def __read_glossary_xlsx(self) -> list:
         items = []
         path = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_XLSX)
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         wb = openpyxl.load_workbook(filename=path, data_only=True)
         if self.SHEET_NAME in wb.sheetnames:
             header = {}
@@ -535,10 +575,10 @@ class ValidateInternalLinks(object):
 
     @staticmethod
     def clean_anchor(anchor: str) -> str:
-        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|`', '', anchor)
+        return re.sub('!|@|#|$|\(|\/|\)|\{|\}|\[|\]|,|\.|;|- |:|_\*\*|\*\*_|\*\*|`', '', anchor)
 
 
 if __name__ == '__main__':
     Glossary()
-    UsageGuide()
     ValidateInternalLinks().validate()
+    UsageGuide()

@@ -93,6 +93,9 @@ abstract class "AbstractWorkProductComponent" <<abstract>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
    "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractMaster" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    class "BasinType" <<reference-data>>
    "Basin" --> "1" "BasinType" : "BasinTypeID"

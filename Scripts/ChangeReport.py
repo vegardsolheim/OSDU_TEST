@@ -10,6 +10,7 @@ from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class ChangeReport(object):
@@ -17,7 +18,6 @@ class ChangeReport(object):
     LOAD_PATH = ['SchemaRegistrationResources', 'shared-schemas', 'osdu']
     LOAD_SEQUENCE = 'load_sequence.1.0.0.json'
     AUTHORITY_VARIABLE = '{{schema-authority}}'
-    SCHEMA_STATUS_PATH = [Constants.GENERATED_FOLDER[0], 'SchemaStatus.json']
     TBL_HEADERS = ['Kind', 'Status', 'Status Local', 'Status Community']
     TBL_SEP = ['----', '----', '----', '----']
     TBL_FMT = '|{}|{}|{}|{}|'
@@ -90,7 +90,8 @@ class ChangeReport(object):
             older = file
             gty = os.path.basename(os.path.dirname(file))
             if gty != last_gty:
-                self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS), self.TBL_FMT.format(*self.TBL_SEP)])
+                self.lines.extend(['', f'# `{gty}` Schemas', '', self.TBL_FMT.format(*self.TBL_HEADERS),
+                                   self.TBL_FMT.format(*self.TBL_SEP)])
 
                 last_gty = gty
             fixed_kind = self.__hyperlinked_kind(e_to_md, kind)
@@ -103,8 +104,9 @@ class ChangeReport(object):
                 self.lines.append(chg_schema)
             else:
                 status_cty = '-'
-                new_schema = self.TBL_FMT.format(fixed_kind, '**New schema**' + sem_version_report,
-                                                 status_loc, status_cty)
+                new_schema = self.TBL_FMT.format(fixed_kind, f'**New schema**{sem_version_report}', status_loc,
+                                                 status_cty)
+
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
         self.__add_summary_changed_and_new(summary_new, summary_chg)
@@ -168,20 +170,20 @@ class ChangeReport(object):
         search_lnk = f'Detailed report of changes _after_ ' \
                      f'[{self.last_upd}](./{self.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
-            if line.startswith(search_hdr) and i + 1 < len(content) and content[i + 1].startswith(search_lnk):
+            if line.startswith(search_hdr) and \
+                    ((i + 1 < len(content) and (content[i + 1].startswith(search_lnk))) or \
+                     (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
         content.extend(
-            ['\n', '\n', search_hdr + '\n', search_lnk + '\n'])  # add a header and link to the new change report
+            ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
     def __load_schema_status(self) -> dict:
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
-        return Utility.load_json(path) if os.path.exists(path) else dict()
+        return SchemaInfo.get_schema_status_dictionary()
 
     def __save_schema_status(self):
-        path = os.path.join(Constants.SCHEMA_ROOT, *self.SCHEMA_STATUS_PATH)
-        Utility.save_json(self.schema_status, path, sort_keys=True)
+        SchemaInfo.save_schema_status_dictionary(self.schema_status)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])

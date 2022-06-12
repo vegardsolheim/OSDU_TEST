@@ -6,6 +6,7 @@
 # AbstractGeoContext 
 A geographic context to an entity. It can be either a reference to a GeoPoliticalEntity, Basin, Field, Play or Prospect.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoContext:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractGeoContext.1.0.0.json](../../Authoring/abstract/AbstractGeoContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoContext.1.0.0.json](../../Generated/abstract/AbstractGeoContext.1.0.0.json)
  

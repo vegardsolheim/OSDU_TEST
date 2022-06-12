@@ -6,6 +6,7 @@
 # DimensionType 
 Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DimensionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema DimensionType.1.0.0.json](../../Authoring/reference-data/DimensionType.1.0.0.json)

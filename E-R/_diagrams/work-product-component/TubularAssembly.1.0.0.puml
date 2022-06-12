@@ -23,14 +23,32 @@ abstract class "Abstraction of WorkProductComponent" <<WorkProductComponent>>
 class "TubularAssembly" <<work-product-component>>
    note top of "TubularAssembly" : Class evaluated\nin this E-R diagram
    abstract class "AbstractWPCGroupType" <<abstract>>
-   class "dataset/AnyObject" <<dataset>>
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
-   class "ArtefactRole" <<reference-data>>
-   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
-   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
+   abstract class "AbstractTechnicalAssurance" <<abstract>>
+   abstract class "AbstractContact" <<abstract>>
+   class "Organisation" <<master-data>>
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
+   abstract class "AbstractMaster" <<abstract>>
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
+   class "QuantitativeAccuracyBand" <<reference-data>>
+   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    class "CoordinateReferenceSystem" <<reference-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
    "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
@@ -52,32 +70,14 @@ class "TubularAssembly" <<work-product-component>>
    "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
    "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   class "QuantitativeAccuracyBand" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   abstract class "AbstractGeoContext" <<abstract>>
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-   abstract class "AbstractMaster" <<abstract>>
-   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
-   class "StandardsOrganisation" <<reference-data>>
-   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
-   class "Organisation" <<master-data>>
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
@@ -98,10 +98,19 @@ class "TubularAssembly" <<work-product-component>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
-   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
+   class "dataset/AnyObject" <<dataset>>
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Datasets[]"
+   class "ArtefactRole" <<reference-data>>
+   "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
+   "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
+   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   abstract class "AbstractSpatialLocation" <<abstract>>
+   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   abstract class "AbstractFeatureCollection" <<abstract>>
+   abstract class "AbstractGeoContext" <<abstract>>
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
    abstract class "AbstractGeoBasinContext" <<abstract>>
    abstract class "AbstractGeoFieldContext" <<abstract>>
    abstract class "AbstractGeoPlayContext" <<abstract>>
@@ -139,6 +148,11 @@ class "TubularAssembly" <<work-product-component>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   class "Rig" <<master-data>>
+   "Well" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
    abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    class "VerticalMeasurementPath" <<reference-data>>
@@ -151,9 +165,11 @@ class "TubularAssembly" <<work-product-component>>
    "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
    "WellboreTrajectory" --> "1" "Wellbore" : "WellboreID"
+   "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -161,12 +177,35 @@ class "TubularAssembly" <<work-product-component>>
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "ProjectedCRSID"
    "WellboreTrajectory" --> "1" "CoordinateReferenceSystem" : "GeographicCRSID"
    "WellboreTrajectory" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
    class "GeologicalFormation" <<reference-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Wellbore" --> "1" "WellRole" : "RoleID"
+   "Wellbore" --> "1" "WellCondition" : "ConditionID"
+   "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
    class "TubularAssembly" <<work-product-component>>
    "TubularAssembly" --> "1" "TubularAssembly" : "ParentAssemblyID"
    class "StringClass" <<reference-data>>

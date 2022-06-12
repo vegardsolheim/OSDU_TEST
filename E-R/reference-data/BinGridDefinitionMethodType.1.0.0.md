@@ -6,6 +6,7 @@
 # BinGridDefinitionMethodType 
 Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BinGridDefinitionMethodType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema BinGridDefinitionMethodType.1.0.0.json](../../Authoring/reference-data/BinGridDefinitionMethodType.1.0.0.json)

@@ -6,6 +6,7 @@
 # SeismicAcquisitionType [Status: Accepted]
 The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SeismicAcquisitionType.1.0.0.xlsx](../../Proposals/reference-data/SeismicAcquisitionType.1.0.0.xlsx)
@@ -131,6 +132,7 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | AcquisitionTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | AcquisitionTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

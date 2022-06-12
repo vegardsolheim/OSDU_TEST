@@ -666,6 +666,27 @@
         "targetEntity": "CoordinateReferenceSystem",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalReferenceEntityID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalReferenceEntityID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalReferenceEntityID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -1131,6 +1152,13 @@
         "targetEntity": "AbstractSpatialLocation.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by": "AbstractMaster.1.1.0"
@@ -1166,6 +1194,13 @@
         "targetEntity": "AbstractSpatialLocation.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ],
     "superseded_by": "AbstractMaster.1.1.0"
@@ -1351,7 +1386,17 @@
     "group": "abstract",
     "inherited_from": [],
     "kind": "osdu:wks:AbstractQualityMetric:1.0.0",
-    "relations": []
+    "relations": [],
+    "superseded_by": "AbstractQualityMetric.1.1.0"
+  },
+  "AbstractQualityMetric.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractQualityMetric",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractQualityMetric:1.1.0",
+    "relations": [],
+    "superseded_by": "AbstractQualityMetric.1.1.0"
   },
   "AbstractReferenceLevel.1.0.0": {
     "dependencies": [],
@@ -1708,6 +1753,29 @@
       }
     ]
   },
+  "AbstractStorageLocation.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractStorageLocation",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractStorageLocation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "StorageFacilityID",
+        "targetEntity": "StorageFacility",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StorageOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractSystemProperties.1.0.0": {
     "dependencies": [
       "AbstractAccessControlList.1.0.0",
@@ -1747,6 +1815,59 @@
         "targetEntity": "AbstractMetaItem.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "AbstractTechnicalAssurance.1.0.0": {
+    "dependencies": [
+      "AbstractContact.1.0.0"
+    ],
+    "entity_name": "AbstractTechnicalAssurance",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractTechnicalAssurance:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "TechnicalAssuranceTypeID",
+        "targetEntity": "TechnicalAssuranceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Reviewers[]",
+        "targetEntity": "AbstractContact.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AcceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowUsage",
+        "targetEntity": "WorkflowUsageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "UnacceptableUsage[].WorkflowPersona",
+        "targetEntity": "WorkflowPersonaType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -1875,7 +1996,9 @@
     ]
   },
   "AbstractWPCGroupType.1.0.0": {
-    "dependencies": [],
+    "dependencies": [
+      "AbstractTechnicalAssurance.1.0.0"
+    ],
     "entity_name": "AbstractWPCGroupType",
     "group": "abstract",
     "inherited_from": [],
@@ -1901,6 +2024,13 @@
         "targetEntity": "AnyObject",
         "targetGroup": "dataset",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -3749,6 +3879,29 @@
       }
     ]
   },
+  "ConventionalCoreType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "ConventionalCoreType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ConventionalCoreType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "CoordinateReferenceSystem.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4015,6 +4168,110 @@
     ],
     "superseded_by": "CoordinateTransformation.1.1.0"
   },
+  "CorePreservationType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "CorePreservationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--CorePreservationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "Coring.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractProjectActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "Coring",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--Coring:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreferredDepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreTypeID",
+        "targetEntity": "ConventionalCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoreTypeID",
+        "targetEntity": "SidewallCoreType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "Currency.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -4164,6 +4421,99 @@
         "cardinality": "1",
         "name": "QualityMetric",
         "targetEntity": "AbstractQualityMetric.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "DataQuality.1.1.0"
+  },
+  "DataQuality.1.1.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractBusinessRule.1.0.0",
+      "AbstractQualityMetric.1.1.0"
+    ],
+    "entity_name": "DataQuality",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--DataQuality:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EvaluatedRecordID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessRules",
+        "targetEntity": "AbstractBusinessRule.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "QualityMetric",
+        "targetEntity": "AbstractQualityMetric.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "DataQuality.1.1.0"
+  },
+  "DataRuleDimensionType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DataRuleDimensionType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DataRuleDimensionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -4386,6 +4736,29 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ETPDataspace.1.0.0": {
+    "dependencies": [
+      "AbstractDataset.1.0.0"
+    ],
+    "entity_name": "ETPDataspace",
+    "group": "dataset",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractDataset:1.0.0",
+        "name": "Dataset"
+      }
+    ],
+    "kind": "osdu:wks:dataset--ETPDataspace:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDataset.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -6660,7 +7033,8 @@
       "AbstractLegalTags.1.0.0",
       "AbstractLegalParentList.1.0.0",
       "AbstractMetaItem.1.0.0",
-      "AbstractCommonResources.1.0.0"
+      "AbstractCommonResources.1.0.0",
+      "AbstractTechnicalAssurance.1.0.0"
     ],
     "entity_name": "GenericWorkProductComponent",
     "group": "manifest",
@@ -6708,6 +7082,13 @@
         "targetEntity": "ArtefactRole",
         "targetGroup": "reference-data",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnicalAssurances[]",
+        "targetEntity": "AbstractTechnicalAssurance.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -7231,6 +7612,29 @@
       }
     ]
   },
+  "GrainDensityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "GrainDensityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "GridConnectionSetRepresentation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -7588,6 +7992,121 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractIjkGridPatch.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "InSARApplication.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARApplication",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARApplication:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "InSARFrequencyBand.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARFrequencyBand",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARFrequencyBand:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "InSARImageMode.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARImageMode",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARImageMode:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "InSARPolarisation.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARPolarisation",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARPolarisation:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "InSARProcessingType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "InSARProcessingType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--InSARProcessingType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -9241,6 +9760,29 @@
       }
     ]
   },
+  "PermeabilityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PermeabilityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PermeabilityMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "PersistedCollection.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -9654,6 +10196,146 @@
       }
     ]
   },
+  "PorosityMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PorosityMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PorosityMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "PressureMeasurementType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "PressureMeasurementType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--PressureMeasurementType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ProcessedInSAR.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0"
+    ],
+    "entity_name": "ProcessedInSAR",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--ProcessedInSAR:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ApplicationID",
+        "targetEntity": "InSARApplication",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SatelliteMissionID",
+        "targetEntity": "SatelliteMission",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FrequencyBandID",
+        "targetEntity": "InSARFrequencyBand",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SatelliteGeometryID",
+        "targetEntity": "SatelliteGeometry",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ImagingModeID",
+        "targetEntity": "InSARImageMode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ServiceCompanyID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProcessingTypeID",
+        "targetEntity": "InSARProcessingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PolarisationID",
+        "targetEntity": "InSARPolarisation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RawInSARID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
   "ProcessingParameterType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -9930,7 +10612,39 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "QualityDataRule.1.1.0"
+  },
+  "QualityDataRule.1.1.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityDataRule",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataRuleDimensionTypeID",
+        "targetEntity": "DataRuleDimensionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "QualityDataRule.1.1.0"
   },
   "QualityDataRuleSet.1.0.0": {
     "dependencies": [],
@@ -9953,7 +10667,46 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "QualityDataRuleSet.2.0.0"
+  },
+  "QualityDataRuleSet.2.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "QualityDataRuleSet",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRuleID",
+        "targetEntity": "QualityDataRule",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "DataRules[].DataRulePurposeClass",
+        "targetEntity": "DataRulePurposeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "QualityDataRuleSet.2.0.0"
   },
   "QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
@@ -10809,6 +11562,254 @@
       }
     ]
   },
+  "RockSample.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractStorageLocation.1.0.0"
+    ],
+    "entity_name": "RockSample",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--RockSample:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ParentSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleTypeID",
+        "targetEntity": "RockSampleType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SampleStorageLocations[]",
+        "targetEntity": "AbstractStorageLocation.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOwnerID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PreservationTypeID",
+        "targetEntity": "CorePreservationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "RockSampleAnalysis.1.0.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWPCActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "RockSampleAnalysis",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      },
+      {
+        "kind": "osdu:wks:AbstractWPCActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CoringID",
+        "targetEntity": "Coring",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RockSampleID",
+        "targetEntity": "RockSample",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DepthShiftsID",
+        "targetEntity": "WellLog",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].Conditions.PressureMeasurementTypeID",
+        "targetEntity": "PressureMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].OtherMeasurements[].UnitOfMeasureID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].OtherMeasurements[].ParameterTypeID",
+        "targetEntity": "ParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].PermeabilityMeasurementTypeID",
+        "targetEntity": "PermeabilityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "RCAMeasurements[].PorosityMeasurementTypeID",
+        "targetEntity": "PorosityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GrainDensityMeasurementTypeID",
+        "targetEntity": "GrainDensityMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SaturationMethodTypeID",
+        "targetEntity": "SaturationMethodType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AnalysisOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SampleOrientationID",
+        "targetEntity": "SampleOrientationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "RockSampleType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "RockSampleType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--RockSampleType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "RockVolumeFeature.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.0.0"
@@ -10822,6 +11823,98 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SampleOrientationType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SampleOrientationType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SampleOrientationType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SatelliteGeometry.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SatelliteGeometry",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SatelliteGeometry:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SatelliteMission.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SatelliteMission",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SatelliteMission:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "SaturationMethodType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SaturationMethodType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SaturationMethodType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -11180,7 +12273,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicAcquisitionSurvey.1.1.0"
+    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
   },
   "SeismicAcquisitionSurvey.1.1.0": {
     "dependencies": [
@@ -11266,7 +12359,115 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicAcquisitionSurvey.1.1.0"
+    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
+  },
+  "SeismicAcquisitionSurvey.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "SeismicAcquisitionSurvey",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.0.0",
+        "name": "Activity"
+      }
+    ],
+    "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicGeometryTypeID",
+        "targetEntity": "SeismicGeometryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "AcquisitionTypeID",
+        "targetEntity": "SeismicAcquisitionType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OperatingEnvironmentID",
+        "targetEntity": "OperatingEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "EnergySourceTypeID",
+        "targetEntity": "SeismicEnergySourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SourceConfigurations[].EnergySourceTypeID",
+        "targetEntity": "SeismicEnergySourceType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "SourceConfigurations[].SourceWellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReceiverConfigurations[].ReceiverTypeID",
+        "targetEntity": "SeismicReceiverType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReceiverConfigurations[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
   },
   "SeismicAcquisitionType.1.0.0": {
     "dependencies": [
@@ -12682,6 +13883,29 @@
       }
     ]
   },
+  "SidewallCoreType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SidewallCoreType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SidewallCoreType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "SpatialGeometryType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -12746,6 +13970,32 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "StorageFacility.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.0.0",
+      "AbstractFacility.1.0.0"
+    ],
+    "entity_name": "StorageFacility",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--StorageFacility:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -14939,7 +16189,106 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "Well.1.1.0"
+  },
+  "Well.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacility.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "Well",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Well:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefaultVerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].allOf",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HistoricalInterests[].InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OutcomeID",
+        "targetEntity": "WellBusinessIntentionOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusSummaryID",
+        "targetEntity": "WellStatusSummary",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "Well.1.1.0"
   },
   "WellActivityPhaseType.1.0.0": {
     "dependencies": [
@@ -15193,6 +16542,98 @@
         "targetEntity": "FluidType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "WellBusinessIntention.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellBusinessIntention",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellBusinessIntention:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellBusinessIntentionOutcome.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellBusinessIntentionOutcome",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellBusinessIntentionOutcome:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellCondition.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellCondition",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellCondition:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellFluidDirection.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellFluidDirection",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellFluidDirection:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -15713,6 +17154,52 @@
       }
     ]
   },
+  "WellProductType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellProductType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellProductType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellRole.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellRole",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellRole:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "WellSiteProductType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -15733,6 +17220,99 @@
         "targetEntity": "AbstractReferenceType.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "WellStatusSummary.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellStatusSummary",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellStatusSummary:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SecondaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TertiaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ShowProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidDirectionID",
+        "targetEntity": "WellFluidDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "LifecyclePhaseID",
+        "targetEntity": "FacilityStateType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlayTypeID",
+        "targetEntity": "PlayType",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -15833,7 +17413,206 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "Wellbore.1.1.0"
+  },
+  "Wellbore.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacility.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0",
+      "AbstractWellboreDrillingReason.1.0.0",
+      "AbstractSpatialLocation.1.1.0"
+    ],
+    "entity_name": "Wellbore",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Wellbore:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].allOf",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "DrillingReasons[]",
+        "targetEntity": "AbstractWellboreDrillingReason.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "KickOffWellbore",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefinitiveTrajectoryID",
+        "targetEntity": "WellboreTrajectory",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TargetFormation",
+        "targetEntity": "GeologicalFormation",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryMaterialID",
+        "targetEntity": "MaterialType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProjectedBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "GeographicBottomHoleLocation",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HistoricalInterests[].InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreTrajectoryTypeID",
+        "targetEntity": "WellboreTrajectoryType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrimaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SecondaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TertiaryProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ShowProductTypeID",
+        "targetEntity": "WellProductType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "FluidDirectionID",
+        "targetEntity": "WellFluidDirection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OutcomeID",
+        "targetEntity": "WellBusinessIntentionOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusSummaryID",
+        "targetEntity": "WellStatusSummary",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by": "Wellbore.1.1.0"
   },
   "WellboreArchitecture.1.0.0": {
     "dependencies": [
@@ -16546,6 +18325,52 @@
         "targetEntity": "LineageRelationshipType",
         "targetGroup": "reference-data",
         "type": "relation"
+      }
+    ]
+  },
+  "WorkflowPersonaType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WorkflowPersonaType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WorkflowPersonaType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WorkflowUsageType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WorkflowUsageType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WorkflowUsageType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   }

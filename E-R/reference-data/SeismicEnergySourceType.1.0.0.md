@@ -6,6 +6,7 @@
 # SeismicEnergySourceType 
 Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicEnergySourceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicEnergySourceType.1.0.0.json](../../Authoring/reference-data/SeismicEnergySourceType.1.0.0.json)
@@ -112,6 +113,8 @@ Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

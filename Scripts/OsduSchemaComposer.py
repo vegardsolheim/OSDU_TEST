@@ -26,6 +26,7 @@ from Scripts.Progress import Progress
 class OsduSchemaComposer(object):
     """Scan proposals, transform them to Authoring schemas then compose them to Generated,
     complete OSDU compliant production schema."""
+    KIND_FMT = '{}:{}:{}:{}.{}.{}'
 
     @staticmethod
     def arguments():
@@ -88,9 +89,9 @@ class OsduSchemaComposer(object):
             self.schema = copy.deepcopy(self.template_schema)
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
-            print('Processing {}'.format(Utility.get_relative_path(target)))
+            print(f'Processing {Utility.get_relative_path(target)}')
             if not self.entity_info.is_ok():
-                Logger.error_abort('Essential properties are missing in the schema: {}'.format(path))
+                Logger.error_abort(f'Essential properties are missing in the schema: {path}')
             if self.__chase_dependencies():
                 if self.__must_treat_as_abstract():
                     self.__customize_abstract()
@@ -122,8 +123,8 @@ class OsduSchemaComposer(object):
                 Progress.increment_schemas()
             else:
                 status = 'Failed:  '
-                Logger.log_error_or_warning('{} {}'.format(status, Utility.get_relative_path(target)))
-            print('{} {}'.format(status, Utility.get_relative_path(target)))
+                Logger.log_error_or_warning(f'{status} {Utility.get_relative_path(target)}')
+            print(f'{status} {Utility.get_relative_path(target)}')
         self.__save_dependencies()
         self.__check_and_record_reference_value_dependencies()
         self.__save_type_repo()
@@ -170,8 +171,8 @@ class OsduSchemaComposer(object):
         grp_type_constant = 'GroupType'
         type_version = pathlib.Path(self.type_repo.get('Type', '')).as_posix().split('/')[-1].replace(
             Constants.JSON_EXTENSION, '')
-        record_kind = '{}:{}:type.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                             type_version.replace('.', ':', 1))
+        record_kind = f"{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:type.{type_version.replace('.', ':', 1)}"
+
         print('\nGenerating {}'.format(Constants.TYPE_MANIFESTS.format(type_version)))
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
@@ -182,7 +183,7 @@ class OsduSchemaComposer(object):
             description = schema.get('description', 'No description provided.')
             group_type, schema_kind = self.__kind_from_entity_file_name(entity, path)
             if schema_kind is None:
-                Logger.log_error_or_warning('Error: unexpected file name {}'.format(path))
+                Logger.log_error_or_warning(f'Error: unexpected file name {path}')
                 continue
             schema_id = schema.get(Constants.D_ID, 'Not specified')
             schema_version = schema.get(Constants.D_SCHEMA, 'http://json-schema.org/draft-07/schema#')
@@ -209,7 +210,7 @@ class OsduSchemaComposer(object):
                                          'Name'])
         manifest = {Constants.SYS_KIND: 'osdu:wks:Manifest:1.0.0', Constants.MANIFEST_REF_DATA: self.type_manifests}
         Utility.save_json(manifest, path)
-        print('Generated {}'.format(path))
+        print(f'Generated {path}')
 
     def __customize_type_record(self, schema: dict, data_record: dict,
                                 governance_model: str, governance_authorities: list):
@@ -217,17 +218,14 @@ class OsduSchemaComposer(object):
         natural_keys = []
         self.__extract_natural_keys(schema, natural_keys_dict)
         if natural_keys_dict:
-            for key in sorted(natural_keys_dict.keys()):
-                natural_keys.append(natural_keys_dict[key])
+            natural_keys.extend(natural_keys_dict[key] for key in sorted(natural_keys_dict.keys()))
+
         self.__customize_governance_authorities(governance_authorities)
         if natural_keys:
             data_record['NaturalKeys'] = natural_keys
         if governance_model != '' and (
-                (
-                        Constants.is_schema_a_reference_data_type(schema)
-                        or governance_model != 'LOCAL'
-                )
-        ):
+                Constants.is_schema_a_reference_data_type(schema)
+                or governance_model != 'LOCAL'):
             data_record['GovernanceModel'] = governance_model
 
     @staticmethod
@@ -237,8 +235,7 @@ class OsduSchemaComposer(object):
             parts.append(entity_info.group_type)
         parts.append(entity_info.entity_type)
         entity_type = Constants.SEPARATOR_UNESCAPED.join(parts)
-
-        return '{}:{}:{}:{}.{}.{}'.format(
+        return OsduSchemaComposer.KIND_FMT.format(
             Constants.DEFAULT_KIND_AUTHORITY,
             Constants.WKS,
             entity_type,
@@ -261,8 +258,8 @@ class OsduSchemaComposer(object):
             group_type = 'None'
         entity_type_parts.append(entity)
         entity_type = Constants.SEPARATOR_UNESCAPED.join(entity_type_parts)
-        schema_kind = '{}:{}:{}:{}.{}.{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
-                                                 entity_type, fnp[-4], fnp[-3], fnp[-2])
+        schema_kind = OsduSchemaComposer.KIND_FMT.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS,
+                                                         entity_type, fnp[-4], fnp[-3], fnp[-2])
         return group_type, schema_kind
 
     @staticmethod
@@ -310,14 +307,15 @@ class OsduSchemaComposer(object):
             if path is not None:
                 n_schema = Utility.load_json(path)
             else:
-                Logger.log_error_or_warning('Error: could not resolve schema reference {}'.format(schema_id))
+                Logger.log_error_or_warning(f'Error: could not resolve schema reference {schema_id}')
+
                 return
         self.__extract_natural_keys(n_schema, natural_keys, nested_path)
 
     @staticmethod
     def __make_manifest(record, record_kind):
-        type_id = '{}:type{}Type:{}'.format(Constants.MANIFEST_SRN_NAMESPACE, Constants.SEPARATOR_UNESCAPED,
-                                            record['Name'])
+        type_id = f"{Constants.MANIFEST_SRN_NAMESPACE}:type{Constants.SEPARATOR_UNESCAPED}Type:{record['Name']}"
+
         return {
             Constants.SYS_ID: type_id,
             Constants.SYS_KIND: record_kind,
@@ -360,8 +358,7 @@ class OsduSchemaComposer(object):
 
         for entity, item in self.entity_dependencies.items():
             name = Constants.entity_name_from_entity_version(entity)
-            versions = names.get(name, [])
-            if versions:
+            if versions := names.get(name, []):
                 latest = versions[0]
                 item[Constants.SUPERSEDED_BY] = latest
 
@@ -389,7 +386,7 @@ class OsduSchemaComposer(object):
         if Constants.skip_this(self.entity_info.entity_version()) or \
                 self.entity_info.entity_type.startswith(Constants.PROPOSAL_TEMPLATE.split('.')[0]):
             return True
-        my_dependencies = list()
+        my_dependencies = []
         my_relations = []
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
@@ -401,7 +398,8 @@ class OsduSchemaComposer(object):
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
-                Logger.log_error_or_warning('Error: referencing a non existing schema fragment: {}'.format(dep))
+                Logger.log_error_or_warning(f'Error: referencing a non existing schema fragment: {dep}')
+
                 return False
         return True
 
@@ -638,6 +636,10 @@ class OsduSchemaComposer(object):
             f = re.compile(pattern)
             n_matches = 0
             n_mismatches = 0
+            if ex := value.get(Constants.EXAMPLE):
+                matches = f.search(str(ex))
+                if matches:
+                    n_matches += 1
             for ex in self.example_matches:
                 matches = f.search(ex)
                 if matches:
@@ -645,7 +647,7 @@ class OsduSchemaComposer(object):
                 else:
                     n_mismatches += 1
             if n_mismatches == 0 or n_matches == 0:
-                Logger.log_error_or_warning('Warning: no examples matching this pattern: {}'.format(pattern))
+                Logger.log_error_or_warning(f'Warning: no examples matching this pattern: {pattern}')
 
     def __test_derived_properties(self):
         derived_properties = DerivedPropertiesAndRelationships()
@@ -790,6 +792,8 @@ class OsduSchemaComposer(object):
             if Constants.PATTERN in schema:
                 pattern = schema[Constants.PATTERN]
                 patterns[pattern] = {'old': pattern}
+                if example := schema.get(Constants.EXAMPLE):
+                    patterns[pattern][Constants.EXAMPLE] = example
             else:
                 for key, value in schema.items():
                     OsduSchemaComposer.__find_patterns(value, patterns)

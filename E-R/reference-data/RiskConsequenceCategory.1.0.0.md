@@ -6,6 +6,7 @@
 # RiskConsequenceCategory [Status: Accepted]
 Consequence category of the risk for possible effects on Asset, Business & Reputation, Environment, Health & Safety…
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskConsequenceCategory:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook RiskConsequenceCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskConsequenceCategory.1.0.0.xlsx)

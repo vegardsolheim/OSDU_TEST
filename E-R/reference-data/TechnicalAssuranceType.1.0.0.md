@@ -6,6 +6,7 @@
 # TechnicalAssuranceType [Status: Accepted]
 The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnicalAssuranceType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook TechnicalAssuranceType.1.0.0.xlsx](../../Proposals/reference-data/TechnicalAssuranceType.1.0.0.xlsx)
@@ -118,6 +119,9 @@ The reference value type describing a record's overall suitability for general b
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractCommonResources.1.0.0](../abstract/AbstractCommonResources.1.0.0.md) | TechnicalAssuranceID | one |  |
+| Referred to by | [AbstractMaster.1.0.0](../abstract/AbstractMaster.1.0.0.md) | TechnicalAssuranceTypeID | one |  |
+| Referred to by | [AbstractMaster.1.1.0](../abstract/AbstractMaster.1.1.0.md) | TechnicalAssuranceTypeID | one |  |
+| Referred to by | [AbstractTechnicalAssurance.1.0.0](../abstract/AbstractTechnicalAssurance.1.0.0.md) | TechnicalAssuranceTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

@@ -89,6 +89,9 @@ abstract class "AbstractFacilityOperator" <<abstract>>
    class "SpatialGeometryType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
    "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractMaster" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    class "GeoPoliticalEntityType" <<reference-data>>
    "GeoPoliticalEntity" --> "1" "GeoPoliticalEntityType" : "GeoPoliticalEntityTypeID"
    "GeoPoliticalEntityType" *-- "1" "AbstractReferenceType" : "allOf"

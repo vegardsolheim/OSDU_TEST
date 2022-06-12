@@ -20,6 +20,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.WorkedExamples import WorkedExamples
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class ErAnalyzerArguments(object):
@@ -108,6 +109,7 @@ class ErAnalyzer(object):
             IndexerHintsReport.reset()
             VirtualPropertiesReport.reset()
             MigrationGuideInventory.reset()
+            SchemaInfo.reset()
             Report.ENTITY_TYPE_TO_MD = EntityTypeToMarkdown()
             workbook_reader = ReferenceValueManifestReader(self.pub_proposed_priority)
             for entity in entities:

@@ -6,6 +6,7 @@
 # SurveyToolType [Status: Accepted]
 Standardized Type of survey tool used. The content is generally derived from the ISCWSA Set of Generic Tool Codes.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SurveyToolType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: ISCWSA
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SurveyToolType.1.0.0.xlsx](../../Proposals/reference-data/SurveyToolType.1.0.0.xlsx)

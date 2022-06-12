@@ -6,6 +6,7 @@
 # SeismicReceiverType [Status: Accepted]
 A catalog member defining a receiver type in seismic data acquisition.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicReceiverType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook SeismicReceiverType.1.0.0.xlsx](../../Proposals/reference-data/SeismicReceiverType.1.0.0.xlsx)
@@ -122,6 +123,7 @@ A catalog member defining a receiver type in seismic data acquisition.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | ReceiverConfigurations[].ReceiverTypeID | many (as array) |  |
+| Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].ReceiverTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

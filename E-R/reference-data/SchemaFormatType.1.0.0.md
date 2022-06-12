@@ -6,6 +6,7 @@
 # SchemaFormatType 
 Used to describe the type of schema formats.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SchemaFormatType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SchemaFormatType.1.0.0.json](../../Authoring/reference-data/SchemaFormatType.1.0.0.json)

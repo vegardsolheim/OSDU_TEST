@@ -6,6 +6,7 @@
 # SeismicWaveType 
 The observed wave mode type in this trace data set (P, Sv, etc).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicWaveType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicWaveType.1.0.0.json](../../Authoring/reference-data/SeismicWaveType.1.0.0.json)

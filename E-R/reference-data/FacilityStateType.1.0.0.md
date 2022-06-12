@@ -3,11 +3,13 @@
 
 [[_TOC_]]
 
-# FacilityStateType 
-A general classification of the functional capability of a constructed object at a point in time.
+# FacilityStateType [Status: Accepted]
+Life Cycle [Facility State Type] is a set of major phases that are significant to regulators and/or business stakeholders. Life Cycle may apply to a well or its components [or other facility].
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityStateType:1.0.0`
-* Governance Authorities: None
-* Reference value type, governance model: LOCAL
+* Schema status: PUBLISHED
+* Governance Authorities: PPDM
+* Reference value type, governance model: OPEN
+* Link to &rarr; [Proposal workbook FacilityStateType.1.0.0.xlsx](../../Proposals/reference-data/FacilityStateType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema FacilityStateType.1.0.0.json](../../Authoring/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Generated Schema FacilityStateType.1.0.0.json](../../Generated/reference-data/FacilityStateType.1.0.0.json)
 * Link to &rarr; [Example Record FacilityStateType.1.0.0.json](../../Examples/reference-data/FacilityStateType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -74,7 +76,16 @@ A general classification of the functional capability of a constructed object at
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of FacilityStateType Data Properties, Section ExtensionProperties
+## 4. Table of FacilityStateType Data Properties, Section IndividualProperties
+
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## 5. Table of FacilityStateType Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -86,17 +97,17 @@ A general classification of the functional capability of a constructed object at
 # Reference Values for FacilityStateType.1.0.0
 
 * Status: Published
-* Governance: LOCAL
+* Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--FacilityStateType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|The phase of the Life Cycle when the well [or facility] is permanently incapable of performing any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Closing|Closing|Closing|The set of activities of the Life Cycle to make the well or [other facility] permanently incapable of any Role.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Constructing|Constructing|Constructing|The approved activities of the Life Cycle prior to operation.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Operating|Operating|Operating|The activities of the Life Cycle while the well [or facility] is capable of performing its intended Role. It includes periods where it is temporarily shut in [not active.]|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Planning|Planning|Planning|All the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM Well Status and Classification|https://ppdm.org/|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Closed|Closed|Closed|Closed is the phase of the Life Cycle when the well  or component [or other facility] is permanently incapable of performing any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Closing|Closing|Closing|Closing is the set of activities of the Life Cycle to make the well or component [or other facility] permanently incapable of any Role.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Constructing|Constructing|Constructing|Constructing is the approved activities of the Life Cycle prior to operation.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Operating|Operating|Operating|Operating is the activities of the Life Cycle while the well or component [or other facility] is capable of performing its intended Role. It includes periods where the well is temporarily shut in.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
+|Planning|Planning|Planning|Planning is all the activities of the Life Cycle before construction has commenced. It includes designing a well [or other facility] and obtaining management and regulatory approvals.|PPDM WSC v3|https://ppdm.org/ppdm/PPDM/IPDS/Well_Status_Classification/Well_Status_Facets/PPDM/Member/WellStatus/Well_Status_Facets.aspx|Workbook Published/FacilityStateType.1.0.0.xlsx; commit SHA f15fa6a4.|2022-04-27T12:05:47+02:00|
 
 
  
@@ -111,6 +122,7 @@ A general classification of the functional capability of a constructed object at
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | LifecyclePhaseID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

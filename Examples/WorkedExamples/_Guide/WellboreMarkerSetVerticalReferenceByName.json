@@ -4,7 +4,9 @@
   "data": {
     "WellboreID": "partition-id:master-data--Wellbore:AB1234-1:",
     "VerticalMeasurement": {
-      "VerticalReferenceID": "KB-Reentry"
+      "VerticalReferenceID": "KB-Reentry",
+      "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:AB1234-1:",
+      "VerticalMeasurement": 0
     },
     "Markers": [
       {
@@ -28,7 +30,8 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.3048,\"c\":1.0,\"d\":0.0},\"symbol\":\"ft\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "propertyNames": [
-        "Markers[].MarkerMeasuredDepth"
+        "Markers[].MarkerMeasuredDepth",
+        "VerticalMeasurement.VerticalMeasurement"
       ]
     }
   ]

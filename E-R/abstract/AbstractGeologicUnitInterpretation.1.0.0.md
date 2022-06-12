@@ -6,6 +6,7 @@
 # AbstractGeologicUnitInterpretation [Status: Accepted]
 Common properties for entities describing an opinion of a volume-based geologic feature or unit.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeologicUnitInterpretation:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractGeologicUnitInterpretation.1.0.0.xlsx](../../Proposals/abstract/AbstractGeologicUnitInterpretation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Authoring/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeologicUnitInterpretation.1.0.0.json](../../Generated/abstract/AbstractGeologicUnitInterpretation.1.0.0.json)

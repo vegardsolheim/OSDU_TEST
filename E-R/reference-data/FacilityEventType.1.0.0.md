@@ -6,6 +6,7 @@
 # FacilityEventType 
 Used to describe the type of facility events.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FacilityEventType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema FacilityEventType.1.0.0.json](../../Authoring/reference-data/FacilityEventType.1.0.0.json)

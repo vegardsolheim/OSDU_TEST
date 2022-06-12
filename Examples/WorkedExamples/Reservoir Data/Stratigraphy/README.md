@@ -125,7 +125,6 @@ with the intention to create a columns of non-overlapping intervals. Typically, 
 ```json
 {
   "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "Name": "R\u00f8dby",
     "LithologyTypeID": "partition-id:reference-data--LithologyType:sand:",

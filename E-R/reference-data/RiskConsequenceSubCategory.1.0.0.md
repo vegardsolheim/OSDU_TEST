@@ -6,6 +6,7 @@
 # RiskConsequenceSubCategory [Status: Accepted]
 References the consequence sub-category of the risk. Possible effects arising were a risk event to occur.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskConsequenceSubCategory:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook RiskConsequenceSubCategory.1.0.0.xlsx](../../Proposals/reference-data/RiskConsequenceSubCategory.1.0.0.xlsx)

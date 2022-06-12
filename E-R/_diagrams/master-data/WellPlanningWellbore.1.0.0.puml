@@ -34,10 +34,30 @@ class "WellPlanningWellbore" <<master-data>>
    class "ArtefactRole" <<reference-data>>
    "AbstractWPCGroupType" --> "*" "ArtefactRole" : "Artefacts[].RoleID"
    "AbstractWPCGroupType" --> "*" "dataset/AnyObject" : "Artefacts[].ResourceID"
-   abstract class "AbstractWorkProductComponent" <<abstract>>
-   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   abstract class "AbstractTechnicalAssurance" <<abstract>>
+   "AbstractWPCGroupType" *-- "*" "AbstractTechnicalAssurance" : "TechnicalAssurances[]"
+   abstract class "AbstractContact" <<abstract>>
+   "AbstractTechnicalAssurance" *-- "*" "AbstractContact" : "Reviewers[]"
+   class "Organisation" <<master-data>>
+   "AbstractContact" --> "1" "Organisation" : "OrganisationID"
+   abstract class "AbstractMaster" <<abstract>>
+   "Organisation" *-- "1" "AbstractMaster" : "allOf"
+   abstract class "AbstractAliasNames" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
+   class "StandardsOrganisation" <<reference-data>>
+   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
+   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
+   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
+   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
+   abstract class "AbstractGeoContext" <<abstract>>
+   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   abstract class "AbstractGeoPoliticalContext" <<abstract>>
+   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
+   class "GeoPoliticalEntity" <<master-data>>
+   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
+   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
    abstract class "AbstractSpatialLocation" <<abstract>>
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    class "QuantitativeAccuracyBand" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
@@ -64,29 +84,13 @@ class "WellPlanningWellbore" <<master-data>>
    "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
    "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
    "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   abstract class "AbstractGeoContext" <<abstract>>
-   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
-   abstract class "AbstractGeoPoliticalContext" <<abstract>>
-   "AbstractGeoContext" *-- "1" "AbstractGeoPoliticalContext" : "oneOf"
-   class "GeoPoliticalEntity" <<master-data>>
-   "AbstractGeoPoliticalContext" --> "1" "GeoPoliticalEntity" : "GeoPoliticalEntityID"
-   abstract class "AbstractMaster" <<abstract>>
-   "GeoPoliticalEntity" *-- "1" "AbstractMaster" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractMaster" *-- "*" "AbstractAliasNames" : "NameAliases[]"
-   class "StandardsOrganisation" <<reference-data>>
-   "AbstractAliasNames" --> "1" "StandardsOrganisation" : "DefinitionOrganisationID"
-   class "Organisation" <<master-data>>
-   "AbstractAliasNames" --> "1" "Organisation" : "DefinitionOrganisationID"
-   "Organisation" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
+   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
+   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
    abstract class "AbstractGeoBasinContext" <<abstract>>
    "AbstractGeoContext" *-- "1" "AbstractGeoBasinContext" : "oneOf"
    class "Basin" <<master-data>>
    "AbstractGeoBasinContext" --> "1" "Basin" : "BasinID"
    "Basin" *-- "1" "AbstractMaster" : "allOf"
-   "AbstractMaster" *-- "1" "AbstractSpatialLocation" : "SpatialLocation"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    "Basin" --> "1" "Basin" : "ParentBasinID"
    abstract class "AbstractGeoFieldContext" <<abstract>>
@@ -107,10 +111,11 @@ class "WellPlanningWellbore" <<master-data>>
    "AbstractGeoProspectContext" --> "1" "Prospect" : "ProspectID"
    "Prospect" *-- "1" "AbstractMaster" : "allOf"
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
-   "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
-   "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   "GeoPoliticalEntity" *-- "*" "AbstractAliasNames" : "GeoPoliticalEntityNameAliases[]"
-   "GeoPoliticalEntity" --> "1" "GeoPoliticalEntity" : "ParentGeoPoliticalEntityID"
+   abstract class "AbstractWorkProductComponent" <<abstract>>
+   "WellboreTrajectory" *-- "1" "AbstractWorkProductComponent" : "allOf"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
+   "AbstractWorkProductComponent" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
+   "AbstractWorkProductComponent" *-- "*" "AbstractGeoContext" : "GeoContexts[]"
    class "any-group-type/AnyObject" <<any-group-type>>
    "AbstractWorkProductComponent" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
    "WellboreTrajectory" --> "1" "Organisation" : "ServiceCompanyID"
@@ -140,10 +145,34 @@ class "WellPlanningWellbore" <<master-data>>
    "Well" *-- "1" "AbstractMaster" : "allOf"
    "Well" *-- "1" "AbstractFacility" : "allOf"
    "Well" --> "1" "CoordinateReferenceSystem" : "DefaultVerticalCRSID"
+   class "Rig" <<master-data>>
+   "Well" --> "1" "Rig" : "RigID"
+   "Rig" *-- "1" "AbstractMaster" : "allOf"
+   "Rig" *-- "1" "AbstractFacility" : "allOf"
+   "Rig" --> "1" "Organisation" : "OwnerID"
    "Well" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
    "AbstractFacilityVerticalMeasurement" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Wellbore" : "VerticalReferenceEntityID"
+   "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Well" : "VerticalReferenceEntityID"
+   class "WellBusinessIntention" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   class "WellRole" <<reference-data>>
+   "Well" --> "1" "WellRole" : "RoleID"
+   class "WellCondition" <<reference-data>>
+   "Well" --> "1" "WellCondition" : "ConditionID"
+   class "WellBusinessIntentionOutcome" <<reference-data>>
+   "Well" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   class "WellStatusSummary" <<reference-data>>
+   "Well" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   class "WellFluidDirection" <<reference-data>>
+   "WellStatusSummary" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "WellStatusSummary" --> "1" "WellRole" : "RoleID"
+   "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
+   "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
    "Wellbore" --> "1" "Wellbore" : "KickOffWellbore"
@@ -157,6 +186,12 @@ class "WellPlanningWellbore" <<master-data>>
    "Wellbore" --> "1" "GeologicalFormation" : "TargetFormation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "ProjectedBottomHoleLocation"
    "Wellbore" *-- "1" "AbstractSpatialLocation" : "GeographicBottomHoleLocation"
+   "Wellbore" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Wellbore" --> "1" "WellRole" : "RoleID"
+   "Wellbore" --> "1" "WellCondition" : "ConditionID"
+   "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
+   "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
+   "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
    "WellPlanningWellbore" --> "1" "Wellbore" : "[Side-Car relationship via]\nWellboreID"
    class "WellPlanningWell" <<master-data>>
    "WellPlanningWellbore" --> "1" "WellPlanningWell" : "WellPlanningWellID"

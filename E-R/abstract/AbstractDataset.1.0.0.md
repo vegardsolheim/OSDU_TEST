@@ -6,6 +6,7 @@
 # AbstractDataset [Status: Accepted]
 Schema fragment holding properties common for all datasets.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDataset:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractDataset.1.0.0.xlsx](../../Proposals/abstract/AbstractDataset.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractDataset.1.0.0.json](../../Authoring/abstract/AbstractDataset.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractDataset.1.0.0.json](../../Generated/abstract/AbstractDataset.1.0.0.json)
@@ -32,7 +33,7 @@ Schema fragment holding properties common for all datasets.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Included by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | allOf | one |  |
+| Included by | [ETPDataspace.1.0.0](../dataset/ETPDataspace.1.0.0.md) | allOf | one |  |
 | Included by | [File.CompressedVectorHeaders.1.0.0](../dataset/File.CompressedVectorHeaders.1.0.0.md) | allOf | one |  |
 | Included by | [File.Generic.1.0.0](../dataset/File.Generic.1.0.0.md) | allOf | one |  |
 | Included by | [File.GeoJSON.1.0.0](../dataset/File.GeoJSON.1.0.0.md) | allOf | one |  |

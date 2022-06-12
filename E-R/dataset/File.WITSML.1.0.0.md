@@ -6,6 +6,7 @@
 # File.WITSML [Status: Accepted]
 Schema describing a WITSML file resource.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.WITSML:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.WITSML.1.0.0.xlsx](../../Proposals/dataset/File.WITSML.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema File.WITSML.1.0.0.json](../../Authoring/dataset/File.WITSML.1.0.0.json)

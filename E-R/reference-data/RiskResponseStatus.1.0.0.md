@@ -6,6 +6,7 @@
 # RiskResponseStatus [Status: Accepted]
 Describes the status of the action such as In progress, done, cancelled…
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskResponseStatus:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook RiskResponseStatus.1.0.0.xlsx](../../Proposals/reference-data/RiskResponseStatus.1.0.0.xlsx)

@@ -7,6 +7,7 @@
 DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.
 * **_Warning: Stop using this entity._**
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--MaterialType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema MaterialType.1.0.0.json](../../Authoring/reference-data/MaterialType.1.0.0.json)
@@ -156,6 +157,7 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentMaterialTypeID | one |  |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | PrimaryMaterialID | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | PrimaryMaterialID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

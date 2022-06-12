@@ -6,6 +6,7 @@
 # TubularComponentType 
 Specifies the types of components that can be used in a tubular string. These are used to specify the type of component and multiple components are used to define a tubular string (Tubular).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0.json](../../Authoring/reference-data/TubularComponentType.1.0.0.json)

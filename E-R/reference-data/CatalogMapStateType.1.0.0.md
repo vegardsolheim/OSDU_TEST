@@ -6,6 +6,7 @@
 # CatalogMapStateType [Status: Accepted]
 A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--CatalogMapStateType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook CatalogMapStateType.1.0.0.xlsx](../../Proposals/reference-data/CatalogMapStateType.1.0.0.xlsx)

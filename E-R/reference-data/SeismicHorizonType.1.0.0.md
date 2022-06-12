@@ -6,6 +6,7 @@
 # SeismicHorizonType 
 Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicHorizonType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema SeismicHorizonType.1.0.0.json](../../Authoring/reference-data/SeismicHorizonType.1.0.0.json)

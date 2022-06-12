@@ -6,6 +6,7 @@
 # ExternalUnitOfMeasure [Status: Accepted]
 A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ExternalUnitOfMeasure:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Proposal workbook ExternalUnitOfMeasure.1.0.0.xlsx](../../Proposals/reference-data/ExternalUnitOfMeasure.1.0.0.xlsx)

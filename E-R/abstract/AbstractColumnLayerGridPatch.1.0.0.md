@@ -6,6 +6,7 @@
 # AbstractColumnLayerGridPatch [Status: Accepted]
 The group of elements which all column grid layers (ijk or unstructured) contain
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnLayerGridPatch:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractColumnLayerGridPatch.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnLayerGridPatch.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractColumnLayerGridPatch.1.0.0.json](../../Authoring/abstract/AbstractColumnLayerGridPatch.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractColumnLayerGridPatch.1.0.0.json](../../Generated/abstract/AbstractColumnLayerGridPatch.1.0.0.json)

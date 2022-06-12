@@ -50,7 +50,6 @@
     "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
-    "TechnicalAssuranceID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellPlanningWellID": "namespace:master-data--WellPlanningWell:SomeUniqueWellPlanningWellID:",
     "SurveyProgramIDs": [
@@ -73,6 +72,7 @@
       "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
       "VerticalReferenceID": "Example VerticalReferenceID",
+      "VerticalReferenceEntityID": "namespace:master-data--Rig:SomeUniqueRigID:",
       "VerticalMeasurementDescription": "Example VerticalMeasurementDescription"
     },
     "ExtensionProperties": {}

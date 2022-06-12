@@ -6,6 +6,7 @@
 # VerticalMeasurementPath 
 The type of vertical distance of a point in a well relative to a defined reference point.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--VerticalMeasurementPath:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
@@ -93,9 +94,9 @@ The type of vertical distance of a point in a well relative to a defined referen
 
 |`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|ELEV|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MD|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|TVD|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|ELEV|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
+|MD|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
+|TVD|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
 
 
  

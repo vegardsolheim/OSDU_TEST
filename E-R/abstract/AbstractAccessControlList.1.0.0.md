@@ -6,6 +6,7 @@
 # Access Control List 
 The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAccessControlList:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractAccessControlList.1.0.0.json](../../Authoring/abstract/AbstractAccessControlList.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractAccessControlList.1.0.0.json](../../Generated/abstract/AbstractAccessControlList.1.0.0.json)
  

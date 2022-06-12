@@ -1,8 +1,10 @@
-# Time Depth Curves
-
 [[_TOC_]]
 
-# Time-Depth  Curve Definitions
+# Time Depth Curves and VSP
+
+## Time Depth Curves
+
+### Time-Depth Curve Definitions
 
 - **TZ curve**  : A simple time to depth relationship used for conversions of well data (depth) to time  (seismic)
   domain. They also form inputs to velocity models time to depth conversions by providing well calibration points.
@@ -11,13 +13,16 @@
 - **Units**: Time can be measured in milliseconds, seconds, or microseconds and can represent one-way or two-way times.
   Depths are in feet/inches, or meters/centimeters.
 
-# Travel Time representations in a TZ curve
+### Travel Time representations in a TZ curve
+
+In OSDU checkshots, time-depth curves are represented as 
+[WellLog](../../../E-R/work-product-component/WellLog.1.2.0.md).
 
 ![TZ_types.png](Illustrations/TZ_types.PNG)
 
-# User Stories
+### User Stories
 
-## Data Manager
+#### Data Manager
 
 - Load TZ curve history including
 - Data used in derivation
@@ -26,7 +31,7 @@
 - Resampled or irregular sampling
 - Drift curve values and travel time representation
 
-## User
+#### User
 
 - Search wells with TZ curves, checkshots
 - Deliver the following:
@@ -37,7 +42,7 @@
 - TZ curve datums
 - Smoothed or raw curved
 
-# TZ Curve Properties
+### TZ Curve Properties
 
 - TZ curves are derived from check shot or VSP data, or from integrated sonic logs
 - Check shot data generally has a very sparse and irregular vertical sampling
@@ -55,7 +60,7 @@
   location.
 - It is important to understand what the curve is representing.
 
-# Time Depth Curve Resampled and Smoothed
+### Time Depth Curve Resampled and Smoothed
 
 The original and smoothed/resampled curve are compared:
 
@@ -63,9 +68,140 @@ The original and smoothed/resampled curve are compared:
 
 The smoothed curve is constrained to a misfit of 4 ms.
 
-# Time-Depth curve  Manifests
+### Time-Depth Curve Manifest Examples
 
 - The original manifest contains the checkshot times in curve "OWT" (one-way time). The IsRegular flag is false.
   - [load_log.1.1.0_NPD-2105.json](manifests/load_log.1.1.0_NPD-2105.json) .
 - The resampled and smoothed curve manifest has the IsRegular flag set true, and has the SamplingIncrement set to 20.
   - [load_log.1.1.0_NPD-2105_resamp.json](manifests/load_log.1.1.0_NPD-2105_resamp.json)
+
+## Vertical Seismic Profiles (VSP)
+
+Vertical Seismic Profiles, or VSPs, initially referred to seismic recordings in which the source was on the surface, and
+receivers were in a borehole. The recorded seismic traces, containing both direct arrivals and reflections, have both a
+time axis and a depth axis. They can be used to accurately identify the depths of reflectors seen in surface seismic
+data. The types of source-receiver geometries have evolved, now including the types identified below.
+
+### VSP Types Illustration
+
+![VSP Types](Illustrations/VSP_Types.PNG)
+
+- The conventional VSP has surface sources and downhole receivers.  Receivers are often multi-component.
+- There may be multiple sources at the surface.
+- The well to well is another option, often used for tomography.
+- Source arrays may be single, multiple, or spatial.
+- The drill bit can be the source, with receivers at the surface.
+- Microseismic uses receivers at the surface or in a borehole to record wave-fields produced by hydraulic fracturing.
+- Distributed Acoustic Sensing, DAS, uses continuous sensing from downhole fiber-optic cable.
+
+### User Stories
+
+#### Data Manager
+
+- Load VSP trace data in all formats in which data is received, e.g., SEG-Y, others
+- Geometry, sources, receivers
+- Store processing history and processed volumes
+- Ingest metadata as needed for search
+- Link VSP to well
+- Store extracted data, checkshots, T-Z, velocity, [see above](#travel-time-representations-in-a-tz-curve)
+
+#### User Requirements
+
+Search and Deliver
+- Wells with VSPs
+- All components of multi-component VSP
+- All VSPs within a seismic survey area
+- VSP and processing products including T-Z curves, VSP extracted trace, VSP stacks
+- Find All VSPs within survey area
+
+### VSP Model Illustration
+
+![VSP Seismic Model](Illustrations/VSP-Seismic-Model.png)
+
+Adding support for VSPs to the current seismic data model required these additions to 
+[SeismicAcquisitionSurvey:1.2.0](../../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md).
+
+- Source configuration array
+  - SourceWellboreID
+  - SourceArrayMinDepth
+  - SourceArrayMaxDepth
+- Receiver configuration array
+  - WellboreID
+  - WellboreReceiverMinDepth
+  - WellboreReceiverMaxDepth
+
+There are no changes to [SeismicTraceData](../../../E-R/work-product-component/SeismicTraceData.1.1.0.md).
+
+SeismicFieldNavigation can accommodate the navigation files containing source and receiver locations in formats
+including P1/90, and P1/11.
+
+### Example
+
+<details>
+
+<summary markdown="span"><code>SeismicAcquisitionSurvey</code> VSP example record</summary>
+
+<OsduImportJSON>[Complete VSP SeismicAcquisitionSurvey record](./master-data/VSP-Acquisition.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "VersionCreationReason": "Initial version",
+    "ProjectName": "ACVME 1 VSP",
+    "Purpose": "Exploration",
+    "ProjectBeginDate": "2010-07-12",
+    "ProjectEndDate": "2010-07-19",
+    "Operator": "partition-id:master-data--Organisation:Chevron:",
+    "Contractors": [
+      {
+        "ContractorOrganisationID": "partition-id:master-data--Organisation:Schlumberger:",
+        "ContractorTypeID": "partition-id:reference-data--ContractorType:Record:"
+      }
+    ],
+    "SeismicGeometryTypeID": "partition-id:reference-data--SeismicGeometryType:Borehole:",
+    "AcquisitionTypeID": "partition-id:reference-data--SeismicAcquisitionType:VSP:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:Offshore:",
+    "SampleInterval": 1.0,
+    "RecordLength": 5000.0,
+    "ShootingAzimuthAngle": 118,
+    "SourceConfigurations": [
+      {
+        "VesselName": "Atwood Eagle Rig",
+        "EnergySourceTypeID": "partition-id:reference-data--SeismicEnergySourceType:Airgun:",
+        "SourceArrayCount": 3,
+        "SourceArrayDepth": 5.7,
+        "SourceArrayVolume": 750.0,
+        "Remarks": "Delta G-Gun cluster with three airguns deployed from rig.  Minimum 5 shots per level."
+      }
+    ],
+    "ReceiverConfigurations": [
+      {
+        "VesselName": "Atwood Eagle Rig",
+        "ReceiverTypeID": "partition-id:reference-data--SeismicReceiverType:3-ComponentGeophone:",
+        "CableCount": 1,
+        "ReceiverCount": 8,
+        "ReceiverSpacingInterval": 15.1,
+        "ReceiverGroupSpacing": 120.0,
+        "Remarks": "This survey included Rig Source VSP measurements from 4700 m MD DF to seabed. The data were acquired using an 8 shuttle (15.12 m spacing) VSI downhole Tool",
+        "WellboreID": "partition-id:master-data--Wellbore:Acme-1:",
+        "WellboreReceiverMinDepth": 844.0,
+        "WellboreReceiverMaxDepth": 4700.0
+      }
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+
+</details>
+
+The initial model does not explicitly support the files used for DAS or microseismic configurations.
+
+- Source configuration
+  - The source was an airgun using a Delta G-gun cluster.   The cluster has 3 airguns.
+  - The source is at 5.7 m below sea level.   There is no downhole source, so the wellbore ID is not populated.
+
+- Receiver configurations
+  - The receivers were a downhole array tool with 8 3-component geophones, spaced at 15 m apart.
+  - The group spacing describes the distance between a set-up of the receiver string and the next set-up.
+  - The `WellboreID` identifies the [wellbore](../../../E-R/master-data/Wellbore.1.1.0.md).

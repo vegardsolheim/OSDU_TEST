@@ -6,6 +6,7 @@
 # WordFormatType 
 Reference data for primitive data format types which describe the computer interpretation of a storage word, such as Integer, Float.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WordFormatType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0.json](../../Authoring/reference-data/WordFormatType.1.0.0.json)

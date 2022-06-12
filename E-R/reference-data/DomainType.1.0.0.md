@@ -6,6 +6,7 @@
 # DomainType [Status: Accepted]
 The vertical domain type of models, interpretations and representations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DomainType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook DomainType.1.0.0.xlsx](../../Proposals/reference-data/DomainType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # TubularComponentGrade 
 Id of tubing grade - eg. the tensile strength of the tubing material. A system of classifying the material specifications for steel alloys used in the manufacture of tubing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TubularComponentGrade:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentGrade.1.0.0.json](../../Authoring/reference-data/TubularComponentGrade.1.0.0.json)

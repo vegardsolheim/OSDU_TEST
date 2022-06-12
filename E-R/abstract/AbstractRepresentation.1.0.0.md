@@ -6,6 +6,7 @@
 # AbstractRepresentation [Status: Accepted]
 The group of properties shared by all different kinds of representations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractRepresentation:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractRepresentation.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractRepresentation.1.0.0.json](../../Authoring/abstract/AbstractRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractRepresentation.1.0.0.json](../../Generated/abstract/AbstractRepresentation.1.0.0.json)

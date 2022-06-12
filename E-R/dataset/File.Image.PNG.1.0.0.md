@@ -6,6 +6,7 @@
 # File.Image.PNG [Status: Accepted]
 An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.org/wiki/Portable_Network_Graphics.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.PNG:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook File.Image.PNG.1.0.0.xlsx](../../Proposals/dataset/File.Image.PNG.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema File.Image.PNG.1.0.0.json](../../Authoring/dataset/File.Image.PNG.1.0.0.json)

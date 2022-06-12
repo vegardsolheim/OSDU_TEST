@@ -6,6 +6,7 @@
 # LegalStatus 
 The status of a legal status evaluation. Typical values are "compliant" and "incompliant".
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--LegalStatus:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema LegalStatus.1.0.0.json](../../Authoring/reference-data/LegalStatus.1.0.0.json)

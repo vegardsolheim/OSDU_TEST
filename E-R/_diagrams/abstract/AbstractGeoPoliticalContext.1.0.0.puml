@@ -91,6 +91,9 @@ abstract class "AbstractGeoPoliticalContext" <<abstract>>
    class "SpatialGeometryType" <<reference-data>>
    "AbstractSpatialLocation" --> "1" "SpatialGeometryType" : "SpatialGeometryTypeID"
    "SpatialGeometryType" *-- "1" "AbstractReferenceType" : "allOf"
+   class "TechnicalAssuranceType" <<reference-data>>
+   "AbstractMaster" --> "1" "TechnicalAssuranceType" : "TechnicalAssuranceTypeID"
+   "TechnicalAssuranceType" *-- "1" "AbstractReferenceType" : "allOf"
    "Basin" *-- "*" "AbstractAliasNames" : "BasinNameAliases[]"
    class "BasinType" <<reference-data>>
    "Basin" --> "1" "BasinType" : "BasinTypeID"

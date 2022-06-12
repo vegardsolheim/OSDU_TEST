@@ -6,6 +6,7 @@
 # StratigraphicColumnRankUnitType [Status: Accepted]
 The reference value type defining a column position in a stratigraphic chart, which is ordered by rank (increasing from left to right).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--StratigraphicColumnRankUnitType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook StratigraphicColumnRankUnitType.1.0.0.xlsx](../../Proposals/reference-data/StratigraphicColumnRankUnitType.1.0.0.xlsx)

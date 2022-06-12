@@ -4,8 +4,9 @@
 [[_TOC_]]
 
 # OrganisationType 
-Used to describe the type of organisations.
+A general category of an enterprise,  government or other industrial group.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrganisationType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0.json](../../Authoring/reference-data/OrganisationType.1.0.0.json)
@@ -87,16 +88,24 @@ Used to describe the type of organisations.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 13 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|AcademicInstitution|AcademicInstitution|Academic Institution|Institution of higher learning.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|GovernmentAgency|GovernmentAgency|Government Agency|An organization performing an official governmental function.  |OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|IndustryOrganization|IndustryOrganization|Industry Organization|Association of industry companies for benefit of common good.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-Governmental Organization|Not-for-profit private agency.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|OrganisationUnit|OrganisationUnit|Organisation Unit|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit). |OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--OrganisationType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|AcademicInstitution|AcademicInstitution|Academic Institution|True|Institution of higher learning.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
+|Academy|Academy|Academic Institution|-|An educational institution|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Academy|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|
+|Association|Association|Not-for-profit Association|-|A group of persons or entities having a common purpose with a focus on collaboration among industry players.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Association, <br>Society|AliasNameType:ShortName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|Consortium|Consortium|Consortium|-|Group of companies with common for-profit interest such as a Joint Venture for Oil Exploration and Development.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
+|Corporation|Corporation|For-profit Industrial Corporation|-|A legal entity in the energy industry that exists for a profit and is owned by investors.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Corporation, <br>Company|AliasNameType:ShortName:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|GovernmentAgency|GovernmentAgency|Government Agency|True|An organization performing an official governmental function.|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
+|Government|Government|Government Agency|-|The governing authority of a political unit or an  agent of the government|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Government|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|
+|IndustryOrganization|IndustryOrganization|Industry Organization|True|Association or industry companies|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
+|NationalEnterprise|NationalEnterprise|National Enterprise|-|An entity that operates in the business sphere and is owned by a government.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|None|None|None|
+|NonGovernmentalOrganization|NonGovernmentalOrganization|Non-Governmental Organization|-|A not-for-profit entity generally independent of government.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA b5c9022c.|2022-05-05T15:59:10+02:00|NGO, <br>Civil Society|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|OrganisationUnit|OrganisationUnit|Organization Unit|True|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Business Unit|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|OrganizationUnit|OrganizationUnit|Organization Unit|-|Organisational Units may represent departments, divisions, or other groupings of people to perform work (i.e. teams). An Organisational Unit must always belong to another Organisational Unit (with the exception of the Chief Executive org unit).|OSDU|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Business Unit|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|
+|Proprietorship|Proprietorship|Sole Proprietorship|-|A business enterprise with no legal distinction between the owner and the enterprise.|PPDM Members|Workbook Published/OrganisationType.1.0.0.xlsx; commit SHA 4ea3d9e3.|2022-05-04T16:39:22+02:00|Proprietorship|AliasNameType:ShortName:|StandardsOrganisation:PPDM:|
 
 
  

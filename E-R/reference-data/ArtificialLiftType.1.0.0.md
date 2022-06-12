@@ -6,6 +6,7 @@
 # ArtificialLiftType 
 Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',...
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ArtificialLiftType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ArtificialLiftType.1.0.0.json](../../Authoring/reference-data/ArtificialLiftType.1.0.0.json)

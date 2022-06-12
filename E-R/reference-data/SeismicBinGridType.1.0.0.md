@@ -6,6 +6,7 @@
 # SeismicBinGridType 
 Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SeismicBinGridType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema SeismicBinGridType.1.0.0.json](../../Authoring/reference-data/SeismicBinGridType.1.0.0.json)

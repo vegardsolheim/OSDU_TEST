@@ -6,6 +6,7 @@
 # PropertyType [Status: Accepted]
 PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy of properties linked to the Energistics UnitQuantity/UnitOfMeasure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PropertyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PropertyType.1.0.0.xlsx](../../Proposals/reference-data/PropertyType.1.0.0.xlsx)

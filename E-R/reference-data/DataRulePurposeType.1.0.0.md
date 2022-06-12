@@ -6,6 +6,7 @@
 # DataRulePurposeType [Status: Accepted]
 Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--DataRulePurposeType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook DataRulePurposeType.1.0.0.xlsx](../../Proposals/reference-data/DataRulePurposeType.1.0.0.xlsx)
@@ -119,6 +120,7 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
+| Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

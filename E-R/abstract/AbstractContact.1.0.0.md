@@ -6,6 +6,7 @@
 # Abstract Contact [Status: Accepted]
 An object with properties that describe a specific person or other point-of-contact (like an email distribution list) that is relevant in this context (like a given data set or business project). The contact specified may be either internal or external to the organisation (something denoted via the Organisation object that is referenced). Note that some properties contain personally identifiable information, so it might not be appropriate to populate all properties in all scenarios.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractContact:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractContact.1.0.0.xlsx](../../Proposals/abstract/AbstractContact.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractContact.1.0.0.json](../../Authoring/abstract/AbstractContact.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractContact.1.0.0.json](../../Generated/abstract/AbstractContact.1.0.0.json)
@@ -30,6 +31,7 @@ An object with properties that describe a specific person or other point-of-cont
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [AbstractTechnicalAssurance.1.0.0](AbstractTechnicalAssurance.1.0.0.md) | Reviewers[] | many (as array) |  |
 | Included by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | JobContact[] | many (as array) |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | Preventions[].Responsibles[] | many (as array) |  |
 | Included by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | Mitigations[].Responsibles[] | many (as array) |  |

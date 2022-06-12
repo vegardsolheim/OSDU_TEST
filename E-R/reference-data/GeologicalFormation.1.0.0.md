@@ -6,6 +6,7 @@
 # GeologicalFormation 
 The name given to a body of rock having a consistent set of physical (litho-stratigraphic), temporal (chrono-stratigraphic) or fossil (bio-stratigraphic) characteristics that distinguishes it from adjacent bodies of rock, and which occupies a particular position in the layers of rock in a geographical region.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--GeologicalFormation:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0.json](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
@@ -120,6 +121,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TargetFormation | one |  |
+| Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TargetFormation | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

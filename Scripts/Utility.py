@@ -26,15 +26,15 @@ class Utility(object):
     @staticmethod
     def find_files(directory_parts=None, root=os.path.dirname(os.path.abspath(__file__)), search_expression='*.json'):
         """Find all JSON files in optional sub-path components and root"""
-        found = list()
+        found = []
         if directory_parts is None:
             directory_parts = []
         path = Utility.__get_root_path(root)
         for part in directory_parts:
             path = os.path.join(path, part)
         for root, dirs, files in os.walk(path):
-            for one_file in fnmatch.filter(files, search_expression):
-                found.append(os.path.join(root, one_file))
+            found.extend(os.path.join(root, one_file) for one_file in fnmatch.filter(files, search_expression))
+
         return found
 
     @staticmethod
@@ -51,7 +51,7 @@ class Utility(object):
                 j_obj = json.load(text_file)
             return j_obj
         except json.decoder.JSONDecodeError as err:
-            Logger.error_abort('Error loading JSON {}: {}.'.format(path, str(err)))
+            Logger.error_abort(f'Error loading JSON {path}: {str(err)}.')
 
     @staticmethod
     def save_json(schema, path, sort_keys=False):
@@ -88,7 +88,7 @@ class Utility(object):
             name += Constants.EXCEL_EXTENSION
         path = Utility.find_file(name, Constants.PROPOSALS_FOLDER, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
-            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
+            Logger.error_abort(f'Error no file for entity with name {name} found.')
         return path
 
     @staticmethod
@@ -98,7 +98,7 @@ class Utility(object):
         name = Utility.make_json_extension(name)
         path = Utility.find_file(name, folder_path, Constants.SCHEMA_ROOT)
         if path is None and exit_on_error:
-            Logger.error_abort('Error no file for entity with name {} found.'.format(name))
+            Logger.error_abort(f'Error no file for entity with name {name} found.')
         return path
 
     @staticmethod
@@ -110,7 +110,7 @@ class Utility(object):
             if name.count('.') >= 3:
                 name += Constants.JSON_EXTENSION
             else:
-                name += '.*' + Constants.JSON_EXTENSION
+                name += f'.*{Constants.JSON_EXTENSION}'
         return name
 
     @staticmethod
@@ -123,7 +123,7 @@ class Utility(object):
             dir_parts = Constants.TEMPLATES_FOLDER
         path = Utility.find_file(name, directory_parts=dir_parts, root=Constants.SCHEMA_ROOT)
         if path is None:
-            Logger.error_abort('Error no file for template {} found.'.format(name))
+            Logger.error_abort(f'Error no file for template {name} found.')
         return path
 
     @staticmethod

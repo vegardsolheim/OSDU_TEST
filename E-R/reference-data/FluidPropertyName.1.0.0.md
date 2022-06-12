@@ -6,6 +6,7 @@
 # FluidPropertyName [Status: Accepted]
 Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--FluidPropertyName:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook FluidPropertyName.1.0.0.xlsx](../../Proposals/reference-data/FluidPropertyName.1.0.0.xlsx)

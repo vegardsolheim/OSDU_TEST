@@ -6,6 +6,7 @@
 # OrderingCriteriaType [Status: Accepted]
 Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OrderingCriteriaType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook OrderingCriteriaType.1.0.0.xlsx](../../Proposals/reference-data/OrderingCriteriaType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # ValueChainStatusType [Status: Accepted]
 Phase of the value chain where the custom stratigraphic column has been produced.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ValueChainStatusType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ValueChainStatusType.1.0.0.xlsx](../../Proposals/reference-data/ValueChainStatusType.1.0.0.xlsx)

@@ -6,6 +6,7 @@
 # TrajectoryStationPropertyType [Status: Accepted]
 The trajectory station property catalog for e.g. WellboreTrajectory AvailableTrajectoryStationProperties. Similar to LogCurveType the TrajectoryStationPropertyType describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TrajectoryStationPropertyType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook TrajectoryStationPropertyType.1.0.0.xlsx](../../Proposals/reference-data/TrajectoryStationPropertyType.1.0.0.xlsx)

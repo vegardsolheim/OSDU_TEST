@@ -47,6 +47,9 @@ class IncludedSchemaFragments(object):
                 if fragment := self.fragments.get(name):
                     fragment[self.USED] = 'Used'
                     if new_version:
+                        latest_version = self.latest_fragments.get(fragment.get(Constants.NAME, ''), '1.0.0')
+                        if latest_version != version:
+                            fragment[self.USED] = f'Used, updated from {version} to {latest_version}'
                         continue
                     fragment[Constants.VERSION] = version
                     if er_dep:

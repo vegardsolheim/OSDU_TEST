@@ -2,7 +2,6 @@ import os
 import re
 import html
 import json
-import parse
 import pathlib
 from typing import Tuple
 
@@ -20,6 +19,7 @@ from Scripts.VirtualPropertiesReport import VirtualPropertiesReport
 from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
+from Scripts.SchemaInfo import SchemaInfo
 
 
 class Report(object):
@@ -221,6 +221,9 @@ class Report(object):
     @staticmethod
     def __report_type_meta(schema: dict) -> list:
         lines = []
+        if kind := schema.get(Constants.X_SCHEMA_SOURCE):
+            status = SchemaInfo.get_schema_status(kind)
+            lines.append(f'* Schema status: {status}')
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
@@ -315,7 +318,7 @@ class Report(object):
                 self.__process_schema_properties(all_properties, cumulative_name, parent_type, schema)
             elif 'allOf' in schema or 'oneOf' in schema or 'anyOf' in schema:
                 self.__process_schema_of(all_properties, cumulative_name, parent_type, required, schema)
-            elif Constants.TYPE in schema or 'const' in schema:
+            elif Constants.TYPE in schema or Constants.CONST in schema:
                 self.__watch_deprecation(cumulative_name, schema)
                 self.__process_schema_type(all_properties, cumulative_name, parent_schema, parent_type, required,
                                            schema)
@@ -448,7 +451,7 @@ class Report(object):
 
     def __process_schema_type(self, all_properties, cumulative_name, parent_schema, parent_type, required, schema):
         typ = schema.get(Constants.TYPE, None)
-        if typ in Constants.BASE_TYPES or 'const' in schema:
+        if typ in Constants.BASE_TYPES or Constants.CONST in schema:
             self.__add_property_info(all_properties, cumulative_name, parent_schema, parent_type, required, schema)
         elif typ == 'array':
             if 'items' not in schema:
@@ -508,9 +511,9 @@ class Report(object):
                 self.__set_info(info, pp, schema)
             elif parent_schema and pp in parent_schema:
                 self.__set_info_from_parent(info, parent_schema, pp)
-            elif pp == Constants.TYPE and 'const' in schema:
+            elif pp == Constants.TYPE and Constants.CONST in schema:
                 self.__set_info_const(info, schema)
-            elif pp == Constants.TYPE and 'enum' in schema:
+            elif pp == Constants.TYPE and Constants.ENUM in schema:
                 self.__set_info_enum(info, schema)
             elif pp not in info:
                 info[pp] = Report.__there_is_nothing_here(pp, i)
@@ -584,16 +587,18 @@ class Report(object):
             info[pp] = 'Yes' if schema[pp] else 'No'
         elif not isinstance(schema[pp], str):
             info[pp] = json.dumps(schema[pp])
-        elif pp == Constants.TYPE and 'enum' in schema:
+        elif pp == Constants.TYPE and Constants.ENUM in schema:
             Report.__set_info_enum(info, schema)
         elif pp == Constants.DESCRIPTION:  # and len(self.description_in_context) > 0:
             info[pp] = ' Fragment Description: '.join(self.__description_in_context_cleaned())
         else:
             info[pp] = schema[pp]
+        if Constants.CONST in schema:
+            self.__set_info_const(info, schema)
 
     @staticmethod
     def __set_info_const(info: dict, schema: dict):
-        const = schema.get('const')
+        const = schema.get(Constants.CONST)
         if isinstance(const, str):
             info[Constants.TYPE] = 'const string'
         elif isinstance(const, int):
@@ -607,7 +612,7 @@ class Report(object):
 
     @staticmethod
     def __set_info_enum(info: dict, schema: dict):
-        enumerations = schema.get('enum')
+        enumerations = schema.get(Constants.ENUM)
         if isinstance(enumerations, list):
             example = enumerations[0]
         else:
@@ -686,7 +691,7 @@ class Report(object):
 
     @staticmethod
     def __add_migration_note(kind, md_path, lines):
-        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind, md_path)
+        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind)
         if what and migration_guide:
             rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
             lines.append(f'* **Migration Guide** {what} [`{kind}`]({rel_g_md})')

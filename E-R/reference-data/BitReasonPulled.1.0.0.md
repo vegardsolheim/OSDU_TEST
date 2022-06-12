@@ -6,6 +6,7 @@
 # BitReasonPulled [Status: Accepted]
 The IADC list of reasons why a bit might have been pulled
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BitReasonPulled:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook BitReasonPulled.1.0.0.xlsx](../../Proposals/reference-data/BitReasonPulled.1.0.0.xlsx)

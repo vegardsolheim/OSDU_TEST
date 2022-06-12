@@ -31,7 +31,6 @@
   },
   "meta": [],
   "data": {
-    "TechnicalAssuranceID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "IsDiscoverable": true,
     "Name": "Rødby",
     "LithologyTypeID": "partition-id:reference-data--LithologyType:sand:",

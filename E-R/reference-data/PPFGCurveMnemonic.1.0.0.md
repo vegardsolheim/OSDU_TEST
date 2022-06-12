@@ -6,6 +6,7 @@
 # PPFGCurveMnemonic 
 The mnemonic of the PPFG Curve is the value as received either from Raw Providers or from Internal Processing team.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PPFGCurveMnemonic:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: None
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMnemonic.1.0.0.json](../../Authoring/reference-data/PPFGCurveMnemonic.1.0.0.json)

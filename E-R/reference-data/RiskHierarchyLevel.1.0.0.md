@@ -6,6 +6,7 @@
 # RiskHierarchyLevel [Status: Accepted]
 Area within organisation where risks will be most applicable, includes Well-level, Field-level, Region-level, Global-level
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RiskHierarchyLevel:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook RiskHierarchyLevel.1.0.0.xlsx](../../Proposals/reference-data/RiskHierarchyLevel.1.0.0.xlsx)

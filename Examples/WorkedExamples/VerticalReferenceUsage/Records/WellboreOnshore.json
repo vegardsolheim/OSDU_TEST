@@ -15,12 +15,13 @@
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
       {
-        "VerticalMeasurementID": "GL 300 m",
-        "VerticalMeasurement": 300.0,
-        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalMeasurementID": "GL 984.25 ft",
+        "VerticalMeasurement": 0.0,
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
+        "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
+        "VerticalReferenceID": "GL 984.25 ft"
       },
       {
         "VerticalMeasurementID": "RT 10 m",
@@ -28,7 +29,8 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
-        "VerticalReferenceID": "GL 300 m"
+        "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
+        "VerticalReferenceID": "GL 984.25 ft"
       },
       {
         "VerticalMeasurementID": "TD TVDVRS",
@@ -36,6 +38,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "NAVD88 EPSG:5703"
       },
       {
@@ -44,6 +47,7 @@
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:DemoWellbore:",
         "VerticalReferenceID": "RT 10 m"
       }
     ]

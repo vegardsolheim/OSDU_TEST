@@ -6,6 +6,7 @@
 # WellLogSamplingDomainType [Status: Accepted]
 The reference type for the well log, e.g. the domain of the reference curve. The most common value is Depth but it can also be calendar time, e.g. TimePast-1970-01-01 or SeismicTwoWayTravelTime.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellLogSamplingDomainType:1.0.0`
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellLogSamplingDomainType.1.0.0.xlsx](../../Proposals/reference-data/WellLogSamplingDomainType.1.0.0.xlsx)

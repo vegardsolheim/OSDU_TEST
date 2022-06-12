@@ -6,6 +6,7 @@
 # AbstractReferenceLevel [Status: Accepted]
 A reference level or horizontal reference surface definition, which can be used embedded in other schemas.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractReferenceLevel:1.0.0`
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractReferenceLevel.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceLevel.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractReferenceLevel.1.0.0.json](../../Authoring/abstract/AbstractReferenceLevel.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractReferenceLevel.1.0.0.json](../../Generated/abstract/AbstractReferenceLevel.1.0.0.json)
