@@ -227,6 +227,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "TubularMaterialType"
   },
+  "Vertical Measurement Type, Zero Depth Point": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "VerticalMeasurementType"
+  },
   "Vertical datum type, Vertical measurement reference plane": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"

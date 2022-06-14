@@ -1,0 +1,67 @@
+<a name="TOC"></a>
+
+[[_TOC_]]
+
+# Reference Value Changes
+
+## `osdu:wks:reference-data--VerticalMeasurementType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|ArbitraryPoint|2022-05-30|revised definition| |
+|CasingHeadFlange|2022-05-30|New value| |
+|Conductor|2022-05-30|Revised definition| |
+|DrillFloor|2022-05-30|Revised definition| |
+|EllipsoidSurface|2022-05-30|Revised definition| |
+|FluidContactSurface|2022-05-30|Revised definition| |
+|GroundLevel|2022-05-30|Revised definition| |
+|KellyBushing|2022-05-30|Revised definition, added Abbreviations| |
+|KickOffPoint|2022-05-30|Revised definition| |
+|LowestAstronomicalTide|2022-05-30|Revised definition| |
+|MeanSeaLevel|2022-05-30|Revised definition, added an alias and comment| |
+|PlatformDeck|2022-05-30|New value| |
+|PlugBackDepth|2022-05-30|Revised definition| |
+|RotaryTable|2022-05-30|Revised definition| |
+|SeaLevel|2022-05-30|New value| |
+|Seafloor|2022-05-30|Revised definition, mudline used as an alias| |
+|SeismicReferenceDatum|2022-05-30|Revised definition| |
+|SwabValve|2022-05-30|New value| |
+|TieInPoint|2022-05-30|Revised definition and added alias| |
+|TopBottomFlange|2022-05-30|Revised definition and added alias| |
+|TopCellar|2022-05-30|Revised definition| |
+|TotalDepth|2022-05-30|Revised definition| |
+|TubingHeadFlange|2022-05-30|New value| |
+|CH|2022-05-30|Use casing head flange value|Casing head flange|
+|CF|2022-05-30|Use casing head flange value|Casing head flange|
+|BH|2022-05-30|Not relevant to this list| |
+|CB|2022-05-30|Trade name not to be used| |
+|CV|2022-05-30|Use Swab valve as value|Swab valve|
+|MT|2022-05-30|Not relevant to this list| |
+|EST|2022-05-30|Not relevant to this list| |
+|GM|2022-05-30|Not relevant to this list| |
+|MLS|2022-05-30|Same as sea floor|Sea floor|
+|PT|2022-05-30|Use casing head flange value|Casing head flange|
+|BR|2022-05-30|Not relevant to this list| |
+|RF|2022-05-30|Use drill floor value|Drill floor|
+|RB|2022-05-30|Alias used in kelly bushing|Kelly bushing|
+|PBD|2022-06-09|Use Plug back depth value|Plug back depth|
+|TD|2022-06-09|Use Total depth value|Total depth|
+|KB|2022-06-09|Use Kelly bushing value|Kelly bushing|
+|RT|2022-06-09|Use Rotary table value|Rotary table|
+|DF|2022-06-09|Use Drill floor value|Drill floor|
+|MSL|2022-06-09|Use Mean sea level value|Mean sea level|
+|LAT|2022-06-09|Use Lowest astronomical tide value|Lowest astronomical tide|
+|GR|2022-06-09|Use Ground level value|Ground level|
+|ES|2022-06-09|Use Ellipsoid surface value|Ellipsoid surface|
+|KOP|2022-06-09|Use Kick off point value|Kick off point|
+|AP|2022-06-09|Use Arbitrary point value|Arbitrary point|
+|SRD|2022-06-09|Use Seismic reference datum value|Seismic reference datum|
+|CO|2022-06-09|Use Conductor value|Conductor|
+|SF|2022-06-09|Use Seafloor value|Seafloor|
+|TBF|2022-06-09|Use Top bottom flange value|Top bottom flange|
+|TC|2022-06-09|Use Top cellar value|Top cellar|
+|TIP|2022-06-09|Use Tie in point value|Tie in point|
+|TH|2022-06-09|Use Tubing head flange value|Tubing head flange|
+|FCS|2022-05-30|Use Fluid contact surface value|Fluid contact surface|
+
+[Back to TOC](#TOC)

@@ -9948,10 +9948,10 @@
       },
       "data": {
         "Name": "VerticalMeasurementType",
-        "Description": "The horizontal plane of reference for depth measurement in a well, where the measured value is zero.",
+        "Description": "The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
