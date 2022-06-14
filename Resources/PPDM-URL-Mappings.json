@@ -56,8 +56,8 @@
   "VerticalMeasurementPath.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Depth Measurement Path"
   ],
-  "VerticalMeasurementType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Datum Type"
+  "VerticalMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
   "WellBusinessIntention.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
