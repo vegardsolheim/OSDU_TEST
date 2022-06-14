@@ -371,6 +371,7 @@
 * [VerticalMeasurementPath.1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) &mdash; _The type of vertical distance of a point in a well relative to a defined reference point._
 * [VerticalMeasurementSource.1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) &mdash; _Used to describe the type of vertical measurement sources._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
+* [VerticalMeasurementType.1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) &mdash; _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_

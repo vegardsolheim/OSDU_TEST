@@ -67,7 +67,7 @@
     "HoleTypeLogging": "OPENHOLE",
     "VerticalMeasurement": {
       "VerticalMeasurement": 54.9,
-      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",

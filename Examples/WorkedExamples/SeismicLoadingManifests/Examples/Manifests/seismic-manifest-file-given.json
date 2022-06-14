@@ -110,7 +110,7 @@
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
-          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
           "ReplacementVelocity": 12345.6,
           "ShiftApplied": 12345.6,
           "Precision": {

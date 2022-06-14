@@ -467,7 +467,7 @@
     "InlineIncrement": 12345.6,
     "CrosslineIncrement": 12345.6,
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
     "ShiftApplied": 12345.6,
     "Precision": {

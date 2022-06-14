@@ -91,7 +91,7 @@
           "CompanyID": "partition-id:master-data--Organisation:Statoil:",
           "SeismicReferenceElevation": {
             "VerticalMeasurement": 0.0,
-            "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+            "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
             "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
             "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
             "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5715:",
