@@ -332,7 +332,7 @@
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
     "Faults": [
       {

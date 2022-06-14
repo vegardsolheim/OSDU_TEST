@@ -361,7 +361,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
       {
         "VerticalMeasurementID": "KB-Original",
         "VerticalMeasurement": 380.2,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
@@ -369,7 +369,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
       {
         "VerticalMeasurementID": "GL-Original",
         "VerticalMeasurement": 303.7,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GR:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
@@ -377,7 +377,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
       {
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 12479.0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
@@ -387,7 +387,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
       {
         "VerticalMeasurementID": "KB-Reentry",
         "VerticalMeasurement": 378.5,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KB:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:KellyBushing:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
@@ -450,7 +450,7 @@ recorded within the marker:
   "data": {
     "VerticalMeasurement": {
       "VerticalMeasurement": 80.0,
-      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GR:",
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:GroundLevel:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:ft:",
       "VerticalReferenceID": "GL-Original",

@@ -355,7 +355,7 @@
       "Example SeismicLineGeometryIDs"
     ],
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
     "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Thrust:",
     "SeismicFaultLength": 12345.6,

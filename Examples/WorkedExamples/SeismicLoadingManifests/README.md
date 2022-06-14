@@ -224,7 +224,7 @@ The use case is the following:
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
-          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
           "ReplacementVelocity": 12345.6,
           "ShiftApplied": 12345.6,
           "Precision": {
@@ -551,7 +551,7 @@ Outcome (WorkProduct instance is omitted):
     "FirstCMP": 12345.6,
     "LastCMP": 12345.6,
     "VerticalDatumOffset": 0,
-    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
     "ReplacementVelocity": 1480.0,
     "ShiftApplied": 0,
     "Precision": {

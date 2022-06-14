@@ -71,7 +71,7 @@
       {
         "VerticalMeasurementID": "Measured_From",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
@@ -79,7 +79,7 @@
       {
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 2790.0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
@@ -87,7 +87,7 @@
       {
         "VerticalMeasurementID": "TVD",
         "VerticalMeasurement": 2543.27,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"

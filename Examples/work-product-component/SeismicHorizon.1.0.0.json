@@ -309,7 +309,7 @@
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
     "SeismicHorizonTypeID": "namespace:reference-data--SeismicHorizonType:Peak:",
     "GeologicalUnitName": "Example GeologicalUnitName",
