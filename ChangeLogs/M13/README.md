@@ -22,6 +22,22 @@ changes the following `OperatingEnvironment` values:
 
 ---
 
+# SchemaFormatType
+
+New reference values for SEG-Y and SEG-D standard file formats. 
+* Authority: SEG
+* Publication: https://library.seg.org/seg-technical-standards
+* Revision 1975-  
+
+| Name  | Description                                                                                                                                                                                                                                                                                                                          | Code  |  
+|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
+| SEG-Y | The SEG-Y file format is one of several standards developed by the Society of Exploration Geophysicists (SEG) for storing geophysical data. It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-Y does not imply a specific revision of the SEG-Y standard. | SEG-Y |
+| SEG-D | A digital field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-D does not imply a specific revision of the SEG-D standard.                                                    | SEG-D |
+
+[Back to TOC](#TOC)
+
+---
+
 # VerticalMeasurementType:1.0.1
 
 OSDU adopted the PPDM description for `VerticalMeasurementType`; the description (decoration) change required a patch
