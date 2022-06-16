@@ -728,9 +728,12 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
 1. **Reference Value Changes/Updates**
     1. `osdu:wks:reference-data--VerticalMeasurementType:1.0.1` schema patch to update the entity type description to
        match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
-       instructions to replacements in the respective [migration guide](../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md).
-       Migration is voluntary unless PPDM compliance is required. See also 
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
        [documentation](./reference-data/VerticalMeasurementType.1.0.1.md).
-    2. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
+    2. `osdu:wks:reference-data--SchemaFormatType:1.0.0` content is augmented with new values to support SEG-Y and SEG-D
+       formats.
+    3. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
        reference value manifest contains more alias definitions, which were earlier lumped together. See
        [documentation](./reference-data/OperatingEnvironment.1.0.0.md).

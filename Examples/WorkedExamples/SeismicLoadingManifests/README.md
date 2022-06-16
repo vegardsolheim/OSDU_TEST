@@ -1,3 +1,5 @@
+<a name="TOC"></a> 
+
 [[_TOC_]]
 
 # Seismic Manifest Loading
@@ -42,6 +44,8 @@ The use case is the following:
     9. Invokes enrichment to compute live-trace outline, statistics, header extraction, etc.
     10. Augments the `SeismicTraceData` work-product-component with the results from the enrichment in ix.
 
+[Back to TOC](#TOC)
+
 ## Items in Manifest
 
 <details>
@@ -82,7 +86,8 @@ The use case is the following:
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",
-          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG-Y:",
+          "SEGYRevision": "rev 0",
           "Endian": "BIG",
           "DatasetProperties": {
             "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
@@ -152,7 +157,7 @@ The use case is the following:
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -304,7 +309,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
   "version": 1605873241000221,
   "acl": {
     "owners": [
@@ -625,7 +630,7 @@ Outcome (WorkProduct instance is omitted):
     "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG-Y:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",
@@ -716,9 +721,7 @@ Outcome (WorkProduct instance is omitted):
   },
   "meta": [],
   "data": {
-    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:ExampleSchemaFormatType:",
     "TotalSize": "3859233985032",
-    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ExampleEncodingFormatType:",
     "Endian": "BIG",
     "VectorHeaderMapping": [],
     "DatasetProperties": {
@@ -751,3 +754,10 @@ Here the schemas involved in this exercise:
 * [FileCollection.SEGY](../../../E-R/dataset/FileCollection.SEGY.1.0.0.md)
 * [FileCollection.Bluware.OVDS](../../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
 * [FileCollection.Slb.OpenZGY](../../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md)
+
+## Schema Usage Guide
+
+A more general explanation of the OSDU seismic entities is provided in the 
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+
+[Back to TOC](#TOC)

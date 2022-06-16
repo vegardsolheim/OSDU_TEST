@@ -1067,4 +1067,9 @@ Offset. The gathers are available for testing.
 When preparing manifests, the first step is extracting the ebcdic header and trace headers. The header report for the
 gathers is [here](manifests/ST0202R08_PZ_PrSDM_CIP_gathers_in_PP_Time.header.txt).
 
+## Schema Usage Guide
+
+A more general explanation of the OSDU seismic entities is provided in the 
+[Schema Usage Guide Chapter _Seismic Projects and Related Data_](../../../Guides/Chapters/09-SeismicProjectsAndRelatedData.md). 
+
 [Back to TOC](#TOC)
