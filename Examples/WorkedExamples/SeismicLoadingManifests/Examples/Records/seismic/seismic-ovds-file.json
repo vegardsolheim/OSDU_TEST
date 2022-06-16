@@ -26,9 +26,7 @@
   },
   "meta": [],
   "data": {
-    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:ExampleSchemaFormatType:",
     "TotalSize": "3859233985032",
-    "EncodingFormatTypeID": "partition-id:reference-data--EncodingFormatType:ExampleEncodingFormatType:",
     "Endian": "BIG",
     "VectorHeaderMapping": [],
     "DatasetProperties": {

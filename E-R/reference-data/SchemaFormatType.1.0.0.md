@@ -88,7 +88,7 @@ Used to describe the type of schema formats.
 
 * Status: Published
 * Governance: OPEN
-* The table below shows all 17 values in the reference-values repository's manifest.
+* The table below shows all 19 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SchemaFormatType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|AttributionRevision|
@@ -108,6 +108,8 @@ Used to describe the type of schema formats.
 |Image.PNG|Image.PNG|PNG Image|png, <br>PNG|PNG, portable network graphics, is a raster-graphics file format that supports lossless data compression. PNG was developed as an improved, non-patented replacement for Graphics Interchange Format (GIF).|-|https://www.rfc-editor.org/info/rfc2083|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|PNG Version 1.0, 1997-06|
 |Image.TIFF|Image.TIFF|TIFF Image|tif, <br>tiff, <br>TIF, <br>TIFF|The format of a tagged image file (TIFF).|-|https://www.adobe.io/content/dam/udp/en/open/standards/tiff/TIFF6.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|TIFF Revision 6.0, 1992-06-03|
 |PDF|PDF|Portable Document Format|PDF, <br>pdf|Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993 to present documents, including text formatting and images, in a manner independent of application software, hardware, and operating systems.|Adobe|www.iso.org/standard/75839.html|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 2a4694e4.|2021-08-16T07:46:09+02:00|ISO 32000-2:2020, December 2020|
+|SEG-D|SEG-D|SEG-D|SEGD|A digital field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-D does not imply a specific revision of the SEG-D standard.|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
+|SEG-Y|SEG-Y|SEG-Y|SEGY|The SEG-Y file format is one of several standards developed by the Society of Exploration Geophysicists (SEG) for storing geophysical data. It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-Y does not imply a specific revision of the SEG-Y standard.|SEG|https://library.seg.org/seg-technical-standards|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA 5f5763b9.|2022-06-15T20:21:07+02:00|1975-|
 |UKOOA%20P1%2F84|UKOOA P1/84|UKOOA P1/84|P1/84|Seismic line navigation format P1/84.|UKOOA|https://32zn56499nov99m251h4e9t8-wpengine.netdna-ssl.com/wp-content/uploads/2016/12/UKOOA_P184.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|-|
 |UKOOA%20P1%2F90|UKOOA P1/90|UKOOA P1/90|P1/90|Seismic line navigation format P1/90.|UKOOA|https://www.iogp.org/wp-content/uploads/2016/12/P1.pdf|Workbook Published/SchemaFormatType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|1990-06-28 00:00:00|
 
