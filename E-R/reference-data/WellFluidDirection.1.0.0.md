@@ -122,6 +122,7 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | FluidDirectionID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | FluidDirectionID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | FluidDirectionID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

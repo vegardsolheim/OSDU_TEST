@@ -65,7 +65,9 @@ Properties shared with all master-data schema instances.
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
+| Included by | [Well.1.2.0](../master-data/Well.1.2.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
+| Included by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

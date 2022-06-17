@@ -268,6 +268,8 @@ class "FaultSystem" <<work-product-component>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Well" --> "1" "Field" : "FieldID"
    "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
@@ -281,6 +283,8 @@ class "FaultSystem" <<work-product-component>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Wellbore" --> "1" "Field" : "FieldID"
    "SeismicAcquisitionSurvey" --> "*" "Wellbore" : "ReceiverConfigurations[].WellboreID"
    "SeismicAcquisitionSurvey" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "SeismicProcessingProject" <<master-data>>

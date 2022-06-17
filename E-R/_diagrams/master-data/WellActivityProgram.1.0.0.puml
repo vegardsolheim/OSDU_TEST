@@ -250,6 +250,8 @@ class "WellActivityProgram" <<master-data>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Well" --> "1" "Field" : "FieldID"
    "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    "WellboreTrajectory" --> "*" "UnitOfMeasure" : "AvailableTrajectoryStationProperties[].StationPropertyUnitID"
    "WellboreTrajectory" --> "1" "Organisation" : "CompanyID"
@@ -263,6 +265,8 @@ class "WellActivityProgram" <<master-data>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Wellbore" --> "1" "Field" : "FieldID"
    class "ActivityPlan" <<master-data>>
    "WellActivityProgram" --> "*" "ActivityPlan" : "Phases[].WellActivityPlanID"
    "ActivityPlan" *-- "1" "AbstractMaster" : "allOf"

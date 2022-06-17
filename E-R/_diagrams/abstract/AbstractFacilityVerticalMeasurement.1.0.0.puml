@@ -269,6 +269,8 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "WellStatusSummary" --> "1" "FacilityStateType" : "LifecyclePhaseID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
    "WellStatusSummary" --> "1" "PlayType" : "PlayTypeID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Well" --> "1" "Field" : "FieldID"
    "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
@@ -320,6 +322,8 @@ abstract class "AbstractFacilityVerticalMeasurement" <<abstract>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Wellbore" --> "1" "Field" : "FieldID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

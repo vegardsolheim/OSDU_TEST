@@ -183,6 +183,8 @@ class "WellLog" <<work-product-component>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Well" --> "1" "Field" : "FieldID"
    "AbstractFacilityVerticalMeasurement" --> "1" "Rig" : "VerticalReferenceEntityID"
    abstract class "AbstractWellboreDrillingReason" <<abstract>>
    "Wellbore" *-- "*" "AbstractWellboreDrillingReason" : "DrillingReasons[]"
@@ -203,6 +205,8 @@ class "WellLog" <<work-product-component>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Wellbore" --> "1" "Field" : "FieldID"
    "WellLog" *-- "1" "AbstractWPCGroupType" : "allOf"
    "WellLog" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "WellLog" --> "1" "Wellbore" : "WellboreID"

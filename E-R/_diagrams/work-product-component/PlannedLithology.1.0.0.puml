@@ -182,6 +182,8 @@ class "PlannedLithology" <<work-product-component>>
    "WellStatusSummary" --> "1" "WellRole" : "RoleID"
    "WellStatusSummary" --> "1" "WellCondition" : "ConditionID"
    "WellStatusSummary" --> "1" "WellBusinessIntention" : "BusinessIntentionID"
+   "Well" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Well" --> "1" "Field" : "FieldID"
    "Wellbore" --> "1" "Rig" : "RigID"
    "Wellbore" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurements[].allOf"
    "AbstractFacilityVerticalMeasurement" --> "1" "UnitOfMeasure" : "VerticalMeasurementUnitOfMeasureID"
@@ -208,6 +210,8 @@ class "PlannedLithology" <<work-product-component>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "Wellbore" --> "1" "GeoPoliticalEntity" : "CountryID"
+   "Wellbore" --> "1" "Field" : "FieldID"
    "WellPlanningWell" --> "1" "GeoPoliticalEntity" : "BlockID"
    class "WellPlanningWellbore" <<master-data>>
    "PlannedLithology" --> "1" "WellPlanningWellbore" : "WellboreID"
