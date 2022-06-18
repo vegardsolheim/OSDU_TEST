@@ -152,6 +152,7 @@
 * [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
+* [WellboreSC.1.0.0](master-data/WellboreSC.1.0.0.md) &mdash; _The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0"._
 ## "reference-data" Schemas
 * [ActivityCode.1.0.0](reference-data/ActivityCode.1.0.0.md) &mdash; _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
@@ -196,6 +197,7 @@
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
+* [DenormalizationAndCounterConfiguration.1.0.0](reference-data/DenormalizationAndCounterConfiguration.1.0.0.md) &mdash; _A configuration to support platform-specific de-normalization and related object counting. The reference-value code (becoming part of the id) identifies the target entity type for the configuration._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._

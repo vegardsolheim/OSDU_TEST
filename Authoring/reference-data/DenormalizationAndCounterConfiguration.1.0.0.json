@@ -1,0 +1,87 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/DenormalizationAndCounterConfiguration.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DenormalizationAndCounterConfiguration",
+  "description": "A configuration to support platform-specific de-normalization and related object counting. The reference-value code (becoming part of the id) identifies the target entity type for the configuration.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Configurations": {
+          "type": "array",
+          "title": "Configurations",
+          "description": "The list of configurations, which list the prioritized reference value ids to derive a value from e.g., NameAliases[] or GeoContexts[], and assign it to a named de-normalized property.",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "Configuration",
+            "description": "A configuration to derive a single value from a list of reference-value/name pairs.",
+            "properties": {
+              "PropertyName": {
+                "type": "string",
+                "title": "Property Name",
+                "description": "The property name, which is populated by this configuration.",
+                "example": "UWI"
+              },
+              "ReferenceValueType": {
+                "type": "string",
+                "title": "Reference Value Type",
+                "description": "The name of the reference value type, e.g., \"AliasNameType\" for the kind \"osdu:wks:reference-data--AliasNameType:1.0.0\".",
+                "example": "AliasNameType"
+              },
+              "PrioritizedIDs": {
+                "type": "array",
+                "title": "Prioritized IDs",
+                "description": "The ordered list of ReferenceValueType record IDs, highest priority first.",
+                "example": [
+                  "namespace:reference-data--AliasNameType:PreferredName:",
+                  "namespace:reference-data--AliasNameType:RegulatoryName:",
+                  "namespace:reference-data--AliasNameType:CommonName:",
+                  "namespace:reference-data--AliasNameType:ShortName:",
+                  "namespace:reference-data--AliasNameType:UniqueIdentifier:"
+                ],
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AliasNameType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              }
+            }
+          }
+        },
+        "EntitiesToCount": {
+          "type": "array",
+          "title": "Entities to Count",
+          "description": "This string array contains the list of entity names to be counted. If records of, e.g., osdu:wks:work-product-component--WellLog:1.1.0 or similar are to be counted, work-product-component--WellLog must be added to the list.",
+          "example": [
+            "work-product-component--WellLog",
+            "work-product-component--WellboreTrajectory"
+          ],
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}

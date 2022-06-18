@@ -293,7 +293,7 @@
             "CountryID": {
               "type": "string",
               "title": "Country ID",
-              "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID refers to Country. If the value is not avaliable on this Wellbore, it is derived from the parent via WellID.",
+              "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID refers to Country. If the value is not available on this Wellbore, it is derived from the parent via WellID.",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "FieldID": {
@@ -305,7 +305,7 @@
             "UWI": {
               "type": "string",
               "title": "Unique Well Identifier",
-              "description": "Denormalized: Derived from parent via WellID from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI. If the value is not avaliable on this Wellbore, it is derived from the parent via WellID."
+              "description": "Denormalized: Derived from parent via WellID from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI. If the value is not available on this Wellbore, it is derived from the parent via WellID."
             }
           }
         }
