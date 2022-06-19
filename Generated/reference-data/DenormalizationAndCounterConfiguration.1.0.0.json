@@ -144,6 +144,11 @@
                         }
                       ]
                     }
+                  },
+                  "CopyFromAncestry": {
+                    "type": "boolean",
+                    "title": "Copy from Ancestry",
+                    "description": "The flag controlling whether to derive the value from the record's ancestry if the search on the current record is not leading to a result (true) or not (false). Absent values mean false."
                   }
                 }
               }

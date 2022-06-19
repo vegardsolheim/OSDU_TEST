@@ -68,7 +68,8 @@
           "namespace:reference-data--AliasNameType:CommonName:",
           "namespace:reference-data--AliasNameType:ShortName:",
           "namespace:reference-data--AliasNameType:UniqueIdentifier:"
-        ]
+        ],
+        "CopyFromAncestry": true
       }
     ],
     "EntitiesToCount": [
