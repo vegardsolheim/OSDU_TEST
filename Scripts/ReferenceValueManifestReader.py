@@ -10,6 +10,7 @@ from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
 class ReferenceValueManifestReader(object):
     """given a filepath to a reference value manifest, read the workbook and prepare a in-memory table."""
     COL_SEP = '|'
+    STRIKE = '~~'
 
     def __init__(self, published_proposed_priority: list):
         self.truncated = False
@@ -37,7 +38,7 @@ class ReferenceValueManifestReader(object):
             self.state, self.governance = self.scanner.get_state__and_governance_for_entity(entity)
             self.manifest_records = []
             self.entity_name = Constants.entity_name_from_entity_version(entity)
-            id_name = '`id` with prefix `namespace:reference-data--{}:`'.format(self.entity_name)
+            id_name = f'`id` with prefix `namespace:reference-data--{self.entity_name}:`'
             self.headers = [id_name, 'Code']
             if os.path.isfile(file_path):
                 manifest = Utility.load_json(file_path)
@@ -103,12 +104,12 @@ class ReferenceValueManifestReader(object):
     def __flatten_manifest_record(self, record: dict, key: str, value):
         if isinstance(value, dict):
             for k, v in value.items():
-                self.__flatten_manifest_record(record, key + '.' + k, v)
+                self.__flatten_manifest_record(record, f'{key}.{k}', v)
         elif isinstance(value, list):
             for v in value:
-                self.__flatten_manifest_record(record, key + '[]', v)
+                self.__flatten_manifest_record(record, f'{key}[]', v)
         else:
-            v = str(value) if not isinstance(value, str) else value
+            v = value if isinstance(value, str) else str(value)
             v = html.escape(v.replace('\n', ' ').replace('\r', ' ')).replace('\\&quot;', '&bsol;&quot;')
             if '[]' in key:
                 previous = record.get(key, [])
@@ -125,13 +126,13 @@ class ReferenceValueManifestReader(object):
     def __not_about_table(self) -> str:
         n_all = len(self.manifest_records)
         if self.entity.startswith('UnitOfMeasureConfiguration'):
-            return '* The table below shows _flattened_ configuration elements ' \
-                   'of the first few configurations of in total {} configurations.'.format(n_all)
+            return f'* The table below shows _flattened_ configuration elements of the first few configurations ' \
+                   f'of in total {n_all} configurations.'
+
         n_shw = min(100, len(self.manifest_records))
         wrn = '' if n_shw == n_all else '**is truncated** and shows only '
-        alr = 'shows all' if n_shw == n_all else '{} of total'.format(n_shw)
-        return '* The table below {}{} {} values in the ' \
-               'reference-values repository\'s manifest.'.format(wrn, alr, n_all)
+        alr = 'shows all' if n_shw == n_all else f'{n_shw} of total'
+        return f"* The table below {wrn}{alr} {n_all} values in the reference-values repository's manifest."
 
     def create_markdown(self) -> list:
         lines = []
@@ -139,15 +140,16 @@ class ReferenceValueManifestReader(object):
             last = '\n'
             lines.append('\n# Reference Values for {}\n'.format(self.entity))
             if self.original_entity != self.entity:
-                lines.append('* **Note:** The example records refer to a newer schema version {}.'.format(self.entity))
-            lines.append('* Status: {}'.format(self.state))
-            lines.append('* Governance: {}'.format(self.governance))
+                lines.append(f'* **Note:** The example records refer to a newer schema version {self.entity}.')
+            lines.extend((f'* Status: {self.state}', f'* Governance: {self.governance}'))
+
             if self.manifest_records:
                 lines.append(self.__not_about_table())
             lines.extend(self.__add_table_header())
             ref_records = []
             for item in self.table:
                 elements = []
+                deprecated = item.get('InactiveIndicator', 'False') == 'True'
                 for key in self.headers:
                     value = item.get(key)
                     if (
@@ -163,13 +165,14 @@ class ReferenceValueManifestReader(object):
                         value = str(value)
                     else:
                         value = '-'
-                    elements.append(value)
+                    decorator = '' if key == self.headers[0] or not deprecated else self.STRIKE
+                    elements.append(f'{decorator}{value}{decorator}')
                 line = self.COL_SEP + self.COL_SEP.join(elements) + self.COL_SEP
                 ref_records.append(line.replace('{{NAMESPACE}}:reference-data--', ''))  # declutter
             if self.truncated:
                 last = '\n**_This reference value type contains more than 100 entries and is therefore ' \
                        'truncated. See the reference-values repository for the complete list._**\n'
-            lines.extend(sorted(ref_records))
+            lines.extend(sorted(ref_records, key=str.casefold))
             lines.append(last)
         return lines
 

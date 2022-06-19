@@ -120,8 +120,8 @@ The IADC list of reasons why a bit might have been pulled
 |TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TQ|TQ|TQ|Torque|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TW|TW|TW|Twist Off|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  

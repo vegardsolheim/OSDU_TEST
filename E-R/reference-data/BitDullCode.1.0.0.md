@@ -127,9 +127,9 @@ The IADC bit dull codes
 |SD|SD|SD|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |SS|SS|SS|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TR|TR|TR|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |WO|WO|WO|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |WT|WT|WT|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  
