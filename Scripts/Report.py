@@ -50,9 +50,10 @@ class Report(object):
     NA = 'n/a'
     COL_SEP = '|'
     STRIKE = '~~'
+    FMT = '* [{}]({})'
 
     def __init__(self, entity: str, dependencies: dict, workbook_reader: ReferenceValueManifestReader,
-                suppressed_items: list):
+                 suppressed_items: list):
         self.group_type = ''
         self.workbook_reader = workbook_reader
         self.dependencies = dependencies
@@ -106,10 +107,8 @@ class Report(object):
         self.__back_to_overview(lines)
         cn, n = self.__count_number_of_headers(all_properties)
         lines.extend(
-            (
-                f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
-                ' ',
-            )
+            (f'## {cn}Table of {title}{self.__system_or_not_system_properties(schema)} Properties (Version {version})',
+             ' ',)
         )
 
         self.__add_table_header(lines, Report.COLUMN_HS)
@@ -178,8 +177,8 @@ class Report(object):
                 else:
                     lines.append(f'   * `{sc_name}`')
             if len(side_car) == 0:  # to any type
-                sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{Constants.ANY_GROUP}{Constants.SEPARATOR_UNESCAPED}{Constants.ANY_OBJECT}:*.*.*'
-
+                sc_name = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{Constants.ANY_GROUP}' \
+                          f'{Constants.SEPARATOR_UNESCAPED}{Constants.ANY_OBJECT}:*.*.*'
                 lines.append(f'   * `{sc_name}`')
 
     @staticmethod
@@ -213,8 +212,7 @@ class Report(object):
     def __system_or_not_system_properties(schema: dict) -> str:
         return (
             ' System'
-            if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID)
-               is not None
+            if schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_ID) is not None
             else ""
         )
 
@@ -786,15 +784,16 @@ class Report(object):
 
     @staticmethod
     def create_e_r_readme():
-        fmt = '* [{}]({})'
         files = Utility.find_files(Constants.ER_FOLDER, Constants.SCHEMA_ROOT, '*.md')
         path = Constants.get_overview_readme_path()
         dir_path = os.path.dirname(path)
         e_r = os.path.basename(dir_path)
         lines = [Constants.TOC_ANCHOR, '### Table of Contents', ' ', '[[_TOC_]]', ' ', '# List of Documented Entities',
-                 ' ', '* Link to entity type documentation &mdash; _Schema description_', ' ']
+                 ' ', '* Link to entity type documentation &mdash; _Schema description_']
+        superseded_lines = []
         group = ''
-        for file in sorted(files):
+        er_dep = EntityDependencies().ENTITY_DEPENDENCIES
+        for file in sorted(files, key=str.casefold):
             if Report.__skip_it(file, e_r):  # Constants.PROPOSAL_TEMPLATE.split('.')[0] in file:
                 continue
             if os.path.basename(os.path.dirname(file)) != e_r and \
@@ -804,51 +803,59 @@ class Report(object):
                 description = Report.__get_description(entity)
                 new_group = os.path.basename(os.path.dirname(file))
                 if new_group != group:
-                    lines.append(f'## "{new_group}" Schemas')
+                    lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', ''])
                     group = new_group
-                lines.append(fmt.format(entity, ref) + description)
+                line = Report.FMT.format(entity, ref) + description
+                superseded = er_dep.get(entity, {}).get(EntityDependencies.SUPERSEDED_BY)
+                if superseded:
+                    superseded = superseded != entity
+                if superseded:
+                    superseded_lines.append(line)
+                else:
+                    lines.append(line)
+        Report.__make_other_reports_section(dir_path, lines)
+        lines.extend(['', Constants.BACK_TO_TOC, '', '# Superseded Entity Schemas', '',
+                      '\n'.join(superseded_lines), '', Constants.BACK_TO_TOC])
+
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            text_file.writelines('\n'.join(lines))
+
+    @staticmethod
+    def __make_other_reports_section(dir_path, lines):
         lines.extend(('# Other Reports', '### Supported File Formats'))
         ref = pathlib.Path(os.path.relpath(SupportedFormatsReport.SUPPORTED_FORMATS_REPORT_PATH, dir_path)).as_posix()
         lines.extend(
             (
-                fmt.format(
+                Report.FMT.format(
                     'Table of `work-product-component` types with supported bulk file formats',
                     ref,
                 ),
                 '### Indexer Hints Summary',
             )
         )
-
         ref = pathlib.Path(os.path.relpath(IndexerHintsReport.path(), dir_path)).as_posix()
         lines.extend(
             (
-                fmt.format(
+                Report.FMT.format(
                     'Table of schemas with arrays of objects and hints for the indexer.',
                     ref,
                 ),
                 '### Summary of Virtual Properties',
             )
         )
-
         ref = pathlib.Path(os.path.relpath(VirtualPropertiesReport.path(), dir_path)).as_posix()
         lines.extend(
             (
-                fmt.format(
+                Report.FMT.format(
                     'Table of schemas and their selected default map location priority and default name.',
                     ref,
                 ),
                 '### Changes compared to Community Mirror Site',
             )
         )
-
         ref = pathlib.Path(os.path.relpath(ChangeReport.get_change_report_path(), dir_path)).as_posix()
-        lines.append(fmt.format('Table of changes/additions of objects',
-                                ref))
-        lines.extend(['', Constants.BACK_TO_TOC])
-
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(lines))
+        lines.append(Report.FMT.format('Table of changes/additions of objects', ref))
 
     @staticmethod
     def __skip_it(path: str, e_r: str) -> bool:
