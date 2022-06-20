@@ -188,13 +188,6 @@
           "x-osdu-attribution-authority": "OSDU",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellStatusSummary:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "SpudDate": {
-          "type": "string",
-          "title": "Spud Date",
-          "description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
-          "format": "date",
-          "x-osdu-frame-of-reference": "UOM:DateTime"
-        },
         "Denormalized": {
           "type": "object",
           "title": "Denormalized Properties",
@@ -204,18 +197,29 @@
               "type": "string",
               "title": "Country ID",
               "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID refers to Country.",
+              "example": "namespace:master-data--GeoPoliticalEntity:Netherlands:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "FieldID": {
               "type": "string",
               "title": "Field ID",
               "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID equals \"Field\".",
+              "example": "namespace:master-data--Field:Vlieland-Noord:",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Field:[\\w\\-\\.\\:\\%]+:[0-9]*$"
             },
             "UWI": {
               "type": "string",
               "title": "Unique Well Identifier",
-              "description": "Denormalized: Derived from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI."
+              "description": "Denormalized: Derived from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI.",
+              "example": "8816"
+            },
+            "SpudDate": {
+              "type": "string",
+              "title": "Spud Date",
+              "description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
+              "format": "date",
+              "example": "1992-10-04",
+              "x-osdu-frame-of-reference": "DateTime"
             }
           }
         }

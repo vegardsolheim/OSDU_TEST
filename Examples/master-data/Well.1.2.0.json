@@ -236,11 +236,11 @@
     "ConditionID": "namespace:reference-data--WellCondition:Active:",
     "OutcomeID": "namespace:reference-data--WellBusinessIntentionOutcome:Achieved:",
     "StatusSummaryID": "namespace:reference-data--WellStatusSummary:Planning:",
-    "SpudDate": "2020-02-13",
     "Denormalized": {
-      "CountryID": "namespace:master-data--GeoPoliticalEntity:SomeUniqueGeoPoliticalEntityID:",
-      "FieldID": "namespace:master-data--Field:SomeUniqueFieldID:",
-      "UWI": "Example Unique Well Identifier"
+      "CountryID": "namespace:master-data--GeoPoliticalEntity:Netherlands:",
+      "FieldID": "namespace:master-data--Field:Vlieland-Noord:",
+      "UWI": "8816",
+      "SpudDate": "1992-10-04"
     },
     "ExtensionProperties": {}
   }

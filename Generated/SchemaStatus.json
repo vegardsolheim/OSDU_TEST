@@ -147,8 +147,6 @@
   "osdu:wks:reference-data--AgreementType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--AliasNameType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--AliasNameTypeClass:1.0.0": "PUBLISHED",
-  "osdu:wks:reference-data--AliasNameTypePriority:1.0.0": "DEVELOPMENT",
-  "osdu:wks:reference-data--AliasTypePriority:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--AnisotropyType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ArtefactRole:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ArtificialLiftType:1.0.0": "PUBLISHED",

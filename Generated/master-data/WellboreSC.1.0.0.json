@@ -138,13 +138,14 @@
                   "title": "Spud Date",
                   "description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
                   "format": "date",
-                  "x-osdu-frame-of-reference": "UOM:DateTime"
+                  "example": "1992-10-04",
+                  "x-osdu-frame-of-reference": "DateTime"
                 },
                 "CountryID": {
                   "type": "string",
                   "title": "Country ID",
                   "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID refers to Country. If the value is not available on this Wellbore, it is derived from the parent via WellID.",
-                  "x-osdu-attribution-authority": "namespace:master-data--GeoPoliticalEntity:Netherlands:",
+                  "example": "namespace:master-data--GeoPoliticalEntity:Netherlands:",
                   "pattern": "^[\\w\\-\\.]+:master-data\\-\\-GeoPoliticalEntity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "x-osdu-relationship": [
                     {
@@ -157,7 +158,7 @@
                   "type": "string",
                   "title": "Field ID",
                   "description": "Denormalized, derived from data.GeoContexts[].GeoPoliticalEntityID where data.GeoContexts[].GeoTypeID equals \"Field\".",
-                  "x-osdu-attribution-authority": "namespace:master-data--Field:Vlieland-Noord:",
+                  "example": "namespace:master-data--Field:Vlieland-Noord:",
                   "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Field:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                   "x-osdu-relationship": [
                     {
@@ -170,7 +171,7 @@
                   "type": "string",
                   "title": "Unique Well Identifier",
                   "description": "Denormalized: Derived from parent via WellID from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI. If the value is not available on this Wellbore, it is derived from the parent via WellID.",
-                  "x-osdu-attribution-authority": "8816"
+                  "example": "8816"
                 }
               }
             },
