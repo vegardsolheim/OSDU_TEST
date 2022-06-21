@@ -14,6 +14,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.2.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.2.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.2.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
+* Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -266,6 +267,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [SeismicProcessingProject.1.1.0](SeismicProcessingProject.1.1.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | PrincipalAcquisitionProjectID | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | PrincipalAcquisitionProjectID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
