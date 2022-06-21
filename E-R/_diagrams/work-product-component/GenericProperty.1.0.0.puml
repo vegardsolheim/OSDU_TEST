@@ -551,6 +551,7 @@ class "GenericProperty" <<work-product-component>>
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    class "SeismicTraceSortOrder" <<reference-data>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
+   "SeismicTraceData" --> "1" "TimeSeries" : "TimeSeriesID"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
    "SeismicHorizon" --> "1" "RepresentationRole" : "Role"

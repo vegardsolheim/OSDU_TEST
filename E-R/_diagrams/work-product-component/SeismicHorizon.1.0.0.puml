@@ -319,6 +319,10 @@ class "SeismicHorizon" <<work-product-component>>
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    class "SeismicTraceSortOrder" <<reference-data>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
+   class "TimeSeries" <<work-product-component>>
+   "SeismicTraceData" --> "1" "TimeSeries" : "TimeSeriesID"
+   "TimeSeries" *-- "1" "AbstractWPCGroupType" : "allOf"
+   "TimeSeries" *-- "1" "AbstractWorkProductComponent" : "allOf"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
 }

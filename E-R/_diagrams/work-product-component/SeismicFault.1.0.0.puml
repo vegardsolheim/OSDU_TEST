@@ -452,6 +452,7 @@ class "SeismicFault" <<work-product-component>>
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    class "SeismicTraceSortOrder" <<reference-data>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
+   "SeismicTraceData" --> "1" "TimeSeries" : "TimeSeriesID"
    "SeismicFault" --> "1" "SeismicBinGrid" : "BinGridID"
    class "RepresentationRole" <<reference-data>>
    "SeismicFault" --> "1" "RepresentationRole" : "Role"
