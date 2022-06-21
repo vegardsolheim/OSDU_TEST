@@ -115,6 +115,7 @@
     * [9.6.3 2D Differences](Chapters/09-SeismicProjectsAndRelatedData.md#963-2d-differences)
   * [9.7 SeismicTraceData Content](Chapters/09-SeismicProjectsAndRelatedData.md#97-seismictracedata-content)
   * [9.8 Seismic Interpretation Representations](Chapters/09-SeismicProjectsAndRelatedData.md#98-seismic-interpretation-representations)
+  * [9.9 4D/Timelapse](Chapters/09-SeismicProjectsAndRelatedData.md#99-4dtimelapse)
 * [10 Well Domain](Chapters/10-WellBasics.md#10-well-domain)
 * [11 Well Planning and Execution](Chapters/11-WellPlanningExecution.md#11-well-planning-and-execution)
 * [12 Earth Modelling](Chapters/12-EarthModelling.md#12-earth-modelling)

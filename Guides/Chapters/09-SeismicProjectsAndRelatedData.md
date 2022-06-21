@@ -208,6 +208,20 @@ For fault interpretation representations OSDU offers two ways of aggregation int
    which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md) are
    referenced from the framework.
 
+## 9.9 4D/Timelapse
+
+* **Definitions**
+    * **Timelapse Seismic:** Seismic that is acquired to assess changes in the subsurface over time and is accomplished
+      by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry.
+    * **4D Seismic:** 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished
+      by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry
+
+4D is more of a process than an explicit data type. The term '4D' is sometimes used as shorthand to describe reservoir
+monitoring, simulation, & forward casting utilizing 4D seismic; this document does not expand beyond the seismic itself
+
+Please refer to the WorkedExamples section for further details:
+* [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
+
 ---
 
 ## Links
