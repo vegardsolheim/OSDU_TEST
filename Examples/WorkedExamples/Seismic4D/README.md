@@ -41,7 +41,9 @@ The Acquisition Report and Navigation have Lineage showing that the relation to 
 ## Monitor Acquisition
 
 ![4D_MonAcq.png](Illustrations/4D_MonAcq.png)
-The monitor acquisition survey has indicators that it is a repeat survey.  The name uses a convention indicating it's a repeat, as does the Description.   The AcquisitionType is set to 4D.  ![Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.json).
+The monitor acquisition survey has indicators that it is a repeat survey.  The name uses a convention indicating it's a repeat, as does the Description.   The AcquisitionType is set to 4D. 
+
+Example: [Monitor_acquisition_survey.json](manifests/Monitor_acquisition_survey.json).
 
 <details>
 
@@ -461,6 +463,12 @@ This would allow for quick grouping of connected seismic data but would lack dir
 
 This would allow for grouping of related volumes and each dataset would know its order.
 Explore use as-is or creation of seismic variant.
+
+A SeismicTraceData record can be declared as part of a time-lapse sequence by means of a relationship to a
+[TimeSeries](../../../E-R/work-product-component/TimeSeries.1.0.0.md) record. The latter holds all the 'dates' in an
+ordered list of date times, see figure below.
+
+![SeismicTraceData-TimeLapse.png](Illustrations/SeismicTraceData-TimeLapse.png)
 
 <details>
 
