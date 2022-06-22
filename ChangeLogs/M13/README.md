@@ -22,6 +22,16 @@ changes the following `OperatingEnvironment` values:
 
 ---
 
+# OSDUJsonExtensions
+
+Already in M12 a new tag `x-osdu-side-car-type-to` was introduced. This has been added now with the description:
+
+| Code                      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `x-osdu-side-car-type-to` | A JSON extension tag to declare a schema as a 'side-car' extension to a main schema ('motorbike'). The value of the tag is a JSON object similar to 'x-osdu-relationship', i.e.,  consisting of a relationship  target definition and a root 'data' property name holding the relationship value. Example (from WellPlanningWellbore):<br>"x-osdu-side-car-type-to": [{<br>&nbsp;&nbsp;&nbsp;"GroupType": "master-data",<br>&nbsp;&nbsp;&nbsp;"EntityType": "Wellbore",<br>&nbsp;&nbsp;&nbsp;"SideCarToPropertyName": "WellboreID"<br>}]<br>Scope: Schema |
+
+---
+
 # SchemaFormatType
 
 New reference values for SEG-Y and SEG-D standard file formats. 
