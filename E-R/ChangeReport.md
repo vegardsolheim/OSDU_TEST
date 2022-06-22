@@ -737,3 +737,12 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
     3. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
        reference value manifest contains more alias definitions, which were earlier lumped together. See
        [documentation](./reference-data/OperatingEnvironment.1.0.0.md).
+2. **Seismic Domain**
+    1. [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](./work-product-component/SeismicTraceData.1.2.0.md)
+        1. Additional property `data.TimeLapse`, which allows an association to
+           a [TimeSeries](./work-product-component/TimeSeries.1.0.0.md) record, which holds the different times (or
+           rather dates) and sequence of 4D seismic.<br>Migration
+           instructions [are provided](../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md) but only needed in cases
+           of SeismicTraceData being part of a time-lapse series.
+        2. [WorkedExamples](../Examples/WorkedExamples/Seismic4D/README.md) demonstrating the combined use of
+           activities, seismic projects and seismic trace data.
