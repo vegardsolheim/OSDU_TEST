@@ -103,6 +103,8 @@ class "DenormalizationAndCounterConfiguration" <<reference-data>>
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
    "DenormalizationAndCounterConfiguration" *-- "1" "AbstractReferenceType" : "allOf"
+   class "reference-data/AnyObject" <<reference-data>>
+   "DenormalizationAndCounterConfiguration" --> "*" "reference-data/AnyObject" : "Configurations[].PrioritizedIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

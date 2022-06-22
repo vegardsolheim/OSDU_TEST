@@ -61,13 +61,16 @@
     "Configurations": [
       {
         "PropertyName": "UWI",
-        "ReferenceValueType": "AliasNameType",
+        "ReferenceValuePath": "data.NameAliases[].AliasNameType",
         "PrioritizedIDs": [
-          "namespace:reference-data--AliasNameType:PreferredName:",
+          "namespace:reference-data--AliasNameType:UniqueIdentifier:",
           "namespace:reference-data--AliasNameType:RegulatoryName:",
+          "namespace:reference-data--AliasNameType:PreferredName:",
           "namespace:reference-data--AliasNameType:CommonName:",
-          "namespace:reference-data--AliasNameType:ShortName:",
-          "namespace:reference-data--AliasNameType:UniqueIdentifier:"
+          "namespace:reference-data--AliasNameType:ShortName:"
+        ],
+        "PrioritizedValues": [
+          "Example PrioritizedValues"
         ],
         "CopyFromAncestry": true
       }

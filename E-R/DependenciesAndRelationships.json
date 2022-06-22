@@ -4412,7 +4412,7 @@
       {
         "cardinality": "*",
         "name": "Configurations[].PrioritizedIDs[]",
-        "targetEntity": "AliasNameType",
+        "targetEntity": "AnyObject",
         "targetGroup": "reference-data",
         "type": "relation"
       }

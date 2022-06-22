@@ -199,6 +199,8 @@ class "WellboreSC" <<master-data>>
    "Wellbore" --> "1" "Field" : "FieldID"
    class "DenormalizationAndCounterConfiguration" <<reference-data>>
    "WellboreSC" --> "1" "DenormalizationAndCounterConfiguration" : "ConfigurationID"
+   class "reference-data/AnyObject" <<reference-data>>
+   "DenormalizationAndCounterConfiguration" --> "*" "reference-data/AnyObject" : "Configurations[].PrioritizedIDs[]"
    "WellboreSC" --> "1" "GeoPoliticalEntity" : "CountryID"
    "WellboreSC" --> "1" "Field" : "FieldID"
 }

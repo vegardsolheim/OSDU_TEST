@@ -131,12 +131,12 @@
             "Denormalized": {
               "type": "object",
               "title": "Denormalized Properties",
-              "description": "A dedicated structure for derived/denormalized property values.",
+              "description": "A dedicated structure for derived/denormalized property values. This group of properties is derived from other locations in the schema for easier discovery, simple matching or simple data organization. Some properties may have a more fuzzy meaning than the original sources. For precise definitions, please consult the array values.",
               "properties": {
                 "SpudDate": {
                   "type": "string",
                   "title": "Spud Date",
-                  "description": "Date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.",
+                  "description": "Denormalized, derived from data.FacilityEvents[] where data.FacilityEvents[]FacilityEventType is \"Spud\" or similar. For \"Spud\" the definition is \"The date the drillbit first penetrates the earth's surface for a new well which may coincide with the drilling start of the well's first wellbore.\" This definition may not apply if other facility event types were used instead.",
                   "format": "date",
                   "example": "1992-10-04",
                   "x-osdu-frame-of-reference": "DateTime"
@@ -170,7 +170,7 @@
                 "UWI": {
                   "type": "string",
                   "title": "Unique Well Identifier",
-                  "description": "Denormalized: Derived from parent via WellID from data.FacilityID if the current platform decided to record the UWI there, or copied from data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID has the preferred value corresponding to the meaning of UWI. If the value is not available on this Wellbore, it is derived from the parent via WellID.",
+                  "description": "Denormalized: If not present on the Wellbore, derived from parent via WellID from  data.NameAliases[].AliasName where data.NameAliases[].AliasNameTypeID matches the PrioritizedIDs list in the configuration (DenormalizationAndCounterConfiguration).",
                   "example": "8816"
                 }
               }
@@ -195,7 +195,7 @@
                     "pattern": "^[\\w\\-.]+$"
                   },
                   "Count": {
-                    "type": "string",
+                    "type": "integer",
                     "title": "Count",
                     "description": "The number of records relating to the data.WellboreID.",
                     "example": 15
