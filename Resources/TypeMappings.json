@@ -19,6 +19,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "BasinType"
   },
+  "Bit Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "BitType"
+  },
   "Business Intention": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
@@ -62,6 +66,10 @@
   "Directional Survey Compute Method": {
     "AliasName": "PPDM List Name",
     "OSDU": "CalculationMethodType"
+  },
+  "Drill Bit Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "BitType"
   },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -158,6 +166,10 @@
   "R_DIR_SRVY_COMPUTE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "CalculationMethodType"
+  },
+  "R_DRILL_BIT_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "BitType"
   },
   "R_ENCODING_TYPE": {
     "AliasName": "PPDM Table Name",

@@ -108,10 +108,10 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
-    "kind": "reference-data--BitType:1.0.0",
-    "Key": "BitType.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.0.json",
-    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+    "kind": "reference-data--BitType:1.0.1",
+    "Key": "BitType.1.0.1",
+    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.1.json",
+    "LastCommitDate": "2022-06-24T12:46:54+02:00"
   },
   {
     "kind": "reference-data--BoundaryRelationType:1.0.0",
@@ -1191,7 +1191,7 @@
     "kind": "reference-data--TubularMaterialType:1.0.0",
     "Key": "TubularMaterialType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json",
-    "LastCommitDate": "2022-03-26T07:44:30+01:00"
+    "LastCommitDate": "2022-04-05T05:52:27+00:00"
   },
   {
     "kind": "reference-data--TubularUmbilicalServiceType:1.0.0",
@@ -1299,7 +1299,7 @@
     "kind": "reference-data--WellInterestType:1.0.0",
     "Key": "WellInterestType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellInterestType.1.0.0.json",
-    "LastCommitDate": "2022-04-27T12:05:47+02:00"
+    "LastCommitDate": "2022-05-03T16:56:37+00:00"
   },
   {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",

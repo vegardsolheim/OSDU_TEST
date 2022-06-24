@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-06-22T19:11:26+00:00 UTC**
+**Youngest commit date for all manifests: 2022-06-24T10:46:54+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -28,7 +28,7 @@ There are some interdependencies between different reference value types, which 
 |BinGridDefinitionMethodType:1.0.0|FIXED|Published|2|`49916c87`|Committed|&rarr; [BinGridDefinitionMethodType.1.0.0.xlsx](../Published/BinGridDefinitionMethodType.1.0.0.xlsx)|&rarr; [BinGridDefinitionMethodType.1.0.0.json](reference-data/FIXED/BinGridDefinitionMethodType.1.0.0.json) [15]|<tt>2021&#8209;02&#8209;09T02:36:40</tt>|
 |BitDullCode:1.0.0|FIXED|Published|27|`f5dc1f98`|Committed|&rarr; [BitDullCode.1.0.0.xlsx](../Published/BitDullCode.1.0.0.xlsx)|&rarr; [BitDullCode.1.0.0.json](reference-data/FIXED/BitDullCode.1.0.0.json) [16]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
 |BitReasonPulled:1.0.0|FIXED|Published|19|`f5dc1f98`|Committed|&rarr; [BitReasonPulled.1.0.0.xlsx](../Published/BitReasonPulled.1.0.0.xlsx)|&rarr; [BitReasonPulled.1.0.0.json](reference-data/FIXED/BitReasonPulled.1.0.0.json) [17]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
-|BitType:1.0.0|FIXED|Published|7|`f5dc1f98`|Committed|&rarr; [BitType.1.0.0.xlsx](../Published/BitType.1.0.0.xlsx)|&rarr; [BitType.1.0.0.json](reference-data/FIXED/BitType.1.0.0.json) [18]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
+|BitType:1.0.1|FIXED|Published|19|`f8abc8fd`|Committed|&rarr; [BitType.1.0.1.xlsx](../Published/BitType.1.0.1.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type)|&rarr; [BitType.1.0.1.json](reference-data/FIXED/BitType.1.0.1.json) [18]|<tt>2022&#8209;06&#8209;24T10:46:54</tt>|
 |BoundaryRelationType:1.0.0|FIXED|Published|2|`b751e829`|Committed|&rarr; [BoundaryRelationType.1.0.0.xlsx](../Published/BoundaryRelationType.1.0.0.xlsx)|&rarr; [BoundaryRelationType.1.0.0.json](reference-data/FIXED/BoundaryRelationType.1.0.0.json) [19]|<tt>2022&#8209;01&#8209;07T08:21:42</tt>|
 |CRS_CT_EBCRS_list_OSDU|LOCAL|Resources/IOGP/OSDU|None|`01adffb5`|Committed|&rarr; [CRS_CT_EBCRS_list_OSDU.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|See CoordinateReferenceSystem,<br>see CoordinateTransformation|<tt>2022&#8209;04&#8209;04T18:55:51</tt>|
 |CalculationMethodType:1.0.0|OPEN|Published|23|`5c9c3181`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional%20Survey%20Compute%20Method)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [20]|<tt>2022&#8209;05&#8209;06T15:36:33</tt>|

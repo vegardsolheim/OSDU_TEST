@@ -1228,6 +1228,7 @@ bhvt
 bhy
 biblio
 bibliography
+bicone
 bicubic
 bidimensional
 bif
@@ -14329,6 +14330,7 @@ trgt
 triaxial
 tribcnk
 tribeta
+tricone
 tridimensional
 tridpd
 triec
@@ -14422,6 +14424,7 @@ tsmag
 tsn
 tsng
 tsoc
+tsp
 tspd
 tspk
 tspm
@@ -14827,6 +14830,7 @@ unsetmechanicalplug
 unsetpacker
 unsmooth
 unsmoothed
+unspsc
 unst
 unstacked
 untaken
