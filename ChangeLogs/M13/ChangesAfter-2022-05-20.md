@@ -66,6 +66,7 @@
 |PSh|2022-06-25|adjust SUPERSEDED BY|Pressure/horizontal shear wave|
 |PSv|2022-06-25|adjust SUPERSEDED BY|Pressure/vertical shear wave|
 |Sv|2022-06-25|adjust SUPERSEDED BY|Vertical shear wave|
+|PressureVerticalShearWave|2022-06-25|Removed blank from NAME4| |
 
 [Back to TOC](#TOC)
 

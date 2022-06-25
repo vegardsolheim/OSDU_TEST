@@ -1059,7 +1059,7 @@
     "kind": "reference-data--SeismicWaveType:1.0.1",
     "Key": "SeismicWaveType.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json",
-    "LastCommitDate": "2022-06-25T15:58:03+02:00"
+    "LastCommitDate": "2022-06-25T17:41:32+02:00"
   },
   {
     "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",

@@ -82,10 +82,10 @@
         "Name": "P-Sv",
         "Code": "PSv",
         "InactiveIndicator": true,
-        "Description": "DEPRECATED: Please use Code=\"PressureVertical ShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
+        "Description": "DEPRECATED: Please use Code=\"PressureVerticalShearWave\" with Name=\"Pressure/vertical shear wave\" instead. Indicates that the seismic waves correspond to Vertical Shear waves",
         "AttributionAuthority": "PPDM Members",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.",
+        "CommitDate": "2022-06-25T17:41:32+02:00"
       }
     },
     {
@@ -217,7 +217,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureVertical%20ShearWave",
+      "id": "{{NAMESPACE}}:reference-data--SeismicWaveType:PressureVerticalShearWave",
       "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
       "acl": {
         "owners": [
@@ -244,11 +244,11 @@
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
-        "Code": "PressureVertical ShearWave",
+        "Code": "PressureVerticalShearWave",
         "Description": "A mix of P-waves and vertical S-waves",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.",
-        "CommitDate": "2022-06-25T15:58:03+02:00"
+        "Source": "Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.",
+        "CommitDate": "2022-06-25T17:41:32+02:00"
       }
     },
     {
