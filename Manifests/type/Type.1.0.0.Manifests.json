@@ -2771,7 +2771,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "IADC"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
