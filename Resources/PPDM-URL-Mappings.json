@@ -56,6 +56,15 @@
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
   ],
+  "SeismicMigrationType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"
+  ],
+  "SeismicPickingType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Pick_Method"
+  ],
+  "SeismicWaveType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"
+  ],
   "TubularMaterialType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],

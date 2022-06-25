@@ -191,6 +191,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "DataRuleDimensionType"
   },
+  "R_SEIS_PICK_METHOD": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicPickingType"
+  },
   "R_SEIS_PROC_PARM": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
@@ -198,6 +202,10 @@
   "R_SEIS_PROC_PARM_TYPE": {
     "AliasName": "PPDM Table Name",
     "OSDU": "ProcessingParameterType"
+  },
+  "R_SEIS_PROC_STEP_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicMigrationType"
   },
   "R_STRAT_NAME_SET_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -227,9 +235,33 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellRole"
   },
+  "Seismic Marker Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "MarkerType"
+  },
+  "Seismic Migration Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicMigrationType"
+  },
+  "Seismic Migration Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "SeismicMigrationType"
+  },
+  "Seismic Pick Technique, Seismic Picking Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "SeismicPickingType"
+  },
+  "Seismic Picking Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicPickingType"
+  },
   "Seismic Processing Parameter Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "ProcessingParameterType"
+  },
+  "Seismic Wave Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicWaveType"
   },
   "Spatial error": {
     "AliasName": "PPDM Alias/Alternate Name",

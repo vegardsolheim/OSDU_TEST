@@ -1014,16 +1014,16 @@
     "LastCommitDate": "2021-02-10T09:05:03+01:00"
   },
   {
-    "kind": "reference-data--SeismicMigrationType:1.0.0",
-    "Key": "SeismicMigrationType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicMigrationType.1.0.0.json",
-    "LastCommitDate": "2020-09-30T17:47:12-04:00"
+    "kind": "reference-data--SeismicMigrationType:1.0.1",
+    "Key": "SeismicMigrationType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
-    "kind": "reference-data--SeismicPickingType:1.0.0",
-    "Key": "SeismicPickingType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--SeismicPickingType:1.0.1",
+    "Key": "SeismicPickingType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
     "kind": "reference-data--SeismicProcessingStageType:1.0.0",
@@ -1056,10 +1056,10 @@
     "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
-    "kind": "reference-data--SeismicWaveType:1.0.0",
-    "Key": "SeismicWaveType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--SeismicWaveType:1.0.1",
+    "Key": "SeismicWaveType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
     "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",

@@ -30,6 +30,45 @@
 
 [Back to TOC](#TOC)
 
+## `osdu:wks:reference-data--SeismicMigrationType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|TimeMig|2022-06-25|Adjusted SUPESEDED_BY|Poststack time|
+|DepthMig|2022-06-25|Adjusted SUPESEDED_BY|Poststack depth|
+|PSTM|2022-06-25|Adjusted SUPESEDED_BY|Prestack time|
+|PSDM|2022-06-25|Adjusted SUPESEDED_BY|Prestack depth|
+|TimeMig-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Poststack time - Kirchhoff|
+|DepthMig-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Poststack depth - Kirchhoff|
+|PSTM-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Prestack time - Kirchhoff|
+|PSDM-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Prestack depth - Kirchhoff|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicPickingType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Mixed|2022-06-02|-| |
+|Automatic|2022-06-02|Revised definition| |
+|Manual|2022-06-02|Revised definition and provided a resource| |
+|Autotracked|2022-06-25|Do not use. Use superceded value of Automatic|Automatic|
+|InterpolatedSeed|2022-06-02|Do not use. Use superceded value of Mixed|Mixed|
+|PrimarySeed|2022-06-02|Do not use. Use superceded value of Automatic|Automatic|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicWaveType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Sh|2022-06-25|adjust SUPERSEDED BY|Horizontal shear wave|
+|PSh|2022-06-25|adjust SUPERSEDED BY|Pressure/horizontal shear wave|
+|PSv|2022-06-25|adjust SUPERSEDED BY|Pressure/vertical shear wave|
+|Sv|2022-06-25|adjust SUPERSEDED BY|Vertical shear wave|
+
+[Back to TOC](#TOC)
+
 ## `osdu:wks:reference-data--VerticalMeasurementType:1.0.1`
 
 |Record `id` | Date | Change Note | Superseded by Name |
