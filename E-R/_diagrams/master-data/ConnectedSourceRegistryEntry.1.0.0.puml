@@ -100,6 +100,7 @@ class "ConnectedSourceRegistryEntry" <<master-data>>
    abstract class "AbstractGeoProspectContext" <<abstract>>
    abstract class "AbstractSpatialLocation" <<abstract>>
    abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
+   "AbstractAnyCrsFeatureCollection" --> "1" "UnitOfMeasure" : "VerticalUnitID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "ConnectedSourceRegistryEntry" *-- "1" "AbstractMaster" : "allOf"
    class "Agreement" <<master-data>>

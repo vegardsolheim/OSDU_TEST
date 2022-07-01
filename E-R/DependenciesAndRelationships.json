@@ -3718,7 +3718,7 @@
   },
   "ConnectedSourceDataJob.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0",
+      "AbstractMaster.1.1.0",
       "AbstractLegalTags.1.0.0",
       "AbstractAccessControlList.1.0.0"
     ],
@@ -3730,7 +3730,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -3759,7 +3759,7 @@
   },
   "ConnectedSourceRegistryEntry.1.0.0": {
     "dependencies": [
-      "AbstractMaster.1.0.0"
+      "AbstractMaster.1.1.0"
     ],
     "entity_name": "ConnectedSourceRegistryEntry",
     "group": "master-data",
@@ -3769,7 +3769,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractMaster.1.0.0",
+        "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },

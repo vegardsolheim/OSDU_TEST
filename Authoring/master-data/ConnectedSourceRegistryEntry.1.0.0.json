@@ -5,9 +5,27 @@
   "title": "Connected Source Registry Entry",
   "description": "System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.",
   "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
   "allOf": [
     {
-      "$ref": "../abstract/AbstractMaster.1.0.0.json"
+      "$ref": "../abstract/AbstractMaster.1.1.0.json"
     },
     {
       "type": "object",
