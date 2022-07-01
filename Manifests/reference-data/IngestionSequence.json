@@ -615,7 +615,7 @@
     "kind": "reference-data--OSDUJsonExtensions:1.0.0",
     "Key": "OSDUJsonExtensions.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/OSDUJsonExtensions.1.0.0.json",
-    "LastCommitDate": "2021-10-16T15:01:00+02:00"
+    "LastCommitDate": "2022-06-22T21:11:26+02:00"
   },
   {
     "kind": "reference-data--OSDURegion:1.0.0",
@@ -639,7 +639,7 @@
     "kind": "reference-data--OperatingEnvironment:1.0.0",
     "Key": "OperatingEnvironment.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/OperatingEnvironment.1.0.0.json",
-    "LastCommitDate": "2022-01-30T16:04:24+01:00"
+    "LastCommitDate": "2022-06-10T10:29:35+02:00"
   },
   {
     "kind": "reference-data--OrderingCriteriaType:1.0.0",
@@ -951,7 +951,7 @@
     "kind": "reference-data--SchemaFormatType:1.0.0",
     "Key": "SchemaFormatType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json",
-    "LastCommitDate": "2022-03-17T15:49:08+01:00"
+    "LastCommitDate": "2022-06-15T20:21:07+02:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
@@ -1260,10 +1260,10 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--VerticalMeasurementType:1.0.0",
-    "Key": "VerticalMeasurementType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.0.json",
-    "LastCommitDate": "2022-05-05T08:06:06+02:00"
+    "kind": "reference-data--VerticalMeasurementType:1.0.1",
+    "Key": "VerticalMeasurementType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.1.json",
+    "LastCommitDate": "2022-06-10T10:34:25+02:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",
