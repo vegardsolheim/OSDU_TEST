@@ -13,6 +13,7 @@ class EntityDependencies(object):
     ENTITY_DEPENDENCIES_PATH = None
     ENTITY_NAME = 'entity_name'
     ENTITY_GROUP = Constants.GROUP
+    SUPERSEDED_BY = 'superseded_by'
 
     def __init__(self):
         if EntityDependencies.ENTITY_DEPENDENCIES is None:

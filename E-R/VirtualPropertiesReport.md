@@ -316,6 +316,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementPath:1.0.0](reference-data/VerticalMeasurementPath.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementSource:1.0.0](reference-data/VerticalMeasurementSource.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--VerticalMeasurementType:1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) |  - | data.Name | No location defined in schema|
+|&rarr; [osdu:wks:reference-data--VerticalMeasurementType:1.0.1](reference-data/VerticalMeasurementType.1.0.1.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WeatherType:1.0.0](reference-data/WeatherType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellActivityPhaseType:1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) |  - | data.Name | No location defined in schema|
 |&rarr; [osdu:wks:reference-data--WellActivityProgramType:1.0.0](reference-data/WellActivityProgramType.1.0.0.md) |  - | data.Name | No location defined in schema|
@@ -389,6 +390,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:work-product-component--SeismicLineGeometry:1.0.0](work-product-component/SeismicLineGeometry.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.FirstLocation<br>4: data.LastLocation | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.0.0](work-product-component/SeismicTraceData.1.0.0.md) | 1: data.LiveTraceOutline<br>2: data.SpatialArea<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.1.0](work-product-component/SeismicTraceData.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint<br>3: data.LiveTraceOutline | data.Name | Spatial priority as per schema<br>Spatial priority as per schema<br>Not in list|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.2.0](work-product-component/SeismicTraceData.1.2.0.md) | 1: data.LiveTraceOutline<br>2: data.SpatialArea<br>3: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](work-product-component/StratigraphicColumn.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0](work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0](work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | 1: data.SpatialArea<br>2: data.SpatialPoint | data.Name | Spatial priority as per schema|

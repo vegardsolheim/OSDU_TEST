@@ -68,7 +68,7 @@
     "WellboreID": "partition-id:master-data--Wellbore:NPD-4055:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 18.0,
-      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KB:",
+      "VerticalMeasurementTypeID": "partition_id:reference-data--VerticalMeasurementType:KellyBushing:",
       "VerticalMeasurementPathID": "partition_id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementUnitOfMeasureID": "partition_id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition_id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",

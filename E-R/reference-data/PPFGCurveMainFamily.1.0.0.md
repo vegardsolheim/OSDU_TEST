@@ -101,8 +101,8 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
 |FracturePressureGradient|FracturePressureGradient|Fracture Pressure Gradient|Curve describing the values from a Fracture Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |FracturePressure|FracturePressure|Fracture Pressure|Curve describing the values from a Fracture Pressure Analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Geomechnanics|Geomechnanics|Geomechnanics|Curve describing the value from a Geomechanical answer analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|MPD|MPD|MPD |Curve displaying the Managed Pressure Drilling|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Margin|Margin|Margin|Curve describing the margin used for the PPFG Study|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|MPD|MPD|MPD |Curve displaying the Managed Pressure Drilling|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |OverpressureGradient|OverpressureGradient|Overpressure Gradient|Curve from an Overpressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Overpressure|Overpressure|Overpressure|Curve from an Overpressure analysis|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |PorePressureGradient|PorePressureGradient|Pore Pressure Gradient|Curve describing the values from a Pore Pressure Gradient|OSDU|Workbook Published/PPFGCurveMainFamily.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

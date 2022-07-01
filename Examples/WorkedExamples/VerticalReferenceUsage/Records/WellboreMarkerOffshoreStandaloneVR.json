@@ -6,7 +6,7 @@
     "VerticalMeasurement": {
       "VerticalMeasurement": 27.5,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     },

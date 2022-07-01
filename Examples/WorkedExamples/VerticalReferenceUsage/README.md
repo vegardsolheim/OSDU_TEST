@@ -17,7 +17,7 @@ Below the Wellbore `VerticalMeasurements[]` array. Each array object can have th
 | data.VerticalMeasurements[].EffectiveDateTime                                                                                                                                                                                 | string     | The date and time at which a vertical measurement instance becomes effective.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 | data.VerticalMeasurements[].VerticalMeasurement                                                                                                                                                                               | number     | The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.                                                                                                                                                                                                                                                                                                                                                   |
 | data.VerticalMeasurements[].TerminationDateTime                                                                                                                                                                               | string     | The date and time at which a vertical measurement instance is no longer in effect.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| data.VerticalMeasurements[].VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../../../E-R/reference-data/VerticalMeasurementType.1.0.0.md)                                                                          | string     | Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| data.VerticalMeasurements[].VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../../../E-R/reference-data/VerticalMeasurementType.1.0.1.md)                                                                          | string     | Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | data.VerticalMeasurements[].VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../../../E-R/reference-data/VerticalMeasurementPath.1.0.0.md)                                                                          | string     | Specifies Measured Depth, True Vertical Depth, or Elevation. key)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | data.VerticalMeasurements[].VerticalMeasurementSourceID &rarr; [VerticalMeasurementSource](../../../E-R/reference-data/VerticalMeasurementSource.1.0.0.md)                                                                    | string     | Specifies Driller vs Logger.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | data.VerticalMeasurements[].WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](../../../E-R/work-product-component/WellboreTrajectory.1.0.0.md)                                                                              | string     | Specifies what directional survey or wellpath was used to calculate the TVD.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
@@ -48,7 +48,7 @@ possible via data.`VerticalMeasurement.VerticalMeasurementID`.
 | data.VerticalMeasurement.EffectiveDateTime                                                                                                                                                                                    | string      | The date and time at which a vertical measurement instance becomes effective.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |             |
 | data.VerticalMeasurement.VerticalMeasurement                                                                                                                                                                                  | number      | The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.                                                                                                                                                                                                                                                                                                                                                   |             |
 | data.VerticalMeasurement.TerminationDateTime                                                                                                                                                                                  | string      | The date and time at which a vertical measurement instance is no longer in effect.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |             |
-| data.VerticalMeasurement.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../../../E-R/reference-data/VerticalMeasurementType.1.0.0.md)                                                                             | string      | Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |             |
+| data.VerticalMeasurement.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../../../E-R/reference-data/VerticalMeasurementType.1.0.1.md)                                                                             | string      | Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |             |
 | data.VerticalMeasurement.VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../../../E-R/reference-data/VerticalMeasurementPath.1.0.0.md)                                                                             | string      | Specifies Measured Depth, True Vertical Depth, or Elevation. key)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |             |
 | data.VerticalMeasurement.VerticalMeasurementSourceID &rarr; [VerticalMeasurementSource](../../../E-R/reference-data/VerticalMeasurementSource.1.0.0.md)                                                                       | string      | Specifies Driller vs Logger.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |             |
 | data.VerticalMeasurement.WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](../../../E-R/work-product-component/WellboreTrajectory.1.0.0.md)                                                                                 | string      | Specifies what directional survey or wellpath was used to calculate the TVD.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |             |
@@ -123,7 +123,7 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -147,7 +147,7 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       },
@@ -155,7 +155,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "DF 25 m",
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -164,7 +164,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -173,7 +173,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "TD TVDVRS",
         "VerticalMeasurement": 1300.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -182,7 +182,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "TD TVDZDP",
         "VerticalMeasurement": 1325.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
@@ -207,7 +207,7 @@ Below, please find extracted record fragments from an example well record:
       {
         "VerticalMeasurementID": "MSL EPSG:5714",
         "VerticalMeasurement": 0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
       }
@@ -232,7 +232,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "DF 25 m",
         "VerticalMeasurement": 25.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -257,7 +257,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "SF 76.5 m",
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -283,7 +283,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "TD TVDVRS",
         "VerticalMeasurement": 1300.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
@@ -309,7 +309,7 @@ Below, please find extracted record fragments from an example well record:
         "VerticalMeasurementID": "TD TVDZDP",
         "VerticalMeasurement": 1325.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
@@ -352,7 +352,7 @@ Below, please find extracted record fragments from an example well record:
     "VerticalMeasurement": {
       "VerticalMeasurement": 27.5,
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DF:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714"
     }
@@ -419,7 +419,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "NAVD88 EPSG:5703",
         "VerticalMeasurement": 0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       },
@@ -427,7 +427,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "GL 984.25 ft",
         "VerticalMeasurement": 984.25,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:ft:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
@@ -452,7 +452,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "NAVD88 EPSG:5703",
         "VerticalMeasurement": 0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Energistics:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MSL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5703:"
       }
@@ -477,7 +477,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "GL 984.25 ft",
         "VerticalMeasurement": 0.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GL:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:GroundLevel:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
@@ -503,7 +503,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "RT 10 m",
         "VerticalMeasurement": 10.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "GL 984.25 ft"
@@ -529,7 +529,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "TD TVDVRS",
         "VerticalMeasurement": 1200.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Well:WellOnshore-1:",
         "VerticalReferenceID": "NAVD88 EPSG:5703"
@@ -555,7 +555,7 @@ The links open the example records, the expandable sections above show the fragm
         "VerticalMeasurementID": "TD TVDZDP",
         "VerticalMeasurement": 1510.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:DemoWellbore:",
         "VerticalReferenceID": "RT 10 m"

@@ -103,8 +103,8 @@ Possible outcomes from a drilling activity
 
 |`id` with prefix `namespace:reference-data--ActivityOutcome:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|OK|OK|OK|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |fail|fail|Fail|The operation failed|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|OK|OK|OK|The operation completed successfully|OSDU|Workbook Published/ActivityOutcome.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  

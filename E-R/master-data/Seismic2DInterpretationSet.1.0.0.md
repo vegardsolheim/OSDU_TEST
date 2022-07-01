@@ -179,6 +179,7 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 | Referred to by | [SeismicLineGeometry.1.0.0](../work-product-component/SeismicLineGeometry.1.0.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred2DInterpretationSetID | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred2DInterpretationSetID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

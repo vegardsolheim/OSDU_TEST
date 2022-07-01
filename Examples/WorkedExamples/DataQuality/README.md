@@ -161,7 +161,7 @@ rules are executed.
       {
         "VerticalMeasurementID": "Measured_From",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
@@ -169,7 +169,7 @@ rules are executed.
       {
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 2790.0,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TD:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
@@ -178,7 +178,7 @@ rules are executed.
         "VerticalMeasurementID": "PBD",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 1456,
-        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PlugBackDepth:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Example VerticalReferenceID"
@@ -186,7 +186,7 @@ rules are executed.
       {
         "VerticalMeasurementID": "KB",
         "VerticalMeasurement": 2596.72,
-        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KB:",
+        "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KellyBushing:",
         "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Example VerticalReferenceID"
@@ -329,7 +329,7 @@ values.
   "data": {
     "Name": "Validity rule for VerticalMeasurement",
     "ExternalRuleID": "Example ExternalRuleID",
-    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be greater than 1000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:PBD",
+    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be greater than 1000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:PlugBackDepth",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
     "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",
@@ -357,7 +357,7 @@ values.
   "data": {
     "Name": "Validity rule for VerticalMeasurement",
     "ExternalRuleID": "Example ExternalRuleID",
-    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be less than 2000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:KB",
+    "DataRuleStatement": "VerticalMeasurements.VerticalMeasurement should be less than 2000m when VerticalMeasurements.VerticalMeasurementTypeID is namespace:reference-data--VerticalMeasurementType:KellyBushing",
     "DataRuleRevision": "Example DataRuleRevision",
     "DataRuleStatus": "Example DataRuleStatus",
     "DataRuleCreatedOn": "2020-02-13T09:13:15.55Z",

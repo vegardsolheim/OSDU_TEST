@@ -690,8 +690,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
          facility for e.g., core and rock or fluid samples, seismic tapes, etc._
    2. New work-product-component type
-       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) _
-          The meta-data about a rock sample analysis related to core or outcrop rock samples._
+       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) 
+          _The meta-data about a rock sample analysis related to core or outcrop rock samples._
    3. New reference-data types
        1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
           reference value type for Conventional Cores._
@@ -703,8 +703,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
           _The kind of permeability measurement applied in, e.g., routine core analysis._
        5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](./reference-data/PorosityMeasurementType.1.0.0.md)
           _The kind of porosity measurement applied in, e.g., routine core analysis._
-       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) _
-          The enumeration for PressureMeasurement types like Ambient or Overburden._
+       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) 
+          _The enumeration for PressureMeasurement types like Ambient or Overburden._
        7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](./reference-data/RockSampleType.1.0.0.md) _The classification
           of rock samples._
        8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](./reference-data/SampleOrientationType.1.0.0.md) _The
@@ -724,3 +724,25 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-05-20 (towards M13)
 
 Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-2022-05-20.md).
+
+1. **Reference Value Changes/Updates**
+    1. `osdu:wks:reference-data--VerticalMeasurementType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/VerticalMeasurementType.1.0.1.md).
+    2. `osdu:wks:reference-data--SchemaFormatType:1.0.0` content is augmented with new values to support SEG-Y and SEG-D
+       formats.
+    3. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
+       reference value manifest contains more alias definitions, which were earlier lumped together. See
+       [documentation](./reference-data/OperatingEnvironment.1.0.0.md).
+2. **Seismic Domain**
+    1. [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](./work-product-component/SeismicTraceData.1.2.0.md)
+        1. Additional property `data.TimeLapse`, which allows an association to
+           a [TimeSeries](./work-product-component/TimeSeries.1.0.0.md) record, which holds the different times (or
+           rather dates) and sequence of 4D seismic.<br>Migration
+           instructions [are provided](../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md) but only needed in cases
+           of SeismicTraceData being part of a time-lapse series.
+        2. [WorkedExamples](../Examples/WorkedExamples/Seismic4D/README.md) demonstrating the combined use of
+           activities, seismic projects and seismic trace data.

@@ -93,17 +93,17 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 
 |`id` with prefix `namespace:reference-data--SeismicAttributeType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|AttributionRevision|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|AVOGradient|AVOGradient|AVO - Gradient|Slope of amplitude-versus-offset trend.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
-|AVOIntercept|AVOIntercept|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AccelBaseplate|AccelBaseplate|Vibrator baseplate|Accelerometer signal on vibrator baseplate.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |AccelReactionMass|AccelReactionMass|Vibrator reaction mass|Accelerometer signal on vibrator mass.|SEG|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|SEG-Y_r2.0: SEG-Y revision 2.0 Data Exchange format|Revision 2.0|
 |AcousticImpedance|AcousticImpedance|AcousticImpedance|Acoustic impedance is the property that measures the resistance that a system presents to the flow of a compressional seismic wave. This property is directly proportional to the density of the medium and the velocity propagation of the acoustic wave in the medium. Extremely important attribute for reservoir characterization.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 71d1f1e6.|2021-12-17T17:05:11+01:00|-|-|
 |AmpAvg|AmpAvg|Amplitude - Average|Mean amplitude over some window.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpEnv|AmpEnv|Amplitude - Envelope|Magnitude of a smoothed representation of the signal.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpInst|AmpInst|Amplitude - Instantaneous|Magnitude of analytic signal.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
+|Amplitude|Amplitude|Amplitude|Undifferentiated seismic data.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpPeak|AmpPeak|Amplitude - Peak|Nearest maximum amplitude.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |AmpRMS|AmpRMS|Amplitude - RMS|Root-mean-square over some window.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
-|Amplitude|Amplitude|Amplitude|Undifferentiated seismic data.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
+|AVOGradient|AVOGradient|AVO - Gradient|Slope of amplitude-versus-offset trend.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
+|AVOIntercept|AVOIntercept|AVO - Intercept|Zero offset amplitude projection of amplitude-versus-offset trend.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |Azimuth|Azimuth|Azimuth|Compass direction of dipping inferred event.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
 |BulkModulus|BulkModulus|BulkModulus|One of the elastic moduli, sometimes called incompressibility or volumetric modulus.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA 18434c42.|2021-12-17T17:14:27+01:00|-|-|
 |Coherence|Coherence|Coherence|Measure of similarity.|OSDU|Workbook Published/SeismicAttributeType.1.0.0.xlsx; commit SHA d1d02436.|2021-02-10T09:05:03+01:00|-|-|
@@ -169,6 +169,7 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicAttributes[].SeismicAttributeTypeID | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicAttributeTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicAttributeTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicAttributeTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
