@@ -197,7 +197,6 @@
                       "Value": "valueofparameter2"
                     }
                   ],
-                  "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:OSDUCore:",
                   "Url": "https://www.tgs.com/osdu/indexSearch",
                   "SecuritySchemeName": "TGS account"
                 },
@@ -214,7 +213,6 @@
                       "Value": "valueofparameter2"
                     }
                   ],
-                  "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:null:",
                   "Url": "null",
                   "SecuritySchemeName": "TGS account"
                 }
@@ -273,21 +271,6 @@
                         }
                       }
                     }
-                  },
-                  "SourceTypeID": {
-                    "type": "string",
-                    "title": "Source Type ID",
-                    "description": "DMS, DDMS, SOAP, etc.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "Evergreen",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ConnectedDataSourceType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                    "x-osdu-relationship": [
-                      {
-                        "GroupType": "reference-data",
-                        "EntityType": "ConnectedDataSourceType"
-                      }
-                    ]
                   },
                   "Url": {
                     "type": "string",

@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# SecuritySchemeType [Status: Pending]
+# SecuritySchemeType [Status: Accepted]
 A type of security scheme, such as OAuth2, used to generate access credentials to a resource.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--SecuritySchemeType:1.0.0`
 * Schema status: DEVELOPMENT
@@ -96,15 +96,15 @@ A type of security scheme, such as OAuth2, used to generate access credentials t
 
 # Reference Values for SecuritySchemeType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--SecuritySchemeType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Bearer|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
-|OAuth2|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Authoring/SecuritySchemeType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
+|Bearer|Bearer|Bearer Token|Requests are authorized using an access key, such as a JSON Web Token (JWT).|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|OAuth2|OAuth2|OAuth 2.0|Requests are authorized using open, industry-standard OAuth 2.0 authorization flows.|OSDU|Workbook Published/SecuritySchemeType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 
 
  

@@ -168,7 +168,6 @@
             "Value": "valueofparameter2"
           }
         ],
-        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:OSDUCore:",
         "Url": "https://www.tgs.com/osdu/indexSearch",
         "SecuritySchemeName": "TGS account"
       },
@@ -185,7 +184,6 @@
             "Value": "valueofparameter2"
           }
         ],
-        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:null:",
         "Url": "null",
         "SecuritySchemeName": "TGS account"
       }

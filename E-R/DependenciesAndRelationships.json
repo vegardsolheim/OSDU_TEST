@@ -3679,29 +3679,6 @@
       }
     ]
   },
-  "ConnectedDataSourceType.1.0.0": {
-    "dependencies": [
-      "AbstractReferenceType.1.0.0"
-    ],
-    "entity_name": "ConnectedDataSourceType",
-    "group": "reference-data",
-    "inherited_from": [
-      {
-        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
-        "name": "ReferenceType"
-      }
-    ],
-    "kind": "osdu:wks:reference-data--ConnectedDataSourceType:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractReferenceType.1.0.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      }
-    ]
-  },
   "ConnectedSource.Generic.1.0.0": {
     "dependencies": [
       "AbstractDataset.1.0.0"
@@ -3762,13 +3739,6 @@
         "name": "ConnectedSourceRegistryEntryID",
         "targetEntity": "ConnectedSourceRegistryEntry",
         "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "Workflows[].SourceTypeID",
-        "targetEntity": "ConnectedDataSourceType",
-        "targetGroup": "reference-data",
         "type": "relation"
       },
       {

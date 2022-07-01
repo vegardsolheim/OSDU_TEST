@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ConnectedSource.Generic [Status: Pending]
+# ConnectedSource.Generic [Status: Accepted]
 The dataset linked to a connected source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--ConnectedSource.Generic:1.0.0`
 * Schema status: DEVELOPMENT

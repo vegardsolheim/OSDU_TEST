@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# OAuth2FlowType [Status: Pending]
+# OAuth2FlowType [Status: Accepted]
 Flows, or grants, supported within the OAuth 2.0 authorization framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--OAuth2FlowType:1.0.0`
 * Schema status: DEVELOPMENT
@@ -96,18 +96,18 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
 
 # Reference Values for OAuth2FlowType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--OAuth2FlowType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|AuthorizationCode|AuthorizationCode|Authorization Code|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
-|ClientCredentials|ClientCredentials|Client Credentials|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
-|PasswordCredentials|PasswordCredentials|Password Grant|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely. |Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
-|PKCE|PKCE|PKCE|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
-|RefreshToken|RefreshToken|Refresh Token|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Authoring/OAuth2FlowType.1.0.0.xlsx; commit SHA 1688df5c.|2021-07-26T16:52:02+02:00|
+|AuthorizationCode|AuthorizationCode|Authorization Code|The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|ClientCredentials|ClientCredentials|Client Credentials|The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user&#x27;s resources.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|PasswordCredentials|PasswordCredentials|Password Grant|The Password grant type is a way to exchange a user&#x27;s credentials for an access token. Because the client application has to collect the user&#x27;s password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely. |Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|PKCE|PKCE|PKCE|PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
+|RefreshToken|RefreshToken|Refresh Token|The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.|Internet Engineering Task Force (IETF)|https://datatracker.ietf.org/doc/html/rfc6749|Workbook Published/OAuth2FlowType.1.0.0.xlsx; commit SHA a32f0561.|2022-07-01T11:30:40-05:00|
 
 
  

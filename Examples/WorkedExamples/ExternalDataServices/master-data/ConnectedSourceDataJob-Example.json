@@ -65,7 +65,6 @@
             "Value": "valueofparameter2"
           }
         ],
-        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:OSDUCore:",
         "Url": "https://www.tgs.com/osdu/indexSearch",
         "SecuritySchemeName": "TGS_Main"
       },
@@ -82,7 +81,6 @@
             "Value": "valueofparameter2"
           }
         ],
-        "SourceTypeID": "partition-id:reference-data--ConnectedDataSourceType:null:",
         "Url": "null",
         "SecuritySchemeName": "null"
       }
