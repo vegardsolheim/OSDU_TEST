@@ -90,6 +90,7 @@ class Constants(object):
     EMPTY_OBJECT = {'type': 'object'}
     DEPENDENCIES = 'DependenciesAndRelationships.json'
     SUPERSEDED_BY = 'superseded_by'
+    SUPERSEDED_BY_LATEST = 'superseded_by_latest'
     TYPE_MANIFESTS = '{}.Manifests.json'
     REFERENCE_VALUES_FOLDER = ['Generated', 'reference-values']
     DICTIONARY_EXT = '.dictionary'

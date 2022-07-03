@@ -21,11 +21,18 @@ class EntityTypeToMarkdown(object):
     def __build_dictionaries(target_dict: dict, mode: str):
         folder = Constants.ER_FOLDER if mode == '*.md' else Constants.GENERATED_FOLDER
         for file in Utility.find_files(folder, Constants.SCHEMA_ROOT, mode):
-            name = os.path.basename(file).split('.')[0]
+            name = EntityTypeToMarkdown.__strip_semantic_version(file)
             entity_version = os.path.basename(os.path.splitext(file)[0])
             target_dict[entity_version] = file
             if EntityTypeToMarkdown.__is_md_version_higher_or_equal(file, target_dict.get(name, file)):
                 target_dict[name] = file
+
+    @staticmethod
+    def __strip_semantic_version(path: str) -> str:
+        parts = os.path.splitext(os.path.basename(path))[0].split('.')
+        if len(parts) > 3:
+            return '.'.join(parts[:-3])
+        return path
 
     @staticmethod
     def __is_md_version_higher_or_equal(this_version: str, reference_version: str):

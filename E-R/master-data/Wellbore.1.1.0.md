@@ -8,7 +8,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** to schema kind [`osdu:wks:master-data--Wellbore:1.1.0`](../../Guides/MigrationGuides/M12/Wellbore.1.0.0.md)
+* **Migration Guide** [`osdu:wks:master-data--Wellbore:1.0.0` &rarr; `osdu:wks:master-data--Wellbore:1.1.0`](../../Guides/MigrationGuides/M12/Wellbore.1.0.0.md)
 * Link to &rarr; [Proposal workbook Wellbore.1.1.0.xlsx](../../Proposals/master-data/Wellbore.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema Wellbore.1.1.0.json](../../Authoring/master-data/Wellbore.1.1.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.1.0.json](../../Generated/master-data/Wellbore.1.1.0.json)

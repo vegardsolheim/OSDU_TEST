@@ -7,7 +7,7 @@
 A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0`
 * Schema status: PUBLISHED
-* **Migration Guide** to schema kind [`osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0`](../../Guides/MigrationGuides/M12/AbstractAnyCrsFeatureCollection.1.0.0.md)
+* **Migration Guide** [`osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0` &rarr; `osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0`](../../Guides/MigrationGuides/M12/AbstractAnyCrsFeatureCollection.1.0.0.md)
 * Link to &rarr; [Authoring Schema AbstractAnyCrsFeatureCollection.1.1.0.json](../../Authoring/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractAnyCrsFeatureCollection.1.1.0.json](../../Generated/abstract/AbstractAnyCrsFeatureCollection.1.1.0.json)
  
