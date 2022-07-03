@@ -9,7 +9,7 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
-* **Migration Guide** to schema kind [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
 * Link to &rarr; [Proposal workbook StratigraphicColumnRankInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Authoring/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Generated/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)

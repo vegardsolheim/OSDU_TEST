@@ -9,7 +9,7 @@ A single logical dataset containing seismic samples.
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Migration Guide** from schema kind [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md)
 * Link to &rarr; [Proposal workbook SeismicTraceData.1.2.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.2.0.xlsx)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.2.0.json](../../Authoring/work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.2.0.json](../../Generated/work-product-component/SeismicTraceData.1.2.0.json)

@@ -7,7 +7,7 @@ M11 changes the indexing hints for [`osdu:wks:AbstractBusinessRule:1.0.0`](../..
 * `data.BusinessRules.DataRuleSets[]` changes from `object` to `nested` for queries with logical operations.
 * `data.BusinessRules.DataRules[]` changes from `object` to `nested` for queries with logical operations.
 
-# Migration
+# Migration to `osdu:wks:AbstractBusinessRule:1.0.0`
 
 In order to become effective, the records including the `AbstractBusinessRule` fragment must be re-indexed.
 

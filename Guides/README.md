@@ -16,6 +16,7 @@
       * [0.5.1.3 Chapter References](Chapters/00-Preface.md#0513-chapter-references)
     * [0.5.2 Table of Contents Generation](Chapters/00-Preface.md#052-table-of-contents-generation)
     * [0.5.3 Internal Chapter Reference Validation](Chapters/00-Preface.md#053-internal-chapter-reference-validation)
+  * [0.6 Migration Guides](Chapters/00-Preface.md#06-migration-guides)
 * [1 Introduction](Chapters/01-Introduction.md#1-introduction)
   * [1.1 Objective](Chapters/01-Introduction.md#11-objective)
   * [1.2 Audience](Chapters/01-Introduction.md#12-audience)

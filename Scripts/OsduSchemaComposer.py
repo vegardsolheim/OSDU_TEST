@@ -359,8 +359,9 @@ class OsduSchemaComposer(object):
         for entity, item in self.entity_dependencies.items():
             name = Constants.entity_name_from_entity_version(entity)
             if versions := names.get(name, []):
-                latest = versions[0]
-                item[Constants.SUPERSEDED_BY] = latest
+                item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
+                if idx := versions.index(entity) if entity in versions else None:
+                    item[Constants.SUPERSEDED_BY] = versions[max(idx-1, 0)]
 
     @staticmethod
     def __get_group_from_entity(entity: str):

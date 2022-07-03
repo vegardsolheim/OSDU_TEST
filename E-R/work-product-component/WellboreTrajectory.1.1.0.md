@@ -9,7 +9,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`
-* **Migration Guide** to schema kind [`osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../../Guides/MigrationGuides/M07/WellboreTrajectory.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0` &rarr; `osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../../Guides/MigrationGuides/M07/WellboreTrajectory.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellboreTrajectory.1.1.0.xlsx](../../Proposals/work-product-component/WellboreTrajectory.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.1.0.json](../../Authoring/work-product-component/WellboreTrajectory.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.1.0.json](../../Generated/work-product-component/WellboreTrajectory.1.1.0.json)

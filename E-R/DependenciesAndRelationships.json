@@ -159,7 +159,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractAnyCrsFeatureCollection.1.1.0"
+    "superseded_by": "AbstractAnyCrsFeatureCollection.1.1.0",
+    "superseded_by_latest": "AbstractAnyCrsFeatureCollection.1.1.0"
   },
   "AbstractAnyCrsFeatureCollection.1.1.0": {
     "dependencies": [],
@@ -190,7 +191,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractAnyCrsFeatureCollection.1.1.0"
+    "superseded_by_latest": "AbstractAnyCrsFeatureCollection.1.1.0"
   },
   "AbstractBinGrid.1.0.0": {
     "dependencies": [
@@ -1161,7 +1162,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractMaster.1.1.0"
+    "superseded_by": "AbstractMaster.1.1.0",
+    "superseded_by_latest": "AbstractMaster.1.1.0"
   },
   "AbstractMaster.1.1.0": {
     "dependencies": [
@@ -1203,7 +1205,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractMaster.1.1.0"
+    "superseded_by_latest": "AbstractMaster.1.1.0"
   },
   "AbstractMetaItem.1.0.0": {
     "dependencies": [],
@@ -1387,7 +1389,8 @@
     "inherited_from": [],
     "kind": "osdu:wks:AbstractQualityMetric:1.0.0",
     "relations": [],
-    "superseded_by": "AbstractQualityMetric.1.1.0"
+    "superseded_by": "AbstractQualityMetric.1.1.0",
+    "superseded_by_latest": "AbstractQualityMetric.1.1.0"
   },
   "AbstractQualityMetric.1.1.0": {
     "dependencies": [],
@@ -1396,7 +1399,7 @@
     "inherited_from": [],
     "kind": "osdu:wks:AbstractQualityMetric:1.1.0",
     "relations": [],
-    "superseded_by": "AbstractQualityMetric.1.1.0"
+    "superseded_by_latest": "AbstractQualityMetric.1.1.0"
   },
   "AbstractReferenceLevel.1.0.0": {
     "dependencies": [],
@@ -1466,7 +1469,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "AbstractReferencePropertyType.1.1.0"
+    "superseded_by": "AbstractReferencePropertyType.1.1.0",
+    "superseded_by_latest": "AbstractReferencePropertyType.1.1.0"
   },
   "AbstractReferencePropertyType.1.1.0": {
     "dependencies": [
@@ -1500,7 +1504,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "AbstractReferencePropertyType.1.1.0"
+    "superseded_by_latest": "AbstractReferencePropertyType.1.1.0"
   },
   "AbstractReferenceType.1.0.0": {
     "dependencies": [
@@ -1673,7 +1677,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractSpatialLocation.1.1.0"
+    "superseded_by": "AbstractSpatialLocation.1.1.0",
+    "superseded_by_latest": "AbstractSpatialLocation.1.1.0"
   },
   "AbstractSpatialLocation.1.1.0": {
     "dependencies": [
@@ -1728,7 +1733,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractSpatialLocation.1.1.0"
+    "superseded_by_latest": "AbstractSpatialLocation.1.1.0"
   },
   "AbstractSpatialReference.1.0.0": {
     "dependencies": [],
@@ -2096,7 +2101,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractWorkProductComponent.1.1.0"
+    "superseded_by": "AbstractWorkProductComponent.1.1.0",
+    "superseded_by_latest": "AbstractWorkProductComponent.1.1.0"
   },
   "AbstractWorkProductComponent.1.1.0": {
     "dependencies": [
@@ -2144,7 +2150,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "AbstractWorkProductComponent.1.1.0"
+    "superseded_by_latest": "AbstractWorkProductComponent.1.1.0"
   },
   "Activity.1.0.0": {
     "dependencies": [
@@ -3826,7 +3832,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "CoordinateReferenceSystem.1.1.0"
+    "superseded_by": "CoordinateReferenceSystem.1.1.0",
+    "superseded_by_latest": "CoordinateReferenceSystem.1.1.0"
   },
   "CoordinateReferenceSystem.1.1.0": {
     "dependencies": [
@@ -3914,7 +3921,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "CoordinateReferenceSystem.1.1.0"
+    "superseded_by_latest": "CoordinateReferenceSystem.1.1.0"
   },
   "CoordinateTransformation.1.0.0": {
     "dependencies": [
@@ -3959,7 +3966,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "CoordinateTransformation.1.1.0"
+    "superseded_by": "CoordinateTransformation.1.1.0",
+    "superseded_by_latest": "CoordinateTransformation.1.1.0"
   },
   "CoordinateTransformation.1.1.0": {
     "dependencies": [
@@ -4012,7 +4020,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "CoordinateTransformation.1.1.0"
+    "superseded_by_latest": "CoordinateTransformation.1.1.0"
   },
   "CorePreservationType.1.0.0": {
     "dependencies": [
@@ -4271,7 +4279,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "DataQuality.1.1.0"
+    "superseded_by": "DataQuality.1.1.0",
+    "superseded_by_latest": "DataQuality.1.1.0"
   },
   "DataQuality.1.1.0": {
     "dependencies": [
@@ -4340,7 +4349,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "DataQuality.1.1.0"
+    "superseded_by_latest": "DataQuality.1.1.0"
   },
   "DataRuleDimensionType.1.0.0": {
     "dependencies": [
@@ -5231,7 +5240,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "FaultSystem.1.1.0"
+    "superseded_by": "FaultSystem.1.1.0",
+    "superseded_by_latest": "FaultSystem.1.1.0"
   },
   "FaultSystem.1.1.0": {
     "dependencies": [
@@ -5389,7 +5399,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "FaultSystem.1.1.0"
+    "superseded_by_latest": "FaultSystem.1.1.0"
   },
   "FaultThrowType.1.0.0": {
     "dependencies": [
@@ -6293,7 +6303,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "FluidsReport.1.1.0"
+    "superseded_by": "FluidsReport.1.1.0",
+    "superseded_by_latest": "FluidsReport.1.1.0"
   },
   "FluidsReport.1.1.0": {
     "dependencies": [
@@ -6340,7 +6351,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "FluidsReport.1.1.0"
+    "superseded_by_latest": "FluidsReport.1.1.0"
   },
   "FormationPressureTestType.1.0.0": {
     "dependencies": [
@@ -8355,7 +8366,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "LogCurveFamily.1.1.0"
+    "superseded_by": "LogCurveFamily.1.1.0",
+    "superseded_by_latest": "LogCurveFamily.1.1.0"
   },
   "LogCurveFamily.1.1.0": {
     "dependencies": [
@@ -8394,7 +8406,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "LogCurveFamily.1.1.0"
+    "superseded_by_latest": "LogCurveFamily.1.1.0"
   },
   "LogCurveMainFamily.1.0.0": {
     "dependencies": [
@@ -8441,7 +8453,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "LogCurveType.1.1.0"
+    "superseded_by": "LogCurveType.1.1.0",
+    "superseded_by_latest": "LogCurveType.1.1.0"
   },
   "LogCurveType.1.1.0": {
     "dependencies": [
@@ -8487,7 +8500,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "LogCurveType.1.1.0"
+    "superseded_by_latest": "LogCurveType.1.1.0"
   },
   "LogType.1.0.0": {
     "dependencies": [
@@ -9105,7 +9118,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Organisation.1.1.0"
+    "superseded_by": "Organisation.1.1.0",
+    "superseded_by_latest": "Organisation.1.1.0"
   },
   "Organisation.1.1.0": {
     "dependencies": [
@@ -9147,7 +9161,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Organisation.1.1.0"
+    "superseded_by_latest": "Organisation.1.1.0"
   },
   "OrganisationType.1.0.0": {
     "dependencies": [
@@ -10436,7 +10450,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "QualityDataRule.1.1.0"
+    "superseded_by": "QualityDataRule.1.1.0",
+    "superseded_by_latest": "QualityDataRule.1.1.0"
   },
   "QualityDataRule.1.1.0": {
     "dependencies": [
@@ -10467,7 +10482,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "QualityDataRule.1.1.0"
+    "superseded_by_latest": "QualityDataRule.1.1.0"
   },
   "QualityDataRuleSet.1.0.0": {
     "dependencies": [],
@@ -10491,7 +10506,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "QualityDataRuleSet.2.0.0"
+    "superseded_by": "QualityDataRuleSet.2.0.0",
+    "superseded_by_latest": "QualityDataRuleSet.2.0.0"
   },
   "QualityDataRuleSet.2.0.0": {
     "dependencies": [
@@ -10529,7 +10545,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "QualityDataRuleSet.2.0.0"
+    "superseded_by_latest": "QualityDataRuleSet.2.0.0"
   },
   "QuantitativeAccuracyBand.1.0.0": {
     "dependencies": [
@@ -11879,7 +11895,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Seismic2DInterpretationSet.1.1.0"
+    "superseded_by": "Seismic2DInterpretationSet.1.1.0",
+    "superseded_by_latest": "Seismic2DInterpretationSet.1.1.0"
   },
   "Seismic2DInterpretationSet.1.1.0": {
     "dependencies": [
@@ -11930,7 +11947,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Seismic2DInterpretationSet.1.1.0"
+    "superseded_by_latest": "Seismic2DInterpretationSet.1.1.0"
   },
   "Seismic3DInterpretationSet.1.0.0": {
     "dependencies": [
@@ -11969,7 +11986,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Seismic3DInterpretationSet.1.1.0"
+    "superseded_by": "Seismic3DInterpretationSet.1.1.0",
+    "superseded_by_latest": "Seismic3DInterpretationSet.1.1.0"
   },
   "Seismic3DInterpretationSet.1.1.0": {
     "dependencies": [
@@ -12020,7 +12038,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Seismic3DInterpretationSet.1.1.0"
+    "superseded_by_latest": "Seismic3DInterpretationSet.1.1.0"
   },
   "SeismicAcquisitionSurvey.1.0.0": {
     "dependencies": [
@@ -12073,7 +12091,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by": "SeismicAcquisitionSurvey.1.1.0",
+    "superseded_by_latest": "SeismicAcquisitionSurvey.1.2.0"
   },
   "SeismicAcquisitionSurvey.1.1.0": {
     "dependencies": [
@@ -12159,7 +12178,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by": "SeismicAcquisitionSurvey.1.2.0",
+    "superseded_by_latest": "SeismicAcquisitionSurvey.1.2.0"
   },
   "SeismicAcquisitionSurvey.1.2.0": {
     "dependencies": [
@@ -12267,7 +12287,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "SeismicAcquisitionSurvey.1.2.0"
+    "superseded_by_latest": "SeismicAcquisitionSurvey.1.2.0"
   },
   "SeismicAcquisitionType.1.0.0": {
     "dependencies": [
@@ -12745,7 +12765,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicHorizon.1.1.0"
+    "superseded_by": "SeismicHorizon.1.1.0",
+    "superseded_by_latest": "SeismicHorizon.1.1.0"
   },
   "SeismicHorizon.1.1.0": {
     "dependencies": [
@@ -12897,7 +12918,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicHorizon.1.1.0"
+    "superseded_by_latest": "SeismicHorizon.1.1.0"
   },
   "SeismicHorizonType.1.0.0": {
     "dependencies": [
@@ -13072,7 +13093,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicProcessingProject.1.1.0"
+    "superseded_by": "SeismicProcessingProject.1.1.0",
+    "superseded_by_latest": "SeismicProcessingProject.1.1.0"
   },
   "SeismicProcessingProject.1.1.0": {
     "dependencies": [
@@ -13123,7 +13145,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicProcessingProject.1.1.0"
+    "superseded_by_latest": "SeismicProcessingProject.1.1.0"
   },
   "SeismicProcessingStageType.1.0.0": {
     "dependencies": [
@@ -13372,7 +13394,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicTraceData.1.2.0"
+    "superseded_by": "SeismicTraceData.1.1.0",
+    "superseded_by_latest": "SeismicTraceData.1.2.0"
   },
   "SeismicTraceData.1.1.0": {
     "dependencies": [
@@ -13566,7 +13589,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicTraceData.1.2.0"
+    "superseded_by": "SeismicTraceData.1.2.0",
+    "superseded_by_latest": "SeismicTraceData.1.2.0"
   },
   "SeismicTraceData.1.2.0": {
     "dependencies": [
@@ -13767,7 +13791,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "SeismicTraceData.1.2.0"
+    "superseded_by_latest": "SeismicTraceData.1.2.0"
   },
   "SeismicTraceDataDimensionalityType.1.0.0": {
     "dependencies": [
@@ -14120,7 +14144,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "StratigraphicColumnRankInterpretation.1.1.0"
+    "superseded_by": "StratigraphicColumnRankInterpretation.1.1.0",
+    "superseded_by_latest": "StratigraphicColumnRankInterpretation.1.1.0"
   },
   "StratigraphicColumnRankInterpretation.1.1.0": {
     "dependencies": [
@@ -14195,7 +14220,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "StratigraphicColumnRankInterpretation.1.1.0"
+    "superseded_by_latest": "StratigraphicColumnRankInterpretation.1.1.0"
   },
   "StratigraphicColumnRankUnitType.1.0.0": {
     "dependencies": [
@@ -15041,7 +15066,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "TubularComponent.1.1.0"
+    "superseded_by": "TubularComponent.1.1.0",
+    "superseded_by_latest": "TubularComponent.1.1.0"
   },
   "TubularComponent.1.1.0": {
     "dependencies": [
@@ -15150,7 +15176,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "TubularComponent.1.1.0"
+    "superseded_by_latest": "TubularComponent.1.1.0"
   },
   "TubularComponentConnectionType.1.0.0": {
     "dependencies": [
@@ -15565,7 +15591,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "UnsealedSurfaceFramework.1.1.0"
+    "superseded_by": "UnsealedSurfaceFramework.1.1.0",
+    "superseded_by_latest": "UnsealedSurfaceFramework.1.1.0"
   },
   "UnsealedSurfaceFramework.1.1.0": {
     "dependencies": [
@@ -15647,7 +15674,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "UnsealedSurfaceFramework.1.1.0"
+    "superseded_by_latest": "UnsealedSurfaceFramework.1.1.0"
   },
   "UnstructuredColumnLayerGridRepresentation.1.0.0": {
     "dependencies": [
@@ -16046,7 +16073,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "VerticalMeasurementType.1.0.1"
+    "superseded_by": "VerticalMeasurementType.1.0.1",
+    "superseded_by_latest": "VerticalMeasurementType.1.0.1"
   },
   "VerticalMeasurementType.1.0.1": {
     "dependencies": [
@@ -16070,7 +16098,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "VerticalMeasurementType.1.0.1"
+    "superseded_by_latest": "VerticalMeasurementType.1.0.1"
   },
   "VoidageGroupInterpretation.1.0.0": {
     "dependencies": [
@@ -16216,7 +16244,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Well.1.1.0"
+    "superseded_by": "Well.1.1.0",
+    "superseded_by_latest": "Well.1.1.0"
   },
   "Well.1.1.0": {
     "dependencies": [
@@ -16314,7 +16343,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Well.1.1.0"
+    "superseded_by_latest": "Well.1.1.0"
   },
   "WellActivityPhaseType.1.0.0": {
     "dependencies": [
@@ -16787,7 +16816,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "WellLog.1.2.0"
+    "superseded_by": "WellLog.1.1.0",
+    "superseded_by_latest": "WellLog.1.2.0"
   },
   "WellLog.1.1.0": {
     "dependencies": [
@@ -16911,7 +16941,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "WellLog.1.2.0"
+    "superseded_by": "WellLog.1.2.0",
+    "superseded_by_latest": "WellLog.1.2.0"
   },
   "WellLog.1.2.0": {
     "dependencies": [
@@ -17042,7 +17073,7 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "WellLog.1.2.0"
+    "superseded_by_latest": "WellLog.1.2.0"
   },
   "WellLogSamplingDomainType.1.0.0": {
     "dependencies": [
@@ -17440,7 +17471,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "Wellbore.1.1.0"
+    "superseded_by": "Wellbore.1.1.0",
+    "superseded_by_latest": "Wellbore.1.1.0"
   },
   "Wellbore.1.1.0": {
     "dependencies": [
@@ -17638,7 +17670,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "Wellbore.1.1.0"
+    "superseded_by_latest": "Wellbore.1.1.0"
   },
   "WellboreArchitecture.1.0.0": {
     "dependencies": [
@@ -17883,7 +17915,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "WellboreMarkerSet.1.2.0"
+    "superseded_by": "WellboreMarkerSet.1.1.0",
+    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
   },
   "WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -17958,7 +17991,8 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "WellboreMarkerSet.1.2.0"
+    "superseded_by": "WellboreMarkerSet.1.2.0",
+    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
   },
   "WellboreMarkerSet.1.2.0": {
     "dependencies": [
@@ -18068,7 +18102,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "WellboreMarkerSet.1.2.0"
+    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
   },
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
@@ -18150,7 +18184,8 @@
         "type": "composition"
       }
     ],
-    "superseded_by": "WellboreTrajectory.1.1.0"
+    "superseded_by": "WellboreTrajectory.1.1.0",
+    "superseded_by_latest": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectory.1.1.0": {
     "dependencies": [
@@ -18260,7 +18295,7 @@
         "type": "relation"
       }
     ],
-    "superseded_by": "WellboreTrajectory.1.1.0"
+    "superseded_by_latest": "WellboreTrajectory.1.1.0"
   },
   "WellboreTrajectoryType.1.0.0": {
     "dependencies": [

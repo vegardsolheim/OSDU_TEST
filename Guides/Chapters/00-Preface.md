@@ -167,6 +167,21 @@ The hybrid manual/automatic chapter referencing is fragile. To avoid broken link
 documents in the entire schema repository. It is strongly recommended checking and correcting the reported
 anomalies.
 
+## 0.6 Migration Guides
+
+Migration Guides are organized by OSDU platform milestones.
+
+* Each milestone gets its own folder in the [Migration Guides folder](../MigrationGuides).
+* Each folder contains a `README.md` file linking to each individual schema, which has been changed.
+* Each superseded schema version, e.g.,
+  [SeismicAcquisitionSurvey.1.1.0](../MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md) contains the instructions
+  for the migration to the next version. <br>
+  The actual next version is determined in the header of the migration guide - with the example above:
+> ```markdown
+> # Migration to `osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`
+> ```
+
+
 ---
 
 ## Links
