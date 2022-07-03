@@ -9,6 +9,8 @@ migration instructions were given in [here](../M10/AbstractCommonResources.1.0.0
 
 The property `TechnicalAssuranceID` is deprecated from M12 on. Instead, the technical assurance classification is done in different granularity for different group-types:
 
+# Migration to `osdu:wks:AbstractCommonResources:1.0.0`
+
 ## `master-data`
 
 For master-data it is assumed that the data are generally accepted for usage and classified

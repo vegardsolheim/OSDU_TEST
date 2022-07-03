@@ -10,7 +10,7 @@ The horizontal plane of reference for depth measurement in a well, where the mea
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
 * **Superseded by** &rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](VerticalMeasurementType.1.0.1.md)
-* **Migration Guide** to schema kind [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md)
+* **Migration Guide** [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0` &rarr; `osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](../../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementType.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementType.1.0.0.json](../../Generated/reference-data/VerticalMeasurementType.1.0.0.json)
 * Link to &rarr; [Example Record VerticalMeasurementType.1.0.0.json](../../Examples/reference-data/VerticalMeasurementType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

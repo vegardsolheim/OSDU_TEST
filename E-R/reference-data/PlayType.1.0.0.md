@@ -9,7 +9,7 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide** to schema kind [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
+* **Migration Guide** [`osdu:wks:reference-data--PlayType:1.0.0`](../../Guides/MigrationGuides/M12/PlayType.1.0.0.md)
 * Link to &rarr; [Proposal workbook PlayType.1.0.0.xlsx](../../Proposals/reference-data/PlayType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PlayType.1.0.0.json](../../Authoring/reference-data/PlayType.1.0.0.json)
 * Link to &rarr; [Generated Schema PlayType.1.0.0.json](../../Generated/reference-data/PlayType.1.0.0.json)

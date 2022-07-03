@@ -8,7 +8,7 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** from schema kind [`osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic2DInterpretationSet.1.0.0.md)
+* **Migration Guide** [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic2DInterpretationSet.1.0.0.md)
 * Link to &rarr; [Proposal workbook Seismic2DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic2DInterpretationSet.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema Seismic2DInterpretationSet.1.1.0.json](../../Authoring/master-data/Seismic2DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Generated Schema Seismic2DInterpretationSet.1.1.0.json](../../Generated/master-data/Seismic2DInterpretationSet.1.1.0.json)

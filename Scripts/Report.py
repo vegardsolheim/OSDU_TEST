@@ -689,19 +689,23 @@ class Report(object):
 
     @staticmethod
     def __add_migration_note(kind, md_path, lines):
-        what, migration_guide = MigrationGuideInventory.get_migration_guide(kind)
-        if what and migration_guide:
-            rel_g_md = pathlib.Path(os.path.relpath(migration_guide, os.path.dirname(md_path))).as_posix()
-            lines.append(f'* **Migration Guide** {what} [`{kind}`]({rel_g_md})')
+        lines.extend(MigrationGuideInventory.get_migration_guides(kind, md_path))
 
     @staticmethod
     def __add_superseded_note(entity, md_path, lines):
         superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY)
+        latest_superseded = EntityDependencies.ENTITY_DEPENDENCIES[entity].get(Constants.SUPERSEDED_BY_LATEST)
         if superseded and superseded != entity and superseded in EntityDependencies.ENTITY_DEPENDENCIES:
             s_md = md_path.replace(entity, superseded)
             rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
             s_kd = EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND, 'Error')
-            lines.append(f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})')
+            line = f'* **Superseded by** &rarr; [`{s_kd}`]({rel_s_md})'
+            if latest_superseded and latest_superseded != superseded:
+                s_md = md_path.replace(entity, latest_superseded)
+                rel_s_md = pathlib.Path(os.path.relpath(s_md, os.path.dirname(md_path))).as_posix()
+                s_kd = EntityDependencies.ENTITY_DEPENDENCIES[latest_superseded].get(Constants.SYS_KIND, 'Error')
+                line = f'{line}; **latest version**  &rarr; [`{s_kd}`]({rel_s_md})'
+            lines.append(line)
 
     def __find_relations_by_cumulative(self, cumulative):
         dependencies = []
@@ -806,7 +810,7 @@ class Report(object):
                     lines.extend(['', Constants.BACK_TO_TOC, '', f'## "{new_group}" Schemas', ''])
                     group = new_group
                 line = Report.FMT.format(entity, ref) + description
-                superseded = er_dep.get(entity, {}).get(EntityDependencies.SUPERSEDED_BY)
+                superseded = er_dep.get(entity, {}).get(Constants.SUPERSEDED_BY)
                 if superseded:
                     superseded = superseded != entity
                 if superseded:
