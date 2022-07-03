@@ -338,12 +338,9 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
-<br>
-    Note 1: for ‘geodetic datum’ and ‘vertical datum’, the object will be the Earth.
-<br>
-    Note 2: ‘coordinate reference system’ is normally abbreviated to CRS.
-<br>
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.<br>
+    Note 1: for ‘geodetic datum’ and ‘vertical datum’, the object will be the Earth.<br>
+    Note 2: ‘coordinate reference system’ is normally abbreviated to CRS.<br>
     Note 3: types of CRS distinguished in ISO 19111 are: ‘geodetic CRS’, ‘projected CRS’, ‘vertical CRS’, and ‘engineering CRS’. In the EPSG Dataset ‘geodetic CRS’ is sub-divided into ‘geocentric CRS’, ‘geographic 3D CRS’, and ‘geographic 2D CRS’.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>

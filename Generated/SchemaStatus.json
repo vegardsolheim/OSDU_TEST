@@ -170,7 +170,6 @@
   "osdu:wks:reference-data--ColumnBasedTableType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ColumnShapeType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--CompressionMethodType:1.0.0": "PUBLISHED",
-  "osdu:wks:reference-data--ConnectedDataSourceType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--ContactRoleType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ContractorType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--ConventionalCoreType:1.0.0": "PUBLISHED",
