@@ -170,6 +170,7 @@
 * [AliasNameType.1.0.0](reference-data/AliasNameType.1.0.0.md) &mdash; _Used to describe the type of name aliases._
 * [AliasNameTypeClass.1.0.0](reference-data/AliasNameTypeClass.1.0.0.md) &mdash; _Used to describe the type of alias name types. AliasNameTypeClass is intended to be used to categorize alias name types by their general purpose, with values like "Standard Identifier", "System Identifier", and "Moniker". Combined with the AliasNameType, and DefinitionOrganisation one can define a complete context for a particular identifier or name. For example, a standard identifier of type Regulatory ID, from API, is the US standards regulatory ID; a standard identifier of type company ID, from BigOil, is BigOil's Standard ID; System Identifiers would be particular to systems of record, or other systems, and Monikers, things like display names, plot labels, etc._
 * [AnisotropyType.1.0.0](reference-data/AnisotropyType.1.0.0.md) &mdash; _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._
+* [AnnularFluidType.1.0.0](reference-data/AnnularFluidType.1.0.0.md) &mdash; _Type of fluid in wellbore at time of perforation job._
 * [ArtefactRole.1.0.0](reference-data/ArtefactRole.1.0.0.md) &mdash; _A representation of some or all of an original product adapted to a purpose._
 * [ArtificialLiftType.1.0.0](reference-data/ArtificialLiftType.1.0.0.md) &mdash; _Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 'Submersible Pump',..._
 * [AzimuthReferenceType.1.0.0](reference-data/AzimuthReferenceType.1.0.0.md) &mdash; _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_
@@ -179,6 +180,7 @@
 * [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
 * [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
+* [BottomHolePressureType.1.0.0](reference-data/BottomHolePressureType.1.0.0.md) &mdash; _The Method used to calculate or measure bottomhole pressure during perforation job._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
@@ -267,6 +269,21 @@
 * [ParameterKind.1.0.0](reference-data/ParameterKind.1.0.0.md) &mdash; _ParameterKind describes the value type of the parameter. Known values are integer, double, string, timestamp, subActivity, dataObject._
 * [ParameterRole.1.0.0](reference-data/ParameterRole.1.0.0.md) &mdash; _Reference value type describing how an activity  parameter was used by an activity, such as input, output, control, constraint, agent, predecessor activity, successor activity._
 * [ParameterType.1.0.0](reference-data/ParameterType.1.0.0.md) &mdash; _Used to describe the type of parameters._
+* [PerforationCentralizationMethodType.1.0.0](reference-data/PerforationCentralizationMethodType.1.0.0.md) &mdash; _The Perforating Gun Centralization Method Type used in a perforation interval._
+* [PerforationConveyedMethod.1.0.0](reference-data/PerforationConveyedMethod.1.0.0.md) &mdash; _Equipment type used to run perforation equipment downhole._
+* [PerforationGunCarrierCategory.1.0.0](reference-data/PerforationGunCarrierCategory.1.0.0.md) &mdash; _The Perforating Gun Category used in a perforation interval._
+* [PerforationGunCarrierModel.1.0.0](reference-data/PerforationGunCarrierModel.1.0.0.md) &mdash; _The Perforating Gun Carrier Model used in a perforation interval._
+* [PerforationGunCarrierType.1.0.0](reference-data/PerforationGunCarrierType.1.0.0.md) &mdash; _The Perforating Gun Carrier Type  used in a perforation interval._
+* [PerforationGunChargeShape.1.0.0](reference-data/PerforationGunChargeShape.1.0.0.md) &mdash; _The Perforating Gun Charge Shape used in a perforation interval._
+* [PerforationGunChargeSize.1.0.0](reference-data/PerforationGunChargeSize.1.0.0.md) &mdash; _The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (gm, 0.001 kg)._
+* [PerforationGunChargeType.1.0.0](reference-data/PerforationGunChargeType.1.0.0.md) &mdash; _The Perforating Gun Charge Type used in a perforation interval._
+* [PerforationGunFiringHeadType.1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) &mdash; _The Perforating Gun Firing Head Type used in a perforation interval._
+* [PerforationGunMetallurgyType.1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) &mdash; _The Perforating Gun Metallurgy Type used in a perforation interval._
+* [PerforationGunPhasingType.1.0.0](reference-data/PerforationGunPhasingType.1.0.0.md) &mdash; _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._
+* [PerforationIntervalReason.1.0.0](reference-data/PerforationIntervalReason.1.0.0.md) &mdash; _Reason why the perforation interval was constructed._
+* [PerforationIntervalType.1.0.0](reference-data/PerforationIntervalType.1.0.0.md) &mdash; _The method type used during the perforation of an interval._
+* [PerforationIntervalWLSize.1.0.0](reference-data/PerforationIntervalWLSize.1.0.0.md) &mdash; _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._
+* [PerforationPillType.1.0.0](reference-data/PerforationPillType.1.0.0.md) &mdash; _Liquid pill pumped to optimise perforation job, e.g., debris prevention._
 * [PermeabilityMeasurementType.1.0.0](reference-data/PermeabilityMeasurementType.1.0.0.md) &mdash; _The kind of permeability measurement applied in, e.g., routine core analysis._
 * [PersonnelOrganisationRole.1.0.0](reference-data/PersonnelOrganisationRole.1.0.0.md) &mdash; _Type of Organisational Role that a person can perform_
 * [PersonnelServiceType.1.0.0](reference-data/PersonnelServiceType.1.0.0.md) &mdash; _Type of drilling service that a person can perform_
