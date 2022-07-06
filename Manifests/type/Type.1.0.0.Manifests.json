@@ -6877,7 +6877,7 @@
       },
       "data": {
         "Name": "PerforationIntervalType",
-        "Description": "The method type used during the perforatuion on an interval.",
+        "Description": "The method type used during the perforation of an interval.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PerforationIntervalType.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
