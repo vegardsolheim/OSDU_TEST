@@ -170,7 +170,8 @@
           }
         ],
         "Url": "https://www.tgs.com/osdu/indexSearch",
-        "SecuritySchemeName": "TGS account"
+        "SecuritySchemeName": "TGS account",
+        "LimitRecords": 5000
       },
       {
         "Tag": "INGEST",
@@ -186,7 +187,8 @@
           }
         ],
         "Url": "null",
-        "SecuritySchemeName": "TGS account"
+        "SecuritySchemeName": "TGS account",
+        "LimitRecords": 10000
       }
     ],
     "OnIngestionLegalTags": {
