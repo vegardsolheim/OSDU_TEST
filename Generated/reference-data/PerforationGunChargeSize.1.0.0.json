@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
   "title": "PerforationGunChargeSize",
-  "description": "The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (gm, 0.001 kg).",
+  "description": "The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg).",
   "type": "object",
   "properties": {
     "id": {

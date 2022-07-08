@@ -275,7 +275,7 @@
 * [PerforationGunCarrierModel.1.0.0](reference-data/PerforationGunCarrierModel.1.0.0.md) &mdash; _The Perforating Gun Carrier Model used in a perforation interval._
 * [PerforationGunCarrierType.1.0.0](reference-data/PerforationGunCarrierType.1.0.0.md) &mdash; _The Perforating Gun Carrier Type  used in a perforation interval._
 * [PerforationGunChargeShape.1.0.0](reference-data/PerforationGunChargeShape.1.0.0.md) &mdash; _The Perforating Gun Charge Shape used in a perforation interval._
-* [PerforationGunChargeSize.1.0.0](reference-data/PerforationGunChargeSize.1.0.0.md) &mdash; _The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (gm, 0.001 kg)._
+* [PerforationGunChargeSize.1.0.0](reference-data/PerforationGunChargeSize.1.0.0.md) &mdash; _The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg)._
 * [PerforationGunChargeType.1.0.0](reference-data/PerforationGunChargeType.1.0.0.md) &mdash; _The Perforating Gun Charge Type used in a perforation interval._
 * [PerforationGunFiringHeadType.1.0.0](reference-data/PerforationGunFiringHeadType.1.0.0.md) &mdash; _The Perforating Gun Firing Head Type used in a perforation interval._
 * [PerforationGunMetallurgyType.1.0.0](reference-data/PerforationGunMetallurgyType.1.0.0.md) &mdash; _The Perforating Gun Metallurgy Type used in a perforation interval._
