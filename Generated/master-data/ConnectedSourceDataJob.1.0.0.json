@@ -198,8 +198,7 @@
                     }
                   ],
                   "Url": "https://www.tgs.com/osdu/indexSearch",
-                  "SecuritySchemeName": "TGS account",
-                  "LimitRecords": 5000
+                  "SecuritySchemeName": "TGS account"
                 },
                 {
                   "Tag": "INGEST",
@@ -215,8 +214,7 @@
                     }
                   ],
                   "Url": "null",
-                  "SecuritySchemeName": "TGS account",
-                  "LimitRecords": 10000
+                  "SecuritySchemeName": "TGS account"
                 }
               ],
               "x-osdu-attribution-authority": "The Open Group",
@@ -289,12 +287,6 @@
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
-                  },
-                  "LimitRecords": {
-                    "type": "integer",
-                    "title": "Limit Records",
-                    "description": "The maximum number of records to be processed in this job.",
-                    "example": 10000
                   }
                 },
                 "required": [
@@ -336,6 +328,12 @@
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "Evergreen"
+            },
+            "LimitRecords": {
+              "type": "integer",
+              "title": "Limit Records",
+              "description": "The maximum number of records to be processed in this job.",
+              "example": 10000
             }
           },
           "required": [
