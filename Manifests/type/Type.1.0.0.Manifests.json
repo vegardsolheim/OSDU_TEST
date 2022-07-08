@@ -6655,7 +6655,7 @@
       },
       "data": {
         "Name": "PerforationGunChargeSize",
-        "Description": "The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (gm, 0.001 kg).",
+        "Description": "The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg).",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/PerforationGunChargeSize.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
