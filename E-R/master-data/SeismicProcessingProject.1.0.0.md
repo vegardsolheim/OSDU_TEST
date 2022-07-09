@@ -9,7 +9,7 @@ A seismic processing project is a type of business project which manages the cre
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Superseded by** &rarr; [`osdu:wks:master-data--SeismicProcessingProject:1.1.0`](SeismicProcessingProject.1.1.0.md)
-* **Migration Guide** to schema kind [`osdu:wks:master-data--SeismicProcessingProject:1.0.0`](../../Guides/MigrationGuides/M10/SeismicProcessingProject.1.0.0.md)
+* **Migration Guide** [`osdu:wks:master-data--SeismicProcessingProject:1.0.0` &rarr; `osdu:wks:master-data--SeismicProcessingProject:1.1.0`](../../Guides/MigrationGuides/M10/SeismicProcessingProject.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicProcessingProject.1.0.0.json](../../Authoring/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicProcessingProject.1.0.0.json](../../Generated/master-data/SeismicProcessingProject.1.0.0.json)
 * Link to &rarr; [Example Record SeismicProcessingProject.1.0.0.json](../../Examples/master-data/SeismicProcessingProject.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

@@ -9,7 +9,7 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
-* **Migration Guide** to schema kind [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M12/WellProductType.1.0.0.md)
+* **Migration Guide** [`osdu:wks:reference-data--WellProductType:1.0.0`](../../Guides/MigrationGuides/M12/WellProductType.1.0.0.md)
 * Link to &rarr; [Proposal workbook WellProductType.1.0.0.xlsx](../../Proposals/reference-data/WellProductType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema WellProductType.1.0.0.json](../../Authoring/reference-data/WellProductType.1.0.0.json)
 * Link to &rarr; [Generated Schema WellProductType.1.0.0.json](../../Generated/reference-data/WellProductType.1.0.0.json)

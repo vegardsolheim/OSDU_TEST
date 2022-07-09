@@ -10,7 +10,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--TubularComponent:1.1.0`](TubularComponent.1.1.0.md)
-* **Migration Guide** from schema kind [`osdu:wks:work-product-component--TubularComponent:1.0.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--TubularComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
 * Link to &rarr; [Authoring Schema TubularComponent.1.0.0.json](../../Authoring/work-product-component/TubularComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.0.0.json](../../Generated/work-product-component/TubularComponent.1.0.0.json)
 * Link to &rarr; [Example Record TubularComponent.1.0.0.json](../../Examples/work-product-component/TubularComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.

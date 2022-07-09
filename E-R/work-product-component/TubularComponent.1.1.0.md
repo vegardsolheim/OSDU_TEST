@@ -9,7 +9,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`
-* **Migration Guide** to schema kind [`osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--TubularComponent:1.0.0` &rarr; `osdu:wks:work-product-component--TubularComponent:1.1.0`](../../Guides/MigrationGuides/M12/TubularComponent.1.0.0.md)
 * Link to &rarr; [Proposal workbook TubularComponent.1.1.0.xlsx](../../Proposals/work-product-component/TubularComponent.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema TubularComponent.1.1.0.json](../../Authoring/work-product-component/TubularComponent.1.1.0.json)
 * Link to &rarr; [Generated Schema TubularComponent.1.1.0.json](../../Generated/work-product-component/TubularComponent.1.1.0.json)

@@ -8,7 +8,7 @@ Generic reference object containing the universal properties of a Work Product C
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWorkProductComponent:1.0.0`
 * Schema status: PUBLISHED
 * **Superseded by** &rarr; [`osdu:wks:AbstractWorkProductComponent:1.1.0`](AbstractWorkProductComponent.1.1.0.md)
-* **Migration Guide** from schema kind [`osdu:wks:AbstractWorkProductComponent:1.0.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
+* **Migration Guide** [`osdu:wks:AbstractWorkProductComponent:1.0.0` &rarr; `osdu:wks:AbstractWorkProductComponent:1.1.0`](../../Guides/MigrationGuides/M12/AbstractWorkProductComponent.1.0.0.md)
 * Link to &rarr; [Proposal workbook AbstractWorkProductComponent.1.0.0.xlsx](../../Proposals/abstract/AbstractWorkProductComponent.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema AbstractWorkProductComponent.1.0.0.json](../../Authoring/abstract/AbstractWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWorkProductComponent.1.0.0.json](../../Generated/abstract/AbstractWorkProductComponent.1.0.0.json)

@@ -9,7 +9,7 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `csv`
-* **Migration Guide** to schema kind [`osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
 * Link to &rarr; [Proposal workbook DataQuality.1.1.0.xlsx](../../Proposals/work-product-component/DataQuality.1.1.0.xlsx)
 * Link to &rarr; [Authoring Schema DataQuality.1.1.0.json](../../Authoring/work-product-component/DataQuality.1.1.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.1.0.json](../../Generated/work-product-component/DataQuality.1.1.0.json)

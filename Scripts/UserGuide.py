@@ -287,6 +287,7 @@ class GlossaryItem(object):
     def __init__(self, properties: dict):
         for k, v in properties.items():
             if k in self.PRP:
+                v = v.replace('\r\n', '\n')  # Windows text file exception
                 self.__setattr__(self.PRP[k], v)
 
     def term(self) -> Union[str, None]:
@@ -427,7 +428,7 @@ class Glossary(object):
     def __read_glossary_csv(self) -> list:
         items = []
         path = os.path.join(Constants.SCHEMA_ROOT, *self.MAPPING_CSV)
-        with open(path, newline='') as csvfile:
+        with open(path, newline='', encoding=Constants.UTF8) as csvfile:
             csv_reader = csv.reader(csvfile)
             header = []
             for row in csv_reader:
@@ -458,6 +459,7 @@ class Glossary(object):
 
     @staticmethod
     def __beautify_type_name(text: str) -> str:
+        text = text.replace('.', '')
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text).split(' ')
         final = []
         for word in words:

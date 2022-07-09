@@ -7,7 +7,7 @@ M10 changes the indexing hints for [`osdu:wks:AbstractFacility:1.0.0`](../../../
 * `data.FacilityStates[]` changes from `flattened` to `nested` for better scoped search responses.
 * `data.FacilityEvents[]` changes from `flattened` to `nested` for better scoped search responses.
 
-# Migration
+# Migration to `osdu:wks:AbstractFacility:1.0.0`
 
 In order to become effective, the records including the `AbstractFacility` fragment must be re-indexed.
 
