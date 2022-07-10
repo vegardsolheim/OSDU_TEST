@@ -1,0 +1,83 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "Energistics",
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/IndexPropertyPathConfiguration.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "IndexPropertyPathConfiguration",
+  "description": "IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "UseCase": {
+          "type": "string",
+          "description": "The use case description this configuration satisfies."
+        },
+        "TargetObjectKind": {
+          "type": "string",
+          "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the TargetObjectKind is left absent or null."
+        },
+        "IsArray": {
+          "type": "boolean",
+          "description": "Only populated of the property is expected to deliver multiple values, i.e. having a Policy=ExtractAllMatches in any of the Path configurations."
+        },
+        "Paths": {
+          "type": "array",
+          "description": "The list of path definitions to derive the property value from.",
+          "items": {
+            "type": "object",
+            "title": "Path",
+            "description": "The list of path definitions to derive the property value from.",
+            "properties": {
+              "RelatedObjectID": {
+                "type": "string",
+                "description": "The path to the property containing the ID of the target record to chase."
+              },
+              "RelatedObjectValuePath": {
+                "type": "string",
+                "description": "The property path where to extract the de-normalized value."
+              },
+              "RelatedConditionProperty": {
+                "type": "string",
+                "description": "The property of the target record, which needs subjected to the conditional matching."
+              },
+              "RelatedConditionMatches": {
+                "type": "array",
+                "description": "The RelatedConditionProperty values, which need to match in order to be accepted as de-normalized value(s). If the Policy is ExtractFirstMatch, the list is prioritized and the first match is accepted as final value. Policy ExtractAllMatches collects all matching values as array.",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "Policy": {
+                "type": "string",
+                "description": "May be redundant and covered by IsArray. The de-normalization strategy, either ExtractAllMatches resulting in an array (requires IsArray true) or ExtractFirstMatch (requires IsArray false)."
+              },
+              "ValuePath": {
+                "type": "string",
+                "description": "The path to the property from where to extract the de-normalized value."
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
