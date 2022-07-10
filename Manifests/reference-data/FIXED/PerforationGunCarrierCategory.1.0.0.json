@@ -1,0 +1,98 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierCategory:Retrievable",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retrievable",
+        "NameAlias": [
+          {
+            "AliasName": "Retrievable"
+          }
+        ],
+        "Code": "Retrievable",
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierCategory:Expendable",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Expendable",
+        "NameAlias": [
+          {
+            "AliasName": "Expendable"
+          }
+        ],
+        "Code": "Expendable",
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierCategory:Semiexpendable",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Semiexpendable",
+        "NameAlias": [
+          {
+            "AliasName": "Semiexpendable"
+          }
+        ],
+        "Code": "Semiexpendable",
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

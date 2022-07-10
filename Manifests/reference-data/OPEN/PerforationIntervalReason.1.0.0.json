@@ -1,0 +1,229 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Cement%20Squeeze",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cement Squeeze",
+        "NameAlias": [
+          {
+            "AliasName": "Cement Squeeze"
+          }
+        ],
+        "Description": "Cement Squeeze",
+        "Code": "Cement Squeeze",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Chemical%20Injection",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Injection",
+        "NameAlias": [
+          {
+            "AliasName": "Chemical Injection"
+          }
+        ],
+        "Description": "Chemical Injection",
+        "Code": "Chemical Injection",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Circulation",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Circulation",
+        "NameAlias": [
+          {
+            "AliasName": "Circulation"
+          }
+        ],
+        "Description": "Circulation",
+        "Code": "Circulation",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Gas%20Lift",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gas Lift",
+        "NameAlias": [
+          {
+            "AliasName": "Gas Lift"
+          }
+        ],
+        "Description": "Gas Lift",
+        "Code": "Gas Lift",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Injection",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Injection",
+        "NameAlias": [
+          {
+            "AliasName": "Injection"
+          }
+        ],
+        "Description": "Injection",
+        "Code": "Injection",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Production",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Production",
+        "NameAlias": [
+          {
+            "AliasName": "Production"
+          }
+        ],
+        "Description": "Production",
+        "Code": "Production",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalReason:Re-Perforation",
+      "kind": "osdu:wks:reference-data--PerforationIntervalReason:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Re-Perforation",
+        "NameAlias": [
+          {
+            "AliasName": "Re-Perforation"
+          }
+        ],
+        "Description": "Re-Perforation",
+        "Code": "Re-Perforation",
+        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

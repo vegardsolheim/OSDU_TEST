@@ -1,0 +1,357 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:0",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0",
+        "NameAlias": [
+          {
+            "AliasName": "0"
+          }
+        ],
+        "Description": "0 deg",
+        "Code": "0",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:5",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "5",
+        "NameAlias": [
+          {
+            "AliasName": "5"
+          }
+        ],
+        "Description": "5 deg",
+        "Code": "5",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:8",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "8",
+        "NameAlias": [
+          {
+            "AliasName": "8"
+          }
+        ],
+        "Description": "8 deg",
+        "Code": "8",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:20",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "20",
+        "NameAlias": [
+          {
+            "AliasName": "20"
+          }
+        ],
+        "Description": "20 deg",
+        "Code": "20",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:30",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "30",
+        "NameAlias": [
+          {
+            "AliasName": "30"
+          }
+        ],
+        "Description": "30 deg",
+        "Code": "30",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:45",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "45",
+        "NameAlias": [
+          {
+            "AliasName": "45"
+          }
+        ],
+        "Description": "45 deg",
+        "Code": "45",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:60",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "60",
+        "NameAlias": [
+          {
+            "AliasName": "60"
+          }
+        ],
+        "Description": "60 deg",
+        "Code": "60",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:72",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "72",
+        "NameAlias": [
+          {
+            "AliasName": "72"
+          }
+        ],
+        "Description": "72 deg",
+        "Code": "72",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:90",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "90",
+        "NameAlias": [
+          {
+            "AliasName": "90"
+          }
+        ],
+        "Description": "90 deg",
+        "Code": "90",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:120",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "120",
+        "NameAlias": [
+          {
+            "AliasName": "120"
+          }
+        ],
+        "Description": "120 deg",
+        "Code": "120",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:180",
+      "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "180",
+        "NameAlias": [
+          {
+            "AliasName": "180"
+          }
+        ],
+        "Description": "180 deg",
+        "Code": "180",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

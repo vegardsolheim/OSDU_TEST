@@ -1,0 +1,191 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:Deep%20Penetrating",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Deep Penetrating",
+        "NameAlias": [
+          {
+            "AliasName": "Deep Penetrating"
+          }
+        ],
+        "Code": "Deep Penetrating",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:Big%20Hole",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Big Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Big Hole"
+          }
+        ],
+        "Code": "Big Hole",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:Good%20Hole",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Good Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Good Hole"
+          }
+        ],
+        "Code": "Good Hole",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:Equal%20Hole",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Equal Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Equal Hole"
+          }
+        ],
+        "Code": "Equal Hole",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:RectangularSlot",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RectangularSlot",
+        "NameAlias": [
+          {
+            "AliasName": "RectangularSlot"
+          }
+        ],
+        "Code": "RectangularSlot",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeShape:Puncher",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeShape:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Puncher",
+        "NameAlias": [
+          {
+            "AliasName": "Puncher"
+          }
+        ],
+        "Code": "Puncher",
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

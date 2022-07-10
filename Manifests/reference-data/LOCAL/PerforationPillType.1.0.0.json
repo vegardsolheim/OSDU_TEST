@@ -1,0 +1,101 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationPillType:HEC",
+      "kind": "osdu:wks:reference-data--PerforationPillType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HEC",
+        "NameAlias": [
+          {
+            "AliasName": "HEC (Hydroxyethyl Cellulose)"
+          }
+        ],
+        "Description": "HEC (Hydroxyethyl Cellulose)",
+        "Code": "HEC",
+        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationPillType:CaCO3",
+      "kind": "osdu:wks:reference-data--PerforationPillType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CaCO3",
+        "NameAlias": [
+          {
+            "AliasName": "CaCO3 (Calcium Carbonate)"
+          }
+        ],
+        "Description": "CaCO3 (Calcium Carbonate)",
+        "Code": "CaCO3",
+        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationPillType:Sized%20Salt",
+      "kind": "osdu:wks:reference-data--PerforationPillType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sized Salt",
+        "NameAlias": [
+          {
+            "AliasName": "Sized Salt"
+          }
+        ],
+        "Description": "Sized Salt",
+        "Code": "Sized Salt",
+        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    }
+  ]
+}

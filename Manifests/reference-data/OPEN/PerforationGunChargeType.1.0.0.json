@@ -1,0 +1,137 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:RDX",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RDX",
+        "NameAlias": [
+          {
+            "AliasName": "Research Department Composition X",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Cyclotrimethylene%20Trinitramine:"
+          }
+        ],
+        "Description": "Research Department Composition X",
+        "Code": "RDX",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:HMX",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HMX",
+        "NameAlias": [
+          {
+            "AliasName": "Higher Molecular Weight RDX",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Cyclotetramethylene%20Trinitramine:"
+          }
+        ],
+        "Description": "Higher Molecular Weight RDX",
+        "Code": "HMX",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:HNS",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HNS",
+        "NameAlias": [
+          {
+            "AliasName": "Hexanitrosilbene",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Hexanitrosilbene:"
+          }
+        ],
+        "Description": "Hexanitrosilbene",
+        "Code": "HNS",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:PYX",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PYX",
+        "NameAlias": [
+          {
+            "AliasName": "Bis Dinotropyridine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Bis%20Dinotropyridine:"
+          }
+        ],
+        "Description": "Bis Dinotropyridine",
+        "Code": "PYX",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1221 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:1",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "1",
+        "NameAlias": [
+          {
+            "AliasName": "1"
+          }
+        ],
+        "Description": "1 gm",
+        "Code": "1",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:2.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "2.5",
+        "NameAlias": [
+          {
+            "AliasName": "2.5"
+          }
+        ],
+        "Description": "2.5 gm",
+        "Code": "2.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:2.7",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "2.7",
+        "NameAlias": [
+          {
+            "AliasName": "2.7"
+          }
+        ],
+        "Description": "2.7 gm",
+        "Code": "2.7",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:3",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "3",
+        "NameAlias": [
+          {
+            "AliasName": "3"
+          }
+        ],
+        "Description": "3 gm",
+        "Code": "3",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:3.4",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "3.4",
+        "NameAlias": [
+          {
+            "AliasName": "3.4"
+          }
+        ],
+        "Description": "3.4 gm",
+        "Code": "3.4",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:4",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "4",
+        "NameAlias": [
+          {
+            "AliasName": "4"
+          }
+        ],
+        "Description": "4 gm",
+        "Code": "4",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "5",
+        "NameAlias": [
+          {
+            "AliasName": "5"
+          }
+        ],
+        "Description": "5 gm",
+        "Code": "5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:5.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "5.5",
+        "NameAlias": [
+          {
+            "AliasName": "5.5"
+          }
+        ],
+        "Description": "5.5 gm",
+        "Code": "5.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:6",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "6",
+        "NameAlias": [
+          {
+            "AliasName": "6"
+          }
+        ],
+        "Description": "6 gm",
+        "Code": "6",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:6.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "6.5",
+        "NameAlias": [
+          {
+            "AliasName": "6.5"
+          }
+        ],
+        "Description": "6.5 gm",
+        "Code": "6.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:6.8",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "6.8",
+        "NameAlias": [
+          {
+            "AliasName": "6.8"
+          }
+        ],
+        "Description": "6.8 gm",
+        "Code": "6.8",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:7",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "7",
+        "NameAlias": [
+          {
+            "AliasName": "7"
+          }
+        ],
+        "Description": "7 gm",
+        "Code": "7",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:7.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "7.5",
+        "NameAlias": [
+          {
+            "AliasName": "7.5"
+          }
+        ],
+        "Description": "7.5 gm",
+        "Code": "7.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:8",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "8",
+        "NameAlias": [
+          {
+            "AliasName": "8"
+          }
+        ],
+        "Description": "8 gm",
+        "Code": "8",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:10",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "10",
+        "NameAlias": [
+          {
+            "AliasName": "10"
+          }
+        ],
+        "Description": "10 gm",
+        "Code": "10",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:11",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "11",
+        "NameAlias": [
+          {
+            "AliasName": "11"
+          }
+        ],
+        "Description": "11 gm",
+        "Code": "11",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:11.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "11.5",
+        "NameAlias": [
+          {
+            "AliasName": "11.5"
+          }
+        ],
+        "Description": "11.5 gm",
+        "Code": "11.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:12",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "12",
+        "NameAlias": [
+          {
+            "AliasName": "12"
+          }
+        ],
+        "Description": "12 gm",
+        "Code": "12",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:12.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "12.5",
+        "NameAlias": [
+          {
+            "AliasName": "12.5"
+          }
+        ],
+        "Description": "12.5 gm",
+        "Code": "12.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:13",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "13",
+        "NameAlias": [
+          {
+            "AliasName": "13"
+          }
+        ],
+        "Description": "13 gm",
+        "Code": "13",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:14",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "14",
+        "NameAlias": [
+          {
+            "AliasName": "14"
+          }
+        ],
+        "Description": "14 gm",
+        "Code": "14",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:15",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "15",
+        "NameAlias": [
+          {
+            "AliasName": "15"
+          }
+        ],
+        "Description": "15 gm",
+        "Code": "15",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:16",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "16",
+        "NameAlias": [
+          {
+            "AliasName": "16"
+          }
+        ],
+        "Description": "16 gm",
+        "Code": "16",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:17",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "17",
+        "NameAlias": [
+          {
+            "AliasName": "17"
+          }
+        ],
+        "Description": "17 gm",
+        "Code": "17",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:18",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "18",
+        "NameAlias": [
+          {
+            "AliasName": "18"
+          }
+        ],
+        "Description": "18 gm",
+        "Code": "18",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:19",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "19",
+        "NameAlias": [
+          {
+            "AliasName": "19"
+          }
+        ],
+        "Description": "19 gm",
+        "Code": "19",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:20",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "20",
+        "NameAlias": [
+          {
+            "AliasName": "20"
+          }
+        ],
+        "Description": "20 gm",
+        "Code": "20",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:20.5",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "20.5",
+        "NameAlias": [
+          {
+            "AliasName": "20.5"
+          }
+        ],
+        "Description": "20.5 gm",
+        "Code": "20.5",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:22",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "22",
+        "NameAlias": [
+          {
+            "AliasName": "22"
+          }
+        ],
+        "Description": "22 gm",
+        "Code": "22",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:22.7",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "22.7",
+        "NameAlias": [
+          {
+            "AliasName": "22.7"
+          }
+        ],
+        "Description": "22.7 gm",
+        "Code": "22.7",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:23",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "23",
+        "NameAlias": [
+          {
+            "AliasName": "23"
+          }
+        ],
+        "Description": "23 gm",
+        "Code": "23",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:25",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "25",
+        "NameAlias": [
+          {
+            "AliasName": "25"
+          }
+        ],
+        "Description": "25 gm",
+        "Code": "25",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:26",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "26",
+        "NameAlias": [
+          {
+            "AliasName": "26"
+          }
+        ],
+        "Description": "26 gm",
+        "Code": "26",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:27.7",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "27.7",
+        "NameAlias": [
+          {
+            "AliasName": "27.7"
+          }
+        ],
+        "Description": "27.7 gm",
+        "Code": "27.7",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:29",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "29",
+        "NameAlias": [
+          {
+            "AliasName": "29"
+          }
+        ],
+        "Description": "29 gm",
+        "Code": "29",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:32",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "32",
+        "NameAlias": [
+          {
+            "AliasName": "32"
+          }
+        ],
+        "Description": "32 gm",
+        "Code": "32",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:39",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "39",
+        "NameAlias": [
+          {
+            "AliasName": "39"
+          }
+        ],
+        "Description": "39 gm",
+        "Code": "39",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeSize:52",
+      "kind": "osdu:wks:reference-data--PerforationGunChargeSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "52",
+        "NameAlias": [
+          {
+            "AliasName": "52"
+          }
+        ],
+        "Description": "52 gm",
+        "Code": "52",
+        "Source": "Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

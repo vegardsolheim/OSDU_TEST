@@ -1,0 +1,377 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CaBr",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CaBr",
+        "NameAlias": [
+          {
+            "AliasName": "Calcium Bromide"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "CaBr",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CaCl2%20Water",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CaCl2 Water",
+        "NameAlias": [
+          {
+            "AliasName": "CaCl2 Water"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "CaCl2 Water",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CO2%20%28Dry%20Hole%29",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CO2 (Dry Hole)",
+        "NameAlias": [
+          {
+            "AliasName": "CO2 (Dry Hole)"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "CO2 (Dry Hole)",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Crude%20Oil",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Crude Oil",
+        "NameAlias": [
+          {
+            "AliasName": "Crude Oil"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Crude Oil",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Diesel",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Diesel",
+        "NameAlias": [
+          {
+            "AliasName": "Diesel"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Diesel",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Drilling%20Mud%20%28Oil%29",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Mud (Oil)",
+        "NameAlias": [
+          {
+            "AliasName": "Drilling Mud (Oil)"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Drilling Mud (Oil)",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Drilling%20Mud%20%28Water%29",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drilling Mud (Water)",
+        "NameAlias": [
+          {
+            "AliasName": "Drilling Mud (Water)"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Drilling Mud (Water)",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Fresh%20Water",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Fresh Water",
+        "NameAlias": [
+          {
+            "AliasName": "Fresh Water"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Fresh Water",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:KCl%20Water",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "KCl Water",
+        "NameAlias": [
+          {
+            "AliasName": "KCl Water"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "KCl Water",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:NaCl%20Water",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NaCl Water",
+        "NameAlias": [
+          {
+            "AliasName": "NaCl Water"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "NaCl Water",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Produced%20Water",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Produced Water",
+        "NameAlias": [
+          {
+            "AliasName": "Produced Water"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "Produced Water",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:ZnBr",
+      "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ZnBr",
+        "NameAlias": [
+          {
+            "AliasName": "Zinc Bromide"
+          }
+        ],
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Code": "ZnBr",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

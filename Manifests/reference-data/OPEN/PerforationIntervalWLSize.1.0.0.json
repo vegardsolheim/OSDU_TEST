@@ -1,0 +1,293 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.082",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.082",
+        "NameAlias": [
+          {
+            "AliasName": "0.082"
+          }
+        ],
+        "Description": "0.082 in",
+        "Code": "0.082",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.092",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.092",
+        "NameAlias": [
+          {
+            "AliasName": "0.092"
+          }
+        ],
+        "Description": "0.092 in",
+        "Code": "0.092",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.105",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.105",
+        "NameAlias": [
+          {
+            "AliasName": "0.105"
+          }
+        ],
+        "Description": "0.105 in",
+        "Code": "0.105",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.108",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.108",
+        "NameAlias": [
+          {
+            "AliasName": "0.108"
+          }
+        ],
+        "Description": "0.108 in",
+        "Code": "0.108",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.125",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.125",
+        "NameAlias": [
+          {
+            "AliasName": "0.125"
+          }
+        ],
+        "Description": "0.125 in",
+        "Code": "0.125",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.1875",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.1875",
+        "NameAlias": [
+          {
+            "AliasName": "0.1875"
+          }
+        ],
+        "Description": "0.1875 in",
+        "Code": "0.1875",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.21875",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.21875",
+        "NameAlias": [
+          {
+            "AliasName": "0.21875"
+          }
+        ],
+        "Description": "0.21875 in",
+        "Code": "0.21875",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.25",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.25",
+        "NameAlias": [
+          {
+            "AliasName": "0.25"
+          }
+        ],
+        "Description": "0.25 in",
+        "Code": "0.25",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalWLSize:0.3125",
+      "kind": "osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "0.3125",
+        "NameAlias": [
+          {
+            "AliasName": "0.3125"
+          }
+        ],
+        "Description": "0.3125 in",
+        "Code": "0.3125",
+        "Source": "Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.",
+        "CommitDate": "2022-07-06T16:36:56+02:00"
+      }
+    }
+  ]
+}
