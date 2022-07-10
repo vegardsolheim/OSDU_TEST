@@ -94,6 +94,24 @@ The Perforating Gun Category used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunCarrierCategory.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|NameAlias[].AliasName|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Expendable|Expendable|Expendable|Expendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Retrievable|Retrievable|Retrievable|Retrievable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunCarrierCategory.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

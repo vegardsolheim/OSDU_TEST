@@ -94,6 +94,27 @@ The method type used during the perforation of an interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationIntervalType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Abrasive%20HP%20Fluid%20Jet|Abrasive HP Fluid Jet|Abrasive HP Fluid Jet|Abrasive HP Fluid Jet|Abrasive HP Fluid Jet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|BulletPerf|BulletPerf|BulletPerf|BulletPerf|BulletPerf|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|HPFluidJet|HPFluidJet|HPFluidJet|HPFluidJet|HPFluidJet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Jet%20Perforate|Jet Perforate|Jet Perforate|Jet Perforate|Jet Perforate|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|T%2FC%20Punch|T/C Punch|T/C Punch|T/C Punch|T/C Punch|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Undefined|Undefined|Undefined|Undefined|Undefined|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationIntervalType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

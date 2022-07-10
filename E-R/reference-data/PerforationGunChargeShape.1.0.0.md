@@ -94,6 +94,27 @@ The Perforating Gun Charge Shape used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunChargeShape.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|NameAlias[].AliasName|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|Big%20Hole|Big Hole|Big Hole|Big Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Deep%20Penetrating|Deep Penetrating|Deep Penetrating|Deep Penetrating|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Equal%20Hole|Equal Hole|Equal Hole|Equal Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Good%20Hole|Good Hole|Good Hole|Good Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Puncher|Puncher|Puncher|Puncher|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|RectangularSlot|RectangularSlot|RectangularSlot|RectangularSlot|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunChargeShape.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

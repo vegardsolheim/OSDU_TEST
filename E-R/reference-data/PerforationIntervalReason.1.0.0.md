@@ -94,6 +94,28 @@ Reason why the perforation interval was constructed.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationIntervalReason.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 7 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Cement%20Squeeze|Cement Squeeze|Cement Squeeze|Cement Squeeze|Cement Squeeze|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Chemical%20Injection|Chemical Injection|Chemical Injection|Chemical Injection|Chemical Injection|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Circulation|Circulation|Circulation|Circulation|Circulation|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Gas%20Lift|Gas Lift|Gas Lift|Gas Lift|Gas Lift|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Injection|Injection|Injection|Injection|Injection|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Production|Production|Production|Production|Production|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Re-Perforation|Re-Perforation|Re-Perforation|Re-Perforation|Re-Perforation|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationIntervalReason.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

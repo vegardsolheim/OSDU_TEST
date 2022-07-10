@@ -94,6 +94,32 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunPhasingType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 11 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|0|0|0|0|0 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|120|120|120|120|120 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|180|180|180|180|180 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|20|20|20|20|20 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|30|30|30|30|30 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|45|45|45|45|45 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|5|5|5|5|5 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|60|60|60|60|60 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|72|72|72|72|72 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|8|8|8|8|8 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|90|90|90|90|90 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunPhasingType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

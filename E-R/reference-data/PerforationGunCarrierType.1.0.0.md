@@ -94,6 +94,23 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunCarrierType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 2 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Exposed%20%28Strip%29|Exposed (Strip)|Exposed (Strip)|Exposed (Strip)|Exposed (Strip)|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|HollowCarrier|HollowCarrier|HollowCarrier|HollowCarrier|HollowCarrier|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunCarrierType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

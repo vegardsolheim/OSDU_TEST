@@ -94,6 +94,25 @@ The Perforating Gun Charge Type used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunChargeType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|HMX|HMX|HMX|Higher Molecular Weight RDX|AliasNameType:Cyclotetramethylene%20Trinitramine:|Higher Molecular Weight RDX|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|HNS|HNS|HNS|Hexanitrosilbene|AliasNameType:Hexanitrosilbene:|Hexanitrosilbene|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|PYX|PYX|PYX|Bis Dinotropyridine|AliasNameType:Bis%20Dinotropyridine:|Bis Dinotropyridine|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|RDX|RDX|RDX|Research Department Composition X|AliasNameType:Cyclotrimethylene%20Trinitramine:|Research Department Composition X|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunChargeType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -94,6 +94,22 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationCentralizationMethodType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 1 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|None|None|None|None|None|Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationCentralizationMethodType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -94,6 +94,24 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunFiringHeadType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|Detonating%20Bar|Detonating Bar|Detonating Bar|Detonating Bar|Detonating Bar|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Electronic|Electronic|Electronic|Electronic|Electronic|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Hydraulic|Hydraulic|Hydraulic|Hydraulic|Hydraulic|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunFiringHeadType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -94,6 +94,24 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationPillType.1.0.0
+
+* Status: Authoring
+* Governance: LOCAL
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|CaCO3|CaCO3|CaCO3|CaCO3 (Calcium Carbonate)|CaCO3 (Calcium Carbonate)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|HEC|HEC|HEC|HEC (Hydroxyethyl Cellulose)|HEC (Hydroxyethyl Cellulose)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|Sized%20Salt|Sized Salt|Sized Salt|Sized Salt|Sized Salt|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationPillType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

@@ -94,6 +94,30 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationIntervalWLSize.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 9 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationIntervalWLSize:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|0.082|0.082|0.082|0.082|0.082 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.092|0.092|0.092|0.092|0.092 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.105|0.105|0.105|0.105|0.105 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.108|0.108|0.108|0.108|0.108 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.125|0.125|0.125|0.125|0.125 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.1875|0.1875|0.1875|0.1875|0.1875 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.21875|0.21875|0.21875|0.21875|0.21875 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.25|0.25|0.25|0.25|0.25 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|0.3125|0.3125|0.3125|0.3125|0.3125 in|Workbook Authoring/PerforationIntervalWLSize.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationIntervalWLSize.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

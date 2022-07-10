@@ -94,6 +94,25 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunMetallurgyType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 4 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunMetallurgyType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|25Mn2V|25Mn2V|25Mn2V|25Mn2V|25Mn2V|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|30CrMo|30CrMo|30CrMo|30CrMo|30CrMo|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|32CrMo4|32CrMo4|32CrMo4|32CrMo4|32CrMo4|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|JST110Q|JST110Q|JST110Q|JST110Q|JST110Q|Workbook Authoring/PerforationGunMetallurgyType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunMetallurgyType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

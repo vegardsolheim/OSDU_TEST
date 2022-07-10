@@ -94,6 +94,59 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for PerforationGunChargeSize.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 38 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--PerforationGunChargeSize:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|10|10|10|10|10 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|11.5|11.5|11.5|11.5|11.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|11|11|11|11|11 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|12.5|12.5|12.5|12.5|12.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|12|12|12|12|12 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|13|13|13|13|13 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|14|14|14|14|14 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|15|15|15|15|15 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|16|16|16|16|16 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|17|17|17|17|17 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|18|18|18|18|18 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|19|19|19|19|19 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|1|1|1|1|1 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|2.5|2.5|2.5|2.5|2.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|2.7|2.7|2.7|2.7|2.7 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|20.5|20.5|20.5|20.5|20.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|20|20|20|20|20 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|22.7|22.7|22.7|22.7|22.7 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|22|22|22|22|22 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|23|23|23|23|23 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|25|25|25|25|25 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|26|26|26|26|26 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|27.7|27.7|27.7|27.7|27.7 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|29|29|29|29|29 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|3.4|3.4|3.4|3.4|3.4 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|32|32|32|32|32 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|39|39|39|39|39 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|3|3|3|3|3 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|4|4|4|4|4 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|5.5|5.5|5.5|5.5|5.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|52|52|52|52|52 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|5|5|5|5|5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|6.5|6.5|6.5|6.5|6.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|6.8|6.8|6.8|6.8|6.8 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|6|6|6|6|6 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|7.5|7.5|7.5|7.5|7.5 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|7|7|7|7|7 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|8|8|8|8|8 gm|Workbook Authoring/PerforationGunChargeSize.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # PerforationGunChargeSize.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
