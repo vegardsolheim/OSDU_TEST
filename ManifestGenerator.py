@@ -2,6 +2,7 @@ import contextlib
 import copy
 import sys
 import datetime
+from datetime import timezone
 import pytz
 import json
 import os
@@ -27,6 +28,8 @@ class Constants(object):
     DATA_SOURCE_FMT = 'Workbook {}; commit SHA {}.'
     COMMIT_DATE = 'CommitDate'
     SHA = 'sha'
+    BRANCH = 'branch'
+    SHA_DICT = 'sha_dictionary'
     PATH = 'path'
     MANIFEST = 'manifest'
     NO_OF_RECORDS = 'numberOfRecords'
@@ -105,6 +108,8 @@ class Constants(object):
     # context
     CURRENT_ENTITY = ''
     SPELL = None
+    YOUNGEST_COMMIT = 'youngest_commit'
+    SHA_DICTIONARY = '.sha.dictionary.json'
     TYPE_MAPPINGS_PATH = 'TypeMappings.json'
     PPDM_URL_MAPPINGS_PATH = 'PPDM-URL-Mappings.json'
     CHANGE_LOG = 'ChangeLog'
@@ -139,11 +144,17 @@ class Constants(object):
         Constants.SPELL = OsduSpellChecker()
 
     @staticmethod
-    def file_to_kind(path: str):
+    def file_to_kind(path: str) -> str:
         name = os.path.splitext(os.path.basename(path))[0]
         e_name = '.'.join(name.split('.')[:-3])
         version = '.'.join(name.split('.')[-3:])
         return f'reference-data--{e_name}:{version}'
+
+    @staticmethod
+    def kind_to_id_prefix(kind: str) -> str:
+        e_name = ':'.join(kind.split(':')[:-1])
+        e_name = e_name.replace(Constants.SCHEMA_AUTHORITY_SOURCE, Constants.SRN_NAMESPACE_PREFIX)
+        return e_name
 
     @staticmethod
     def load_json(file_path: str):
@@ -159,6 +170,18 @@ class Constants(object):
         os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
+
+    @staticmethod
+    def read_md(path) -> list:
+        with open(path, 'r', encoding=Constants.UTF8) as text_file:
+            content = text_file.readlines()
+        return content
+
+    @staticmethod
+    def save_md(lines, path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
+            text_file.writelines('\n'.join(lines))
 
     @staticmethod
     def add_type_mapping(mapping: dict):
@@ -304,11 +327,9 @@ class OrderManifestForReferentialIntegrity(object):
                 path = fn
                 if len(values) != len(records):
                     path = f'{fn}.truncated{Constants.JSON}'
-                    Logger.log_error_or_warning('Error: {} contains unresolved references.\n'
-                                                '   Original# {}, valid# {}\n'
-                                                '   Scratch manifest: {}'.format(value_type,
-                                                                                 len(records), len(values),
-                                                                                 path))
+                    Logger.log_error_or_warning(f'Error: {value_type} contains unresolved references.\n'
+                                                f'   Original# {len(records)}, valid# {len(values)}\n'
+                                                f'   Scratch manifest: {path}')
                 Constants.save_json(path, jm)
 
     def __types_to_watch(self, value_type: str) -> re.Pattern:
@@ -822,7 +843,8 @@ class PPDMWorkbook(object):
         for _ in range(n):
             definition_org.append('PPDM')
         record[WorkbookReader.ALIAS_NAMES] = '|'.join(PPDMWorkbook.__strip_string_values_in_array(alias_names))
-        record[WorkbookReader.ALIAS_NAME_TYPES] = '|'.join(PPDMWorkbook.__strip_string_values_in_array(alias_name_types))
+        record[WorkbookReader.ALIAS_NAME_TYPES] = '|'.join(
+            PPDMWorkbook.__strip_string_values_in_array(alias_name_types))
         record[WorkbookReader.DEFINITION_ORG] = '|'.join(PPDMWorkbook.__strip_string_values_in_array(definition_org))
 
     @staticmethod
@@ -841,10 +863,131 @@ class PPDMWorkbook(object):
         value = value.date().isoformat() if isinstance(value, datetime.datetime) else value
         if isinstance(value, str):
             value = value.replace('\n', '<br>')
+            upd[Constants.SYS_ID] = record.get(Constants.CODE)
             upd[key] = value
             record[Constants.CHANGE_LOG] = upd
         else:
-            print(f'Error in date parsing: {record.get(Constants.SYS_ID, "error-id")}')
+            print(f'Error in date parsing: {key}')
+
+
+class ChangesSince(object):
+    def __init__(self):
+        self.since_date, self.md_path, self.details_md_path = self.__changes_since()
+        self.change_dict = {}
+        kind = None
+        if os.path.exists(self.details_md_path):
+            lines = Constants.read_md(self.details_md_path)
+            for line in lines:
+                if line.startswith('## '):
+                    kind = line.split('`')[1]
+                    self.change_dict[kind] = {}
+
+                if not kind:
+                    continue
+                if change := self.__change_log_record(line):
+                    rid = f'{Constants.kind_to_id_prefix(kind)}:{change[Constants.SYS_ID]}'
+                    change[Constants.SYS_ID] = rid # update the id
+                    self.change_dict[kind][rid] = change
+
+    @staticmethod
+    def __change_log_record(line: str) -> Union[dict, None]:
+        parts = line.split('|')
+        if len(parts) > 4 and 'Record `id`' not in parts[1] and '---' not in parts[1]:
+
+            return {Constants.SYS_ID: parts[1],
+                    Constants.SYS_LAST_UPDATED: parts[2],
+                    Constants.SYS_UPDATE_MESSAGE: parts[3],
+                    Constants.SYS_SUPERSEDED_BY: parts[4]}
+        return None
+
+    def add_one_change_log_record(self, kind: str, rid: str, changes: dict):
+        changes_per_kind = self.change_dict.get(kind, {})
+        changes_per_kind[rid] = changes
+
+    @staticmethod
+    def __changes_since() -> Tuple[datetime.date, str, str]:
+        read_mes = ReferenceCatalogs.find_files(['ChangeLogs'], search_expression='README.md')
+        prev_dt = datetime.date.min
+        path = ''
+        changes_since_path = ''
+        for read_me in read_mes:
+            dt = ChangesSince.__read_changes_since(read_me)
+            if dt > prev_dt:
+                prev_dt = dt
+                path = read_me
+                changes_since_path = os.path.join(os.path.dirname(path), f'ChangesAfter-{str(prev_dt)}.md')
+        return prev_dt, path, changes_since_path
+
+    @staticmethod
+    def __read_changes_since(md_path: str) -> datetime.date:
+        if os.path.isfile(md_path):
+            with open(md_path, encoding=Constants.UTF8) as f:
+                content = f.readlines()
+            for line in content:
+                if line.startswith(Constants.CHANGES_SINCE):
+                    dts = line.replace(Constants.CHANGES_SINCE, '').strip().split(' ')[0]
+                    return datetime.date.fromisoformat(dts)
+        return datetime.date.min
+
+    @staticmethod
+    def __changes_with_supersedes(changes: dict) -> bool:
+        any_superseded = False
+        for change in changes.values():
+            any_superseded = any_superseded or change.get(Constants.SYS_SUPERSEDED_BY)
+            if any_superseded:
+                return any_superseded
+        return any_superseded
+
+    @staticmethod
+    def __create_table(kind: str, changes: dict, lines: list, since: datetime.date):
+        add_header = True
+        add_link = False
+        any_superseded = ChangesSince.__changes_with_supersedes(changes)
+        hdr1 = '|Record `id` | Date | Change Note |'
+        hdr2 = '|---|---|---|'
+        fmt = '|{}|{}|{}|'
+        if any_superseded:
+            hdr1 += ' Superseded by Name |'
+            hdr2 += '---|'
+            fmt += '{}|'
+        for rid, change in changes.items():
+            chg_str = change.get(Constants.SYS_LAST_UPDATED, '1900-01-01')
+            chg_date = datetime.date.fromisoformat(chg_str)
+            if chg_date > since:
+                if add_header:
+                    add_header = False
+                    add_link = True
+                    lines.extend(['', f'## `{kind}`', '', hdr1, hdr2])
+                columns = [rid.split(':', 2)[-1],
+                           change.get(Constants.SYS_LAST_UPDATED, '-'),
+                           change.get(Constants.SYS_UPDATE_MESSAGE, '-')]
+                if any_superseded:
+                    columns.append(change.get(Constants.SYS_SUPERSEDED_BY, ' '))
+                lines.append(fmt.format(*columns))
+        if add_link:
+            lines.extend(['', '[Back to TOC](#TOC)'])
+
+    def __update_milestone_readme(self):
+        if not os.path.isfile(self.md_path):
+            return
+        with open(self.md_path, encoding=Constants.UTF8) as f:
+            content = f.read().splitlines()
+        found = any(line.startswith('* [Detailed Change Log') for line in content)
+        if not found:
+            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(Constants.CHANGES_SINCE)), None)
+            info = f'* [Detailed Change Log]({os.path.basename(self.details_md_path)}) for reference values.'
+            content.insert(idx + 1, '')
+            content.insert(idx + 1, info)
+            Constants.save_md(content, self.md_path)
+
+    def save(self):
+        if self.since_date == datetime.date.min:
+            return  # give up
+        lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '', '# Reference Value Changes']
+        for kind, changes in self.change_dict.items():
+            self.__create_table(kind, changes, lines, self.since_date)
+        Constants.save_md(lines, self.details_md_path)
+        self.__update_milestone_readme()
 
 
 class IntegrityTest(object):
@@ -1066,6 +1209,7 @@ class ManifestGenerator(object):
         self.data = self.scanner.data
         self.type_catalog = TypeCatalog()
         self.change_report = {}
+        self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
         self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
@@ -1084,6 +1228,7 @@ class ManifestGenerator(object):
         Constants.SPELL.export()
 
     def process(self):
+        warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
         for key, data in self.data.items():
             d, folder = self.__get_folder_and_record(data)
             if not self.__process_this_one(key):
@@ -1094,7 +1239,13 @@ class ManifestGenerator(object):
                 d[Constants.MANIFEST] = m_file
                 continue
             if d and Constants.PATH in d:
-                warnings.filterwarnings('ignore', category=UserWarning, module='openpyxl')
+                manifest_date = self.__manifest_last_modified(key)
+                source_date = self.__source_file_date(d)
+                # if 'VerticalMeasurementType' in key:
+                #    pass
+                if source_date < manifest_date:
+                    print(f'Skipped {key}, - already up to date.')
+                    continue
                 print(f'Reading {os.path.basename(d[Constants.PATH])}...')
                 path = d[Constants.PATH]
                 reader = WorkbookReader(path,
@@ -1115,8 +1266,22 @@ class ManifestGenerator(object):
                     print('No manifest created - empty workbook.')
         if self.to_process is None or 'MergedManifests' in self.to_process:
             self.__merge_manifests()
+
+        self.change_report_dict.save()
         self.__order_manifests()
-        self.__save_change_log()
+
+    @staticmethod
+    def __source_file_date(source_info: dict) -> datetime.datetime:
+        date_string = source_info.get(Constants.DATE, '-')
+        return datetime.datetime.fromisoformat(source_info[Constants.DATE]) \
+            if date_string != '-' \
+            else datetime.datetime.now(timezone.utc)
+
+    def __manifest_last_modified(self, versioned_entity: str) -> datetime.datetime:
+        m_file = self.__determine_manifest_path(versioned_entity)
+        return datetime.datetime.fromtimestamp(os.path.getctime(m_file), timezone.utc) if \
+            os.path.exists(m_file) else \
+            datetime.datetime(year=datetime.MINYEAR, month=1, day=1, hour=00, minute=0, second=0, tzinfo=pytz.UTC)
 
     def __determine_manifest_path(self, versioned_entity: str) -> str:
         fn = f"{versioned_entity.replace(ManifestGenerator.XLSX_EXTENSION, '')}{Constants.JSON}"
@@ -1157,7 +1322,7 @@ class ManifestGenerator(object):
         if os.path.exists(src) and os.path.exists(trg):
             self.__copy_and_update_crs_manifests(src, trg)
         else:
-            Logger.log_error_or_warning('Error: one or both of the files do not exist: \n\t{}\n\t{}'.format(src, trg))
+            Logger.log_error_or_warning(f'Error: one or both of the files do not exist: \n\t{src}\n\t{trg}')
 
     def __copy_and_update_crs_manifests(self, src: str, trg: str):
         all_records = []
@@ -1246,11 +1411,13 @@ class ManifestGenerator(object):
         k = key
         if '.' in key:
             for ky in key.split('.')[:-1]:
+                ky = ky.replace('[]', '')
                 if ky not in r:
                     r[ky] = {}
                 r = r[ky]
-            k = key.split('.')[-1]
-        r[k] = value
+            k = key.split('.')[-1].replace('[]', '')
+        if value:  # only add the property if not empty
+            r[k] = value
 
     @staticmethod
     def __add_array_structure(result: dict, key: str, values: list):
@@ -1414,9 +1581,9 @@ class ManifestGenerator(object):
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
-                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. ' 
+                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
                  'Some columns may not fit on the screen.', '',
-                 'There are some interdependencies between different reference value types, which require a specific ' 
+                 'There are some interdependencies between different reference value types, which require a specific '
                  'manifest processing/loading sequence. This sequence is published in ' +
                  Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' ',
                  f'**Youngest commit date for all manifests: {lcd} UTC**', ' ']
@@ -1456,7 +1623,7 @@ class ManifestGenerator(object):
                          wb_link, mf_link, f'<tt>{last_committed}</tt>']
                 lines.append(tbl.format('|'.join(parts)))
         path = os.path.join(Constants.MANIFESTS, Constants.README)
-        self.__save_md(lines, path)
+        Constants.save_md(lines, path)
 
     def __get_workbook_link_and_urls(self, d: dict, wb_name: str, url_lookup: dict):
         r_p = self.__get_relative_path(os.path.abspath(d[Constants.PATH]))
@@ -1581,12 +1748,6 @@ class ManifestGenerator(object):
                 d[Constants.MANIFEST] = manifests[0]
             break
         return exceptional, d, folder
-
-    @staticmethod
-    def __save_md(lines, path):
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
-            text_file.writelines('\n'.join(lines))
 
     @staticmethod
     def __swap_placeholders(records: list) -> list:
@@ -1742,96 +1903,8 @@ class ManifestGenerator(object):
         change = data.get(Constants.CHANGE_LOG)
         kind = record.get(Constants.SYS_KIND)
         rid = record.get(Constants.SYS_ID)
-        if change and kind:
-            cl = self.change_report.get(kind, {})
-            cl[rid] = change
-            self.change_report[kind] = cl
-
-    def __save_change_log(self):
-        lines = ['<a name="TOC"></a>', '', '[[_TOC_]]', '', '# Reference Value Changes']
-        since, read_me = self.__changes_since()
-        for kind, changes in self.change_report.items():
-            self.__create_table(kind, changes, lines, since)
-        if since == datetime.date.min:
-            return  # give up
-        path = os.path.abspath(os.path.dirname(read_me))
-        path = os.path.join(path, f'ChangesAfter-{str(since)}.md')
-        self.__save_md(lines, path)
-        self.__update_milestone_readme(read_me, path)
-
-    @staticmethod
-    def __create_table(kind, changes, lines, since):
-        add_header = True
-        add_link = False
-        any_superseded = ManifestGenerator.__changes_with_supersedes(changes)
-        hdr1 = '|Record `id` | Date | Change Note |'
-        hdr2 = '|---|---|---|'
-        fmt = '|{}|{}|{}|'
-        if any_superseded:
-            hdr1 += ' Superseded by Name |'
-            hdr2 += '---|'
-            fmt += '{}|'
-        for rid, change in changes.items():
-            chg_str = change.get(Constants.SYS_LAST_UPDATED, '1900-01-01')
-            chg_date = datetime.date.fromisoformat(chg_str)
-            if chg_date > since:
-                if add_header:
-                    add_header = False
-                    add_link = True
-                    lines.extend(['', f'## `{kind}`', '', hdr1, hdr2])
-                columns = [rid.split(':', 2)[-1],
-                           change.get(Constants.SYS_LAST_UPDATED, '-'),
-                           change.get(Constants.SYS_UPDATE_MESSAGE, '-')]
-                if any_superseded:
-                    columns.append(change.get(Constants.SYS_SUPERSEDED_BY, ' '))
-                lines.append(fmt.format(*columns))
-        if add_link:
-            lines.extend(['', '[Back to TOC](#TOC)'])
-
-    @staticmethod
-    def __changes_with_supersedes(changes: dict) -> bool:
-        any_superseded = False
-        for change in changes.values():
-            any_superseded = any_superseded or change.get(Constants.SYS_SUPERSEDED_BY)
-            if any_superseded:
-                return any_superseded
-        return any_superseded
-
-    def __changes_since(self) -> Tuple[datetime.date, str]:
-        read_mes = ReferenceCatalogs.find_files(['ChangeLogs'], search_expression='README.md')
-        prev_dt = datetime.date.min
-        path = ''
-        for read_me in read_mes:
-            dt = self.__read_changes_since(read_me)
-            if dt > prev_dt:
-                prev_dt = dt
-                path = read_me
-        return prev_dt, path
-
-    @staticmethod
-    def __read_changes_since(md_path: str) -> datetime.date:
-        if os.path.isfile(md_path):
-            with open(md_path, encoding=Constants.UTF8) as f:
-                content = f.readlines()
-            for line in content:
-                if line.startswith(Constants.CHANGES_SINCE):
-                    dts = line.replace(Constants.CHANGES_SINCE, '').strip().split(' ')[0]
-                    return datetime.date.fromisoformat(dts)
-        return datetime.date.min
-
-    @staticmethod
-    def __update_milestone_readme(md_path: str, change_log_md):
-        if not os.path.isfile(md_path):
-            return
-        with open(md_path, encoding=Constants.UTF8) as f:
-            content = f.read().splitlines()
-        found = any(line.startswith('* [Detailed Change Log') for line in content)
-        if not found:
-            idx = next((i + 1 for i, line in enumerate(content) if line.startswith(Constants.CHANGES_SINCE)), None)
-            info = f'* [Detailed Change Log]({os.path.basename(change_log_md)}) for reference values.'
-            content.insert(idx + 1, '')
-            content.insert(idx + 1, info)
-            ManifestGenerator.__save_md(content, md_path)
+        if change and kind and rid:
+            self.change_report_dict.add_one_change_log_record(kind, rid, change)
 
 
 class GitScanner(object):
@@ -1841,7 +1914,6 @@ class GitScanner(object):
     def __init__(self):
         self.data = {}
         self.repo = Repo()
-        print('Generating commit SHA look-up.')
         self.commit_lut = self.__make_sha_look_up()
         print('Scanning repository')
         self.last_commit_sha = self.repo.git.rev_parse(self.repo.head.object.hexsha, short=8)
@@ -1904,19 +1976,46 @@ class GitScanner(object):
         print('\nFinished scanning the repository.\n')
 
     def __make_sha_look_up(self) -> dict:
+        path = os.path.join(Constants.ROOT, Constants.SHA_DICTIONARY)
+        branch_name = str(self.repo.active_branch)
+        current = None
+        go_back_to = Constants.OSDU_R3_DATE
         commit_dict = {}
-        oldest = None
-        for c in self.repo.iter_commits(str(self.repo.active_branch)):
+        if os.path.exists(path):
+            commit_sha_dict = Constants.load_json(path)
+            cache_branch = commit_sha_dict.get(Constants.BRANCH, '')
+            if cache_branch == branch_name:
+                commit_dict = self.__convert_dates(commit_sha_dict.get(Constants.SHA_DICT, {}), to_file=False)
+                go_back_to = datetime.datetime.fromisoformat(
+                    commit_sha_dict.get(Constants.YOUNGEST_COMMIT, str(Constants.OSDU_R3_DATE)))
+        else:
+            commit_dict = {}
+        if not commit_dict:
+            print('Generating commit SHA look-up.')
+        else:
+            print('Using cached commit SHA look-up.')
+
+        last_commit = None
+        for c in self.repo.iter_commits(branch_name):
             k = c.hexsha
             k = self.repo.git.rev_parse(k, short=8)
-            if oldest is None:
-                oldest = c.committed_datetime
+            last_commit = last_commit or c.committed_datetime
+            if current is None:
+                current = c.committed_datetime
             else:
-                oldest = c.committed_datetime if c.committed_datetime < oldest else oldest
+                current = c.committed_datetime if c.committed_datetime < current else current
             commit_dict[k] = c.committed_datetime
-            if Constants.OSDU_R3_DATE > oldest:
+            if go_back_to >= current:
                 break
+        Constants.save_json(path, {Constants.BRANCH: branch_name,
+                                   Constants.YOUNGEST_COMMIT: str(last_commit),
+                                   Constants.SHA_DICT: self.__convert_dates(commit_dict, to_file=True)})
         return commit_dict
+
+    @staticmethod
+    def __convert_dates(in_dict: dict, to_file=True) -> dict:
+        return {key: str(value) if to_file else datetime.datetime.fromisoformat(value) for key, value in
+                in_dict.items()}
 
     @staticmethod
     def __get_folder_and_workbook(rel_path):
