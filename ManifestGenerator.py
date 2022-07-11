@@ -1241,8 +1241,6 @@ class ManifestGenerator(object):
             if d and Constants.PATH in d:
                 manifest_date = self.__manifest_last_modified(key)
                 source_date = self.__source_file_date(d)
-                # if 'VerticalMeasurementType' in key:
-                #    pass
                 if source_date < manifest_date:
                     print(f'Skipped {key}, - already up to date.')
                     continue
@@ -1273,6 +1271,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
         date_string = source_info.get(Constants.DATE, '-')
+        if source_info.get(Constants.SHA, GitScanner.NO_SHA) == GitScanner.NO_SHA:
+            return datetime.datetime.now(timezone.utc)  # make it always re-generate
         return datetime.datetime.fromisoformat(source_info[Constants.DATE]) \
             if date_string != '-' \
             else datetime.datetime.now(timezone.utc)
