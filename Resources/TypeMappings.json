@@ -217,7 +217,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellRole"
+    "OSDU": "FacilityStateType"
   },
   "R_WELL_STATUS, R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
