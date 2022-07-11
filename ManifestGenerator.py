@@ -773,6 +773,7 @@ class PPDMWorkbook(object):
                         if dsc := record.get(Constants.DESCRIPTION):
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
                                                             f'Name="{superseded}" instead. {dsc}'
+                        break  # let's stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):
         record = {}
@@ -1180,15 +1181,18 @@ class ManifestGenerator(object):
                                  'generate the manifest(s) for (comma-separated filenames without extension); '
                                  'no argument: generate all manifests.',
                             default=None)
+        parser.add_argument('-force', help='Force the re-generation of manifests, ignoring dates.',
+                            action='store_true', default=False)
         parser.add_argument('-report_community', type=str,
                             help='Analyse the current local manifests for dropped/changed value records '
-                                 'against the supplied path to the cloned community repo path..',
+                                 'against the supplied path to the cloned community repo path.',
                             default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
         parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
                             action='store_true', default=False)
         arguments = parser.parse_args()
+        self.force = arguments.force
         self.to_process = arguments.r
         if arguments.r is not None and isinstance(arguments.r, str):
             items = arguments.r.split(',')
@@ -1241,9 +1245,7 @@ class ManifestGenerator(object):
             if d and Constants.PATH in d:
                 manifest_date = self.__manifest_last_modified(key)
                 source_date = self.__source_file_date(d)
-                # if 'VerticalMeasurementType' in key:
-                #    pass
-                if source_date < manifest_date:
+                if not self.force and source_date < manifest_date:
                     print(f'Skipped {key}, - already up to date.')
                     continue
                 print(f'Reading {os.path.basename(d[Constants.PATH])}...')
@@ -1273,6 +1275,8 @@ class ManifestGenerator(object):
     @staticmethod
     def __source_file_date(source_info: dict) -> datetime.datetime:
         date_string = source_info.get(Constants.DATE, '-')
+        if source_info.get(Constants.SHA, GitScanner.NO_SHA) == GitScanner.NO_SHA:
+            return datetime.datetime.now(timezone.utc)  # make it always re-generate
         return datetime.datetime.fromisoformat(source_info[Constants.DATE]) \
             if date_string != '-' \
             else datetime.datetime.now(timezone.utc)
