@@ -60,7 +60,7 @@
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"
   ],
   "SeismicPickingType.1.0.1": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Pick_Method"
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Picking_Method"
   ],
   "SeismicWaveType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"

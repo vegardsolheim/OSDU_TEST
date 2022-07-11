@@ -34,14 +34,14 @@
 
 |Record `id` | Date | Change Note | Superseded by Name |
 |---|---|---|---|
-|TimeMig|2022-06-25|Adjusted SUPESEDED_BY|Poststack time|
-|DepthMig|2022-06-25|Adjusted SUPESEDED_BY|Poststack depth|
-|PSTM|2022-06-25|Adjusted SUPESEDED_BY|Prestack time|
-|PSDM|2022-06-25|Adjusted SUPESEDED_BY|Prestack depth|
-|TimeMig-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Poststack time - Kirchhoff|
-|DepthMig-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Poststack depth - Kirchhoff|
-|PSTM-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Prestack time - Kirchhoff|
-|PSDM-Kirch|2022-06-25|Adjusted SUPESEDED_BY|Prestack depth - Kirchhoff|
+|TimeMig|2022-06-25|Adjusted Superseded by|Poststack time|
+|DepthMig|2022-06-25|Adjusted Superseded by|Poststack depth|
+|PSTM|2022-06-25|Adjusted Superseded by|Prestack time|
+|PSDM|2022-06-25|Adjusted Superseded by|Prestack depth|
+|TimeMig-Kirch|2022-06-25|Adjusted Superseded by|Poststack time - Kirchhoff|
+|DepthMig-Kirch|2022-06-25|Adjusted Superseded by|Poststack depth - Kirchhoff|
+|PSTM-Kirch|2022-06-25|Adjusted Superseded by|Prestack time - Kirchhoff|
+|PSDM-Kirch|2022-06-25|Adjusted Superseded by|Prestack depth - Kirchhoff|
 
 [Back to TOC](#TOC)
 
