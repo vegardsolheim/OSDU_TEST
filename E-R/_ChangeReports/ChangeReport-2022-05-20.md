@@ -144,8 +144,8 @@
 |&rarr; [`osdu:wks:master-data--OperationsReport:1.0.0`](../master-data/OperationsReport.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Organisation:1.0.0`](../master-data/Organisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Organisation:1.1.0`](../master-data/Organisation.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|`osdu:wks:master-data--PerforationInterval:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:master-data--PerforationJob:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--PerforationInterval:1.0.0`](../master-data/PerforationInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--PerforationJob:1.0.0`](../master-data/PerforationJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--PlannedCementJob:1.0.0`](../master-data/PlannedCementJob.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Play:1.0.0`](../master-data/Play.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Prospect:1.0.0`](../master-data/Prospect.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -528,8 +528,8 @@
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|`osdu:wks:master-data--PerforationInterval:1.0.0`|**New schema**|DEVELOPMENT|-|
-|`osdu:wks:master-data--PerforationJob:1.0.0`|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--PerforationInterval:1.0.0`](../master-data/PerforationInterval.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:master-data--PerforationJob:1.0.0`](../master-data/PerforationJob.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--AnnularFluidType:1.0.0`](../reference-data/AnnularFluidType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--BottomHolePressureType:1.0.0`](../reference-data/BottomHolePressureType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](../reference-data/PerforationCentralizationMethodType.1.0.0.md)|**New schema**|DEVELOPMENT|-|

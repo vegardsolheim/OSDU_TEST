@@ -10150,13 +10150,6 @@
       },
       {
         "cardinality": "1",
-        "name": "MethodID",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "ConveyedMethodID",
         "targetEntity": "PerforationConveyedMethod",
         "targetGroup": "reference-data",

@@ -60,7 +60,7 @@
           "type": "string",
           "title": "Contractor",
           "description": "Name of company performing the perf job",
-          "example": "Halliburton",
+          "example": "namespace:master-data--Organisation:Halliburton:",
           "x-osdu-existing-standard": "Y",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -75,15 +75,14 @@
           "type": "string",
           "title": "Perforation Method",
           "description": "Perforation job method, often the brand name of the service offered by the contractor",
-          "example": "Perforate",
-          "x-osdu-existing-standard": "N",
-          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "example": "namespace:reference-data--PerforationMethodType:Perforate:",
+          "x-osdu-existing-standard": "N"
         },
         "ConveyedMethodID": {
           "type": "string",
           "title": "Conveyed Method",
           "description": "How guns are conveyed",
-          "example": "Elec Line",
+          "example": "namespace:reference-data--PerforationConveyedMethod:ElecLine:",
           "x-osdu-existing-standard": "N",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationConveyedMethod:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -98,7 +97,7 @@
           "title": "Job Start Date/Time",
           "description": "Job Start Date/time",
           "format": "date-time",
-          "example": 44669,
+          "example": "2022-04-18",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-existing-standard": "N"
         },
@@ -107,7 +106,7 @@
           "title": "Job End Date/Time",
           "description": "Job End Date/time",
           "format": "date-time",
-          "example": 44670,
+          "example": "2022-04-19",
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-existing-standard": "N"
         },
@@ -115,7 +114,7 @@
           "type": "number",
           "title": "Bottomhole Temperature",
           "description": "Downhole temperature at mid-point of perforation intervals",
-          "example": "218degC",
+          "example": 218,
           "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",
           "x-osdu-existing-standard": "N"
         },
@@ -123,7 +122,7 @@
           "type": "number",
           "title": "Initial Surface Pressure",
           "description": "Pressure at Surface at start of Job",
-          "example": "14.5psi",
+          "example": 14.5,
           "x-osdu-frame-of-reference": "UOM:pressure",
           "x-osdu-existing-standard": "N"
         },
@@ -131,7 +130,7 @@
           "type": "number",
           "title": "Reservoir True Vertical Depth",
           "description": "TVD at top of Reservoir/perforated intervals used to calculate pressure using annular fluid density.",
-          "example": "4500m",
+          "example": 4500,
           "x-osdu-frame-of-reference": "UOM:length",
           "x-osdu-existing-standard": "N"
         },
@@ -139,7 +138,7 @@
           "type": "number",
           "title": "Estimated Reservoir Pressure",
           "description": "Estimated Pressure at top of Reservoir/perforated intervals",
-          "example": "2300psi",
+          "example": 2300,
           "x-osdu-frame-of-reference": "UOM:pressure",
           "x-osdu-existing-standard": "N"
         },
@@ -154,7 +153,7 @@
           "type": "string",
           "title": "Annulus Fluid Type",
           "description": "Annulus Fluid Type",
-          "example": "Mud",
+          "example": "namespace:reference-data--AnnularFluidType:Mud:",
           "x-osdu-existing-standard": "N",
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AnnularFluidType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
@@ -162,7 +161,7 @@
           "type": "number",
           "title": "Annulus Fluid Density",
           "description": "Annulus Fluid Density used to calculate hydrostatic pressure",
-          "example": "9.8ppg",
+          "example": 9.8,
           "x-osdu-frame-of-reference": "UOM:mass per volume",
           "x-osdu-existing-standard": "N"
         },
@@ -170,7 +169,7 @@
           "type": "number",
           "title": "Annulus Fluid Top TVD",
           "description": "TVD of annulus fluid top used to calculate Hydrostatic pressure prior to first gun run",
-          "example": "200m",
+          "example": 200,
           "x-osdu-frame-of-reference": "UOM:length",
           "x-osdu-existing-standard": "N"
         },
@@ -185,7 +184,7 @@
           "type": "number",
           "title": "Hydrostatic Reservoir Pressure Difference",
           "description": "Difference between Reservoir Pressure and Hydrostatic pressure. Negative number indicates underbalanced",
-          "example": "200psi",
+          "example": 200,
           "x-osdu-frame-of-reference": "UOM:pressure",
           "x-osdu-existing-standard": "N"
         },
@@ -221,7 +220,7 @@
           "type": "number",
           "title": "Pill Volume",
           "description": "Pill volume",
-          "example": "10bbls",
+          "example": 10,
           "x-osdu-frame-of-reference": "UOM:volume",
           "x-osdu-existing-standard": "N"
         },
@@ -312,6 +311,11 @@
           "title": "Job Comments",
           "description": "Perforation job comments",
           "x-osdu-existing-standard": "N"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name under which this perforation job is known."
         }
       },
       "required": [
