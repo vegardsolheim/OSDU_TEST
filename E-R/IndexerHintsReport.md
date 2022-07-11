@@ -585,6 +585,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:reference-data--InSARImageMode:1.0.0](reference-data/InSARImageMode.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARPolarisation:1.0.0](reference-data/InSARPolarisation.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InSARProcessingType:1.0.0](reference-data/InSARProcessingType.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md)|data.NameAlias[]|nested|-|
+|&rarr; [osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md)|data.Paths[]|object (default)|-|
 |&rarr; [osdu:wks:reference-data--IndexableElement:1.0.0](reference-data/IndexableElement.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--InterpolationMethod:1.0.0](reference-data/InterpolationMethod.1.0.0.md)|data.NameAlias[]|nested|-|
 |&rarr; [osdu:wks:reference-data--KDirectionType:1.0.0](reference-data/KDirectionType.1.0.0.md)|data.NameAlias[]|nested|-|

@@ -51,10 +51,6 @@
                 "type": "string",
                 "description": "The path to the property containing the ID of the target record to chase."
               },
-              "RelatedObjectValuePath": {
-                "type": "string",
-                "description": "The property path where to extract the de-normalized value."
-              },
               "RelatedConditionProperty": {
                 "type": "string",
                 "description": "The property of the target record, which needs subjected to the conditional matching."

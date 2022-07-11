@@ -237,6 +237,7 @@
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
+* [IndexPropertyPathConfiguration.1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md) &mdash; _IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas._
 * [InSARApplication.1.0.0](reference-data/InSARApplication.1.0.0.md) &mdash; _The primary business application of the InSAR data set_
 * [InSARFrequencyBand.1.0.0](reference-data/InSARFrequencyBand.1.0.0.md) &mdash; _The reference value type defining the frequency band of the radar used for the image acquisition_
 * [InSARImageMode.1.0.0](reference-data/InSARImageMode.1.0.0.md) &mdash; _The reference value type defining the radar imaging mode utilised for image acquisition_
