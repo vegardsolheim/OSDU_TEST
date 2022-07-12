@@ -1,0 +1,2822 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:38C%20CleanPACK%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "38C CleanPACK, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "38C CleanPACK, HMX, HSD"
+          }
+        ],
+        "Description": "38C CleanPACK, HMX, HSD",
+        "Code": "38C CleanPACK, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:38C%20CleanPACK%2C%20RDX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "38C CleanPACK, RDX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "38C CleanPACK, RDX, HSD"
+          }
+        ],
+        "Description": "38C CleanPACK, RDX, HSD",
+        "Code": "38C CleanPACK, RDX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Alpha%20Jet%204202",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alpha Jet 4202",
+        "NameAlias": [
+          {
+            "AliasName": "Alpha Jet 4202"
+          }
+        ],
+        "InactiveIndicator": true,
+        "Description": "Alpha Jet 4202",
+        "Code": "Alpha Jet 4202",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Alpha%20Jet%204207",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alpha Jet 4207",
+        "NameAlias": [
+          {
+            "AliasName": "Alpha Jet 4207"
+          }
+        ],
+        "Description": "Alpha Jet 4207",
+        "Code": "Alpha Jet 4207",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Alpha%20Jet%204209",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Alpha Jet 4209",
+        "NameAlias": [
+          {
+            "AliasName": "Alpha Jet 4209"
+          }
+        ],
+        "Description": "Alpha Jet 4209",
+        "Code": "Alpha Jet 4209",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:B.H.%20Charge",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "B.H. Charge",
+        "NameAlias": [
+          {
+            "AliasName": "B.H. Charge"
+          }
+        ],
+        "Description": "B.H. Charge",
+        "Code": "B.H. Charge",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Bar%20Di-Kone",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Bar Di-Kone",
+        "NameAlias": [
+          {
+            "AliasName": "Bar Di-Kone"
+          }
+        ],
+        "Description": "Bar Di-Kone",
+        "Code": "Bar Di-Kone",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Blue%20Jet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Blue Jet",
+        "NameAlias": [
+          {
+            "AliasName": "Blue Jet"
+          }
+        ],
+        "Description": "Blue Jet",
+        "Code": "Blue Jet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Burrfree%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Burrfree Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Burrfree Gun"
+          }
+        ],
+        "Description": "Burrfree Gun",
+        "Code": "Burrfree Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Capsule%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Capsule Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Capsule Gun"
+          }
+        ],
+        "Description": "Capsule Gun",
+        "Code": "Capsule Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Carrier",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carrier",
+        "NameAlias": [
+          {
+            "AliasName": "Carrier"
+          }
+        ],
+        "Description": "Carrier",
+        "Code": "Carrier",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Carrier%20Big%20Hole",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carrier Big Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Carrier Big Hole"
+          }
+        ],
+        "Description": "Carrier Big Hole",
+        "Code": "Carrier Big Hole",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Carrier%20Hollow%20Steel",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Carrier Hollow Steel",
+        "NameAlias": [
+          {
+            "AliasName": "Carrier Hollow Steel"
+          }
+        ],
+        "Description": "Carrier Hollow Steel",
+        "Code": "Carrier Hollow Steel",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Cased%20Hole%20Formation%20Tester",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Cased Hole Formation Tester",
+        "NameAlias": [
+          {
+            "AliasName": "Cased Hole Formation Tester"
+          }
+        ],
+        "Description": "Cased Hole Formation Tester",
+        "Code": "Cased Hole Formation Tester",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Chemical%20Cutter",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Chemical Cutter",
+        "NameAlias": [
+          {
+            "AliasName": "Chemical Cutter"
+          }
+        ],
+        "Description": "Chemical Cutter",
+        "Code": "Chemical Cutter",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Connex",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Connex",
+        "NameAlias": [
+          {
+            "AliasName": "Connex"
+          }
+        ],
+        "Description": "Connex",
+        "Code": "Connex",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:D.P.",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "D.P.",
+        "NameAlias": [
+          {
+            "AliasName": "D.P."
+          }
+        ],
+        "Description": "D.P.",
+        "Code": "D.P.",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:D.P.%20II",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "D.P. II",
+        "NameAlias": [
+          {
+            "AliasName": "D.P. II"
+          }
+        ],
+        "Description": "D.P. II",
+        "Code": "D.P. II",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:D.P.%20Posi-Jet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "D.P. Posi-Jet",
+        "NameAlias": [
+          {
+            "AliasName": "D.P. Posi-Jet"
+          }
+        ],
+        "Description": "D.P. Posi-Jet",
+        "Code": "D.P. Posi-Jet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:DML%20XXIII",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "DML XXIII",
+        "NameAlias": [
+          {
+            "AliasName": "DML XXIII"
+          }
+        ],
+        "Description": "DML XXIII",
+        "Code": "DML XXIII",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Dominator%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dominator Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Dominator Gun"
+          }
+        ],
+        "Description": "Dominator Gun",
+        "Code": "Dominator Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Dyna%20Cap",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dyna Cap",
+        "NameAlias": [
+          {
+            "AliasName": "Dyna Cap"
+          }
+        ],
+        "Description": "Dyna Cap",
+        "Code": "Dyna Cap",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Dyna%20Strip",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Dyna Strip",
+        "NameAlias": [
+          {
+            "AliasName": "Dyna Strip"
+          }
+        ],
+        "Description": "Dyna Strip",
+        "Code": "Dyna Strip",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Enerjet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Enerjet",
+        "NameAlias": [
+          {
+            "AliasName": "Enerjet"
+          }
+        ],
+        "Description": "Enerjet",
+        "Code": "Enerjet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Enerjet%20II",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Enerjet II",
+        "NameAlias": [
+          {
+            "AliasName": "Enerjet II"
+          }
+        ],
+        "Description": "Enerjet II",
+        "Code": "Enerjet II",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Flojet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Flojet",
+        "NameAlias": [
+          {
+            "AliasName": "Flojet"
+          }
+        ],
+        "Description": "Flojet",
+        "Code": "Flojet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:High%20Shot%20Density%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "High Shot Density Gun",
+        "NameAlias": [
+          {
+            "AliasName": "High Shot Density Gun"
+          }
+        ],
+        "Description": "High Shot Density Gun",
+        "Code": "High Shot Density Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Hollow%20Carrier%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hollow Carrier Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Hollow Carrier Gun"
+          }
+        ],
+        "Description": "Hollow Carrier Gun",
+        "Code": "Hollow Carrier Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:HSC%20X%20PML",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HSC X PML",
+        "NameAlias": [
+          {
+            "AliasName": "HSC X PML"
+          }
+        ],
+        "Description": "HSC X PML",
+        "Code": "HSC X PML",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:HSC%20XXIII%20PML",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HSC XXIII PML",
+        "NameAlias": [
+          {
+            "AliasName": "HSC XXIII PML"
+          }
+        ],
+        "Description": "HSC XXIII PML",
+        "Code": "HSC XXIII PML",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Hyperdome%20II",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hyperdome II",
+        "NameAlias": [
+          {
+            "AliasName": "Hyperdome II"
+          }
+        ],
+        "Description": "Hyperdome II",
+        "Code": "Hyperdome II",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Hyperjet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hyperjet",
+        "NameAlias": [
+          {
+            "AliasName": "Hyperjet"
+          }
+        ],
+        "Description": "Hyperjet",
+        "Code": "Hyperjet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Hyperjet%20II",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hyperjet II",
+        "NameAlias": [
+          {
+            "AliasName": "Hyperjet II"
+          }
+        ],
+        "Description": "Hyperjet II",
+        "Code": "Hyperjet II",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Hyperjet%20III",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hyperjet III",
+        "NameAlias": [
+          {
+            "AliasName": "Hyperjet III"
+          }
+        ],
+        "Description": "Hyperjet III",
+        "Code": "Hyperjet III",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:JSC%20XXIII%20PML",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JSC XXIII PML",
+        "NameAlias": [
+          {
+            "AliasName": "JSC XXIII PML"
+          }
+        ],
+        "Description": "JSC XXIII PML",
+        "Code": "JSC XXIII PML",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:JUMBO%20II%20Jet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "JUMBO II Jet",
+        "NameAlias": [
+          {
+            "AliasName": "JUMBO II Jet"
+          }
+        ],
+        "Description": "JUMBO II Jet",
+        "Code": "JUMBO II Jet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Mechanical%20Tubing%20Punch",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical Tubing Punch",
+        "NameAlias": [
+          {
+            "AliasName": "Mechanical Tubing Punch"
+          }
+        ],
+        "Description": "Mechanical Tubing Punch",
+        "Code": "Mechanical Tubing Punch",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:NCF%20V%20Jumbo%20Jet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "NCF V Jumbo Jet",
+        "NameAlias": [
+          {
+            "AliasName": "NCF V Jumbo Jet"
+          }
+        ],
+        "Description": "NCF V Jumbo Jet",
+        "Code": "NCF V Jumbo Jet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Omega",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Omega",
+        "NameAlias": [
+          {
+            "AliasName": "Omega"
+          }
+        ],
+        "Description": "Omega",
+        "Code": "Omega",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Omnikone",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Omnikone",
+        "NameAlias": [
+          {
+            "AliasName": "Omnikone"
+          }
+        ],
+        "Description": "Omnikone",
+        "Code": "Omnikone",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Pivot%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Pivot Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Pivot Gun"
+          }
+        ],
+        "Description": "Pivot Gun",
+        "Code": "Pivot Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerflow%202306%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerflow 2306, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerflow 2306, HMX, HSD"
+          }
+        ],
+        "Description": "Powerflow 2306, HMX, HSD",
+        "Code": "Powerflow 2306, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%201606%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 1606, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 1606, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 1606, HMX, HSD",
+        "Code": "Powerjet 1606, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%202006%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 2006, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 2006, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 2006, HMX, HSD",
+        "Code": "Powerjet 2006, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%202306%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 2306, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 2306, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 2306, HMX, HSD",
+        "Code": "Powerjet 2306, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%202506%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 2506, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 2506, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 2506, HMX, HSD",
+        "Code": "Powerjet 2506, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%202906%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 2906, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 2906, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 2906, HMX, HSD",
+        "Code": "Powerjet 2906, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%203406%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 3406, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 3406, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 3406, HMX, HSD",
+        "Code": "Powerjet 3406, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%204505%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet 4505, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet 4505, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet 4505, HMX, HSD",
+        "Code": "Powerjet 4505, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Nova%203406",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Nova 3406",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Nova 3406"
+          }
+        ],
+        "Description": "Powerjet Nova 3406",
+        "Code": "Powerjet Nova 3406",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Omega%202006%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Omega 2006, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Omega 2006, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet Omega 2006, HMX, HSD",
+        "Code": "Powerjet Omega 2006, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Omega%202906%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Omega 2906, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Omega 2906, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet Omega 2906, HMX, HSD",
+        "Code": "Powerjet Omega 2906, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Omega%203506%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Omega 3506, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Omega 3506, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet Omega 3506, HMX, HSD",
+        "Code": "Powerjet Omega 3506, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Omega%203506%2C%20HMX%2C%20HSD%20%28Gas%29",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Omega 3506, HMX, HSD (Gas)",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Omega 3506, HMX, HSD (Gas)"
+          }
+        ],
+        "Description": "Powerjet Omega 3506, HMX, HSD (Gas)",
+        "Code": "Powerjet Omega 3506, HMX, HSD (Gas)",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Powerjet%20Omega%204512%2C%20HMX%2C%20HSD",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Powerjet Omega 4512, HMX, HSD",
+        "NameAlias": [
+          {
+            "AliasName": "Powerjet Omega 4512, HMX, HSD"
+          }
+        ],
+        "Description": "Powerjet Omega 4512, HMX, HSD",
+        "Code": "Powerjet Omega 4512, HMX, HSD",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:PowerSpiral%20EJ%2C%20HMX%2C%20Powerspiral",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "PowerSpiral EJ, HMX, Powerspiral",
+        "NameAlias": [
+          {
+            "AliasName": "PowerSpiral EJ, HMX, Powerspiral"
+          }
+        ],
+        "Description": "PowerSpiral EJ, HMX, Powerspiral",
+        "Code": "PowerSpiral EJ, HMX, Powerspiral",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Power%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Power Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Power Gun"
+          }
+        ],
+        "Description": "Power Gun",
+        "Code": "Power Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Predator",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Predator",
+        "NameAlias": [
+          {
+            "AliasName": "Predator"
+          }
+        ],
+        "Description": "Predator",
+        "Code": "Predator",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Puncher%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Puncher Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Puncher Gun"
+          }
+        ],
+        "Description": "Puncher Gun",
+        "Code": "Puncher Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:R.T.",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "R.T.",
+        "NameAlias": [
+          {
+            "AliasName": "R.T."
+          }
+        ],
+        "Description": "R.T.",
+        "Code": "R.T.",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Radio%20Active%20Bullet%20Gun",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Radio Active Bullet Gun",
+        "NameAlias": [
+          {
+            "AliasName": "Radio Active Bullet Gun"
+          }
+        ],
+        "Description": "Radio Active Bullet Gun",
+        "Code": "Radio Active Bullet Gun",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:RTG%20PML",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RTG PML",
+        "NameAlias": [
+          {
+            "AliasName": "RTG PML"
+          }
+        ],
+        "Description": "RTG PML",
+        "Code": "RTG PML",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:RTG%20PML%20RC",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "RTG PML RC",
+        "NameAlias": [
+          {
+            "AliasName": "RTG PML RC"
+          }
+        ],
+        "Description": "RTG PML RC",
+        "Code": "RTG PML RC",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Scallop",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scallop",
+        "NameAlias": [
+          {
+            "AliasName": "Scallop"
+          }
+        ],
+        "Description": "Scallop",
+        "Code": "Scallop",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Scallop%20Big%20Hole",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Scallop Big Hole",
+        "NameAlias": [
+          {
+            "AliasName": "Scallop Big Hole"
+          }
+        ],
+        "Description": "Scallop Big Hole",
+        "Code": "Scallop Big Hole",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Shogun%20Strip",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Shogun Strip",
+        "NameAlias": [
+          {
+            "AliasName": "Shogun Strip"
+          }
+        ],
+        "Description": "Shogun Strip",
+        "Code": "Shogun Strip",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Silverjet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Silverjet",
+        "NameAlias": [
+          {
+            "AliasName": "Silverjet"
+          }
+        ],
+        "Description": "Silverjet",
+        "Code": "Silverjet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Slimkone",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slimkone",
+        "NameAlias": [
+          {
+            "AliasName": "Slimkone"
+          }
+        ],
+        "Description": "Slimkone",
+        "Code": "Slimkone",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SMM",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SMM",
+        "NameAlias": [
+          {
+            "AliasName": "SMM"
+          }
+        ],
+        "Description": "SMM",
+        "Code": "SMM",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SSB%20B.H.",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSB B.H.",
+        "NameAlias": [
+          {
+            "AliasName": "SSB B.H."
+          }
+        ],
+        "Description": "SSB B.H.",
+        "Code": "SSB B.H.",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SSB%20II",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSB II",
+        "NameAlias": [
+          {
+            "AliasName": "SSB II"
+          }
+        ],
+        "Description": "SSB II",
+        "Code": "SSB II",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SSB%20III",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SSB III",
+        "NameAlias": [
+          {
+            "AliasName": "SSB III"
+          }
+        ],
+        "Description": "SSB III",
+        "Code": "SSB III",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Stripjet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Stripjet",
+        "NameAlias": [
+          {
+            "AliasName": "Stripjet"
+          }
+        ],
+        "Description": "Stripjet",
+        "Code": "Stripjet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:True%20Jet%20DML",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "True Jet DML",
+        "NameAlias": [
+          {
+            "AliasName": "True Jet DML"
+          }
+        ],
+        "Description": "True Jet DML",
+        "Code": "True Jet DML",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20Type%20Unknown",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun Type Unknown",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun Type Unknown"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun Type Unknown",
+        "Code": "Tubing Conveyed Gun Type Unknown",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28HMX%29%2015g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (HMX) 15g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (HMX) 15g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (HMX) 15g",
+        "Code": "Tubing Conveyed Gun (HMX) 15g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28HMX%29%2022g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (HMX) 22g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (HMX) 22g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (HMX) 22g",
+        "Code": "Tubing Conveyed Gun (HMX) 22g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28HMX%29%2025g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (HMX) 25g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (HMX) 25g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (HMX) 25g",
+        "Code": "Tubing Conveyed Gun (HMX) 25g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28HMX%29%2035g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (HMX) 35g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (HMX) 35g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (HMX) 35g",
+        "Code": "Tubing Conveyed Gun (HMX) 35g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28PYX%29%2012g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (PYX) 12g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (PYX) 12g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (PYX) 12g",
+        "Code": "Tubing Conveyed Gun (PYX) 12g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28RDX%29%2022g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (RDX) 22g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (RDX) 22g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (RDX) 22g",
+        "Code": "Tubing Conveyed Gun (RDX) 22g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28RDX%29%2026g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (RDX) 26g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (RDX) 26g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (RDX) 26g",
+        "Code": "Tubing Conveyed Gun (RDX) 26g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28RDX%29%2032g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (RDX) 32g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (RDX) 32g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (RDX) 32g",
+        "Code": "Tubing Conveyed Gun (RDX) 32g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28RDX%29%2035g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (RDX) 35g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (RDX) 35g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (RDX) 35g",
+        "Code": "Tubing Conveyed Gun (RDX) 35g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Tubing%20Conveyed%20Gun%20%28RDX%29%2012.5g",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing Conveyed Gun (RDX) 12.5g",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing Conveyed Gun (RDX) 12.5g"
+          }
+        ],
+        "Description": "Tubing Conveyed Gun (RDX) 12.5g",
+        "Code": "Tubing Conveyed Gun (RDX) 12.5g",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Ultrajet%2025A",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Ultrajet 25A",
+        "NameAlias": [
+          {
+            "AliasName": "Ultrajet 25A"
+          }
+        ],
+        "Description": "Ultrajet 25A",
+        "Code": "Ultrajet 25A",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Unijet",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unijet",
+        "NameAlias": [
+          {
+            "AliasName": "Unijet"
+          }
+        ],
+        "Description": "Unijet",
+        "Code": "Unijet",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:Unknown%20Jet%20Type",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Unknown Jet Type",
+        "NameAlias": [
+          {
+            "AliasName": "Unknown Jet Type"
+          }
+        ],
+        "Description": "Unknown Jet Type",
+        "Code": "Unknown Jet Type",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    }
+  ]
+}

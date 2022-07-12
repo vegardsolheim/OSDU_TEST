@@ -1,0 +1,261 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Braided%20Line",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Braided Line",
+        "NameAlias": [
+          {
+            "AliasName": "Braided Line"
+          }
+        ],
+        "Description": "Braided Line",
+        "Code": "Braided Line",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Coiled%20Tubing",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coiled Tubing",
+        "NameAlias": [
+          {
+            "AliasName": "Coiled Tubing"
+          }
+        ],
+        "Description": "Coiled Tubing",
+        "Code": "Coiled Tubing",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Digital%20Slickline",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Digital Slickline",
+        "NameAlias": [
+          {
+            "AliasName": "Digital Slickline"
+          }
+        ],
+        "Description": "Digital Slickline",
+        "Code": "Digital Slickline",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Drill%20Pipe",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Drill Pipe",
+        "NameAlias": [
+          {
+            "AliasName": "Drill Pipe"
+          }
+        ],
+        "Description": "Drill Pipe",
+        "Code": "Drill Pipe",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Wireline",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Wireline",
+        "NameAlias": [
+          {
+            "AliasName": "Wireline"
+          }
+        ],
+        "Description": "Wireline",
+        "Code": "Wireline",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Slickline",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Slickline",
+        "NameAlias": [
+          {
+            "AliasName": "Slickline"
+          }
+        ],
+        "Description": "Slickline",
+        "Code": "Slickline",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Tubing",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Tubing",
+        "NameAlias": [
+          {
+            "AliasName": "Tubing"
+          }
+        ],
+        "Description": "Tubing aka TCP",
+        "Code": "Tubing",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Undefined",
+      "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Undefined",
+        "NameAlias": [
+          {
+            "AliasName": "Undefined"
+          }
+        ],
+        "Description": "Undefined",
+        "Code": "Undefined",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
+        "CommitDate": "2022-07-12T18:00:07+02:00"
+      }
+    }
+  ]
+}
