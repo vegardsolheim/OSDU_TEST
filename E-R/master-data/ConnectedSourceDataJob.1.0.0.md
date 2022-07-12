@@ -6,7 +6,7 @@
 # ConnectedSourceDataJob [Status: Accepted]
 Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ConnectedSourceDataJob.1.0.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.0.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.0.0.json)

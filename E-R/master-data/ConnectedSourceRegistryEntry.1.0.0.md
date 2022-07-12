@@ -6,7 +6,7 @@
 # ConnectedSourceRegistryEntry [Status: Accepted]
 System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ConnectedSourceRegistryEntry.1.0.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.0.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.0.0.json)

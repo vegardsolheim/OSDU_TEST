@@ -750,9 +750,6 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
    Adding the required entities to support connected, external data sources. The way the connection to external data
    source is expected to work and how work-product-component records will refer to connected data sources is described
    in the [WorkedExamples/ExternalDataServices](../Examples/WorkedExamples/ExternalDataServices/README.md).
-   **_Warning:_** The schemas are still regarded as under status `DEVELOPMENT`, which allows in-place schema updates
-   without schema version increments. Should the schema change in the future, all records referring to the schemas below
-   may require re-indexing.
     1. New master-data entities:
         1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](master-data/ConnectedSourceDataJob.1.0.0.md):
            Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data
