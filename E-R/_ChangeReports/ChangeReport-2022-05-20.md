@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 389-schema-info-fix</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 19-20-external-data-service-schemas</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-05-20 16:31:08+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|13c4b3dbeebf13dcef05c7b421490d8bdf6cd828|_To be updated manually when publishing to the community repository._|
@@ -92,6 +92,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](../dataset/ConnectedSource.Generic.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.0`](../dataset/ETPDataspace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -131,6 +132,8 @@
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](../master-data/BoundaryFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Coring:1.0.0`](../master-data/Coring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -280,6 +283,7 @@
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](../reference-data/MarkerType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](../reference-data/OSDURegion.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](../reference-data/ObjectiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -343,6 +347,7 @@
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../reference-data/SaturationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](../reference-data/SchemaFormatType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SectionType:1.0.0`](../reference-data/SectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](../reference-data/SecuritySchemeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`](../reference-data/SeismicAcquisitionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicAttributeType:1.0.0`](../reference-data/SeismicAttributeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicBinGridType:1.0.0`](../reference-data/SeismicBinGridType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -505,9 +510,14 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 2**
+**Number of new Schemas: 7**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](../dataset/ConnectedSource.Generic.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](../reference-data/SecuritySchemeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](../reference-data/VerticalMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../work-product-component/SeismicTraceData.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

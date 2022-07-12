@@ -1,0 +1,1 @@
+See [schema narrative](https://gitlab.opengroup.org/osdu/subcommittees/ea/projects/extern-data/docs/-/blob/master/Design%20Documents/Schemas/README.md) for brief description of business purpose. 
