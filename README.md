@@ -144,20 +144,25 @@ The options are available via `python ManifestGenerator.py -h`:
 
 ```shell
 python ManifestGenerator.py -h
-usage: ManifestGenerator.py [-h] [-r R] [-no_manifests]
+usage: ManifestGenerator.py [-h] [-r R] [-force]
+                            [-report_community REPORT_COMMUNITY] [-no_manifests]
+                            [-no_integrity_tests]
 
-Given Authoring and Published workbooks, create reference value load
-manifests.
+Given Authoring and Published workbooks, create reference value load manifests.
 
 optional arguments:
-  -h, --help           show this help message and exit
-  -r R                 The reference value type name to parse the workbook(s)
-                       and generate the manifest(s) for (comma-separated
-                       filenames without extension); no argument: generate all
-                       manifests.
-  -no_manifests        Do not generate manifests, just update the README.md
-  -no_integrity_tests  Do not run the referential integrity tests
-```
+  -h, --help            show this help message and exit
+  -r R                  The reference value type name to parse the workbook(s) and
+                        generate the manifest(s) for (comma-separated filenames
+                        without extension); no argument: generate all manifests.
+  -force                Force the re-generation of manifests, ignoring dates.
+  -report_community REPORT_COMMUNITY
+                        Analyse the current local manifests for dropped/changed
+                        value records against the supplied path to the cloned
+                        community repo path.
+  -no_manifests         Do not generate manifests, just update the README.md
+  -no_integrity_tests   Do not run the referential integrity tests
+  ```
 
 Typically, the `ManifestGenerator` is executed at least twice in the editing process:
 
