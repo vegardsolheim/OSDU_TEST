@@ -205,6 +205,10 @@ class Constants(object):
         path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.PPDM_URL_MAPPINGS_PATH)
         return Constants.load_json(path) if os.path.exists(path) else {}
 
+    @staticmethod
+    def create_id(in_code: str) -> str:
+        return urllib.parse.quote(in_code, safe=':', encoding=Constants.UTF8)
+
 
 class Logger(object):
     SPELLING = list()
@@ -1459,7 +1463,7 @@ class ManifestGenerator(object):
         aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
-            val = urllib.parse.quote(v, safe=':')
+            val = Constants.create_id(v)
             if i + 1 > len(aliases):
                 aliases.append(dict())
             alias = aliases[i]
@@ -1539,7 +1543,7 @@ class ManifestGenerator(object):
             proposed = id_candidate
             id_candidate = ManifestGenerator.__make_id_make_storage_compliant(id_candidate, is_unit,
                                                                               row.get('AttributionAuthority', ''))
-            id_candidate = urllib.parse.quote(id_candidate, safe=':', encoding=Constants.UTF8)
+            id_candidate = Constants.create_id(id_candidate)
             regex = '^[\\w\\-\\.\\:\\%]+$'  # This is the pattern used in the schemas
             f = re.compile(regex)
             matches = f.search(str(id_candidate)) is not None
@@ -1565,7 +1569,7 @@ class ManifestGenerator(object):
         if is_unit and Constants.ADD_ENERGISTICS_PREFIX:
             value = f'{attr_auth}:{value}'
         if not Constants.KEEP_ORIGINAL_ID:
-            value = urllib.parse.quote(value, safe=':', encoding=Constants.UTF8)
+            value = Constants.create_id(value)
         elif Constants.FANCY_ID:
             value = re.sub(Constants.RX, ' ', value)  # replace fancy symbols with blanks
             value = value.replace('–', '-')  # pretty dash to simple dash
