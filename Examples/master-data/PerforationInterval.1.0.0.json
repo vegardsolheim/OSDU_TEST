@@ -248,7 +248,7 @@
     "GunDiameter": 12345.6,
     "GunCarrierManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "GunCarrierTypeID": "namespace:reference-data--PerforationGunCarrierType:HollowCarrier:",
-    "GunCarrierModelID": "namespace:reference-data--PerforationGunCarrierModel:SomeUniquePerforationGunCarrierModelID:",
+    "GunCarrierModelID": "namespace:reference-data--PerforationGunCarrierModel:38C%20CleanPACK%2C%20HMX%2C%20HSD:",
     "GunCarrierCategoryTypeID": "namespace:reference-data--PerforationGunCarrierCategory:Retrievable:",
     "GunCarrierPhasing": 12345.6,
     "GunFiringHeadTypeID": "namespace:reference-data--PerforationGunFiringHeadType:Hydraulic:",
