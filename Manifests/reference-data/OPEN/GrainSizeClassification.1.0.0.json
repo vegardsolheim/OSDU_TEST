@@ -1,0 +1,248 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Gravel",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gravel",
+        "Description": "Grain size coarser than Sand.",
+        "Code": "Gravel",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand",
+        "Description": "Grain size finer than Gravel and coarser than Silt.",
+        "Code": "Sand",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.VeryCoarse",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand.VeryCoarse",
+        "Description": "Grain size finer than Gravel and coarser than coarse Sand.",
+        "Code": "Sand.VeryCoarse",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Coarse",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand.Coarse",
+        "Description": "Grain size finer than very coarse Sand and coarser than medium Sand.",
+        "Code": "Sand.Coarse",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Medium",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand.Medium",
+        "Description": "Grain size finer than coarse Sand and coarser than fine Sand.",
+        "Code": "Sand.Medium",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Fine",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand.Fine",
+        "Description": "Grain size finer than medium Sand and coarser than very fine Sand.",
+        "Code": "Sand.Fine",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.VeryFine",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Sand.VeryFine",
+        "Description": "Grain size finer than fine Sand and coarser than Silt.",
+        "Code": "Sand.VeryFine",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Silt",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Silt",
+        "Description": "Grain size finer Sand and coarser than Clay.",
+        "Code": "Silt",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassification:Clay",
+      "kind": "osdu:wks:reference-data--GrainSizeClassification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Clay",
+        "Description": "Grain size finer than Silt.",
+        "Code": "Clay",
+        "Source": "Workbook Authoring/GrainSizeClassification.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    }
+  ]
+}

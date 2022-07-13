@@ -1,0 +1,54 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassificationScheme:Simple",
+      "kind": "osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Simple",
+        "Count": 6,
+        "GrainSizeCategories": [
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Gravel:",
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Coarse:",
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Medium:",
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Fine:",
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Silt:",
+          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Clay:"
+        ],
+        "GrainSizes": [
+          0.00475,
+          0.002,
+          0.000425,
+          7.5e-05,
+          5e-06
+        ],
+        "SieveNumbers": [
+          "# 4",
+          "# 10",
+          "# 40",
+          "# 200",
+          "> 0.005mm"
+        ],
+        "Code": "Simple",
+        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA 5ba4a26d.",
+        "CommitDate": "2022-07-13T18:43:22+02:00"
+      }
+    }
+  ]
+}
