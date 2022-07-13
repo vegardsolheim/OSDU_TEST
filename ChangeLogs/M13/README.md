@@ -22,6 +22,27 @@ changes the following `OperatingEnvironment` values:
 
 ---
 
+# OAuth2FlowType (new)
+
+A new reference value catalog for connected data sources with the definition:
+
+> Flows, or grants, supported within the OAuth 2.0 authorization framework.
+ 
+The governance mode is OPEN. The current values shipped by OSDU are:
+
+| Code                | Description                                                                                                                                                                                                                                                                                                                                                       |
+|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| AuthorizationCode   | The Authorization Code grant type is used by confidential and public clients to exchange an authorization code for an access token.                                                                                                                                                                                                                               |
+| PKCE                | PKCE (RFC 7636) is an extension to the Authorization Code flow to prevent several attacks and to be able to securely perform the OAuth exchange from public clients.                                                                                                                                                                                              |
+| ClientCredentials   | The Client Credentials grant type is used by clients to obtain an access token outside of the context of a user.  This is typically used by clients to access resources about themselves rather than to access a user's resources.                                                                                                                                |
+| PasswordCredentials | The Password grant type is a way to exchange a user's credentials for an access token. Because the client application has to collect the user's password and send it to the authorization server, it is not recommended that this grant be used at all anymore. NOTE: The latest OAuth 2.0 Security Best Current Practice disallows the password grant entirely.  |
+| RefreshToken        | The Refresh Token grant type is used by clients to exchange a refresh token for an access token when the access token has expired.  This allows clients to continue to have a valid access token without further interaction with the user.                                                                                                                       |
+
+
+[Back to TOC](#TOC)
+
+---
+
 # OSDUJsonExtensions
 
 Already in M12 a new tag `x-osdu-side-car-type-to` was introduced. This has been added now with the description:
@@ -43,6 +64,26 @@ New reference values for SEG-Y and SEG-D standard file formats.
 |-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
 | SEG-Y | The SEG-Y file format is one of several standards developed by the Society of Exploration Geophysicists (SEG) for storing geophysical data. It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-Y does not imply a specific revision of the SEG-Y standard. | SEG-Y |
 | SEG-D | A digital field tape format developed by the Society of Exploration Geophysicists (SEG). It is an open standard, and is controlled by the SEG Technical Standards Committee, a non-profit organization. The value SEG-D does not imply a specific revision of the SEG-D standard.                                                    | SEG-D |
+
+
+
+[Back to TOC](#TOC)
+
+---
+
+# SecuritySchemeType (new)
+
+A new reference value catalog for connected data sources with the definition:
+
+> A type of security scheme, such as OAuth2, used to generate access credentials to a resource.
+ 
+The governance mode is OPEN. The current values shipped by OSDU are:
+
+| Code   | Description                                                                          |
+|--------|--------------------------------------------------------------------------------------|
+| OAuth2 | Requests are authorized using open, industry-standard OAuth 2.0 authorization flows. |
+| Bearer | Requests are authorized using an access key, such as a JSON Web Token (JWT).         |
+
 
 [Back to TOC](#TOC)
 
