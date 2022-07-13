@@ -75,8 +75,8 @@
           "type": "string",
           "title": "Perforation Method",
           "description": "Perforation job method, often the brand name of the service offered by the contractor",
-          "example": "namespace:reference-data--PerforationMethodType:Perforate:",
-          "x-osdu-existing-standard": "N"
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationIntervalType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "ConveyedMethodID": {
           "type": "string",
@@ -110,9 +110,9 @@
           "x-osdu-frame-of-reference": "DateTime",
           "x-osdu-existing-standard": "N"
         },
-        "BottomholeTemperature": {
+        "BottomHoleTemperature": {
           "type": "number",
-          "title": "Bottomhole Temperature",
+          "title": "Bottom Hole Temperature",
           "description": "Downhole temperature at mid-point of perforation intervals",
           "example": 218,
           "x-osdu-frame-of-reference": "UOM:thermodynamic temperature",

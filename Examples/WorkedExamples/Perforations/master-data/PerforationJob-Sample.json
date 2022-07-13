@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--PerforationJob:91b34e6e-4d1c-5a0a-a4f6-3b04b1279889",
+  "id": "namespace:master-data--PerforationJob:PerforationSampleJobID",
   "kind": "osdu:wks:master-data--PerforationJob:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -242,12 +242,12 @@
     "WellboreTubularID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ContractorID": "namespace:master-data--Organisation:Halliburton:",
     "ContractorSupervisor": "Joe Bloggs",
-    "MethodID": "namespace:reference-data--PerforationMethodType:Perforate:",
+    "MethodID": "namespace:reference-data--PerforationIntervalType:Abrasive%20HP%20Fluid%20Jet:",
     "ConveyedMethodID": "namespace:reference-data--PerforationConveyedMethod:ElecLine:",
     "IsTractorUsed": true,
     "JobStartDateTime": "2022-04-18",
     "JobEndDateTime": "2022-04.19",
-    "BottomholeTemperature": 218.0,
+    "BottomHoleTemperature": 218.0,
     "SurfacePressureInitial": 14.5,
     "ReservoirTVD": 4500.0,
     "ReservoirPressureEstimated": 2300.0,
