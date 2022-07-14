@@ -103,10 +103,6 @@
               "type": "string",
               "description": "The use case description this configuration satisfies."
             },
-            "TargetObjectKind": {
-              "type": "string",
-              "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the TargetObjectKind is left absent or null."
-            },
             "IsArray": {
               "type": "boolean",
               "description": "Only populated of the property is expected to deliver multiple values, i.e. having a Policy=ExtractAllMatches in any of the Path configurations."
@@ -121,7 +117,11 @@
                 "properties": {
                   "RelatedObjectID": {
                     "type": "string",
-                    "description": "The path to the property containing the ID of the target record to chase."
+                    "description": "The path to the property containing the ID of the target record to chase. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectID is left absent or null."
+                  },
+                  "RelatedObjectKind": {
+                    "type": "string",
+                    "description": "The kind or schema id expected as the target object type. This property is only populated if the property is extracted from a related object, which must be chased. If the property is derived from 'within' the same record, which triggered the indexing, the RelatedObjectKind is left absent or null."
                   },
                   "RelatedConditionProperty": {
                     "type": "string",
@@ -142,7 +142,10 @@
                     "type": "string",
                     "description": "The path to the property from where to extract the de-normalized value."
                   }
-                }
+                },
+                "required": [
+                  "ValuePath"
+                ]
               }
             }
           },

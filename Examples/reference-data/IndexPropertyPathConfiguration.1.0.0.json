@@ -59,11 +59,11 @@
     "AttributionRevision": "Example AttributionRevision",
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "UseCase": "Example UseCase",
-    "TargetObjectKind": "Example TargetObjectKind",
     "IsArray": true,
     "Paths": [
       {
         "RelatedObjectID": "Example RelatedObjectID",
+        "RelatedObjectKind": "Example RelatedObjectKind",
         "RelatedConditionProperty": "Example RelatedConditionProperty",
         "RelatedConditionMatches": [
           "Example RelatedConditionMatches"
