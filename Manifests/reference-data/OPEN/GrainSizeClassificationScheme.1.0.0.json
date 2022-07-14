@@ -26,12 +26,12 @@
         "Code": "WesternAustraliaOffshore-6-Classes",
         "Count": 6,
         "GrainSizeCategories": [
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Gravel:",
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Coarse:",
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Medium:",
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Sand.Fine:",
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Silt:",
-          "{{NAMESPACE}}:reference-data--GrainSizeCategory:Clay:"
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Gravel:",
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Coarse:",
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Medium:",
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Fine:",
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Silt:",
+          "{{NAMESPACE}}:reference-data--GrainSizeClassification:Clay:"
         ],
         "GrainSizes": [
           0.00475,
@@ -47,8 +47,8 @@
           "# 200",
           "> 0.005mm"
         ],
-        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA a8213022.",
-        "CommitDate": "2022-07-14T07:27:37+02:00"
+        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA af9670c2.",
+        "CommitDate": "2022-07-14T14:33:27+02:00"
       }
     }
   ]
