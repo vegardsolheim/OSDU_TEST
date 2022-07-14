@@ -1416,7 +1416,6 @@ class ManifestGenerator(object):
     @staticmethod
     def __add_nested_value(result: dict, key: str, value):
         r = result
-        k = key
         if '.' in key:
             for ky in key.split('.')[:-1]:
                 ky = ky.replace('[]', '')
@@ -1424,6 +1423,8 @@ class ManifestGenerator(object):
                     r[ky] = {}
                 r = r[ky]
             k = key.split('.')[-1].replace('[]', '')
+        else:
+            k = key.replace('[]', '', 1)
         if value:  # only add the property if not empty
             r[k] = value
 
