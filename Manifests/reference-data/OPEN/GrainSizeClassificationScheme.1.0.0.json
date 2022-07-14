@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassificationScheme:Simple",
+      "id": "{{NAMESPACE}}:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes",
       "kind": "osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0",
       "acl": {
         "owners": [
@@ -21,7 +21,9 @@
         ]
       },
       "data": {
-        "Name": "Simple",
+        "Name": "WesternAustralia (offshore) 6 Classes",
+        "Description": "The classification schema using 6 classes, typically applied in offshore Western Australia.",
+        "Code": "WesternAustraliaOffshore-6-Classes",
         "Count": 6,
         "GrainSizeCategories": [
           "{{NAMESPACE}}:reference-data--GrainSizeCategory:Gravel:",
@@ -45,9 +47,8 @@
           "# 200",
           "> 0.005mm"
         ],
-        "Code": "Simple",
-        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA 5ba4a26d.",
-        "CommitDate": "2022-07-13T18:43:22+02:00"
+        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA a8213022.",
+        "CommitDate": "2022-07-14T07:27:37+02:00"
       }
     }
   ]
