@@ -1189,7 +1189,7 @@ class ManifestGenerator(object):
                             action='store_true', default=False)
         parser.add_argument('-report_community', type=str,
                             help='Analyse the current local manifests for dropped/changed value records '
-                                 'against the supplied path to the cloned community repo path..',
+                                 'against the supplied path to the cloned community repo path.',
                             default=None)
         parser.add_argument('-no_manifests', help='Do not generate manifests, just update the README.md',
                             action='store_true', default=False)
@@ -1416,7 +1416,6 @@ class ManifestGenerator(object):
     @staticmethod
     def __add_nested_value(result: dict, key: str, value):
         r = result
-        k = key
         if '.' in key:
             for ky in key.split('.')[:-1]:
                 ky = ky.replace('[]', '')
@@ -1424,6 +1423,8 @@ class ManifestGenerator(object):
                     r[ky] = {}
                 r = r[ky]
             k = key.split('.')[-1].replace('[]', '')
+        else:
+            k = key.replace('[]', '', 1)
         if value:  # only add the property if not empty
             r[k] = value
 
