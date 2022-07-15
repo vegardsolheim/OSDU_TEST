@@ -103,7 +103,7 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Exposed%20%28Strip%29|Exposed (Strip)|Exposed (Strip)|Exposed (Strip)|Exposed (Strip)|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Exposed-Strip|Exposed-Strip|Exposed (Strip)|None|Exposed (Strip)|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |HollowCarrier|HollowCarrier|HollowCarrier|HollowCarrier|HollowCarrier|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
 
 

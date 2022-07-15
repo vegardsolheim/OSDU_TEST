@@ -104,16 +104,16 @@ Type of fluid in wellbore at time of perforation job.
 |`id` with prefix `namespace:reference-data--AnnularFluidType:`|Code|Name|NameAlias[].AliasName|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
 |CaBr|CaBr|CaBr|Calcium Bromide|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|CaCl2%20Water|CaCl2 Water|CaCl2 Water|CaCl2 Water|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|CO2%20%28Dry%20Hole%29|CO2 (Dry Hole)|CO2 (Dry Hole)|CO2 (Dry Hole)|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Crude%20Oil|Crude Oil|Crude Oil|Crude Oil|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|CaCl2-Water|CaCl2-Water|CaCl2 Water|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|CO2-DryHole|CO2-DryHole|CO2 (Dry Hole)|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|CrudeOil|CrudeOil|Crude Oil|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |Diesel|Diesel|Diesel|Diesel|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Drilling%20Mud%20%28Oil%29|Drilling Mud (Oil)|Drilling Mud (Oil)|Drilling Mud (Oil)|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Drilling%20Mud%20%28Water%29|Drilling Mud (Water)|Drilling Mud (Water)|Drilling Mud (Water)|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Fresh%20Water|Fresh Water|Fresh Water|Fresh Water|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|KCl%20Water|KCl Water|KCl Water|KCl Water|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|NaCl%20Water|NaCl Water|NaCl Water|NaCl Water|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Produced%20Water|Produced Water|Produced Water|Produced Water|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|DrillingMud-Oil|DrillingMud-Oil|Drilling Mud (Oil)|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|DrillingMud-Water|DrillingMud-Water|Drilling Mud (Water)|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Fresh-Water|Fresh-Water|Fresh Water|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|KCl-Water|KCl-Water|KCl Water|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|NaCl-Water|NaCl-Water|NaCl Water|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Produced-Water|Produced-Water|Produced Water|None|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |ZnBr|ZnBr|ZnBr|Zinc Bromide|Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
 
 

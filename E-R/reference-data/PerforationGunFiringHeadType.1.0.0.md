@@ -103,7 +103,7 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunFiringHeadType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Detonating%20Bar|Detonating Bar|Detonating Bar|Detonating Bar|Detonating Bar|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|DetonatingBar|DetonatingBar|Detonating Bar|None|Detonating Bar|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |Electronic|Electronic|Electronic|Electronic|Electronic|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
 |Hydraulic|Hydraulic|Hydraulic|Hydraulic|Hydraulic|Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
 

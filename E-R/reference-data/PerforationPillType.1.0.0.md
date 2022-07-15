@@ -101,11 +101,11 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|CaCO3|CaCO3|CaCO3|CaCO3 (Calcium Carbonate)|CaCO3 (Calcium Carbonate)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
-|HEC|HEC|HEC|HEC (Hydroxyethyl Cellulose)|HEC (Hydroxyethyl Cellulose)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
-|Sized%20Salt|Sized Salt|Sized Salt|Sized Salt|Sized Salt|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA 543c9fa5.|2022-07-06T16:36:56+02:00|
+|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|CaCO3|AliasNameType:CaCO3:|StandardsOrganisation:Abbreviation:|CaCO3 (Calcium Carbonate)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|HEC|AliasNameType:HEC:|StandardsOrganisation:Abbreviation:|HEC (Hydroxyethyl Cellulose)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|SizedSalt|SizedSalt|Sized Salt|None|None|None|Sized Salt|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 
 
  

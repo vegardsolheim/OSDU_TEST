@@ -101,11 +101,11 @@ The Perforating Gun Category used in a perforation interval.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|NameAlias[].AliasName|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|Expendable|Expendable|Expendable|Expendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Retrievable|Retrievable|Retrievable|Retrievable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|Expendable|Expendable|Expendable|Expendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Retrievable|Retrievable|Retrievable|Retrievable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 
 
  

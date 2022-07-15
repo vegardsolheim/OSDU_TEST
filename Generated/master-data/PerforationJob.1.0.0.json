@@ -112,12 +112,6 @@
                 }
               ]
             },
-            "ID": {
-              "type": "string",
-              "title": "Perforation Job ID",
-              "description": "SRN",
-              "x-osdu-existing-standard": "N"
-            },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "Depth Reference Elevation",
@@ -443,7 +437,6 @@
           },
           "required": [
             "WellboreID",
-            "ID",
             "WellboreTubularID"
           ],
           "title": "IndividualProperties"

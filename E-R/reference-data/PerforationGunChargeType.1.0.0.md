@@ -103,10 +103,10 @@ The Perforating Gun Charge Type used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|HMX|HMX|HMX|Higher Molecular Weight RDX|AliasNameType:Cyclotetramethylene%20Trinitramine:|Higher Molecular Weight RDX|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|HNS|HNS|HNS|Hexanitrosilbene|AliasNameType:Hexanitrosilbene:|Hexanitrosilbene|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|PYX|PYX|PYX|Bis Dinotropyridine|AliasNameType:Bis%20Dinotropyridine:|Bis Dinotropyridine|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
-|RDX|RDX|RDX|Research Department Composition X|AliasNameType:Cyclotrimethylene%20Trinitramine:|Research Department Composition X|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|BisDinotropyridine|BisDinotropyridine|Bis Dinotropyridine|Bis Dinotropyridine, <br>PYX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Bis Dinotropyridine|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Hexanitrosilbene|Hexanitrosilbene|Hexanitrosilbene|Hexanitrosilbene, <br>HNS|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Hexanitrosilbene|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|HigherMolecularWeightRDX|HigherMolecularWeightRDX|Higher Molecular Weight RDX|Cyclotetramethylene Trinitramine, <br>HMX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Higher Molecular Weight RDX|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|ResearchDepartmentCompositionX|ResearchDepartmentCompositionX|Research Department Composition X|Cyclotrimethylene Trinitramine, <br>RDX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Research Department Composition X|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 
 
  
