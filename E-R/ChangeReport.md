@@ -726,17 +726,42 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
 Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-2022-05-20.md).
 
 1. **Reference Value Changes/Updates**
-    1. `osdu:wks:reference-data--VerticalMeasurementType:1.0.1` schema patch to update the entity type description to
+    1. `osdu:wks:reference-data--BitType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/BitType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/BitType.1.0.1.md).
+    2. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
+       reference value manifest contains more alias definitions, which were earlier lumped together. See
+       [documentation](./reference-data/OperatingEnvironment.1.0.0.md).
+    3. `osdu:wks:reference-data--SchemaFormatType:1.0.0` content is augmented with new values to support SEG-Y and SEG-D
+       formats.
+    4. `osdu:wks:reference-data--SeismicMigrationType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicMigrationType.1.0.1.md).
+    5. `osdu:wks:reference-data--SeismicPickingType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicPickingType.1.0.1.md).
+    6. `osdu:wks:reference-data--SeismicWaveType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicWaveType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicWaveType.1.0.1.md).
+    7. `osdu:wks:reference-data--VerticalMeasurementType:1.0.1` schema patch to update the entity type description to
        match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
        instructions to replacements in the
        respective [migration guide](../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required. See also
        [documentation](./reference-data/VerticalMeasurementType.1.0.1.md).
-    2. `osdu:wks:reference-data--SchemaFormatType:1.0.0` content is augmented with new values to support SEG-Y and SEG-D
-       formats.
-    3. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
-       reference value manifest contains more alias definitions, which were earlier lumped together. See
-       [documentation](./reference-data/OperatingEnvironment.1.0.0.md).
+
 2. **Seismic Domain**
     1. [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](./work-product-component/SeismicTraceData.1.2.0.md)
         1. Additional property `data.TimeLapse`, which allows an association to

@@ -9,6 +9,8 @@ The IADC list of Bit Types
 * Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--BitType:1.0.1`](BitType.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--BitType:1.0.0` &rarr; `osdu:wks:reference-data--BitType:1.0.1`](../../Guides/MigrationGuides/M13/BitType.1.0.0.md)
 * Link to &rarr; [Proposal workbook BitType.1.0.0.xlsx](../../Proposals/reference-data/BitType.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema BitType.1.0.0.json](../../Authoring/reference-data/BitType.1.0.0.json)
 * Link to &rarr; [Generated Schema BitType.1.0.0.json](../../Generated/reference-data/BitType.1.0.0.json)
@@ -94,22 +96,35 @@ The IADC list of Bit Types
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for BitType.1.0.0
+# Reference Values for BitType.1.0.1
 
+* **Note:** The example records refer to a newer schema version BitType.1.0.1.
 * Status: Published
 * Governance: FIXED
-* The table below shows all 7 values in the reference-values repository's manifest.
+* The table below shows all 19 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|diamond%20core|diamond core|Diamond Core|Diamond core bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|diamond|diamond|Diamond|Diamond bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|insert%20roller%20cone|insert roller cone|Insert Roller Cone|Insert roller cone bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PDC%20core|PDC core|PDC Core|polycrystalline diamond compact core bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|PDC|PDC|PDC|polycrystalline diamond compact fixed cutter bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|roller%20cone|roller cone|Roller Cone|Milled tooth roller cone bit|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitType.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|`id` with prefix `namespace:reference-data--BitType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|AttributionPublication|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|BiCenter|BiCenter|Bi-center|A bit that drills a hole larger than its diameter.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|BullNose|BullNose|Bull nose|A Bull nose bit is a ported/jetted sub at the end of drill string used with a Hole Opener or Reamer to drill in shallow very soft formations or to open up an existing hole section.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|Core|Core|Core|The bit cuts a continuous core of rock for retrieval.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|diamond%20core|~~diamond core~~|~~Diamond core~~|~~DEPRECATED: Please use Code=&quot;Core&quot; with Name=&quot;Core&quot; instead. Diamond core bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.~~|~~2022-06-24T12:46:54+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
+|diamond|~~diamond~~|~~Diamond~~|~~Diamond bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.~~|~~2022-06-24T12:46:54+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
+|Drag|Drag|Drag|A bit with tungsten carbide tips and no moving parts.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|Hammer|Hammer|Hammer|A percussion bit that breaks the rock by impact.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|https://www.unspsc.org/|None|None|None|-|
+|Hybrid|Hybrid|Hybrid|A combination of rotary cones and PDC surfaces.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|Combination|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|-|
+|insert%20roller%20cone|~~insert roller cone~~|~~Insert roller cone~~|~~DEPRECATED: Please use Code=&quot;RollerCone&quot; with Name=&quot;Roller cone&quot; instead. Insert roller cone bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
+|Mill|Mill|Mill|A bit for cutting metal, to create a window in casing or to break up junk or fish.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|Other|Other|Other|A general term to include many specialized types of bits.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|PDC%20core|~~PDC core~~|~~PDC core~~|~~polycrystalline diamond compact fixed cutter bit~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.~~|~~2022-06-24T12:46:54+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
+|PDC|PDC|Polycrystalline diamond compact|A cutter bit for hard rock, using diamond grit.|OSDU|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|http://www.rock-drill-bit.com/iadc-classification.html|PDC, <br>PDC|AliasNameType:ShortName:, <br>AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|-|
+|Reamer|Reamer|Reamer|A bit to enlarge the diameter of a pilot hole.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|None|None|None|-|
+|roller%20cone|~~roller cone~~|~~Roller cone~~|~~DEPRECATED: Please use Code=&quot;RollerCone&quot; with Name=&quot;Roller cone&quot; instead. The bit has conical teeth, usually on 3 rollers (tricone.) Bicone is much less common.~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~Tricone, Bicone~~|~~AliasNameType:IndustryName:~~|~~StandardsOrganisation:PPDM:~~|~~True~~|
+|RollerCone|RollerCone|Roller cone|The bit has conical teeth, usually on 3 rollers (tricone.) Bicone is much less common.|OSDU|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|http://www.rock-drill-bit.com/iadc-classification.html|Tricone, Bicone|AliasNameType:IndustryName:|StandardsOrganisation:PPDM:|-|
+|TSP|TSP|Thermally stable polycrystalline|A cutter bit similar to PDC but able to withstand higher temperatures.|PPDM Members|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|-|TSP, <br>TSP|AliasNameType:ShortName:, <br>AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|-|
+|Unknown|Unknown|Unknown|The type of bit is unreported or unknown.|OSDU|Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.|2022-06-24T12:46:54+02:00|http://www.rock-drill-bit.com/iadc-classification.html|None|None|None|-|
+|unknown|~~unknown~~|~~Unknown~~|~~DEPRECATED: Please use Code=&quot;Unknown&quot; with Name=&quot;Unknown&quot; instead. The type of bit is unreported or unknown.~~|~~OSDU~~|~~Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.~~|~~2022-07-11T12:48:46+02:00~~|~~http://www.rock-drill-bit.com/iadc-classification.html~~|~~None~~|~~None~~|~~None~~|~~True~~|
 
 
  
