@@ -189,8 +189,30 @@ class Constants(object):
         mappings = Constants.load_json(path) if os.path.exists(path) else {}
         for key, value in mapping.items():
             if key != 'No PPDM Table':
-                mappings[key] = value
+                Constants.__merge_one_mapping_into_mappings(key, mapping, mappings)
         Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def __merge_one_mapping_into_mappings(in_key: str, one_mapping: dict, mappings:dict):
+        for in_key, mapping in one_mapping.items():
+            keys = in_key.split(',')
+            for key in keys:
+                key = key.strip()
+                existing = mappings.get(key, {})
+                if existing:
+                    for k, v in mapping.items():
+                        if ev := existing.get(k):
+                            parts = ev.split('|')
+                            if v not in parts:
+                                parts.append(v)
+                            else:
+                                parts = [v]
+                        else:
+                            parts = [v]
+                        existing[k] = '|'.join(sorted(parts, key=str.casefold))
+                else:
+                    existing = mapping
+                mappings[key] = existing
 
     @staticmethod
     def add_url_mapping(mapping: dict):
