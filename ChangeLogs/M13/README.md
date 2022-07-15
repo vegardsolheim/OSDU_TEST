@@ -6,6 +6,25 @@ Changes since: 2022-05-20
 
 * [Detailed Change Log](ChangesAfter-2022-05-20.md) for reference values.
 
+# BitType
+
+PPDM introduces a set of clean definitions and Code styles. The previous OSDU values, which used lower case words and
+blanks as Code, were deprecated and superseding values indicated.
+
+* No action is required if an operator wants to carry on with the previously used OSDU codes.
+* If operators want to migrate to the PPDM reference values a migration is required, which is presented in the following
+  table (alphabetically ordered by deprecated code).
+
+| Deprecated `id`                                             | Superseded by ìd`                               | Superseded Name | Description                                                                                                                                                      |
+|-------------------------------------------------------------|-------------------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--BitType:PDC%20core             | Not endorsed by PPDM                            | -               | polycrystalline diamond compact fixed cutter bit                                                                                                                 |
+| partition-id:reference-data--BitType:diamond%20core         | partition-id:reference-data--BitType:Core       | Core            | DEPRECATED: Please use Code="Core" with Name="Core" instead. Diamond core bit                                                                                    |
+| partition-id:reference-data--BitType:diamond                | Not endorsed by PPDM                            | -               | Diamond bit                                                                                                                                                      |
+| partition-id:reference-data--BitType:insert%20roller%20cone | partition-id:reference-data--BitType:RollerCone | Roller cone     | DEPRECATED: Please use Code="RollerCone" with Name="Roller cone" instead. Insert roller cone bit                                                                 |
+| partition-id:reference-data--BitType:roller%20cone          | partition-id:reference-data--BitType:RollerCone | Roller cone     | DEPRECATED: Please use Code="RollerCone" with Name="Roller cone" instead. The bit has conical teeth, usually on 3 rollers (tricone.) Bicone is much less common. |
+| partition-id:reference-data--BitType:unknown                | partition-id:reference-data--BitType:Unknown    | Unknown         | DEPRECATED: Please use Code="Unknown" with Name="Unknown" instead. The type of bit is unreported or unknown.                                                     |
+
+
 # OperatingEnvironment:1.0.0
 
 The previous values contained a number of alias names 'merged' into one string, comma separated. This was not the
@@ -84,6 +103,70 @@ The governance mode is OPEN. The current values shipped by OSDU are:
 | OAuth2 | Requests are authorized using open, industry-standard OAuth 2.0 authorization flows. |
 | Bearer | Requests are authorized using an access key, such as a JSON Web Token (JWT).         |
 
+
+[Back to TOC](#TOC)
+
+---
+
+# SeismicMigrationType
+
+PPDM introduces a set of clean definitions and Code styles. The previous OSDU values, which used abbreviations as Code, 
+were deprecated and superseding values indicated.
+
+* No action is required if an operator wants to carry on with the previously used OSDU codes.
+* If operators want to migrate to the PPDM reference values a migration is required, which is presented in the following
+  table (alphabetically ordered by deprecated code).
+
+| Deprecated `id`                                                  | Superseded by ìd`                                                         | Superseded Name             | Description                                                                                                                                                                                               |
+|------------------------------------------------------------------|---------------------------------------------------------------------------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SeismicMigrationType:DepthMig-Kirch | partition-id:reference-data--SeismicMigrationType:PoststackDepthKirchhoff | Poststack depth - Kirchhoff | DEPRECATED: Please use Code="PoststackDepthKirchhoff" with Name="Poststack depth - Kirchhoff" instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm        |
+| partition-id:reference-data--SeismicMigrationType:DepthMig       | partition-id:reference-data--SeismicMigrationType:PoststackDepth          | Poststack depth             | DEPRECATED: Please use Code="PoststackDepth" with Name="Poststack depth" instead. Imaging with lateral velocity gradients applied to stacked traces                                                       |
+| partition-id:reference-data--SeismicMigrationType:PSDM-Kirch     | partition-id:reference-data--SeismicMigrationType:PrestackDepthKirchhoff  | Prestack depth - Kirchhoff  | DEPRECATED: Please use Code="PrestackDepthKirchhoff" with Name="Prestack depth - Kirchhoff" instead. Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm                |
+| partition-id:reference-data--SeismicMigrationType:PSDM           | partition-id:reference-data--SeismicMigrationType:PrestackDepth           | Prestack depth              | DEPRECATED: Please use Code="PrestackDepth" with Name="Prestack depth" instead. Imaging with lateral velocity gradients applied to gathers                                                                |
+| partition-id:reference-data--SeismicMigrationType:PSTM-Kirch     | partition-id:reference-data--SeismicMigrationType:PrestackTimeKirchhoff   | Prestack time - Kirchhoff   | DEPRECATED: Please use Code="PrestackTimeKirchhoff" with Name="Prestack time - Kirchhoff" instead. Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm          |
+| partition-id:reference-data--SeismicMigrationType:PSTM           | partition-id:reference-data--SeismicMigrationType:PrestackTime            | Prestack time               | DEPRECATED: Please use Code="PrestackTime" with Name="Prestack time" instead. Imaging with approximately flat earth assumption applied to gathers                                                         |
+| partition-id:reference-data--SeismicMigrationType:TimeMig-Kirch  | partition-id:reference-data--SeismicMigrationType:PoststackTimeKirchhoff  | Poststack time - Kirchhoff  | DEPRECATED: Please use Code="PoststackTimeKirchhoff" with Name="Poststack time - Kirchhoff" instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm |
+| partition-id:reference-data--SeismicMigrationType:TimeMig        | partition-id:reference-data--SeismicMigrationType:PoststackTime           | Poststack time              | DEPRECATED: Please use Code="PoststackTime" with Name="Poststack time" instead. Imaging with approximately flat earth assumption applied to stacked traces                                                |
+
+[Back to TOC](#TOC)
+
+---
+
+# SeismicPickingType
+
+PPDM introduces a set of clean definitions and Code styles. Some OSDU values were deprecated and superseding values
+indicated.
+
+* No action is required if an operator wants to carry on with the previously used OSDU codes.
+* If operators want to migrate to the PPDM reference values a migration is required, which is presented in the following
+  table (alphabetically ordered by deprecated code).
+
+| Deprecated `id`                                                  | Superseded by ìd`                                         | Superseded Name | Description                                                                                                                |
+|------------------------------------------------------------------|-----------------------------------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SeismicPickingType:Autotracked      | partition-id:reference-data--SeismicPickingType:Automatic | Automatic       | DEPRECATED: Please use Code="Automatic" with Name="Automatic" instead. Seismic picking performed using autotracking method |
+| partition-id:reference-data--SeismicPickingType:InterpolatedSeed | partition-id:reference-data--SeismicPickingType:Mixed     | Mixed           | DEPRECATED: Please use Code="Mixed" with Name="Mixed" instead. Interpolated Seed used as Seismic picking method            |
+| partition-id:reference-data--SeismicPickingType:PrimarySeed      | partition-id:reference-data--SeismicPickingType:Automatic | Automatic       | DEPRECATED: Please use Code="Automatic" with Name="Automatic" instead. Primary Seed used as Seismic picking method         |
+
+[Back to TOC](#TOC)
+
+---
+
+# SeismicWaveType
+
+PPDM introduces a set of clean definitions and Code styles. The previous OSDU values, which used abbreviations as Code, 
+were deprecated and superseding values indicated.
+
+* No action is required if an operator wants to carry on with the previously used OSDU codes.
+* If operators want to migrate to the PPDM reference values a migration is required, which is presented in the following
+  table (alphabetically ordered by deprecated code).
+
+| Deprecated `id`                                  | Superseded by ìd`                                                        | Superseded Name                | Description                                                                                                                                                                          |
+|--------------------------------------------------|--------------------------------------------------------------------------|--------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SeismicWaveType:PSh | partition-id:reference-data--SeismicWaveType:PressureHorizontalShearWave | Pressure/horizontal shear wave | DEPRECATED: Please use Code="PressureHorizontalShearWave" with Name="Pressure/horizontal shear wave" instead. Indicates that the seismic waves correspond to Horizontal Shear waves  |
+| partition-id:reference-data--SeismicWaveType:PSv | partition-id:reference-data--SeismicWaveType:PressureVerticalShearWave   | Pressure/vertical shear wave   | DEPRECATED: Please use Code="PressureVertical ShearWave" with Name="Pressure/vertical shear wave" instead. Indicates that the seismic waves correspond to Vertical Shear waves       |
+| partition-id:reference-data--SeismicWaveType:P   | partition-id:reference-data--SeismicWaveType:PressureWave                | Pressure wave                  | DEPRECATED: Please use Code="PressureWave" with Name="Pressure wave" instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves              |
+| partition-id:reference-data--SeismicWaveType:Sh  | partition-id:reference-data--SeismicWaveType:HorizontalShearWave         | Horizontal shear wave          | DEPRECATED: Please use Code="HorizontalShearWave" with Name="Horizontal shear wave" instead. Indicates that the seismic waves correspond to Pressure or Primary waves                |
+| partition-id:reference-data--SeismicWaveType:Sv  | partition-id:reference-data--SeismicWaveType:VerticalShearWave           | Vertical shear wave            | DEPRECATED: Please use Code="VerticalShearWave" with Name="Vertical shear wave" instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves |
 
 [Back to TOC](#TOC)
 
