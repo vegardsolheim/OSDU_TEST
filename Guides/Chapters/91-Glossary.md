@@ -169,8 +169,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--BitReasonPulled](../../E-R/reference-data/BitReasonPulled.1.0.0.md)
 <a name="Bit-Type"></a>
 * **Bit Type**<br>
-  (OSDU entity type **BitType** in group-type reference-data) Description: _The IADC list of Bit Types_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.0.md)
+  (OSDU entity type **BitType** in group-type reference-data) Description: _The general type of drilling bit used to create a wellbore interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BitType](../../E-R/reference-data/BitType.1.0.1.md)
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
@@ -1732,12 +1732,12 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [work-product-component--SeismicLineGeometry](../../E-R/work-product-component/SeismicLineGeometry.1.0.0.md)
 <a name="Seismic-Migration-Type"></a>
 * **Seismic Migration Type**<br>
-  (OSDU entity type **SeismicMigrationType** in group-type reference-data) Description: _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicMigrationType](../../E-R/reference-data/SeismicMigrationType.1.0.0.md)
+  (OSDU entity type **SeismicMigrationType** in group-type reference-data) Description: _Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicMigrationType](../../E-R/reference-data/SeismicMigrationType.1.0.1.md)
 <a name="Seismic-Picking-Type"></a>
 * **Seismic Picking Type**<br>
-  (OSDU entity type **SeismicPickingType** in group-type reference-data) Description: _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicPickingType](../../E-R/reference-data/SeismicPickingType.1.0.0.md)
+  (OSDU entity type **SeismicPickingType** in group-type reference-data) Description: _The method that is used to make the seismic picks._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicPickingType](../../E-R/reference-data/SeismicPickingType.1.0.1.md)
 <a name="Seismic-Processing-Project"></a>
 * **Seismic Processing Project**<br>
   (OSDU entity type **SeismicProcessingProject** in group-type master-data) Description: _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._<br>
@@ -1768,8 +1768,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicTraceSortOrder](../../E-R/reference-data/SeismicTraceSortOrder.1.0.0.md)
 <a name="Seismic-Wave-Type"></a>
 * **Seismic Wave Type**<br>
-  (OSDU entity type **SeismicWaveType** in group-type reference-data) Description: _The observed wave mode type in this trace data set (P, Sv, etc)._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicWaveType](../../E-R/reference-data/SeismicWaveType.1.0.0.md)
+  (OSDU entity type **SeismicWaveType** in group-type reference-data) Description: _The kind of elastic wave resulting from a seismic energy impulse._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicWaveType](../../E-R/reference-data/SeismicWaveType.1.0.1.md)
 <a name="Seismic2D-Interpretation-Set"></a>
 * **Seismic2D Interpretation Set**<br>
   (OSDU entity type **Seismic2DInterpretationSet** in group-type master-data) Description: _A seismic 2D interpretation set is a collection of logical processed lines and associated trace datasets that represent an important and uniform set for interpretation.  It does not comprise all of the datasets with a common processing geometry, nor all of the lines/datasets from a processing project, nor all of the lines/datasets from an acquisition project, because some are not suitable for interpretation.  An interpretation survey may include 2D lines and datasets from more than one acquisition or processing project.  Consequently, it is not an acquisition survey nor a processing survey.  It is not an application project, which is a collection of all the various objects an application and user care about for some analysis (seismic, wells, etc.).  It inherits properties shared by project entities because it can serve to capture the archiving of a master or authorized project activity.  Interpretation objects (horizons) are hung from an interpretation project to give context and to derive spatial location based on the processing geometry of the associated 2D lines. Trace datasets and seismic horizons are associated through LineageAssertion, although a master collection of trace datasets and horizons are explicitly related through a child relationship property._<br>

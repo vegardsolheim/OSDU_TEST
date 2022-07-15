@@ -492,7 +492,7 @@
     "StackAzimuthRangeMin": 12345.6,
     "StackOffsetRangeMax": 12345.6,
     "StackOffsetRangeMin": 12345.6,
-    "SeismicWaveTypeID": "namespace:reference-data--SeismicWaveType:P:",
+    "SeismicWaveTypeID": "namespace:reference-data--SeismicWaveType:Sh:",
     "ExtensionProperties": {}
   }
 }

@@ -6,7 +6,7 @@
 
 Potential reference value migration to [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](../../../E-R/reference-data/VerticalMeasurementType.1.0.1.md):
 
-PPDM introduces a set of clean definitions and Code styles. The previous OSDU values, which used abbreviations as Code
+PPDM introduces a set of clean definitions and Code styles. The previous OSDU values, which used abbreviations as Code,
 were deprecated and superseding values indicated. 
 
 * No action is required if an operator wants to carry on with the previously used OSDU codes.
