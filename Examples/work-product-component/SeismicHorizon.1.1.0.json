@@ -319,7 +319,7 @@
     "LocalModelCompoundCrsID": "namespace:work-product-component--LocalModelCompoundCrs:LocalModelCompoundCrs-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "Seismic3DInterpretationSetID": "namespace:master-data--Seismic3DInterpretationSet:SomeUniqueSeismic3DInterpretationSetID:",
     "Seismic2DInterpretationSetID": "namespace:master-data--Seismic2DInterpretationSet:SomeUniqueSeismic2DInterpretationSetID:",
-    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",
+    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Mixed:",
     "SeismicDomainTypeID": "namespace:reference-data--SeismicDomainType:Time:",
     "SeismicDomainUOM": "namespace:reference-data--UnitOfMeasure:m:",
     "VerticalDatumOffset": 12345.6,
