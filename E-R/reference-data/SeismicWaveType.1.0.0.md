@@ -9,6 +9,8 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](SeismicWaveType.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--SeismicWaveType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicWaveType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicWaveType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicWaveType.1.0.0.json](../../Authoring/reference-data/SeismicWaveType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicWaveType.1.0.0.json](../../Generated/reference-data/SeismicWaveType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicWaveType.1.0.0.json](../../Examples/reference-data/SeismicWaveType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
@@ -84,20 +86,27 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for SeismicWaveType.1.0.0
+# Reference Values for SeismicWaveType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SeismicWaveType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 5 values in the reference-values repository's manifest.
+* The table below shows all 11 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|PSh|PSh|P-Sh|Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|PSv|PSv|P-Sv|Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|P|P|P|Indicates that the seismic waves correspond to Pressure or Primary waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Sh|Sh|Sh|Indicates that the seismic waves correspond to Horizontal Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
-|Sv|Sv|Sv|Indicates that the seismic waves correspond to Vertical Shear waves|Workbook Published/SeismicWaveType.1.0.0.xlsx; commit SHA 38615b34.|2021-02-25T09:18:48-05:00|
+|`id` with prefix `namespace:reference-data--SeismicWaveType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|Source|CommitDate|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|HorizontalShearWave|HorizontalShearWave|Horizontal shear wave|-|An S-wave in only the horizontal plane or the horizontal component of any S-wave.|OSDU|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|Sh|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|
+|PressureHorizontalShearWave|PressureHorizontalShearWave|Pressure/horizontal shear wave|-|A mix of P-waves and horizontal S-waves|OSDU|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|P-Sh|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|
+|PressureVerticalShearWave|PressureVerticalShearWave|Pressure/vertical shear wave|-|A mix of P-waves and vertical S-waves|OSDU|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.|2022-06-25T17:41:32+02:00|P-Sv|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|
+|PressureWave|PressureWave|Pressure wave|-|The particle motion is in the direction of propagation.|OSDU|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|P, <br>Primary wave|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|PSh|~~PSh~~|~~P-Sh~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PressureHorizontalShearWave&quot; with Name=&quot;Pressure/horizontal shear wave&quot; instead. Indicates that the seismic waves correspond to Horizontal Shear waves~~|~~PPDM Members~~|~~Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~None~~|~~None~~|~~None~~|
+|PSv|~~PSv~~|~~P-Sv~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PressureVerticalShearWave&quot; with Name=&quot;Pressure/vertical shear wave&quot; instead. Indicates that the seismic waves correspond to Vertical Shear waves~~|~~PPDM Members~~|~~Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 007cdf68.~~|~~2022-06-25T17:41:32+02:00~~|~~None~~|~~None~~|~~None~~|
+|P|~~P~~|~~P~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PressureWave&quot; with Name=&quot;Pressure wave&quot; instead. Indicates that the seismic waves correspond to a mix of Pressure and Vertical Shear waves~~|~~PPDM Members~~|~~Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~None~~|~~None~~|~~None~~|
+|ShearWave|ShearWave|Shear wave|-|The particle motion is perpendicular to the direction of propagation.|PPDM Members|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|S, <br>Secondary wave|AliasNameType:Abbreviation:, <br>AliasNameType:IndustryName:|StandardsOrganisation:PPDM:, <br>StandardsOrganisation:PPDM:|
+|Sh|~~Sh~~|~~Sh~~|~~True~~|~~DEPRECATED: Please use Code=&quot;HorizontalShearWave&quot; with Name=&quot;Horizontal shear wave&quot; instead. Indicates that the seismic waves correspond to Pressure or Primary waves~~|~~PPDM Members~~|~~Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~None~~|~~None~~|~~None~~|
+|Sv|~~Sv~~|~~Sv~~|~~True~~|~~DEPRECATED: Please use Code=&quot;VerticalShearWave&quot; with Name=&quot;Vertical shear wave&quot; instead. Indicates that the seismic waves correspond to a mix of Pressure and Horizontal Shear waves~~|~~PPDM Members~~|~~Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|~~None~~|~~None~~|~~None~~|
+|VerticalShearWave|VerticalShearWave|Vertical shear wave|-|An S-wave in only the vertical plane or the vertical component of any S-wave.|OSDU|Workbook Published/SeismicWaveType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|Sv|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|
 
 
  
