@@ -104,6 +104,9 @@ The governance mode is OPEN. The current values shipped by OSDU are:
 | Bearer | Requests are authorized using an access key, such as a JSON Web Token (JWT).         |
 
 
+[Back to TOC](#TOC)
+
+---
 
 # SeismicMigrationType
 
@@ -124,7 +127,6 @@ were deprecated and superseding values indicated.
 | partition-id:reference-data--SeismicMigrationType:PSTM           | partition-id:reference-data--SeismicMigrationType:PrestackTime            | Prestack time               | DEPRECATED: Please use Code="PrestackTime" with Name="Prestack time" instead. Imaging with approximately flat earth assumption applied to gathers                                                         |
 | partition-id:reference-data--SeismicMigrationType:TimeMig-Kirch  | partition-id:reference-data--SeismicMigrationType:PoststackTimeKirchhoff  | Poststack time - Kirchhoff  | DEPRECATED: Please use Code="PoststackTimeKirchhoff" with Name="Poststack time - Kirchhoff" instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm |
 | partition-id:reference-data--SeismicMigrationType:TimeMig        | partition-id:reference-data--SeismicMigrationType:PoststackTime           | Poststack time              | DEPRECATED: Please use Code="PoststackTime" with Name="Poststack time" instead. Imaging with approximately flat earth assumption applied to stacked traces                                                |
-
 
 [Back to TOC](#TOC)
 
