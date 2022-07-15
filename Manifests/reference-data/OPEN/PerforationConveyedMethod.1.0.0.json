@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Braided%20Line",
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:BraidedLine",
       "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
       "acl": {
         "owners": [
@@ -22,19 +22,14 @@
       },
       "data": {
         "Name": "Braided Line",
-        "NameAlias": [
-          {
-            "AliasName": "Braided Line"
-          }
-        ],
         "Description": "Braided Line",
-        "Code": "Braided Line",
-        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Code": "BraidedLine",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Coiled%20Tubing",
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:CoiledTubing",
       "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
       "acl": {
         "owners": [
@@ -54,19 +49,14 @@
       },
       "data": {
         "Name": "Coiled Tubing",
-        "NameAlias": [
-          {
-            "AliasName": "Coiled Tubing"
-          }
-        ],
         "Description": "Coiled Tubing",
-        "Code": "Coiled Tubing",
-        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Code": "CoiledTubing",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Digital%20Slickline",
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:DigitalSlickline",
       "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
       "acl": {
         "owners": [
@@ -86,19 +76,14 @@
       },
       "data": {
         "Name": "Digital Slickline",
-        "NameAlias": [
-          {
-            "AliasName": "Digital Slickline"
-          }
-        ],
         "Description": "Digital Slickline",
-        "Code": "Digital Slickline",
-        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Code": "DigitalSlickline",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:Drill%20Pipe",
+      "id": "{{NAMESPACE}}:reference-data--PerforationConveyedMethod:DrillPipe",
       "kind": "osdu:wks:reference-data--PerforationConveyedMethod:1.0.0",
       "acl": {
         "owners": [
@@ -118,15 +103,10 @@
       },
       "data": {
         "Name": "Drill Pipe",
-        "NameAlias": [
-          {
-            "AliasName": "Drill Pipe"
-          }
-        ],
         "Description": "Drill Pipe",
-        "Code": "Drill Pipe",
-        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Code": "DrillPipe",
+        "Source": "Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {

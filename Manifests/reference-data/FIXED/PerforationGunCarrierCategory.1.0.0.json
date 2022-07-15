@@ -22,14 +22,10 @@
       },
       "data": {
         "Name": "Retrievable",
-        "NameAlias": [
-          {
-            "AliasName": "Retrievable"
-          }
-        ],
+        "Description": "Retrievable",
         "Code": "Retrievable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
@@ -53,14 +49,10 @@
       },
       "data": {
         "Name": "Expendable",
-        "NameAlias": [
-          {
-            "AliasName": "Expendable"
-          }
-        ],
+        "Description": "Expendable",
         "Code": "Expendable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
@@ -84,14 +76,10 @@
       },
       "data": {
         "Name": "Semiexpendable",
-        "NameAlias": [
-          {
-            "AliasName": "Semiexpendable"
-          }
-        ],
+        "Description": "Semiexpendable",
         "Code": "Semiexpendable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     }
   ]

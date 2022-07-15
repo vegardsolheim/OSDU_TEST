@@ -34,7 +34,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierType:Exposed%20%28Strip%29",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierType:Exposed-Strip",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierType:1.0.0",
       "acl": {
         "owners": [
@@ -54,15 +54,10 @@
       },
       "data": {
         "Name": "Exposed (Strip)",
-        "NameAlias": [
-          {
-            "AliasName": "Exposed (Strip)"
-          }
-        ],
         "Description": "Exposed (Strip)",
-        "Code": "Exposed (Strip)",
-        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "Exposed-Strip",
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     }
   ]

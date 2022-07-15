@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:Abrasive%20HP%20Fluid%20Jet",
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet",
       "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
       "acl": {
         "owners": [
@@ -22,19 +22,14 @@
       },
       "data": {
         "Name": "Abrasive HP Fluid Jet",
-        "NameAlias": [
-          {
-            "AliasName": "Abrasive HP Fluid Jet"
-          }
-        ],
         "Description": "Abrasive HP Fluid Jet",
-        "Code": "Abrasive HP Fluid Jet",
-        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "Abrasive-HP-FluidJet",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:Jet%20Perforate",
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:JetPerforate",
       "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
       "acl": {
         "owners": [
@@ -54,15 +49,10 @@
       },
       "data": {
         "Name": "Jet Perforate",
-        "NameAlias": [
-          {
-            "AliasName": "Jet Perforate"
-          }
-        ],
         "Description": "Jet Perforate",
-        "Code": "Jet Perforate",
-        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "JetPerforate",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
@@ -130,7 +120,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:T%2FC%20Punch",
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:T-C-Punch",
       "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
       "acl": {
         "owners": [
@@ -150,15 +140,10 @@
       },
       "data": {
         "Name": "T/C Punch",
-        "NameAlias": [
-          {
-            "AliasName": "T/C Punch"
-          }
-        ],
         "Description": "T/C Punch",
-        "Code": "T/C Punch",
-        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "T-C-Punch",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {

@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:RDX",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:ResearchDepartmentCompositionX",
       "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
       "acl": {
         "owners": [
@@ -21,21 +21,25 @@
         ]
       },
       "data": {
-        "Name": "RDX",
+        "Name": "Research Department Composition X",
         "NameAlias": [
           {
-            "AliasName": "Research Department Composition X",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Cyclotrimethylene%20Trinitramine:"
+            "AliasName": "Cyclotrimethylene Trinitramine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          },
+          {
+            "AliasName": "RDX",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Research Department Composition X",
-        "Code": "RDX",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "ResearchDepartmentCompositionX",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:HMX",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:HigherMolecularWeightRDX",
       "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
       "acl": {
         "owners": [
@@ -54,21 +58,25 @@
         ]
       },
       "data": {
-        "Name": "HMX",
+        "Name": "Higher Molecular Weight RDX",
         "NameAlias": [
           {
-            "AliasName": "Higher Molecular Weight RDX",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Cyclotetramethylene%20Trinitramine:"
+            "AliasName": "Cyclotetramethylene Trinitramine",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          },
+          {
+            "AliasName": "HMX",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Higher Molecular Weight RDX",
-        "Code": "HMX",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "HigherMolecularWeightRDX",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:HNS",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:Hexanitrosilbene",
       "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
       "acl": {
         "owners": [
@@ -87,21 +95,25 @@
         ]
       },
       "data": {
-        "Name": "HNS",
+        "Name": "Hexanitrosilbene",
         "NameAlias": [
           {
             "AliasName": "Hexanitrosilbene",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Hexanitrosilbene:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          },
+          {
+            "AliasName": "HNS",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Hexanitrosilbene",
-        "Code": "HNS",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "Hexanitrosilbene",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:PYX",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunChargeType:BisDinotropyridine",
       "kind": "osdu:wks:reference-data--PerforationGunChargeType:1.0.0",
       "acl": {
         "owners": [
@@ -120,17 +132,21 @@
         ]
       },
       "data": {
-        "Name": "PYX",
+        "Name": "Bis Dinotropyridine",
         "NameAlias": [
           {
             "AliasName": "Bis Dinotropyridine",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Bis%20Dinotropyridine:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:"
+          },
+          {
+            "AliasName": "PYX",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Acronym:"
           }
         ],
         "Description": "Bis Dinotropyridine",
-        "Code": "PYX",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "BisDinotropyridine",
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     }
   ]

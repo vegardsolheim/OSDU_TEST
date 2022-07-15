@@ -1455,6 +1455,7 @@ bupr
 buqc
 burdigalian
 burkina
+burrfree
 burundi
 butanes
 bv
@@ -2307,6 +2308,7 @@ conll
 connate
 connectkillchokelines
 connectorinstallationrunotheractivities
+connex
 const
 constructaccessroadandlocation
 constructandlinereservepits
@@ -3249,6 +3251,7 @@ dihv
 diin
 dimater
 dimensionless
+dinotropyridine
 diof
 dioritoid
 diou
@@ -3334,6 +3337,7 @@ dmho
 dmhz
 dmin
 dmins
+dml
 dmn
 dmob
 dmr
@@ -3858,6 +3862,7 @@ dxxw
 dydt
 dylv
 dyn
+dyna
 dyrv
 dys
 dywf
@@ -4134,6 +4139,7 @@ enca
 encr
 energistics
 energyml
+enerjet
 enfr
 engageandtestcasingstub
 engageandtestcasingtieback
@@ -4883,6 +4889,7 @@ flocculated
 floco
 flof
 floian
+flojet
 florate
 florateavg
 flosetpnt
@@ -5887,6 +5894,7 @@ hdth
 hdx
 heatc
 heatsink
+hec
 hectogram
 hectolitre
 hectometre
@@ -5903,6 +5911,7 @@ hettangian
 hevi
 hexahedral
 hexahedron
+hexanitrosilbene
 hexar
 hexarbsmp
 hexdip
@@ -6201,7 +6210,9 @@ hryvnia
 hs
 hsbhf
 hsbhn
+hsc
 hscl
+hsd
 hsdsi
 hse
 hsfe
@@ -6343,6 +6354,7 @@ hydrocarb
 hydrolog
 hydrophilic
 hydros
+hydroxyethyl
 hydroxylapatite
 hydrpres
 hydtelbtemp
@@ -6351,7 +6363,9 @@ hydteltemp
 hydtemp
 hypa
 hypb
+hyperdome
 hyperfine
+hyperjet
 hypg
 hyph
 hypm
@@ -6932,6 +6946,7 @@ jrco
 jrpa
 jrpb
 js
+jsc
 jsmc
 json
 jsr
@@ -7071,6 +7086,7 @@ kohm
 koil
 komatiitic
 kompsat
+kone
 kop
 koruna
 kp
@@ -8608,7 +8624,9 @@ ncapac
 ncbi
 ncbl
 ncca
+ncf
 ncfe
+ncfv
 nck
 ncksum
 ncl
@@ -9125,6 +9143,7 @@ omf
 omic
 omir
 omis
+omnikone
 omr
 onb
 onbottom
@@ -9978,6 +9997,9 @@ pouds
 poudso
 poudsw
 poundal
+powerflow
+powerjet
+powerspiral
 powertune
 powrs
 pp
@@ -10430,6 +10452,7 @@ pyr
 pyri
 pyroxenite
 pyw
+pyx
 pzcdl
 pzcls
 pzcss
@@ -11262,6 +11285,7 @@ rdtc
 rdte
 rdv
 rdvp
+rdx
 rdzr
 readme
 reamer
@@ -12565,6 +12589,7 @@ sembstep
 sembstrt
 sembtr
 semd
+semiexpendable
 semisubmersible
 senst
 seq
@@ -12914,6 +12939,7 @@ silicious
 siltstone
 silu
 silv
+silverjet
 sincl
 sinemurian
 singlestringcompletionrunotheractivities
@@ -12955,6 +12981,7 @@ slgd
 slgn
 slickline
 slicklinerunotheractivities
+slimkone
 slir
 slk
 sll
@@ -13001,6 +13028,7 @@ smim
 smin
 smix
 smlt
+smm
 smmce
 smno
 smnx
@@ -13387,6 +13415,7 @@ srxl
 ss
 ssamp
 ssat
+ssb
 ssc
 sschnl
 sscn
@@ -13589,6 +13618,7 @@ strf
 strh
 strikeslip
 stringweight
+stripjet
 stripmap
 striptank
 strl
@@ -14757,6 +14787,7 @@ ulsw
 ult
 ultr
 ultrabasic
+ultrajet
 umho
 umol
 umsd
@@ -14807,6 +14838,7 @@ unidad
 unidades
 unidimensional
 uniexponential
+unijet
 uninvaded
 unipole
 unitization
@@ -15796,6 +15828,7 @@ xx
 xxai
 xxar
 xxfd
+xxiii
 xxpat
 xxx
 xyai

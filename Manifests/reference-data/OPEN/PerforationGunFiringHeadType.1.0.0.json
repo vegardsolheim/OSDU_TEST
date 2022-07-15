@@ -34,7 +34,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunFiringHeadType:Detonating%20Bar",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunFiringHeadType:DetonatingBar",
       "kind": "osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0",
       "acl": {
         "owners": [
@@ -54,15 +54,10 @@
       },
       "data": {
         "Name": "Detonating Bar",
-        "NameAlias": [
-          {
-            "AliasName": "Detonating Bar"
-          }
-        ],
         "Description": "Detonating Bar",
-        "Code": "Detonating Bar",
-        "Source": "Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "DetonatingBar",
+        "Source": "Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {

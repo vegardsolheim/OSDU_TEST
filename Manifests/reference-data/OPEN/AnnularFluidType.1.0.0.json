@@ -33,7 +33,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CaCl2%20Water",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CaCl2-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -53,18 +53,13 @@
       },
       "data": {
         "Name": "CaCl2 Water",
-        "NameAlias": [
-          {
-            "AliasName": "CaCl2 Water"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "CaCl2 Water",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "CaCl2-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CO2%20%28Dry%20Hole%29",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CO2-DryHole",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -84,18 +79,13 @@
       },
       "data": {
         "Name": "CO2 (Dry Hole)",
-        "NameAlias": [
-          {
-            "AliasName": "CO2 (Dry Hole)"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "CO2 (Dry Hole)",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "CO2-DryHole",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Crude%20Oil",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:CrudeOil",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -115,14 +105,9 @@
       },
       "data": {
         "Name": "Crude Oil",
-        "NameAlias": [
-          {
-            "AliasName": "Crude Oil"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "Crude Oil",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "CrudeOil",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
@@ -157,7 +142,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Drilling%20Mud%20%28Oil%29",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:DrillingMud-Oil",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -177,18 +162,13 @@
       },
       "data": {
         "Name": "Drilling Mud (Oil)",
-        "NameAlias": [
-          {
-            "AliasName": "Drilling Mud (Oil)"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "Drilling Mud (Oil)",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "DrillingMud-Oil",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Drilling%20Mud%20%28Water%29",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:DrillingMud-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -208,18 +188,13 @@
       },
       "data": {
         "Name": "Drilling Mud (Water)",
-        "NameAlias": [
-          {
-            "AliasName": "Drilling Mud (Water)"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "Drilling Mud (Water)",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "DrillingMud-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Fresh%20Water",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Fresh-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -239,18 +214,13 @@
       },
       "data": {
         "Name": "Fresh Water",
-        "NameAlias": [
-          {
-            "AliasName": "Fresh Water"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "Fresh Water",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "Fresh-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:KCl%20Water",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:KCl-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -270,18 +240,13 @@
       },
       "data": {
         "Name": "KCl Water",
-        "NameAlias": [
-          {
-            "AliasName": "KCl Water"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "KCl Water",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "KCl-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:NaCl%20Water",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:NaCl-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -301,18 +266,13 @@
       },
       "data": {
         "Name": "NaCl Water",
-        "NameAlias": [
-          {
-            "AliasName": "NaCl Water"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "NaCl Water",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "NaCl-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Produced%20Water",
+      "id": "{{NAMESPACE}}:reference-data--AnnularFluidType:Produced-Water",
       "kind": "osdu:wks:reference-data--AnnularFluidType:1.0.0",
       "acl": {
         "owners": [
@@ -332,14 +292,9 @@
       },
       "data": {
         "Name": "Produced Water",
-        "NameAlias": [
-          {
-            "AliasName": "Produced Water"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
-        "Code": "Produced Water",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Code": "Produced-Water",
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
       }
     },
     {
