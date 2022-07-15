@@ -23,17 +23,13 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntention"
   },
-  "Business Interest, Well Interest Type": {
+  "Business Interest": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellInterestType"
   },
   "Calculation Method Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "CalculationMethodType"
-  },
-  "Compression Method": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "CompressionMethodType"
   },
   "Condition": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -51,10 +47,6 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AgreementType"
   },
-  "Data Compression, Bit-rate Reduction, Encoding Type": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "CompressionMethodType"
-  },
   "Data quality dimensions": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "DataRuleDimensionType"
@@ -71,11 +63,11 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellFluidDirection"
   },
-  "Fluid Type, Product Type": {
+  "Fluid Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellProductType"
   },
-  "Geological basin type, Sedimentary basin type, Subsidence regime": {
+  "Geological basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
   },
@@ -87,17 +79,9 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "FacilityStateType"
   },
-  "Logical Set": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "VerticalMeasurementType"
-  },
   "Material Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "TubularMaterialType"
-  },
-  "No reference table in PPDM model. Used in WELL.": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "VerticalMeasurementPath"
   },
   "Operating Environment": {
     "AliasName": "PPDM List Name",
@@ -111,6 +95,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "OrganisationType"
   },
+  "Outcome": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellBusinessIntentionOutcome"
+  },
   "Play Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "PlayType"
@@ -119,8 +107,12 @@
     "AliasName": "PPDM List Name",
     "OSDU": "ProcessingParameterType"
   },
+  "Product Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellProductType"
+  },
   "Profile Type": {
-    "AliasName": "PPDM List Name",
+    "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellboreTrajectoryType"
   },
   "Prospect Type": {
@@ -134,10 +126,6 @@
   "Quality Data Rule Set": {
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
-  },
-  "Quantitative Accuracy Band": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "QuantitativeAccuracyBand"
   },
   "R_BA_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -159,10 +147,6 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "CalculationMethodType"
   },
-  "R_ENCODING_TYPE": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "CompressionMethodType"
-  },
   "R_ENVIRONMENT": {
     "AliasName": "PPDM Table Name",
     "OSDU": "OperatingEnvironment"
@@ -171,17 +155,9 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "AzimuthReferenceType"
   },
-  "R_PPDM_QC_QUALITY, PPDM_QUALITY_CONTROL": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "QuantitativeAccuracyBand"
-  },
   "R_PPDM_RULE_CLASS": {
     "AliasName": "PPDM Table Name",
     "OSDU": "DataRuleDimensionType"
-  },
-  "R_SEIS_PROC_PARM": {
-    "AliasName": "PPDM Table Name",
-    "OSDU": "ProcessingParameterType"
   },
   "R_SEIS_PROC_PARM_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -195,11 +171,11 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "VerticalMeasurementType"
   },
-  "R_WELL_STATUS": {
+  "R_WELL_PROFILE_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellRole"
+    "OSDU": "WellboreTrajectoryType"
   },
-  "R_WELL_STATUS, R_WELL_PROFILE_TYPE": {
+  "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
     "OSDU": "WellboreTrajectoryType"
   },
@@ -207,13 +183,17 @@
     "AliasName": "PPDM List Name",
     "OSDU": "AzimuthReferenceType"
   },
-  "Resource Play Type, Well Play Type": {
+  "Resource Play Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "PlayType"
   },
   "Role": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellRole"
+  },
+  "Sedimentary basin type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "BasinType"
   },
   "Seismic Processing Parameter Type": {
     "AliasName": "PPDM Alias/Alternate Name",
@@ -223,15 +203,15 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "QualitativeSpatialAccuracyType"
   },
+  "Subsidence regime": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "BasinType"
+  },
   "Tubular Material Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "TubularMaterialType"
   },
-  "Vertical Measurement Type, Zero Depth Point": {
-    "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "VerticalMeasurementType"
-  },
-  "Vertical datum type, Vertical measurement reference plane": {
+  "Vertical Measurement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "VerticalMeasurementType"
   },
@@ -239,7 +219,7 @@
     "AliasName": "PPDM List Name",
     "OSDU": "WellBusinessIntention"
   },
-  "Well Business Intention Outcome, Outcome": {
+  "Well Business Intention Outcome": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellBusinessIntentionOutcome"
   },
@@ -255,17 +235,21 @@
     "AliasName": "PPDM List Name",
     "OSDU": "VerticalMeasurementType"
   },
-  "Well Depth Measurement Type": {
-    "AliasName": "PPDM List Name",
-    "OSDU": "VerticalMeasurementPath"
-  },
   "Well Fluid Direction": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellFluidDirection"
   },
+  "Well Interest Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "WellInterestType"
+  },
   "Well Outcome": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellBusinessIntentionOutcome"
+  },
+  "Well Play Type": {
+    "AliasName": "PPDM Alias/Alternate Name",
+    "OSDU": "PlayType"
   },
   "Well Product Type": {
     "AliasName": "PPDM List Name",
@@ -283,8 +267,8 @@
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "WellboreTrajectoryType"
   },
-  "Wellbore Trajectory Type, Profile Type": {
+  "Zero Depth Point": {
     "AliasName": "PPDM Alias/Alternate Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "VerticalMeasurementType"
   }
 }
