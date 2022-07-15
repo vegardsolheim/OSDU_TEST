@@ -235,6 +235,7 @@ class "BHARun" <<master-data>>
    "BHARun" --> "1" "HoleSection" : "HoleSectionID"
    "HoleSection" *-- "1" "AbstractMaster" : "allOf"
    "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "BhaStatus" <<reference-data>>
    "BHARun" --> "1" "BhaStatus" : "StatusBhaID"
    "BHARun" --> "*" "UnitOfMeasure" : "RunParameterPlans[].OperationParameterPlan.TorqueOnBottomGroup.MaximumTorqueOnBottom.Point[].ValueUnitID"

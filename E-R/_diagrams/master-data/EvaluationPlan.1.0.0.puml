@@ -226,6 +226,7 @@ class "EvaluationPlan" <<master-data>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "EvaluationPlan" --> "1" "Wellbore" : "WellboreID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

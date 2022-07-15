@@ -104,6 +104,7 @@
   "osdu:wks:master-data--GeoPoliticalEntity:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--GeometricTargetSet:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--HoleSection:1.0.0": "PUBLISHED",
+  "osdu:wks:master-data--HoleSection:1.1.0": "PUBLISHED",
   "osdu:wks:master-data--ModelFeature:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--OperationsReport:1.0.0": "PUBLISHED",
   "osdu:wks:master-data--Organisation:1.0.0": "PUBLISHED",

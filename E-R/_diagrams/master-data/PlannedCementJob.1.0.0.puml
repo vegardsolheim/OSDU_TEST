@@ -320,6 +320,7 @@ class "PlannedCementJob" <<master-data>>
    "WellPlanningWellbore" --> "1" "HoleSection" : "HoleSectionID"
    "HoleSection" *-- "1" "AbstractMaster" : "allOf"
    "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "PPFGDataset" <<work-product-component>>
    "WellPlanningWellbore" --> "1" "PPFGDataset" : "PPFGDatasetID"
    "PPFGDataset" *-- "1" "AbstractWPCGroupType" : "allOf"

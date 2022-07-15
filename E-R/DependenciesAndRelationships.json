@@ -7792,7 +7792,43 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "HoleSection.1.1.0",
+    "superseded_by_latest": "HoleSection.1.1.0"
+  },
+  "HoleSection.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "HoleSection",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--HoleSection:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "HoleSection.1.1.0"
   },
   "HorizonInterpretation.1.0.0": {
     "dependencies": [

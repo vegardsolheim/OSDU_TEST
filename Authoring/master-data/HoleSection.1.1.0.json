@@ -1,0 +1,82 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/HoleSection.1.1.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HoleSection",
+  "description": "A section of a wellbore of a constant diameter",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractMaster.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "Identifier of the planned Wellbore",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Human recognizable context for the section."
+        },
+        "VerticalMeasurement": {
+          "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
+          "title": "Vertical Measurement Reference",
+          "description": "References an entry in the VerticalMeasurements array for the Wellbore identified by WellboreID, or a standalone vertical reference which defines the vertical reference datum for all measured depths of the HoleSection record. If this is not populated, the VerticalMeasurement is derived from the Wellbore."
+        },
+        "Size": {
+          "type": "number",
+          "title": "Size",
+          "description": "The nominal diameter of the section.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "Comment": {
+          "type": "string",
+          "title": "Comment",
+          "description": "A comment or description associated with the section"
+        },
+        "MeasuredDepthTop": {
+          "type": "number",
+          "title": "Measured Depth Start",
+          "description": "The Measured depth at the top of the hole section. For actual wellbores use data.VerticalMeasurement as wellbore ZDP. For planned wellbores, navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "MeasuredDepthBase": {
+          "type": "number",
+          "title": "Measured Depth End",
+          "description": "The Measured depth at the base of the hole section. For actual wellbores use data.VerticalMeasurement as wellbore ZDP. For planned wellbores, navigate via WellboreID to the side-car WellPlanningWellbore, which holds the depth reference in data.VerticalMeasurement.",
+          "x-osdu-frame-of-reference": "UOM:length"
+        }
+      },
+      "required": [
+        "WellboreID",
+        "Name",
+        "Size",
+        "MeasuredDepthTop",
+        "MeasuredDepthBase"
+      ]
+    }
+  ]
+}

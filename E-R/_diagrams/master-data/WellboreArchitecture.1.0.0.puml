@@ -207,6 +207,7 @@ class "WellboreArchitecture" <<master-data>>
    "WellboreArchitecture" --> "*" "HoleSection" : "HoleSectionIDs[]"
    "HoleSection" *-- "1" "AbstractMaster" : "allOf"
    "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "TubularAssembly" <<work-product-component>>
    "WellboreArchitecture" --> "*" "TubularAssembly" : "InstalledTubulars[].TubularAssemblyID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"

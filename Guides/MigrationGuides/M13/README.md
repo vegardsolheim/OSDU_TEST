@@ -1,5 +1,9 @@
 # Milestone 13 Migration
 
+## HoleSection:1.1.0
+
+HoleSection was extended by a `VerticalMeasurement` property, [individual migration page](HoleSection.1.0.0.md).
+
 ## SeismicTraceData:1.2.0
 
 In case existing SeismicTraceData belong to a time-lapse sequence, the records can be improved to be assigned to a

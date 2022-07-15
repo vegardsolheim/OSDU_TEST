@@ -207,6 +207,7 @@ class "FluidsProgram" <<master-data>>
    "FluidsProgram" --> "*" "HoleSection" : "FluidIntervals[].HoleSectionID"
    "HoleSection" *-- "1" "AbstractMaster" : "allOf"
    "HoleSection" --> "1" "Wellbore" : "WellboreID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    class "TubularAssembly" <<work-product-component>>
    "FluidsProgram" --> "*" "TubularAssembly" : "FluidIntervals[].InstalledTubularAssemblyID"
    "TubularAssembly" *-- "1" "AbstractWPCGroupType" : "allOf"

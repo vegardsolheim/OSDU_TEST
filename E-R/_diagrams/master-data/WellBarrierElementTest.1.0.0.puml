@@ -230,6 +230,7 @@ class "WellBarrierElementTest" <<master-data>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RigUtilization" --> "1" "Rig" : "RigID"
    class "WellPlanningWellbore" <<master-data>>
    "WellBarrierElementTest" --> "1" "WellPlanningWellbore" : "WellboreID"

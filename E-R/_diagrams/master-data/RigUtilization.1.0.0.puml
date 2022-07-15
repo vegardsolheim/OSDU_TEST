@@ -226,6 +226,7 @@ class "RigUtilization" <<master-data>>
    "Wellbore" --> "1" "WellFluidDirection" : "FluidDirectionID"
    "Wellbore" --> "1" "WellBusinessIntentionOutcome" : "OutcomeID"
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
+   "HoleSection" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
    "RigUtilization" --> "1" "Rig" : "RigID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
