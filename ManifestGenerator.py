@@ -235,6 +235,7 @@ class Constants(object):
 class Logger(object):
     SPELLING = list()
     ERRORS = list()
+    CONTEXT = ''
 
     def __init__(self):
         """Static class, no init required"""
@@ -246,8 +247,9 @@ class Logger(object):
 
     @staticmethod
     def log_error_or_warning(text: str):
-        print(text)
-        Logger.ERRORS.append(text)
+        msg = text if Logger.CONTEXT == '' else f'{Logger.CONTEXT}: {text}'
+        print(msg)
+        Logger.ERRORS.append(msg)
 
     @staticmethod
     def report(report_spelling=True):
@@ -1382,6 +1384,7 @@ class ManifestGenerator(object):
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
             if identity is not None:
+                Logger.CONTEXT = identity
                 n += 1
                 data, add_me = self.__create_data_block(row)
                 if add_me:
@@ -1399,8 +1402,8 @@ class ManifestGenerator(object):
             Logger.log_error_or_warning(
                 f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) then earlier {previous_count}.'
             )
-
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+        Logger.CONTEXT = ''
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -1463,10 +1466,9 @@ class ManifestGenerator(object):
             part, result = ManifestGenerator.__create_nested_structure(part, result)
         elif part not in result:
             result[part] = []
-        if len(result[part]) != len(values):
-            for _ in values:
-                result[part].append(dict())
         for i, val in enumerate(values):
+            if i >= len(result[part]):
+                result[part].append({})
             ManifestGenerator.__add_nested_value(result[part][i], part1, val)
 
     @staticmethod
@@ -1528,10 +1530,13 @@ class ManifestGenerator(object):
     def __extract_array_elements(value: Union[str, int, float]) -> list:
         if isinstance(value, (int, float)):
             return [value]
-        if value.startswith('[') and value.endswith(']'):  # typed json serialized array
-            return json.loads(value)
-        else:
+        if not value.startswith('[') or not value.endswith(']'):
             return value.split(Constants.ARRAY_LIST_SEPARATOR)
+        try:
+            return json.loads(value)
+        except json.decoder.JSONDecodeError as e:
+            Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+            return []
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
