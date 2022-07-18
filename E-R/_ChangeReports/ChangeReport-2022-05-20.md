@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 391-schema-user-friendliness</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 386-ppdm-lists-m13-descriptions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-05-20 16:31:08+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|13c4b3dbeebf13dcef05c7b421490d8bdf6cd828|_To be updated manually when publishing to the community repository._|
@@ -92,6 +92,7 @@
 
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](../dataset/ConnectedSource.Generic.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:dataset--ETPDataspace:1.0.0`](../dataset/ETPDataspace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.CompressedVectorHeaders:1.0.0`](../dataset/File.CompressedVectorHeaders.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:dataset--File.Generic:1.0.0`](../dataset/File.Generic.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -131,6 +132,8 @@
 |&rarr; [`osdu:wks:master-data--Basin:1.0.0`](../master-data/Basin.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--BoundaryFeature:1.0.0`](../master-data/BoundaryFeature.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--CasingDesign:1.0.0`](../master-data/CasingDesign.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:master-data--Coring:1.0.0`](../master-data/Coring.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--EvaluationPlan:1.0.0`](../master-data/EvaluationPlan.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Field:1.0.0`](../master-data/Field.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -166,16 +169,13 @@
 |&rarr; [`osdu:wks:master-data--SurveyProgram:1.0.0`](../master-data/SurveyProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.0.0`](../master-data/Well.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Well:1.1.0`](../master-data/Well.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--Well:1.2.0`](../master-data/Well.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellActivityProgram:1.0.0`](../master-data/WellActivityProgram.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellBarrierElementTest:1.0.0`](../master-data/WellBarrierElementTest.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWell:1.0.0`](../master-data/WellPlanningWell.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../master-data/WellPlanningWellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.0.0`](../master-data/Wellbore.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:master-data--Wellbore:1.1.0`](../master-data/Wellbore.1.1.0.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--Wellbore:1.2.0`](../master-data/Wellbore.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:master-data--WellboreArchitecture:1.0.0`](../master-data/WellboreArchitecture.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:master-data--WellboreSC:1.0.0`](../master-data/WellboreSC.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 
 # `reference-data` Schemas
 
@@ -201,6 +201,7 @@
 |&rarr; [`osdu:wks:reference-data--BitDullCode:1.0.0`](../reference-data/BitDullCode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitReasonPulled:1.0.0`](../reference-data/BitReasonPulled.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--BitType:1.0.0`](../reference-data/BitType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--BitType:1.0.1`](../reference-data/BitType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--BoundaryRelationType:1.0.0`](../reference-data/BoundaryRelationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CalculationMethodType:1.0.0`](../reference-data/CalculationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--CatalogMapStateType:1.0.0`](../reference-data/CatalogMapStateType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -224,7 +225,6 @@
 |&rarr; [`osdu:wks:reference-data--CurveSampleType:1.0.0`](../reference-data/CurveSampleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataRuleDimensionType:1.0.0`](../reference-data/DataRuleDimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DataRulePurposeType:1.0.0`](../reference-data/DataRulePurposeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0`](../reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--DepositionGeometryType:1.0.0`](../reference-data/DepositionGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DimensionType:1.0.0`](../reference-data/DimensionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--DiscretisationSchemeType:1.0.0`](../reference-data/DiscretisationSchemeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -264,7 +264,6 @@
 |&rarr; [`osdu:wks:reference-data--InSARImageMode:1.0.0`](../reference-data/InSARImageMode.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InSARPolarisation:1.0.0`](../reference-data/InSARPolarisation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InSARProcessingType:1.0.0`](../reference-data/InSARProcessingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0`](../reference-data/IndexPropertyPathConfiguration.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--IndexableElement:1.0.0`](../reference-data/IndexableElement.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InterpolationMethod:1.0.0`](../reference-data/InterpolationMethod.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--KDirectionType:1.0.0`](../reference-data/KDirectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -285,6 +284,7 @@
 |&rarr; [`osdu:wks:reference-data--MarkerType:1.0.0`](../reference-data/MarkerType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MaterialType:1.0.0`](../reference-data/MaterialType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--MudClass:1.0.0`](../reference-data/MudClass.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--OSDUJsonExtensions:1.0.0`](../reference-data/OSDUJsonExtensions.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--OSDURegion:1.0.0`](../reference-data/OSDURegion.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--ObjectiveType:1.0.0`](../reference-data/ObjectiveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -348,6 +348,7 @@
 |&rarr; [`osdu:wks:reference-data--SaturationMethodType:1.0.0`](../reference-data/SaturationMethodType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SchemaFormatType:1.0.0`](../reference-data/SchemaFormatType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SectionType:1.0.0`](../reference-data/SectionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](../reference-data/SecuritySchemeType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicAcquisitionType:1.0.0`](../reference-data/SeismicAcquisitionType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicAttributeType:1.0.0`](../reference-data/SeismicAttributeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicBinGridType:1.0.0`](../reference-data/SeismicBinGridType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -359,13 +360,16 @@
 |&rarr; [`osdu:wks:reference-data--SeismicGeometryType:1.0.0`](../reference-data/SeismicGeometryType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicHorizonType:1.0.0`](../reference-data/SeismicHorizonType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.0`](../reference-data/SeismicMigrationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../reference-data/SeismicMigrationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicPickingType:1.0.0`](../reference-data/SeismicPickingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../reference-data/SeismicPickingType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.0`](../reference-data/SeismicProcessingStageType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicReceiverType:1.0.0`](../reference-data/SeismicReceiverType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicStackingType:1.0.0`](../reference-data/SeismicStackingType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicTraceDataDimensionalityType:1.0.0`](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0`](../reference-data/SeismicTraceSortOrder.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.0`](../reference-data/SeismicWaveType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../reference-data/SeismicWaveType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphicSchemaType:1.0.0`](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SequenceStratigraphySurfaceType:1.0.0`](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SidewallCoreType:1.0.0`](../reference-data/SidewallCoreType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -510,14 +514,18 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 7**
+**Number of new Schemas: 11**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
-|&rarr; [`osdu:wks:master-data--Well:1.2.0`](../master-data/Well.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--Wellbore:1.2.0`](../master-data/Wellbore.1.2.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:master-data--WellboreSC:1.0.0`](../master-data/WellboreSC.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--DenormalizationAndCounterConfiguration:1.0.0`](../reference-data/DenormalizationAndCounterConfiguration.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--IndexPropertyPathConfiguration:1.0.0`](../reference-data/IndexPropertyPathConfiguration.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](../dataset/ConnectedSource.Generic.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](../master-data/ConnectedSourceDataJob.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](../master-data/ConnectedSourceRegistryEntry.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--BitType:1.0.1`](../reference-data/BitType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](../reference-data/OAuth2FlowType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](../reference-data/SecuritySchemeType.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../reference-data/SeismicMigrationType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SeismicPickingType:1.0.1`](../reference-data/SeismicPickingType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--SeismicWaveType:1.0.1`](../reference-data/SeismicWaveType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](../reference-data/VerticalMeasurementType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../work-product-component/SeismicTraceData.1.2.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

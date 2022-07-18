@@ -62,6 +62,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [BitDullCode.1.0.0](../reference-data/BitDullCode.1.0.0.md) | allOf | one |  |
 | Included by | [BitReasonPulled.1.0.0](../reference-data/BitReasonPulled.1.0.0.md) | allOf | one |  |
 | Included by | [BitType.1.0.0](../reference-data/BitType.1.0.0.md) | allOf | one |  |
+| Included by | [BitType.1.0.1](../reference-data/BitType.1.0.1.md) | allOf | one |  |
 | Included by | [BoundaryRelationType.1.0.0](../reference-data/BoundaryRelationType.1.0.0.md) | allOf | one |  |
 | Included by | [CalculationMethodType.1.0.0](../reference-data/CalculationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [CatalogMapStateType.1.0.0](../reference-data/CatalogMapStateType.1.0.0.md) | allOf | one |  |
@@ -146,6 +147,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [MarkerType.1.0.0](../reference-data/MarkerType.1.0.0.md) | allOf | one |  |
 | Included by | [MaterialType.1.0.0](../reference-data/MaterialType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [MudClass.1.0.0](../reference-data/MudClass.1.0.0.md) | allOf | one |  |
+| Included by | [OAuth2FlowType.1.0.0](../reference-data/OAuth2FlowType.1.0.0.md) | allOf | one |  |
 | Included by | [OSDUJsonExtensions.1.0.0](../reference-data/OSDUJsonExtensions.1.0.0.md) | allOf | one |  |
 | Included by | [OSDURegion.1.0.0](../reference-data/OSDURegion.1.0.0.md) | allOf | one |  |
 | Included by | [ObjectiveType.1.0.0](../reference-data/ObjectiveType.1.0.0.md) | allOf | one |  |
@@ -208,6 +210,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |  |
+| Included by | [SecuritySchemeType.1.0.0](../reference-data/SecuritySchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionType.1.0.0](../reference-data/SeismicAcquisitionType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAttributeType.1.0.0](../reference-data/SeismicAttributeType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicBinGridType.1.0.0](../reference-data/SeismicBinGridType.1.0.0.md) | allOf | one |  |
@@ -219,13 +222,16 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicGeometryType.1.0.0](../reference-data/SeismicGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicHorizonType.1.0.0](../reference-data/SeismicHorizonType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicMigrationType.1.0.0](../reference-data/SeismicMigrationType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicMigrationType.1.0.1](../reference-data/SeismicMigrationType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicPickingType.1.0.0](../reference-data/SeismicPickingType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicPickingType.1.0.1](../reference-data/SeismicPickingType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicProcessingStageType.1.0.0](../reference-data/SeismicProcessingStageType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicReceiverType.1.0.0](../reference-data/SeismicReceiverType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicStackingType.1.0.0](../reference-data/SeismicStackingType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceSortOrder.1.0.0](../reference-data/SeismicTraceSortOrder.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicWaveType.1.0.0](../reference-data/SeismicWaveType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicWaveType.1.0.1](../reference-data/SeismicWaveType.1.0.1.md) | allOf | one |  |
 | Included by | [SequenceStratigraphicSchemaType.1.0.0](../reference-data/SequenceStratigraphicSchemaType.1.0.0.md) | allOf | one |  |
 | Included by | [SequenceStratigraphySurfaceType.1.0.0](../reference-data/SequenceStratigraphySurfaceType.1.0.0.md) | allOf | one |  |
 | Included by | [SidewallCoreType.1.0.0](../reference-data/SidewallCoreType.1.0.0.md) | allOf | one |  |

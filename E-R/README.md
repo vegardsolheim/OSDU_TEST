@@ -82,6 +82,7 @@
 
 ## "dataset" Schemas
 
+* [ConnectedSource.Generic.1.0.0](dataset/ConnectedSource.Generic.1.0.0.md) &mdash; _The dataset linked to a connected source._
 * [ETPDataspace.1.0.0](dataset/ETPDataspace.1.0.0.md) &mdash; _Describes the location and attributes of a Dataspace accessible through ETP (Energistics Transfer Protocol) APIs, for ETP 1.2 and above_
 * [File.CompressedVectorHeaders.1.0.0](dataset/File.CompressedVectorHeaders.1.0.0.md) &mdash; _A File type carrying compression and vector header mapping information._
 * [File.Generic.1.0.0](dataset/File.Generic.1.0.0.md) &mdash; _The Generic File template._
@@ -121,6 +122,8 @@
 * [BHARun.1.0.0](master-data/BHARun.1.0.0.md) &mdash; _A single bottom hole assembly run. This represents the period beginning when the BHA enters the hole until it leaves the hole._
 * [BoundaryFeature.1.0.0](master-data/BoundaryFeature.1.0.0.md) &mdash; _An interface between two geological objects, such as horizons and faults. It is a surface object._
 * [CasingDesign.1.0.0](master-data/CasingDesign.1.0.0.md) &mdash; _The design of the Casing in a wellbore_
+* [ConnectedSourceDataJob.1.0.0](master-data/ConnectedSourceDataJob.1.0.0.md) &mdash; _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._
+* [ConnectedSourceRegistryEntry.1.0.0](master-data/ConnectedSourceRegistryEntry.1.0.0.md) &mdash; _System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework._
 * [Coring.1.0.0](master-data/Coring.1.0.0.md) &mdash; _The activity of acquiring a core from within a wellbore. The two predominant types are by drilling, or by sidewall. In drilling a cylindrical sample of rock is collected using a core bit in conjunction with a core barrel and core catcher. Sidewall cores are taken from the side of the borehole, usually by a wireline tool. Sidewall cores may be taken using percussion or mechanical drilling._
 * [EvaluationPlan.1.0.0](master-data/EvaluationPlan.1.0.0.md) &mdash; _A planned evaluation on a drilling operation_
 * [Field.1.0.0](master-data/Field.1.0.0.md) &mdash; _A mineral deposit that has been exploited for commercial purposes._
@@ -147,12 +150,11 @@
 * [SeismicProcessingProject.1.1.0](master-data/SeismicProcessingProject.1.1.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [StorageFacility.1.0.0](master-data/StorageFacility.1.0.0.md) &mdash; _A generic storage facility for e.g., core and rock or fluid samples, seismic tapes, etc._
 * [SurveyProgram.1.0.0](master-data/SurveyProgram.1.0.0.md) &mdash; _Describes the non-contextual content of an OSDU Survey Program object._
-* [Well.1.2.0](master-data/Well.1.2.0.md) &mdash; _The origin of a set of wellbores._
+* [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [WellActivityProgram.1.0.0](master-data/WellActivityProgram.1.0.0.md) &mdash; _A complete description of an Activity Program for a unique or a set of Well(s) and/or Wellbore(s)_
 * [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
-* [Wellbore.1.2.0](master-data/Wellbore.1.2.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
-* [WellboreSC.1.0.0](master-data/WellboreSC.1.0.0.md) &mdash; _The side-car record containing de-normalized contents as well as counters of selected types of children. The id if the record is deterministic: if the WellboreID is "partition-id:master-data--Wellbore:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0:1655558605929332" then the WellboreSC record id is  "partition-id:master-data--WellboreSC:fefe8b8f-95f0-454b-83b6-b4c0635fd6b0"._
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
@@ -179,7 +181,7 @@
 * [BinGridDefinitionMethodType.1.0.0](reference-data/BinGridDefinitionMethodType.1.0.0.md) &mdash; _Mathematical model describing generation of nodes for a regular grid.  Either 4 corner points using perspective transformation or P6 for origin and direction using affine operation._
 * [BitDullCode.1.0.0](reference-data/BitDullCode.1.0.0.md) &mdash; _The IADC bit dull codes_
 * [BitReasonPulled.1.0.0](reference-data/BitReasonPulled.1.0.0.md) &mdash; _The IADC list of reasons why a bit might have been pulled_
-* [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
+* [BitType.1.0.1](reference-data/BitType.1.0.1.md) &mdash; _The general type of drilling bit used to create a wellbore interval._
 * [BoundaryRelationType.1.0.0](reference-data/BoundaryRelationType.1.0.0.md) &mdash; _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_
 * [CalculationMethodType.1.0.0](reference-data/CalculationMethodType.1.0.0.md) &mdash; _The method to calculate a wellbore path from the discrete station measurements of a wellbore directional survey._
 * [CatalogMapStateType.1.0.0](reference-data/CatalogMapStateType.1.0.0.md) &mdash; _A qualification of a mapping between catalog items. Mappings can be between 'identical' items, similar but not identical items or not supported._
@@ -201,7 +203,6 @@
 * [CurveSampleType.1.0.0](reference-data/CurveSampleType.1.0.0.md) &mdash; _The value type of well log curve samples, e.g. Float, double, string._
 * [DataRuleDimensionType.1.0.0](reference-data/DataRuleDimensionType.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
 * [DataRulePurposeType.1.0.0](reference-data/DataRulePurposeType.1.0.0.md) &mdash; _Reference value used by QualityDataRule to indicate the purpose and expected reaction on pass or failure._
-* [DenormalizationAndCounterConfiguration.1.0.0](reference-data/DenormalizationAndCounterConfiguration.1.0.0.md) &mdash; _A configuration to support platform-specific de-normalization and related object counting. The reference-value code (becoming part of the id) identifies the target entity type for the configuration._
 * [DepositionGeometryType.1.0.0](reference-data/DepositionGeometryType.1.0.0.md) &mdash; _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._
 * [DimensionType.1.0.0](reference-data/DimensionType.1.0.0.md) &mdash; _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._
 * [DiscretisationSchemeType.1.0.0](reference-data/DiscretisationSchemeType.1.0.0.md) &mdash; _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._
@@ -237,7 +238,6 @@
 * [HeaderKeyName.1.0.0](reference-data/HeaderKeyName.1.0.0.md) &mdash; _Reference data for header names of standard fields used in storage file formats, such as CDPX, INLINE in SEGY._
 * [IjkCellFace.1.0.0](reference-data/IjkCellFace.1.0.0.md) &mdash; _An enumeration of the face of a cell in an IJK grid._
 * [IndexableElement.1.0.0](reference-data/IndexableElement.1.0.0.md) &mdash; _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._
-* [IndexPropertyPathConfiguration.1.0.0](reference-data/IndexPropertyPathConfiguration.1.0.0.md) &mdash; _IndexPropertyPathConfiguration contains the de-normalization configuration settings for index schemas._
 * [InSARApplication.1.0.0](reference-data/InSARApplication.1.0.0.md) &mdash; _The primary business application of the InSAR data set_
 * [InSARFrequencyBand.1.0.0](reference-data/InSARFrequencyBand.1.0.0.md) &mdash; _The reference value type defining the frequency band of the radar used for the image acquisition_
 * [InSARImageMode.1.0.0](reference-data/InSARImageMode.1.0.0.md) &mdash; _The reference value type defining the radar imaging mode utilised for image acquisition_
@@ -260,6 +260,7 @@
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
+* [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._
 * [ObligationType.1.0.0](reference-data/ObligationType.1.0.0.md) &mdash; _An article or clause [OSDU calls this Obligation Type] that introduces a condition or term which the fulfillment of an agreement depends (provides operational and/or earning requirements) A kind of commitment or duty that in specific scenarios requires a particular course of action as defined in an agreement._
 * [OperatingEnvironment.1.0.0](reference-data/OperatingEnvironment.1.0.0.md) &mdash; _The geographic environment in which operations occur or data is collected._
@@ -321,6 +322,7 @@
 * [SaturationMethodType.1.0.0](reference-data/SaturationMethodType.1.0.0.md) &mdash; _The method used to obtain the saturation measurement values, e.g., Dean Stark, Retort, Karl Fischer._
 * [SchemaFormatType.1.0.0](reference-data/SchemaFormatType.1.0.0.md) &mdash; _Used to describe the type of schema formats._
 * [SectionType.1.0.0](reference-data/SectionType.1.0.0.md) &mdash; _Used to describe the type of sections._
+* [SecuritySchemeType.1.0.0](reference-data/SecuritySchemeType.1.0.0.md) &mdash; _A type of security scheme, such as OAuth2, used to generate access credentials to a resource._
 * [SeismicAcquisitionType.1.0.0](reference-data/SeismicAcquisitionType.1.0.0.md) &mdash; _The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc._
 * [SeismicAttributeType.1.0.0](reference-data/SeismicAttributeType.1.0.0.md) &mdash; _Describes the meaning of the seismic sample measurements such as amplitude, phase, dip, azimuth._
 * [SeismicBinGridType.1.0.0](reference-data/SeismicBinGridType.1.0.0.md) &mdash; _Activity responsible for creating node list such as Acquisition, Processing, Velocity.  Usually Processing._
@@ -331,14 +333,14 @@
 * [SeismicGatherType.1.0.0](reference-data/SeismicGatherType.1.0.0.md) &mdash; _The type of gathers represented in seismic pre-stack datasets._
 * [SeismicGeometryType.1.0.0](reference-data/SeismicGeometryType.1.0.0.md) &mdash; _Standard values for the general geometrical layout of the seismic acquisition survey.  This is an hierarchical value.  The top value is like 2D, 3D, 4D, Borehole, Passive.  The second value is like NATS, WATS, Brick, Crosswell._
 * [SeismicHorizonType.1.0.0](reference-data/SeismicHorizonType.1.0.0.md) &mdash; _Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plus to Minus Zero Crossing, Minus to Plus Zero Crossing, Envelope (env)._
-* [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
-* [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
+* [SeismicMigrationType.1.0.1](reference-data/SeismicMigrationType.1.0.1.md) &mdash; _Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations._
+* [SeismicPickingType.1.0.1](reference-data/SeismicPickingType.1.0.1.md) &mdash; _The method that is used to make the seismic picks._
 * [SeismicProcessingStageType.1.0.0](reference-data/SeismicProcessingStageType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._
 * [SeismicReceiverType.1.0.0](reference-data/SeismicReceiverType.1.0.0.md) &mdash; _A catalog member defining a receiver type in seismic data acquisition._
 * [SeismicStackingType.1.0.0](reference-data/SeismicStackingType.1.0.0.md) &mdash; _Class of trace stacking state - the dimension stacked along, like partial (offset), full, angle, azimuth.  May be qualified with range indicator such as Near, Mid, Far._
 * [SeismicTraceDataDimensionalityType.1.0.0](reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) &mdash; _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._
 * [SeismicTraceSortOrder.1.0.0](reference-data/SeismicTraceSortOrder.1.0.0.md) &mdash; _The types of sorting orders for pre-stack seismic datasets. It describes the trace order of the persisted dataset._
-* [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
+* [SeismicWaveType.1.0.1](reference-data/SeismicWaveType.1.0.1.md) &mdash; _The kind of elastic wave resulting from a seismic energy impulse._
 * [SequenceStratigraphicSchemaType.1.0.0](reference-data/SequenceStratigraphicSchemaType.1.0.0.md) &mdash; _Sequence Stratigraphic Schema type, valid if Stratigraphic Column role type is set to Chronostratigraphic_
 * [SequenceStratigraphySurfaceType.1.0.0](reference-data/SequenceStratigraphySurfaceType.1.0.0.md) &mdash; _Describes the horizon sequence stratigraphic information (flooding, ravinement, maximum flooding, transgressive)._
 * [SidewallCoreType.1.0.0](reference-data/SidewallCoreType.1.0.0.md) &mdash; _A reference value type for Sidewall Cores._
@@ -495,15 +497,17 @@
 * [SeismicAcquisitionSurvey.1.1.0](master-data/SeismicAcquisitionSurvey.1.1.0.md) &mdash; _A seismic acquisition project is a type of business project that deploys resources to the field to record seismic data.  It may be referred to as a field survey, acquisition survey, or field program.  It is not the same as the geometry of the deployed equipment (nav), which is a work product component._
 * [SeismicProcessingProject.1.0.0](master-data/SeismicProcessingProject.1.0.0.md) &mdash; _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._
 * [Well.1.0.0](master-data/Well.1.0.0.md) &mdash; _The origin of a set of wellbores._
-* [Well.1.1.0](master-data/Well.1.1.0.md) &mdash; _The origin of a set of wellbores._
 * [Wellbore.1.0.0](master-data/Wellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
-* [Wellbore.1.1.0](master-data/Wellbore.1.1.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
+* [BitType.1.0.0](reference-data/BitType.1.0.0.md) &mdash; _The IADC list of Bit Types_
 * [CoordinateReferenceSystem.1.0.0](reference-data/CoordinateReferenceSystem.1.0.0.md) &mdash; _Used to describe any kind of coordinate reference system. The type is identified by CoordinateReferenceSystemType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [CoordinateTransformation.1.0.0](reference-data/CoordinateTransformation.1.0.0.md) &mdash; _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._
 * [LogCurveFamily.1.0.0](reference-data/LogCurveFamily.1.0.0.md) &mdash; _LogCurveFamily is the detailed Geological Physical Quantity Measured - such as neutron porosity_
 * [LogCurveType.1.0.0](reference-data/LogCurveType.1.0.0.md) &mdash; _LogCurveType is the standard mnemonic chosen by the company - OSDU provides an initial list_
 * [QualityDataRule.1.0.0](reference-data/QualityDataRule.1.0.0.md) &mdash; _Generic reference object quality rule_
 * [QualityDataRuleSet.1.0.0](reference-data/QualityDataRuleSet.1.0.0.md) &mdash; _A set of data quality rules to assess a specific aspect in the trustworthiness of data._
+* [SeismicMigrationType.1.0.0](reference-data/SeismicMigrationType.1.0.0.md) &mdash; _Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack._
+* [SeismicPickingType.1.0.0](reference-data/SeismicPickingType.1.0.0.md) &mdash; _Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed._
+* [SeismicWaveType.1.0.0](reference-data/SeismicWaveType.1.0.0.md) &mdash; _The observed wave mode type in this trace data set (P, Sv, etc)._
 * [VerticalMeasurementType.1.0.0](reference-data/VerticalMeasurementType.1.0.0.md) &mdash; _The horizontal plane of reference for depth measurement in a well, where the measured value is zero._
 * [DataQuality.1.0.0](work-product-component/DataQuality.1.0.0.md) &mdash; _This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules._
 * [FaultSystem.1.0.0](work-product-component/FaultSystem.1.0.0.md) &mdash; _A set of picked faults._
