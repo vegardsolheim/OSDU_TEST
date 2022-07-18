@@ -114,6 +114,8 @@ The method that is used to make the seismic picks.
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicPickingTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].SeismicPickingTypeID | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | SeismicPickingTypeID | one |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].SeismicPickingTypeID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

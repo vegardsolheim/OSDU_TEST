@@ -345,6 +345,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [CoordinateTransformation.1.1.0](CoordinateTransformation.1.1.0.md) | TargetCRSID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | HorizontalCRSID | one |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | CoordinateReferenceSystemID | one |  |
 | Referred to by | [File.OGC.GeoTIFF.1.0.0](../dataset/File.OGC.GeoTIFF.1.0.0.md) | VerticalCoordinateReferenceSystemID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
@@ -355,6 +356,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | HorizontalCRSID | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | DefaultVerticalCRSID | one |  |
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | DefaultVerticalCRSID | one |  |
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | ProjectedCRSID | one |  |
