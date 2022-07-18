@@ -35,6 +35,10 @@
           "type": "boolean",
           "description": "Only populated of the property is expected to deliver multiple values, i.e. having a Policy=ExtractAllMatches in any of the Path configurations."
         },
+        "Policy": {
+          "type": "string",
+          "description": "May be redundant and covered by IsArray. The de-normalization strategy, either ExtractAllMatches resulting in an array (requires IsArray true) or ExtractFirstMatch (requires IsArray false)."
+        },
         "Paths": {
           "type": "array",
           "description": "The list of path definitions to derive the property value from.",
@@ -61,10 +65,6 @@
                 "items": {
                   "type": "string"
                 }
-              },
-              "Policy": {
-                "type": "string",
-                "description": "May be redundant and covered by IsArray. The de-normalization strategy, either ExtractAllMatches resulting in an array (requires IsArray true) or ExtractFirstMatch (requires IsArray false)."
               },
               "ValuePath": {
                 "type": "string",

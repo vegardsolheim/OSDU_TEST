@@ -3,6 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/index/Wellbore.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:index--Wellbore:1.0.0",
+  "x-osdu-index-extension-to": "osdu:wks:master-data--Wellbore:1.*.*",
   "title": "Index Schema Wellbore",
   "description": "Index schema extension for Wellbore",
   "type": "object",
@@ -12,6 +13,12 @@
       "title": "Well UWI",
       "description": "the unique Well Identifier applicable for simplistic well matching.",
       "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedWell.WellUWI:"
+    },
+    "UWBI": {
+      "type": "string",
+      "title": "Unique Wellbore Identifier",
+      "description": "the unique Wellbore Identifier applicable for simplistic wellbore matching.",
+      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.WellUWI:"
     },
     "WellCommonName": {
       "type": "string",
@@ -24,6 +31,12 @@
       "title": "Well Spud Date",
       "description": "The parent well's spud date.",
       "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedWell.SpudDate:"
+    },
+    "WellboreStartDate": {
+      "type": "string",
+      "title": "Wellbore Start Date",
+      "description": "The wellbore's start date.",
+      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.WellboreStartDate:"
     },
     "CountryNames": {
       "type": "string",
