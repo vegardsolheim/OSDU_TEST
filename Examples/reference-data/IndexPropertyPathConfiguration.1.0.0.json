@@ -60,6 +60,7 @@
     "CommitDate": "2021-02-08T21:36:40-05:00",
     "UseCase": "Example UseCase",
     "IsArray": true,
+    "Policy": "Example Policy",
     "Paths": [
       {
         "RelatedObjectID": "Example RelatedObjectID",
@@ -68,7 +69,6 @@
         "RelatedConditionMatches": [
           "Example RelatedConditionMatches"
         ],
-        "Policy": "Example Policy",
         "ValuePath": "Example ValuePath"
       }
     ],
