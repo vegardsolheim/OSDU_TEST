@@ -2,7 +2,7 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:0%20deg",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunPhasingType:0-deg",
       "kind": "osdu:wks:reference-data--PerforationGunPhasingType:1.0.0",
       "acl": {
         "owners": [
@@ -23,9 +23,9 @@
       "data": {
         "Name": "0",
         "Description": "0 deg",
-        "Code": "0 deg",
-        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Code": "0-deg",
+        "Source": "Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA d510211b.",
+        "CommitDate": "2022-07-19T10:22:03+02:00"
       }
     },
     {

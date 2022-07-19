@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-07-15T11:22:17+00:00 UTC**
+**Youngest commit date for all manifests: 2022-07-19T08:22:03+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -139,7 +139,7 @@ There are some interdependencies between different reference value types, which 
 |PerforationGunChargeType:1.0.0|OPEN|Authoring|4|`ce633bb8`|Committed|&rarr; [PerforationGunChargeType.1.0.0.xlsx](../Authoring/PerforationGunChargeType.1.0.0.xlsx)|&rarr; [PerforationGunChargeType.1.0.0.json](reference-data/OPEN/PerforationGunChargeType.1.0.0.json) [129]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationGunFiringHeadType:1.0.0|OPEN|Authoring|3|`ce633bb8`|Committed|&rarr; [PerforationGunFiringHeadType.1.0.0.xlsx](../Authoring/PerforationGunFiringHeadType.1.0.0.xlsx)|&rarr; [PerforationGunFiringHeadType.1.0.0.json](reference-data/OPEN/PerforationGunFiringHeadType.1.0.0.json) [130]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationGunMetallurgyType:1.0.0|OPEN|Authoring|4|`ce633bb8`|Committed|&rarr; [PerforationGunMetallurgyType.1.0.0.xlsx](../Authoring/PerforationGunMetallurgyType.1.0.0.xlsx)|&rarr; [PerforationGunMetallurgyType.1.0.0.json](reference-data/OPEN/PerforationGunMetallurgyType.1.0.0.json) [131]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
-|PerforationGunPhasingType:1.0.0|OPEN|Authoring|11|`ce633bb8`|Committed|&rarr; [PerforationGunPhasingType.1.0.0.xlsx](../Authoring/PerforationGunPhasingType.1.0.0.xlsx)|&rarr; [PerforationGunPhasingType.1.0.0.json](reference-data/OPEN/PerforationGunPhasingType.1.0.0.json) [132]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
+|PerforationGunPhasingType:1.0.0|OPEN|Authoring|11|`d510211b`|Committed|&rarr; [PerforationGunPhasingType.1.0.0.xlsx](../Authoring/PerforationGunPhasingType.1.0.0.xlsx)|&rarr; [PerforationGunPhasingType.1.0.0.json](reference-data/OPEN/PerforationGunPhasingType.1.0.0.json) [132]|<tt>2022&#8209;07&#8209;19T08:22:03</tt>|
 |PerforationIntervalReason:1.0.0|OPEN|Authoring|7|`ce633bb8`|Committed|&rarr; [PerforationIntervalReason.1.0.0.xlsx](../Authoring/PerforationIntervalReason.1.0.0.xlsx)|&rarr; [PerforationIntervalReason.1.0.0.json](reference-data/OPEN/PerforationIntervalReason.1.0.0.json) [133]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationIntervalType:1.0.0|OPEN|Authoring|6|`ce633bb8`|Committed|&rarr; [PerforationIntervalType.1.0.0.xlsx](../Authoring/PerforationIntervalType.1.0.0.xlsx)|&rarr; [PerforationIntervalType.1.0.0.json](reference-data/OPEN/PerforationIntervalType.1.0.0.json) [134]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationIntervalWLSize:1.0.0|OPEN|Authoring|9|`ce633bb8`|Committed|&rarr; [PerforationIntervalWLSize.1.0.0.xlsx](../Authoring/PerforationIntervalWLSize.1.0.0.xlsx)|&rarr; [PerforationIntervalWLSize.1.0.0.json](reference-data/OPEN/PerforationIntervalWLSize.1.0.0.json) [135]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
