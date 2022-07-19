@@ -192,7 +192,7 @@
         },
         "BinGridID": {
           "type": "string",
-          "description": "the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.",
+          "description": "the Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline. Not populated for 2D based VelocityModeling records.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SeismicLineGeometries": {

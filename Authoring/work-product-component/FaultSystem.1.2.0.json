@@ -70,7 +70,7 @@
         },
         "BinGridID": {
           "type": "string",
-          "description": "The Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline.",
+          "description": "The Bin Grid of the Fault System when coordinates are specified in seismic bin inline/crossline. Not populated for 2D based FaultSystem records.",
           "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-SeismicBinGrid:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "SeismicLineGeometries": {
