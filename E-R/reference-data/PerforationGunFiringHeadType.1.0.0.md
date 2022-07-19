@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationGunFiringHeadType [Status: Pending]
+# PerforationGunFiringHeadType [Status: Accepted]
 The Perforating Gun Firing Head Type used in a perforation interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PerforationGunFiringHeadType.1.0.0.xlsx](../../Proposals/reference-data/PerforationGunFiringHeadType.1.0.0.xlsx)

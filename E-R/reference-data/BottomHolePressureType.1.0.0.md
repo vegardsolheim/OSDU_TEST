@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# BottomHolePressureType [Status: Pending]
+# BottomHolePressureType [Status: Accepted]
 The Method used to calculate or measure bottomhole pressure during perforation job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--BottomHolePressureType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook BottomHolePressureType.1.0.0.xlsx](../../Proposals/reference-data/BottomHolePressureType.1.0.0.xlsx)

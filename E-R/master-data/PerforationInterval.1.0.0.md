@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationInterval [Status: Pending]
+# PerforationInterval [Status: Accepted]
 A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PerforationInterval:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook PerforationInterval.1.0.0.xlsx](../../Proposals/master-data/PerforationInterval.1.0.0.xlsx)
 * Link to &rarr; [Authoring Schema PerforationInterval.1.0.0.json](../../Authoring/master-data/PerforationInterval.1.0.0.json)
@@ -130,7 +130,7 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 |data.GunCarrierTypeID &rarr; [PerforationGunCarrierType](../reference-data/PerforationGunCarrierType.1.0.0.md)| |string|optional|Gun Carrier Type|Gun Carrier Type|<code>^[\w\-\.]+:reference-data\-\-PerforationGunCarrierType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunCarrierType](../reference-data/PerforationGunCarrierType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GunCarrierModelID &rarr; [PerforationGunCarrierModel](../reference-data/PerforationGunCarrierModel.1.0.0.md)| |string|optional|Gun Carrier Model|Gun Carrier Model|<code>^[\w\-\.]+:reference-data\-\-PerforationGunCarrierModel:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunCarrierModel](../reference-data/PerforationGunCarrierModel.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GunCarrierCategoryTypeID &rarr; [PerforationGunCarrierCategory](../reference-data/PerforationGunCarrierCategory.1.0.0.md)| |string|optional|Gun Carrier Category|Gun Carrier Category|<code>^[\w\-\.]+:reference-data\-\-PerforationGunCarrierCategory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunCarrierCategory](../reference-data/PerforationGunCarrierCategory.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.GunCarrierPhasing| |number|optional|Gun Carrier Phasing|Gun Carrier Phasing (angle between perfs)|(No pattern)|(No format)|UOM:plane angle|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.GunCarrierPhasing &rarr; [PerforationGunPhasingType](../reference-data/PerforationGunPhasingType.1.0.0.md)| |string|optional|Gun Carrier Phasing|Gun Carrier Phasing (angle between perfs). Implemented via a reference list in order to standardize the values.|<code>^[\w\-\.]+:reference-data\-\-PerforationGunPhasingType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunPhasingType](../reference-data/PerforationGunPhasingType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GunFiringHeadTypeID &rarr; [PerforationGunFiringHeadType](../reference-data/PerforationGunFiringHeadType.1.0.0.md)| |string|optional|Gun Firing Head Type|Gun Firing Head Type|<code>^[\w\-\.]+:reference-data\-\-PerforationGunFiringHeadType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunFiringHeadType](../reference-data/PerforationGunFiringHeadType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.GunMetallurgyTypeID &rarr; [PerforationGunMetallurgyType](../reference-data/PerforationGunMetallurgyType.1.0.0.md)| |string|optional|Gun Metallurgy Type|Metallurgy of the gun|<code>^[\w\-\.]+:reference-data\-\-PerforationGunMetallurgyType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [PerforationGunMetallurgyType](../reference-data/PerforationGunMetallurgyType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ChargeManufacturerID &rarr; [Organisation](Organisation.1.1.0.md)| |string|optional|Charge Manufacturer|Charge Make/Manufacturer|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

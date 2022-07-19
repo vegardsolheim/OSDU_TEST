@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationGunChargeSize [Status: Pending]
+# PerforationGunChargeSize [Status: Accepted]
 The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunChargeSize:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PerforationGunChargeSize.1.0.0.xlsx](../../Proposals/reference-data/PerforationGunChargeSize.1.0.0.xlsx)

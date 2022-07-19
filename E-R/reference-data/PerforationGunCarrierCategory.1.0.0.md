@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationGunCarrierCategory [Status: Pending]
+# PerforationGunCarrierCategory [Status: Accepted]
 The Perforating Gun Category used in a perforation interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook PerforationGunCarrierCategory.1.0.0.xlsx](../../Proposals/reference-data/PerforationGunCarrierCategory.1.0.0.xlsx)

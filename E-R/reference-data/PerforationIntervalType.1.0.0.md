@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationIntervalType [Status: Pending]
+# PerforationIntervalType [Status: Accepted]
 The method type used during the perforation of an interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationIntervalType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PerforationIntervalType.1.0.0.xlsx](../../Proposals/reference-data/PerforationIntervalType.1.0.0.xlsx)

@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationConveyedMethod [Status: Pending]
+# PerforationConveyedMethod [Status: Accepted]
 Equipment type used to run perforation equipment downhole.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationConveyedMethod:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PerforationConveyedMethod.1.0.0.xlsx](../../Proposals/reference-data/PerforationConveyedMethod.1.0.0.xlsx)

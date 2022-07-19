@@ -54,15 +54,6 @@
     },
     {
       "kind": "Unit",
-      "name": "rad",
-      "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
-      "propertyNames": [
-        "GunCarrierPhasing"
-      ]
-    },
-    {
-      "kind": "Unit",
       "name": "1/m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"1/m\",\"baseMeasurement\":{\"ancestry\":\"1/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1%2Fm:",
@@ -250,7 +241,7 @@
     "GunCarrierTypeID": "namespace:reference-data--PerforationGunCarrierType:HollowCarrier:",
     "GunCarrierModelID": "namespace:reference-data--PerforationGunCarrierModel:38C-CleanPACK-HMX-HSD:",
     "GunCarrierCategoryTypeID": "namespace:reference-data--PerforationGunCarrierCategory:Retrievable:",
-    "GunCarrierPhasing": 12345.6,
+    "GunCarrierPhasing": "namespace:reference-data--PerforationGunPhasingType:0-deg:",
     "GunFiringHeadTypeID": "namespace:reference-data--PerforationGunFiringHeadType:Hydraulic:",
     "GunMetallurgyTypeID": "namespace:reference-data--PerforationGunMetallurgyType:JST110Q:",
     "ChargeManufacturerID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",

@@ -10158,6 +10158,13 @@
       },
       {
         "cardinality": "1",
+        "name": "GunCarrierPhasing",
+        "targetEntity": "PerforationGunPhasingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
         "name": "GunFiringHeadTypeID",
         "targetEntity": "PerforationGunFiringHeadType",
         "targetGroup": "reference-data",

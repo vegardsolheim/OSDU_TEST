@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AnnularFluidType [Status: Pending]
+# AnnularFluidType [Status: Accepted]
 Type of fluid in wellbore at time of perforation job.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--AnnularFluidType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook AnnularFluidType.1.0.0.xlsx](../../Proposals/reference-data/AnnularFluidType.1.0.0.xlsx)

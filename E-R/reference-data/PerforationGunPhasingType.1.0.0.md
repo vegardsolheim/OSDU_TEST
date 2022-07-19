@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationGunPhasingType [Status: Pending]
+# PerforationGunPhasingType [Status: Accepted]
 The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunPhasingType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook PerforationGunPhasingType.1.0.0.xlsx](../../Proposals/reference-data/PerforationGunPhasingType.1.0.0.xlsx)
@@ -103,7 +103,7 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 
 |`id` with prefix `namespace:reference-data--PerforationGunPhasingType:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|0%20deg|0 deg|0|0 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|0-deg|0-deg|0|0 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA d510211b.|2022-07-19T10:22:03+02:00|
 |120-deg|120-deg|120|120 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |180-deg|180-deg|180|180 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 |20-deg|20-deg|20|20 deg|Workbook Authoring/PerforationGunPhasingType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
@@ -126,6 +126,7 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 |-----|-----|-----|-----|-----|
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierPhasing | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

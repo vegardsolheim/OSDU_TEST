@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# PerforationGunCarrierType [Status: Pending]
+# PerforationGunCarrierType [Status: Accepted]
 The Perforating Gun Carrier Type  used in a perforation interval.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--PerforationGunCarrierType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook PerforationGunCarrierType.1.0.0.xlsx](../../Proposals/reference-data/PerforationGunCarrierType.1.0.0.xlsx)

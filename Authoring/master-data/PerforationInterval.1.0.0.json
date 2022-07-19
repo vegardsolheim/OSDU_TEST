@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/PerforationInterval.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PerforationInterval",
@@ -139,11 +139,11 @@
           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunCarrierCategory:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "GunCarrierPhasing": {
-          "type": "number",
+          "type": "string",
           "title": "Gun Carrier Phasing",
-          "description": "Gun Carrier Phasing (angle between perfs)",
-          "x-osdu-frame-of-reference": "UOM:plane angle",
-          "x-osdu-existing-standard": "N"
+          "description": "Gun Carrier Phasing (angle between perfs). Implemented via a reference list in order to standardize the values.",
+          "x-osdu-existing-standard": "N",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-PerforationGunPhasingType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
         "GunFiringHeadTypeID": {
           "type": "string",
