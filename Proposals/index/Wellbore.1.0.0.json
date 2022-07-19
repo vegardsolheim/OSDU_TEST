@@ -8,6 +8,18 @@
   "description": "Index schema extension for Wellbore",
   "type": "object",
   "properties": {
+    "ExtendedRecordID": {
+      "type": "string",
+      "title": "Extended Wellbore Record id",
+      "description": "The reference back to the source record on which this extension is based.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Wellbore"
+        }
+      ]
+    },
     "WellUWI": {
       "type": "string",
       "title": "Well UWI",
