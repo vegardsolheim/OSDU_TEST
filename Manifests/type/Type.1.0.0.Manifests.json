@@ -2860,14 +2860,14 @@
       },
       "data": {
         "Name": "BitType",
-        "Description": "The IADC list of Bit Types",
+        "Description": "The general type of drilling bit used to create a wellbore interval.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--BitType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/BitType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--BitType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "IADC"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -8601,14 +8601,14 @@
       },
       "data": {
         "Name": "SeismicMigrationType",
-        "Description": "Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse Time. May be qualified with domain like depth|time and prestack|poststack.",
+        "Description": "Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicMigrationType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicMigrationType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicMigrationType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -8638,14 +8638,14 @@
       },
       "data": {
         "Name": "SeismicPickingType",
-        "Description": "Picking method used for horizons, faults, and other feature types, such as Primary seed pick (seed), Interpolated seed pick (int), Autotracked seed pick (aut), Mixed.",
+        "Description": "The method that is used to make the seismic picks.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicPickingType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicPickingType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",
@@ -8860,14 +8860,14 @@
       },
       "data": {
         "Name": "SeismicWaveType",
-        "Description": "The observed wave mode type in this trace data set (P, Sv, etc).",
+        "Description": "The kind of elastic wave resulting from a seismic energy impulse.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicWaveType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicWaveType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "OSDU"
+          "PPDM"
         ],
         "NaturalKeys": [
           "data.Code",

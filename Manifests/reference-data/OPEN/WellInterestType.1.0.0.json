@@ -227,8 +227,8 @@
         "Code": "Non Operated Joint Venture",
         "InactiveIndicator": true,
         "Description": "Non Operated Joint Venture - no longer supported. Use Yes.FinancialNonOperated instead. \nThe Financial - Non-operated qualifier indicates that the well entity affects the business's income statement through revenue and/or expenses in a scenario where the business does not have the primary accountability for all activities performed on the well entity. Financial - Non-operated well entities necessarily have Obligatory and Technical Interest.\nPrecluding rare circumstances, \"Joint Venture\" implies financial interest. But if you are aware of rare circumstances, consider whether Yes.Obligatory or Yes.Technical are more apt.",
-        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA f15fa6a4.",
-        "CommitDate": "2022-04-27T12:05:47+02:00"
+        "Source": "Workbook Published/WellInterestType.1.0.0.xlsx; commit SHA 6b64290e.",
+        "CommitDate": "2022-05-03T16:56:37+00:00"
       }
     },
     {

@@ -108,10 +108,10 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
-    "kind": "reference-data--BitType:1.0.0",
-    "Key": "BitType.1.0.0",
-    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.0.json",
-    "LastCommitDate": "2022-01-10T17:09:39+01:00"
+    "kind": "reference-data--BitType:1.0.1",
+    "Key": "BitType.1.0.1",
+    "FileName": "Manifests/reference-data/FIXED/BitType.1.0.1.json",
+    "LastCommitDate": "2022-07-11T12:48:46+02:00"
   },
   {
     "kind": "reference-data--BoundaryRelationType:1.0.0",
@@ -1044,16 +1044,16 @@
     "LastCommitDate": "2021-02-10T09:05:03+01:00"
   },
   {
-    "kind": "reference-data--SeismicMigrationType:1.0.0",
-    "Key": "SeismicMigrationType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicMigrationType.1.0.0.json",
-    "LastCommitDate": "2020-09-30T17:47:12-04:00"
+    "kind": "reference-data--SeismicMigrationType:1.0.1",
+    "Key": "SeismicMigrationType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicMigrationType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
-    "kind": "reference-data--SeismicPickingType:1.0.0",
-    "Key": "SeismicPickingType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--SeismicPickingType:1.0.1",
+    "Key": "SeismicPickingType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
     "kind": "reference-data--SeismicProcessingStageType:1.0.0",
@@ -1086,10 +1086,10 @@
     "LastCommitDate": "2021-12-08T19:13:29+01:00"
   },
   {
-    "kind": "reference-data--SeismicWaveType:1.0.0",
-    "Key": "SeismicWaveType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--SeismicWaveType:1.0.1",
+    "Key": "SeismicWaveType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicWaveType.1.0.1.json",
+    "LastCommitDate": "2022-06-25T17:41:32+02:00"
   },
   {
     "kind": "reference-data--SequenceStratigraphicSchemaType:1.0.0",
@@ -1221,7 +1221,7 @@
     "kind": "reference-data--TubularMaterialType:1.0.0",
     "Key": "TubularMaterialType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/TubularMaterialType.1.0.0.json",
-    "LastCommitDate": "2022-03-26T07:44:30+01:00"
+    "LastCommitDate": "2022-04-05T05:52:27+00:00"
   },
   {
     "kind": "reference-data--TubularUmbilicalServiceType:1.0.0",
@@ -1329,7 +1329,7 @@
     "kind": "reference-data--WellInterestType:1.0.0",
     "Key": "WellInterestType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellInterestType.1.0.0.json",
-    "LastCommitDate": "2022-04-27T12:05:47+02:00"
+    "LastCommitDate": "2022-05-03T16:56:37+00:00"
   },
   {
     "kind": "reference-data--WellLogSamplingDomainType:1.0.0",

@@ -189,8 +189,30 @@ class Constants(object):
         mappings = Constants.load_json(path) if os.path.exists(path) else {}
         for key, value in mapping.items():
             if key != 'No PPDM Table':
-                mappings[key] = value
+                Constants.__merge_one_mapping_into_mappings(key, mapping, mappings)
         Constants.save_json(path, mappings, sort_keys=True)
+
+    @staticmethod
+    def __merge_one_mapping_into_mappings(in_key: str, one_mapping: dict, mappings:dict):
+        for in_key, mapping in one_mapping.items():
+            keys = in_key.split(',')
+            for key in keys:
+                key = key.strip()
+                existing = mappings.get(key, {})
+                if existing:
+                    for k, v in mapping.items():
+                        if ev := existing.get(k):
+                            parts = ev.split('|')
+                            if v not in parts:
+                                parts.append(v)
+                            else:
+                                parts = [v]
+                        else:
+                            parts = [v]
+                        existing[k] = '|'.join(sorted(parts, key=str.casefold))
+                else:
+                    existing = mapping
+                mappings[key] = existing
 
     @staticmethod
     def add_url_mapping(mapping: dict):
@@ -213,6 +235,7 @@ class Constants(object):
 class Logger(object):
     SPELLING = list()
     ERRORS = list()
+    CONTEXT = ''
 
     def __init__(self):
         """Static class, no init required"""
@@ -224,8 +247,9 @@ class Logger(object):
 
     @staticmethod
     def log_error_or_warning(text: str):
-        print(text)
-        Logger.ERRORS.append(text)
+        msg = text if Logger.CONTEXT == '' else f'{Logger.CONTEXT}: {text}'
+        print(msg)
+        Logger.ERRORS.append(msg)
 
     @staticmethod
     def report(report_spelling=True):
@@ -1360,6 +1384,7 @@ class ManifestGenerator(object):
         for row in reader.table:
             identity = self.__make_id(reader, row, n)
             if identity is not None:
+                Logger.CONTEXT = identity
                 n += 1
                 data, add_me = self.__create_data_block(row)
                 if add_me:
@@ -1377,8 +1402,8 @@ class ManifestGenerator(object):
             Logger.log_error_or_warning(
                 f'Error (likely): the current workbook {wbn} produced less records ({len(records)}) then earlier {previous_count}.'
             )
-
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
+        Logger.CONTEXT = ''
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -1416,7 +1441,6 @@ class ManifestGenerator(object):
     @staticmethod
     def __add_nested_value(result: dict, key: str, value):
         r = result
-        k = key
         if '.' in key:
             for ky in key.split('.')[:-1]:
                 ky = ky.replace('[]', '')
@@ -1424,6 +1448,8 @@ class ManifestGenerator(object):
                     r[ky] = {}
                 r = r[ky]
             k = key.split('.')[-1].replace('[]', '')
+        else:
+            k = key.replace('[]', '', 1)
         if value:  # only add the property if not empty
             r[k] = value
 
@@ -1440,10 +1466,9 @@ class ManifestGenerator(object):
             part, result = ManifestGenerator.__create_nested_structure(part, result)
         elif part not in result:
             result[part] = []
-        if len(result[part]) != len(values):
-            for _ in values:
-                result[part].append(dict())
         for i, val in enumerate(values):
+            if i >= len(result[part]):
+                result[part].append({})
             ManifestGenerator.__add_nested_value(result[part][i], part1, val)
 
     @staticmethod
@@ -1505,10 +1530,13 @@ class ManifestGenerator(object):
     def __extract_array_elements(value: Union[str, int, float]) -> list:
         if isinstance(value, (int, float)):
             return [value]
-        if value.startswith('[') and value.endswith(']'):  # typed json serialized array
-            return json.loads(value)
-        else:
+        if not value.startswith('[') or not value.endswith(']'):
             return value.split(Constants.ARRAY_LIST_SEPARATOR)
+        try:
+            return json.loads(value)
+        except json.decoder.JSONDecodeError as e:
+            Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+            return []
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:

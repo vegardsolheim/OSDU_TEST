@@ -4,6 +4,72 @@
 
 # Reference Value Changes
 
+## `osdu:wks:reference-data--BitType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|BiCenter|2022-05-27|New value| |
+|BullNose|2022-05-27|New value| |
+|Core|2022-05-27|New value| |
+|Drag|2022-05-27|New value| |
+|Hammer|2022-05-27|New value| |
+|Hybrid|2022-05-27|New value| |
+|Mill|2022-05-27|New value| |
+|Other|2022-05-27|New value| |
+|PDC|2022-05-27|added a comment, NAME2 and abbreviation| |
+|Reamer|2022-05-27|New value| |
+|RollerCone|2022-05-27|new definition and comment, added alias| |
+|TSP|2022-05-27|New value| |
+|Unknown|2022-05-27|added comment|unspsc|
+|diamond|2022-05-27|To generic, should not be used| |
+|diamond%20core|2022-05-27|Type of core bit, use core instead|Core|
+|insert%20roller%20cone|2022-05-27|Type of roller cone, use the parent of roller cone|Roller cone|
+|PDC%20core|2022-05-27|Duplicate, same as PDC, captured as NAME2|PDC|
+|roller%20cone|2022-05-27|new definition and comment, added alias|Roller cone|
+|unknown|2022-05-27|added comment|Unknown|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicMigrationType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|TimeMig|2022-06-25|Adjusted Superseded by|Poststack time|
+|DepthMig|2022-06-25|Adjusted Superseded by|Poststack depth|
+|PSTM|2022-06-25|Adjusted Superseded by|Prestack time|
+|PSDM|2022-06-25|Adjusted Superseded by|Prestack depth|
+|TimeMig-Kirch|2022-06-25|Adjusted Superseded by|Poststack time - Kirchhoff|
+|DepthMig-Kirch|2022-06-25|Adjusted Superseded by|Poststack depth - Kirchhoff|
+|PSTM-Kirch|2022-06-25|Adjusted Superseded by|Prestack time - Kirchhoff|
+|PSDM-Kirch|2022-06-25|Adjusted Superseded by|Prestack depth - Kirchhoff|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicPickingType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Mixed|2022-06-02|-| |
+|Automatic|2022-06-02|Revised definition| |
+|Manual|2022-06-02|Revised definition and provided a resource| |
+|Autotracked|2022-06-25|Do not use. Use superceded value of Automatic|Automatic|
+|InterpolatedSeed|2022-06-02|Do not use. Use superceded value of Mixed|Mixed|
+|PrimarySeed|2022-06-02|Do not use. Use superceded value of Automatic|Automatic|
+
+[Back to TOC](#TOC)
+
+## `osdu:wks:reference-data--SeismicWaveType:1.0.1`
+
+|Record `id` | Date | Change Note | Superseded by Name |
+|---|---|---|---|
+|Sh|2022-06-25|adjust SUPERSEDED BY|Horizontal shear wave|
+|PSh|2022-06-25|adjust SUPERSEDED BY|Pressure/horizontal shear wave|
+|PSv|2022-06-25|adjust SUPERSEDED BY|Pressure/vertical shear wave|
+|Sv|2022-06-25|adjust SUPERSEDED BY|Vertical shear wave|
+|PressureVerticalShearWave|2022-06-25|Removed blank from NAME4| |
+
+[Back to TOC](#TOC)
+
 ## `osdu:wks:reference-data--VerticalMeasurementType:1.0.1`
 
 |Record `id` | Date | Change Note | Superseded by Name |
