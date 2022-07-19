@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-07-14T12:33:27+00:00 UTC**
+**Youngest commit date for all manifests: 2022-07-19T12:15:12+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -85,7 +85,7 @@ There are some interdependencies between different reference value types, which 
 |GrainDensityMeasurementType:1.0.0|OPEN|Published|2|`c5c4b73e`|Committed|&rarr; [GrainDensityMeasurementType.1.0.0.xlsx](../Published/GrainDensityMeasurementType.1.0.0.xlsx)|&rarr; [GrainDensityMeasurementType.1.0.0.json](reference-data/OPEN/GrainDensityMeasurementType.1.0.0.json) [75]|<tt>2022&#8209;05&#8209;19T13:16:22</tt>|
 |GrainSizeAnalysisMethod:1.0.0|OPEN|Authoring|2|`5ba4a26d`|Committed|&rarr; [GrainSizeAnalysisMethod.1.0.0.xlsx](../Authoring/GrainSizeAnalysisMethod.1.0.0.xlsx)|&rarr; [GrainSizeAnalysisMethod.1.0.0.json](reference-data/OPEN/GrainSizeAnalysisMethod.1.0.0.json) [76]|<tt>2022&#8209;07&#8209;13T16:43:22</tt>|
 |GrainSizeClassification:1.0.0|OPEN|Authoring|9|`5ba4a26d`|Committed|&rarr; [GrainSizeClassification.1.0.0.xlsx](../Authoring/GrainSizeClassification.1.0.0.xlsx)|&rarr; [GrainSizeClassification.1.0.0.json](reference-data/OPEN/GrainSizeClassification.1.0.0.json) [77]|<tt>2022&#8209;07&#8209;13T16:43:22</tt>|
-|GrainSizeClassificationScheme:1.0.0|OPEN|Authoring|1|`af9670c2`|Committed|&rarr; [GrainSizeClassificationScheme.1.0.0.xlsx](../Authoring/GrainSizeClassificationScheme.1.0.0.xlsx)|&rarr; [GrainSizeClassificationScheme.1.0.0.json](reference-data/OPEN/GrainSizeClassificationScheme.1.0.0.json) [78]|<tt>2022&#8209;07&#8209;14T12:33:27</tt>|
+|GrainSizeClassificationScheme:1.0.0|OPEN|Authoring|1|`fc6e18c0`|Committed|&rarr; [GrainSizeClassificationScheme.1.0.0.xlsx](../Authoring/GrainSizeClassificationScheme.1.0.0.xlsx)|&rarr; [GrainSizeClassificationScheme.1.0.0.json](reference-data/OPEN/GrainSizeClassificationScheme.1.0.0.json) [78]|<tt>2022&#8209;07&#8209;19T12:15:12</tt>|
 |HeaderKeyName:1.0.0|OPEN|Published|24|`38615b34`|Committed|&rarr; [HeaderKeyName.1.0.0.xlsx](../Published/HeaderKeyName.1.0.0.xlsx)|&rarr; [HeaderKeyName.1.0.0.json](reference-data/OPEN/HeaderKeyName.1.0.0.json) [79]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |IjkCellFace:1.0.0|FIXED|Published|6|`e668e1c0`|Committed|&rarr; [IjkCellFace.1.0.0.xlsx](../Published/IjkCellFace.1.0.0.xlsx)|&rarr; [IjkCellFace.1.0.0.json](reference-data/FIXED/IjkCellFace.1.0.0.json) [80]|<tt>2022&#8209;01&#8209;25T10:50:16</tt>|
 |InSARApplication:1.0.0|LOCAL|Published|10|`c200930d`|Committed|&rarr; [InSARApplication.1.0.0.xlsx](../Published/InSARApplication.1.0.0.xlsx)|&rarr; [InSARApplication.1.0.0.json](reference-data/LOCAL/InSARApplication.1.0.0.json) [81]|<tt>2022&#8209;05&#8209;17T07:02:28</tt>|

@@ -25,7 +25,7 @@
         "Description": "The classification schema using 6 classes, typically applied in offshore Western Australia.",
         "Code": "WesternAustraliaOffshore-6-Classes",
         "Count": 6,
-        "GrainSizeCategories": [
+        "GrainSizeClassificationIDs": [
           "{{NAMESPACE}}:reference-data--GrainSizeClassification:Gravel:",
           "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Coarse:",
           "{{NAMESPACE}}:reference-data--GrainSizeClassification:Sand.Medium:",
@@ -47,8 +47,8 @@
           "# 200",
           "> 0.005mm"
         ],
-        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA af9670c2.",
-        "CommitDate": "2022-07-14T14:33:27+02:00"
+        "Source": "Workbook Authoring/GrainSizeClassificationScheme.1.0.0.xlsx; commit SHA fc6e18c0.",
+        "CommitDate": "2022-07-19T14:15:12+02:00"
       }
     }
   ]
