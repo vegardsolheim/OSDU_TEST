@@ -364,6 +364,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
+   "VelocityModeling" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[]"
    "SeismicHorizon" --> "*" "UnitOfMeasure" : "SeismicAttributes[].SeismicAttributeUOM"
    class "SeismicTraceData" <<work-product-component>>
    "SeismicHorizon" --> "*" "SeismicTraceData" : "SeismicTraceDataID[]"

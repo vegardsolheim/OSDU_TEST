@@ -9,7 +9,7 @@ A set of picked faults.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: 
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--FaultSystem:1.1.0`](FaultSystem.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--FaultSystem:1.2.0`](FaultSystem.1.2.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--FaultSystem:1.0.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.1.0`](../../Guides/MigrationGuides/M11/FaultSystem.1.0.0.md)
 * Link to &rarr; [Authoring Schema FaultSystem.1.0.0.json](../../Authoring/work-product-component/FaultSystem.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.0.0.json](../../Generated/work-product-component/FaultSystem.1.0.0.json)
