@@ -364,6 +364,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
+   "VelocityModeling" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[]"
    "SeismicHorizon" --> "*" "UnitOfMeasure" : "SeismicAttributes[].SeismicAttributeUOM"
    class "SeismicTraceData" <<work-product-component>>
    "SeismicHorizon" --> "*" "SeismicTraceData" : "SeismicTraceDataID[]"
@@ -497,6 +498,7 @@ class "UnsealedSurfaceFramework" <<work-product-component>>
    "FaultSystem" --> "1" "UnitOfMeasure" : "SeismicDomainUOM"
    "FaultSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
    "FaultSystem" --> "1" "SeismicBinGrid" : "BinGridID"
+   "FaultSystem" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[]"
    "FaultSystem" --> "*" "FaultInterpretation" : "Faults[].FaultInterpretationID"
    "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].SeismicFaultLengthUOM"
    "FaultSystem" --> "*" "UnitOfMeasure" : "Faults[].SeismicFaultSurfaceAreaUOM"

@@ -771,6 +771,13 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
            of SeismicTraceData being part of a time-lapse series.
         2. [WorkedExamples](../Examples/WorkedExamples/Seismic4D/README.md) demonstrating the combined use of
            activities, seismic projects and seismic trace data.
+   2. 2D Support for FaultSystem and VelocityModeling:
+       1. [`osdu:wks:work-product-component--FaultSystem:1.2.0`](./work-product-component/FaultSystem.1.2.0.md) got
+          augmented by relationships to `SeismicLineGeometries` for the 2D line navigation
+          context. [Migration notes](../Guides/MigrationGuides/M13/FaultSystem.1.1.0.md).
+       2. [`osdu:wks:work-product-component--VelocityModeling:1.2.0`](./work-product-component/VelocityModeling.1.1.0.md) got
+          augmented by relationships to `SeismicLineGeometries` for the 2D line navigation
+          context. [Migration notes](../Guides/MigrationGuides/M13/VelocityModeling.1.0.0.md).
 3. **External Data Sources, also known as Connected Data Sources**<br>
    Adding the required entities to support connected, external data sources. The way the connection to external data
    source is expected to work and how work-product-component records will refer to connected data sources is described

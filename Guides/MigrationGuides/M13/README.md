@@ -17,10 +17,25 @@ is presented in the individual migration pages:
 
 ---
 
+## FaultSystem:1.2.0
+
+Earlier versions of FaultSystem did not describe the navigation context for 2D lines. The 3D support via `BinGridID` is
+extended to 2D by adding `SeismicLineGeometries`. Details in the [individual migration page](FaultSystem.1.1.0.md).
+
+---
+
 ## SeismicTraceData:1.2.0
 
 In case existing SeismicTraceData belong to a time-lapse sequence, the records can be improved to be assigned to a
 TimeSeries object. Details in the [individual migration page](SeismicTraceData.1.1.0.md).
+
+---
+
+## VelocityModeling:1.1.0
+
+The previous version of `VelocityModeling` did not describe the navigation context for 2D lines. The 3D support
+via `BinGridID` is extended to 2D by adding `SeismicLineGeometries`. Details in
+the [individual migration page](VelocityModeling.1.0.0.md).
 
 ---
 
