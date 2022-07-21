@@ -191,6 +191,7 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicProcessingProject.1.0.0](SeismicProcessingProject.1.0.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
 | Referred to by | [SeismicProcessingProject.1.1.0](SeismicProcessingProject.1.1.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
+| Referred to by | [SeismicProcessingProject.1.2.0](SeismicProcessingProject.1.2.0.md) | SeismicAcquisitionSurveys[] | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | PrincipalAcquisitionProjectID | one |  |

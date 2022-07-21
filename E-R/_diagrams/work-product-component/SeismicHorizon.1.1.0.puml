@@ -460,6 +460,7 @@ class "SeismicHorizon" <<work-product-component>>
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
    "SeismicProcessingProject" *-- "1" "AbstractProjectActivity" : "allOf"
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
+   "SeismicProcessingProject" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
