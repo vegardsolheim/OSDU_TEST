@@ -24,6 +24,13 @@ extended to 2D by adding `SeismicLineGeometries`. Details in the [individual mig
 
 ---
 
+## SeismicProcessingType:1.2.0
+
+A new property `data.BinGridID` was added to indicate the bin grid geometry for the processed seismic data. More details
+in the [individual migration page](SeismicProcessingProject.1.1.0.md)
+
+---
+
 ## SeismicTraceData:1.2.0
 
 In case existing SeismicTraceData belong to a time-lapse sequence, the records can be improved to be assigned to a
