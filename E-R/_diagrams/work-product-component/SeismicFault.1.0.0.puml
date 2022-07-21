@@ -438,6 +438,7 @@ class "SeismicFault" <<work-product-component>>
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
    "SeismicProcessingProject" *-- "1" "AbstractProjectActivity" : "allOf"
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
+   "SeismicProcessingProject" --> "1" "SeismicBinGrid" : "BinGridID"
    class "Seismic3DInterpretationSet" <<master-data>>
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "Seismic3DInterpretationSet" *-- "1" "AbstractMaster" : "allOf"
