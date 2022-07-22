@@ -1827,8 +1827,8 @@
         "Name": "SeismicProcessingProject",
         "Description": "A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.1.0.json",
-        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/SeismicProcessingProject.1.2.0.json",
+        "SchemaKind": "osdu:wks:master-data--SeismicProcessingProject:1.2.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -11045,8 +11045,8 @@
         "Name": "FaultSystem",
         "Description": "A set of picked faults. In the earth modeling domain this entity corresponds to a PersistedCollection containing GenericRepresentation or SeismicFault items.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.1.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.1.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/FaultSystem.1.2.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--FaultSystem:1.2.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -12454,8 +12454,8 @@
         "Name": "VelocityModeling",
         "Description": "An earth model describing seismic velocities.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/VelocityModeling.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--VelocityModeling:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/VelocityModeling.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--VelocityModeling:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
