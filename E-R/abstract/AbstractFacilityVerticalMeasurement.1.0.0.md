@@ -8,9 +8,10 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`
 * Schema status: PUBLISHED
 * **Migration Guide** [`osdu:wks:AbstractFacilityVerticalMeasurement:1.0.0`](../../Guides/MigrationGuides/M12/AbstractFacilityVerticalMeasurement.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractFacilityVerticalMeasurement.1.0.0.xlsx](../../Proposals/abstract/AbstractFacilityVerticalMeasurement.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Authoring/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractFacilityVerticalMeasurement.1.0.0.json](../../Generated/abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractFacilityVerticalMeasurement.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractFacilityVerticalMeasurement.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
  

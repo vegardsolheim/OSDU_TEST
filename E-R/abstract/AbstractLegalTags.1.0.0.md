@@ -9,6 +9,7 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractLegalTags.1.0.0.json](../../Authoring/abstract/AbstractLegalTags.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLegalTags.1.0.0.json](../../Generated/abstract/AbstractLegalTags.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractLegalTags.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractLegalTags.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -8,9 +8,10 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Image.JPEG:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook File.Image.JPEG.1.0.0.xlsx](../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook File.Image.JPEG.1.0.0.xlsx](../../Proposals/dataset/File.Image.JPEG.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Image.JPEG.1.0.0.json](../../Authoring/dataset/File.Image.JPEG.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Image.JPEG.1.0.0.json](../../Generated/dataset/File.Image.JPEG.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.Image.JPEG.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.Image.JPEG.1.0.0.json)
 * Link to &rarr; [Example Record File.Image.JPEG.1.0.0.json](../../Examples/dataset/File.Image.JPEG.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
  

@@ -10,9 +10,10 @@ This is used to store result from a run of Data Quality Metric Evaluation engine
 * Governance Authorities: OSDU
 * Supported formats: `csv`
 * **Migration Guide** [`osdu:wks:work-product-component--DataQuality:1.0.0` &rarr; `osdu:wks:work-product-component--DataQuality:1.1.0`](../../Guides/MigrationGuides/M12/DataQuality.1.0.0.md)
-* Link to &rarr; [Proposal workbook DataQuality.1.1.0.xlsx](../../Proposals/work-product-component/DataQuality.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook DataQuality.1.1.0.xlsx](../../Proposals/work-product-component/DataQuality.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema DataQuality.1.1.0.json](../../Authoring/work-product-component/DataQuality.1.1.0.json)
 * Link to &rarr; [Generated Schema DataQuality.1.1.0.json](../../Generated/work-product-component/DataQuality.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataQuality.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/DataQuality.1.1.0.json)
 * Link to &rarr; [Example Record DataQuality.1.1.0.json](../../Examples/work-product-component/DataQuality.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
  

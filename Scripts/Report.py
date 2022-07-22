@@ -116,7 +116,7 @@ class Report(object):
             if isinstance(item, str):  # new table
                 self.__back_to_overview(lines)
                 n += 1
-                lines.append('\n## {}. Table of {} Data Properties, Section {}\n'.format(n, title, item))
+                lines.append(f'\n## {n}. Table of {title} Data Properties, Section {item}\n')
                 self.__add_table_header(lines, Report.COLUMN_HS)
             else:
                 parts = [item[p] for p in Report.COLUMNS]
@@ -157,6 +157,7 @@ class Report(object):
             proposal = pathlib.Path(os.path.relpath(xls, os.path.dirname(md_path))).as_posix()
             lines.append(
                 f'* Link to &rarr; [Proposal workbook {entity}{Constants.EXCEL_EXTENSION}]({proposal})'
+                f' — (the link is only navigable in the Member GitLab)'
             )
 
     def __report_side_car_info(self, schema: dict, lines: list):
@@ -297,7 +298,7 @@ class Report(object):
 
     def __usage_table_header(self, lines: list):
         self.__back_to_overview(lines)
-        lines.append('\n# {} Usage\n'.format(self.entity))
+        lines.append(f'\n# {self.entity} Usage\n')
         headers = ['Usage Kind', 'Target Entity', 'Target Property', 'Cardinality', 'Note']
         Report.__add_table_header(lines, headers)
 
@@ -679,6 +680,9 @@ class Report(object):
         Report.__report_proposal(entity, path, md_path, lines)
         lines.append(f'* Link to &rarr; [Authoring Schema {entity}{Constants.JSON_EXTENSION}]({authoring})')
         lines.append(f'* Link to &rarr; [Generated Schema {entity}{Constants.JSON_EXTENSION}]({generated})')
+        community_resource = f'{Constants.COMMUNITY_RESOURCES}{generated.replace("../../Generated", "")}'
+        lines.append(f'* Link to &rarr; [Community Schema Registration Resource '
+                     f'{entity}{Constants.JSON_EXTENSION}]({community_resource})')
 
         if example_p is not None:
             lines.append(f'* Link to &rarr; [Example Record {entity}{Constants.JSON_EXTENSION}]({example_p})'

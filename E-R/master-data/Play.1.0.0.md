@@ -8,9 +8,10 @@ A named area that likely contains a combination of certain geological factors ma
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Play:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook Play.1.0.0.xlsx](../../Proposals/master-data/Play.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook Play.1.0.0.xlsx](../../Proposals/master-data/Play.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Play.1.0.0.json](../../Authoring/master-data/Play.1.0.0.json)
 * Link to &rarr; [Generated Schema Play.1.0.0.json](../../Generated/master-data/Play.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Play.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Play.1.0.0.json)
 * Link to &rarr; [Example Record Play.1.0.0.json](../../Examples/master-data/Play.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

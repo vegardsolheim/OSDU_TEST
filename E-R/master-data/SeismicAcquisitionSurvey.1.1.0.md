@@ -11,9 +11,10 @@ A seismic acquisition project is a type of business project that deploys resourc
 * **Superseded by** &rarr; [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](SeismicAcquisitionSurvey.1.2.0.md)
 * **Migration Guide** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md)
 * **Migration Guide** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0`](../../Guides/MigrationGuides/M10/SeismicAcquisitionSurvey.1.0.0.md)
-* Link to &rarr; [Proposal workbook SeismicAcquisitionSurvey.1.1.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook SeismicAcquisitionSurvey.1.1.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.1.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.1.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.1.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/SeismicAcquisitionSurvey.1.1.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.1.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  

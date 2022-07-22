@@ -8,9 +8,10 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--ColumnBasedTable:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ColumnBasedTable.1.0.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook ColumnBasedTable.1.0.0.xlsx](../../Proposals/work-product-component/ColumnBasedTable.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ColumnBasedTable.1.0.0.json](../../Authoring/work-product-component/ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Generated Schema ColumnBasedTable.1.0.0.json](../../Generated/work-product-component/ColumnBasedTable.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ColumnBasedTable.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/ColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Example Record ColumnBasedTable.1.0.0.json](../../Examples/work-product-component/ColumnBasedTable.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -9,6 +9,7 @@ A list of entity id:version references to record instances recorded in the data 
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractLegalParentList.1.0.0.json](../../Authoring/abstract/AbstractLegalParentList.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractLegalParentList.1.0.0.json](../../Generated/abstract/AbstractLegalParentList.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractLegalParentList.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractLegalParentList.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -9,6 +9,7 @@ The shared properties for a bin grid.
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractBinGrid.1.0.0.json](../../Authoring/abstract/AbstractBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractBinGrid.1.0.0.json](../../Generated/abstract/AbstractBinGrid.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractBinGrid.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

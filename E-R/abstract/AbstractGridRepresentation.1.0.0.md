@@ -7,9 +7,10 @@
 The group of elements contained by all different kind of grids
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGridRepresentation:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractGridRepresentation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractGridRepresentation.1.0.0.xlsx](../../Proposals/abstract/AbstractGridRepresentation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGridRepresentation.1.0.0.json](../../Authoring/abstract/AbstractGridRepresentation.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGridRepresentation.1.0.0.json](../../Generated/abstract/AbstractGridRepresentation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGridRepresentation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractGridRepresentation.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

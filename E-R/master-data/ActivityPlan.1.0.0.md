@@ -8,9 +8,10 @@ Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook ActivityPlan.1.0.0.xlsx](../../Proposals/master-data/ActivityPlan.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook ActivityPlan.1.0.0.xlsx](../../Proposals/master-data/ActivityPlan.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityPlan.1.0.0.json](../../Authoring/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityPlan.1.0.0.json](../../Generated/master-data/ActivityPlan.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ActivityPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Example Record ActivityPlan.1.0.0.json](../../Examples/master-data/ActivityPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  

@@ -9,9 +9,10 @@ A UnitOfMeasure configuration allowing to associate preferred units and default 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook UnitOfMeasureConfiguration.1.0.0.xlsx](../../Proposals/reference-data/UnitOfMeasureConfiguration.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook UnitOfMeasureConfiguration.1.0.0.xlsx](../../Proposals/reference-data/UnitOfMeasureConfiguration.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema UnitOfMeasureConfiguration.1.0.0.json](../../Authoring/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasureConfiguration.1.0.0.json](../../Generated/reference-data/UnitOfMeasureConfiguration.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource UnitOfMeasureConfiguration.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/UnitOfMeasureConfiguration.1.0.0.json)
 * Link to &rarr; [Example Record UnitOfMeasureConfiguration.1.0.0.json](../../Examples/reference-data/UnitOfMeasureConfiguration.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)

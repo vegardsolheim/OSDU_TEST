@@ -1106,5 +1106,5 @@ the update example with Wellbore.1.1.0, updated versions are marked in the **Act
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. [Schema Usage Guide Table of Contents](../README.md)
+2. Next Chapter: [Appendix D OSDU Schemas](93-OSDU-Schemas.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)

@@ -9,9 +9,10 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics, OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook FacetRole.1.0.0.xlsx](../../Proposals/reference-data/FacetRole.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook FacetRole.1.0.0.xlsx](../../Proposals/reference-data/FacetRole.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FacetRole.1.0.0.json](../../Authoring/reference-data/FacetRole.1.0.0.json)
 * Link to &rarr; [Generated Schema FacetRole.1.0.0.json](../../Generated/reference-data/FacetRole.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FacetRole.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/FacetRole.1.0.0.json)
 * Link to &rarr; [Example Record FacetRole.1.0.0.json](../../Examples/reference-data/FacetRole.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
