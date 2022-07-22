@@ -3,7 +3,7 @@
 # Appendix B Glossary of Terms
 
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## 4
 
@@ -12,7 +12,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU Seismic) 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry<br>
     &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.2.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## A
 
@@ -127,7 +127,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **AzimuthReferenceType** in group-type reference-data) Description: _The definition of north in a spatial reference survey. A reference table identifying valid north references used in surveying to define angular measurements_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AzimuthReferenceType](../../E-R/reference-data/AzimuthReferenceType.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## B
 
@@ -191,7 +191,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **BoundaryRelationType** in group-type reference-data) Description: _Describes the boundary relation of a body with surrounding stratigraphic units: unconformable, conformable_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--BoundaryRelationType](../../E-R/reference-data/BoundaryRelationType.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## C
 
@@ -346,13 +346,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
   * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.<br>
-    Note 1: for ‘geodetic datum’ and ‘vertical datum’, the object will be the Earth.<br>
-    Note 2: ‘coordinate reference system’ is normally abbreviated to CRS.<br>
-    Note 3: types of CRS distinguished in ISO 19111 are: ‘geodetic CRS’, ‘projected CRS’, ‘vertical CRS’, and ‘engineering CRS’. In the EPSG Dataset ‘geodetic CRS’ is sub-divided into ‘geocentric CRS’, ‘geographic 3D CRS’, and ‘geographic 2D CRS’.
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
-      &rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
+      &rarr; _Schema Usage Guide:_ [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 <a name="Coordinate-Transformation"></a>
 * **Coordinate Transformation**<br>
   (OSDU entity type **CoordinateTransformation** in group-type reference-data) Description: _Used to describe a coordinate operation between two geodetic CRSs. The type is identified by CoordinateTransformationType (used by the system) and Kind facing the end-user. The Code is according to OSDU standard a string, the EPSG standard number is available via the CodeAsNumber property. Description carries EPSG's Remark. AttributionAuthority carries EPSG's DataSource. AliasNames carry the EPSG Alias contents._<br>
@@ -393,7 +390,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **CurveSampleType** in group-type reference-data) Description: _The value type of well log curve samples, e.g. Float, double, string._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--CurveSampleType](../../E-R/reference-data/CurveSampleType.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## D
 
@@ -503,7 +500,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (GeoPoliticalEntityType) Area governed by a Duchy-like related system. Duchy is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## E
 
@@ -565,7 +562,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **ExternalUnitQuantity** in group-type reference-data) Description: _An external unit quantity definition to map to a platform standard UnitQuantity record. An ExternalUnitQuantity record can be seen as an 'alias' for the UnitQuantityID it refers to. Adding NameAliases to UnitQuantity is, however, not recommended because local overrides may be lost when new OSDU updates are shipped._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ExternalUnitQuantity](../../E-R/reference-data/ExternalUnitQuantity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## F
 
@@ -751,7 +748,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Framework**<br>
   A framework is a structure of assumptions, values, principles, and rules that holds together the ideas comprising a broad concept.  In some cases, a framework may be supported by implementation to facilitate adherence to these values, principles and rules; however, the enduring element of the framework are the ideas.
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## G
 
@@ -841,7 +838,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **GridConnectionSetRepresentation** in group-type work-product-component) Description: _A list of cell (and optionally local face) connections in a grid._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--GridConnectionSetRepresentation](../../E-R/work-product-component/GridConnectionSetRepresentation.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## H
 
@@ -870,7 +867,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (ProspectType) Hydrocarbons trapped by a flowing aquifer in reservoir. Hydrodynamic Trap is represented as ProspectType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoProspectContext](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md), [master-data--Prospect](../../E-R/master-data/Prospect.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## I
 
@@ -919,6 +916,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Indexable Element**<br>
   (OSDU entity type **IndexableElement** in group-type reference-data) Description: _IndexableElement follows the RESQML pattern. IndexableElement is used to 1) contain geometry within a representation, 2) attach properties to a representation, 3) identify portions of a representation when expressing a representation identity, and 4) construct a sub-representation from an existing representation. Several specialized indexable elements, e.g., hinge node faces, have been included to add higher order geometry to a grid representation, and are not available for other purposes._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--IndexableElement](../../E-R/reference-data/IndexableElement.1.0.0.md)
+<a name="Indexing"></a>
+* **Indexing**<br>
+  (OSDU) Indexing is a core platform system service, which is driven by the schema definitions. Arrays of objects challenge the indexer; a number of options are available to guide the indexer to deliver good enough support for the expected queries.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services), [Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints)
 <a name="Indian-Reservation"></a>
 * **Indian Reservation**<br>
   (GeoPoliticalEntityType) Area governed by a Indian Reservation-like related system. Indian Reservation is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -948,7 +949,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (BasinType) Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate. Intramontane Wrench Continent-Continent is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## K
 
@@ -968,7 +969,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (GeoPoliticalEntityType) Area governed by a Kingdom-like related system. Kingdom is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## L
 
@@ -1055,7 +1056,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **LogType** in group-type reference-data) Description: _Used to describe the type of logs._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--LogType](../../E-R/reference-data/LogType.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## M
 
@@ -1121,7 +1122,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (GeoPoliticalEntityType) Area governed by a Municipality-like related system. Municipality is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## N
 
@@ -1141,7 +1142,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **NotionalSeismicLine** in group-type work-product-component) Description: _The set of geometries comprising a full seismic transect (referenced through parent-child relationships).  This entity encompasses the concept of a logical processed line.  The parts comprising it cover things like extensions and boundary crossings.  It is largely a data management object to help collect all the geometries pertaining to a transect.  It is not needed for interpretation.  The universal WPC Name property is essential for describing the principal, preferred line name for the full transect._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--NotionalSeismicLine](../../E-R/work-product-component/NotionalSeismicLine.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## O
 
@@ -1149,6 +1150,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **O Auth2 Flow Type**<br>
   (OSDU entity type **OAuth2FlowType** in group-type reference-data) Description: _Flows, or grants, supported within the OAuth 2.0 authorization framework._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--OAuth2FlowType](../../E-R/reference-data/OAuth2FlowType.1.0.0.md)
+<a name="Object-Relationships"></a>
+* **Object Relationships**<br>
+  (OSDU) ODSU represents relationships as string properties holding the target record id:version, where version is optional. The schema is decorated with x-osdu-relationship. <br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators)
 <a name="Objective-Type"></a>
 * **Objective Type**<br>
   (OSDU entity type **ObjectiveType** in group-type reference-data) Description: _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._<br>
@@ -1205,7 +1210,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **OSDURegion** in group-type reference-data) Description: _Used to describe the OSDU regions._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--OSDURegion](../../E-R/reference-data/OSDURegion.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## P
 
@@ -1305,6 +1310,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Permeability Measurement Type**<br>
   (OSDU entity type **PermeabilityMeasurementType** in group-type reference-data) Description: _The kind of permeability measurement applied in, e.g., routine core analysis._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PermeabilityMeasurementType](../../E-R/reference-data/PermeabilityMeasurementType.1.0.0.md)
+<a name="Persistable-Reference"></a>
+* **Persistable Reference**<br>
+  (OSDU) A string-serialized JSON structure, which is a self-contained description of a UnitOfMeasure, CoordinateReferenceSystem, DateTime frame of reference definition. It is used in the meta[] array members. In the platform it is slowly replaced by references to UoM, CRS catalog members (reference data entity types). These in turn hold the persistable reference string once.<br>
+    &rarr; _Schema Usage Guide:_ [4.2.2 FoR in Records](04-FrameOfReference.md#422-for-in-records)   <br>&rarr; _OSDU types/schemas:_ [AbstractPersistableReference](../../E-R/abstract/AbstractPersistableReference.1.0.0.md)
 <a name="Persisted-Collection"></a>
 * **Persisted Collection**<br>
   (OSDU entity type **PersistedCollection** in group-type work-product-component) Description: _A persisted collection of objects ingested in the data platform. The collection can aggregate objects of different nature, including master data, work-product-components and reference data. A PersistedCollection can also contain other PersistedCollection(s)._<br>
@@ -1474,7 +1483,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (OSDU entity type **PumpOpType** in group-type reference-data) Description: _Type of pump operations performed in the operations report_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--PumpOpType](../../E-R/reference-data/PumpOpType.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## Q
 
@@ -1502,7 +1511,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (PPDM) Quantity Class: The kind of units, with the same dimension and same underlying measurement concept, that are used when measuring a property. <br>
     &rarr; _OSDU types/schemas:_ [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## R
 
@@ -1510,6 +1519,9 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Rancheria**<br>
   (GeoPoliticalEntityType) Area governed by a Rancheria-like related system. Rancheria is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="RCA"></a>
+* **RCA**<br>
+  (OSDU) Acronym for [Routine Core Analysis](#Routine-Core-Analysis).
 <a name="Reason"></a>
 * **Reason**<br>
   (PPDM) Reasons reflect why a procedure or activity will be done and are usually captured in advance of the event or activity. 
@@ -1545,6 +1557,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   The definition of a 'link' between two OSDU resources (objects). In the OSDU schema relationships are represented as string properties holding the related resource `id:version`. The schema property is decorated by
   1. A regex pattern constraining the target type.
   2. A custom JSON extension tag `x-osdu-relationship`.
+<a name="Relationships"></a>
+* **Relationships**<br>
+  (OSDU) ODSU represents relationships as string properties holding the target record id:version, where version is optional. The schema is decorated with x-osdu-relationship. <br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators)
 <a name="Representation-Role"></a>
 * **Representation Role**<br>
   (OSDU entity type **RepresentationRole** in group-type reference-data) Description: _A specification of the role, which the representation in context plays. For example: 'Map', 'Pick', 'FaultCenterLine', 'InnerRing', 'OuterRing'._<br>
@@ -1564,7 +1580,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Resource-ID"></a>
 * **Resource ID**<br>
   (OSDU) Also called `id`, the unique, version identifier of a record. The record's system property `id` carries the resource type, see `AbstractSystemProperties`, included by every storable record.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)
+    &rarr; _Schema Usage Guide:_ [6.1.1 Record `id`](06-LifecycleProperties.md#611-record-id)   <br>&rarr; _OSDU types/schemas:_ [AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)
 <a name="Resource-Lifecycle-Status"></a>
 * **Resource Lifecycle Status**<br>
   (OSDU entity type **ResourceLifecycleStatus** in group-type reference-data) Description: _Used to describe the resource lifecycle statuses, where the resource is in the process to ingest and release it._<br>
@@ -1576,7 +1592,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Resource-Type"></a>
 * **Resource Type**<br>
   (OSDU) Also called `ResourceTypeID`, a term referring to a schema kind or schema definition. The record's system property `kind` carries the resource type, see `AbstractSystemProperties`, included by every storable record.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)
+    &rarr; _Schema Usage Guide:_ [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind)   <br>&rarr; _OSDU types/schemas:_ [AbstractSystemProperties](../../E-R/abstract/AbstractSystemProperties.1.0.0.md)
 <a name="Result"></a>
 * **Result**<br>
   (PPDM) A result is the conclusion or end to which any course or condition of things leads, or which is obtained by any process or operation; consequence or effect.All outcomes are results, but not all results are outcomes. 
@@ -1691,12 +1707,16 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Role"></a>
 * **Role**<br>
   (PPDM) A Role is a function assumed or assigned, or part played, by a person or thing in a particular situation. 
+<a name="Routine-Core-Analysis"></a>
+* **Routine Core Analysis**<br>
+  (OSDU) A kind of rock sample analysis containg in the `work-product-component--RockSampleAnalysis`. See also [Rock Sample Analysis](#Rock-Sample-Analysis).<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md)
 <a name="Rural"></a>
 * **Rural**<br>
   (GeoPoliticalEntityType) Area governed by a Rural-like related system. Rural is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## S
 
@@ -1877,6 +1897,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Shire**<br>
   (GeoPoliticalEntityType) Area governed by a Shire-like related system. Shire is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="Side-car"></a>
+* **Side-car**<br>
+  (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A reference value type for Sidewall Cores._<br>
@@ -2003,7 +2027,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **System of Reference**<br>
   A System of Reference may or may not be the System of Record for a transaction, but it is an Operational Data Store or Data Warehouse where other systems are able to get access to that transaction sometime after it has been created.
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## T
 
@@ -2127,7 +2151,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (PPDM) Types are terms used to describe and characterizes a thing or concept. They do not describe methods, procedures or techniques (use METHOD). They may be considered nouns or adjectives.Examples: kind, thing.<br>
     &rarr; _See also_ [kind](#kind).
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## U
 
@@ -2139,7 +2163,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Unit**
   * **Unit**<br>
     (OSDU UnitOfMeasure) The Energistics derived Unit of Measure Standard, the platform standard for units and unit quantities.<br>
-      &rarr; _OSDU types/schemas:_ [reference-data--UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md), [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
+      &rarr; _Schema Usage Guide:_ [4 Frame of Reference](04-FrameOfReference.md#4-frame-of-reference)   <br>&rarr; _OSDU types/schemas:_ [reference-data--UnitOfMeasure](../../E-R/reference-data/UnitOfMeasure.1.0.0.md), [reference-data--UnitQuantity](../../E-R/reference-data/UnitQuantity.1.0.0.md)
   * **Unit**<br>
     (OSDU StratigraphicUnitInterpretation; RockFluidInterpretation; GeobodyInterpretation) Short term for geologic or structural unit, a volume.<br>
       &rarr; _OSDU types/schemas:_ [AbstractGeologicUnitInterpretation](../../E-R/abstract/AbstractGeologicUnitInterpretation.1.0.0.md), [work-product-component--StratigraphicUnitInterpretation](../../E-R/work-product-component/StratigraphicUnitInterpretation.1.0.0.md), [work-product-component--RockFluidUnitInterpretation](../../E-R/work-product-component/RockFluidUnitInterpretation.1.0.0.md), [work-product-component--GeobodyInterpretation](../../E-R/work-product-component/GeobodyInterpretation.1.0.0.md)
@@ -2180,7 +2204,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (GeoPoliticalEntityType) Area governed by a Urban area-like related system. Urban Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## V
 
@@ -2220,6 +2244,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Village**<br>
   (GeoPoliticalEntityType) Area governed by a Village-like related system. Village is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="Virtual-Properties"></a>
+* **Virtual Properties**<br>
+  (OSDU Schema Extension Tag) A JSON structure to disambiguate 'competing' schema properties like locations and names.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.1 `x-osdu-virtual-properties` VirtualProperties](93-OSDU-Schemas.md#appendix-d31-x-osdu-virtual-properties-virtualproperties)
 <a name="Voidage-Group-Interpretation"></a>
 * **Voidage Group Interpretation**<br>
   (OSDU entity type **VoidageGroupInterpretation** in group-type work-product-component) Description: _A group of several reservoir compartments which can be associated to RockFluidOrganisationInterpretations and/or to GeologicUnitOrganizationInterpretations._<br>
@@ -2229,7 +2257,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (GeoPoliticalEntityType) Area governed by a Voivodeship-like related system. Voivodeship is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## W
 
@@ -2385,7 +2413,24 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (BasinType) Pullapart (strike-slip) basin formed at extensional (non-restraining) offset in strike slip fault system at margin between continental and oceanic crustal blocks. Wrench Ocean-Continent is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.0.0.md)
 
-Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [Z](#z) - [Top of Page](#TOC)
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
+
+## X
+
+<a name="x-osdu-indexing"></a>
+* **x-osdu-indexing**<br>
+  (OSDU) Indexing is a core platform system service, which is driven by the schema definitions. Arrays of objects challenge the indexer; a number of options are available to guide the indexer to deliver good enough support for the expected queries.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services), [Appendix D.3.3 `x-osdu-indexing` - Indexing Hints](93-OSDU-Schemas.md#appendix-d33-x-osdu-indexing-indexing-hints)
+<a name="x-osdu-relationship"></a>
+* **x-osdu-relationship**<br>
+  (OSDU Schema Extension Tag) An OSDU JSON schema extension tag, which denotes the expected target entity type in a relationship.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators](93-OSDU-Schemas.md#appendix-d32-x-osdu-relationship-relationship-decorators)
+<a name="x-osdu-virtual-properties"></a>
+* **x-osdu-virtual-properties**<br>
+  (OSDU Schema Extension Tag) A JSON structure to disambiguate 'competing' schema properties like locations and names.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.1 `x-osdu-virtual-properties` VirtualProperties](93-OSDU-Schemas.md#appendix-d31-x-osdu-virtual-properties-virtualproperties)
+
+Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
 ## Z
 

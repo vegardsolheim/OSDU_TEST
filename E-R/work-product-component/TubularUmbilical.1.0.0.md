@@ -9,9 +9,10 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `csv`
-* Link to &rarr; [Proposal workbook TubularUmbilical.1.0.0.xlsx](../../Proposals/work-product-component/TubularUmbilical.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook TubularUmbilical.1.0.0.xlsx](../../Proposals/work-product-component/TubularUmbilical.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema TubularUmbilical.1.0.0.json](../../Authoring/work-product-component/TubularUmbilical.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularUmbilical.1.0.0.json](../../Generated/work-product-component/TubularUmbilical.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularUmbilical.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/TubularUmbilical.1.0.0.json)
 * Link to &rarr; [Example Record TubularUmbilical.1.0.0.json](../../Examples/work-product-component/TubularUmbilical.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

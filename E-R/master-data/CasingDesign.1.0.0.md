@@ -8,9 +8,10 @@ The design of the Casing in a wellbore
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--CasingDesign:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook CasingDesign.1.0.0.xlsx](../../Proposals/master-data/CasingDesign.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook CasingDesign.1.0.0.xlsx](../../Proposals/master-data/CasingDesign.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema CasingDesign.1.0.0.json](../../Authoring/master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Generated Schema CasingDesign.1.0.0.json](../../Generated/master-data/CasingDesign.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource CasingDesign.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/CasingDesign.1.0.0.json)
 * Link to &rarr; [Example Record CasingDesign.1.0.0.json](../../Examples/master-data/CasingDesign.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -1,0 +1,488 @@
+<a name="TOC"></a> Previous Chapter: [Appendix C Proposals](92-Proposals.md)
+
+[[_TOC_]]
+
+# Appendix D OSDU Schemas
+
+## Appendix D.1 Basics
+
+OSDU defines entity type schemas as JSON schemas using JSON schema draft #7 standard (see draft #7 meta schema
+[https://json-schema.org/draft-07/schema](https://json-schema.org/draft-07/schema)). This is **_not_** the latest JSON
+schema standard but widely accepted in, e.g., Open API Specification 3 standards.
+
+### Appendix D.1.1 Known Deviations
+
+JSON schemas declare a global identity  via the `$id` keyword. OSDU schemas come with populated `$id` values, however,
+the urls are not resolvable. Example:
+
+```json
+{
+  "$id": "https://schema.osdu.opengroup.org/json/master-data/Agreement.1.0.0.json"
+}
+```
+
+There is no server at `schema.osdu.opengroup.org` serving the schemas. Instead, OSDU schemas are resolved by the Schema 
+service, see [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services). 
+
+### Appendix D.1.2 Schema Resolution Recommendations
+
+Given the above deviation, here the OSDU platform recommendation:
+
+> 1. **Do not use or rely on `$id`!**
+> 2. **Use** the OSDU's system **Schema Service** to resolve schemas instead (see 
+     [OSDU Schema Service API](https://community.opengroup.org/osdu/platform/system/schema-service/-/blob/master/docs/api/schema_openapi.yaml), 
+      more links in [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services))
+> 3. The Schema service identifies schemas by `kind`, see below and 
+     [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind).
+
+### Appendix D.1.3 Schema Identifier `kind` Limitations
+
+The definition of kind is given in [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind). Generally OSDU uses
+mixed-case notation for `kind` values. However, casing **_is not significant_** for certain services[^1].
+
+Example: the following two example kind values are considered equal to for the downstream platform services like, e.g.,
+Indexing and Search:
+
+```
+osdu:wks:master-data--BHARun:1.0.0
+osdu:wks:master-data--BhaRun:1.0.0
+```
+
+In relationship validation the casing **_is_** significant, e.g., in the `"pattern"` values defining the expected target
+types[^2]. 
+
+It is safe to follow the OSDU naming convention which uses for
+
+1. schema authority lower case, e.g., osdu;
+2. schema source lower case, e.g., wks;
+3. group-type in lower case words, separated by dash (aka. kebab-case)
+4. entity-type name in PascalCase, i.e., each word capitalized. When the entity-type name contains abbreviations, this
+   requires attention and consistent usage because of the potential risk of aliasing with similar spellings like
+   with `osdu:wks:master-data--BHARun:1.0.0` and `osdu:wks:master-data--BhaRun:1.0.0`. OSDU's style is to keep
+   abbreviations capitalized as in `BHARun`, however, there are exceptions.
+
+**Recommendation:**
+
+> **_Avoid schema kinds, which only differ in casing under all circumstances._**
+
+## Appendix D.2 OSDU Schema Design Patterns
+
+The following sections explain aspects of OSDU schema design. 
+
+### Appendix D.2.1 Schema Fragments
+
+Frequently used schema fragments can be defined as separate schema definitions and re-used in many places. This is
+advantageous to standardization and keeps schemas smaller. Such schema fragments are organized under the abstract
+folder; there is no formal group-type. Schema fragments receive their own kind as `osdu:wks:AbstractSomething:1.0.0`,
+which is the schema identifier. References will be resolved during the registration of the _consuming_ schema via
+the `"$ref": "osdu:wks:AbstractSomething:1.0.0"`. During the schema creation phase the references are expressed via 
+relative file paths, both in [Authoring](../../Authoring) and [Generated](../../Generated) folders,
+e.g., `"$ref": "../abstract/AbstractLegalTags.1.0.0.json"`. When the 
+[SchemaRegistrationResources](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu)
+are published on the OSDU Schema Mirror Site, the relative file references are replaced by the formal schema
+fragment `kind`s or identifiers, e.g., `"$ref": "osdu:wks:AbstractLegalTags:1.0.0"`. The _SchemaRegistrationResources_ 
+are JSON payloads ready to be registered with the Schema Service (after replacing the `{{schema-authority}}` variables).
+
+Schema fragments can also be used to create boilerplate class definitions for elements useful outside the host 
+objects. One gode generator is, e.g., [quicktype](https://quicktype.io). An example of such application is the 
+[AbstractPersistableReference](../../E-R/abstract/AbstractPersistableReference.1.0.0.md), which is a schema fragment
+not referenced by any OSDU schemas, however, the string serialized version is used in a number of places as 
+"persistableReference". This schema fragment allows the generation of code to produce such string serializations.
+
+### Appendix D.2.2 Nested Objects
+
+The opposite of re-usable schema fragments are embedded, nested schemas. In this case the proposal can define an object
+once, but it will be copied into the main schema during proposal parsing. This is the indicated pattern for schema
+fragments which only occur once.
+
+Code generators will not create independent class definitions.
+
+Practicalities in context of schema proposal workbooks are described in 
+[Appendix C.9.2 Composition by Nesting](92-Proposals.md#appendix-c92-composition-by-nesting).
+
+### Appendix D.2.3 Side-Car Extensions
+
+OSDU aims to be a cross-domain platform. Some core entities like Well and Wellbore are relevant tom many domains, which
+may want to associate domain specific properties with the entities. 
+
+**Goal 1: "Slim Entities"**
+
+It is OSDU's goal to keep the shared context
+
+* relevant to everybody (=domain independent)
+* unambiguous
+
+**Goal 2: "Agile Domains"**
+
+Domains must be empowered to promote change for the benefit of the domain without impacting
+all other domains. As a consequence schema must be split into,
+
+* a shared context for interoperability, and
+* a bounded, domain specific context for the domain.
+
+**Side-Car Pattern for Schemas**
+
+The shared context is captured by the 'main', domain-independent entities as schema definition - in the analogy the 
+'motorbike'. Bounded context by a domain is added by a side-car schema. The side-car entity extension refers to the
+shared context by `id`. This is illustrated in the following diagram:
+
+![Domain Specific Extensions using Side-Car Schemas](./Illustrations/90-Appendix/DomainSpecificExtensions.png)
+
+The center column shows the shared context. Generic discoverability is provided via
+platform services like Search and GIS.
+
+Domain specific extensions are defined by the domains independently. Such extensions can 
+use domain driven language, which may be ambiguous outside the bounded domain context.
+
+Often domains create their own Domain Data Management Services (DDMS). Such services
+understand the composition of shared and bounded contexts and can shield applications 
+and users from the complexity of the side-car record implementations. This means that 
+the DDMSs can return the combination of the bounded and shared contexts on queries.
+
+**Example WellPlanningWellbore**
+
+An example side-car type documentation is given in
+[`osdu:wks:master-data--WellPlanningWellbore:1.0.0`](../../E-R/master-data/WellPlanningWellbore.1.0.0.md).
+
+The practicalities of defining side-car schemas are discussed in 
+[Appendix C.3 SideCar](92-Proposals.md#appendix-c3-sidecar), the actual schema decoration is discussed below in 
+[Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)
+
+## Appendix D.3 OSDU Extension Tags
+
+JSON standard keywords are extended by OSDU-specific extension decorations following the recommended naming convention
+using an `x-osdu-` prefix. All OSDU decorator keywords are declared as OSDU reference values (FIXED governance) in the 
+[reference-data--OSDUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md).
+
+### Appendix D.3.1 `x-osdu-virtual-properties` VirtualProperties
+
+OSDU schemas are not always yielding 
+1. standard properties like `data.Name`
+2. a single location or area.
+
+To address this application challenge a specific extension `x-osdu-virtual-properties` tag was devised. It consists of a
+`data.VirtualProperties.DefaultName` and `data.VirtualProperties.DefaultLocation` path specification. The specification
+can hold a prioritized list of property names to check for populated values. The first found property value (or object)
+is used.
+
+<details>
+
+<summary markdown="span">Virtual Properties as declared in the Wellbore schema.</summary>
+
+<OsduImportJSON>[master-data--Wellbore:1.1.0, Full record](../../Generated/master-data/Wellbore.1.1.0.json#only.x-osdu-virtual-properties)</OsduImportJSON>
+
+```json
+{
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.ProjectedBottomHoleLocation"
+        },
+        {
+          "path": "data.GeographicBottomHoleLocation"
+        },
+        {
+          "path": "data.SpatialLocation"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.FacilityName"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+1. Wellbore offers three location candidates. `data.ProjectedBottomHoleLocation` prioritized
+   over `data.GeographicBottomHoleLocation` because the associated projected coordinate reference system can be more
+   useful for trajectory computations[^3] than a geographic coordinate reference system. Finally, the
+   generic `data.SpatialLocation` is the ultimate fallback if none of the bottom hole locations are populated.
+2. Wellbore does not carry Name property, instead `data.FacilityName`. This acts as the single source for a default
+   name.
+
+The scope of `x-osdu-virtual-properties` is the schema.
+
+### Appendix D.3.2 `x-osdu-relationship` - Relationship Decorators
+
+Relationships are represented in OSDU Storage records as `string` type values, which are expected to hold the related
+target record `id:version`. The `id` and `version` are the system properties. The version may be left out if the
+relationship directs implicitly to the latest record version. **_Note:_** in case of not-versioned relationships, the
+trailing colon `:` is required and is an indicator for the "latest version".
+
+There are two ways a relationship is declared in OSDU:
+
+1. String properties representing a relationship have a `pattern` property, which allows the validation of records
+   against the schema. The constraints are expressed as a regex pattern following the Storage service's rules and
+   conventions - one of which demands that the `kind`'s entity type name is repeated in the record id after the first
+   colon separator.
+2. String properties representing a relationship are decorated by `x-osdu-relationship`. The value structure is an array
+   defining the target entity type where that is constrained. In most cases the target entity type is well-defined and
+   there is only a single array member specifying the expected target `GroupType` and `EntityType`. Below is a more
+   complicated list. This is the workaround for the lack of object inheritance in the JSON schema. In conventional
+   object-oriented design the relationship would go to the abstraction while the concrete implementations narrow this
+   down to a specific type.
+
+The scope of `x-osdu-relationship` is the tagged string property.
+
+<details>
+
+<summary markdown="span">Multi-target type relationship in AbstractInterpretation schema.</summary>
+
+<OsduImportJSON>[AbstractInterpretation:1.0.0, Full schema fragment](../../Generated/abstract/AbstractInterpretation.1.0.0.json#only.properties.FeatureID.x-osdu-relationship)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "FeatureID": {
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "BoundaryFeature"
+        },
+        {
+          "GroupType": "master-data",
+          "EntityType": "ModelFeature"
+        },
+        {
+          "GroupType": "master-data",
+          "EntityType": "RockVolumeFeature"
+        },
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "LocalBoundaryFeature"
+        },
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "LocalModelFeature"
+        },
+        {
+          "GroupType": "work-product-component",
+          "EntityType": "LocalRockVolumeFeature"
+        }
+      ]
+    }
+  }
+}
+```
+
+</details>
+
+There are cases where a large number of entity types are permitted — the unconstrained part is omitted from the
+structure. An example can be found in [AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md), where 
+the `EntityType` property is omitted and any dataset group-type kinds are permitted:
+
+<details>
+
+<summary markdown="span">Unconstrained <code>EntityType</code> but required <code>"GroupType": "dataset"</code> relationship in AbstractWPCGroupType schema.</summary>
+
+<OsduImportJSON>[AbstractWPCGroupType:1.0.0, Full schema fragment](../../Generated/abstract/AbstractWPCGroupType.1.0.0.json#only.properties.Datasets.items.x-osdu-relationship)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "Datasets": {
+      "items": {
+        "x-osdu-relationship": [
+          {
+            "GroupType": "dataset"
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+</details>
+
+Finally, permitting **_any_** kind ot target entity type is another option in this case the `x-osdu-relationship` value
+is an empty array, meaning there are no constraints. One example is given in the
+
+<details>
+
+<summary markdown="span">Unconstrained relationship in AbstractWorkProductComponent schema.</summary>
+
+<OsduImportJSON>[AbstractWorkProductComponent:1.1.0, Full schema fragment](../../Generated/abstract/AbstractWorkProductComponent.1.1.0.json#only.properties.LineageAssertions.items.properties.ID.x-osdu-relationship)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "LineageAssertions": {
+      "items": {
+        "properties": {
+          "ID": {
+            "x-osdu-relationship": []
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+### Appendix D.3.3 `x-osdu-indexing` - Indexing Hints
+
+OSDU schemas often include arrays of objects. Such structures challenge the indexer. Not all arrays of objects 
+**_must_** be open to queries via the Search service. In such cases the arrays may only be returned as part of the 
+payload. In cases where it is required to query object properties in arrays, extra effort is demanded by the indexer. 
+The schema can provide guidance, what type of indexing is appropriate to balance indexing cost and size versus query 
+sophistication. This is controlled by the `x-osdu-indexing` tag. 
+
+The `x-osdu-indexing` tag value is a JSON object; the only property currently in use is `"type"`. The scope of the tag
+is limited to the array the tag decorates. The query syntax depends on the indexing type. It can have the following
+values (ordered from simple/cheap to sophisticated/costly:
+
+| `x-osdu-indexing` Value | Description                                                                                                                                                                         |
+|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `{"type":"object"}`     | No visibility of array object member properties to queries but the array objects are returned in the Search response payload.                                                       | 
+| `{"type":"flattened"}`  | No conditional expressions involving array properties. See [Elastic Search documentation](https://www.elastic.co/guide/en/elasticsearch/reference/master/flattened.html#flattened). |
+| `{"type":"nested"}`     | Conditional expressions enabled, see [Elastic Search documentation](https://www.elastic.co/guide/en/elasticsearch/reference/master/nested.html#nested).                             |
+
+<details>
+
+<summary markdown="span">Example type flattened, AbstractWorkProductComponent.</summary>
+
+<OsduImportJSON>[Indexing: AbstractWorkProductComponent:1.1.0, Full schema fragment](../../Generated/abstract/AbstractWorkProductComponent.1.1.0.json#only.properties.LineageAssertions)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "LineageAssertions": {
+      "type": "array",
+      "description": "Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array.",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
+      "items": {
+        "type": "object",
+        "title": "LineageAssertion",
+        "description": "Defines relationships with other objects (any kind of Resource) upon which this work product component depends.  The assertion is directed only from the asserting WPC to ancestor objects, not children.  It should not be used to refer to files or artefacts within the WPC -- the association within the WPC is sufficient and Artefacts are actually children of the main WPC file. They should be recorded in the data.Artefacts[] array.",
+        "properties": {
+          "ID": {
+            "type": "string",
+            "description": "The object reference identifying the DIRECT, INDIRECT, REFERENCE dependency.",
+            "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": []
+          },
+          "LineageRelationshipType": {
+            "type": "string",
+            "description": "Used by LineageAssertion to describe the nature of the line of descent of a work product component from a prior Resource, such as DIRECT, INDIRECT, REFERENCE.  It is not for proximity (number of nodes away), it is not to cover all the relationships in a full ontology or graph, and it is not to describe the type of activity that created the asserting WPC.  LineageAssertion does not encompass a full provenance, process history, or activity model.",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-LineageRelationshipType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+            "x-osdu-relationship": [
+              {
+                "GroupType": "reference-data",
+                "EntityType": "LineageRelationshipType"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span">Example type nested, AbstractMaster.</summary>
+
+<OsduImportJSON>[Indexing: AbstractMaster:1.1.0, Full schema fragment](../../Generated/abstract/AbstractMaster.1.1.0.json#only.properties.NameAliases)</OsduImportJSON>
+
+```json
+{
+  "properties": {
+    "NameAliases": {
+      "type": "array",
+      "description": "Alternative names, including historical, by which this master data is/has been known (it should include all the identifiers).",
+      "x-osdu-indexing": {
+        "type": "nested"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractAliasNames.1.0.0.json"
+      }
+    }
+  }
+}
+```
+
+</details>
+
+
+### Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship
+
+This extension tag declares a schema as a 'side-car' extension to a main schema ('motorbike'). The value of the tag is a
+JSON object similar to `x-osdu-relationship`, i.e., consisting of a relationship target definition and a root 'data'
+property name holding the relationship value. 
+
+<details>
+
+<summary markdown="span">Example Side-Car Decoration: WellPlanningWellbore.</summary>
+
+<OsduImportJSON>[Side-car declaration: WellPlanningWellbore:1.1.0, Full schema](../../Generated/master-data/WellPlanningWellbore.1.0.0.json#only.x-osdu-side-car-type-to)</OsduImportJSON>
+
+```json
+{
+  "x-osdu-side-car-type-to": [
+    {
+      "GroupType": "master-data",
+      "EntityType": "Wellbore",
+      "SideCarToPropertyName": "WellboreID"
+    }
+  ]
+}
+```
+
+</details>
+
+For reference, here the documentation for [WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), 
+which indicates the side-car status in the overview:
+
+![SidecarDocumentationExample.png](Illustrations/90-Appendix/SidecarDocumentationExample.png)
+
+
+### Appendix D.3.5 `x-osdu-schema-source` Source
+
+The `x-osdu-schema-source` decorator simply carries the `kind`, for example:
+
+```json
+{
+   "x-osdu-schema-source": "osdu:wks:master-data--Wellbore:1.1.0"
+}
+```
+
+This makes it easy to evaluate the entity type at hand when parsing the JSON schema definition. The tag is located at
+root level. The scope of this value is the schema itself.
+
+### Appendix D.3.6 Other Decorators
+
+A few more decorators are declared and in use. The full list is documented using the 
+[reference-data--OSUJsonExtensions](../../E-R/reference-data/OSDUJsonExtensions.1.0.0.md) catalog. Each of the tags is 
+explained by `data.Description`. The scope of the value is given.
+
+---
+
+## Links
+
+1. Return to the [Beginning of the Chapter](#TOC)
+2. [Schema Usage Guide Table of Contents](../README.md)
+3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
+
+---
+
+Footnotes:
+[^1]: Search issue recorded in the community with [#94](https://community.opengroup.org/osdu/platform/system/search-service/-/issues/94).
+[^2]: Schema [issue #108](https://community.opengroup.org/osdu/platform/system/schema-service/-/issues/108) to enforce checks to avoid casing aliasing.
+[^3]: Projected coordinate reference systems allow the correction of azimuth angles from projected Grid North and True North, which is not possible for geographic CRSs.

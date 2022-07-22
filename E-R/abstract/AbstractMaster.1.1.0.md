@@ -8,9 +8,10 @@ Properties shared with all master-data schema instances.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractMaster:1.1.0`
 * Schema status: PUBLISHED
 * **Migration Guide** [`osdu:wks:AbstractMaster:1.0.0` &rarr; `osdu:wks:AbstractMaster:1.1.0`](../../Guides/MigrationGuides/M12/AbstractMaster.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractMaster.1.1.0.xlsx](../../Proposals/abstract/AbstractMaster.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractMaster.1.1.0.xlsx](../../Proposals/abstract/AbstractMaster.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractMaster.1.1.0.json](../../Authoring/abstract/AbstractMaster.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractMaster.1.1.0.json](../../Generated/abstract/AbstractMaster.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractMaster.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractMaster.1.1.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

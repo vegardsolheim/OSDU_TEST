@@ -9,9 +9,10 @@ A seismic acquisition project is a type of business project that deploys resourc
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0` &rarr; `osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0`](../../Guides/MigrationGuides/M12/SeismicAcquisitionSurvey.1.1.0.md)
-* Link to &rarr; [Proposal workbook SeismicAcquisitionSurvey.1.2.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.2.0.xlsx)
+* Link to &rarr; [Proposal workbook SeismicAcquisitionSurvey.1.2.0.xlsx](../../Proposals/master-data/SeismicAcquisitionSurvey.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicAcquisitionSurvey.1.2.0.json](../../Authoring/master-data/SeismicAcquisitionSurvey.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicAcquisitionSurvey.1.2.0.json](../../Generated/master-data/SeismicAcquisitionSurvey.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicAcquisitionSurvey.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/SeismicAcquisitionSurvey.1.2.0.json)
 * Link to &rarr; [Example Record SeismicAcquisitionSurvey.1.2.0.json](../../Examples/master-data/SeismicAcquisitionSurvey.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)

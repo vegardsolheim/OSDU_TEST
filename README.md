@@ -2,7 +2,11 @@
 
 # Open Subsurface Data Universe JSON Schemas
 
-Used to maintain the OSDU resource type schemas. The sketch below describes the different stages:
+**Looking for something specific?** Try the [Glossary](./Guides/Chapters/91-Glossary.md), which lists terms, entity 
+types and other relevant definitions. The Glossary is part of the [Schema Usage Guide](./Guides/README.md), which is 
+another handy resource.
+
+This site is used to maintain the OSDU resource type schemas. The sketch below describes the different stages:
 ![Schema Generation Cycle](./_doc/_illustrations/SchemaDefinitionSequence.png)
 
 The sequence follows the typical workflow or activity sequence.
@@ -77,6 +81,6 @@ are organized by the milestone number the schema evolution was published.
 
 * In the schema documentation, schema evolution is marked in the header section of entities:
     * **Superseded by** marks a specific schema version as deprecated/obsolete and superseded by a newer schema version.
-      The new schemas version documentation is identified and hyper-linked.
+      The new schema version documentation is identified and hyper-linked.
     * The **Migration Guide** section links the old and new schema versions to migration instructions.
 
