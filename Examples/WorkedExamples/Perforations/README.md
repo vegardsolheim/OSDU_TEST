@@ -6,10 +6,16 @@
 
 Here goes a user story involving the perf job and interval.
 
+## Conceptual Model
+
+![ConceptualModelPerforationJob and PerforationInterval.png](Illustrations/ConceptualModelPerforationJob-Interval.png)
 
 ## PerforationJob
 
 [PerforationJob documentation](../../../E-R/master-data/PerforationJob.1.0.0.md)
+
+The examples included here are partially incomplete - in particular when numbers 1234.5 appear. The same is true for
+reference values, where often the first in the list is picked.
 
 <details>
 
@@ -88,6 +94,9 @@ Here goes a user story involving the perf job and interval.
 ## PerforationInterval
 
 [PerforationInterval documentation](../../../E-R/master-data/PerforationInterval.1.0.0.md)
+
+The examples included here are partially incomplete - in particular when numbers 1234.5 appear. The same is true for
+reference values, where often the first in the list is picked.
 
 <details>
 
