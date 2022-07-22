@@ -8,9 +8,10 @@ A Perforation Job describes an activity performed on a well for the purpose of f
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--PerforationJob:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook PerforationJob.1.0.0.xlsx](../../Proposals/master-data/PerforationJob.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook PerforationJob.1.0.0.xlsx](../../Proposals/master-data/PerforationJob.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema PerforationJob.1.0.0.json](../../Authoring/master-data/PerforationJob.1.0.0.json)
 * Link to &rarr; [Generated Schema PerforationJob.1.0.0.json](../../Generated/master-data/PerforationJob.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PerforationJob.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/PerforationJob.1.0.0.json)
 * Link to &rarr; [Example Record PerforationJob.1.0.0.json](../../Examples/master-data/PerforationJob.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Perforations](../../Examples/WorkedExamples/Perforations/README.md)
  
