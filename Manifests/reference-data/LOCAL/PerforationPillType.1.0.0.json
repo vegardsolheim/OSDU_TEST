@@ -25,14 +25,13 @@
         "NameAlias": [
           {
             "AliasName": "HEC",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:HEC:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "HEC (Hydroxyethyl Cellulose)",
         "Code": "HydroxyethylCellulose",
-        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.",
+        "CommitDate": "2022-07-22T13:28:50+02:00"
       }
     },
     {
@@ -59,14 +58,13 @@
         "NameAlias": [
           {
             "AliasName": "CaCO3",
-            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:CaCO3:",
-            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:Abbreviation:"
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:"
           }
         ],
         "Description": "CaCO3 (Calcium Carbonate)",
         "Code": "CalciumCarbonate",
-        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.",
+        "CommitDate": "2022-07-22T13:28:50+02:00"
       }
     },
     {

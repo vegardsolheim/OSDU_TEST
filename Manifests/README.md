@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-07-19T08:22:03+00:00 UTC**
+**Youngest commit date for all manifests: 2022-07-22T11:28:50+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -143,7 +143,7 @@ There are some interdependencies between different reference value types, which 
 |PerforationIntervalReason:1.0.0|OPEN|Authoring|7|`ce633bb8`|Committed|&rarr; [PerforationIntervalReason.1.0.0.xlsx](../Authoring/PerforationIntervalReason.1.0.0.xlsx)|&rarr; [PerforationIntervalReason.1.0.0.json](reference-data/OPEN/PerforationIntervalReason.1.0.0.json) [133]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationIntervalType:1.0.0|OPEN|Authoring|6|`ce633bb8`|Committed|&rarr; [PerforationIntervalType.1.0.0.xlsx](../Authoring/PerforationIntervalType.1.0.0.xlsx)|&rarr; [PerforationIntervalType.1.0.0.json](reference-data/OPEN/PerforationIntervalType.1.0.0.json) [134]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
 |PerforationIntervalWLSize:1.0.0|OPEN|Authoring|9|`ce633bb8`|Committed|&rarr; [PerforationIntervalWLSize.1.0.0.xlsx](../Authoring/PerforationIntervalWLSize.1.0.0.xlsx)|&rarr; [PerforationIntervalWLSize.1.0.0.json](reference-data/OPEN/PerforationIntervalWLSize.1.0.0.json) [135]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
-|PerforationPillType:1.0.0|LOCAL|Authoring|3|`ce633bb8`|Committed|&rarr; [PerforationPillType.1.0.0.xlsx](../Authoring/PerforationPillType.1.0.0.xlsx)|&rarr; [PerforationPillType.1.0.0.json](reference-data/LOCAL/PerforationPillType.1.0.0.json) [136]|<tt>2022&#8209;07&#8209;15T11:22:17</tt>|
+|PerforationPillType:1.0.0|LOCAL|Authoring|3|`f11fb2c9`|Committed|&rarr; [PerforationPillType.1.0.0.xlsx](../Authoring/PerforationPillType.1.0.0.xlsx)|&rarr; [PerforationPillType.1.0.0.json](reference-data/LOCAL/PerforationPillType.1.0.0.json) [136]|<tt>2022&#8209;07&#8209;22T11:28:50</tt>|
 |PermeabilityMeasurementType:1.0.0|OPEN|Published|3|`c5c4b73e`|Committed|&rarr; [PermeabilityMeasurementType.1.0.0.xlsx](../Published/PermeabilityMeasurementType.1.0.0.xlsx)|&rarr; [PermeabilityMeasurementType.1.0.0.json](reference-data/OPEN/PermeabilityMeasurementType.1.0.0.json) [137]|<tt>2022&#8209;05&#8209;19T13:16:22</tt>|
 |PersonnelOrganisationRole:1.0.0|FIXED|Published|5|`f5dc1f98`|Committed|&rarr; [PersonnelOrganisationRole.1.0.0.xlsx](../Published/PersonnelOrganisationRole.1.0.0.xlsx)|&rarr; [PersonnelOrganisationRole.1.0.0.json](reference-data/FIXED/PersonnelOrganisationRole.1.0.0.json) [138]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
 |PersonnelServiceType:1.0.0|FIXED|Published|13|`f5dc1f98`|Committed|&rarr; [PersonnelServiceType.1.0.0.xlsx](../Published/PersonnelServiceType.1.0.0.xlsx)|&rarr; [PersonnelServiceType.1.0.0.json](reference-data/FIXED/PersonnelServiceType.1.0.0.json) [139]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
