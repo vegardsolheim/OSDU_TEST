@@ -826,7 +826,7 @@ class Report(object):
                       '\n'.join(superseded_lines), '', Constants.BACK_TO_TOC])
 
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
+        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
