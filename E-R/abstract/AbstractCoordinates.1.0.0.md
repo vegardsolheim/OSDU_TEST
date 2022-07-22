@@ -9,6 +9,7 @@ A geographic position on the surface of the earth.
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractCoordinates.1.0.0.json](../../Authoring/abstract/AbstractCoordinates.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCoordinates.1.0.0.json](../../Generated/abstract/AbstractCoordinates.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractCoordinates.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractCoordinates.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

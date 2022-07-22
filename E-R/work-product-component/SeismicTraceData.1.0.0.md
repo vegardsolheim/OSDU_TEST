@@ -13,6 +13,7 @@ A single logical dataset containing seismic samples.
 * **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.0.0.json](../../Examples/work-product-component/SeismicTraceData.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  

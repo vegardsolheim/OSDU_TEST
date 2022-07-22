@@ -11,6 +11,7 @@ A representation of the surface positions for each subsurface node in a set of p
 * Supported formats: `P6/11`, `csv`
 * Link to &rarr; [Authoring Schema SeismicBinGrid.1.0.0.json](../../Authoring/work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicBinGrid.1.0.0.json](../../Generated/work-product-component/SeismicBinGrid.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicBinGrid.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicBinGrid.1.0.0.json)
 * Link to &rarr; [Example Record SeismicBinGrid.1.0.0.json](../../Examples/work-product-component/SeismicBinGrid.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

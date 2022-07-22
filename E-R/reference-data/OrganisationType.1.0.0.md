@@ -11,6 +11,7 @@ A general category of an enterprise,  government or other industrial group.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema OrganisationType.1.0.0.json](../../Authoring/reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Generated Schema OrganisationType.1.0.0.json](../../Generated/reference-data/OrganisationType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource OrganisationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/OrganisationType.1.0.0.json)
 * Link to &rarr; [Example Record OrganisationType.1.0.0.json](../../Examples/reference-data/OrganisationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

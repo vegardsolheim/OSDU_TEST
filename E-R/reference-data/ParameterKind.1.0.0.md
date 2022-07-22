@@ -9,9 +9,10 @@ ParameterKind describes the value type of the parameter. Known values are intege
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook ParameterKind.1.0.0.xlsx](../../Proposals/reference-data/ParameterKind.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook ParameterKind.1.0.0.xlsx](../../Proposals/reference-data/ParameterKind.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ParameterKind.1.0.0.json](../../Authoring/reference-data/ParameterKind.1.0.0.json)
 * Link to &rarr; [Generated Schema ParameterKind.1.0.0.json](../../Generated/reference-data/ParameterKind.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ParameterKind.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ParameterKind.1.0.0.json)
 * Link to &rarr; [Example Record ParameterKind.1.0.0.json](../../Examples/reference-data/ParameterKind.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

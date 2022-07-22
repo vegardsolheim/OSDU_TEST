@@ -9,9 +9,10 @@ The type of drilling activity classes
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook DrillingActivityClassType.1.0.0.xlsx](../../Proposals/reference-data/DrillingActivityClassType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook DrillingActivityClassType.1.0.0.xlsx](../../Proposals/reference-data/DrillingActivityClassType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema DrillingActivityClassType.1.0.0.json](../../Authoring/reference-data/DrillingActivityClassType.1.0.0.json)
 * Link to &rarr; [Generated Schema DrillingActivityClassType.1.0.0.json](../../Generated/reference-data/DrillingActivityClassType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DrillingActivityClassType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DrillingActivityClassType.1.0.0.json)
 * Link to &rarr; [Example Record DrillingActivityClassType.1.0.0.json](../../Examples/reference-data/DrillingActivityClassType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

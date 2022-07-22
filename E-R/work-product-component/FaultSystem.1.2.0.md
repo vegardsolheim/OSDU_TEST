@@ -9,9 +9,10 @@ A set of picked faults. In the earth modeling domain this entity corresponds to 
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:work-product-component--FaultSystem:1.1.0` &rarr; `osdu:wks:work-product-component--FaultSystem:1.2.0`](../../Guides/MigrationGuides/M13/FaultSystem.1.1.0.md)
-* Link to &rarr; [Proposal workbook FaultSystem.1.2.0.xlsx](../../Proposals/work-product-component/FaultSystem.1.2.0.xlsx)
+* Link to &rarr; [Proposal workbook FaultSystem.1.2.0.xlsx](../../Proposals/work-product-component/FaultSystem.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FaultSystem.1.2.0.json](../../Authoring/work-product-component/FaultSystem.1.2.0.json)
 * Link to &rarr; [Generated Schema FaultSystem.1.2.0.json](../../Generated/work-product-component/FaultSystem.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource FaultSystem.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/FaultSystem.1.2.0.json)
 * Link to &rarr; [Example Record FaultSystem.1.2.0.json](../../Examples/work-product-component/FaultSystem.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -7,9 +7,10 @@
 A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoContext and then aggregated by GeoContexts properties.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractGeoProspectContext:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractGeoProspectContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoProspectContext.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractGeoProspectContext.1.0.0.xlsx](../../Proposals/abstract/AbstractGeoProspectContext.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractGeoProspectContext.1.0.0.json](../../Authoring/abstract/AbstractGeoProspectContext.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractGeoProspectContext.1.0.0.json](../../Generated/abstract/AbstractGeoProspectContext.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractGeoProspectContext.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractGeoProspectContext.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
