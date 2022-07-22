@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--PerforationJob:PerforationSampleJobID",
+  "id": "partition-id:master-data--PerforationJob:PerforationSampleJobID",
   "kind": "osdu:wks:master-data--PerforationJob:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "VerticalMeasurement.VerticalMeasurement",
         "ReservoirTVD",
@@ -49,7 +49,7 @@
       "kind": "Unit",
       "name": "degC",
       "persistableReference": "{\"abcd\":{\"a\":273.15,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"degC\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:degC:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:degC:",
       "propertyNames": [
         "BottomholeTemperature"
       ]
@@ -58,7 +58,7 @@
       "kind": "Unit",
       "name": "psi",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
         "SurfacePressureInitial",
         "ReservoirPressureEstimated",
@@ -71,7 +71,7 @@
       "kind": "Unit",
       "name": "lbm/gal[US]",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.45359237,\"c\":0.003785411784,\"d\":0.0},\"symbol\":\"lbm/gal[US]\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:lbm%2Fgal%5BUS%5D:",
       "propertyNames": [
         "AnnulusFluidDensity"
       ]
@@ -80,7 +80,7 @@
       "kind": "Unit",
       "name": "m3/s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3%2Fs:",
       "propertyNames": [
         "AfterPillFluidLossRate",
         "PostJobFluidLossRate"
@@ -90,7 +90,7 @@
       "kind": "Unit",
       "name": "bbl",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":0.158987294928,\"c\":1.0,\"d\":0.0},\"symbol\":\"bbl\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:bbl:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:bbl:",
       "propertyNames": [
         "PillVolume"
       ]
@@ -99,26 +99,26 @@
       "kind": "Unit",
       "name": "1/m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"1/m\",\"baseMeasurement\":{\"ancestry\":\"1/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1%2Fm:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:1%2Fm:",
       "propertyNames": [
         "ShotDensityAverage"
       ]
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "NameAliases": [],
     "GeoContexts": [],
     "VersionCreationReason": "Example VersionCreationReason",
-    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "WellboreID": "partition-id:master-data--Wellbore:8816:",
     "Name": "My PerfJob",
     "VerticalMeasurement": {
@@ -128,11 +128,11 @@
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
     },
-    "WellboreTubularID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "ContractorID": "namespace:master-data--Organisation:Halliburton:",
+    "WellboreTubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ContractorID": "partition-id:master-data--Organisation:Halliburton:",
     "ContractorSupervisor": "Joe Bloggs",
-    "MethodID": "namespace:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet:",
-    "ConveyedMethodID": "namespace:reference-data--PerforationConveyedMethod:ElecLine:",
+    "MethodID": "partition-id:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet:",
+    "ConveyedMethodID": "partition-id:reference-data--PerforationConveyedMethod:ElecLine:",
     "IsTractorUsed": true,
     "JobStartDateTime": "2022-04-18",
     "JobEndDateTime": "2022-04-19",
@@ -141,7 +141,7 @@
     "ReservoirTVD": 4500.0,
     "ReservoirPressureEstimated": 2300.0,
     "AnticipatedReservoirPressure": 2500.0,
-    "AnnulusFluidTypeID": "namespace:reference-data--AnnularFluidType:Mud:",
+    "AnnulusFluidTypeID": "partition-id:reference-data--AnnularFluidType:Mud:",
     "AnnulusFluidDensity": 9.8,
     "AnnulusFluidTopTVD": 200.0,
     "Underbalanced": false,
@@ -151,9 +151,9 @@
     "AfterPillFluidLossRate": 0.0001,
     "PostJobFluidLossRate": 0.0001,
     "PillVolume": 10.0,
-    "PillTypeID": "namespace:reference-data--PerforationPillType:HydroxyethylCellulose:",
+    "PillTypeID": "partition-id:reference-data--PerforationPillType:HydroxyethylCellulose:",
     "ReferenceLogDate": "2020-02-13T09:13:15.55Z",
-    "ReferenceLogID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ReferenceLogID": "partition-id:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ReferenceLogDescription": "Example Reference Log Description",
     "PerfJobMDTop": 2312.0,
     "PerfJobMDBase": 2339.0,
@@ -162,7 +162,7 @@
     "NoIntervals": 2,
     "TotalShots": 10,
     "ShotDensityAverage": 2,
-    "CentralizationMethodID": "namespace:reference-data--PerforationCentralizationMethodType:None:",
+    "CentralizationMethodID": "partition-id:reference-data--PerforationCentralizationMethodType:None:",
     "Comment": "Example Job Comments",
     "SpatialLocation": {
       "AsIngestedCoordinates": {

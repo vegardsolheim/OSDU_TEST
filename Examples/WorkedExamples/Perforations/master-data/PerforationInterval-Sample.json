@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--PerforationInterval:PerforationIntervalSampleID",
+  "id": "partition-id:master-data--PerforationInterval:PerforationIntervalSampleID",
   "kind": "osdu:wks:master-data--PerforationInterval:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "VerticalMeasurement.VerticalMeasurement",
         "IntervalTopMD",
@@ -64,7 +64,7 @@
       "kind": "Unit",
       "name": "1/m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"1/m\",\"baseMeasurement\":{\"ancestry\":\"1/L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:1%2Fm:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:1%2Fm:",
       "propertyNames": [
         "ShotDensity"
       ]
@@ -73,7 +73,7 @@
       "kind": "Unit",
       "name": "degC",
       "persistableReference": "{\"abcd\":{\"a\":273.15,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"degC\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:degC:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:degC:",
       "propertyNames": [
         "ReservoirTemperature"
       ]
@@ -82,7 +82,7 @@
       "kind": "Unit",
       "name": "psi",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":4.4482216152605,\"c\":0.00064516,\"d\":0.0},\"symbol\":\"psi\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:psi:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:psi:",
       "propertyNames": [
         "DuringPerfGaugePressure",
         "InitialSurfPressure",
@@ -95,7 +95,7 @@
       "kind": "Unit",
       "name": "m3/s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3%2Fs:",
       "propertyNames": [
         "FluidLossBeforeRate",
         "FluidLossAfterRate"
@@ -103,26 +103,26 @@
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "NameAliases": [],
     "GeoContexts": [],
     "VersionCreationReason": "Example VersionCreationReason",
-    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "My PerfInterval",
     "WellboreID": "partition-id:master-data--Wellbore:8816:",
-    "PerforationJobID": "namespace:master-data--PerforationJob:PerforationSampleJobID:",
+    "PerforationJobID": "partition-id:master-data--PerforationJob:PerforationSampleJobID:",
     "SequenceNumber": 2,
     "ClusterRefNo": 12345.6,
     "IntervalDateTime": "2020-02-13T09:13:15.55Z",
-    "IntervalTypeID": "namespace:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet:",
+    "IntervalTypeID": "partition-id:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet:",
     "VerticalMeasurement": {
       "VerticalMeasurement": 42.51,
       "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
@@ -133,20 +133,20 @@
     "IntervalTopMD": 2312.0,
     "IntervalBaseMD": 2317.0,
     "IntervalLength": 5,
-    "WirelineDiameterTypeID": "namespace:reference-data--PerforationIntervalWLSize:0.082:",
-    "IntervalReasonTypeID": "namespace:reference-data--PerforationIntervalReason:CementSqueeze:",
+    "WirelineDiameterTypeID": "partition-id:reference-data--PerforationIntervalWLSize:0.082:",
+    "IntervalReasonTypeID": "partition-id:reference-data--PerforationIntervalReason:CementSqueeze:",
     "GunDiameter": 1.0,
-    "GunCarrierManufacturerID": "namespace:master-data--Organisation:ACME:",
-    "GunCarrierTypeID": "namespace:reference-data--PerforationGunCarrierType:HollowCarrier:",
-    "GunCarrierModelID": "namespace:reference-data--PerforationGunCarrierModel:38C-CleanPACK-HMX-HSD:",
-    "GunCarrierCategoryTypeID": "namespace:reference-data--PerforationGunCarrierCategory:Retrievable:",
-    "GunCarrierPhasing": "namespace:reference-data--PerforationGunPhasingType:20-deg:",
-    "GunFiringHeadTypeID": "namespace:reference-data--PerforationGunFiringHeadType:Hydraulic:",
-    "GunMetallurgyTypeID": "namespace:reference-data--PerforationGunMetallurgyType:JST110Q:",
-    "ChargeManufacturerID": "namespace:master-data--Organisation:ACME:",
-    "ChargeTypeID": "namespace:reference-data--PerforationGunChargeType:ResearchDepartmentCompositionX:",
-    "ChargeShapeID": "namespace:reference-data--PerforationGunChargeShape:DeepPenetrating:",
-    "ChargeSize": "namespace:reference-data--PerforationGunChargeSize:1:",
+    "GunCarrierManufacturerID": "partition-id:master-data--Organisation:ACME:",
+    "GunCarrierTypeID": "partition-id:reference-data--PerforationGunCarrierType:HollowCarrier:",
+    "GunCarrierModelID": "partition-id:reference-data--PerforationGunCarrierModel:38C-CleanPACK-HMX-HSD:",
+    "GunCarrierCategoryTypeID": "partition-id:reference-data--PerforationGunCarrierCategory:Retrievable:",
+    "GunCarrierPhasing": "partition-id:reference-data--PerforationGunPhasingType:20-deg:",
+    "GunFiringHeadTypeID": "partition-id:reference-data--PerforationGunFiringHeadType:Hydraulic:",
+    "GunMetallurgyTypeID": "partition-id:reference-data--PerforationGunMetallurgyType:JST110Q:",
+    "ChargeManufacturerID": "partition-id:master-data--Organisation:ACME:",
+    "ChargeTypeID": "partition-id:reference-data--PerforationGunChargeType:ResearchDepartmentCompositionX:",
+    "ChargeShapeID": "partition-id:reference-data--PerforationGunChargeShape:DeepPenetrating:",
+    "ChargeSize": "partition-id:reference-data--PerforationGunChargeSize:1:",
     "GunSwellDiameter": 1.2,
     "ShotDensity": 2,
     "EntranceHoleDiameter": 7.5,
@@ -159,7 +159,7 @@
     "FluidBeforeMD": 12345.6,
     "FluidAfterMD": 12345.6,
     "GaugeMD": 12345.6,
-    "BHPressureTypeID": "namespace:reference-data--BottomHolePressureType:Gauge:",
+    "BHPressureTypeID": "partition-id:reference-data--BottomHolePressureType:Gauge:",
     "DuringPerfGaugePressure": 12345.6,
     "InitialSurfPressure": 1000.0,
     "FinalSurfPressure": 1200.0,
