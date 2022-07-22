@@ -60,6 +60,12 @@
     "LastCommitDate": "2021-02-08T21:37:48-05:00"
   },
   {
+    "kind": "reference-data--AnnularFluidType:1.0.0",
+    "Key": "AnnularFluidType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/AnnularFluidType.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
     "kind": "reference-data--ArtefactRole:1.0.0",
     "Key": "ArtefactRole.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ArtefactRole.1.0.0.json",
@@ -112,6 +118,12 @@
     "Key": "BitType.1.0.1",
     "FileName": "Manifests/reference-data/FIXED/BitType.1.0.1.json",
     "LastCommitDate": "2022-07-11T12:48:46+02:00"
+  },
+  {
+    "kind": "reference-data--BottomHolePressureType:1.0.0",
+    "Key": "BottomHolePressureType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/BottomHolePressureType.1.0.0.json",
+    "LastCommitDate": "2022-07-10T12:53:25+02:00"
   },
   {
     "kind": "reference-data--BoundaryRelationType:1.0.0",
@@ -718,6 +730,96 @@
     "Key": "ParameterType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/ParameterType.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--PerforationCentralizationMethodType:1.0.0",
+    "Key": "PerforationCentralizationMethodType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationCentralizationMethodType.1.0.0.json",
+    "LastCommitDate": "2022-07-10T12:53:25+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationConveyedMethod:1.0.0",
+    "Key": "PerforationConveyedMethod.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationConveyedMethod.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunCarrierCategory:1.0.0",
+    "Key": "PerforationGunCarrierCategory.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PerforationGunCarrierCategory.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunCarrierModel:1.0.0",
+    "Key": "PerforationGunCarrierModel.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/PerforationGunCarrierModel.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunCarrierType:1.0.0",
+    "Key": "PerforationGunCarrierType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/PerforationGunCarrierType.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunChargeShape:1.0.0",
+    "Key": "PerforationGunChargeShape.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunChargeShape.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunChargeSize:1.0.0",
+    "Key": "PerforationGunChargeSize.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunChargeSize.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunChargeType:1.0.0",
+    "Key": "PerforationGunChargeType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunChargeType.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunFiringHeadType:1.0.0",
+    "Key": "PerforationGunFiringHeadType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunFiringHeadType.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunMetallurgyType:1.0.0",
+    "Key": "PerforationGunMetallurgyType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunMetallurgyType.1.0.0.json",
+    "LastCommitDate": "2022-07-10T12:53:25+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationGunPhasingType:1.0.0",
+    "Key": "PerforationGunPhasingType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationGunPhasingType.1.0.0.json",
+    "LastCommitDate": "2022-07-19T10:22:03+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationIntervalReason:1.0.0",
+    "Key": "PerforationIntervalReason.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationIntervalReason.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationIntervalType:1.0.0",
+    "Key": "PerforationIntervalType.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationIntervalType.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationIntervalWLSize:1.0.0",
+    "Key": "PerforationIntervalWLSize.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/PerforationIntervalWLSize.1.0.0.json",
+    "LastCommitDate": "2022-07-15T13:22:17+02:00"
+  },
+  {
+    "kind": "reference-data--PerforationPillType:1.0.0",
+    "Key": "PerforationPillType.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/PerforationPillType.1.0.0.json",
+    "LastCommitDate": "2022-07-22T13:28:50+02:00"
   },
   {
     "kind": "reference-data--PermeabilityMeasurementType:1.0.0",

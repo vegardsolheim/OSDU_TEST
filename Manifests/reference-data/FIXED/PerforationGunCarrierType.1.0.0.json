@@ -1,0 +1,64 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierType:HollowCarrier",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HollowCarrier",
+        "NameAlias": [
+          {
+            "AliasName": "HollowCarrier"
+          }
+        ],
+        "Description": "HollowCarrier",
+        "Code": "HollowCarrier",
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierType:Exposed-Strip",
+      "kind": "osdu:wks:reference-data--PerforationGunCarrierType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Exposed (Strip)",
+        "Description": "Exposed (Strip)",
+        "Code": "Exposed-Strip",
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
+      }
+    }
+  ]
+}
