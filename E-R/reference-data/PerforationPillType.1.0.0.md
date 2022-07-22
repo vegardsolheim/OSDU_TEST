@@ -102,11 +102,11 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|CaCO3|AliasNameType:CaCO3:|StandardsOrganisation:Abbreviation:|CaCO3 (Calcium Carbonate)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|HEC|AliasNameType:HEC:|StandardsOrganisation:Abbreviation:|HEC (Hydroxyethyl Cellulose)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|SizedSalt|SizedSalt|Sized Salt|None|None|None|Sized Salt|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|`id` with prefix `namespace:reference-data--PerforationPillType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CalciumCarbonate|CalciumCarbonate|CaCO3 (Calcium Carbonate)|CaCO3|AliasNameType:Abbreviation:|CaCO3 (Calcium Carbonate)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.|2022-07-22T13:28:50+02:00|
+|HydroxyethylCellulose|HydroxyethylCellulose|HEC (Hydroxyethyl Cellulose)|HEC|AliasNameType:Abbreviation:|HEC (Hydroxyethyl Cellulose)|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.|2022-07-22T13:28:50+02:00|
+|SizedSalt|SizedSalt|Sized Salt|None|None|Sized Salt|Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
 
 
  
