@@ -76,6 +76,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Anisotropy Type**<br>
   (OSDU entity type **AnisotropyType** in group-type reference-data) Description: _Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HTI, TTI, Orthorhombic._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--AnisotropyType](../../E-R/reference-data/AnisotropyType.1.0.0.md)
+<a name="Annular-Fluid-Type"></a>
+* **Annular Fluid Type**<br>
+  (OSDU entity type **AnnularFluidType** in group-type reference-data) Description: _Type of fluid in wellbore at time of perforation job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AnnularFluidType](../../E-R/reference-data/AnnularFluidType.1.0.0.md)
 <a name="Anticline"></a>
 * **Anticline**<br>
   (ProspectType) Reservoir is convex-upward sequence of porous rocks capped by a seal (impermeable rock). Anticline is represented as ProspectType in OSDU.<br>
@@ -174,6 +178,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Borehole"></a>
 * **Borehole**<br>
   (Wellbore) Borehole is a subset of Wellbore. Borehole is represented as Wellbore in OSDU.
+<a name="Bottom-Hole-Pressure-Type"></a>
+* **Bottom Hole Pressure Type**<br>
+  (OSDU entity type **BottomHolePressureType** in group-type reference-data) Description: _The Method used to calculate or measure bottomhole pressure during perforation job._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--BottomHolePressureType](../../E-R/reference-data/BottomHolePressureType.1.0.0.md)
 <a name="Boundary-Feature"></a>
 * **Boundary Feature**<br>
   (OSDU entity type **BoundaryFeature** in group-type master-data) Description: _An interface between two geological objects, such as horizons and faults. It is a surface object._<br>
@@ -1226,6 +1234,74 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Passive Margin**<br>
   (BasinType) Shallow to deep marine sediments deposited on trailing continental margin, across transition from extended continental to newer oceanic crust. Passive Margin is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.0.0.md)
+<a name="Perforation-Centralization-Method-Type"></a>
+* **Perforation Centralization Method Type**<br>
+  (OSDU entity type **PerforationCentralizationMethodType** in group-type reference-data) Description: _The Perforating Gun Centralization Method Type used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationCentralizationMethodType](../../E-R/reference-data/PerforationCentralizationMethodType.1.0.0.md)
+<a name="Perforation-Conveyed-Method"></a>
+* **Perforation Conveyed Method**<br>
+  (OSDU entity type **PerforationConveyedMethod** in group-type reference-data) Description: _Equipment type used to run perforation equipment downhole._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationConveyedMethod](../../E-R/reference-data/PerforationConveyedMethod.1.0.0.md)
+<a name="Perforation-Gun-Carrier-Category"></a>
+* **Perforation Gun Carrier Category**<br>
+  (OSDU entity type **PerforationGunCarrierCategory** in group-type reference-data) Description: _The Perforating Gun Category used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunCarrierCategory](../../E-R/reference-data/PerforationGunCarrierCategory.1.0.0.md)
+<a name="Perforation-Gun-Carrier-Model"></a>
+* **Perforation Gun Carrier Model**<br>
+  (OSDU entity type **PerforationGunCarrierModel** in group-type reference-data) Description: _The Perforating Gun Carrier Model used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunCarrierModel](../../E-R/reference-data/PerforationGunCarrierModel.1.0.0.md)
+<a name="Perforation-Gun-Carrier-Type"></a>
+* **Perforation Gun Carrier Type**<br>
+  (OSDU entity type **PerforationGunCarrierType** in group-type reference-data) Description: _The Perforating Gun Carrier Type  used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunCarrierType](../../E-R/reference-data/PerforationGunCarrierType.1.0.0.md)
+<a name="Perforation-Gun-Charge-Shape"></a>
+* **Perforation Gun Charge Shape**<br>
+  (OSDU entity type **PerforationGunChargeShape** in group-type reference-data) Description: _The Perforating Gun Charge Shape used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunChargeShape](../../E-R/reference-data/PerforationGunChargeShape.1.0.0.md)
+<a name="Perforation-Gun-Charge-Size"></a>
+* **Perforation Gun Charge Size**<br>
+  (OSDU entity type **PerforationGunChargeSize** in group-type reference-data) Description: _The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always measured in grams (g = 0.001 kg)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunChargeSize](../../E-R/reference-data/PerforationGunChargeSize.1.0.0.md)
+<a name="Perforation-Gun-Charge-Type"></a>
+* **Perforation Gun Charge Type**<br>
+  (OSDU entity type **PerforationGunChargeType** in group-type reference-data) Description: _The Perforating Gun Charge Type used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunChargeType](../../E-R/reference-data/PerforationGunChargeType.1.0.0.md)
+<a name="Perforation-Gun-Firing-Head-Type"></a>
+* **Perforation Gun Firing Head Type**<br>
+  (OSDU entity type **PerforationGunFiringHeadType** in group-type reference-data) Description: _The Perforating Gun Firing Head Type used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunFiringHeadType](../../E-R/reference-data/PerforationGunFiringHeadType.1.0.0.md)
+<a name="Perforation-Gun-Metallurgy-Type"></a>
+* **Perforation Gun Metallurgy Type**<br>
+  (OSDU entity type **PerforationGunMetallurgyType** in group-type reference-data) Description: _The Perforating Gun Metallurgy Type used in a perforation interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunMetallurgyType](../../E-R/reference-data/PerforationGunMetallurgyType.1.0.0.md)
+<a name="Perforation-Gun-Phasing-Type"></a>
+* **Perforation Gun Phasing Type**<br>
+  (OSDU entity type **PerforationGunPhasingType** in group-type reference-data) Description: _The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationGunPhasingType](../../E-R/reference-data/PerforationGunPhasingType.1.0.0.md)
+<a name="Perforation-Interval"></a>
+* **Perforation Interval**<br>
+  (OSDU entity type **PerforationInterval** in group-type master-data) Description: _A Perforation Interval is associated to a Perforation Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to produce Openings. An interval should be created for each Gun suite fired. A interval should also be created for a specific Tubing Punch firing also._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--PerforationInterval](../../E-R/master-data/PerforationInterval.1.0.0.md)
+<a name="Perforation-Interval-Reason"></a>
+* **Perforation Interval Reason**<br>
+  (OSDU entity type **PerforationIntervalReason** in group-type reference-data) Description: _Reason why the perforation interval was constructed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationIntervalReason](../../E-R/reference-data/PerforationIntervalReason.1.0.0.md)
+<a name="Perforation-Interval-Type"></a>
+* **Perforation Interval Type**<br>
+  (OSDU entity type **PerforationIntervalType** in group-type reference-data) Description: _The method type used during the perforation of an interval._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationIntervalType](../../E-R/reference-data/PerforationIntervalType.1.0.0.md)
+<a name="Perforation-Interval-WL-Size"></a>
+* **Perforation Interval WL Size**<br>
+  (OSDU entity type **PerforationIntervalWLSize** in group-type reference-data) Description: _Wireline Diameter as string value, always measured in inches  (=0.0254 m)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationIntervalWLSize](../../E-R/reference-data/PerforationIntervalWLSize.1.0.0.md)
+<a name="Perforation-Job"></a>
+* **Perforation Job**<br>
+  (OSDU entity type **PerforationJob** in group-type master-data) Description: _A Perforation Job describes an activity performed on a well for the purpose of firing perforation guns or puncher inside Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job would not result in creation of Wellbore Openings as these are temporary to better seal that interval._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--PerforationJob](../../E-R/master-data/PerforationJob.1.0.0.md)
+<a name="Perforation-Pill-Type"></a>
+* **Perforation Pill Type**<br>
+  (OSDU entity type **PerforationPillType** in group-type reference-data) Description: _Liquid pill pumped to optimise perforation job, e.g., debris prevention._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--PerforationPillType](../../E-R/reference-data/PerforationPillType.1.0.0.md)
 <a name="Peripheral-Foreland-Continent-Continent"></a>
 * **Peripheral Foreland Continent-Continent**<br>
   (BasinType) Basin developed on one or both sides of mountainous collision massif developed in continent-continent collision zone. Peripheral Foreland Continent-Continent is represented as BasinType in OSDU.<br>
