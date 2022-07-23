@@ -50,4 +50,3 @@ the [individual migration page](VelocityModeling.1.0.0.md).
 
 * [Back to Migration Guides](../README.md)
 * [Back to Guides](../../README.md)
-* 
