@@ -8,9 +8,10 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.2.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook Wellbore.1.2.0.xlsx](../../Proposals/master-data/Wellbore.1.2.0.xlsx)
+* Link to &rarr; [Proposal workbook Wellbore.1.2.0.xlsx](../../Proposals/master-data/Wellbore.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.2.0.json](../../Authoring/master-data/Wellbore.1.2.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.2.0.json](../../Generated/master-data/Wellbore.1.2.0.json)
+* Link to &rarr; [Community Schema Registration Resource Wellbore.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Wellbore.1.2.0.json)
 * Link to &rarr; [Example Record Wellbore.1.2.0.json](../../Examples/master-data/Wellbore.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -264,6 +265,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
+| Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | WellboreID | one |  |
