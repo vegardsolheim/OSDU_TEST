@@ -11,9 +11,10 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
 * Supported formats: `WITSML`, `RESQML`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](WellboreMarkerSet.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.0`](WellboreMarkerSet.1.2.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--WellboreMarkerSet:1.0.0` &rarr; `osdu:wks:work-product-component--WellboreMarkerSet:1.1.0`](../../Guides/MigrationGuides/M09/WellboreMarkerSet.1.0.0.md)
-* Link to &rarr; [Proposal workbook WellboreMarkerSet.1.0.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook WellboreMarkerSet.1.0.0.xlsx](../../Proposals/work-product-component/WellboreMarkerSet.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreMarkerSet.1.0.0.json](../../Authoring/work-product-component/WellboreMarkerSet.1.0.0.json)
 * Link to &rarr; [Generated Schema WellboreMarkerSet.1.0.0.json](../../Generated/work-product-component/WellboreMarkerSet.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreMarkerSet.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/WellboreMarkerSet.1.0.0.json)
 * Link to &rarr; [Example Record WellboreMarkerSet.1.0.0.json](../../Examples/work-product-component/WellboreMarkerSet.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
  

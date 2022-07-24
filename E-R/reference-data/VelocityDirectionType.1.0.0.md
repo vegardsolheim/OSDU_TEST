@@ -11,6 +11,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityDirectionType.1.0.0.json](../../Authoring/reference-data/VelocityDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityDirectionType.1.0.0.json](../../Generated/reference-data/VelocityDirectionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityDirectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VelocityDirectionType.1.0.0.json)
 * Link to &rarr; [Example Record VelocityDirectionType.1.0.0.json](../../Examples/reference-data/VelocityDirectionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -110,6 +111,7 @@ Direction or orientation associated with the velocity model such as vertical, di
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityDirectionType | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityDirectionType | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

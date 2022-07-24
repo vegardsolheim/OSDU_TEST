@@ -10,9 +10,10 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide** [`osdu:wks:reference-data--LogCurveFamily:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveFamily:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveFamily.1.0.0.md)
-* Link to &rarr; [Proposal workbook LogCurveFamily.1.1.0.xlsx](../../Proposals/reference-data/LogCurveFamily.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook LogCurveFamily.1.1.0.xlsx](../../Proposals/reference-data/LogCurveFamily.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveFamily.1.1.0.json](../../Authoring/reference-data/LogCurveFamily.1.1.0.json)
 * Link to &rarr; [Generated Schema LogCurveFamily.1.1.0.json](../../Generated/reference-data/LogCurveFamily.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource LogCurveFamily.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LogCurveFamily.1.1.0.json)
 * Link to &rarr; [Example Record LogCurveFamily.1.1.0.json](../../Examples/reference-data/LogCurveFamily.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

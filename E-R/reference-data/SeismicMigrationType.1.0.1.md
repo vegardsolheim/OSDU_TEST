@@ -12,6 +12,7 @@ Methods to rearrange seismic information elements so that reflections and diffra
 * **Migration Guide** [`osdu:wks:reference-data--SeismicMigrationType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.1.json](../../Authoring/reference-data/SeismicMigrationType.1.0.1.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.1.json](../../Generated/reference-data/SeismicMigrationType.1.0.1.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicMigrationType.1.0.1.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicMigrationType.1.0.1.json)
 * Link to &rarr; [Example Record SeismicMigrationType.1.0.1.json](../../Examples/reference-data/SeismicMigrationType.1.0.1.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -11,6 +11,7 @@ A piece of printed or electronic material containing communication or evidence t
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema DocumentType.1.0.0.json](../../Authoring/reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Generated Schema DocumentType.1.0.0.json](../../Generated/reference-data/DocumentType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DocumentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DocumentType.1.0.0.json)
 * Link to &rarr; [Example Record DocumentType.1.0.0.json](../../Examples/reference-data/DocumentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

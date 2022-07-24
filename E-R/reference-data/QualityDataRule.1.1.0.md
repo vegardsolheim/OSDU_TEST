@@ -10,9 +10,10 @@ Generic reference object quality rule
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
 * **Migration Guide** [`osdu:wks:reference-data--QualityDataRule:1.0.0` &rarr; `osdu:wks:reference-data--QualityDataRule:1.1.0`](../../Guides/MigrationGuides/M12/QualityDataRule.1.0.0.md)
-* Link to &rarr; [Proposal workbook QualityDataRule.1.1.0.xlsx](../../Proposals/reference-data/QualityDataRule.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook QualityDataRule.1.1.0.xlsx](../../Proposals/reference-data/QualityDataRule.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema QualityDataRule.1.1.0.json](../../Authoring/reference-data/QualityDataRule.1.1.0.json)
 * Link to &rarr; [Generated Schema QualityDataRule.1.1.0.json](../../Generated/reference-data/QualityDataRule.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource QualityDataRule.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/QualityDataRule.1.1.0.json)
 * Link to &rarr; [Example Record QualityDataRule.1.1.0.json](../../Examples/reference-data/QualityDataRule.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
  

@@ -8,9 +8,10 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--FaultInterpretation:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook FaultInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/FaultInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook FaultInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/FaultInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FaultInterpretation.1.0.0.json](../../Authoring/work-product-component/FaultInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema FaultInterpretation.1.0.0.json](../../Generated/work-product-component/FaultInterpretation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FaultInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/FaultInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record FaultInterpretation.1.0.0.json](../../Examples/work-product-component/FaultInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
@@ -194,6 +195,7 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.1.0](FaultSystem.1.1.0.md) | Faults[].FaultInterpretationID | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | Faults[].FaultInterpretationID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |

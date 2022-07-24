@@ -8,9 +8,10 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--FileCollection.SEGY:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook FileCollection.SEGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook FileCollection.SEGY.1.0.0.xlsx](../../Proposals/dataset/FileCollection.SEGY.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.SEGY.1.0.0.json](../../Authoring/dataset/FileCollection.SEGY.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.SEGY.1.0.0.json](../../Generated/dataset/FileCollection.SEGY.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.SEGY.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/FileCollection.SEGY.1.0.0.json)
 * Link to &rarr; [Example Record FileCollection.SEGY.1.0.0.json](../../Examples/dataset/FileCollection.SEGY.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)

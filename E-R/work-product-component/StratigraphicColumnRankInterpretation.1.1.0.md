@@ -10,9 +10,10 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 * Governance Authorities: OSDU
 * Supported formats: `RESQML`
 * **Migration Guide** [`osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0` &rarr; `osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0`](../../Guides/MigrationGuides/M11/StratigraphicColumnRankInterpretation.1.0.0.md)
-* Link to &rarr; [Proposal workbook StratigraphicColumnRankInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook StratigraphicColumnRankInterpretation.1.1.0.xlsx](../../Proposals/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Authoring/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
 * Link to &rarr; [Generated Schema StratigraphicColumnRankInterpretation.1.1.0.json](../../Generated/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource StratigraphicColumnRankInterpretation.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json)
 * Link to &rarr; [Example Record StratigraphicColumnRankInterpretation.1.1.0.json](../../Examples/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  

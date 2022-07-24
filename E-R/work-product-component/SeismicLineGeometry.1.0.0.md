@@ -11,6 +11,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 * Supported formats: `P1/11`, `P1/90`, `csv`
 * Link to &rarr; [Authoring Schema SeismicLineGeometry.1.0.0.json](../../Authoring/work-product-component/SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicLineGeometry.1.0.0.json](../../Generated/work-product-component/SeismicLineGeometry.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicLineGeometry.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicLineGeometry.1.0.0.json)
 * Link to &rarr; [Example Record SeismicLineGeometry.1.0.0.json](../../Examples/work-product-component/SeismicLineGeometry.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  
@@ -200,6 +201,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 |-----|-----|-----|-----|-----|
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
+| Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -212,6 +214,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
+| Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

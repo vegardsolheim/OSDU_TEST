@@ -1,3 +1,4 @@
+import contextlib
 import os
 import copy
 from typing import Tuple, Union
@@ -125,6 +126,8 @@ class Constants(object):
     ENTITY_TYPE_LABEL = 'EntityType'
     SIDE_CAR_TO_REF = 'SideCarToPropertyName'
     DOLLAR_ID = 'https://schema.osdu.opengroup.org/json/{}/{}.{}.json'
+    COMMUNITY_RESOURCES = 'https://community.opengroup.org/osdu/data/data-definitions/-/tree' \
+                          '/master/SchemaRegistrationResources/shared-schemas/osdu/'
     SCHEMA_FILE_NAME = '{}.{}.json'
     JSON_SCHEMA_VERSION = "http://json-schema.org/draft-07/schema#"
     DUMMY_DATA_BLOCK = {TYPE: OBJECT,
@@ -352,75 +355,60 @@ class Constants(object):
 
     @staticmethod
     def is_schema_a_reference_data_type(schema: dict) -> bool:
-        try:
+        with contextlib.suppress(KeyError):
             for prp in schema[Constants.PROPERTIES][Constants.SYS_DATA][Constants.ALL_OF]:
                 if Constants.D_REF in prp and 'AbstractReferenceType' in prp[Constants.D_REF]:
                     return True
-        except KeyError:
-            pass
         return False
 
     @staticmethod
     def get_group_type(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
             if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
                 return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def get_entity_type(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
-            if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2]:
-                return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1]
-            else:
-                return kind.split(':')[2]
-        except KeyError:
-            pass
+            return kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[1] \
+                if Constants.SEPARATOR_UNESCAPED in kind.split(':')[2] \
+                else kind.split(':')[2]
         return ''
 
     @staticmethod
     def get_semantic_version(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             kind = schema[Constants.X_SCHEMA_SOURCE]
             return kind.split(':')[3]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def get_kind(schema: dict) -> str:
-        try:
+        with contextlib.suppress(KeyError):
             return schema[Constants.X_SCHEMA_SOURCE]
-        except KeyError:
-            pass
         return ''
 
     @staticmethod
     def is_storage_kind(schema: dict) -> bool:
-        try:
+        with contextlib.suppress(KeyError):
             group = Constants.get_group_type(schema)
             if group != '':
                 return group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES
-        except KeyError:
-            pass
         return False
 
     @staticmethod
     def get_governance_model(schema: dict) -> str:
         if Constants.is_schema_a_reference_data_type(schema):
-            try:
+            with contextlib.suppress(KeyError):
                 return schema.get(Constants.X_GOVERNANCE_MODEL, 'LOCAL')
-            except KeyError:
-                pass
         return ''
 
     @staticmethod
     def get_governance_authorities(schema: dict) -> list:
-        try:
+        with contextlib.suppress(KeyError):
             kind = Constants.get_kind(schema)
             group = Constants.get_group_type(schema)
             generic = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{group}{Constants.SEPARATOR_UNESCAPED}'
@@ -430,8 +418,6 @@ class Constants(object):
                 return schema.get(Constants.X_GOVERNANCE_AUTHORITIES, Constants.DEFAULT_AUTHORITY)
             elif kind.startswith(Constants.DATA_COLLECTION_KIND) or kind.startswith(Constants.MANIFEST_KIND):
                 return Constants.DEFAULT_AUTHORITY
-        except KeyError:
-            pass
         return []
 
     @staticmethod

@@ -8,9 +8,10 @@ Generic reference object containing the universal group-type properties of a Wor
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCGroupType:1.0.0`
 * Schema status: PUBLISHED
 * **Migration Guide** [`osdu:wks:AbstractWPCGroupType:1.0.0`](../../Guides/MigrationGuides/M12/AbstractWPCGroupType.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractWPCGroupType.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCGroupType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractWPCGroupType.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCGroupType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCGroupType.1.0.0.json](../../Authoring/abstract/AbstractWPCGroupType.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWPCGroupType.1.0.0.json](../../Generated/abstract/AbstractWPCGroupType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWPCGroupType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWPCGroupType.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -60,6 +61,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [FaultInterpretation.1.0.0](../work-product-component/FaultInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | allOf | one |  |
+| Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |
 | Included by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | allOf | one |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
 | Included by | [GenericRepresentation.1.0.0](../work-product-component/GenericRepresentation.1.0.0.md) | allOf | one |  |
@@ -110,6 +112,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [UnstructuredColumnLayerGridRepresentation.1.0.0](../work-product-component/UnstructuredColumnLayerGridRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | allOf | one |  |
+| Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |
 | Included by | [VoidageGroupInterpretation.1.0.0](../work-product-component/VoidageGroupInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | allOf | one |  |
 | Included by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | allOf | one |  |

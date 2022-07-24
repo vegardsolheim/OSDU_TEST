@@ -11,6 +11,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 * Supported formats: `WITSML`
 * Link to &rarr; [Authoring Schema TubularAssembly.1.0.0.json](../../Authoring/work-product-component/TubularAssembly.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssembly.1.0.0.json](../../Generated/work-product-component/TubularAssembly.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssembly.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/TubularAssembly.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssembly.1.0.0.json](../../Examples/work-product-component/TubularAssembly.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  
@@ -200,6 +201,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | DrillActivity[].TubularID | many (as array) |  |
+| Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | WellboreTubularID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | WorkStringID | one |  |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | TubularAssemblyID | one |  |

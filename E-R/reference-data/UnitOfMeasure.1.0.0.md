@@ -11,6 +11,7 @@ Used to describe the unit of measures.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema UnitOfMeasure.1.0.0.json](../../Authoring/reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Generated Schema UnitOfMeasure.1.0.0.json](../../Generated/reference-data/UnitOfMeasure.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource UnitOfMeasure.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/UnitOfMeasure.1.0.0.json)
 * Link to &rarr; [Example Record UnitOfMeasure.1.0.0.json](../../Examples/reference-data/UnitOfMeasure.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: UnitOfMeasure Look-Up/Association](../../Examples/WorkedExamples/UnitOfMeasureLookUp/README.md)
 * Link to worked examples in context &rarr; [Topic: Vertical References Usage](../../Examples/WorkedExamples/VerticalReferenceUsage/README.md)
@@ -286,6 +287,13 @@ Used to describe the unit of measures.
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].FaultHeaveNumberUOM | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].FaultNetSlipNumberUOM | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | Faults[].StratigraphicFaultOffsetUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | SeismicDomainUOM | one |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].SeismicFaultLengthUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].SeismicFaultSurfaceAreaUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].VerticalFaultDipAngleUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].FaultHeaveNumberUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].FaultNetSlipNumberUOM | many (as array) |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | Faults[].StratigraphicFaultOffsetUOM | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].FluidPropertyUnit | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ConcentrationUnitOfMeasure | many (as array) |  |
 | Referred to by | [FluidsProgram.1.0.0](../master-data/FluidsProgram.1.0.0.md) | FluidIntervals[].FluidsSystem.BarrelFormulation[].ProductUnitOfMeasure | many (as array) |  |
@@ -307,6 +315,8 @@ Used to describe the unit of measures.
 | Referred to by | [UnitOfMeasureConfiguration.1.0.0](UnitOfMeasureConfiguration.1.0.0.md) | Configurations[].PreferredUnitIDs[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyUOMIDs[] | many (as array) |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainUOM | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | PropertyUOMIDs[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | SeismicDomainUOM | one |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].DepthUnit | many (as array) |  |
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].CurveUnit | many (as array) |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].DepthUnit | many (as array) |  |

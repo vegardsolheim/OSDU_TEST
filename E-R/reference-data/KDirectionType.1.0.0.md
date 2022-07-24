@@ -9,9 +9,10 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/KDirectionType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook KDirectionType.1.0.0.xlsx](../../Proposals/reference-data/KDirectionType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema KDirectionType.1.0.0.json](../../Authoring/reference-data/KDirectionType.1.0.0.json)
 * Link to &rarr; [Generated Schema KDirectionType.1.0.0.json](../../Generated/reference-data/KDirectionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource KDirectionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/KDirectionType.1.0.0.json)
 * Link to &rarr; [Example Record KDirectionType.1.0.0.json](../../Examples/reference-data/KDirectionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

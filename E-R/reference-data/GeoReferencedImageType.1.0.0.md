@@ -9,9 +9,10 @@ The type of a geo-referenced image, like, e.g., horizontal map, vertical curtain
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook GeoReferencedImageType.1.0.0.xlsx](../../Proposals/reference-data/GeoReferencedImageType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook GeoReferencedImageType.1.0.0.xlsx](../../Proposals/reference-data/GeoReferencedImageType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema GeoReferencedImageType.1.0.0.json](../../Authoring/reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Generated Schema GeoReferencedImageType.1.0.0.json](../../Generated/reference-data/GeoReferencedImageType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeoReferencedImageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GeoReferencedImageType.1.0.0.json)
 * Link to &rarr; [Example Record GeoReferencedImageType.1.0.0.json](../../Examples/reference-data/GeoReferencedImageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
  

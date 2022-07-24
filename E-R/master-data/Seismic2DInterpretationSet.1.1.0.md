@@ -9,9 +9,10 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0` &rarr; `osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0`](../../Guides/MigrationGuides/M10/Seismic2DInterpretationSet.1.0.0.md)
-* Link to &rarr; [Proposal workbook Seismic2DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic2DInterpretationSet.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook Seismic2DInterpretationSet.1.1.0.xlsx](../../Proposals/master-data/Seismic2DInterpretationSet.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Seismic2DInterpretationSet.1.1.0.json](../../Authoring/master-data/Seismic2DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Generated Schema Seismic2DInterpretationSet.1.1.0.json](../../Generated/master-data/Seismic2DInterpretationSet.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource Seismic2DInterpretationSet.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Seismic2DInterpretationSet.1.1.0.json)
 * Link to &rarr; [Example Record Seismic2DInterpretationSet.1.1.0.json](../../Examples/master-data/Seismic2DInterpretationSet.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

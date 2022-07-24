@@ -9,9 +9,10 @@ Describes the workflows that the technical assurance value is valid or not valid
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: LOCAL
-* Link to &rarr; [Proposal workbook WorkflowUsageType.1.0.0.xlsx](../../Proposals/reference-data/WorkflowUsageType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook WorkflowUsageType.1.0.0.xlsx](../../Proposals/reference-data/WorkflowUsageType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WorkflowUsageType.1.0.0.json](../../Authoring/reference-data/WorkflowUsageType.1.0.0.json)
 * Link to &rarr; [Generated Schema WorkflowUsageType.1.0.0.json](../../Generated/reference-data/WorkflowUsageType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WorkflowUsageType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WorkflowUsageType.1.0.0.json)
 * Link to &rarr; [Example Record WorkflowUsageType.1.0.0.json](../../Examples/reference-data/WorkflowUsageType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

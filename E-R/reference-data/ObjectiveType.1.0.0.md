@@ -11,6 +11,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema ObjectiveType.1.0.0.json](../../Authoring/reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema ObjectiveType.1.0.0.json](../../Generated/reference-data/ObjectiveType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ObjectiveType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ObjectiveType.1.0.0.json)
 * Link to &rarr; [Example Record ObjectiveType.1.0.0.json](../../Examples/reference-data/ObjectiveType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -112,6 +113,7 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | ObjectiveType | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | ObjectiveType | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

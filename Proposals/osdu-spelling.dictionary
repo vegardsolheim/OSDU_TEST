@@ -24,6 +24,7 @@ b
 baid
 barite
 bbox
+bh
 bha
 bicubic
 binning
@@ -44,6 +45,7 @@ bwoc
 bwow
 c
 cc
+ccl
 ccs
 cdpx
 cec
@@ -190,6 +192,7 @@ iana
 iaxis
 ics
 ijk
+incl
 incompliant
 increment
 indexable
@@ -218,6 +221,7 @@ jobset
 json
 k
 kb
+kg
 kickoff
 kirchhoff
 klinkenberg
@@ -235,6 +239,7 @@ lithological
 lithology
 lithostratigraphic
 lithostratigraphy
+lossrate
 lossy
 lpsa
 ls
@@ -262,6 +267,7 @@ monikers
 monotonic
 monotonically
 mph
+mpp
 msl
 mudline
 multilook
@@ -304,6 +310,7 @@ pb
 pc
 pdf
 pentane
+perfs
 persistable
 petrophysical
 petrophysicist
@@ -445,6 +452,7 @@ uad
 uint
 unconformable
 underbalance
+underbalanced
 undrilled
 unevaluated
 unihead
@@ -499,6 +507,7 @@ wireline
 witsml
 wks
 wkt
+wl
 wlbr
 wob
 workflows

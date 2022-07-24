@@ -9,9 +9,10 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/DataRuleDimensionType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook DataRuleDimensionType.1.0.0.xlsx](../../Proposals/reference-data/DataRuleDimensionType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema DataRuleDimensionType.1.0.0.json](../../Authoring/reference-data/DataRuleDimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DataRuleDimensionType.1.0.0.json](../../Generated/reference-data/DataRuleDimensionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DataRuleDimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DataRuleDimensionType.1.0.0.json)
 * Link to &rarr; [Example Record DataRuleDimensionType.1.0.0.json](../../Examples/reference-data/DataRuleDimensionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
  

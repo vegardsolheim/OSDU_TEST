@@ -48,7 +48,7 @@ class Logger(object):
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.SCHEMA_ROOT, Constants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding=Constants.UTF8) as text_file:
+            with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
                 text_file.write('\n'.join(Logger.SPELLING))
         elif report_spelling:
             print('No spelling errors found.')

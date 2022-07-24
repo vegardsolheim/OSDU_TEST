@@ -12,6 +12,7 @@ A legal or administrative body, institution, or company, or any of its divisions
 * **Migration Guide** [`osdu:wks:master-data--Organisation:1.0.0` &rarr; `osdu:wks:master-data--Organisation:1.1.0`](../../Guides/MigrationGuides/M11/Organisation.1.0.0.md)
 * Link to &rarr; [Authoring Schema Organisation.1.0.0.json](../../Authoring/master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Generated Schema Organisation.1.0.0.json](../../Generated/master-data/Organisation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource Organisation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Organisation.1.0.0.json)
 * Link to &rarr; [Example Record Organisation.1.0.0.json](../../Examples/master-data/Organisation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -161,6 +162,9 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
 | Referred to by | [Organisation.1.1.0](Organisation.1.1.0.md) | ParentOrganisationID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
+| Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | GunCarrierManufacturerID | one |  |
+| Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |
+| Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | ContractorID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | ServiceCompanyID | one |  |

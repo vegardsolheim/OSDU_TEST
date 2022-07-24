@@ -10,9 +10,10 @@ Work Product Component describing an individual instance of a wellbore trajector
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `P7/17`, `P7/2000`, `LAS2`, `LAS3`, `csv`
 * **Migration Guide** [`osdu:wks:work-product-component--WellboreTrajectory:1.0.0` &rarr; `osdu:wks:work-product-component--WellboreTrajectory:1.1.0`](../../Guides/MigrationGuides/M07/WellboreTrajectory.1.0.0.md)
-* Link to &rarr; [Proposal workbook WellboreTrajectory.1.1.0.xlsx](../../Proposals/work-product-component/WellboreTrajectory.1.1.0.xlsx)
+* Link to &rarr; [Proposal workbook WellboreTrajectory.1.1.0.xlsx](../../Proposals/work-product-component/WellboreTrajectory.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WellboreTrajectory.1.1.0.json](../../Authoring/work-product-component/WellboreTrajectory.1.1.0.json)
 * Link to &rarr; [Generated Schema WellboreTrajectory.1.1.0.json](../../Generated/work-product-component/WellboreTrajectory.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellboreTrajectory.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/WellboreTrajectory.1.1.0.json)
 * Link to &rarr; [Example Record WellboreTrajectory.1.1.0.json](../../Examples/work-product-component/WellboreTrajectory.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  

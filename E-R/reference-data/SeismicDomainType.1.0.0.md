@@ -11,6 +11,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Authoring Schema SeismicDomainType.1.0.0.json](../../Authoring/reference-data/SeismicDomainType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicDomainType.1.0.0.json](../../Generated/reference-data/SeismicDomainType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicDomainType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicDomainType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicDomainType.1.0.0.json](../../Examples/reference-data/SeismicDomainType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -108,6 +109,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 | Referred to by | [DenormalizationAndCounterConfiguration.1.0.0](DenormalizationAndCounterConfiguration.1.0.0.md) | Configurations[].PrioritizedIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | SeismicDomainTypeID | one |  |
+| Referred to by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
@@ -118,6 +120,7 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainTypeID | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | SeismicDomainTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
