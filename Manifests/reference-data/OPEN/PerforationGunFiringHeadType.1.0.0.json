@@ -1,0 +1,96 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunFiringHeadType:Hydraulic",
+      "kind": "osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hydraulic",
+        "NameAlias": [
+          {
+            "AliasName": "Hydraulic"
+          }
+        ],
+        "Description": "Hydraulic",
+        "Code": "Hydraulic",
+        "Source": "Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunFiringHeadType:DetonatingBar",
+      "kind": "osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Detonating Bar",
+        "Description": "Detonating Bar",
+        "Code": "DetonatingBar",
+        "Source": "Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunFiringHeadType:Electronic",
+      "kind": "osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Electronic",
+        "NameAlias": [
+          {
+            "AliasName": "Electronic"
+          }
+        ],
+        "Description": "Electronic",
+        "Code": "Electronic",
+        "Source": "Workbook Authoring/PerforationGunFiringHeadType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

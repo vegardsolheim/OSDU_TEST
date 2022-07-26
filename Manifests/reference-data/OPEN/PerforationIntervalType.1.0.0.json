@@ -1,0 +1,182 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:Abrasive-HP-FluidJet",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abrasive HP Fluid Jet",
+        "Description": "Abrasive HP Fluid Jet",
+        "Code": "Abrasive-HP-FluidJet",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:JetPerforate",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Jet Perforate",
+        "Description": "Jet Perforate",
+        "Code": "JetPerforate",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:BulletPerf",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "BulletPerf",
+        "NameAlias": [
+          {
+            "AliasName": "BulletPerf"
+          }
+        ],
+        "Description": "BulletPerf",
+        "Code": "BulletPerf",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:HPFluidJet",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "HPFluidJet",
+        "NameAlias": [
+          {
+            "AliasName": "HPFluidJet"
+          }
+        ],
+        "Description": "HPFluidJet",
+        "Code": "HPFluidJet",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:T-C-Punch",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "T/C Punch",
+        "Description": "T/C Punch",
+        "Code": "T-C-Punch",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.",
+        "CommitDate": "2022-07-15T13:22:17+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationIntervalType:Undefined",
+      "kind": "osdu:wks:reference-data--PerforationIntervalType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Undefined",
+        "NameAlias": [
+          {
+            "AliasName": "Undefined"
+          }
+        ],
+        "Description": "Undefined",
+        "Code": "Undefined",
+        "Source": "Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}

@@ -33,7 +33,7 @@ class Utility(object):
     def save_json(json_doc, path, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w") as text_file:
+        with open(path, "w", newline='\n') as text_file:
             json.dump(json_doc, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod

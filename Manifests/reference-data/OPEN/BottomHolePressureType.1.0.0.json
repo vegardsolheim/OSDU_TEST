@@ -1,0 +1,69 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--BottomHolePressureType:Gauge",
+      "kind": "osdu:wks:reference-data--BottomHolePressureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Gauge",
+        "NameAlias": [
+          {
+            "AliasName": "Gauge"
+          }
+        ],
+        "Description": "Bottom hole pressure was measured by downhole gauge",
+        "Code": "Gauge",
+        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--BottomHolePressureType:Calculated",
+      "kind": "osdu:wks:reference-data--BottomHolePressureType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Calculated",
+        "NameAlias": [
+          {
+            "AliasName": "Calculated"
+          }
+        ],
+        "Description": "Bottom hole pressure was calculated using Mud Weight and TVD",
+        "Code": "Calculated",
+        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 0030e161.",
+        "CommitDate": "2022-07-10T12:53:25+02:00"
+      }
+    }
+  ]
+}
