@@ -1,0 +1,64 @@
+{
+  "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "$id": "https://schema.osdu.opengroup.org/json/index/Well.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:index--Well:1.0.0",
+  "x-osdu-index-extension-to": "osdu:wks:master-data--Well:1.*.*",
+  "title": "Index Schema Well",
+  "description": "Index schema extension for Well",
+  "type": "object",
+  "properties": {
+    "ExtendedRecordID": {
+      "type": "string",
+      "title": "Extended Well Record id",
+      "description": "The reference back to the source record on which this extension is based.",
+      "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Well:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+      "x-osdu-relationship": [
+        {
+          "GroupType": "master-data",
+          "EntityType": "Well"
+        }
+      ]
+    },
+    "WellUWI": {
+      "type": "string",
+      "title": "Well UWI",
+      "description": "the unique Well Identifier applicable for simplistic well matching.",
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Well.WellUWI:"
+        }
+      ]
+    },
+    "WellCommonName": {
+      "type": "string",
+      "title": "Well Common Name",
+      "description": "The Common Well Name applicable for simplistic well matching.",
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Well.WellCommonName:"
+        }
+      ]
+    },
+    "WellSpudDate": {
+      "type": "string",
+      "title": "Well Spud Date",
+      "description": "The parent well's spud date.",
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Well.WellSpudDate:"
+        }
+      ]
+    },
+    "WellCountryNames": {
+      "type": "string",
+      "title": "Country Names",
+      "description": "The Country Names related to this Well.",
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedGeoPoliticalEntity.CountryNames:"
+        }
+      ]
+    }
+  }
+}

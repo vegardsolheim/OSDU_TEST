@@ -24,37 +24,68 @@
       "type": "string",
       "title": "Well UWI",
       "description": "the unique Well Identifier applicable for simplistic well matching.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedWell.WellUWI:"
+      "x-osdu-index-property-configuration": [
+        {
+          "RelationshipToChase": "data.WellID",
+          "CopyFromExtendedIndex": "index.WellUWI"
+        }
+      ]
     },
     "UWBI": {
       "type": "string",
       "title": "Unique Wellbore Identifier",
-      "description": "the unique Wellbore Identifier applicable for simplistic wellbore matching.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.WellUWI:"
+      "description": "The unique Wellbore Identifier applicable for simplistic wellbore matching.",
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.UWBI:"
+        }
+      ]
     },
     "WellCommonName": {
       "type": "string",
       "title": "Well Common Name",
-      "description": "the unique Well Identifier applicable for simplistic well matching.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedWell.CommonName:"
+      "description": "The Common Well Name applicable for simplistic well matching.",
+      "x-osdu-index-property-configuration": [
+        {
+          "RelationshipToChase": "data.WellID",
+          "CopyFromExtendedIndex": "index.WellCommonName"
+        }
+      ]
     },
     "WellSpudDate": {
       "type": "string",
       "title": "Well Spud Date",
       "description": "The parent well's spud date.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedWell.SpudDate:"
+      "x-osdu-index-property-configuration": [
+        {
+          "RelationshipToChase": "data.WellID",
+          "CopyFromExtendedIndex": "index.WellSpudDate"
+        }
+      ]
     },
     "WellboreStartDate": {
       "type": "string",
       "title": "Wellbore Start Date",
       "description": "The wellbore's start date.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.WellboreStartDate:"
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:Wellbore.WellboreStartDate:"
+        }
+      ]
     },
-    "CountryNames": {
+    "WellboreCountryNames": {
       "type": "string",
       "title": "Country Names",
       "description": "The Country Names related to this Wellbore.",
-      "x-osdu-denormalization": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedGeoPoliticalEntity.CountryNames:"
+      "x-osdu-index-property-configuration": [
+        {
+          "Configuration": "{{data-partition-id}}:reference-data--IndexPropertyPathConfiguration:RelatedGeoPoliticalEntity.CountryNames:"
+        },
+        {
+          "RelationshipToChase": "data.WellID",
+          "CopyFromExtendedIndex": "index.WellCountryNames"
+        }
+      ]
     }
   }
 }

@@ -1040,6 +1040,22 @@
       }
     ]
   },
+  "AbstractIndexPropertyConfiguration.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractIndexPropertyConfiguration",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractIndexPropertyConfiguration:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "x-osdu-index-property-configuration[].Configuration",
+        "targetEntity": "IndexPropertyPathConfiguration",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractInterpretation.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractInterpretation",

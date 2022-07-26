@@ -34,6 +34,7 @@
   "osdu:wks:AbstractGridRepresentation:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractIjkGridFlowSimulationBoundaryConnection:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractIjkGridPatch:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractIndexPropertyConfiguration:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractInterpretation:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractLegalParentList:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractLegalTags:1.0.0": "PUBLISHED",
