@@ -932,6 +932,7 @@ class ChangesSince(object):
     def add_one_change_log_record(self, kind: str, rid: str, changes: dict):
         changes_per_kind = self.change_dict.get(kind, {})
         changes_per_kind[rid] = changes
+        self.change_dict[kind] = changes_per_kind
 
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
@@ -982,7 +983,7 @@ class ChangesSince(object):
         for rid, change in changes.items():
             chg_str = change.get(Constants.SYS_LAST_UPDATED, '1900-01-01')
             chg_date = datetime.date.fromisoformat(chg_str)
-            if chg_date > since:
+            if chg_date >= since:
                 if add_header:
                     add_header = False
                     add_link = True
