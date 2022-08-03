@@ -176,13 +176,13 @@
     "SmtpSchemes": [
       {
         "Name": "TGS account",
-        "SmtpUserKeyName": "abc@gmail.com",
-        "SmtpPasswordKeyName": "Abc@7689",
+        "SmtpUserKeyName": "smtp_user_key_name_secret",
+        "SmtpPasswordKeyName": "smtp_password_key_name_secret",
         "SmtpSenderMail": "abc@gmail.com",
         "SmtpTimeOut": 30,
         "SmtpRetryLimit": 5,
         "SmtpHostKeyName": "smtp.gmail.com",
-        "SmtpStarttls": true,
+        "SmtpStartTLS": true,
         "SmtpSSL": true,
         "SmtpPort": 587,
         "SmtpReceiverMail": [

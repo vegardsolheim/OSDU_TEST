@@ -345,7 +345,7 @@
                     "type": "string",
                     "title": "SMTP User",
                     "description": "Key for the SMTP User.",
-                    "example": "abc@gmail.com",
+                    "example": "smtp_user_key_name_secret",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -354,7 +354,7 @@
                     "type": "string",
                     "title": "SMTP Password",
                     "description": "Key for the SMTP Password.",
-                    "example": "Abc@7689",
+                    "example": "smtp_password_key_name_secret",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
@@ -395,9 +395,9 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "Evergreen"
                   },
-                  "SmtpStarttls": {
+                  "SmtpStartTLS": {
                     "type": "boolean",
-                    "title": "SMTP Starttls",
+                    "title": "SMTP StartTLS",
                     "description": "Type of Protocol for Connection.",
                     "example": true,
                     "x-osdu-attribution-authority": "The Open Group",
@@ -509,7 +509,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# ConnectedSourceRegistryEntry [Status: Pending]
+# ConnectedSourceRegistryEntry [Status: Accepted]
 System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook ConnectedSourceRegistryEntry.1.1.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceRegistryEntry.1.1.0.json](../../Authoring/master-data/ConnectedSourceRegistryEntry.1.1.0.json)
@@ -124,13 +124,13 @@ System-level object containing business and technical metadata for an external O
 |data.SecuritySchemes[].SecretRepoUrl| |string|optional|Secret repository Url|Url of the secret repository containing secrets for this security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://myvault.vault.azure.net/secrets/|
 |_data.SmtpSchemes[]_| |_object_|_optional_|_SmtpScheme_|_List of SMTP Server schemes available for use in mailing the detailed eds's report. Fragment Description: Metadata used to mail the EDS's Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SmtpSchemes[].Name| |string|required|SMTP Server scheme name|Unique name given to a smtp scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
-|data.SmtpSchemes[].SmtpUserKeyName| |string|optional|SMTP User|Key for the SMTP User.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|abc@gmail.com|
-|data.SmtpSchemes[].SmtpPasswordKeyName| |string|optional|SMTP Password|Key for the SMTP Password.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Abc@7689|
+|data.SmtpSchemes[].SmtpUserKeyName| |string|optional|SMTP User|Key for the SMTP User.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|smtp_user_key_name_secret|
+|data.SmtpSchemes[].SmtpPasswordKeyName| |string|optional|SMTP Password|Key for the SMTP Password.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|smtp_password_key_name_secret|
 |data.SmtpSchemes[].SmtpSenderMail| |string|optional|SMTP Sender Mail|Sender's Mail address|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|abc@gmail.com|
 |data.SmtpSchemes[].SmtpTimeOut| |integer|optional|SMTP Timeout|Timeout Time For The SMTP Server .|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|30|
 |data.SmtpSchemes[].SmtpRetryLimit| |integer|optional|SMTP Timeout|limit to retry for the connection.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
 |data.SmtpSchemes[].SmtpHostKeyName| |string|optional|SMTP Host|Key for the SMTP Host.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|smtp.gmail.com|
-|data.SmtpSchemes[].SmtpStarttls| |boolean|optional|SMTP Starttls|Type of Protocol for Connection.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
+|data.SmtpSchemes[].SmtpStartTLS| |boolean|optional|SMTP StartTLS|Type of Protocol for Connection.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
 |data.SmtpSchemes[].SmtpSSL| |boolean|optional|SMTP SSL|Type of Protocol for Connection.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Yes|
 |data.SmtpSchemes[].SmtpPort| |integer|optional|SMTP Port|SMTP Port for the connection,its different for SSL/StartTLS|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|587|
 |data.SmtpSchemes[].SmtpReceiverMail[]| |string|optional|SMTP Receiver Mail|list of Receiver's Mail address|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["abc@gmail.com", "def@gmail.com"]|
@@ -162,6 +162,14 @@ System-level object containing business and technical metadata for an external O
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram ConnectedSourceRegistryEntry
+ 
+![ConnectedSourceRegistryEntry.1.1.0](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.1.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
