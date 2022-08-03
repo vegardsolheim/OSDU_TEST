@@ -5088,7 +5088,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "OPEN"
+        "GovernanceModel": "LOCAL"
       }
     },
     {

@@ -477,13 +477,13 @@
     "kind": "reference-data--GrainSizeClassification:1.0.0",
     "Key": "GrainSizeClassification.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/GrainSizeClassification.1.0.0.json",
-    "LastCommitDate": "2022-07-13T18:43:22+02:00"
+    "LastCommitDate": "2022-08-03T13:48:12+02:00"
   },
   {
     "kind": "reference-data--GrainSizeClassificationScheme:1.0.0",
     "Key": "GrainSizeClassificationScheme.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/GrainSizeClassificationScheme.1.0.0.json",
-    "LastCommitDate": "2022-07-19T14:15:12+02:00"
+    "FileName": "Manifests/reference-data/LOCAL/GrainSizeClassificationScheme.1.0.0.json",
+    "LastCommitDate": "2022-08-03T13:48:12+02:00"
   },
   {
     "kind": "reference-data--HeaderKeyName:1.0.0",
@@ -1036,6 +1036,12 @@
     "Key": "RiskType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/RiskType.1.0.0.json",
     "LastCommitDate": "2022-01-03T15:16:25+01:00"
+  },
+  {
+    "kind": "reference-data--RockSampleAnalysisType:1.0.0",
+    "Key": "RockSampleAnalysisType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RockSampleAnalysisType.1.0.0.json",
+    "LastCommitDate": "2022-07-27T13:08:57+02:00"
   },
   {
     "kind": "reference-data--RockSampleType:1.0.0",
