@@ -21,16 +21,11 @@
         ]
       },
       "data": {
-        "Name": "HollowCarrier",
-        "NameAlias": [
-          {
-            "AliasName": "HollowCarrier"
-          }
-        ],
-        "Description": "HollowCarrier",
+        "Name": "Hollow Carrier",
+        "Description": "A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.",
         "Code": "HollowCarrier",
-        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0ea7ea82.",
+        "CommitDate": "2022-08-03T12:15:15+02:00"
       }
     },
     {
@@ -54,10 +49,10 @@
       },
       "data": {
         "Name": "Exposed (Strip)",
-        "Description": "Exposed (Strip)",
+        "Description": "Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment",
         "Code": "Exposed-Strip",
-        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0ea7ea82.",
+        "CommitDate": "2022-08-03T12:15:15+02:00"
       }
     }
   ]
