@@ -86,8 +86,8 @@
     "SmtpSchemes": [
       {
         "Name": "TGS account",
-        "SmtpUserKeyName": "smptUserNameKeyName",
-        "SmtpPasswordKeyName": "smptpasswordkeyname",
+        "SmtpUserKeyName": "tgs_account_smtp_username",
+        "SmtpPasswordKeyName": "tgs_account_smtp_password",
         "SmtpSenderMail": "smptsender@gmail.com",
         "SmtpTimeOut": 30,
         "SmtpRetryLimit": 5,

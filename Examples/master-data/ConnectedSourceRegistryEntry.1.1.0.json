@@ -176,8 +176,8 @@
     "SmtpSchemes": [
       {
         "Name": "TGS account",
-        "SmtpUserKeyName": "smtp_user_key_name_secret",
-        "SmtpPasswordKeyName": "smtp_password_key_name_secret",
+        "SmtpUserKeyName": "tgs_account_smtp_username",
+        "SmtpPasswordKeyName": "tgs_account_smtp_password",
         "SmtpSenderMail": "abc@gmail.com",
         "SmtpTimeOut": 30,
         "SmtpRetryLimit": 5,

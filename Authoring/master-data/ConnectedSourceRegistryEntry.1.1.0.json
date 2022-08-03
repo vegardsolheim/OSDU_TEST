@@ -236,7 +236,7 @@
         "SmtpSchemes": {
           "type": "array",
           "title": "List of SMTP Server Schemes",
-          "description": "List of SMTP Server schemes available for use in mailing the detailed eds's report.",
+          "description": "List of SMTP server schemes available for use in mailing the detailed EDS's report.",
           "x-osdu-attribution-authority": "The Open Group",
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen",
@@ -248,7 +248,7 @@
               "Name": {
                 "type": "string",
                 "title": "SMTP Server scheme name",
-                "description": "Unique name given to a smtp scheme",
+                "description": "Unique name given to a SMTP scheme.",
                 "example": "TGS account",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -257,8 +257,8 @@
               "SmtpUserKeyName": {
                 "type": "string",
                 "title": "SMTP User",
-                "description": "Key for the SMTP User.",
-                "example": "smtp_user_key_name_secret",
+                "description": "Key for the SMTP user.",
+                "example": "tgs_account_smtp_username",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
@@ -266,8 +266,8 @@
               "SmtpPasswordKeyName": {
                 "type": "string",
                 "title": "SMTP Password",
-                "description": "Key for the SMTP Password.",
-                "example": "smtp_password_key_name_secret",
+                "description": "Key for the SMTP password.",
+                "example": "tgs_account_smtp_password",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
@@ -275,7 +275,7 @@
               "SmtpSenderMail": {
                 "type": "string",
                 "title": "SMTP Sender Mail",
-                "description": "Sender's Mail address",
+                "description": "Sender's mail address.",
                 "example": "abc@gmail.com",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -284,7 +284,7 @@
               "SmtpTimeOut": {
                 "type": "integer",
                 "title": "SMTP Timeout",
-                "description": "Timeout Time For The SMTP Server .",
+                "description": "Timeout time for the SMTP server.",
                 "example": 30,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -293,7 +293,7 @@
               "SmtpRetryLimit": {
                 "type": "integer",
                 "title": "SMTP Timeout",
-                "description": "limit to retry for the connection.",
+                "description": "Limit to retry for the connection.",
                 "example": 5,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -302,7 +302,7 @@
               "SmtpHostKeyName": {
                 "type": "string",
                 "title": "SMTP Host",
-                "description": "Key for the SMTP Host.",
+                "description": "Key for the SMTP host.",
                 "example": "smtp.gmail.com",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -311,7 +311,7 @@
               "SmtpStartTLS": {
                 "type": "boolean",
                 "title": "SMTP StartTLS",
-                "description": "Type of Protocol for Connection.",
+                "description": "Type of protocol for connection.",
                 "example": true,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -320,7 +320,7 @@
               "SmtpSSL": {
                 "type": "boolean",
                 "title": "SMTP SSL",
-                "description": "Type of Protocol for Connection.",
+                "description": "Type of protocol for connection.",
                 "example": true,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -329,7 +329,7 @@
               "SmtpPort": {
                 "type": "integer",
                 "title": "SMTP Port",
-                "description": "SMTP Port for the connection,its different for SSL/StartTLS",
+                "description": "SMTP Port for the connection,its different for SSL/StartTLS.",
                 "example": 587,
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -338,7 +338,7 @@
               "SmtpReceiverMail": {
                 "type": "array",
                 "title": "SMTP Receiver Mail",
-                "description": "list of Receiver's Mail address",
+                "description": "List of receiver's mail addresses.",
                 "example": [
                   "abc@gmail.com",
                   "def@gmail.com"
@@ -353,7 +353,7 @@
               "ReportStartDate": {
                 "type": "string",
                 "title": "SMTP Start Date",
-                "description": "start date from which report is required",
+                "description": "Start date from which report is required.",
                 "format": "date-time",
                 "example": "2022-07-22T00:00:00.000000",
                 "x-osdu-attribution-authority": "The Open Group",
@@ -363,7 +363,7 @@
               "ReportEndDate": {
                 "type": "string",
                 "title": "SMTP End Date",
-                "description": "end date till report is required",
+                "description": "End date till report is required.",
                 "format": "date-time",
                 "example": "2022-07-22T00:00:00.000000",
                 "x-osdu-attribution-authority": "The Open Group",
