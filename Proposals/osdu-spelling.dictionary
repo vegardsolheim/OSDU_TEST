@@ -126,6 +126,7 @@ eml
 emw
 endian
 endianness
+endpoints
 energistics
 enum
 enumerations
@@ -387,6 +388,7 @@ shx
 slabbed
 slackoff
 slb
+smtp
 southing
 sp
 spacings
@@ -396,7 +398,9 @@ spline
 srd
 srn
 ss
+ssl
 st
+starttls
 std
 steerable
 stewarding
@@ -428,6 +432,7 @@ tif
 timestamp
 titration
 tl
+tls
 tol
 topdrive
 topologically
