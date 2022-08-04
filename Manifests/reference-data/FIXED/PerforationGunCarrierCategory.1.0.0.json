@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Retrievable",
-        "Description": "Retrievable",
+        "Description": "Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.",
         "Code": "Retrievable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.",
+        "CommitDate": "2022-08-03T17:18:46+00:00"
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Expendable",
-        "Description": "Expendable",
+        "Description": "Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable)",
         "Code": "Expendable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.",
+        "CommitDate": "2022-08-03T17:18:46+00:00"
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Semiexpendable",
-        "Description": "Semiexpendable",
+        "Description": "Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.",
         "Code": "Semiexpendable",
-        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.",
+        "CommitDate": "2022-08-03T17:18:46+00:00"
       }
     }
   ]

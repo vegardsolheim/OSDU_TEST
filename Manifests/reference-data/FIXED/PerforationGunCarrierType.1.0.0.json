@@ -21,11 +21,11 @@
         ]
       },
       "data": {
-        "Name": "Hollow Carrier",
+        "Name": "HollowCarrier",
         "Description": "A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.",
         "Code": "HollowCarrier",
-        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0ea7ea82.",
-        "CommitDate": "2022-08-03T12:15:15+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0bfc3f87.",
+        "CommitDate": "2022-08-03T22:08:07+00:00"
       }
     },
     {

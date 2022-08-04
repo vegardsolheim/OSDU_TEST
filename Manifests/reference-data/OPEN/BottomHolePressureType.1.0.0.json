@@ -22,15 +22,10 @@
       },
       "data": {
         "Name": "Gauge",
-        "NameAlias": [
-          {
-            "AliasName": "Gauge"
-          }
-        ],
-        "Description": "Bottom hole pressure was measured by downhole gauge",
+        "Description": "Bottom hole pressure was measured by a downhole gauge",
         "Code": "Gauge",
-        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 97496002.",
+        "CommitDate": "2022-08-03T16:48:25+00:00"
       }
     },
     {

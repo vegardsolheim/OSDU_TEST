@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Deep Penetrating",
-        "Description": "Deep Penetrating",
+        "Description": "Deep Penetrating charges shoot deep into the formation",
         "Code": "DeepPenetrating",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Big Hole",
-        "Description": "Big Hole",
+        "Description": "Big Hole charges produce larger hole size to maximise area open to flow",
         "Code": "BigHole",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Good Hole",
-        "Description": "Good Hole",
+        "Description": "Good Hole charges balance penetration and hole size",
         "Code": "GoodHole",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Equal Hole",
-        "Description": "Equal Hole",
+        "Description": "Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning",
         "Code": "EqualHole",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     },
     {
@@ -129,11 +129,11 @@
         ]
       },
       "data": {
-        "Name": "RectangularSlot",
-        "Description": "RectangularSlot",
+        "Name": "Rectangular Slot",
+        "Description": "Rectangular Slot charges create rectangular slots in casing with no penetration into formation",
         "Code": "RectangularSlot",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     },
     {
@@ -157,10 +157,10 @@
       },
       "data": {
         "Name": "Puncher",
-        "Description": "Puncher",
+        "Description": "Puncher or circulation charges to establish circulation",
         "Code": "Puncher",
-        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.",
+        "CommitDate": "2022-08-03T22:15:04+00:00"
       }
     }
   ]
