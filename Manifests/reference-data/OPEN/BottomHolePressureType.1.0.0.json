@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Gauge",
-        "Description": "Bottom hole pressure was measured by a downhole gauge",
+        "Description": "Bottom hole pressure was measured by a downhole gauge.",
         "Code": "Gauge",
-        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 97496002.",
-        "CommitDate": "2022-08-03T16:48:25+00:00"
+        "Source": "Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -49,15 +49,10 @@
       },
       "data": {
         "Name": "Calculated",
-        "NameAlias": [
-          {
-            "AliasName": "Calculated"
-          }
-        ],
-        "Description": "Bottom hole pressure was calculated using Mud Weight and TVD",
+        "Description": "Bottom hole pressure was calculated using Mud Weight and TVD.",
         "Code": "Calculated",
-        "Source": "Workbook Authoring/BottomHolePressureType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Published/BottomHolePressureType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     }
   ]
