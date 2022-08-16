@@ -21,7 +21,7 @@
         ]
       },
       "data": {
-        "Name": "Research Department Composition X",
+        "Name": "RDX",
         "NameAlias": [
           {
             "AliasName": "Cyclotrimethylene Trinitramine",
@@ -34,8 +34,8 @@
         ],
         "Description": "Research Department Composition X",
         "Code": "ResearchDepartmentCompositionX",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.",
+        "CommitDate": "2022-08-03T22:21:58+00:00"
       }
     },
     {
@@ -58,7 +58,7 @@
         ]
       },
       "data": {
-        "Name": "Higher Molecular Weight RDX",
+        "Name": "HMX",
         "NameAlias": [
           {
             "AliasName": "Cyclotetramethylene Trinitramine",
@@ -71,8 +71,8 @@
         ],
         "Description": "Higher Molecular Weight RDX",
         "Code": "HigherMolecularWeightRDX",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.",
+        "CommitDate": "2022-08-03T22:21:58+00:00"
       }
     },
     {
@@ -95,7 +95,7 @@
         ]
       },
       "data": {
-        "Name": "Hexanitrosilbene",
+        "Name": "HNS",
         "NameAlias": [
           {
             "AliasName": "Hexanitrosilbene",
@@ -108,8 +108,8 @@
         ],
         "Description": "Hexanitrosilbene",
         "Code": "Hexanitrosilbene",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.",
+        "CommitDate": "2022-08-03T22:21:58+00:00"
       }
     },
     {
@@ -132,7 +132,7 @@
         ]
       },
       "data": {
-        "Name": "Bis Dinotropyridine",
+        "Name": "PYX",
         "NameAlias": [
           {
             "AliasName": "Bis Dinotropyridine",
@@ -145,8 +145,8 @@
         ],
         "Description": "Bis Dinotropyridine",
         "Code": "BisDinotropyridine",
-        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.",
+        "CommitDate": "2022-08-03T22:21:58+00:00"
       }
     }
   ]

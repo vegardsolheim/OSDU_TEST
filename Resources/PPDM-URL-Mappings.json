@@ -62,6 +62,9 @@
   "SeismicPickingType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Picking_Method"
   ],
+  "SeismicProcessingStageType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Processing_Stage_Method"
+  ],
   "SeismicWaveType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"
   ],
