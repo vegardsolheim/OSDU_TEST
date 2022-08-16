@@ -856,3 +856,16 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-07-22 (towards M14))
 
 Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
+
+1. **Reference Value Changes/Updates**
+    1. `osdu:wks:reference-data--SeismicProcessingStageType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
+2. **External Data Sources, also known as Connected Data Sources**<br>
+    * The `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0` is augmented to contain `SmtpSchemes[]` for the
+      email notifications and `AirflowStableAPIUrl`.
+        * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
+        * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).

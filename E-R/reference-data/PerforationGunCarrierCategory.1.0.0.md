@@ -104,9 +104,9 @@ The Perforating Gun Category used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierCategory:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|Expendable|Expendable|Expendable|Expendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Retrievable|Retrievable|Retrievable|Retrievable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpendable|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|Expendable|Expendable|Expendable|Expendable or non-retrievable guns have charges that are exposed to well fluids and pressures run on a strip or link carrier. When the gun is fired, the charges and mounting assembly are left as debris in the hole (Expendable)|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.|2022-08-03T17:18:46+00:00|
+|Retrievable|Retrievable|Retrievable|Exposed or hollow carrier perforation gun carrier which can be retrieved to surface after firing.|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.|2022-08-03T17:18:46+00:00|
+|Semiexpendable|Semiexpendable|Semiexpendable|Semiexpandable charges in sealed cases are secured on a retrievable wire carrier or metal bar.|Workbook Authoring/PerforationGunCarrierCategory.1.0.0.xlsx; commit SHA d90e58ff.|2022-08-03T17:18:46+00:00|
 
 
  

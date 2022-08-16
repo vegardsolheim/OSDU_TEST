@@ -242,6 +242,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SeismicPickingType.1.0.0](../reference-data/SeismicPickingType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicPickingType.1.0.1](../reference-data/SeismicPickingType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicProcessingStageType.1.0.0](../reference-data/SeismicProcessingStageType.1.0.0.md) | allOf | one |  |
+| Included by | [SeismicProcessingStageType.1.0.1](../reference-data/SeismicProcessingStageType.1.0.1.md) | allOf | one |  |
 | Included by | [SeismicReceiverType.1.0.0](../reference-data/SeismicReceiverType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicStackingType.1.0.0](../reference-data/SeismicStackingType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceDataDimensionalityType.1.0.0](../reference-data/SeismicTraceDataDimensionalityType.1.0.0.md) | allOf | one |  |

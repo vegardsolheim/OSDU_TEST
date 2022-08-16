@@ -99,7 +99,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 
 * Status: Authoring
 * Governance: LOCAL
-* The table below shows all 88 values in the reference-values repository's manifest.
+* The table below shows all 76 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierModel:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
@@ -109,8 +109,8 @@ The Perforating Gun Carrier Model used in a perforation interval.
 |AlphaJet4202|AlphaJet4202|Alpha Jet 4202|Alpha Jet 4202|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |AlphaJet4207|AlphaJet4207|Alpha Jet 4207|Alpha Jet 4207|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |AlphaJet4209|AlphaJet4209|Alpha Jet 4209|Alpha Jet 4209|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|B.H.Charge|B.H.Charge|B.H. Charge|B.H. Charge|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |BarDi-Kone|BarDi-Kone|Bar Di-Kone|Bar Di-Kone|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
+|BHCharge|BHCharge|BH Charge|Big Hole Charge|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
 |BlueJet|BlueJet|Blue Jet|Blue Jet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |BurrfreeGun|BurrfreeGun|Burrfree Gun|Burrfree Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |CapsuleGun|CapsuleGun|Capsule Gun|Capsule Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
@@ -122,7 +122,7 @@ The Perforating Gun Carrier Model used in a perforation interval.
 |Connex|Connex|Connex|Connex|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Connex|
 |D.P.II|D.P.II|D.P. II|D.P. II|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |D.P.Posi-Jet|D.P.Posi-Jet|D.P. Posi-Jet|D.P. Posi-Jet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|D.P.|D.P.|D.P.|D.P.|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|D.P.|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
 |DML-XXIII|DML-XXIII|DML XXIII|DML XXIII|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |DominatorGun|DominatorGun|Dominator Gun|Dominator Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |DynaCap|DynaCap|Dyna Cap|Dyna Cap|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
@@ -132,13 +132,12 @@ The Perforating Gun Carrier Model used in a perforation interval.
 |Flojet|Flojet|Flojet|Flojet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Flojet|
 |HighShotDensityGun|HighShotDensityGun|High Shot Density Gun|High Shot Density Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |HollowCarrierGun|HollowCarrierGun|Hollow Carrier Gun|Hollow Carrier Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|HSC-X-PML|HSC-X-PML|HSC X PML|HSC X PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|HSC-XXIII-PML|HSC-XXIII-PML|HSC XXIII PML|HSC XXIII PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
+|HSC-X-PML|HSC-X-PML|Hollow Steel Carrier X PML|Hollow Steel Carrier X PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
+|HSC-XXIII-PML|HSC-XXIII-PML|Hollow Steel Carrier XXIII PML|Hollow Steel Carrier XXIII PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
 |HyperdomeII|HyperdomeII|Hyperdome II|Hyperdome II|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Hyperjet-III|Hyperjet-III|Hyperjet III|Hyperjet III|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Hyperjet-II|Hyperjet-II|Hyperjet II|Hyperjet II|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Hyperjet|Hyperjet|Hyperjet|Hyperjet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Hyperjet|
-|JSC-XXIII-PML|JSC-XXIII-PML|JSC XXIII PML|JSC XXIII PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |JUMBO-II-Jet|JUMBO-II-Jet|JUMBO II Jet|JUMBO II Jet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |MechanicalTubingPunch|MechanicalTubingPunch|Mechanical Tubing Punch|Mechanical Tubing Punch|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |NCFV-JumboJet|NCFV-JumboJet|NCF V Jumbo Jet|NCF V Jumbo Jet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
@@ -163,31 +162,20 @@ The Perforating Gun Carrier Model used in a perforation interval.
 |PowerSpiralEJ-HMX-Powerspiral|PowerSpiralEJ-HMX-Powerspiral|PowerSpiral EJ, HMX, Powerspiral|PowerSpiral EJ, HMX, Powerspiral|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Predator|Predator|Predator|Predator|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Predator|
 |PuncherGun|PuncherGun|Puncher Gun|Puncher Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|R.T.|R.T.|R.T.|R.T.|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|R.T.|
 |RadioActiveBulletGun|RadioActiveBulletGun|Radio Active Bullet Gun|Radio Active Bullet Gun|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|RTG-PML-RC|RTG-PML-RC|RTG PML RC|RTG PML RC|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|RTG-PML|RTG-PML|RTG PML|RTG PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
+|RTG-PML-RC|RTG-PML-RC|RTG PML RC|Retrievable Tubing Gun PML RC|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
+|RTG-PML|RTG-PML|RTG PML|Retrievable Tubing Gun PML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
 |ScallopBigHole|ScallopBigHole|Scallop Big Hole|Scallop Big Hole|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Scallop|Scallop|Scallop|Scallop|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Scallop|
 |ShogunStrip|ShogunStrip|Shogun Strip|Shogun Strip|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Silverjet|Silverjet|Silverjet|Silverjet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Silverjet|
 |Slimkone|Slimkone|Slimkone|Slimkone|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Slimkone|
 |SMM|SMM|SMM|SMM|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|SMM|
-|SSB-B.H.|SSB-B.H.|SSB B.H.|SSB B.H.|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
+|SSB-BH|SSB-BH|SSB Big Hole|SSB Big Hole|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.|2022-08-03T22:06:03+00:00|None|
 |SSB-III|SSB-III|SSB III|SSB III|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |SSB-II|SSB-II|SSB II|SSB II|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Stripjet|Stripjet|Stripjet|Stripjet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Stripjet|
 |TrueJetDML|TrueJetDML|True Jet DML|True Jet DML|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-HMX-15g|TubingConveyedGun-HMX-15g|Tubing Conveyed Gun (HMX) 15g|Tubing Conveyed Gun (HMX) 15g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-HMX-22g|TubingConveyedGun-HMX-22g|Tubing Conveyed Gun (HMX) 22g|Tubing Conveyed Gun (HMX) 22g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-HMX-25g|TubingConveyedGun-HMX-25g|Tubing Conveyed Gun (HMX) 25g|Tubing Conveyed Gun (HMX) 25g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-HMX-35g|TubingConveyedGun-HMX-35g|Tubing Conveyed Gun (HMX) 35g|Tubing Conveyed Gun (HMX) 35g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-PYX-12g|TubingConveyedGun-PYX-12g|Tubing Conveyed Gun (PYX) 12g|Tubing Conveyed Gun (PYX) 12g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-RDX-12.5g|TubingConveyedGun-RDX-12.5g|Tubing Conveyed Gun (RDX) 12.5g|Tubing Conveyed Gun (RDX) 12.5g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-RDX-22g|TubingConveyedGun-RDX-22g|Tubing Conveyed Gun (RDX) 22g|Tubing Conveyed Gun (RDX) 22g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-RDX-26g|TubingConveyedGun-RDX-26g|Tubing Conveyed Gun (RDX) 26g|Tubing Conveyed Gun (RDX) 26g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-RDX-32g|TubingConveyedGun-RDX-32g|Tubing Conveyed Gun (RDX) 32g|Tubing Conveyed Gun (RDX) 32g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|TubingConveyedGun-RDX-35g|TubingConveyedGun-RDX-35g|Tubing Conveyed Gun (RDX) 35g|Tubing Conveyed Gun (RDX) 35g|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |TubingConveyedGunTypeUnknown|TubingConveyedGunTypeUnknown|Tubing Conveyed Gun Type Unknown|Tubing Conveyed Gun Type Unknown|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Ultrajet25A|Ultrajet25A|Ultrajet 25A|Ultrajet 25A|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
 |Unijet|Unijet|Unijet|Unijet|Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Unijet|
