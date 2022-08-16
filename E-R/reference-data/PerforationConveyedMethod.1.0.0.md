@@ -102,16 +102,16 @@ Equipment type used to run perforation equipment downhole.
 * The table below shows all 8 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationConveyedMethod:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
-|-----|-----|-----|-----|-----|-----|-----|
-|BraidedLine|BraidedLine|Braided Line|Braided Line|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|CoiledTubing|CoiledTubing|Coiled Tubing|Coiled Tubing|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|DigitalSlickline|DigitalSlickline|Digital Slickline|Digital Slickline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|DrillPipe|DrillPipe|Drill Pipe|Drill Pipe|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|Slickline|Slickline|Slickline|Slickline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Slickline|
-|Tubing|Tubing|Tubing|Tubing aka TCP|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Tubing|
-|Undefined|Undefined|Undefined|Undefined|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Undefined|
-|Wireline|Wireline|Wireline|Wireline|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 232666a6.|2022-07-12T18:00:07+02:00|Wireline|
+|`id` with prefix `namespace:reference-data--PerforationConveyedMethod:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|BraidedLine|BraidedLine|Braided Line|A type of multistrand wireline used for slickline applications in which higher tension or weight-carrying ability is required|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|CoiledTubing|CoiledTubing|Coiled Tubing|A very long metal pipe, normally 1 to 3.25 in (25 to 83 mm) in diameter which is spooled on a large reel used to run/pull tubing in/out of hole.|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|DigitalSlickline|DigitalSlickline|Digital Slickline|Digital Slickline is an advance of regular slickline where the surface coating of the cable is used to transmit data to/from surface to tools/sensors being run on the slickline.|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|DrillPipe|DrillPipe|Drill Pipe|Hollow pipe used by the rig to convey and support the Bottom Hole Assembly (BHA) down the wellbore|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|Slickline|Slickline|Slickline|Slickline is a thin cable run into a well to place/install and/or retrieve tools downhole.|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|Tubing|Tubing|Tubing|Hollow pipe installed in the wellbore as part of the completion for the purpose of fluid production or injection. Tubing Conveyed Perforating or &#x27;TCP&#x27; is where the perforating guns are installed part of the tubing assembly and run in hole.|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|Undefined|Undefined|Undefined|The placement method for the perforations is unknown or not recorded|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
+|Wireline|Wireline|Wireline|Wireline is an electrical cable used to lower subsurface measurement and other tools into the wellbore and transmit data back to surface in realtime|Workbook Authoring/PerforationConveyedMethod.1.0.0.xlsx; commit SHA 4d420638.|2022-08-03T17:01:50+00:00|
 
 
  

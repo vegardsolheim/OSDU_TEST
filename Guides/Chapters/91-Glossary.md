@@ -1840,8 +1840,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md)
 <a name="Seismic-Processing-Stage-Type"></a>
 * **Seismic Processing Stage Type**<br>
-  (OSDU entity type **SeismicProcessingStageType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicProcessingStageType](../../E-R/reference-data/SeismicProcessingStageType.1.0.0.md)
+  (OSDU entity type **SeismicProcessingStageType** in group-type reference-data) Description: _A set of activities in a workflow for processing seismic data in preparation for interpretation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicProcessingStageType](../../E-R/reference-data/SeismicProcessingStageType.1.0.1.md)
 <a name="Seismic-Receiver-Type"></a>
 * **Seismic Receiver Type**<br>
   (OSDU entity type **SeismicReceiverType** in group-type reference-data) Description: _A catalog member defining a receiver type in seismic data acquisition._<br>

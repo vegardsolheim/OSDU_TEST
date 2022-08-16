@@ -445,7 +445,7 @@
     "SeismicFilteringTypeID": "namespace:reference-data--SeismicFilteringType:LowCut:",
     "Phase": "Example Phase",
     "Polarity": "Example Polarity",
-    "SeismicProcessingStageTypeID": "namespace:reference-data--SeismicProcessingStageType:Migration:",
+    "SeismicProcessingStageTypeID": "namespace:reference-data--SeismicProcessingStageType:Deconvolution:",
     "SampleInterval": 12345.6,
     "SampleCount": 2,
     "Difference": true,

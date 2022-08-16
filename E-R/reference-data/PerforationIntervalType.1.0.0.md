@@ -104,11 +104,11 @@ The method type used during the perforation of an interval.
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalType:`|Code|Name|Description|Source|CommitDate|NameAlias[].AliasName|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abrasive-HP-FluidJet|Abrasive-HP-FluidJet|Abrasive HP Fluid Jet|Abrasive HP Fluid Jet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|BulletPerf|BulletPerf|BulletPerf|BulletPerf|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|BulletPerf|
-|HPFluidJet|HPFluidJet|HPFluidJet|HPFluidJet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|HPFluidJet|
-|JetPerforate|JetPerforate|Jet Perforate|Jet Perforate|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
-|T-C-Punch|T-C-Punch|T/C Punch|T/C Punch|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|None|
+|Abrasive-HP-FluidJet|Abrasive-HP-FluidJet|Abrasive HP Fluid Jet|Abrasive Higf Pressure Fluid Jet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 1c71fa83.|2022-08-03T22:42:51+00:00|None|
+|BulletPerf|BulletPerf|BulletPerf|An early perforating method that used a hardened steel bullet or projectile, propelled by an explosive charge, to create a perforation tunnel. This method creates a low-permeability crushed zone and leaves the bullet and associated debris jammed at the end of the tunnel.|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 1c71fa83.|2022-08-03T22:42:51+00:00|None|
+|HPFluidJet|HPFluidJet|HPFluidJet|High Pressure Water Jet|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 1c71fa83.|2022-08-03T22:42:51+00:00|None|
+|JetPerforate|JetPerforate|Jet Perforate|The use of shaped explosive charges to create perforation tunnels. The explosive charge produces an extremely high-pressure jet that penetrates the casing or liner to shoot into the reservoir formation.|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 1c71fa83.|2022-08-03T22:42:51+00:00|None|
+|T-C-Punch|T-C-Punch|T/C Punch|Tubing Perforator Punch|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 1c71fa83.|2022-08-03T22:42:51+00:00|None|
 |Undefined|Undefined|Undefined|Undefined|Workbook Authoring/PerforationIntervalType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|Undefined|
 
 
