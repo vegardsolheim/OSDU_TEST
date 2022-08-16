@@ -137,7 +137,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:B.H.Charge",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:BHCharge",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
       "acl": {
         "owners": [
@@ -156,11 +156,11 @@
         ]
       },
       "data": {
-        "Name": "B.H. Charge",
-        "Description": "B.H. Charge",
-        "Code": "B.H.Charge",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Name": "BH Charge",
+        "Description": "Big Hole Charge",
+        "Code": "BHCharge",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -444,7 +444,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:D.P.",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:DeepPenetrating",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
       "acl": {
         "owners": [
@@ -463,16 +463,11 @@
         ]
       },
       "data": {
-        "Name": "D.P.",
-        "NameAlias": [
-          {
-            "AliasName": "D.P."
-          }
-        ],
-        "Description": "D.P.",
-        "Code": "D.P.",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Name": "Deep Penetrating",
+        "Description": "Deep Penetrating",
+        "Code": "DeepPenetrating",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -802,11 +797,11 @@
         ]
       },
       "data": {
-        "Name": "HSC X PML",
-        "Description": "HSC X PML",
+        "Name": "Hollow Steel Carrier X PML",
+        "Description": "Hollow Steel Carrier X PML",
         "Code": "HSC-X-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -829,11 +824,11 @@
         ]
       },
       "data": {
-        "Name": "HSC XXIII PML",
-        "Description": "HSC XXIII PML",
+        "Name": "Hollow Steel Carrier XXIII PML",
+        "Description": "Hollow Steel Carrier XXIII PML",
         "Code": "HSC-XXIII-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -945,33 +940,6 @@
         "Name": "Hyperjet III",
         "Description": "Hyperjet III",
         "Code": "Hyperjet-III",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:JSC-XXIII-PML",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "JSC XXIII PML",
-        "Description": "JSC XXIII PML",
-        "Code": "JSC-XXIII-PML",
         "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
         "CommitDate": "2022-07-15T13:22:17+02:00"
       }
@@ -1640,38 +1608,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:R.T.",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "R.T.",
-        "NameAlias": [
-          {
-            "AliasName": "R.T."
-          }
-        ],
-        "Description": "R.T.",
-        "Code": "R.T.",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:RadioActiveBulletGun",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
       "acl": {
@@ -1719,10 +1655,10 @@
       },
       "data": {
         "Name": "RTG PML",
-        "Description": "RTG PML",
+        "Description": "Retrievable Tubing Gun PML",
         "Code": "RTG-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -1746,10 +1682,10 @@
       },
       "data": {
         "Name": "RTG PML RC",
-        "Description": "RTG PML RC",
+        "Description": "Retrievable Tubing Gun PML RC",
         "Code": "RTG-PML-RC",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -1935,7 +1871,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SSB-B.H.",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:SSB-BH",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
       "acl": {
         "owners": [
@@ -1954,11 +1890,11 @@
         ]
       },
       "data": {
-        "Name": "SSB B.H.",
-        "Description": "SSB B.H.",
-        "Code": "SSB-B.H.",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Name": "SSB Big Hole",
+        "Description": "SSB Big Hole",
+        "Code": "SSB-BH",
+        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
+        "CommitDate": "2022-08-03T22:06:03+00:00"
       }
     },
     {
@@ -2097,276 +2033,6 @@
         "Name": "Tubing Conveyed Gun Type Unknown",
         "Description": "Tubing Conveyed Gun Type Unknown",
         "Code": "TubingConveyedGunTypeUnknown",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-HMX-15g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (HMX) 15g",
-        "Description": "Tubing Conveyed Gun (HMX) 15g",
-        "Code": "TubingConveyedGun-HMX-15g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-HMX-22g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (HMX) 22g",
-        "Description": "Tubing Conveyed Gun (HMX) 22g",
-        "Code": "TubingConveyedGun-HMX-22g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-HMX-25g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (HMX) 25g",
-        "Description": "Tubing Conveyed Gun (HMX) 25g",
-        "Code": "TubingConveyedGun-HMX-25g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-HMX-35g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (HMX) 35g",
-        "Description": "Tubing Conveyed Gun (HMX) 35g",
-        "Code": "TubingConveyedGun-HMX-35g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-PYX-12g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (PYX) 12g",
-        "Description": "Tubing Conveyed Gun (PYX) 12g",
-        "Code": "TubingConveyedGun-PYX-12g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-RDX-22g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (RDX) 22g",
-        "Description": "Tubing Conveyed Gun (RDX) 22g",
-        "Code": "TubingConveyedGun-RDX-22g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-RDX-26g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (RDX) 26g",
-        "Description": "Tubing Conveyed Gun (RDX) 26g",
-        "Code": "TubingConveyedGun-RDX-26g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-RDX-32g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (RDX) 32g",
-        "Description": "Tubing Conveyed Gun (RDX) 32g",
-        "Code": "TubingConveyedGun-RDX-32g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-RDX-35g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (RDX) 35g",
-        "Description": "Tubing Conveyed Gun (RDX) 35g",
-        "Code": "TubingConveyedGun-RDX-35g",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
-      }
-    },
-    {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:TubingConveyedGun-RDX-12.5g",
-      "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "Tubing Conveyed Gun (RDX) 12.5g",
-        "Description": "Tubing Conveyed Gun (RDX) 12.5g",
-        "Code": "TubingConveyedGun-RDX-12.5g",
         "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
         "CommitDate": "2022-07-15T13:22:17+02:00"
       }
