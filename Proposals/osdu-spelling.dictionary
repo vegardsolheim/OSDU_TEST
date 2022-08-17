@@ -5,6 +5,7 @@
 4d
 8bit
 abcd
+accelerograph
 accuracies
 affine
 alkalinity
@@ -256,6 +257,7 @@ md5
 metadata
 mf
 mfg
+microseismic
 min
 mitigations
 ml
@@ -378,6 +380,7 @@ segy
 seismic2d
 seismic3d
 seismicdomaintype
+seismοmeter
 semver
 serialized
 sg

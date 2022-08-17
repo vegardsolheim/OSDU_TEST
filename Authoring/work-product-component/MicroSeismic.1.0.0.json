@@ -1,0 +1,345 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/MicroSeismic.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MicroSeismic",
+  "description": "Microseismic is the energy coming from low magnitude Earthquakes and small-scale movements. They are caused by a man-made source (i.e. drilling, mining and hydrocarbon production). Micro-earthquakes are earthquakes with magnitude less than zero. Furthermore, they occur due to the volume change within the rock-mass or change in the shear-stress components. Knowing the microseismic event location is crucial for processing, interpretation and building a velocity model. Creating the velocity model is the first step in determining the microseismic event's locations. By that we can reduce uncertainty of position. Integrating the velocity model with sonic data (log data) and surface seismic data provides the best use of the microseismic data.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "WellboreID": {
+          "type": "string",
+          "title": "Wellbore ID",
+          "description": "The relationship to the wellbore.",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "InstrumentsData": {
+          "type": "object",
+          "title": "InstrumentsData",
+          "description": "The Instrument data provides the details of the instruments used to collect this information. Oil field have multiple instruments and this nested structure provides the information of that instrument and the type of data collected",
+          "properties": {
+            "Name": {
+              "type": "string",
+              "title": "Name",
+              "description": "Name of the instrument used to capture the microseismic events",
+              "example": "Broadband Seismic Sensor"
+            },
+            "Type": {
+              "type": "string",
+              "title": "Type",
+              "description": "Type of instrument used to capture the Microseismic events. Like Seism\u03bfmeter, Accelerograph",
+              "example": "Seism\u03bfmeter, Accelerograph"
+            },
+            "Orientation": {
+              "type": "number",
+              "title": "Orientation",
+              "description": "Describes the orientation angle in which the instrument is placed. Rotation Matrix - Trace polarity",
+              "x-osdu-frame-of-reference": "UOM:plane angle"
+            },
+            "Location": {
+              "type": "object",
+              "title": "Location",
+              "description": "X, Y, Z coordinates where the location is placed on earth",
+              "properties": {
+                "x": {
+                  "type": "number",
+                  "title": "x",
+                  "description": "Latitude of the location where the event has happened",
+                  "example": 175.23
+                },
+                "y": {
+                  "type": "number",
+                  "title": "y",
+                  "description": "Longitude of the location where the event has happened",
+                  "example": 24
+                },
+                "z": {
+                  "type": "number",
+                  "title": "z",
+                  "description": "Depth of location where the event has happened",
+                  "example": 100
+                },
+                "t": {
+                  "type": "number",
+                  "title": "t",
+                  "description": "Time of the event. Computation done by processor to find the time taken by event to travel back to the instrument.  This involves using the velocity model etc.,\n\nt =  Time when wave form was generated + time take for event to travel back to the instrument."
+                },
+                "deltaX": {
+                  "type": "number",
+                  "title": "deltaX",
+                  "description": "percentage of error difference/standard deviation",
+                  "example": -0.24
+                },
+                "deltaY": {
+                  "type": "number",
+                  "title": "deltaY",
+                  "description": "percentage of error difference/standard deviation",
+                  "example": 1
+                },
+                "deltaZ": {
+                  "type": "number",
+                  "title": "deltaZ",
+                  "description": "percentage of error difference/standard deviation",
+                  "example": -10
+                }
+              }
+            },
+            "DistanceFromWell": {
+              "type": "number",
+              "title": "Distance from Well",
+              "description": "Describes the distance of instruments from well. This can be used to determine the strength of energy or wave form from the well",
+              "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "Vendor": {
+              "type": "string",
+              "title": "Vendor",
+              "description": "Name of the Vendor/Service company who recorded the events"
+            },
+            "DeploymentOfInstruments": {
+              "type": "string",
+              "title": "Deployment of Instruments",
+              "description": "Describes how the instruments are deployed. Are the instruments on the Surface, Downhole or Burried",
+              "example": "Surface, Downhole, Burried"
+            },
+            "ProjectDateTime": {
+              "type": "object",
+              "title": "Project Date Time",
+              "description": "DateTime Of Project",
+              "x-osdu-frame-of-reference": "DateTime"
+            }
+          }
+        },
+        "TriggeredEvents": {
+          "type": "array",
+          "title": "TriggeredEvents",
+          "description": "Data of Microseismic events as captured by the instruments",
+          "x-osdu-indexing": {
+            "type": "nested"
+          },
+          "items": {
+            "type": "object",
+            "title": "TriggeredEvent",
+            "description": "The data structure for a single micro-seismic event, which has been triggered.",
+            "properties": {
+              "Events": {
+                "type": "array",
+                "title": "Events",
+                "description": "Array of events that are captured by different instruments",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+                }
+              },
+              "EventLocation": {
+                "type": "object",
+                "title": "EventLocation",
+                "description": "Location where event has occurred",
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "title": "x",
+                    "description": "Latitude of the location where the event has happened",
+                    "example": 175.23
+                  },
+                  "y": {
+                    "type": "number",
+                    "title": "y",
+                    "description": "Longitude of the location where the event has happened",
+                    "example": 24
+                  },
+                  "z": {
+                    "type": "number",
+                    "title": "z",
+                    "description": "Depth of location where the event has happened",
+                    "example": 100
+                  },
+                  "t": {
+                    "type": "number",
+                    "title": "t",
+                    "description": "Time of the event. Computation done by processor to find the time taken by event to travel back to the instrument.  This involves using the velocity model etc.,\n\nt =  Time when wave form was generated + time take for event to travel back to the instrument."
+                  },
+                  "deltaX": {
+                    "type": "number",
+                    "title": "deltaX",
+                    "description": "percentage of error difference/standard deviation",
+                    "example": -0.24
+                  },
+                  "deltaY": {
+                    "type": "number",
+                    "title": "deltaY",
+                    "description": "percentage of error difference/standard deviation",
+                    "example": 1
+                  },
+                  "deltaZ": {
+                    "type": "number",
+                    "title": "deltaZ",
+                    "description": "percentage of error difference/standard deviation",
+                    "example": -10
+                  }
+                }
+              },
+              "P_Picks": {
+                "type": "number",
+                "title": "p-picks",
+                "description": "Number of p-waves captured during the event"
+              },
+              "S_Picks": {
+                "type": "number",
+                "title": "s-picks",
+                "description": "Number of s-waves captured during the event"
+              },
+              "P_ArrivalTime": {
+                "type": "number",
+                "title": "p-arrivalTime",
+                "description": "time take by P-wave event to travel back to the instrument."
+              },
+              "P_RmsError": {
+                "type": "number",
+                "title": "p-rms-error",
+                "description": "p-wave root mean square error"
+              },
+              "S_ArrivalTime": {
+                "type": "number",
+                "title": "s-arrivalTime",
+                "description": "time take by s-wave event to travel back to the instrument."
+              },
+              "S_RmsError": {
+                "type": "number",
+                "title": "s-rms-error",
+                "description": "s-wave root mean square error"
+              },
+              "Magnitude": {
+                "type": "number",
+                "title": "Magnitude",
+                "description": "Moment of magnitude, the moment of energy in the rupture of the earth. Measured in Richter Scale."
+              },
+              "DeltaMagnitude": {
+                "type": "number",
+                "title": "DeltaMagnitude"
+              },
+              "MomentOfEvent": {
+                "type": "number",
+                "title": "MomentOfEvent",
+                "description": "Force the instrument measures when any seismic event happens in the subsurface of earth (Downhole)."
+              },
+              "MomentTensor": {
+                "type": "object",
+                "title": "MomentTensor",
+                "description": "3x3 moment tensor and is working to gather information from multiple directions and represents source type",
+                "properties": {
+                  "SourceType": {
+                    "type": "number",
+                    "title": "SourceType",
+                    "example": 175.23
+                  },
+                  "FocalMechanism": {
+                    "type": "number",
+                    "title": "FocalMechanism",
+                    "example": 24
+                  },
+                  "Strike": {
+                    "type": "number",
+                    "title": "Strike",
+                    "example": 100
+                  },
+                  "Rake": {
+                    "type": "number",
+                    "title": "Rake"
+                  },
+                  "Dip": {
+                    "type": "number",
+                    "title": "Dip",
+                    "example": -0.24
+                  }
+                }
+              },
+              "CornerPointFrequency": {
+                "type": "number",
+                "title": "CornerPointFrequency"
+              },
+              "P_SignalToNoise": {
+                "type": "number",
+                "title": "P-SignalToNoise"
+              },
+              "Cavity": {
+                "type": "number",
+                "title": "Cavity"
+              },
+              "PeakGroundVelocity": {
+                "type": "number",
+                "title": "PeakGroundVelocity"
+              },
+              "QualityFlag": {
+                "type": "string",
+                "title": "QualityFlag"
+              },
+              "Conditions": {
+                "type": "object",
+                "title": "Conditions",
+                "description": "Describes the conditions in which the event has occurred",
+                "properties": {
+                  "Amplitude": {
+                    "type": "number",
+                    "title": "Amplitude",
+                    "description": "Wave forms generated by the Micro-seismic instruments",
+                    "example": 175.23
+                  },
+                  "Time": {
+                    "type": "string",
+                    "title": "Time",
+                    "description": "Date and time when the instrument generate the wave",
+                    "format": "date-time",
+                    "example": "2020-12-16T11:52:24.477Z",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "WaveFormType": {
+                    "type": "string",
+                    "title": "WaveForm Type",
+                    "description": "S-form or P-form",
+                    "example": "p-wave or s-wave"
+                  },
+                  "SampleRate": {
+                    "type": "number",
+                    "title": "SampleRate",
+                    "description": "Example value: 1milli second",
+                    "example": "1 ms",
+                    "x-osdu-frame-of-reference": "UOM:time"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

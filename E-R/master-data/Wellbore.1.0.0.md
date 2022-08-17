@@ -243,6 +243,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [MicroSeismic.1.0.0](../work-product-component/MicroSeismic.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |

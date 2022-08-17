@@ -174,6 +174,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GenericProperty.1.0.0](GenericProperty.1.0.0.md) | TimeSeriesID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [MicroSeismic.1.0.0](MicroSeismic.1.0.0.md) | TriggeredEvents[].Events[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | TimeSeriesID | one |  |

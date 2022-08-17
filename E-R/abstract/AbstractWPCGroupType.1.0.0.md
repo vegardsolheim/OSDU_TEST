@@ -78,6 +78,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [LocalModelCompoundCrs.1.0.0](../work-product-component/LocalModelCompoundCrs.1.0.0.md) | allOf | one |  |
 | Included by | [LocalModelFeature.1.0.0](../work-product-component/LocalModelFeature.1.0.0.md) | allOf | one |  |
 | Included by | [LocalRockVolumeFeature.1.0.0](../work-product-component/LocalRockVolumeFeature.1.0.0.md) | allOf | one |  |
+| Included by | [MicroSeismic.1.0.0](../work-product-component/MicroSeismic.1.0.0.md) | allOf | one |  |
 | Included by | [NotionalSeismicLine.1.0.0](../work-product-component/NotionalSeismicLine.1.0.0.md) | allOf | one |  |
 | Included by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | allOf | one |  |
 | Included by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | allOf | one |  |

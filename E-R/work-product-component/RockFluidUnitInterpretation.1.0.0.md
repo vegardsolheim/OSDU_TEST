@@ -202,6 +202,7 @@ A type of rock fluid feature-interpretation , this class identifies a rock fluid
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](GeologicUnitOccurrenceInterpretation.1.0.0.md) | GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [GridConnectionSetRepresentation.1.0.0](GridConnectionSetRepresentation.1.0.0.md) | InterpretationIDs[] | many (as array) |  |
+| Referred to by | [MicroSeismic.1.0.0](MicroSeismic.1.0.0.md) | TriggeredEvents[].Events[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [ReservoirCompartmentInterpretation.1.0.0](ReservoirCompartmentInterpretation.1.0.0.md) | ReservoirCompartmentUnits[].RockFluidUnitIDs[] | many (as array) |  |

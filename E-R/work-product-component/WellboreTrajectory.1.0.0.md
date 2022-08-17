@@ -206,6 +206,7 @@ Work Product Component describing an individual instance of a wellbore trajector
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [MicroSeismic.1.0.0](MicroSeismic.1.0.0.md) | TriggeredEvents[].Events[] | many (as array) | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](PPFGDataset.1.0.0.md) | ReferenceWellTrajectoryID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedLithology.1.0.0](PlannedLithology.1.0.0.md) | GeologyIntervals[].ReferenceWellboreTrajectoryID | many (as array) |  |

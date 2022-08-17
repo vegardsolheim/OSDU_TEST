@@ -1109,6 +1109,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Metropolitan Area**<br>
   (GeoPoliticalEntityType) Area governed by a Metropolitan Area-like related system. Metropolitan Area is represented as GeoPoliticalEntityType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoPoliticalContext](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), [master-data--GeoPoliticalEntity](../../E-R/master-data/GeoPoliticalEntity.1.0.0.md)
+<a name="Micro-Seismic"></a>
+* **Micro Seismic**<br>
+  (OSDU entity type **MicroSeismic** in group-type work-product-component) Description: _Microseismic is the energy coming from low magnitude Earthquakes and small-scale movements. They are caused by a man-made source (i.e. drilling, mining and hydrocarbon production). Micro-earthquakes are earthquakes with magnitude less than zero. Furthermore, they occur due to the volume change within the rock-mass or change in the shear-stress components. Knowing the microseismic event location is crucial for processing, interpretation and building a velocity model. Creating the velocity model is the first step in determining the microseismic event's locations. By that we can reduce uncertainty of position. Integrating the velocity model with sonic data (log data) and surface seismic data provides the best use of the microseismic data._<br>
+    &rarr; _OSDU types/schemas:_ [work-product-component--MicroSeismic](../../E-R/work-product-component/MicroSeismic.1.0.0.md)
 <a name="Model-Feature"></a>
 * **Model Feature**<br>
   (OSDU entity type **ModelFeature** in group-type master-data) Description: _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._<br>

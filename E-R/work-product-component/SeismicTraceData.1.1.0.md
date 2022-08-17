@@ -261,6 +261,7 @@ A single logical dataset containing seismic samples.
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
+| Referred to by | [MicroSeismic.1.0.0](MicroSeismic.1.0.0.md) | TriggeredEvents[].Events[] | many (as array) | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SeismicFault.1.0.0](SeismicFault.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
