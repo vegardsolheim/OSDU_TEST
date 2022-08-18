@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 403-ppdm-descriptions</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 379-schema-usage-guide</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-07-22 16:54:37+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|74b04820c587b619d3fa1eaf5a5ae33919a386cd|_To be updated manually when publishing to the community repository._|

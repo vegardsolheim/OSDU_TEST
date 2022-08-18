@@ -261,6 +261,17 @@ Additional context that can be captured with Technical Assurance on WPCs:
 * **'EffectiveDate'** - Date for when the Technical Assurance value was determined
 * **'Comment'** - Any additional context for the determination of Technical Assurance
 
+The array usage of the [AbstractTechnicalAssurance](../../E-R/abstract/AbstractTechnicalAssurance.1.0.0.md) in 
+[AbstractWPCGroupType](../../E-R/abstract/AbstractWPCGroupType.1.0.0.md) implies the possibility of contradicting 
+`data.TechnicalAssurances[]` members. 
+
+**Recommendation:**
+
+> When there are multiple perspectives for TechnicalAssurance and they are in conflict with one another, the operator's
+> business process is responsible to resolve disagreements/conflicts. In these cases, applications should present the
+> context to the data consumer and the consumer will need to make a determination on the overall quality or trust for a
+> record.
+
 ### 6.3.3 Example Use Cases
 
 Below are a few example use cases on when providing additional context for Technical Assurance could be needed. They are
@@ -346,7 +357,7 @@ Only 6 of the 45 seismic volumes are recommended for this use and were indicated
 **Use Case 3**: The seismic interpreter wants to use the latest trusted seismic volumes that have been generated and
 finalized for stratigraphic analysis to compute the thickness of the reservoirs.
 
-Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid Stack for example) and
+Only 3 of the 45 volumes were identified and recommended for this use (Quad Phase Near to Mid-Stack for example) and
 although the seismic volumes capture the thicknesses of reservoirs, they are not recommended for general seismic
 interpretation for creating regional horizons/surfaces. This was indicated by the following Technical Assurance update
 on a PersistentCollection record.
