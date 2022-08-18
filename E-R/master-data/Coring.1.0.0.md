@@ -235,6 +235,7 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | CoringID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

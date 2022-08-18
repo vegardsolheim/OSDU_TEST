@@ -121,6 +121,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [GeologicUnitShapeType.1.0.0](../reference-data/GeologicUnitShapeType.1.0.0.md) | allOf | one |  |
 | Included by | [GeologicalFormation.1.0.0](../reference-data/GeologicalFormation.1.0.0.md) | allOf | one |  |
 | Included by | [GrainDensityMeasurementType.1.0.0](../reference-data/GrainDensityMeasurementType.1.0.0.md) | allOf | one |  |
+| Included by | [GrainSizeAnalysisMethod.1.0.0](../reference-data/GrainSizeAnalysisMethod.1.0.0.md) | allOf | one |  |
+| Included by | [GrainSizeClassification.1.0.0](../reference-data/GrainSizeClassification.1.0.0.md) | allOf | one |  |
+| Included by | [GrainSizeClassificationScheme.1.0.0](../reference-data/GrainSizeClassificationScheme.1.0.0.md) | allOf | one |  |
 | Included by | [HeaderKeyName.1.0.0](../reference-data/HeaderKeyName.1.0.0.md) | allOf | one |  |
 | Included by | [IjkCellFace.1.0.0](../reference-data/IjkCellFace.1.0.0.md) | allOf | one |  |
 | Included by | [InSARApplication.1.0.0](../reference-data/InSARApplication.1.0.0.md) | allOf | one |  |
@@ -219,6 +222,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [RiskResponseStatus.1.0.0](../reference-data/RiskResponseStatus.1.0.0.md) | allOf | one |  |
 | Included by | [RiskSubCategory.1.0.0](../reference-data/RiskSubCategory.1.0.0.md) | allOf | one |  |
 | Included by | [RiskType.1.0.0](../reference-data/RiskType.1.0.0.md) | allOf | one |  |
+| Included by | [RockSampleAnalysisType.1.0.0](../reference-data/RockSampleAnalysisType.1.0.0.md) | allOf | one |  |
 | Included by | [RockSampleType.1.0.0](../reference-data/RockSampleType.1.0.0.md) | allOf | one |  |
 | Included by | [SampleOrientationType.1.0.0](../reference-data/SampleOrientationType.1.0.0.md) | allOf | one |  |
 | Included by | [SatelliteGeometry.1.0.0](../reference-data/SatelliteGeometry.1.0.0.md) | allOf | one |  |
