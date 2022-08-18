@@ -75,12 +75,14 @@ class Constants(object):
     TAGS_TO_SWAP = [SRN_NAMESPACE_PREFIX, SCHEMA_AUTHORITY_SOURCE, DATA_OWNERS_GROUP, DATA_VIEWERS_GROUP,
                     ISO_3166_ALPHA_2_CODE, LEGAL_TAG]
     VALUES_FOR_TAGS = []
+    META_KEY = 'meta[]'
     # composed, fixed values
     ACL = {'owners': [DATA_OWNERS_GROUP], 'viewers': [DATA_VIEWERS_GROUP]}
     LEGAL = {'legaltags': [LEGAL_TAG], 'otherRelevantDataCountries': [ISO_3166_ALPHA_2_CODE]}
     UTF8 = 'utf-8'
     # exclusions
-    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)']
+    EXCLUDED_COLUMNS = ['Action', 'Comment (COMPANY: insert comment)', 'State', '(COMMENTS: insert comment)',
+                        META_KEY]
     OSDU_CRS_CT_CATALOG_XLS = 'CRS_CT_EBCRS_list_OSDU.xlsx'
     EXCEPTION_WORKBOOKS = ['UnitOfMeasureConfiguration.1.0.0.xlsx']
     UOM_CONFIG = EXCEPTION_WORKBOOKS[0]
@@ -516,7 +518,7 @@ class TypeCatalog(object):
     def __init__(self):
         path = os.path.join(Constants.ROOT, Constants.MANIFESTS, self.TYPE, self.FILE_MANIFEST + Constants.JSON)
         types = Constants.load_json(path)
-        self.__types = self.__read(types.get(Constants.REFERENCE_DATA, list()))
+        self.__types = self.__read(types.get(Constants.REFERENCE_DATA, []))
 
     @staticmethod
     def __read(types: list) -> dict:
@@ -1150,7 +1152,7 @@ class ReferenceCatalogs(object):
     @staticmethod
     def __look_up(records: list, value: str, identifier: str) -> str:
         for item in records:
-            the_id = item.get(Constants.SYS_DATA, dict()).get(identifier, '')
+            the_id = item.get(Constants.SYS_DATA, {}).get(identifier, '')
             if the_id == value:
                 return item.get('id', '')
         return ''
@@ -1389,6 +1391,7 @@ class ManifestGenerator(object):
                 data, add_me = self.__create_data_block(row)
                 if add_me:
                     new_record = self.__create_manifest_record(reader.entity, identity, data, reader.path, sha)
+                    self.__populate_meta(row, new_record)
                     new_record = self.__check_record_for_change(look_up, previous_records, new_record, reader.path, sha)
                     self.__report_changes(new_record, data)
                     records.append(new_record)
@@ -1404,6 +1407,21 @@ class ManifestGenerator(object):
             )
         Constants.save_json(file_path, {Constants.SYS_KIND: Constants.MANIFEST_KIND, Constants.REFERENCE_DATA: records})
         Logger.CONTEXT = ''
+
+    @staticmethod
+    def __populate_meta(row: dict, new_record: dict):
+        meta_block = []
+        if Constants.META_KEY in row:
+            value = row.get(Constants.META_KEY, [])
+            try:
+                meta_block = json.loads(value)
+                if not isinstance(meta_block, list):
+                    Logger.log_error_or_warning(f'Error: meta[] is expected to be a JSON array:\n"{value}".')
+                    meta_block = []
+            except json.decoder.JSONDecodeError as e:
+                Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+        if meta_block:
+            new_record['meta'] = meta_block
 
     @staticmethod
     def __read_previous_manifest_records(file_path: str) -> Tuple[dict, list]:
@@ -1485,20 +1503,19 @@ class ManifestGenerator(object):
 
     @staticmethod
     def __build_name_alias(key, value, result):
-        aliases = result.get(ManifestGenerator.NAME_ALIAS, list())
+        aliases = result.get(ManifestGenerator.NAME_ALIAS, [])
         values = ManifestGenerator.__extract_array_elements(value)
         for i, v in enumerate(values):
             val = Constants.create_id(v)
             if i + 1 > len(aliases):
-                aliases.append(dict())
+                aliases.append({})
             alias = aliases[i]
             if key == 'AliasNameTypeID':
-                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}' \
-                             f'AliasNameType:{val}:'
+                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:'
 
             elif key == 'DefinitionOrganisationID':
-                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}' \
-                             f'StandardsOrganisation:{val}:'
+                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:'
+
             else:
                 alias[key] = v
         return aliases
@@ -1966,7 +1983,7 @@ class GitScanner(object):
                     if count % 50 == 0:
                         print('')
                     sys.stdout.flush()
-                    data = self.data.get(workbook, dict())
+                    data = self.data.get(workbook, {})
                     data[folder] = {}
                     status = self.UNCOMMITTED_CHANGES if _path in self.uncommitted else 'Committed'
                     data[folder][Constants.COMMIT] = status
@@ -1990,7 +2007,7 @@ class GitScanner(object):
                 elif workbook == Constants.UOM_CONFIG:
                     l_cdt = UoMConfigurations.get_commit_date()
                     l_sha = next((sha for sha, cdt in self.commit_lut.items() if cdt == l_cdt), '-')
-                    data = self.data.get(workbook, dict())
+                    data = self.data.get(workbook, {})
                     data[folder] = {}
                     data[folder][Constants.DATE] = l_cdt.astimezone(pytz.UTC).isoformat()
                     data[folder][Constants.SHA] = l_sha
@@ -1998,7 +2015,7 @@ class GitScanner(object):
                     data[folder][Constants.PATH] = _path
                     self.data[workbook] = data
                 elif workbook in Constants.EXCEPTION_WORKBOOKS:
-                    data = self.data.get(workbook, dict())
+                    data = self.data.get(workbook, {})
                     data[folder] = {
                         Constants.DATE: '-',
                         Constants.SHA: 'No content in workbook',
