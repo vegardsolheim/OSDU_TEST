@@ -1,0 +1,63 @@
+{
+  "x-osdu-review-status": "Accepted",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/GrainSizeClassificationScheme.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GrainSizeClassificationScheme",
+  "description": "GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "Count": {
+          "type": "integer",
+          "title": "Count",
+          "description": "The number of intervals in this GrainSizeClassificationScheme."
+        },
+        "GrainSizeClassificationIDs": {
+          "type": "array",
+          "title": "Grain Size Classification IDs",
+          "description": "The array of GrainSizeClassification associated to the GrainSizes array values. The list is ordered by the coarsest category first followed by finer categories. The array has the length Count;  GrainSizes and SieveNumbers have one element less, Count-1.",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-GrainSizeClassification:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "GrainSizes": {
+          "type": "array",
+          "title": "Minimum Grain Sizes",
+          "description": "The array of minimum grain size diameters, which implicitly defines a continuous ste of intervals. The array has the length Count-1. GrainSizes is ordered by descending values. The first interval is open ended, i.e., larger than GrainSizes[0], the last interval is open ended, i.e., smaller than GranSizes[Count-2].",
+          "x-osdu-frame-of-reference": "UOM:length",
+          "items": {
+            "type": "number"
+          }
+        },
+        "SieveNumbers": {
+          "type": "array",
+          "title": "ASTM Sieve Numbers",
+          "description": "A string array holding the ASTM E11 sieve numbers (or range size codes). SieveNumbers strings are ordered the same way as the GrainSizeCategories and GrainSizes arrays had has the array length Count-1.",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
