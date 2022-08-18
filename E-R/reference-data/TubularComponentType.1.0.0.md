@@ -11,6 +11,7 @@ Specifies the types of components that can be used in a tubular string. These ar
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularComponentType.1.0.0.json](../../Authoring/reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularComponentType.1.0.0.json](../../Generated/reference-data/TubularComponentType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularComponentType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TubularComponentType.1.0.0.json)
 * Link to &rarr; [Example Record TubularComponentType.1.0.0.json](../../Examples/reference-data/TubularComponentType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -168,11 +169,11 @@ Specifies the types of components that can be used in a tubular string. These ar
 |Mud%20Line%20Suspension%20Cap|Mud Line Suspension Cap|Mud Line Suspension Cap|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |Mud-Line%20Tubing%20Hanger|Mud-Line Tubing Hanger|Mud-Line Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |Open%20Hole%20Packer|Open Hole Packer|Open Hole Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|Pack%20Off%20Tubing%20Hanger|Pack Off Tubing Hanger|Pack Off Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
+|Packer|Packer|Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |PBR%20Female|PBR Female|PBR Female|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |PBR%20Traveller|PBR Traveller|PBR Traveller|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |PBR%20With%20Seal%20Stem|PBR With Seal Stem|PBR With Seal Stem|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Pack%20Off%20Tubing%20Hanger|Pack Off Tubing Hanger|Pack Off Tubing Hanger|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
-|Packer|Packer|Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |Perforated%20Joint%28s%29|Perforated Joint(s)|Perforated Joint(s)|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |Permanent%20Packer|Permanent Packer|Permanent Packer|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|
 |Polished%20Bore%20Receptacles|Polished Bore Receptacles|Polished Bore Receptacles|Workbook Published/TubularComponentType.1.0.0.xlsx; commit SHA 633c18d7.|2021-04-12T20:33:02+02:00|

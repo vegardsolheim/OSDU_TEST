@@ -8,9 +8,10 @@ GeoJSON is an open standard format designed for representing simple geographical
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.GeoJSON:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook File.GeoJSON.1.0.0.xlsx](../../Proposals/dataset/File.GeoJSON.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook File.GeoJSON.1.0.0.xlsx](../../Proposals/dataset/File.GeoJSON.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.GeoJSON.1.0.0.json](../../Authoring/dataset/File.GeoJSON.1.0.0.json)
 * Link to &rarr; [Generated Schema File.GeoJSON.1.0.0.json](../../Generated/dataset/File.GeoJSON.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.GeoJSON.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.GeoJSON.1.0.0.json)
 * Link to &rarr; [Example Record File.GeoJSON.1.0.0.json](../../Examples/dataset/File.GeoJSON.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
@@ -119,6 +120,7 @@ GeoJSON is an open standard format designed for representing simple geographical
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

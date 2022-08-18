@@ -322,7 +322,7 @@
         "LineageRelationshipType": "namespace:reference-data--LineageRelationshipType:Direct:"
       }
     ],
-    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",
+    "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Mixed:",
     "Remark": "Example Remark",
     "SeismicTraceDataIDs": [
       "namespace:work-product-component--SeismicTraceData:SeismicTraceData-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
@@ -332,13 +332,13 @@
     "HorizontalCRSID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
     "BinGridID": "namespace:work-product-component--SeismicBinGrid:SeismicBinGrid-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalDatumOffset": 12345.6,
-    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PBD:",
+    "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:ArbitraryPoint:",
     "ReplacementVelocity": 12345.6,
     "Faults": [
       {
         "SeismicFaultName": "Example SeismicFaultName",
         "SeismicFaultTypeID": "namespace:reference-data--SeismicFaultType:Thrust:",
-        "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:PrimarySeed:",
+        "SeismicPickingTypeID": "namespace:reference-data--SeismicPickingType:Mixed:",
         "SeismicFaultLength": 12345.6,
         "SeismicFaultLengthUOM": "namespace:reference-data--UnitOfMeasure:m:",
         "SeismicFaultSurfaceArea": 12345.6,

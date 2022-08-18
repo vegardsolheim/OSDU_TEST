@@ -9,6 +9,7 @@ So-called persistable reference strings carry a serialized JSON structure simply
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractPersistableReference.1.0.0.json](../../Authoring/abstract/AbstractPersistableReference.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractPersistableReference.1.0.0.json](../../Generated/abstract/AbstractPersistableReference.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractPersistableReference.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractPersistableReference.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Frame Of Reference](../../Examples/WorkedExamples/FrameOfReference/README.md)
 * Link to worked examples in context &rarr; [Topic: Summary of Geomatics in OSDU Schemas](../../Examples/WorkedExamples/Geomatics/README.md)
  

@@ -9,9 +9,10 @@ The IADC list of reasons why a bit might have been pulled
 * Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook BitReasonPulled.1.0.0.xlsx](../../Proposals/reference-data/BitReasonPulled.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook BitReasonPulled.1.0.0.xlsx](../../Proposals/reference-data/BitReasonPulled.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema BitReasonPulled.1.0.0.json](../../Authoring/reference-data/BitReasonPulled.1.0.0.json)
 * Link to &rarr; [Generated Schema BitReasonPulled.1.0.0.json](../../Generated/reference-data/BitReasonPulled.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BitReasonPulled.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BitReasonPulled.1.0.0.json)
 * Link to &rarr; [Example Record BitReasonPulled.1.0.0.json](../../Examples/reference-data/BitReasonPulled.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -120,8 +121,8 @@ The IADC list of reasons why a bit might have been pulled
 |TD|TD|TD|Total Depth/Casing Depth|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TQ|TQ|TQ|Torque|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TW|TW|TW|Twist Off|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|WC|WC|WC|Weather Conditions|IADC|Workbook Published/BitReasonPulled.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  

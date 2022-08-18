@@ -160,8 +160,24 @@ uses [Seismic Line Geometry](../../E-R/work-product-component/SeismicLineGeometr
 location. That work product component’s generic spatial location should be the low precision line position (“ends and
 bends”), while precise bin-by-bin coordinate information should be in the work product component’s file (CDP, X, Y, SP).
 
+## 9.7 SeismicTraceData Content
 
-## 9.7 Seismic Interpretation Representations
+It is important to understand the relationships between
+[SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.1.0.md) and the content representations. Original
+seismic SEG-Y files are represented by a
+dataset, [dataset--FileCollection.SEGY](../../E-R/dataset/FileCollection.SEGY.1.0.0.md). Optimized content
+representations
+like [dataset--FileCollection.Bluware.OpenVDS](../../E-R/dataset/FileCollection.Bluware.OpenVDS.1.0.0.md)
+and [dataset--FileCollection.Slb.OpenZGY](../../E-R/dataset/FileCollection.Slb.OpenZGY.1.0.0.md) can become content
+providers or artefacts, depending on the workflow sequence. The management of optimized content representations is
+deferred to
+the [Seismic DMS](https://community.opengroup.org/osdu/platform/domain-data-mgmt-services/seismic/seismic-dms-suite/seismic-store-service).
+
+Please refer to the WorkedExamples section for further details:
+* [Seismic data Loading manifests](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md) (not involving Seismic DMS)
+* [Pre-Stack examples](../../Examples/WorkedExamples/SeismicPreStack/README.md)
+
+## 9.8 Seismic Interpretation Representations
 
 Seismic Interpretation is tightly related to the seismic
 geometry, [3D Bin Grid](../../E-R/work-product-component/SeismicBinGrid.1.0.0.md) for 3D
@@ -191,6 +207,20 @@ For fault interpretation representations OSDU offers two ways of aggregation int
    representations [SeismicFault](../../E-R/work-product-component/SeismicFault.1.0.0.md) is the other alternative,
    which is symmetric to the way [SeismicHorizon](../../E-R/work-product-component/SeismicHorizon.1.1.0.md) are
    referenced from the framework.
+
+## 9.9 4D/Timelapse
+
+* **Definitions**
+    * **Timelapse Seismic:** Seismic that is acquired to assess changes in the subsurface over time and is accomplished
+      by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry.
+    * **4D Seismic:** 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished
+      by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry
+
+4D is more of a process than an explicit data type. The term '4D' is sometimes used as shorthand to describe reservoir
+monitoring, simulation, & forward casting utilizing 4D seismic; this document does not expand beyond the seismic itself
+
+Please refer to the WorkedExamples section for further details:
+* [Seismic 4D](../../Examples/WorkedExamples/Seismic4D/README.md)
 
 ---
 

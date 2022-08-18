@@ -11,6 +11,7 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema DimensionType.1.0.0.json](../../Authoring/reference-data/DimensionType.1.0.0.json)
 * Link to &rarr; [Generated Schema DimensionType.1.0.0.json](../../Generated/reference-data/DimensionType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource DimensionType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/DimensionType.1.0.0.json)
 * Link to &rarr; [Example Record DimensionType.1.0.0.json](../../Examples/reference-data/DimensionType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -113,6 +114,7 @@ Geometry along which a velocity model is defined, such as line (could be checksh
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | DimensionType | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | DimensionType | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

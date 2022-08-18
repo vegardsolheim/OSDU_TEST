@@ -8,12 +8,14 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Wellbore:1.1.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* **Migration Guide** to schema kind [`osdu:wks:master-data--Wellbore:1.1.0`](../../Guides/MigrationGuides/M12/Wellbore.1.0.0.md)
-* Link to &rarr; [Proposal workbook Wellbore.1.1.0.xlsx](../../Proposals/master-data/Wellbore.1.1.0.xlsx)
+* **Migration Guide** [`osdu:wks:master-data--Wellbore:1.0.0` &rarr; `osdu:wks:master-data--Wellbore:1.1.0`](../../Guides/MigrationGuides/M12/Wellbore.1.0.0.md)
+* Link to &rarr; [Proposal workbook Wellbore.1.1.0.xlsx](../../Proposals/master-data/Wellbore.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Wellbore.1.1.0.json](../../Authoring/master-data/Wellbore.1.1.0.json)
 * Link to &rarr; [Generated Schema Wellbore.1.1.0.json](../../Generated/master-data/Wellbore.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource Wellbore.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/Wellbore.1.1.0.json)
 * Link to &rarr; [Example Record Wellbore.1.1.0.json](../../Examples/master-data/Wellbore.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
+* Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -163,7 +165,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 |data.VerticalMeasurements[].EffectiveDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Effective Date Time|The date and time at which a vertical measurement instance becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurement|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|number|optional|Vertical Measurement|The value of the elevation or depth. Depth is positive downwards from a vertical reference or geodetic datum along a path, which can be vertical; elevation is positive upwards from a geodetic datum along a vertical path. Either can be negative.|(No pattern)|(No format)|UOM_via_property:VerticalMeasurementUnitOfMeasureID|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].TerminationDateTime|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Termination Date Time|The date and time at which a vertical measurement instance is no longer in effect.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurements[].VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Type Id|Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurements[].VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Type Id|Specifies the type of vertical measurement (TD, Plugback, Kickoff, Drill Floor, Rotary Table...).|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurementPathID &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Path Id|Specifies Measured Depth, True Vertical Depth, or Elevation.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementPath:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementPath](../reference-data/VerticalMeasurementPath.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].VerticalMeasurementSourceID &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Vertical Measurement Source Id|Specifies Driller vs Logger.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementSource:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementSource](../reference-data/VerticalMeasurementSource.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalMeasurements[].WellboreTVDTrajectoryID &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|[AbstractFacilityVerticalMeasurement.1.0.0](../abstract/AbstractFacilityVerticalMeasurement.1.0.0.md)|string|optional|Wellbore Tvd Trajectory Id|Specifies what directional survey or wellpath was used to calculate the TVD.|<code>^[\w\-\.]+:work-product-component\-\-WellboreTrajectory:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellboreTrajectory](../work-product-component/WellboreTrajectory.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -261,10 +263,13 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
+| Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [PerforationJob.1.0.0](PerforationJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](Risk.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].SourceWellboreID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].WellboreID | many (as array) |  |
 | Referred to by | [SurveyProgram.1.0.0](SurveyProgram.1.0.0.md) | WellboreID | one |  |

@@ -36,7 +36,7 @@ class MarkdownJsonFragmentMerger(object):
                 content = f.read()
             if fragments := MarkdownJsonFragmentMerger.__extract_fragment_references(content):
                 new_content = MarkdownJsonFragmentMerger.__process(md_path, content, fragments)
-                with open(md_path, "w", encoding=Constants.UTF8) as f:
+                with open(md_path, "w", encoding=Constants.UTF8, newline='\n') as f:
                     f.write(new_content)
         MarkdownJsonFragmentMerger.__CURRENT_MD = ''
 

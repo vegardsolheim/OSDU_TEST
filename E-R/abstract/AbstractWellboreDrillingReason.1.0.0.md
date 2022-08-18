@@ -9,6 +9,7 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
 * Schema status: PUBLISHED
 * Link to &rarr; [Authoring Schema AbstractWellboreDrillingReason.1.0.0.json](../../Authoring/abstract/AbstractWellboreDrillingReason.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWellboreDrillingReason.1.0.0.json](../../Generated/abstract/AbstractWellboreDrillingReason.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractWellboreDrillingReason.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractWellboreDrillingReason.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

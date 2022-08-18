@@ -321,7 +321,7 @@ class ErAnalyzer(object):
     @staticmethod
     def __save_puml(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8) as text_file:
+        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod

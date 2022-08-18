@@ -112,7 +112,7 @@
       {
         "VerticalMeasurementID": "Rotary Table",
         "VerticalMeasurement": 42.51,
-        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RT:",
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:RotaryTable:",
         "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"

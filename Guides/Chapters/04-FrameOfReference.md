@@ -316,7 +316,9 @@ the `kind` property value.
 
 Currently, the properties `kind`, `name`, and `persistableReference` are common for all. `persistableReference` strings
 are serialized JSON structures; their schema is defined
-in [`AbstractPersistableReference`](../../E-R/abstract/AbstractPersistableReference.1.0.0.md). The optional `name`
+in [`AbstractPersistableReference`](../../E-R/abstract/AbstractPersistableReference.1.0.0.md). Code generators
+like [quicktype](https://quicktype.io) can be employed to create code, which, embedded in applications, can produce the
+persistable reference strings. The optional `name`
 property is acting as a human-readable, natural key, and may help in checking and validating the records.
 Specialized `meta` array items contain additional references to the OSDU reference value types, such as `UnitOfMeasure`
 and `CoordinateReferenceSystem`. The following contexts are described:

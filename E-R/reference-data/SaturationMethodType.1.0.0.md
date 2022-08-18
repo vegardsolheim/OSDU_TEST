@@ -9,9 +9,10 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook SaturationMethodType.1.0.0.xlsx](../../Proposals/reference-data/SaturationMethodType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook SaturationMethodType.1.0.0.xlsx](../../Proposals/reference-data/SaturationMethodType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SaturationMethodType.1.0.0.json](../../Authoring/reference-data/SaturationMethodType.1.0.0.json)
 * Link to &rarr; [Generated Schema SaturationMethodType.1.0.0.json](../../Generated/reference-data/SaturationMethodType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SaturationMethodType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SaturationMethodType.1.0.0.json)
 * Link to &rarr; [Example Record SaturationMethodType.1.0.0.json](../../Examples/reference-data/SaturationMethodType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -120,6 +121,7 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SaturationMethodTypeID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SaturationMethodTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

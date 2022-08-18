@@ -8,10 +8,12 @@ Stores an ordered list of times, for example used for time-dependent properties 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--TimeSeries:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook TimeSeries.1.0.0.xlsx](../../Proposals/work-product-component/TimeSeries.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook TimeSeries.1.0.0.xlsx](../../Proposals/work-product-component/TimeSeries.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema TimeSeries.1.0.0.json](../../Authoring/work-product-component/TimeSeries.1.0.0.json)
 * Link to &rarr; [Generated Schema TimeSeries.1.0.0.json](../../Generated/work-product-component/TimeSeries.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TimeSeries.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/TimeSeries.1.0.0.json)
 * Link to &rarr; [Example Record TimeSeries.1.0.0.json](../../Examples/work-product-component/TimeSeries.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -174,6 +176,7 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | TimeSeriesID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  

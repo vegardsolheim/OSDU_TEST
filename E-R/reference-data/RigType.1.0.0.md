@@ -9,9 +9,10 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook RigType.1.0.0.xlsx](../../Proposals/reference-data/RigType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook RigType.1.0.0.xlsx](../../Proposals/reference-data/RigType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema RigType.1.0.0.json](../../Authoring/reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Generated Schema RigType.1.0.0.json](../../Generated/reference-data/RigType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource RigType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/RigType.1.0.0.json)
 * Link to &rarr; [Example Record RigType.1.0.0.json](../../Examples/reference-data/RigType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -121,8 +122,8 @@ Types of Drilling Rigs. Possible reference values: Barge, Coiled Tubing, Floater
 |Motorised%20%28Land%29%20Cantilever|Motorised (Land) Cantilever|Motorised (Land) Cantilever|Motorised (Land) Cantilever|Shell|Motorised%20%28Land%29%20Cantilever|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Other|Other|Other|Other|Shell|Other|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Permanently%20Moored%20Vessel%20for%20Production|Permanently Moored Vessel for Production|Permanently Moored Vessel for Production|Permanently Moored Vessel for Production|Shell|Permanently%20Moored%20Vessel%20for%20Production|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Platform%20-%20Tethered%20Leg%20%28TLP%29|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Shell|Platform%20-%20Tethered%20Leg%20%28TLP%29|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Platform%20-%20rigid%20leg|Platform - rigid leg|Platform - rigid leg|Platform - rigid leg|Shell|Platform%20-%20rigid%20leg|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Platform%20-%20Tethered%20Leg%20%28TLP%29|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Platform - Tethered Leg (TLP)|Shell|Platform%20-%20Tethered%20Leg%20%28TLP%29|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Platform%20Tender-Assisted%20Jack-Up%20Type|Platform Tender-Assisted Jack-Up Type|Platform Tender-Assisted Jack-Up Type|Platform Tender-Assisted Jack-Up Type|Shell|Platform%20Tender-Assisted%20Jack-Up%20Type|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Platform%20Tender-Assisted%20Semi-Sub%20Type|Platform Tender-Assisted Semi-Sub Type|Platform Tender-Assisted Semi-Sub Type|Platform Tender-Assisted Semi-Sub Type|Shell|Platform%20Tender-Assisted%20Semi-Sub%20Type|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Platform|Platform|Platform|Platform|IADC|Platform|Workbook Published/RigType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

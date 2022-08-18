@@ -11,6 +11,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema ProcessingParameterType.1.0.0.json](../../Authoring/reference-data/ProcessingParameterType.1.0.0.json)
 * Link to &rarr; [Generated Schema ProcessingParameterType.1.0.0.json](../../Generated/reference-data/ProcessingParameterType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource ProcessingParameterType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/ProcessingParameterType.1.0.0.json)
 * Link to &rarr; [Example Record ProcessingParameterType.1.0.0.json](../../Examples/reference-data/ProcessingParameterType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -127,6 +128,7 @@ A variable that can be changed independently and often arbitrarily between calcu
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | ProcessingParameters[].ProcessingParameterTypeID | many (as array) |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | ProcessingParameters[].ProcessingParameterTypeID | many (as array) |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | ProcessingParameters[].ProcessingParameterTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

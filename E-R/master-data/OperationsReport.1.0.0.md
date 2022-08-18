@@ -8,9 +8,10 @@ Information about a series of drilling activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook OperationsReport.1.0.0.xlsx](../../Proposals/master-data/OperationsReport.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook OperationsReport.1.0.0.xlsx](../../Proposals/master-data/OperationsReport.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema OperationsReport.1.0.0.json](../../Authoring/master-data/OperationsReport.1.0.0.json)
 * Link to &rarr; [Generated Schema OperationsReport.1.0.0.json](../../Generated/master-data/OperationsReport.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource OperationsReport.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/OperationsReport.1.0.0.json)
 * Link to &rarr; [Example Record OperationsReport.1.0.0.json](../../Examples/master-data/OperationsReport.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Well Execution](../../Examples/WorkedExamples/WellExecution/README.md)
  
@@ -109,7 +110,7 @@ Information about a series of drilling activities.
 |data.BitRecord[].DiameterPassThrough| |number|optional|Authority|Minimum hole or tubing which bit will pass through (for bi-center bits).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].DiameterPilot| |number|optional|Pilot Diameter|Diameter of pilot bit (for bi-center bits).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].Manufacturer| |string|optional|Manufacturer|Manufacturer / supplier of the item.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.BitRecord[].TypeBit &rarr; [BitType](../reference-data/BitType.1.0.0.md)| |string|optional|Bit Type|Type of bit.|<code>^[\w\-\.]+:reference-data\-\-BitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitType](../reference-data/BitType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.BitRecord[].TypeBit &rarr; [BitType](../reference-data/BitType.1.0.1.md)| |string|optional|Bit Type|Type of bit.|<code>^[\w\-\.]+:reference-data\-\-BitType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [BitType](../reference-data/BitType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].Cost| |number|optional|Cost|Bit cost in local currency.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].CostCurrency| |string|optional|Cost Currency|The name of the local currency|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BitRecord[].MfgCode| |string|optional|Manufacturer Code|The manufacturers code for the bit.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

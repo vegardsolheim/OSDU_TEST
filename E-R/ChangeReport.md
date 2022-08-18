@@ -690,8 +690,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
       3. [`osdu:wks:master-data--StorageFacility:1.0.0`](./master-data/StorageFacility.1.0.0.md) _A generic storage
          facility for e.g., core and rock or fluid samples, seismic tapes, etc._
    2. New work-product-component type
-       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) _
-          The meta-data about a rock sample analysis related to core or outcrop rock samples._
+       1. [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](./work-product-component/RockSampleAnalysis.1.0.0.md) 
+          _The meta-data about a rock sample analysis related to core or outcrop rock samples._
    3. New reference-data types
        1. [`osdu:wks:reference-data--ConventionalCoreType:1.0.0`](./reference-data/ConventionalCoreType.1.0.0.md) _A
           reference value type for Conventional Cores._
@@ -703,8 +703,8 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
           _The kind of permeability measurement applied in, e.g., routine core analysis._
        5. [`osdu:wks:reference-data--PorosityMeasurementType:1.0.0`](./reference-data/PorosityMeasurementType.1.0.0.md)
           _The kind of porosity measurement applied in, e.g., routine core analysis._
-       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) _
-          The enumeration for PressureMeasurement types like Ambient or Overburden._
+       6. [`osdu:wks:reference-data--PressureMeasurementType:1.0.0`](./reference-data/PressureMeasurementType.1.0.0.md) 
+          _The enumeration for PressureMeasurement types like Ambient or Overburden._
        7. [`osdu:wks:reference-data--RockSampleType:1.0.0`](./reference-data/RockSampleType.1.0.0.md) _The classification
           of rock samples._
        8. [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](./reference-data/SampleOrientationType.1.0.0.md) _The
@@ -724,3 +724,171 @@ Detailed report of changes _after_ [2022-03-18](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-05-20 (towards M13)
 
 Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-2022-05-20.md).
+
+1. **Reference Value Changes/Updates**
+    1. `osdu:wks:reference-data--BitType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/BitType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/BitType.1.0.1.md).
+    2. `osdu:wks:reference-data--OperatingEnvironment:1.0.0` content is updated (no schema changes). The updated
+       reference value manifest contains more alias definitions, which were earlier lumped together. See
+       [documentation](./reference-data/OperatingEnvironment.1.0.0.md).
+    3. `osdu:wks:reference-data--SchemaFormatType:1.0.0` content is augmented with new values to support SEG-Y and SEG-D
+       formats.
+    4. `osdu:wks:reference-data--SeismicMigrationType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicMigrationType.1.0.1.md).
+    5. `osdu:wks:reference-data--SeismicPickingType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicPickingType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicPickingType.1.0.1.md).
+    6. `osdu:wks:reference-data--SeismicWaveType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/SeismicWaveType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicWaveType.1.0.1.md).
+    7. `osdu:wks:reference-data--VerticalMeasurementType:1.0.1` schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M13/VerticalMeasurementType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/VerticalMeasurementType.1.0.1.md).
+
+2. **Seismic Domain**
+    1. [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](./work-product-component/SeismicTraceData.1.2.0.md)
+        1. Additional property `data.TimeLapse`, which allows an association to
+           a [TimeSeries](./work-product-component/TimeSeries.1.0.0.md) record, which holds the different times (or
+           rather dates) and sequence of 4D seismic.<br>Migration
+           instructions [are provided](../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md) but only needed in cases
+           of SeismicTraceData being part of a time-lapse series.
+        2. [WorkedExamples](../Examples/WorkedExamples/Seismic4D/README.md) demonstrating the combined use of
+           activities, seismic projects and seismic trace data.
+    2. 2D Support for FaultSystem and VelocityModeling:
+        1. [`osdu:wks:work-product-component--FaultSystem:1.2.0`](./work-product-component/FaultSystem.1.2.0.md) got
+           augmented by relationships to `SeismicLineGeometries` for the 2D line navigation
+           context. [Migration notes](../Guides/MigrationGuides/M13/FaultSystem.1.1.0.md).
+        2. [`osdu:wks:work-product-component--VelocityModeling:1.2.0`](./work-product-component/VelocityModeling.1.1.0.md) got
+           augmented by relationships to `SeismicLineGeometries` for the 2D line navigation
+           context. [Migration notes](../Guides/MigrationGuides/M13/VelocityModeling.1.0.0.md).
+    3. `BinGridID` relationship added to [`osdu:wks:master-data--SeismicProcessingProject:1.2.0`](./master-data/SeismicProcessingProject.1.2.0.md) 
+        with [migrations instructions](../Guides/MigrationGuides/M13/SeismicProcessingProject.1.1.0.md).
+3. **External Data Sources, also known as Connected Data Sources**<br>
+   Adding the required entities to support connected, external data sources. The way the connection to external data
+   source is expected to work and how work-product-component records will refer to connected data sources is described
+   in the [WorkedExamples/ExternalDataServices](../Examples/WorkedExamples/ExternalDataServices/README.md).
+    1. New master-data entities:
+        1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`](master-data/ConnectedSourceDataJob.1.0.0.md):
+           Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data
+           source.
+        2. [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0`](master-data/ConnectedSourceRegistryEntry.1.0.0.md):
+           System-level object containing business and technical metadata for an external OSDU-compliant data source,
+           used for registration of that source within the OSDU external data framework.
+    2. New dataset:
+        1. [`osdu:wks:dataset--ConnectedSource.Generic:1.0.0`](dataset/ConnectedSource.Generic.1.0.0.md): The dataset
+           linked to a connected source. This schema may act as a template for more specialized dataset implementations
+           requiring more context to the connected source.
+    3. New reference-data entities:
+        1. [`osdu:wks:reference-data--OAuth2FlowType:1.0.0`](reference-data/OAuth2FlowType.1.0.0.md): Flows, or grants,
+           supported within the OAuth 2.0 authorization framework.
+        2. [`osdu:wks:reference-data--SecuritySchemeType:1.0.0`](reference-data/SecuritySchemeType.1.0.0.md): A type of
+           security scheme, such as OAuth2, used to generate access credentials to a resource.
+4. **Perforation Types**<br>
+   Extending support to **PerforationJob** and **PerforationInterval** and a large number of reference value types:
+    1. New master-data entity types:
+        1. [`osdu:wks:master-data--PerforationJob:1.0.0`](./master-data/PerforationJob.1.0.0.md): A Perforation Job
+           describes an activity performed on a well for the purpose of firing perforation guns or puncher inside
+           Casing, Liner or Tubing to create a flow path between the reservoir outside the pipe and the production
+           annulus within the pipe. A Squeeze job is a remedial effort performed to create a temporary flow path to
+           allow cement to be pumped outside the casing to repair the annular seal. Perf Intervals result in the
+           creation of equivalent Wellbore Openings where they are managed as part of the Completion. A Squeeze job
+           would not result in creation of Wellbore Openings as these are temporary to better seal that interval.
+        2. [`osdu:wks:master-data--PerforationInterval:1.0.0`](./master-data/PerforationInterval.1.0.0.md): A
+           Perforation Interval is associated to a Perforation
+           Job. An interval is the Top & Base depth range that a specific Perforating Gun suite was fired in unison to
+           produce Openings. An interval should be created for each Gun suite fired. A interval should also be created
+           for a specific Tubing Punch firing also.
+    2. New reference-data entity-types:
+        1. [`osdu:wks:reference-data--AnnularFluidType:1.0.0`](./reference-data/AnnularFluidType.1.0.0.md): Type of
+           fluid in wellbore at time of perforation job.
+        2. [`osdu:wks:reference-data--BottomHolePressureType:1.0.0`](./reference-data/BottomHolePressureType.1.0.0.md):
+           The Method used to calculate or measure bottomhole pressure during perforation job.
+        3. [`osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0`](./reference-data/PerforationCentralizationMethodType.1.0.0.md): 
+           The Perforating Gun Centralization Method Type used in a perforation interval.
+        4. [`osdu:wks:reference-data--PerforationConveyedMethod:1.0.0`](./reference-data/PerforationConveyedMethod.1.0.0.md): 
+           Equipment type used to run perforation equipment downhole.
+        5. [`osdu:wks:reference-data--PerforationGunCarrierCategory:1.0.0`](./reference-data/PerforationGunCarrierCategory.1.0.0.md): 
+           The Perforating Gun Category used in a perforation interval.
+        6. [`osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0`](./reference-data/PerforationGunCarrierModel.1.0.0.md):
+           The Perforating Gun Carrier Model used in a perforation interval.
+        7. [`osdu:wks:reference-data--PerforationGunCarrierType:1.0.0`](./reference-data/PerforationGunCarrierType.1.0.0.md):
+           The Perforating Gun Carrier Type  used in a perforation interval.
+        8. [`osdu:wks:reference-data--PerforationGunChargeShape:1.0.0`](./reference-data/PerforationGunChargeShape.1.0.0.md):
+           The Perforating Gun Charge Shape used in a perforation interval.
+        9. [`osdu:wks:reference-data--PerforationGunChargeSize:1.0.0`](./reference-data/PerforationGunChargeSize.1.0.0.md):
+           The Perforating Gun Charge Size used in a perforation interval. The value is a number as string, always
+           measured in grams (g = 0.001 kg).
+        10. [`osdu:wks:reference-data--PerforationGunChargeType:1.0.0`](./reference-data/PerforationGunChargeType.1.0.0.md):
+            The Perforating Gun Charge Type used in a perforation interval.
+        11. [`osdu:wks:reference-data--PerforationGunFiringHeadType:1.0.0`](./reference-data/PerforationGunFiringHeadType.1.0.0.md):
+            The Perforating Gun Firing Head Type used in a perforation interval.
+        12. [`osdu:wks:reference-data--PerforationGunMetallurgyType:1.0.0`](./reference-data/PerforationGunMetallurgyType.1.0.0.md):
+            The Perforating Gun Metallurgy Type used in a perforation interval.
+        13. [`osdu:wks:reference-data--PerforationGunPhasingType:1.0.0`](./reference-data/PerforationGunPhasingType.1.0.0.md):
+            The Perforating Gun Phasing (the angle between perforations), always measured in degrees of arc.
+        14. [`osdu:wks:reference-data--PerforationIntervalReason:1.0.0`](./reference-data/PerforationIntervalReason.1.0.0.md):
+            Reason why the perforation interval was constructed.
+        15. [`osdu:wks:reference-data--PerforationIntervalType:1.0.0`](./reference-data/PerforationIntervalType.1.0.0.md):
+            The method type used during the perforation of an interval.
+        16. [`osdu:wks:reference-data--PerforationIntervalWLSize:1.0.0`](./reference-data/PerforationIntervalWLSize.1.0.0.md):
+            Wireline Diameter as string value, always measured in inches  (=0.0254 m).
+        17. [`osdu:wks:reference-data--PerforationPillType:1.0.0`](./reference-data/PerforationPillType.1.0.0.md):
+            Liquid pill pumped to optimise perforation job, e.g., debris prevention.
+
+
+# Snapshot 2022-07-22 (towards M14))
+
+Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
+
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](./reference-data/SeismicProcessingStageType.1.0.1.md) 
+       schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
+2. **External Data Sources, also known as Connected Data Sources**<br>
+    * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
+      is augmented to contain `SmtpSchemes[]` for the
+      email notifications and `AirflowStableAPIUrl`.
+        * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
+        * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
+3. **RockSampleAnalysis Enhancements**<br>
+   M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
+   introduces a new version of
+   * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
+     which has the following [migration instructions ](../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
+     (defaulting `data.AnalysisTypeIDs[]`),
+     <br>and the following **_new_** reference value lists:
+   * [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](./reference-data/GrainSizeAnalysisMethod.1.0.0.md) _A
+     reference-value record describing a GrainSizeAnalysis method._
+   * [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](./reference-data/GrainSizeClassification.1.0.0.md) _The
+     textual label of a grain size classification interval. GrainSizeClassification codes are referred to by
+     GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to
+     a GrainSizeClassification._
+   * [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](./reference-data/GrainSizeClassificationScheme.1.0.0.md) _
+     GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as
+     optionally ASTM sieve numbers._
+   * [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](./reference-data/RockSampleAnalysisType.1.0.0.md) _A
+     reference value catalog containing the names of the nested analysis objects in the
+     work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
+     it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
+     fixed and governed by OSDU._

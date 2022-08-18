@@ -11,6 +11,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema VelocityAnalysisMethod.1.0.0.json](../../Authoring/reference-data/VelocityAnalysisMethod.1.0.0.json)
 * Link to &rarr; [Generated Schema VelocityAnalysisMethod.1.0.0.json](../../Generated/reference-data/VelocityAnalysisMethod.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource VelocityAnalysisMethod.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VelocityAnalysisMethod.1.0.0.json)
 * Link to &rarr; [Example Record VelocityAnalysisMethod.1.0.0.json](../../Examples/reference-data/VelocityAnalysisMethod.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -109,6 +110,7 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VelocityAnalysisMethodID | one |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VelocityAnalysisMethodID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

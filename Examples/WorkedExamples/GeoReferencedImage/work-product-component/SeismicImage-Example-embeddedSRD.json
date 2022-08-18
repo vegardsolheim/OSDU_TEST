@@ -173,7 +173,7 @@
     "EmbeddedReferenceLevel": {
       "Height": 0.0,
       "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
       "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalUncertainty": 0.3,
       "SeismicReplacementVelocity": 1480.0
