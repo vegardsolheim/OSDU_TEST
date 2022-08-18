@@ -22,14 +22,10 @@
       },
       "data": {
         "Name": "CaBr",
-        "NameAlias": [
-          {
-            "AliasName": "Calcium Bromide"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Description": "Calcium Bromide",
         "Code": "CaBr",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -53,9 +49,10 @@
       },
       "data": {
         "Name": "CaCl2 Water",
+        "Description": "Calcium Chloride Water",
         "Code": "CaCl2-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -79,9 +76,10 @@
       },
       "data": {
         "Name": "CO2 (Dry Hole)",
+        "Description": "Carbon Dioxide (Dry Hole)",
         "Code": "CO2-DryHole",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -105,9 +103,10 @@
       },
       "data": {
         "Name": "Crude Oil",
+        "Description": "Crude Oil",
         "Code": "CrudeOil",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -131,14 +130,10 @@
       },
       "data": {
         "Name": "Diesel",
-        "NameAlias": [
-          {
-            "AliasName": "Diesel"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Description": "Diesel",
         "Code": "Diesel",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -162,9 +157,10 @@
       },
       "data": {
         "Name": "Drilling Mud (Oil)",
+        "Description": "Drilling Mud (Oil)",
         "Code": "DrillingMud-Oil",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -188,9 +184,10 @@
       },
       "data": {
         "Name": "Drilling Mud (Water)",
+        "Description": "Drilling Mud (Water)",
         "Code": "DrillingMud-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -214,9 +211,10 @@
       },
       "data": {
         "Name": "Fresh Water",
+        "Description": "Fresh Water",
         "Code": "Fresh-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -240,9 +238,10 @@
       },
       "data": {
         "Name": "KCl Water",
+        "Description": "Potassium Chloride Water",
         "Code": "KCl-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -266,9 +265,10 @@
       },
       "data": {
         "Name": "NaCl Water",
+        "Description": "Sodium Chloride (Salt) Water",
         "Code": "NaCl-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -292,9 +292,10 @@
       },
       "data": {
         "Name": "Produced Water",
+        "Description": "Produced Water",
         "Code": "Produced-Water",
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     },
     {
@@ -318,14 +319,10 @@
       },
       "data": {
         "Name": "ZnBr",
-        "NameAlias": [
-          {
-            "AliasName": "Zinc Bromide"
-          }
-        ],
-        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 0030e161.",
+        "Description": "Zinc Bromide",
         "Code": "ZnBr",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Authoring/AnnularFluidType.1.0.0.xlsx; commit SHA 605ea98d.",
+        "CommitDate": "2022-08-03T17:22:22+00:00"
       }
     }
   ]
