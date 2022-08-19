@@ -98,5 +98,5 @@ class IndexerHintsReport(object):
     def save(e_to_md: EntityTypeToMarkdown):
         path = IndexerHintsReport.path()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(IndexerHintsReport.report(e_to_md)))
