@@ -1,6 +1,6 @@
 [[_TOC_]]
 
-# Migration to `osdu:wks:master-data--OperationsReport:1.0.0`
+# Migration to `osdu:wks:master-data--OperationsReport:1.1.0`
 
 For owners and consumers of Operations Report data, please find below the migration instructions based on changes
 from [OperationsReports.1.0.0](../../../E-R/master-data/OperationsReport.1.0.0.md)
