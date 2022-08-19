@@ -36,7 +36,7 @@ class MarkdownJsonFragmentMerger(object):
                 content = f.read()
             if fragments := MarkdownJsonFragmentMerger.__extract_fragment_references(content):
                 new_content = MarkdownJsonFragmentMerger.__process(md_path, content, fragments)
-                with open(md_path, "w", encoding=Constants.UTF8, newline='\n') as f:
+                with open(md_path, "w", encoding=Constants.UTF8) as f:
                     f.write(new_content)
         MarkdownJsonFragmentMerger.__CURRENT_MD = ''
 
@@ -116,7 +116,10 @@ class MarkdownJsonFragmentMerger(object):
                 js = MarkdownJsonFragmentMerger.__extract_from_list_or_dict(some_json, address)
             if rest is not None:
                 js = MarkdownJsonFragmentMerger.__recursive_extract(js, rest)
-            final_result[address] = js
+            if address in final_result and isinstance(final_result[address], list):
+                final_result[address].extend(js)
+            else:
+                final_result[address] = js
         return final_result
 
     @staticmethod
@@ -134,6 +137,7 @@ class MarkdownJsonFragmentMerger(object):
     @staticmethod
     def __insert_or_swap(content: str, link: str, json_content: str) -> str:
         search = MarkdownJsonFragmentMerger.TAG_BGN + link + MarkdownJsonFragmentMerger.TAG_END
+
         parts = content.split(search)
         if len(parts) == 2 and MarkdownJsonFragmentMerger.DETAILS_END in parts[-1]:
             details = parts[1].split(MarkdownJsonFragmentMerger.DETAILS_END)
@@ -141,21 +145,21 @@ class MarkdownJsonFragmentMerger(object):
             if MarkdownJsonFragmentMerger.MD_CODE in inside:
                 blocks = inside.split(MarkdownJsonFragmentMerger.MD_CODE)
                 if len(blocks) != 3:
-                    return content  # unchanged
-                blocks[1] = 'json\n{}\n'.format(json_content)
+                    return content
+                blocks[1] = f'json\n{json_content}\n'
                 inside = MarkdownJsonFragmentMerger.MD_CODE.join(blocks)
             else:
-                inside = '\n\n{}json\n{}\n{}\n'.format(MarkdownJsonFragmentMerger.MD_CODE, json_content,
-                                                       MarkdownJsonFragmentMerger.MD_CODE)
+                inside = f'\n\n{MarkdownJsonFragmentMerger.MD_CODE}json\n{json_content}' \
+                         f'\n{MarkdownJsonFragmentMerger.MD_CODE}\n'
             details[0] = inside
             parts[1] = MarkdownJsonFragmentMerger.DETAILS_END.join(details)
             return search.join(parts)
         else:
             Logger.log_error_or_warning(f'Error: Duplicate OsduImportJSON instructions: {search}')
 
-        return content  # unchanged
+        return content
 
 
 if __name__ == '__main__':
     MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/VerticalReferenceUsage/README.md')
+        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/SeismicWellTie/README.md')

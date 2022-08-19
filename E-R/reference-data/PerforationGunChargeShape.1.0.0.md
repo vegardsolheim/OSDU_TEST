@@ -104,12 +104,12 @@ The Perforating Gun Charge Shape used in a perforation interval.
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeShape:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|BigHole|BigHole|Big Hole|Big Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|EqualHole|EqualHole|Equal Hole|Equal Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|GoodHole|GoodHole|Good Hole|Good Hole|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|Puncher|Puncher|Puncher|Puncher|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
-|RectangularSlot|RectangularSlot|RectangularSlot|RectangularSlot|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA ce633bb8.|2022-07-15T13:22:17+02:00|
+|BigHole|BigHole|Big Hole|Big Hole charges produce larger hole size to maximise area open to flow|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
+|DeepPenetrating|DeepPenetrating|Deep Penetrating|Deep Penetrating charges shoot deep into the formation|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
+|EqualHole|EqualHole|Equal Hole|Equal Hole charges have the same uniform casing entry hole diameter independent of shot phasing and gun positioning|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
+|GoodHole|GoodHole|Good Hole|Good Hole charges balance penetration and hole size|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
+|Puncher|Puncher|Puncher|Puncher or circulation charges to establish circulation|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
+|RectangularSlot|RectangularSlot|Rectangular Slot|Rectangular Slot charges create rectangular slots in casing with no penetration into formation|Workbook Authoring/PerforationGunChargeShape.1.0.0.xlsx; commit SHA 689fdf37.|2022-08-03T22:15:04+00:00|
 
 
  

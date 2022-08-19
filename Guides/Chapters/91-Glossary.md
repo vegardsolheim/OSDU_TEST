@@ -829,6 +829,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Grain Density Measurement Type**<br>
   (OSDU entity type **GrainDensityMeasurementType** in group-type reference-data) Description: _The kind of grain density measurement, which is applied in, e.g. routine core analysis._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--GrainDensityMeasurementType](../../E-R/reference-data/GrainDensityMeasurementType.1.0.0.md)
+<a name="Grain-Size-Analysis-Method"></a>
+* **Grain Size Analysis Method**<br>
+  (OSDU entity type **GrainSizeAnalysisMethod** in group-type reference-data) Description: _A reference-value record describing a GrainSizeAnalysis method._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GrainSizeAnalysisMethod](../../E-R/reference-data/GrainSizeAnalysisMethod.1.0.0.md)
+<a name="Grain-Size-Classification"></a>
+* **Grain Size Classification**<br>
+  (OSDU entity type **GrainSizeClassification** in group-type reference-data) Description: _The textual label of a grain size classification interval. GrainSizeClassification codes are referred to by GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to a GrainSizeClassification._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GrainSizeClassification](../../E-R/reference-data/GrainSizeClassification.1.0.0.md)
+<a name="Grain-Size-Classification-Scheme"></a>
+* **Grain Size Classification Scheme**<br>
+  (OSDU entity type **GrainSizeClassificationScheme** in group-type reference-data) Description: _GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as optionally ASTM sieve numbers._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--GrainSizeClassificationScheme](../../E-R/reference-data/GrainSizeClassificationScheme.1.0.0.md)
 <a name="Graph-Database"></a>
 * **Graph Database**<br>
   A graph database, also called a graph-oriented database, is a type of NoSQL database that uses graph theory to store, map and query relationships. The OSDU schemas identify properties representing relationships so that the relationships can be 'indexed' in a graph database.<br>
@@ -1695,7 +1707,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Rock-Sample-Analysis"></a>
 * **Rock Sample Analysis**<br>
   (OSDU entity type **RockSampleAnalysis** in group-type work-product-component) Description: _The meta-data about a rock sample analysis related to core or outcrop rock samples._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md)
+<a name="Rock-Sample-Analysis-Type"></a>
+* **Rock Sample Analysis Type**<br>
+  (OSDU entity type **RockSampleAnalysisType** in group-type reference-data) Description: _A reference value catalog containing the names of the nested analysis objects in the work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is fixed and governed by OSDU._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--RockSampleAnalysisType](../../E-R/reference-data/RockSampleAnalysisType.1.0.0.md)
 <a name="Rock-Sample-Type"></a>
 * **Rock Sample Type**<br>
   (OSDU entity type **RockSampleType** in group-type reference-data) Description: _The classification of rock samples._<br>
@@ -1710,7 +1726,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Routine-Core-Analysis"></a>
 * **Routine Core Analysis**<br>
   (OSDU) A kind of rock sample analysis containg in the `work-product-component--RockSampleAnalysis`. See also [Rock Sample Analysis](#Rock-Sample-Analysis).<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md)
 <a name="Rural"></a>
 * **Rural**<br>
   (GeoPoliticalEntityType) Area governed by a Rural-like related system. Rural is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1840,8 +1856,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md)
 <a name="Seismic-Processing-Stage-Type"></a>
 * **Seismic Processing Stage Type**<br>
-  (OSDU entity type **SeismicProcessingStageType** in group-type reference-data) Description: _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired in the field, such as partial processing, migration, modeling result, synthetic model, inversion, phase rotation._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicProcessingStageType](../../E-R/reference-data/SeismicProcessingStageType.1.0.0.md)
+  (OSDU entity type **SeismicProcessingStageType** in group-type reference-data) Description: _A set of activities in a workflow for processing seismic data in preparation for interpretation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicProcessingStageType](../../E-R/reference-data/SeismicProcessingStageType.1.0.1.md)
 <a name="Seismic-Receiver-Type"></a>
 * **Seismic Receiver Type**<br>
   (OSDU entity type **SeismicReceiverType** in group-type reference-data) Description: _A catalog member defining a receiver type in seismic data acquisition._<br>

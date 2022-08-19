@@ -24,7 +24,7 @@ class OsduSpellChecker(object):
                 self.word_list = set(temp)
                 self.curated_word_list = sorted(list(self.word_list))
                 self.spell.word_frequency.load_words(self.word_list)
-            with open(self.dictionary_path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(self.curated_word_list))
 
     def check_text(self, text):
@@ -50,7 +50,7 @@ class OsduSpellChecker(object):
 
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
             text_file.write('\n'.join(new_words))
 
     @staticmethod
