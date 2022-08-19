@@ -53,6 +53,7 @@ class MigrationGuideInventory(object):
                         lines.append(f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})')
                     else:
                         lines.append(f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})')
+            lines = reversed(lines)  # latest first
         return lines
 
     @staticmethod
