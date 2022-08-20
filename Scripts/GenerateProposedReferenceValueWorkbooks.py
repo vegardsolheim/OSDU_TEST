@@ -13,7 +13,7 @@ class GenerateProposedReferenceValueWorkbooks(object):
     """Scan all Generated/reference-data schema definitions, which include AbstractReferenceType.1.0.0.json
     and check whether a proposal workbook in the reference-values repo path (via environment REFERENCE_VALUES_REPO)
     exists. If not, create an empty workbook with the schema's properties."""
-    EXCLUDED = ['UnitOfMeasureConfiguration.1.0.0']
+    EXCLUDED = ['UnitOfMeasureConfiguration.1.0.0', 'QualityDataRuleSet.2.0.0', 'QualityDataRule.1.1.0']
 
     def __init__(self):
         if Constants.REFERENCE_VALUES_REPO is None:
@@ -62,13 +62,11 @@ class GenerateProposedReferenceValueWorkbooks(object):
     @staticmethod
     def __process(schema: Union[list, dict, str]) -> bool:
         if isinstance(schema, dict):
-            is_ref = GenerateProposedReferenceValueWorkbooks.__process_dict(schema)
-            if is_ref:
+            if is_ref := GenerateProposedReferenceValueWorkbooks.__process_dict(schema):
                 return is_ref
         elif isinstance(schema, list):
             for item in schema:
-                is_ref = GenerateProposedReferenceValueWorkbooks.__process(item)
-                if is_ref:
+                if is_ref := GenerateProposedReferenceValueWorkbooks.__process(item):
                     return is_ref
         elif GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(schema):
             return True
@@ -84,7 +82,6 @@ class GenerateProposedReferenceValueWorkbooks(object):
         for value in schema.values():
             if GenerateProposedReferenceValueWorkbooks.__is_abstract_reference_type(value):
                 return True
-            is_ref = GenerateProposedReferenceValueWorkbooks.__process(value)
-            if is_ref:
+            if is_ref := GenerateProposedReferenceValueWorkbooks.__process(value):
                 return is_ref
         return False
