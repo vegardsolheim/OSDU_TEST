@@ -8,6 +8,7 @@ Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--Activity:1.1.0`](Activity.1.1.0.md)
 * Link to &rarr; [Proposal workbook Activity.1.0.0.xlsx](../../Proposals/work-product-component/Activity.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Activity.1.0.0.json](../../Authoring/work-product-component/Activity.1.0.0.json)
 * Link to &rarr; [Generated Schema Activity.1.0.0.json](../../Generated/work-product-component/Activity.1.0.0.json)
@@ -202,6 +203,8 @@ Instance of a given activity
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -7,6 +7,7 @@
 The activity abstraction included by projects (master-data) and work-product-component group-type specialisations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.0.0`
 * Schema status: PUBLISHED
+* **Superseded by** &rarr; [`osdu:wks:AbstractWPCActivity:1.1.0`](AbstractWPCActivity.1.1.0.md)
 * Link to &rarr; [Proposal workbook AbstractWPCActivity.1.0.0.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.0.0.json](../../Authoring/abstract/AbstractWPCActivity.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractWPCActivity.1.0.0.json](../../Generated/abstract/AbstractWPCActivity.1.0.0.json)

@@ -47,6 +47,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ActivityLevel.1.0.0](../reference-data/ActivityLevel.1.0.0.md) | allOf | one |  |
 | Included by | [ActivityOutcome.1.0.0](../reference-data/ActivityOutcome.1.0.0.md) | allOf | one |  |
 | Included by | [ActivityOutcomeDetail.1.0.0](../reference-data/ActivityOutcomeDetail.1.0.0.md) | allOf | one |  |
+| Included by | [ActivityStatus.1.0.0](../reference-data/ActivityStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ActivityType.1.0.0](../reference-data/ActivityType.1.0.0.md) | allOf | one |  |
 | Included by | [ActualIndicatorType.1.0.0](../reference-data/ActualIndicatorType.1.0.0.md) | allOf | one | Deprecated |
 | Included by | [AdditiveType.1.0.0](../reference-data/AdditiveType.1.0.0.md) | allOf | one |  |
