@@ -1,0 +1,117 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:planned",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Description": "Well Activity is planned",
+        "Code": "planned",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.",
+        "CommitDate": "2022-08-22T08:05:40+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:in_progress",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "In Progress",
+        "Description": "Well Activity is in progress",
+        "Code": "in_progress",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.",
+        "CommitDate": "2022-08-22T08:05:40+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:suspended",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspended",
+        "Description": "Well Activity is suspended",
+        "Code": "suspended",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.",
+        "CommitDate": "2022-08-22T08:05:40+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:completed",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completed",
+        "Description": "Well Activity is completed",
+        "Code": "completed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.",
+        "CommitDate": "2022-08-22T08:05:40+02:00"
+      }
+    }
+  ]
+}
