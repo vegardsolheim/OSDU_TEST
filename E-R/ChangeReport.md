@@ -856,3 +856,39 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-07-22 (towards M14))
 
 Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
+
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](./reference-data/SeismicProcessingStageType.1.0.1.md) 
+       schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required. See also
+       [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
+2. **External Data Sources, also known as Connected Data Sources**<br>
+    * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
+      is augmented to contain `SmtpSchemes[]` for the
+      email notifications and `AirflowStableAPIUrl`.
+        * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
+        * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
+3. **RockSampleAnalysis Enhancements**<br>
+   M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
+   introduces a new version of
+   * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
+     which has the following [migration instructions ](../Guides/MigrationGuides/M14/RockSampleAnalysis.1.0.0.md)
+     (defaulting `data.AnalysisTypeIDs[]`),
+     <br>and the following **_new_** reference value lists:
+   * [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](./reference-data/GrainSizeAnalysisMethod.1.0.0.md) _A
+     reference-value record describing a GrainSizeAnalysis method._
+   * [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](./reference-data/GrainSizeClassification.1.0.0.md) _The
+     textual label of a grain size classification interval. GrainSizeClassification codes are referred to by
+     GrainSizeClassificationSchemes, which will associate an actual grain size range and optionally ASTM sieve number to
+     a GrainSizeClassification._
+   * [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](./reference-data/GrainSizeClassificationScheme.1.0.0.md) _
+     GrainSizeClassificationScheme contains a table of particle size to GrainSizeClassification associations as well as
+     optionally ASTM sieve numbers._
+   * [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](./reference-data/RockSampleAnalysisType.1.0.0.md) _A
+     reference value catalog containing the names of the nested analysis objects in the
+     work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
+     it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
+     fixed and governed by OSDU._

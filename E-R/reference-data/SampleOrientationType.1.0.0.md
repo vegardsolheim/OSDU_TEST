@@ -123,6 +123,7 @@ The sample orientation direction, which describes the core sample's relationship
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SampleOrientationID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SampleOrientationID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
