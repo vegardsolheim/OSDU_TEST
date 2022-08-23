@@ -162,7 +162,7 @@ class ChangeReport(object):
     def __save_report(self):
         path = self.__get_change_report_path_with_date()
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(self.lines))
         path = self.get_change_report_path()
         with open(path, encoding=Constants.UTF8) as f:
@@ -177,7 +177,7 @@ class ChangeReport(object):
                 return  # we found a header already
         content.extend(
             ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
 
     def __analyse(self, kind: str, schema: dict) -> str:

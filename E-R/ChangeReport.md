@@ -853,7 +853,7 @@ Detailed report of changes _after_ [2022-05-20](./_ChangeReports/ChangeReport-20
             Liquid pill pumped to optimise perforation job, e.g., debris prevention.
 
 
-# Snapshot 2022-07-22 (towards M14))
+# Snapshot 2022-07-22 (towards M14)
 
 Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-2022-07-22.md).
 
