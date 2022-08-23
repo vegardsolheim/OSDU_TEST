@@ -98,7 +98,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 # Reference Values for ActivityStatus.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: Missing
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
