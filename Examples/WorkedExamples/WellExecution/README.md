@@ -3,6 +3,9 @@
 [[_TOC_]]
 # Well Execution
 
+## Well Activity
+Add picture here
+
 
 ## Operations Report Overview
 
