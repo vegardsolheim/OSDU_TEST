@@ -3,8 +3,21 @@
 [[_TOC_]]
 # Well Execution
 
-## Well Activity
-Add picture here
+## Well Activity Overview
+A Well Activity is a discrete body of work conducted on a “Facility” (in our case, a Well) to achieve a defined objective. 
+
+Multiple Ops Reports may belong to a single Well Activity; hence, a Well Activity is a “collection of ops reports” that pertain to a single objective.
+
+A Well Activity may only be related to a single Facility (Well), but may span multiple Wellbores.
+
+Need to say something about Well Activity also called a Job?
+
+![Well Activity Entity Relationships](Illustrations/Well%20Activity%20Entity%20Relationships.jpg)
+
+### Example of a Well Activity
+Provide an example of what Well Activity is before it is part of the Operations Report.
+
+Can we get the same Well file from Tartan with a less detailed Job based report?
 
 
 ## Operations Report Overview
