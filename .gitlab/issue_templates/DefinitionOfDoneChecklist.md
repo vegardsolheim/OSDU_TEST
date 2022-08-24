@@ -53,7 +53,7 @@ Frame of Reference translations are defined – may already be defined if covere
 Any related objects required are identified and added to the backlog; e.g., new abstractions, or reference objects, etc.
 
 ### Documentation — including WorkedExamples, Schema Usage Guide
-Required supporting documentation is created including for business context, schema definition proposal consensus, release notes, etc. (see OSDU Documentation Team for specific details). Also consider the creation of Worked Examples in the [WorkedExamples](../..//tree/master/Examples/WorkedExamples) folder. The [Schema Usage Guide is located here](../../tree/master/Guides/README.md).
+Required supporting documentation is created including for business context, schema definition proposal consensus, release notes, etc. (see OSDU Documentation Team for specific details). Also consider the creation of Worked Examples in the [WorkedExamples](../../tree/master/Examples/WorkedExamples) folder. The [Schema Usage Guide is located here](../../tree/master/Guides/README.md).
 
 ### Model-Process Alignment Review
 Understand the business workflows that will interface with the OSDU data platform and specifically the nature of the searches and delivery requests, with criteria and responses (Elasticsearch)
