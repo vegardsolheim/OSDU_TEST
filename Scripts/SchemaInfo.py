@@ -1,14 +1,17 @@
 import os
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.ProposalSheet import ProposalSheet
 
 
 class SchemaInfo(object):
     DEVELOPMENT = 'DEVELOPMENT'
+    PUBLISHED = 'PUBLISHED'
     SCHEMA_STATUS_SETTINGS = 'SchemaStatus.json'
     __SCHEMA_AUTHORITY = 'osdu'
     __INTERNAL_AUTHORITY = 'osdu'
     __STATUS_DICT = {}
+    __REVIEW_LUT = {ProposalSheet.ACCEPTED: PUBLISHED, ProposalSheet.PENDING: DEVELOPMENT}
 
     def __init__(self, kind: str):
         if not SchemaInfo.__STATUS_DICT:
@@ -33,9 +36,10 @@ class SchemaInfo(object):
         SchemaInfo.__load_schema_status_settings()
 
     @staticmethod
-    def set_schema_status_default(kind: str):
-        if kind not in SchemaInfo.__STATUS_DICT:
-            SchemaInfo.__STATUS_DICT[kind] = SchemaInfo.DEVELOPMENT
+    def set_schema_status(kind: str, review_status: str):
+        if kind and review_status:
+            status = SchemaInfo.__REVIEW_LUT.get(review_status, SchemaInfo.DEVELOPMENT)
+            SchemaInfo.__STATUS_DICT[kind] = status
 
     @staticmethod
     def get_schema_status(kind: str) -> str:

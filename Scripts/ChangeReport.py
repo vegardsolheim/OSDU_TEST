@@ -11,6 +11,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.ProposalSheet import ProposalSheet
 
 
 class ChangeReport(object):
@@ -82,10 +83,13 @@ class ChangeReport(object):
                 continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            review_status = schema.get(Constants.OSDU_REVIEW_STATUS,
+                                       ProposalSheet.ACCEPTED)
+            # old schemas, not processed via Proposal workbooks are assumed to be ACCEPTED
             if kind in self.SKIP:
                 continue
             if kind is not None:
-                SchemaInfo.set_schema_status_default(kind)
+                SchemaInfo.set_schema_status(kind, review_status)
             status_loc = SchemaInfo.get_schema_status(kind)
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
