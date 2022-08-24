@@ -1,0 +1,198 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Planned",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Planned",
+        "Description": "The activity is in planned state, the first of all states in the activity life cycle.",
+        "Code": "Planned",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:InProgress",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "In Progress",
+        "Description": "A Planned activity has changes state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.",
+        "Code": "InProgress",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Suspended",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Suspended",
+        "Description": "The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress or Abandoned.",
+        "Code": "Suspended",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Completed",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Completed",
+        "Description": "The ongoing (InProgress) activity transitioned into the finished, completed state. Optionally the next state can be a QC phase, Retrospective.",
+        "Code": "Completed",
+        "AttributionAuthority": "OSDU",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Abandoned",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Abandoned",
+        "Description": "The activity state transitioned from InProgress or Suspended to an aborted state. The activity is unsuccessfully completed.",
+        "Code": "Abandoned",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Retrospective",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retrospective",
+        "Description": "The previous activity state was Completed or Abandoned. This optional state reviews the outcome with respect to the expected outcome.",
+        "Code": "Retrospective",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:RetrospectiveCompleted",
+      "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Retrospective Completed",
+        "Description": "The activity transitions from Retrospective to RetrospectiveComplete. This is the final state of an activity.",
+        "Code": "RetrospectiveCompleted",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.",
+        "CommitDate": "2022-08-24T12:03:37+02:00"
+      }
+    }
+  ]
+}
