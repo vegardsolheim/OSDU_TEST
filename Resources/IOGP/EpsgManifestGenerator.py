@@ -142,7 +142,7 @@ class Constants(object):
     def save_json(path, records, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
 
@@ -636,7 +636,7 @@ class GeoRepository(object):
         if path is None:
             return
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=GeoRepository.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
             json.dump(j_obj, text_file, indent=2)
 
     @staticmethod
@@ -1330,7 +1330,7 @@ class EpsgManifestGenerator(object):
         item_list = Cleaner.clean_nones(item_list)
         if len(item_list) > 0:
             os.makedirs(os.path.dirname(path), exist_ok=True)
-            with open(path, "w", encoding=GeoRepository.UTF8, newline='\n') as text_file:
+            with open(path, "w", encoding=GeoRepository.UTF8) as text_file:
                 j_obj = {'kind': EpsgManifestGenerator.MANIFEST_KIND, 'ReferenceData': item_list}
                 json.dump(j_obj, text_file, indent=2, sort_keys=False)
 
