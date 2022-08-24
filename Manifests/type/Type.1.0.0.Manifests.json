@@ -2369,7 +2369,7 @@
       },
       "data": {
         "Name": "ActivityStatus",
-        "Description": "Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more.",
+        "Description": "Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle.",
         "Schema": "http://json-schema.org/draft-07/schema#",
         "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityStatus.1.0.0.json",
         "SchemaKind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
