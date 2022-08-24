@@ -17,7 +17,8 @@ Need to say something about Well Activity also called a Job?
 ### Example of a Well Activity
 Provide an example of what Well Activity is before it is part of the Operations Report.
 
-Can we get the same Well file from Tartan with a less detailed Job based report?
+Can we get the same Well file from Tartan with a less detailed Job based report?  For now, using the Job portion of the Ops Report. 
+![Well Activity Section in Ops Report](Illustrations/Ops%20Report%20-%20Well%20Activity%20Section.jpg)
 
 
 ## Operations Report Overview
