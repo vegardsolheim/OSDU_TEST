@@ -10,12 +10,14 @@ to [OperationsReport.1.1.0](../../../E-R/master-data/OperationsReport.1.1.0.md)
 
 |Property|Value Type|Migration Instructions|
 |--------|----------|----------------------|
-|~~data.Customer~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
-~~data.StewardingCompany~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
-~~data.StewardingCompanyTeam~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
-~~data.CustomerId~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
-~~data.StewardingCompanyID~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
-~~data.StewardingCompanyTeamID~~|~~string~~|Use WellActivity.1.0.0 - need to elaborate|
+|~~data.Customer~~|~~string~~|Use WellActivity.1.0.0. It has a property to WellActivityCustomer.1.0.0 for Customer.|
+~~data.StewardingCompany~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company.|
+~~data.StewardingCompanyTeam~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company Team.|
+~~data.CustomerId~~|~~string~~|Use WellActivity.1.0.0. It has a property to WellActivityCustomer.1.0.0 for Customer ID.|
+~~data.StewardingCompanyID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company ID.|
+~~data.StewardingCompanyTeamID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company Team ID.|
+~~Drill Activity's Duration property~~|~~string~~|In OperationsReport1.1.0 it is numeric with UOM:Time.| 
+
 
 ## Record Migration
 
