@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractProjectActivity [Status: Pending]
+# AbstractProjectActivity [Status: Accepted]
 The activity abstraction for projects and surveys (master-data).
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractProjectActivity:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractProjectActivity.1.1.0.xlsx](../../Proposals/abstract/AbstractProjectActivity.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractProjectActivity.1.1.0.json](../../Authoring/abstract/AbstractProjectActivity.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractProjectActivity.1.1.0.json](../../Generated/abstract/AbstractProjectActivity.1.1.0.json)

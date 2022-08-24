@@ -168,7 +168,7 @@
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
 * [ActivityOutcome.1.0.0](reference-data/ActivityOutcome.1.0.0.md) &mdash; _Possible outcomes from a drilling activity_
 * [ActivityOutcomeDetail.1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md) &mdash; _Detailed outcomes from a drilling activity_
-* [ActivityStatus.1.0.0](reference-data/ActivityStatus.1.0.0.md) &mdash; _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more._
+* [ActivityStatus.1.0.0](reference-data/ActivityStatus.1.0.0.md) &mdash; _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle._
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.~~_
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_

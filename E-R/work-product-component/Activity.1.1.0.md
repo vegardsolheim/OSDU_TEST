@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# Activity [Status: Pending]
+# Activity [Status: Accepted]
 Instance of a given activity
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--Activity:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Activity.1.1.0.xlsx](../../Proposals/work-product-component/Activity.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Activity.1.1.0.json](../../Authoring/work-product-component/Activity.1.1.0.json)

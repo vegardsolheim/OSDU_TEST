@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# ActivityStatus [Status: Pending]
-Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more.
+# ActivityStatus [Status: Accepted]
+Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityStatus:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook ActivityStatus.1.0.0.xlsx](../../Proposals/reference-data/ActivityStatus.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -98,16 +98,19 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 # Reference Values for ActivityStatus.1.0.0
 
 * Status: Authoring
-* Governance: Missing
-* The table below shows all 4 values in the reference-values repository's manifest.
+* Governance: FIXED
+* The table below shows all 7 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|completed|completed|Completed|Well Activity is completed|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.|2022-08-22T08:05:40+02:00|
-|in_progress|in_progress|In Progress|Well Activity is in progress|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.|2022-08-22T08:05:40+02:00|
-|planned|planned|Planned|Well Activity is planned|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.|2022-08-22T08:05:40+02:00|
-|suspended|suspended|Suspended|Well Activity is suspended|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA cfdb638a.|2022-08-22T08:05:40+02:00|
+|Abandoned|Abandoned|Abandoned|The activity state transitioned from InProgress or Suspended to an aborted state. The activity is unsuccessfully completed.|-|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|Completed|Completed|Completed|The ongoing (InProgress) activity transitioned into the finished, completed state. Optionally the next state can be a QC phase, Retrospective.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|InProgress|InProgress|In Progress|A Planned activity has changes state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|Planned|Planned|Planned|The activity is in planned state, the first of all states in the activity life cycle.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|RetrospectiveCompleted|RetrospectiveCompleted|Retrospective Completed|The activity transitions from Retrospective to RetrospectiveComplete. This is the final state of an activity.|-|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|Retrospective|Retrospective|Retrospective|The previous activity state was Completed or Abandoned. This optional state reviews the outcome with respect to the expected outcome.|-|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
+|Suspended|Suspended|Suspended|The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress or Abandoned.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
 
 
  
