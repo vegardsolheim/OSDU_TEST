@@ -32,7 +32,7 @@ class Utility(object):
     def save_json(path, records, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Utility.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Utility.UTF8) as text_file:
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
@@ -466,7 +466,7 @@ class ExxonMobilConfiguration(RootConfiguration):
                   '\n  {}'.format(len(skipped_un), '\n  '.join(skipped_un)))
         unit_issues.insert(0, '"ExxonMobil Unit Symbol","Problem Description"')
         path = os.path.join(Utility.ROOT, *Utility.REL_PATH, 'ExxonMobilUnitIssues.csv')
-        with open(path, "w", encoding='utf-8', newline='\n') as text_file:
+        with open(path, "w", encoding='utf-8') as text_file:
             text_file.writelines('\n'.join(unit_issues))
 
     def __augment_configuration(self, unit_collection: dict):

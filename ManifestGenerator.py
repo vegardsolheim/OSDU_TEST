@@ -170,7 +170,7 @@ class Constants(object):
     def save_json(path, records, sort_keys=False):
         """Save a JSON schema to a file given as path"""
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             json.dump(records, text_file, sort_keys=sort_keys, indent=2)
 
     @staticmethod
@@ -182,7 +182,7 @@ class Constants(object):
     @staticmethod
     def save_md(lines, path):
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
@@ -260,7 +260,7 @@ class Logger(object):
             print('\nSpelling mistakes?')
             print('\n'.join(Logger.SPELLING))
             path = os.path.join(Constants.RESOURCES, Constants.SPELLING_ERROR_REPORT)
-            with open(path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+            with open(path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(Logger.SPELLING))
         elif report_spelling:
             print('No spelling errors found.')
@@ -462,7 +462,7 @@ class OsduSpellChecker(object):
                 self.word_list = set(temp)
                 self.curated_word_list = sorted(list(self.word_list))
                 self.spell.word_frequency.load_words(self.word_list)
-            with open(self.dictionary_path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+            with open(self.dictionary_path, "w", encoding=Constants.UTF8) as text_file:
                 text_file.write('\n'.join(self.curated_word_list))
 
     def check_text(self, text):
@@ -502,7 +502,7 @@ class OsduSpellChecker(object):
         }
         new_words = sorted(new_words)
         new_path = self.dictionary_path.replace(Constants.DICTIONARY_EXT, Constants.DICTIONARY_NEW_WORDS_EXT)
-        with open(new_path, "w", encoding=Constants.UTF8, newline='\n') as text_file:
+        with open(new_path, "w", encoding=Constants.UTF8) as text_file:
             text_file.write('\n'.join(new_words))
 
     @staticmethod
@@ -915,7 +915,7 @@ class ChangesSince(object):
 
                 if not kind:
                     continue
-                if change := self.__change_log_record(line):
+                if change := self.__change_log_record(line.strip()):
                     rid = f'{Constants.kind_to_id_prefix(kind)}:{change[Constants.SYS_ID]}'
                     change[Constants.SYS_ID] = rid # update the id
                     self.change_dict[kind][rid] = change
