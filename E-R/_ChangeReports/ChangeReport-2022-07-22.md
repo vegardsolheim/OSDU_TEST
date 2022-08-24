@@ -5,7 +5,7 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 405-operations-report-definition-update</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 395-publish-grain-size-analysis</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
 |Last updated|2022-07-22 16:54:37+00:00|_To be updated manually when publishing to the community repository._|
 |Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
 |Commit SHA|74b04820c587b619d3fa1eaf5a5ae33919a386cd|_To be updated manually when publishing to the community repository._|
@@ -263,9 +263,9 @@
 |&rarr; [`osdu:wks:reference-data--GeologicUnitShapeType:1.0.0`](../reference-data/GeologicUnitShapeType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GeologicalFormation:1.0.0`](../reference-data/GeologicalFormation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--GrainDensityMeasurementType:1.0.0`](../reference-data/GrainDensityMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](../reference-data/GrainSizeClassification.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](../reference-data/GrainSizeClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--HeaderKeyName:1.0.0`](../reference-data/HeaderKeyName.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--IjkCellFace:1.0.0`](../reference-data/IjkCellFace.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--InSARApplication:1.0.0`](../reference-data/InSARApplication.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -365,7 +365,7 @@
 |&rarr; [`osdu:wks:reference-data--RiskResponseStatus:1.0.0`](../reference-data/RiskResponseStatus.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RiskSubCategory:1.0.0`](../reference-data/RiskSubCategory.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--RiskType:1.0.0`](../reference-data/RiskType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--RockSampleType:1.0.0`](../reference-data/RockSampleType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SampleOrientationType:1.0.0`](../reference-data/SampleOrientationType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--SatelliteGeometry:1.0.0`](../reference-data/SatelliteGeometry.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -498,7 +498,7 @@
 |&rarr; [`osdu:wks:work-product-component--RockFluidOrganizationInterpretation:1.0.0`](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockFluidUnitInterpretation:1.0.0`](../work-product-component/RockFluidUnitInterpretation.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.0.0`](../work-product-component/RockSampleAnalysis.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
-|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--SealedSurfaceFramework:1.0.0`](../work-product-component/SealedSurfaceFramework.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicBinGrid:1.0.0`](../work-product-component/SeismicBinGrid.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:work-product-component--SeismicFault:1.0.0`](../work-product-component/SeismicFault.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -543,17 +543,14 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 3**
 **Number of new Schemas: 7**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
 |&rarr; [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../master-data/ConnectedSourceRegistryEntry.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|`osdu:wks:master-data--OperationsReport:1.1.0`|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
-|`osdu:wks:master-data--WellActivity:1.0.0`|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](../reference-data/GrainSizeClassification.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|**New schema**|DEVELOPMENT|-|
-|&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|**New schema**|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeAnalysisMethod:1.0.0`](../reference-data/GrainSizeAnalysisMethod.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeClassification:1.0.0`](../reference-data/GrainSizeClassification.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--GrainSizeClassificationScheme:1.0.0`](../reference-data/GrainSizeClassificationScheme.1.0.0.md)|**New schema**|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--RockSampleAnalysisType:1.0.0`](../reference-data/RockSampleAnalysisType.1.0.0.md)|**New schema**|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../reference-data/SeismicProcessingStageType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
-|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|**New schema**; Conformal with semantic versioning|DEVELOPMENT|-|
+|&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
