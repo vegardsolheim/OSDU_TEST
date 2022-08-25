@@ -16,8 +16,7 @@ to [OperationsReport.1.1.0](../../../E-R/master-data/OperationsReport.1.1.0.md)
 ~~data.CustomerId~~|~~string~~|Use WellActivity.1.0.0. It has a property to WellActivityCustomer.1.0.0 for Customer ID.|
 ~~data.StewardingCompanyID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company ID.|
 ~~data.StewardingCompanyTeamID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company Team ID.|
-~~Drill Activity's Duration property~~|~~string~~|In OperationsReport.1.1.0 it is numeric with UOM:Time.|
-
+~~Drill Activity nested object Duration property~~|~~string~~|In OperationsReport.1.1.0 it is numeric with UOM:Time.|
 
 ## Record Migration
 
