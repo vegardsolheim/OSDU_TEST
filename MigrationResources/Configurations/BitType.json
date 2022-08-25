@@ -1,0 +1,14 @@
+{
+  "{{partition-id}}:reference-data--BitType:diamond%20core:": {
+    "SupersededBy": "{{partition-id}}:reference-data--BitType:Core:"
+  },
+  "{{partition-id}}:reference-data--BitType:insert%20roller%20cone:": {
+    "SupersededBy": "{{partition-id}}:reference-data--BitType:RollerCone:"
+  },
+  "{{partition-id}}:reference-data--BitType:roller%20cone:": {
+    "SupersededBy": "{{partition-id}}:reference-data--BitType:RollerCone:"
+  },
+  "{{partition-id}}:reference-data--BitType:unknown:": {
+    "SupersededBy": "{{partition-id}}:reference-data--BitType:Unknown:"
+  }
+}

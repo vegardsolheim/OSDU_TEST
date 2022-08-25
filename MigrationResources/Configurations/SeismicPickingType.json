@@ -1,0 +1,11 @@
+{
+  "{{partition-id}}:reference-data--SeismicPickingType:Autotracked:": {
+    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Automatic:"
+  },
+  "{{partition-id}}:reference-data--SeismicPickingType:InterpolatedSeed:": {
+    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Mixed:"
+  },
+  "{{partition-id}}:reference-data--SeismicPickingType:PrimarySeed:": {
+    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Automatic:"
+  }
+}

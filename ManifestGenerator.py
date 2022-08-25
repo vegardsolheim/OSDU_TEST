@@ -38,6 +38,7 @@ class Constants(object):
     PUBLISHED = 'Published'
     MANIFESTS = 'Manifests'
     RESOURCES = 'Resources'
+    CHANGE_LOGS = 'ChangeLogs'
     COMPARE_TO_AREA = 'CompareToArea'
     ROOT = os.path.abspath(os.path.dirname(__file__))
     MANIFEST_KIND = 'osdu:wks:Manifest:1.0.0'  # the schema version of the Manifest
@@ -186,6 +187,13 @@ class Constants(object):
             text_file.writelines('\n'.join(lines))
 
     @staticmethod
+    def get_relative_path(path: str, root=None) -> str:
+        root = Constants.ROOT if root is None else root
+        base_path = os.path.abspath(root)
+        rel_path = os.path.relpath(path, base_path)
+        return pathlib.Path(rel_path).as_posix()
+
+    @staticmethod
     def add_type_mapping(mapping: dict):
         path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.TYPE_MAPPINGS_PATH)
         mappings = Constants.load_json(path) if os.path.exists(path) else {}
@@ -195,7 +203,7 @@ class Constants(object):
         Constants.save_json(path, mappings, sort_keys=True)
 
     @staticmethod
-    def __merge_one_mapping_into_mappings(one_mapping: dict, mappings:dict):
+    def __merge_one_mapping_into_mappings(one_mapping: dict, mappings: dict):
         for in_key, mapping in one_mapping.items():
             keys = in_key.split(',')
             for key in keys:
@@ -917,14 +925,13 @@ class ChangesSince(object):
                     continue
                 if change := self.__change_log_record(line.strip()):
                     rid = f'{Constants.kind_to_id_prefix(kind)}:{change[Constants.SYS_ID]}'
-                    change[Constants.SYS_ID] = rid # update the id
+                    change[Constants.SYS_ID] = rid  # update the id
                     self.change_dict[kind][rid] = change
 
     @staticmethod
     def __change_log_record(line: str) -> Union[dict, None]:
         parts = line.split('|')
         if len(parts) > 4 and 'Record `id`' not in parts[1] and '---' not in parts[1]:
-
             return {Constants.SYS_ID: parts[1],
                     Constants.SYS_LAST_UPDATED: parts[2],
                     Constants.SYS_UPDATE_MESSAGE: parts[3],
@@ -938,7 +945,7 @@ class ChangesSince(object):
 
     @staticmethod
     def __changes_since() -> Tuple[datetime.date, str, str]:
-        read_mes = ReferenceCatalogs.find_files(['ChangeLogs'], search_expression='README.md')
+        read_mes = ReferenceCatalogs.find_files([Constants.CHANGE_LOGS], search_expression='README.md')
         prev_dt = datetime.date.min
         path = ''
         changes_since_path = ''
@@ -1020,6 +1027,67 @@ class ChangesSince(object):
             self.__create_table(kind, changes, lines, self.since_date)
         Constants.save_md(lines, self.details_md_path)
         self.__update_milestone_readme()
+
+
+class MigrationResources(object):
+    MIGRATION_RESOURCES = 'MigrationResources'
+    CONFIGURATIONS = 'Configurations'
+    DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead. ([^\]]+)\|')
+    PARTITION_ID = '{{partition-id}}'
+    RESOURCES_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES)
+    CONFIGURATION_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES, CONFIGURATIONS)
+
+    def __init__(self):
+        self.__migration_resources = {}
+        files = ReferenceCatalogs.find_files([Constants.CHANGE_LOGS], Constants.ROOT,
+                                             search_expression='*.md')
+        for file in files:
+            lines = Constants.read_md(file)
+            self.__scan(lines)
+        self.__save()
+
+    def __scan(self, lines: list):
+        for line in lines:
+            if _ := self.DEPRECATED_RE.findall(line):
+                columns = line.split('|')
+                deprecated = columns[1].strip()
+                superseded = columns[2].strip()
+                source_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
+                target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}'
+                deprecated = self.__handle_partition(deprecated)
+                superseded = self.__handle_partition(superseded)
+                self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
+
+    def __add_one_mapping(self, source_kind: str, target_kind: str, deprecated: str, superseded: str) -> None:
+        source_kind_config = self.__migration_resources.get(source_kind, {})
+        if deprecated in source_kind_config:
+            Logger.log_error_or_warning(f'Warning: duplicate deprecation for {deprecated}')
+        source_kind_config[deprecated] = {Constants.SYS_SUPERSEDED_BY: superseded}
+        self.__migration_resources[source_kind] = source_kind_config
+
+    def __save(self):
+        md_path = os.path.join(self.RESOURCES_PATH, Constants.README)
+        lines = []
+        for source_kind, configuration in self.__migration_resources.items():
+            file_name = f'{source_kind.split(Constants.GROUP_TYPE_SEPARATOR)[1]}{Constants.JSON}'
+            path = os.path.join(self.CONFIGURATION_PATH, file_name)
+            rel_path = Constants.get_relative_path(path, os.path.dirname(md_path))
+            Constants.save_json(path, configuration, sort_keys=True)
+            lines.append(f'| [{source_kind}]({rel_path}) | {len(configuration)} |')
+        lines = sorted(lines, key=str.casefold)
+        lines = ['# Reference Value Migration Resources', '',
+                 f'In total {len(self.__migration_resources)} reference-value lists provide migration configurations:',
+                 '',
+                 '| `kind` with Migration Configurations | Number of Configurations |',
+                 '|---|---:|',
+                 *lines]
+        Constants.save_md(lines, md_path)
+
+    @staticmethod
+    def __handle_partition(record_id: str) -> str:
+        parts = record_id.split(':')
+        parts[0] = MigrationResources.PARTITION_ID
+        return ':'.join(parts) + ':'
 
 
 class IntegrityTest(object):
@@ -1253,6 +1321,7 @@ class ManifestGenerator(object):
         if not arguments.no_integrity_tests:
             IntegrityTest(self.ingestion_seq_path)
         self.report()
+        MigrationResources()  # update the migration resources based on the ChangeLog information.
         if self.scanner.untracked_or_uncommitted:
             warn = 'Warning: one or more reference value workbooks contain uncommitted changes.\n' \
                    '- Please commit changed workbooks and re-run to update the manifests and report:\n' \
@@ -1512,10 +1581,12 @@ class ManifestGenerator(object):
                 aliases.append({})
             alias = aliases[i]
             if key == 'AliasNameTypeID':
-                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:'
+                alias[
+                    key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}AliasNameType:{val}:'
 
             elif key == 'DefinitionOrganisationID':
-                alias[key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:'
+                alias[
+                    key] = f'{Constants.SRN_NAMESPACE_PREFIX}:reference-data{Constants.GROUP_TYPE_SEPARATOR}StandardsOrganisation:{val}:'
 
             else:
                 alias[key] = v
@@ -2091,4 +2162,4 @@ class GitScanner(object):
 
 
 if __name__ == '__main__':
-    mg = ManifestGenerator()
+    ManifestGenerator()
