@@ -551,6 +551,8 @@ class Glossary(object):
 
 
 class ValidateInternalLinks(object):
+    SKIP = ['DefinitionOfDoneChecklist.md']
+
     def __init__(self):
         self.outgoings = {}
         self.anchors = {}
@@ -560,6 +562,8 @@ class ValidateInternalLinks(object):
         self.anchors = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
+            if os.path.basename(md_path) in self.SKIP:
+                continue
             with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
             self.__extract_outgoing_links(md_path, content)
