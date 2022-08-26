@@ -1,0 +1,19 @@
+{
+  "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+  "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:work-product-component--SeismicTraceData:1\\.1\\.0": "kind"
+      }
+    }
+  ]
+}

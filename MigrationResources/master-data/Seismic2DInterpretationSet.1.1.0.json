@@ -1,0 +1,19 @@
+{
+  "SourceKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0",
+  "TargetKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:master-data--Seismic2DInterpretationSet:1\\.1\\.0": "kind"
+      }
+    }
+  ]
+}

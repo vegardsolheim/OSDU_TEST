@@ -1,0 +1,19 @@
+{
+  "SourceKind": "osdu:wks:reference-data--BitType:1.0.0",
+  "TargetKind": "osdu:wks:reference-data--BitType:1.0.1",
+  "JoltConfigurations": [
+    {
+      "operation": "remove",
+      "spec": {
+        "kind": ""
+      }
+    },
+    {
+      "operation": "shift",
+      "spec": {
+        "*": "&",
+        "#osdu:wks:reference-data--BitType:1\\.0\\.1": "kind"
+      }
+    }
+  ]
+}
