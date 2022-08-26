@@ -9876,13 +9876,6 @@
         "targetEntity": "GasReadingType",
         "targetGroup": "reference-data",
         "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "WellActivityID",
-        "targetEntity": "WellActivity",
-        "targetGroup": "master-data",
-        "type": "relation"
       }
     ],
     "superseded_by_latest": "OperationsReport.1.1.0"

@@ -439,7 +439,7 @@
                   "Duration": {
                     "type": "string",
                     "title": "Duration",
-                    "description": "The activity duration (commonly in hours).",
+                    "description": "DEPRECATE: The activity duration (commonly in hours).",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -813,6 +813,11 @@
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
+                  },
+                  "New-Duration-property-name": {
+                    "type": "number",
+                    "description": "Need description please",
+                    "x-osdu-frame-of-reference": "UOM:time"
                   }
                 }
               }
@@ -3383,21 +3388,18 @@
             },
             "WellActivityID": {
               "type": "string",
-              "title": "WellActivity ID",
-              "description": "This is the relationship to the Well Activity",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivity:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "WellActivity"
-                }
-              ]
+              "title": "Well Activity",
+              "description": "A link to the well activity to which this report is associated.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "1.0.0"
             }
           },
           "required": [
             "StartDateTime",
             "EndDateTime",
-            "WellboreID"
+            "WellboreID",
+            "WellActivityID"
           ],
           "title": "IndividualProperties"
         },
