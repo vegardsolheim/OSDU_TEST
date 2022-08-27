@@ -3,7 +3,7 @@
   "$id": "https://schema.osdu.opengroup.org/json/master-data/OperationsReport.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "OperationsReport",
-  "description": "A standard report of all drilling, completion or wellwork events conducted on a well during a given period, usually a 24-hour day.",
+  "description": "Information about a series of drilling activities.",
   "type": "object",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
@@ -340,9 +340,18 @@
               "Duration": {
                 "type": "string",
                 "title": "Duration",
-                "description": "The activity duration (commonly in hours).",
+                "description": "DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).",
                 "format": "date-time",
                 "x-osdu-frame-of-reference": "DateTime",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "evergreen"
+              },
+              "ActualDuration": {
+                "type": "number",
+                "title": "Actual Duration",
+                "description": "The measured depth to the drilling activity/operation.",
+                "x-osdu-frame-of-reference": "UOM:time",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "evergreen"
@@ -3146,9 +3155,11 @@
         },
         "WellActivityID": {
           "type": "string",
-          "title": "WellActivity ID",
-          "description": "This is the relationship to the Well Activity",
-          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivity:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          "title": "Well Activity",
+          "description": "A link to the well activity to which this report is associated.",
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "1.0.0"
         }
       },
       "required": [
