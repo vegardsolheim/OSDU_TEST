@@ -283,7 +283,9 @@ class ProposalGenerator(object):
 
     def __set_up_nested_sheet(self, result: dict, item: dict, sheet_name: str, prp_name: str, group_type: str,
                               array=True):
-        name = self.__singularise(sheet_name) if array else sheet_name
+        name = item.get(Constants.TITLE)
+        if not name:
+            name = self.__singularise(sheet_name) if array else sheet_name
         result[Pgc.REC_RFO] = name
         result[Pgc.REC_RGT] = group_type
         info = self.__extract_nested_structure_info(item, name, group_type, prp_name)
@@ -303,8 +305,11 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __singularise(name: str) -> str:
-        if name.endswith('s') and not name.endswith('Properties'):  # R2 style schemas
-            name = name[:-1]
+        if name.endswith('s'):
+            if not (name.endswith('ies') or name.endswith('tics')):  # R2 style schemas
+                return name[:-1]
+            elif name.endswith('ies'):
+                return name[:-3] + 'y'
         return name
 
     def __make_simple_property(self, prp: dict, result: dict):
