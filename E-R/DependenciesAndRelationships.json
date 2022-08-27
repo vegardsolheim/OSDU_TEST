@@ -2372,7 +2372,90 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "ActivityPlan.1.1.0",
+    "superseded_by_latest": "ActivityPlan.1.1.0"
+  },
+  "ActivityPlan.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractProject.1.0.0"
+    ],
+    "entity_name": "ActivityPlan",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      }
+    ],
+    "kind": "osdu:wks:master-data--ActivityPlan:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].ActivityCodeID",
+        "targetEntity": "ActivityCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].ProductiveTimeStatistics[].ProbabilityTypeID",
+        "targetEntity": "PPFGCurveProbability",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].NonProductiveTimeStatistics[].ProbabilityTypeID",
+        "targetEntity": "PPFGCurveProbability",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].RateOfPenetrationStatistics[].ProbabilityTypeID",
+        "targetEntity": "PPFGCurveProbability",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].ActivityLevel",
+        "targetEntity": "ActivityLevel",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellPlanningActivities[].RiskIDs[]",
+        "targetEntity": "Risk",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "ActivityPlan.1.1.0"
   },
   "ActivityTemplate.1.0.0": {
     "dependencies": [
