@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:master-data--OperationsReport:1.1.0",
   "title": "OperationsReport",
-  "description": "Information about a series of drilling activities.",
+  "description": "A standard report of all drilling, completion or wellwork events conducted on a well during a given period, usually a 24-hour day.",
   "type": "object",
   "properties": {
     "id": {
