@@ -865,6 +865,16 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required. See also
        [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
+2. **Activity**
+   1. With the new reference value [`osdu:wks:reference-data--ActivityStatus:1.0.0`](./reference-data/ActivityStatus.1.0.0.md)
+      the following fragments have been updated to include a new property `ActivityStatusID`:
+      1. [`osdu:wks:AbstractProjectActivity:1.1.0`](./abstract/AbstractProjectActivity.1.1.0.md)
+      2. [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md)
+   2. [`osdu:wks:work-product-component--Activity:1.1.0`](./work-product-component/Activity.1.1.0.md) was added
+      including the [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md). See also
+      the [migration guide](../Guides/MigrationGuides/M14/Activity.1.0.0.md).
+   3. The master-data types including [`osdu:wks:AbstractProjectActivity:1.0.0`](./abstract/AbstractProjectActivity.1.0.0.md) have
+      **_not_** been updated yet.
 2. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the

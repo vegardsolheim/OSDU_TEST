@@ -10,6 +10,19 @@ is presented in the individual migration pages:
 
 1. [SeismicProcessingStageType:1.0.1 Migration](SeismicProcessingStageType.1.0.0.md)
 
+# Activity:1.1.0
+
+[AbstractProjectActivity](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) and
+[AbstractWPCActivity](../../../E-R/abstract/AbstractWPCActivity.1.1.0.md) are extended by a new `ActivityStatusID`
+property, which indicates the status. The reference values are documented with
+[reference-data--ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md) (`FIXED` governance). the
+concrete, generic [Activity](../../../E-R/work-product-component/Activity.1.1.0.md) is upgraded to version 1.1.0 to
+include the revised AbstractWPCActivity. The update of the current AbstractProjectActivity consumers is deferred until
+changes to Coring, SeismicAcquisitionSurvey, SeismicProcessingProject, Seismic2DInterpretationSet and
+Seismic3DInterpretationSet are required.
+
+Detailed information in the [individual migration page](Activity.1.0.0.md).
+
 # ConnectedSourceRegistryEntry:1.1.0
 
 ConnectedSourceRegistryEntry:1.1.0 introduces `data.SmtpSchemes[]` for a "_List of SMTP Server schemes available for use in mailing
