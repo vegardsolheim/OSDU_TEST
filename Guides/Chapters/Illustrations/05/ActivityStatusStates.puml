@@ -1,0 +1,37 @@
+@startuml
+'https://plantuml.com/state-diagram
+
+'scale 350 width
+skinparam state {
+  BackgroundColor<<Happy>> LightGreen
+  BackgroundColor<<Suspended>> LightGreen|Red
+  BackgroundColor<<Exception>> Red
+  BackgroundColor<<Evaluation>> Gold
+  BorderColor Black
+}
+
+hide empty description
+state ActivityStatus {
+[*] -[#green,bold]-> Planned
+
+state Planned <<Happy>>
+state InProgress <<Happy>>
+state Suspended <<Suspended>>
+state Abandoned <<Exception>>
+state Completed <<Happy>>
+state Retrospective <<Evaluation>>
+state RetrospectiveCompleted <<Evaluation>>
+Planned -[#green,bold]-> InProgress : Starting
+Planned -[#red]-> Abandoned : Never\nstarting
+InProgress -[#green,dotted]-> Suspended : Temporarily\nstopped
+InProgress <-[#green,dotted]- Suspended : Continue
+InProgress -[#red]-> Abandoned : Permanently\nstopped
+Suspended -[#red]-> Abandoned : Permanently\nstopped
+InProgress -[#green,bold]-> Completed : Successfully\nfinished
+Completed -[#green,bold]-> Retrospective : Start evaluation
+Abandoned -[#red]-> Retrospective : Start evaluation
+Retrospective -[#green,bold]-> RetrospectiveCompleted : Lessons learned recorded
+RetrospectiveCompleted -[#green,bold]-> [*]
+}
+}
+@enduml
