@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--Activity:SeismicGeoRefImage-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
   "version": 1631610937000000,
   "acl": {
     "owners": [
@@ -35,6 +35,7 @@
     "Name": "Seismic Image Extraction",
     "CreationDateTime": "2021-09-14T09:08:15.55Z",
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SeismicGeoRefImage-0001:",
+    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
     "Parameters": [
       {
         "Title": "Seismic Volume",

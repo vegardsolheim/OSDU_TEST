@@ -1306,7 +1306,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
 of analyses with references to the analysis records. This option is not worked out.
 
 ##### General Information Plug 10A
@@ -1487,7 +1487,7 @@ an [ActivityTemplate](../../../E-R/master-data/ActivityTemplate.1.0.0.md) record
 
 In the example above, the embedded activity behavior is used to capture relevant information about the cleaning and
 drying. This is useful when this information is used in context of the analysis. Alternatively, a standalone 
-[Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
+[Activity](../../../E-R/work-product-component/Activity.1.1.0.md) record can record this information for the entire set 
 of analyses with references to the analysis records. This option is not worked out.
 
 

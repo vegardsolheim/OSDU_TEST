@@ -1,6 +1,6 @@
 {
   "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -46,6 +46,7 @@
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:NonTrivialExample-778a069c-df38-4c48-bc19-304fd50634d4:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
     "Parameters": [
       {
         "Title": "Horizon Above Contact",

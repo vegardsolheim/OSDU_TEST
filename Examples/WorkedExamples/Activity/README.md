@@ -1,9 +1,15 @@
+<a name="TOC"></a>
+
 [[_TOC_]]
 
 # Worked Examples, Activity
 
 The examples are based on the following scenario of constant contacts, and a horizon for top reservoir.
 ![Scenario.png](Illustrations/Scenario.png)
+
+[Back to TOC](#TOC)
+
+---
 
 ## Simple Example
 
@@ -12,6 +18,10 @@ Starting with the simplest possible case, here the 'Compute volume above contact
 ![SimpleActivity.png](Illustrations/SimpleActivity.png)
 
 The H1 Horizon is the single representation of the Horizon, the contact depth at 1500 m is the single contact depth.
+
+[Back to TOC](#TOC)
+
+---
 
 ### Activity Record
 
@@ -25,7 +35,7 @@ The example record below reflects this case.
 ```json
 {
   "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -71,6 +81,7 @@ The example record below reflects this case.
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
     "Parameters": [
       {
         "Title": "Horizon Above Contact",
@@ -379,6 +390,9 @@ as <code>work-product-component--SeismicHorizon</code></summary>
 
 </details>
 
+[Back to TOC](#TOC)
+
+---
 
 # Non-trivial Example
 
@@ -386,6 +400,10 @@ This time the list of inputs and outputs is dynamic. A number of optional horizo
 in an uncertainty scenario. Simultaneously, the volume can be computed against multiple contacts.
 
 ![NonTrivialActivity.png](Illustrations/NonTrivialActivity.png)
+
+[Back to TOC](#TOC)
+
+---
 
 ### TemplateActivity Record
 
@@ -546,6 +564,10 @@ unlimited number of elements, minimum 1 though:
 ```
 
 </details>
+
+[Back to TOC](#TOC)
+
+---
 
 ### Activity Record
 
@@ -984,6 +1006,10 @@ The `Activity` record picks up the parameter definitions from the `ActivityTempl
 
 </details>
 
+[Back to TOC](#TOC)
+
+---
+
 # Building Workflows
 
 Using `ActivityTemplate` and `ActivityTemplateArc` enables the construction of workflows, i.e. chaining activities and
@@ -1261,3 +1287,19 @@ instances can be linked - even in a non-linear way by of pairs **without** shari
 ```
 
 </details>
+
+[Back to TOC](#TOC)
+
+---
+
+# ActivityStatus 
+
+From milestone 14 on, activity carry a new `ActivityStateID` property, which indicates the current status of the
+activity. The [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md) is a `FIXED` reference value list
+with pre-defined values. The following state transitions are possible:
+
+![ActivityStatusStates](../../../Guides/Chapters/Illustrations/05/ActivityStatusStates.png)
+
+[Back to TOC](#TOC)
+
+---
