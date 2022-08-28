@@ -111,6 +111,17 @@ The OSDU Petrophysics work stream introduces four **_new_** reference value type
 | partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis   | GrainSizeAnalysis   | Indicates the presence of a GrainSizeAnalysis data structure in a work-product-component--RockSampleAnalysis record. The analysis details including grain size distributions are kept in associated datasets.            |-|
 | partition-id:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis | RoutineCoreAnalysis | Indicates the presence of a RoutineCoreAnalysis data structure in a work-product-component-RockSampleAnalysis containing porosity, grain density, permeability measurement with their associated measurement conditions. |-|
 
+## VerticalMeasurementType
+
+PPDM changed the description of the reference list from 
+> The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero.
+
+to
+
+> A horizontal plane of reference for well depth and elevation measurements.
+
+This required a schema patch version incremented to 1.0.2. No values were changed. The manifest
+for `VerticalMeasurementType` is updated to use the new version for the `kind` property.
 
 [Back to TOC](#TOC)
 
