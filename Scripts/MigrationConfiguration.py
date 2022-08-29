@@ -113,7 +113,12 @@ class MigrationConfiguration(object):
         self.__report_items[kind] = '|'.join(['', f'[{kind}]({rel_path})', status, ''])
 
     def __save_report(self):
+        cfg = os.path.basename(self.CONFIGURATION_FILE)
         lines = ['# Schema Migration Configuration Resources', '',
+                 f'List of [migration target `kind`s and their sources]({cfg}).',
+                 'The table below is also organized by Target `kind`.'
+                 'The source `kind` is identified inside the configuration, '
+                 'followed by the JOLT migration configurations.', '',
                  '| Target `kind` | Configuration State |',
                  '|---|---|', *sorted(self.__report_items.values())]
         Utility.save_md(lines, self.READ_ME_FILE)
