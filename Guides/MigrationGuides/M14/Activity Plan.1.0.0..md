@@ -10,12 +10,12 @@ to [ActivityPlan.1.1.0](../../../E-R/master-data/ActivityPlan.1.1.0.md)
 
 |Property|Value Type|Migration Instructions|
 |--------|----------|----------------------|
-~~WellPlanningActivities->PlannedDuration property~~|~~string~~|In ActivityPlan.1.1.0 it is numeric with UOM:Time.| 
+~~WellPlanningActivities->PlannedDuration property~~|~~string~~|In ActivityPlan.1.1.0 EstimatedDuration is numeric with UOM:Time.| 
 
 
 ## Record Migration
 
-Migrate to the new version using a numeric value for Planned Duration.
+Migrate to the new version using a numeric value for Estimated Duration.
 
 ## Application Update
 
