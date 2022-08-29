@@ -6,7 +6,7 @@ Changes since: 2022-07-22
 
 * [Detailed Change Log](ChangesAfter-2022-07-22.md) for reference values.
 
-# SeismicProcessingStageType
+# PPDM: SeismicProcessingStageType
 
 This reference value list is now taken over by PPDM. As a consequence, three new values were added and two value were
 deprecated because PPDM thought they belonged to a different activity rather than a stage.
@@ -115,3 +115,41 @@ The OSDU Petrophysics work stream introduces four **_new_** reference value type
 [Back to TOC](#TOC)
 
 ---
+
+# Seismic Domain
+
+New reference value lists:
+
+## SeismicPhase (new)
+
+| `id`                                                   | Name          | Description                                                                                  |
+|--------------------------------------------------------|---------------|----------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SeismicPhase:MaximumPhase | Maximum Phase | If a wavelet has maximum energy is maximum at the end of the wavelet, it is maximum phase.   |-|
+| partition-id:reference-data--SeismicPhase:MinimumPhase | Minimum Phase | If a wavelet has maximum energy at time=0 and no energy before time=0, it is minimum phase.  |-|
+| partition-id:reference-data--SeismicPhase:ZeroPhase    | Zero Phase.   | A wavelet that is symmetric around time=0 and has it peak amplitude at time=0 is zero-phase. |-|
+
+## SeismicPolarity (new)
+
+| `id`                                                     | Name        | Description                                                                                                                                                                                                                                     |
+|----------------------------------------------------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SeismicPolarity:NegativeEU  | NegativeEU  | For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.  |-|
+| partition-id:reference-data--SeismicPolarity:NegativeSEG | NegativeSEG | For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough. |-|
+| partition-id:reference-data--SeismicPolarity:PositiveEU  | PositiveEU  | For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with an up-kick; the center of a positive symmetrical (zero-phase) wavelet  is a trough. |-|
+| partition-id:reference-data--SeismicPolarity:PositiveSEG | PositiveSEG | For a positive reflection, the seismic response to a boundary across which there is an increase in acoustic impedance, a minimum-phase wavelet  begins with a down-kick; the center of a positive symmetrical (zero-phase) wavelet  is a peak.  |-|
+
+## SeismicTraceSortOrder (extended)
+
+Two new values  were added:
+
+| `id`                                                                                             | Name                                              | Description                                                                                                                                                                                                                                                                                                                                                                | Note      |
+|--------------------------------------------------------------------------------------------------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
+| partition-id:reference-data--SeismicTraceSortOrder:CMP.AbsoluteOffset                            | CMP/Absolute Offset                               | Traces are sorted by common mid or image point and increasing absolute source-receiver offset.                                                                                                                                                                                                                                                                             | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:CMP.Azimuth.Offset                            | CMP/Azimuth/Offset                                | For a common mid or image point, traces are sorted by increasing common azimuth and increasing offset (requires azimuth binning).                                                                                                                                                                                                                                          | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:CMP.Offset.Azimuth                            | CMP/Offset/Azimuth                                | For a common mid or image point, traces are sorted by increasing common offset and increasing azimuth (requires offset binning).                                                                                                                                                                                                                                           | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:CrossLine                                     | CrossLine                                         | 1. The direction at right angles to the direction in which the data were acquired. 2. Generally the direction parallel to that of the source lines in 3D surveys, where receiver lines are perpendicular to source lines, the direction of the receiver lines. 3. A vertical section extracted from a 3D data volume in the crossline direction. 4. A cross-spread (q.v.). | **_New_** |
+| partition-id:reference-data--SeismicTraceSortOrder:CrossSpreadSort                               | Cross Spread Sort                                 | Traces are sorted by increasing source line and source point and increasing detect line and detect point.                                                                                                                                                                                                                                                                  | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:DetectLine.DetectPoint.SourceLine.SourcePoint | Detect Line/Detect Point/Source Line/Source Point | Traces are sorted by detect line, detect point, source line and source point for multiple common receiver gathers in land/OBS acquisition case.                                                                                                                                                                                                                            | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:DetectPoint.SourceLine.SourcePoint            | Detect Point/Source Line/Source Point             | Traces are sorted by detect point, source line and source point for single common receiver gather in land/OBS acquisition case.                                                                                                                                                                                                                                            | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:InLine                                        | InLine                                            | For 3D data, the inline direction is (a) that in which the survey was acquired, where 3D data were acquired as a series of parallel lines, or (b) the direction of the line of sources, where acquired by perpendicular source and receiver lines, or (c) an arbitrary direction where acquired in other ways.                                                             | **_New_** |
+| partition-id:reference-data--SeismicTraceSortOrder:Receiver.Cable.Shot                           | Receiver/Cable/Shot                               | Traces are sorted by receiver, cable and shot number in marine acquisition case.                                                                                                                                                                                                                                                                                           | -         |
+| partition-id:reference-data--SeismicTraceSortOrder:Shot.DetectLine.DetectPoint                   | Shot/Detect Line/Detect Point                     | Traces are sorted by shot number, detect line or cable and detector point or receiver, depending on land or marine acquisition.                                                                                                                                                                                                                                            | -         |

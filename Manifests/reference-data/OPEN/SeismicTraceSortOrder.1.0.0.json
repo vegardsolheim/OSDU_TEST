@@ -226,6 +226,64 @@
         "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
         "CommitDate": "2021-12-08T19:13:29+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:InLine",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "InLine",
+        "Description": "For 3D data, the\u00a0inline direction\u00a0is\u00a0(a)\u00a0that in which the survey was acquired, where 3D data were acquired as a series of parallel lines, or\u00a0(b)\u00a0the direction of the line of sources, where acquired by perpendicular source and receiver lines, or\u00a0(c)\u00a0an arbitrary direction where acquired in other ways.",
+        "Code": "InLine",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG Wiki",
+        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CrossLine",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CrossLine",
+        "Description": "1. The direction at right angles to the direction in which the data were acquired.\u00a02. Generally the direction parallel to that of the source lines in 3D surveys, where receiver lines are perpendicular to source lines, the direction of the receiver lines.\u00a03. A vertical section extracted from a 3D data volume in the crossline direction.\u00a04. A\u00a0cross-spread\u00a0(q.v.).",
+        "Code": "CrossLine",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG Wiki",
+        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
     }
   ]
 }
