@@ -468,6 +468,24 @@
     "LastCommitDate": "2022-05-19T15:16:22+02:00"
   },
   {
+    "kind": "reference-data--GrainSizeAnalysisMethod:1.0.0",
+    "Key": "GrainSizeAnalysisMethod.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/GrainSizeAnalysisMethod.1.0.0.json",
+    "LastCommitDate": "2022-08-18T10:39:13+02:00"
+  },
+  {
+    "kind": "reference-data--GrainSizeClassification:1.0.0",
+    "Key": "GrainSizeClassification.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/GrainSizeClassification.1.0.0.json",
+    "LastCommitDate": "2022-08-18T10:39:13+02:00"
+  },
+  {
+    "kind": "reference-data--GrainSizeClassificationScheme:1.0.0",
+    "Key": "GrainSizeClassificationScheme.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/GrainSizeClassificationScheme.1.0.0.json",
+    "LastCommitDate": "2022-08-18T10:39:13+02:00"
+  },
+  {
     "kind": "reference-data--HeaderKeyName:1.0.0",
     "Key": "HeaderKeyName.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/HeaderKeyName.1.0.0.json",
@@ -1020,6 +1038,12 @@
     "LastCommitDate": "2022-01-03T15:16:25+01:00"
   },
   {
+    "kind": "reference-data--RockSampleAnalysisType:1.0.0",
+    "Key": "RockSampleAnalysisType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/RockSampleAnalysisType.1.0.0.json",
+    "LastCommitDate": "2022-08-18T12:29:57+02:00"
+  },
+  {
     "kind": "reference-data--RockSampleType:1.0.0",
     "Key": "RockSampleType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/RockSampleType.1.0.0.json",
@@ -1140,10 +1164,10 @@
     "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
-    "kind": "reference-data--SeismicProcessingStageType:1.0.0",
-    "Key": "SeismicProcessingStageType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.0.json",
-    "LastCommitDate": "2021-02-25T09:18:48-05:00"
+    "kind": "reference-data--SeismicProcessingStageType:1.0.1",
+    "Key": "SeismicProcessingStageType.1.0.1",
+    "FileName": "Manifests/reference-data/OPEN/SeismicProcessingStageType.1.0.1.json",
+    "LastCommitDate": "2022-07-27T11:36:00+02:00"
   },
   {
     "kind": "reference-data--SeismicReceiverType:1.0.0",
