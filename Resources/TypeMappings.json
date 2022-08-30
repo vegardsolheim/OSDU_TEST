@@ -181,7 +181,7 @@
   },
   "R_SEIS_PROC_STEP_TYPE": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "SeismicMigrationType"
+    "OSDU": "SeismicProcessingStageType"
   },
   "R_STRAT_NAME_SET_TYPE": {
     "AliasName": "PPDM Table Name",
@@ -238,6 +238,10 @@
   "Seismic Processing Parameter Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "ProcessingParameterType"
+  },
+  "Seismic Processing Stage Method": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicProcessingStageType"
   },
   "Seismic Wave Type": {
     "AliasName": "PPDM List Name",
