@@ -66,14 +66,11 @@ ensure interoperability. The following new values are defined:
 
 | `id`                                                               | Name                    | Description                                                                                                                                    |
 |--------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ActivityStatus:Planned                | Planned                 | The activity is in planned state, the first of all states in the activity life cycle.                                                          |-|
+| partition-id:reference-data--ActivityStatus:InProgress             | In Progress             | A Planned activity has changes state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.        |-|
+| partition-id:reference-data--ActivityStatus:Suspended              | Suspended               | The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress or Abandoned.      |-|
 | partition-id:reference-data--ActivityStatus:Abandoned              | Abandoned               | The activity state transitioned from InProgress or Suspended to an aborted state. The activity is unsuccessfully completed.                    |-|
 | partition-id:reference-data--ActivityStatus:Completed              | Completed               | The ongoing (InProgress) activity transitioned into the finished, completed state. Optionally the next state can be a QC phase, Retrospective. |-|
-| partition-id:reference-data--ActivityStatus:InProgress             | In Progress             | A Planned activity has changes state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.        |-|
-| partition-id:reference-data--ActivityStatus:Planned                | Planned                 | The activity is in planned state, the first of all states in the activity life cycle.                                                          |-|
-| partition-id:reference-data--ActivityStatus:RetrospectiveCompleted | Retrospective Completed | The activity transitions from Retrospective to RetrospectiveComplete. This is the final state of an activity.                                  |-|
-| partition-id:reference-data--ActivityStatus:Retrospective          | Retrospective           | The previous activity state was Completed or Abandoned. This optional state reviews the outcome with respect to the expected outcome.          |-|
-| partition-id:reference-data--ActivityStatus:Suspended              | Suspended               | The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress or Abandoned.      |-|
-(
 
 [Back to TOC](#TOC)
 
