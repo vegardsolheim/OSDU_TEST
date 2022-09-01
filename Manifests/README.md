@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-08-18T10:29:57+00:00 UTC**
+**Youngest commit date for all manifests: 2022-09-01T09:38:28+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -32,7 +32,7 @@ There are some interdependencies between different reference value types, which 
 |BitType:1.0.1|FIXED|Published|19|`2f196795`|Committed|&rarr; [BitType.1.0.1.xlsx](../Published/BitType.1.0.1.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type)|&rarr; [BitType.1.0.1.json](reference-data/FIXED/BitType.1.0.1.json) [19]|<tt>2022&#8209;07&#8209;11T10:48:46</tt>|
 |BottomHolePressureType:1.0.0|OPEN|Published|2|`65d9f2cb`|Committed|&rarr; [BottomHolePressureType.1.0.0.xlsx](../Published/BottomHolePressureType.1.0.0.xlsx)|&rarr; [BottomHolePressureType.1.0.0.json](reference-data/OPEN/BottomHolePressureType.1.0.0.json) [20]|<tt>2022&#8209;08&#8209;04T07:24:50</tt>|
 |BoundaryRelationType:1.0.0|FIXED|Published|2|`b751e829`|Committed|&rarr; [BoundaryRelationType.1.0.0.xlsx](../Published/BoundaryRelationType.1.0.0.xlsx)|&rarr; [BoundaryRelationType.1.0.0.json](reference-data/FIXED/BoundaryRelationType.1.0.0.json) [21]|<tt>2022&#8209;01&#8209;07T08:21:42</tt>|
-|CRS_CT_EBCRS_list_OSDU|LOCAL|Resources/IOGP/OSDU|None|`01adffb5`|Committed|&rarr; [CRS_CT_EBCRS_list_OSDU.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|See CoordinateReferenceSystem,<br>see CoordinateTransformation|<tt>2022&#8209;04&#8209;04T18:55:51</tt>|
+|CRS_CT_EBCRS_list_OSDU|LOCAL|Resources/IOGP/OSDU|None|`01adffb5`|Committed|&rarr; [CRS_CT_EBCRS_list_OSDU.xlsx](../Resources/IOGP/OSDU/CRS_CT_EBCRS_list_OSDU.xlsx)|Manifests/reference-data/LOCAL/CRS_CT_EBCRS_list_OSDU.json|<tt>2022&#8209;04&#8209;04T18:55:51</tt>|
 |CalculationMethodType:1.0.0|OPEN|Published|23|`5c9c3181`|Committed|&rarr; [CalculationMethodType.1.0.0.xlsx](../Published/CalculationMethodType.1.0.0.xlsx)<br>&nbsp;&nbsp;&nbsp;&nbsp;&rarr; [PPDM Association URL<br>_(Requires a PPDM member or guest account)_](https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional%20Survey%20Compute%20Method)|&rarr; [CalculationMethodType.1.0.0.json](reference-data/OPEN/CalculationMethodType.1.0.0.json) [22]|<tt>2022&#8209;05&#8209;06T15:36:33</tt>|
 |CatalogMapStateType:1.0.0|FIXED|Published|6|`54e89405`|Committed|&rarr; [CatalogMapStateType.1.0.0.xlsx](../Published/CatalogMapStateType.1.0.0.xlsx)|&rarr; [CatalogMapStateType.1.0.0.json](reference-data/FIXED/CatalogMapStateType.1.0.0.json) [23]|<tt>2022&#8209;02&#8209;05T14:50:17</tt>|
 |CellShapeType:1.0.0|FIXED|Published|5|`285303df`|Committed|&rarr; [CellShapeType.1.0.0.xlsx](../Published/CellShapeType.1.0.0.xlsx)|&rarr; [CellShapeType.1.0.0.json](reference-data/FIXED/CellShapeType.1.0.0.json) [24]|<tt>2022&#8209;01&#8209;06T08:31:36</tt>|
