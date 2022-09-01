@@ -41,6 +41,7 @@
     "LineageAssertions": [],
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:GenerateSynthetics-example1:",
     "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
+    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Log with Reflection Coefficients Curve",

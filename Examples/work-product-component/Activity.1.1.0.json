@@ -297,6 +297,7 @@
     "ParentProjectID": "namespace:master-data--AnyMasterData:SomeUniqueAnyMasterDataID:",
     "ParentActivityID": "namespace:work-product-component--AnyWorkProductComponent:AnyWorkProductComponent-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
+    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Example Title",

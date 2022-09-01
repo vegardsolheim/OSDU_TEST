@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractWPCActivity [Status: Accepted]
+# AbstractWPCActivity [Status: Pending]
 The activity abstraction included by projects (master-data) and work-product-component group-type specialisations.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractWPCActivity:1.1.0`
-* Schema status: PUBLISHED
+* Schema status: DEVELOPMENT
 * Link to &rarr; [Proposal workbook AbstractWPCActivity.1.1.0.xlsx](../../Proposals/abstract/AbstractWPCActivity.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractWPCActivity.1.1.0.json](../../Authoring/abstract/AbstractWPCActivity.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractWPCActivity.1.1.0.json](../../Generated/abstract/AbstractWPCActivity.1.1.0.json)
@@ -22,6 +22,7 @@ The activity abstraction included by projects (master-data) and work-product-com
 |ParentProjectID| |string|optional|Parent Project ID|The relationship to a parent project acting as a parent activity.|<code>^[\w\-\.]+:master-data\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |ParentActivityID| |string|optional|Parent Activity ID|The relationship to a parent activity.|<code>^[\w\-\.]+:work-product-component\-\-[\w\-\.]+:[\w\-\.\:\%]+:[0-9]*$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |ActivityStatusID &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)| |string|optional|Activity Status ID|The relationship to a ActivityStatus reference value record indicating the status, e.g., Planned, InProgress, Completed, etc.|<code>^[\w\-\.]+:reference-data\-\-ActivityStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|RetrospectiveDone| |boolean|optional|Retrospective Done|Boolean indicator whether a Retrospective after completing/abandoning the activity was done.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_Parameters[]_|_[AbstractActivityParameter.1.0.0](AbstractActivityParameter.1.0.0.md)_|_object_|_required_|_AbstractActivityParameter_|_General parameter value used in one instance of activity.  Includes reference to data objects which are inputs and outputs of the activity. Fragment Description: General parameter value used in one instance of activity. [Without inheritance, combined specializations.]_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_nested_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |Parameters[].Title|[AbstractActivityParameter.1.0.0](AbstractActivityParameter.1.0.0.md)|string|required|Title|Name of the parameter, used to identify it in the activity. It must have an equivalent in the ActivityTemplate parameters.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Parameters[].Index|[AbstractActivityParameter.1.0.0](AbstractActivityParameter.1.0.0.md)|integer|optional|Index|When parameter is an array, used to indicate the index in the array.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

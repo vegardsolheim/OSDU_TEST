@@ -41,6 +41,7 @@
     "LineageAssertions": [],
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:Compute-Impedance-RC-example1:",
     "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
+    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "WellLog with Sonic Curve",

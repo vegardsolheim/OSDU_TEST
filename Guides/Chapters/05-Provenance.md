@@ -152,6 +152,9 @@ From Milestone 14 on, activities can indicate the state vie the `ActivityStatusI
 
 ![ActivityStatusStates](Illustrations/05/ActivityStatusStates.png)
 
+After the final state `Completed` or `Abandoned` is reached, a retrospective can be carried out and lessons learned can
+be recorded. Once the evaluation of the activity or project is finished, the flag `RetrospectiveDone` is set to `true`.
+
 ## 5.5 System Properties
 
 The root-level properties that all information resources possess describe some essential provenance characteristics at a

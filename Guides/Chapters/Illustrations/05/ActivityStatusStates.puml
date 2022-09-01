@@ -12,26 +12,26 @@ skinparam state {
 
 hide empty description
 state ActivityStatus {
-[*] -[#green,bold]-> Planned
+    [*] -[#green,bold]-> Planned
 
-state Planned <<Happy>>
-state InProgress <<Happy>>
-state Suspended <<Suspended>>
-state Abandoned <<Exception>>
-state Completed <<Happy>>
-state Retrospective <<Evaluation>>
-state RetrospectiveCompleted <<Evaluation>>
-Planned -[#green,bold]-> InProgress : Starting
-Planned -[#red]-> Abandoned : Never\nstarting
-InProgress -[#green,dotted]-> Suspended : Temporarily\nstopped
-InProgress <-[#green,dotted]- Suspended : Continue
-InProgress -[#red]-> Abandoned : Permanently\nstopped
-Suspended -[#red]-> Abandoned : Permanently\nstopped
-InProgress -[#green,bold]-> Completed : Successfully\nfinished
-Completed -[#green,bold]-> Retrospective : Start evaluation
-Abandoned -[#red]-> Retrospective : Start evaluation
-Retrospective -[#green,bold]-> RetrospectiveCompleted : Lessons learned recorded
-RetrospectiveCompleted -[#green,bold]-> [*]
+    state Planned <<Happy>>
+    state InProgress <<Happy>>
+    state Completed <<Happy>>
+    state Suspended <<Suspended>>
+    state Abandoned <<Exception>>
+    state Finished <<join>>
+    Planned -[#green,bold]-> InProgress : Starting
+    Planned -[#red]-> Abandoned : Never\nstarting
+    InProgress -[#green,dotted]-> Suspended : Temporarily\nstopped
+    InProgress <-[#green,dotted]- Suspended : Continue
+    InProgress -[#red]-> Abandoned : Permanently\nstopped
+    Suspended -[#red]-> Abandoned : Permanently\nstopped
+    InProgress -[#green,bold]-> Completed : Successfully\nfinished
+    Completed --> Finished
+    Abandoned --> Finished
 }
-}
+state ActivityEvaluation <<Evaluation>>
+Finished --> ActivityEvaluation : The final state is recorded in ActivityStateID.
+ActivityEvaluation --> [*] : Once the evaluation is finished, the RetrospectiveDone\n flag is set on the Activity or Project record.
+
 @enduml

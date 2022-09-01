@@ -82,6 +82,7 @@ The example record below reflects this case.
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
+    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Horizon Above Contact",
@@ -1299,6 +1300,9 @@ activity. The [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.
 with pre-defined values. The following state transitions are possible:
 
 ![ActivityStatusStates](../../../Guides/Chapters/Illustrations/05/ActivityStatusStates.png)
+
+After the final state `Completed` or `Abandoned` is reached, a retrospective can be carried out and lessons learned can
+be recorded. Once the evaluation of the activity or project is finished, the flag `RetrospectiveDone` is set to `true`.
 
 [Back to TOC](#TOC)
 

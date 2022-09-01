@@ -47,6 +47,7 @@
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
+    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Horizon Above Contact",

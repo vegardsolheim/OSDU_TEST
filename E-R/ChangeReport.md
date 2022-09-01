@@ -875,13 +875,13 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
       the [migration guide](../Guides/MigrationGuides/M14/Activity.1.0.0.md).
    3. The master-data types including [`osdu:wks:AbstractProjectActivity:1.0.0`](./abstract/AbstractProjectActivity.1.0.0.md) have
       **_not_** been updated yet.
-2. **External Data Sources, also known as Connected Data Sources**<br>
+3. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
       email notifications and `AirflowStableAPIUrl`.
         * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
         * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
-3. **RockSampleAnalysis Enhancements**<br>
+4. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
    * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
