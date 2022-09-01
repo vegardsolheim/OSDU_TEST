@@ -24,8 +24,8 @@
         "Name": "38C CleanPACK, HMX, HSD",
         "Description": "38C CleanPACK, HMX, HSD",
         "Code": "38C-CleanPACK-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -51,8 +51,8 @@
         "Name": "38C CleanPACK, RDX, HSD",
         "Description": "38C CleanPACK, RDX, HSD",
         "Code": "38CCleanPACK-RDX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -78,8 +78,8 @@
         "Name": "Alpha Jet 4202",
         "Description": "Alpha Jet 4202",
         "Code": "AlphaJet4202",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -105,8 +105,8 @@
         "Name": "Alpha Jet 4207",
         "Description": "Alpha Jet 4207",
         "Code": "AlphaJet4207",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -132,8 +132,8 @@
         "Name": "Alpha Jet 4209",
         "Description": "Alpha Jet 4209",
         "Code": "AlphaJet4209",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -159,8 +159,8 @@
         "Name": "BH Charge",
         "Description": "Big Hole Charge",
         "Code": "BHCharge",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -186,8 +186,8 @@
         "Name": "Bar Di-Kone",
         "Description": "Bar Di-Kone",
         "Code": "BarDi-Kone",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -213,8 +213,8 @@
         "Name": "Blue Jet",
         "Description": "Blue Jet",
         "Code": "BlueJet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -240,8 +240,8 @@
         "Name": "Burrfree Gun",
         "Description": "Burrfree Gun",
         "Code": "BurrfreeGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -267,8 +267,8 @@
         "Name": "Capsule Gun",
         "Description": "Capsule Gun",
         "Code": "CapsuleGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -292,15 +292,10 @@
       },
       "data": {
         "Name": "Carrier",
-        "NameAlias": [
-          {
-            "AliasName": "Carrier"
-          }
-        ],
         "Description": "Carrier",
         "Code": "Carrier",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -326,8 +321,8 @@
         "Name": "Carrier Big Hole",
         "Description": "Carrier Big Hole",
         "Code": "CarrierBigHole",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -353,8 +348,8 @@
         "Name": "Carrier Hollow Steel",
         "Description": "Carrier Hollow Steel",
         "Code": "CarrierHollowSteel",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -380,8 +375,8 @@
         "Name": "Cased Hole Formation Tester",
         "Description": "Cased Hole Formation Tester",
         "Code": "CasedHoleFormationTester",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -407,8 +402,8 @@
         "Name": "Chemical Cutter",
         "Description": "Chemical Cutter",
         "Code": "ChemicalCutter",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -432,15 +427,10 @@
       },
       "data": {
         "Name": "Connex",
-        "NameAlias": [
-          {
-            "AliasName": "Connex"
-          }
-        ],
         "Description": "Connex",
         "Code": "Connex",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -466,8 +456,8 @@
         "Name": "Deep Penetrating",
         "Description": "Deep Penetrating",
         "Code": "DeepPenetrating",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -493,8 +483,8 @@
         "Name": "D.P. II",
         "Description": "D.P. II",
         "Code": "D.P.II",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -520,8 +510,8 @@
         "Name": "D.P. Posi-Jet",
         "Description": "D.P. Posi-Jet",
         "Code": "D.P.Posi-Jet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -547,8 +537,8 @@
         "Name": "DML XXIII",
         "Description": "DML XXIII",
         "Code": "DML-XXIII",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -574,8 +564,8 @@
         "Name": "Dominator Gun",
         "Description": "Dominator Gun",
         "Code": "DominatorGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -601,8 +591,8 @@
         "Name": "Dyna Cap",
         "Description": "Dyna Cap",
         "Code": "DynaCap",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -628,8 +618,8 @@
         "Name": "Dyna Strip",
         "Description": "Dyna Strip",
         "Code": "DynaStrip",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -653,15 +643,10 @@
       },
       "data": {
         "Name": "Enerjet",
-        "NameAlias": [
-          {
-            "AliasName": "Enerjet"
-          }
-        ],
         "Description": "Enerjet",
         "Code": "Enerjet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -687,8 +672,8 @@
         "Name": "Enerjet II",
         "Description": "Enerjet II",
         "Code": "EnerjetII",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -712,15 +697,10 @@
       },
       "data": {
         "Name": "Flojet",
-        "NameAlias": [
-          {
-            "AliasName": "Flojet"
-          }
-        ],
         "Description": "Flojet",
         "Code": "Flojet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -746,8 +726,8 @@
         "Name": "High Shot Density Gun",
         "Description": "High Shot Density Gun",
         "Code": "HighShotDensityGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -773,8 +753,8 @@
         "Name": "Hollow Carrier Gun",
         "Description": "Hollow Carrier Gun",
         "Code": "HollowCarrierGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -800,8 +780,8 @@
         "Name": "Hollow Steel Carrier X PML",
         "Description": "Hollow Steel Carrier X PML",
         "Code": "HSC-X-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -827,8 +807,8 @@
         "Name": "Hollow Steel Carrier XXIII PML",
         "Description": "Hollow Steel Carrier XXIII PML",
         "Code": "HSC-XXIII-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -854,8 +834,8 @@
         "Name": "Hyperdome II",
         "Description": "Hyperdome II",
         "Code": "HyperdomeII",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -879,15 +859,10 @@
       },
       "data": {
         "Name": "Hyperjet",
-        "NameAlias": [
-          {
-            "AliasName": "Hyperjet"
-          }
-        ],
         "Description": "Hyperjet",
         "Code": "Hyperjet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -913,8 +888,8 @@
         "Name": "Hyperjet II",
         "Description": "Hyperjet II",
         "Code": "Hyperjet-II",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -940,8 +915,8 @@
         "Name": "Hyperjet III",
         "Description": "Hyperjet III",
         "Code": "Hyperjet-III",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -967,8 +942,8 @@
         "Name": "JUMBO II Jet",
         "Description": "JUMBO II Jet",
         "Code": "JUMBO-II-Jet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -994,8 +969,8 @@
         "Name": "Mechanical Tubing Punch",
         "Description": "Mechanical Tubing Punch",
         "Code": "MechanicalTubingPunch",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1021,8 +996,8 @@
         "Name": "NCF V Jumbo Jet",
         "Description": "NCF V Jumbo Jet",
         "Code": "NCFV-JumboJet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1046,15 +1021,10 @@
       },
       "data": {
         "Name": "Omega",
-        "NameAlias": [
-          {
-            "AliasName": "Omega"
-          }
-        ],
         "Description": "Omega",
         "Code": "Omega",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1078,15 +1048,10 @@
       },
       "data": {
         "Name": "Omnikone",
-        "NameAlias": [
-          {
-            "AliasName": "Omnikone"
-          }
-        ],
         "Description": "Omnikone",
         "Code": "Omnikone",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1112,8 +1077,8 @@
         "Name": "Pivot Gun",
         "Description": "Pivot Gun",
         "Code": "PivotGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1139,8 +1104,8 @@
         "Name": "Powerflow 2306, HMX, HSD",
         "Description": "Powerflow 2306, HMX, HSD",
         "Code": "Powerflow2306-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1166,8 +1131,8 @@
         "Name": "Powerjet 1606, HMX, HSD",
         "Description": "Powerjet 1606, HMX, HSD",
         "Code": "Powerjet1606-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1193,8 +1158,8 @@
         "Name": "Powerjet 2006, HMX, HSD",
         "Description": "Powerjet 2006, HMX, HSD",
         "Code": "Powerjet2006-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1220,8 +1185,8 @@
         "Name": "Powerjet 2306, HMX, HSD",
         "Description": "Powerjet 2306, HMX, HSD",
         "Code": "Powerjet2306-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1247,8 +1212,8 @@
         "Name": "Powerjet 2506, HMX, HSD",
         "Description": "Powerjet 2506, HMX, HSD",
         "Code": "Powerjet2506-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1274,8 +1239,8 @@
         "Name": "Powerjet 2906, HMX, HSD",
         "Description": "Powerjet 2906, HMX, HSD",
         "Code": "Powerjet2906-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1301,8 +1266,8 @@
         "Name": "Powerjet 3406, HMX, HSD",
         "Description": "Powerjet 3406, HMX, HSD",
         "Code": "Powerjet3406-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1328,8 +1293,8 @@
         "Name": "Powerjet 4505, HMX, HSD",
         "Description": "Powerjet 4505, HMX, HSD",
         "Code": "Powerjet4505-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1355,8 +1320,8 @@
         "Name": "Powerjet Nova 3406",
         "Description": "Powerjet Nova 3406",
         "Code": "PowerjetNova3406",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1382,8 +1347,8 @@
         "Name": "Powerjet Omega 2006, HMX, HSD",
         "Description": "Powerjet Omega 2006, HMX, HSD",
         "Code": "PowerjetOmega2006-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1409,8 +1374,8 @@
         "Name": "Powerjet Omega 2906, HMX, HSD",
         "Description": "Powerjet Omega 2906, HMX, HSD",
         "Code": "PowerjetOmega2906-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1436,12 +1401,12 @@
         "Name": "Powerjet Omega 3506, HMX, HSD",
         "Description": "Powerjet Omega 3506, HMX, HSD",
         "Code": "PowerjetOmega3506-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:PowerjetOmega3506-HMX-HSD-Gas%29",
+      "id": "{{NAMESPACE}}:reference-data--PerforationGunCarrierModel:PowerjetOmega3506-HMX-HSD-Gas",
       "kind": "osdu:wks:reference-data--PerforationGunCarrierModel:1.0.0",
       "acl": {
         "owners": [
@@ -1462,9 +1427,9 @@
       "data": {
         "Name": "Powerjet Omega 3506, HMX, HSD (Gas)",
         "Description": "Powerjet Omega 3506, HMX, HSD (Gas)",
-        "Code": "PowerjetOmega3506-HMX-HSD-Gas)",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Code": "PowerjetOmega3506-HMX-HSD-Gas",
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1490,8 +1455,8 @@
         "Name": "Powerjet Omega 4512, HMX, HSD",
         "Description": "Powerjet Omega 4512, HMX, HSD",
         "Code": "PowerjetOmega4512-HMX-HSD",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1517,8 +1482,8 @@
         "Name": "PowerSpiral EJ, HMX, Powerspiral",
         "Description": "PowerSpiral EJ, HMX, Powerspiral",
         "Code": "PowerSpiralEJ-HMX-Powerspiral",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1544,8 +1509,8 @@
         "Name": "Power Gun",
         "Description": "Power Gun",
         "Code": "PowerGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1569,15 +1534,10 @@
       },
       "data": {
         "Name": "Predator",
-        "NameAlias": [
-          {
-            "AliasName": "Predator"
-          }
-        ],
         "Description": "Predator",
         "Code": "Predator",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1603,8 +1563,8 @@
         "Name": "Puncher Gun",
         "Description": "Puncher Gun",
         "Code": "PuncherGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1630,8 +1590,8 @@
         "Name": "Radio Active Bullet Gun",
         "Description": "Radio Active Bullet Gun",
         "Code": "RadioActiveBulletGun",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1657,8 +1617,8 @@
         "Name": "RTG PML",
         "Description": "Retrievable Tubing Gun PML",
         "Code": "RTG-PML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1684,8 +1644,8 @@
         "Name": "RTG PML RC",
         "Description": "Retrievable Tubing Gun PML RC",
         "Code": "RTG-PML-RC",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1709,15 +1669,10 @@
       },
       "data": {
         "Name": "Scallop",
-        "NameAlias": [
-          {
-            "AliasName": "Scallop"
-          }
-        ],
         "Description": "Scallop",
         "Code": "Scallop",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1743,8 +1698,8 @@
         "Name": "Scallop Big Hole",
         "Description": "Scallop Big Hole",
         "Code": "ScallopBigHole",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1770,8 +1725,8 @@
         "Name": "Shogun Strip",
         "Description": "Shogun Strip",
         "Code": "ShogunStrip",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1795,15 +1750,10 @@
       },
       "data": {
         "Name": "Silverjet",
-        "NameAlias": [
-          {
-            "AliasName": "Silverjet"
-          }
-        ],
         "Description": "Silverjet",
         "Code": "Silverjet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1827,15 +1777,10 @@
       },
       "data": {
         "Name": "Slimkone",
-        "NameAlias": [
-          {
-            "AliasName": "Slimkone"
-          }
-        ],
         "Description": "Slimkone",
         "Code": "Slimkone",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1859,15 +1804,10 @@
       },
       "data": {
         "Name": "SMM",
-        "NameAlias": [
-          {
-            "AliasName": "SMM"
-          }
-        ],
         "Description": "SMM",
         "Code": "SMM",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1893,8 +1833,8 @@
         "Name": "SSB Big Hole",
         "Description": "SSB Big Hole",
         "Code": "SSB-BH",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 49ad0484.",
-        "CommitDate": "2022-08-03T22:06:03+00:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1920,8 +1860,8 @@
         "Name": "SSB II",
         "Description": "SSB II",
         "Code": "SSB-II",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1947,8 +1887,8 @@
         "Name": "SSB III",
         "Description": "SSB III",
         "Code": "SSB-III",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -1972,15 +1912,10 @@
       },
       "data": {
         "Name": "Stripjet",
-        "NameAlias": [
-          {
-            "AliasName": "Stripjet"
-          }
-        ],
         "Description": "Stripjet",
         "Code": "Stripjet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -2006,8 +1941,8 @@
         "Name": "True Jet DML",
         "Description": "True Jet DML",
         "Code": "TrueJetDML",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -2033,8 +1968,8 @@
         "Name": "Tubing Conveyed Gun Type Unknown",
         "Description": "Tubing Conveyed Gun Type Unknown",
         "Code": "TubingConveyedGunTypeUnknown",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -2060,8 +1995,8 @@
         "Name": "Ultrajet 25A",
         "Description": "Ultrajet 25A",
         "Code": "Ultrajet25A",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -2085,15 +2020,10 @@
       },
       "data": {
         "Name": "Unijet",
-        "NameAlias": [
-          {
-            "AliasName": "Unijet"
-          }
-        ],
         "Description": "Unijet",
         "Code": "Unijet",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 232666a6.",
-        "CommitDate": "2022-07-12T18:00:07+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -2119,8 +2049,8 @@
         "Name": "Unknown Jet Type",
         "Description": "Unknown Jet Type",
         "Code": "UnknownJetType",
-        "Source": "Workbook Authoring/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationGunCarrierModel.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     }
   ]

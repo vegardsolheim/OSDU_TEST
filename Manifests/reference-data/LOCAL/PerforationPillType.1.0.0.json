@@ -30,8 +30,8 @@
         ],
         "Description": "HEC (Hydroxyethyl Cellulose)",
         "Code": "HydroxyethylCellulose",
-        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.",
-        "CommitDate": "2022-07-22T13:28:50+02:00"
+        "Source": "Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -63,8 +63,8 @@
         ],
         "Description": "CaCO3 (Calcium Carbonate)",
         "Code": "CalciumCarbonate",
-        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA f11fb2c9.",
-        "CommitDate": "2022-07-22T13:28:50+02:00"
+        "Source": "Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -90,8 +90,8 @@
         "Name": "Sized Salt",
         "Description": "Sized Salt",
         "Code": "SizedSalt",
-        "Source": "Workbook Authoring/PerforationPillType.1.0.0.xlsx; commit SHA ce633bb8.",
-        "CommitDate": "2022-07-15T13:22:17+02:00"
+        "Source": "Workbook Published/PerforationPillType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     }
   ]
