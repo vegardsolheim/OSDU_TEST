@@ -15,5 +15,8 @@
         "#osdu:wks:master-data--Well:1\\.1\\.0": "kind"
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--Well:1.1.0"
+  }
 }

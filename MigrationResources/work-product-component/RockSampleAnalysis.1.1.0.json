@@ -25,5 +25,13 @@
         }
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+    "data": {
+      "AnalysisTypeIDs": [
+        "{{partition-id}}:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+      ]
+    }
+  }
 }

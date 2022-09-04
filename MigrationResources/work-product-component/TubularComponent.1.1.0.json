@@ -15,5 +15,8 @@
         "#osdu:wks:work-product-component--TubularComponent:1\\.1\\.0": "kind"
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:work-product-component--TubularComponent:1.1.0"
+  }
 }

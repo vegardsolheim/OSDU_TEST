@@ -34,8 +34,8 @@ class JoltConfiguration(object):
                 "TargetKind": self.__target_kind,
                 "JoltConfigurations": [
                     {"operation": "remove", "spec": {"kind": ""}},
-                    {"operation": "shift", "spec": {"*": "&", target: "kind"}}
-                ]}
+                    {"operation": "shift", "spec": {"*": "&", target: "kind"}}],
+                "ExpectedResults": {Constants.SYS_KIND: self.__target_kind}}
 
     def default_configuration(self) -> dict:
         return self.__configuration
@@ -119,6 +119,7 @@ class MigrationConfiguration(object):
                  'The table below is also organized by Target `kind`.'
                  'The source `kind` is identified inside the configuration, '
                  'followed by the JOLT migration configurations.', '',
+                 f'There are {len(self.__report_items)} configurations defined.', '',
                  '| Target `kind` | Configuration State |',
                  '|---|---|', *sorted(self.__report_items.values())]
         Utility.save_md(lines, self.READ_ME_FILE)

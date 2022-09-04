@@ -3,6 +3,8 @@
 List of [migration target `kind`s and their sources](MigrationConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT migration configurations.
 
+There are 39 configurations defined.
+
 | Target `kind` | Configuration State |
 |---|---|
 |[osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0](master-data/ConnectedSourceRegistryEntry.1.1.0.json)|_Default_|

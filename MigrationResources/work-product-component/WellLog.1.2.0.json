@@ -15,5 +15,8 @@
         "#osdu:wks:work-product-component--WellLog:1\\.2\\.0": "kind"
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:work-product-component--WellLog:1.2.0"
+  }
 }
