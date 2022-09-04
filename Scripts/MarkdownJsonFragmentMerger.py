@@ -162,4 +162,4 @@ class MarkdownJsonFragmentMerger(object):
 
 if __name__ == '__main__':
     MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/SeismicWellTie/README.md')
+        '/Users/admin/Public/PyCharm/osdu-schema/Guides/Chapters/04-FrameOfReference.md')
