@@ -4,6 +4,7 @@ from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
+from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 
 
 class VersionComparator(object):
@@ -20,25 +21,68 @@ class VersionComparator(object):
 
 
 class JoltConfiguration(object):
-    def __init__(self, source_kind: str, target_kind: str):
+    SOURCE_KIND_KEY = 'SourceKind'
+    TARGET_KIND_KEY = 'TargetKind'
+
+    def __init__(self, source_kind: str, target_kind: str, jolt_operations=None, expected_results=None):
         self.__source_kind = source_kind
         self.__target_kind = target_kind
-        self.__configuration = self.__set_default()
+        if jolt_operations:
+            self.__jolt_operations = jolt_operations
+        else:
+            self.__set_default_jolt_operations()
+        if expected_results:
+            self.__expected_results = expected_results
+        else:
+            self.__expected_results = {Constants.SYS_KIND: self.__target_kind}
 
-    def __set_default(self) -> Union[dict, None]:
-        if not self.__source_kind or not self.__target_kind:
-            return None
+    @classmethod
+    def from_dict(cls, resource_as_dict: dict):
+        source_kind = ''
+        target_kind = ''
+        operations = None
+        expected = None
+        for key, value in resource_as_dict.items():
+            if key == JoltConfiguration.SOURCE_KIND_KEY:
+                source_kind = value
+            elif key == JoltConfiguration.TARGET_KIND_KEY:
+                target_kind = value
+            elif key == Constants.JOLT_CONFIGURATIONS:
+                operations = value
+            elif key == Constants.EXPECTED:
+                expected = value
+        return cls(source_kind, target_kind, operations, expected)
+
+    def __to_json(self) -> dict:
+        return {self.SOURCE_KIND_KEY: self.__source_kind,
+                self.TARGET_KIND_KEY: self.__target_kind,
+                Constants.JOLT_CONFIGURATIONS: self.__jolt_operations,
+                Constants.EXPECTED: self.__expected_results}
+
+    def __set_default_jolt_operations(self):
         target = self.__target_kind.replace('.', '\\.')
         target = f"#{target}"
-        return {"SourceKind": self.__source_kind,
-                "TargetKind": self.__target_kind,
-                "JoltConfigurations": [
-                    {"operation": "remove", "spec": {"kind": ""}},
-                    {"operation": "shift", "spec": {"*": "&", target: "kind"}}],
-                "ExpectedResults": {Constants.SYS_KIND: self.__target_kind}}
+        self.__jolt_operations = [{"operation": "remove", "spec": {"kind": ""}},
+                                  {"operation": "shift", "spec": {"*": "&", target: "kind"}}]
 
-    def default_configuration(self) -> dict:
-        return self.__configuration
+    def to_json(self) -> dict:
+        return self.__to_json()
+
+    @property
+    def source_kind(self) -> str:
+        return self.__source_kind
+
+    @property
+    def target_kind(self) -> str:
+        return self.__target_kind
+
+    @property
+    def jolt_operations(self) -> list:
+        return self.__jolt_operations
+
+    @property
+    def expected_results(self) -> dict:
+        return self.__expected_results
 
 
 class MigrationConfiguration(object):
@@ -97,13 +141,13 @@ class MigrationConfiguration(object):
                 if group_type == Constants.ABSTRACT:
                     return  # the including actual types will be versioned to include new fragment versions
                 path = os.path.join(self.RESOURCE_PATH, group_type, f'{target_version}{Constants.JSON_EXTENSION}')
-                if configuration := JoltConfiguration(source_kind, target_kind).default_configuration():
+                if configuration := JoltConfiguration(source_kind, target_kind).to_json():
                     self.__create_report_item(target_kind, path, configuration)
                     if os.path.exists(path):
                         return  # do not overwrite existing configuration, which may contain custom content
                     Utility.save_json(configuration, path)
 
-    def __create_report_item(self, kind: str, configuration_path: str, new_configuration: str):
+    def __create_report_item(self, kind: str, configuration_path: str, new_configuration: dict):
         status = '_Default_'
         if os.path.exists(configuration_path):
             existing = Utility.load_json(configuration_path)
@@ -125,5 +169,31 @@ class MigrationConfiguration(object):
         Utility.save_md(lines, self.READ_ME_FILE)
 
 
+class MigrationConfigurationReferenceCatalog(object):
+    __MIG_RESOURCE_SPEC = 'MigrationResourceSpecification.1.0.0'
+
+    def __init__(self):
+        self.wb = ReferenceValueProposalWorkbook(self.__MIG_RESOURCE_SPEC, overwrite=True)
+        self.__process_migration_resources()
+        self.wb.save_wb()
+
+    def __process_migration_resources(self):
+        resource_files = Utility.find_files([], MigrationConfiguration.RESOURCE_PATH)
+        for file in sorted(resource_files):
+            if file == MigrationConfiguration.CONFIGURATION_FILE:
+                continue
+            resource = JoltConfiguration.from_dict(Utility.load_json(file))
+            if isinstance(resource, JoltConfiguration):
+                self.__add_one_resource(resource)
+
+    def __add_one_resource(self, resource: JoltConfiguration):
+        code = resource.target_kind
+        name = resource.target_kind
+        description = f'Migration instructions for the migration of records from kind ' \
+                      f'{resource.source_kind} to {resource.target_kind}'
+        self.wb.add_record(code, name, description, resource.to_json())
+
+
 if __name__ == '__main__':
+    MigrationConfigurationReferenceCatalog()
     MigrationConfiguration().save()

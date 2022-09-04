@@ -64,6 +64,8 @@ class AllSchemaProperties(object):
                                                                                                            bool):
             if prefix in self.all_properties or \
                     '.tags.' in prefix or \
+                    'data.ExpectedResults' in prefix or \
+                    'data.JoltConfigurations' in prefix or \
                     'data.ExtensionProperties' in prefix or \
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:

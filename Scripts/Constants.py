@@ -191,6 +191,9 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    # Exception property names
+    JOLT_CONFIGURATIONS = 'JoltConfigurations'
+    EXPECTED = 'ExpectedResults'
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
