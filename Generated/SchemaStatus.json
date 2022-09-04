@@ -249,6 +249,7 @@
   "osdu:wks:reference-data--MarkerPropertyType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--MarkerType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--MaterialType:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--MudClass:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--OAuth2FlowType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--OSDUJsonExtensions:1.0.0": "PUBLISHED",

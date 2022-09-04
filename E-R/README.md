@@ -266,6 +266,7 @@
 * [MarkerPropertyType.1.0.0](reference-data/MarkerPropertyType.1.0.0.md) &mdash; _The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMarkerProperties. Similar to LogCurveType and the TrajectoryStationPropertyType which describes well-known properties (or curves or channels in an array view), which can be accessed via the Wellbore Domain Data Management Services._
 * [MarkerType.1.0.0](reference-data/MarkerType.1.0.0.md) &mdash; _Used to describe the type of markers._
 * [MaterialType.1.0.0](reference-data/MaterialType.1.0.0.md) &mdash; _~~DEPRECATED: Used to describe the type of materials. This catalog contains a mixture of very different materials and has been replaced by TubularMaterialType and WellProductType.~~_
+* [MigrationResourceSpecification.1.0.0](reference-data/MigrationResourceSpecification.1.0.0.md) &mdash; _A reference list containing migration specifications feeding the OSDU schema migration tool._
 * [MudClass.1.0.0](reference-data/MudClass.1.0.0.md) &mdash; _The status of the fluid liquid. Proposed reference values: water based, oil based, other, pneumatic, unknown_
 * [OAuth2FlowType.1.0.0](reference-data/OAuth2FlowType.1.0.0.md) &mdash; _Flows, or grants, supported within the OAuth 2.0 authorization framework._
 * [ObjectiveType.1.0.0](reference-data/ObjectiveType.1.0.0.md) &mdash; _Purpose or intended use of a work product component, such as Stacking, Depth Migration, Time Migration, Time-depth Conversion._

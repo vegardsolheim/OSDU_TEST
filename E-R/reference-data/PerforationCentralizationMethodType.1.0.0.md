@@ -97,16 +97,16 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 
 # Reference Values for PerforationCentralizationMethodType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|NameAlias[].AliasName|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|
-|FinnedSub|FinnedSub|Finned Sub |None|Finned Sub and Rings|Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 596b66fd.|2022-08-03T17:28:06+00:00|
-|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|None|Mechanical Bow Spring Centralizer|Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 596b66fd.|2022-08-03T17:28:06+00:00|
-|None|None|None|None|None|Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 0030e161.|2022-07-10T12:53:25+02:00|
+|`id` with prefix `namespace:reference-data--PerforationCentralizationMethodType:`|Code|Name|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|
+|FinnedSub|FinnedSub|Finned Sub |Finned Sub and Rings|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|MechanicalBowSpringCentralizer|MechanicalBowSpringCentralizer|Mechanical Bow Spring Centralizer|Mechanical Bow Spring Centralizer|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|None|None|None|None|Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  

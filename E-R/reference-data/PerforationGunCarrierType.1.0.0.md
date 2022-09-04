@@ -97,15 +97,15 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 
 # Reference Values for PerforationGunCarrierType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: FIXED
 * The table below shows all 2 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PerforationGunCarrierType:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|Exposed-Strip|Exposed-Strip|Exposed (Strip)|Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0bfc3f87.|2022-08-03T22:08:07+00:00|
-|HollowCarrier|HollowCarrier|HollowCarrier|A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.|Workbook Authoring/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 0bfc3f87.|2022-08-03T22:08:07+00:00|
+|Exposed-Strip|Exposed-Strip|Exposed (Strip)|Exposed gun systems with the individual shaped charges sealed in pressure-tight protective capsules mounted on a carrier strip or links that are exposed to the well environment.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HollowCarrier|HollowCarrier|HollowCarrier|A perforating gun, consisting of a loading tube and shaped charges. The shaped charges are housed inside a metal tube or pipe known as a carrier. The carrier protects the charges against well fluids.|Workbook Published/PerforationGunCarrierType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
