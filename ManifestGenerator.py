@@ -46,6 +46,7 @@ class Constants(object):
     REF_DATA = 'reference-data'
     README = 'README.md'
     JSON = '.json'
+    UNPACK_JSON = 'UNPACK_JSON:'
     DEPENDENCIES = 'ReferenceValueTypeDependencies'
     INGESTION = 'IngestionSequence'
     TO_ORDER = 'ManifestsToBeInternallyOrdered'
@@ -1539,7 +1540,14 @@ class ManifestGenerator(object):
         else:
             k = key.replace('[]', '', 1)
         if value:  # only add the property if not empty
-            r[k] = value
+            if isinstance(value, str) and value.startswith(Constants.UNPACK_JSON):
+                try:
+                    actual = json.loads(value.replace(Constants.UNPACK_JSON, ''))
+                except json.JSONDecodeError:
+                    actual = value
+            else:
+                actual = value
+            r[k] = actual
 
     @staticmethod
     def __add_array_structure(result: dict, key: str, values: list):
