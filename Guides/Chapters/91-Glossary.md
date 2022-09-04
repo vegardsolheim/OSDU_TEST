@@ -228,6 +228,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Cause"></a>
 * **Cause**<br>
   (PPDM) Causes reflect why a particular event occurred or something happened and are captured after the event.
+<a name="CDS"></a>
+* **CDS**<br>
+  (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Cell-Shape-Type"></a>
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
@@ -345,8 +349,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
 <a name="Coordinate-Reference-System-CRS"></a>
 * **Coordinate Reference System (CRS)**
-  * **Coordinate Reference System (CRS)**<br>
-    (IOGP/EPSG) Coordinate system that is related to an object by a datum.      1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.      2. Note: 'coordinate reference system' is normally abbreviated to CRS.      3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and'geographic 2D CRS'.
+* **Coordinate Reference System (CRS)**<br>
+    (IOGP/EPSG) Coordinate system that is related to an object by a datum.
+          1. Note: for 'geodetic datum' and 'vertical datum', the object will be the Earth.
+          2. Note: 'coordinate reference system' is normally abbreviated to CRS.
+          3. Note: types of CRS distinguished in ISO 19111 are: 'geodetic CRS', 'projected CRS', 'vertical CRS', and 'engineering CRS'. In the EPSG Dataset 'geodetic CRS' is sub-divided into 'geocentric CRS', 'geographic 3D CRS', and 'geographic 2D CRS'.
   * **Coordinate Reference System (CRS)**<br>
     (OSDU) Along the IOGP/EPSG definition of Coordinate Reference System, in OSDU represented as a reference-data schema and their values or records.<br>
       &rarr; _Schema Usage Guide:_ [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](04-FrameOfReference.md#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation)   <br>&rarr; _OSDU types/schemas:_ [reference-data--CoordinateReferenceSystem](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md)
@@ -508,6 +515,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Earth Model Interpretation**<br>
   (OSDU entity type **EarthModelInterpretation** in group-type work-product-component) Description: _A single, consistent interpretation of an entire earth model._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--EarthModelInterpretation](../../E-R/work-product-component/EarthModelInterpretation.1.0.0.md)
+<a name="EDS"></a>
+* **EDS**<br>
+  (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -1725,7 +1736,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   (PPDM) A Role is a function assumed or assigned, or part played, by a person or thing in a particular situation. 
 <a name="Routine-Core-Analysis"></a>
 * **Routine Core Analysis**<br>
-  (OSDU) A kind of rock sample analysis containg in the `work-product-component--RockSampleAnalysis`. See also [Rock Sample Analysis](#Rock-Sample-Analysis).<br>
+  (OSDU) A kind of rock sample analysis containing in the `work-product-component--RockSampleAnalysis`. See also [Rock Sample Analysis](#Rock-Sample-Analysis).<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--RockSampleAnalysis](../../E-R/work-product-component/RockSampleAnalysis.1.1.0.md)
 <a name="Rural"></a>
 * **Rural**<br>
