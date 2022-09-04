@@ -1,0 +1,1853 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0 to osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+        "Code": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ConnectedSourceRegistryEntry:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--FluidsReport:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--FluidsReport:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--FluidsReport:1.0.0 to osdu:wks:master-data--FluidsReport:1.1.0",
+        "Code": "osdu:wks:master-data--FluidsReport:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--FluidsReport:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--FluidsReport:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--FluidsReport:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--FluidsReport:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Organisation:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Organisation:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--Organisation:1.0.0 to osdu:wks:master-data--Organisation:1.1.0",
+        "Code": "osdu:wks:master-data--Organisation:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Organisation:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Organisation:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--Organisation:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--Organisation:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0 to osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+        "Code": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Seismic2DInterpretationSet:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0 to osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+        "Code": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Seismic3DInterpretationSet:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0 to osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
+        "Code": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--SeismicAcquisitionSurvey:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0 to osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+        "Code": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--SeismicAcquisitionSurvey:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0\"",
+        "TargetKind": "\"osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--SeismicProcessingProject:1.0.0 to osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+        "Code": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--SeismicProcessingProject:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--SeismicProcessingProject:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--SeismicProcessingProject:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--SeismicProcessingProject:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--SeismicProcessingProject:1.1.0 to osdu:wks:master-data--SeismicProcessingProject:1.2.0",
+        "Code": "osdu:wks:master-data--SeismicProcessingProject:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--SeismicProcessingProject:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--SeismicProcessingProject:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--SeismicProcessingProject:1.1.0\"",
+        "TargetKind": "\"osdu:wks:master-data--SeismicProcessingProject:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Well:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Well:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--Well:1.0.0 to osdu:wks:master-data--Well:1.1.0",
+        "Code": "osdu:wks:master-data--Well:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Well:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Well:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--Well:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--Well:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Wellbore:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Wellbore:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:master-data--Wellbore:1.0.0 to osdu:wks:master-data--Wellbore:1.1.0",
+        "Code": "osdu:wks:master-data--Wellbore:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Wellbore:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Wellbore:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:master-data--Wellbore:1.0.0\"",
+        "TargetKind": "\"osdu:wks:master-data--Wellbore:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--BitType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--BitType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--BitType:1.0.0 to osdu:wks:reference-data--BitType:1.0.1",
+        "Code": "osdu:wks:reference-data--BitType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--BitType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--BitType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--BitType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--BitType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0 to osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+        "Code": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--CoordinateReferenceSystem:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--CoordinateTransformation:1.0.0 to osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+        "Code": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--CoordinateTransformation:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--CoordinateTransformation:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--CoordinateTransformation:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--LogCurveFamily:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--LogCurveFamily:1.0.0 to osdu:wks:reference-data--LogCurveFamily:1.1.0",
+        "Code": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--LogCurveFamily:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--LogCurveFamily:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--LogCurveFamily:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--LogCurveFamily:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--LogCurveType:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--LogCurveType:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--LogCurveType:1.0.0 to osdu:wks:reference-data--LogCurveType:1.1.0",
+        "Code": "osdu:wks:reference-data--LogCurveType:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--LogCurveType:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--LogCurveType:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--LogCurveType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--LogCurveType:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--QualityDataRule:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--QualityDataRule:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--QualityDataRule:1.0.0 to osdu:wks:reference-data--QualityDataRule:1.1.0",
+        "Code": "osdu:wks:reference-data--QualityDataRule:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--QualityDataRule:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--QualityDataRule:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--QualityDataRule:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--QualityDataRuleSet:1.0.0 to osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+        "Code": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--QualityDataRuleSet:2\\.0\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--QualityDataRuleSet:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--QualityDataRuleSet:2.0.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicMigrationType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SeismicMigrationType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--SeismicMigrationType:1.0.0 to osdu:wks:reference-data--SeismicMigrationType:1.0.1",
+        "Code": "osdu:wks:reference-data--SeismicMigrationType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--SeismicMigrationType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--SeismicMigrationType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--SeismicMigrationType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicPickingType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--SeismicPickingType:1.0.0 to osdu:wks:reference-data--SeismicPickingType:1.0.1",
+        "Code": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--SeismicPickingType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--SeismicPickingType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--SeismicPickingType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--SeismicPickingType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--SeismicProcessingStageType:1.0.0 to osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
+        "Code": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--SeismicProcessingStageType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--SeismicProcessingStageType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--SeismicProcessingStageType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--SeismicWaveType:1.0.0 to osdu:wks:reference-data--SeismicWaveType:1.0.1",
+        "Code": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--SeismicWaveType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--SeismicWaveType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--SeismicWaveType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--SeismicWaveType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:reference-data--VerticalMeasurementType:1.0.0 to osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+        "Code": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--VerticalMeasurementType:1\\.0\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:reference-data--VerticalMeasurementType:1.0.0\"",
+        "TargetKind": "\"osdu:wks:reference-data--VerticalMeasurementType:1.0.1\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--DataQuality:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--DataQuality:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--DataQuality:1.0.0 to osdu:wks:work-product-component--DataQuality:1.1.0",
+        "Code": "osdu:wks:work-product-component--DataQuality:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--DataQuality:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--DataQuality:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--DataQuality:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--DataQuality:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--FaultSystem:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--FaultSystem:1.0.0 to osdu:wks:work-product-component--FaultSystem:1.1.0",
+        "Code": "osdu:wks:work-product-component--FaultSystem:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--FaultSystem:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--FaultSystem:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--FaultSystem:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--FaultSystem:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--FaultSystem:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--FaultSystem:1.1.0 to osdu:wks:work-product-component--FaultSystem:1.2.0",
+        "Code": "osdu:wks:work-product-component--FaultSystem:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--FaultSystem:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--FaultSystem:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--FaultSystem:1.1.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--FaultSystem:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--RockSampleAnalysis:1.0.0 to osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+        "Code": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+          "data": {
+            "AnalysisTypeIDs": [
+              "{{partition-id}}:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+            ]
+          }
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--RockSampleAnalysis:1\\.1\\.0": "kind"
+            }
+          },
+          {
+            "operation": "default",
+            "spec": {
+              "data": {
+                "AnalysisTypeIDs": [
+                  "{{partition-id}}:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
+                ]
+              }
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--RockSampleAnalysis:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--RockSampleAnalysis:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicHorizon:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicHorizon:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--SeismicHorizon:1.0.0 to osdu:wks:work-product-component--SeismicHorizon:1.1.0",
+        "Code": "osdu:wks:work-product-component--SeismicHorizon:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicHorizon:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicHorizon:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--SeismicHorizon:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--SeismicHorizon:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--SeismicTraceData:1.0.0 to osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicTraceData:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--SeismicTraceData:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--SeismicTraceData:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--SeismicTraceData:1.1.0 to osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicTraceData:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--SeismicTraceData:1.1.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--SeismicTraceData:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0 to osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
+        "Code": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--TubularComponent:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--TubularComponent:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--TubularComponent:1.0.0 to osdu:wks:work-product-component--TubularComponent:1.1.0",
+        "Code": "osdu:wks:work-product-component--TubularComponent:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--TubularComponent:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--TubularComponent:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--TubularComponent:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--TubularComponent:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0 to osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+        "Code": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--UnsealedSurfaceFramework:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--VelocityModeling:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--VelocityModeling:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--VelocityModeling:1.0.0 to osdu:wks:work-product-component--VelocityModeling:1.1.0",
+        "Code": "osdu:wks:work-product-component--VelocityModeling:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--VelocityModeling:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--VelocityModeling:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--VelocityModeling:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--VelocityModeling:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellLog:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--WellLog:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--WellLog:1.0.0 to osdu:wks:work-product-component--WellLog:1.1.0",
+        "Code": "osdu:wks:work-product-component--WellLog:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--WellLog:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--WellLog:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--WellLog:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--WellLog:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellLog:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--WellLog:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--WellLog:1.1.0 to osdu:wks:work-product-component--WellLog:1.2.0",
+        "Code": "osdu:wks:work-product-component--WellLog:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--WellLog:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--WellLog:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--WellLog:1.1.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--WellLog:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--WellboreMarkerSet:1.0.0 to osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+        "Code": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--WellboreMarkerSet:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--WellboreMarkerSet:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--WellboreMarkerSet:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--WellboreMarkerSet:1.1.0 to osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+        "Code": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--WellboreMarkerSet:1\\.2\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--WellboreMarkerSet:1.1.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--WellboreMarkerSet:1.2.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+        "Description": "Migration instructions for the migration of records from kind osdu:wks:work-product-component--WellboreTrajectory:1.0.0 to osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+        "Code": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--WellboreTrajectory:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "\"osdu:wks:work-product-component--WellboreTrajectory:1.0.0\"",
+        "TargetKind": "\"osdu:wks:work-product-component--WellboreTrajectory:1.1.0\"",
+        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d310432.",
+        "CommitDate": "2022-09-04T19:02:29+02:00"
+      }
+    }
+  ]
+}
