@@ -97,17 +97,17 @@ The Perforating Gun Charge Type used in a perforation interval.
 
 # Reference Values for PerforationGunChargeType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 4 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PerforationGunChargeType:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|BisDinotropyridine|BisDinotropyridine|PYX|Bis Dinotropyridine, <br>PYX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Bis Dinotropyridine|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.|2022-08-03T22:21:58+00:00|
-|Hexanitrosilbene|Hexanitrosilbene|HNS|Hexanitrosilbene, <br>HNS|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Hexanitrosilbene|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.|2022-08-03T22:21:58+00:00|
-|HigherMolecularWeightRDX|HigherMolecularWeightRDX|HMX|Cyclotetramethylene Trinitramine, <br>HMX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Higher Molecular Weight RDX|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.|2022-08-03T22:21:58+00:00|
-|ResearchDepartmentCompositionX|ResearchDepartmentCompositionX|RDX|Cyclotrimethylene Trinitramine, <br>RDX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Research Department Composition X|Workbook Authoring/PerforationGunChargeType.1.0.0.xlsx; commit SHA d28ea470.|2022-08-03T22:21:58+00:00|
+|BisDinotropyridine|BisDinotropyridine|PYX|Bis Dinotropyridine, <br>PYX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Bis Dinotropyridine|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Hexanitrosilbene|Hexanitrosilbene|HNS|Hexanitrosilbene, <br>HNS|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Hexanitrosilbene|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|HigherMolecularWeightRDX|HigherMolecularWeightRDX|HMX|Cyclotetramethylene Trinitramine, <br>HMX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Higher Molecular Weight RDX|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ResearchDepartmentCompositionX|ResearchDepartmentCompositionX|RDX|Cyclotrimethylene Trinitramine, <br>RDX|AliasNameType:IndustryCode:, <br>AliasNameType:Acronym:|Research Department Composition X|Workbook Published/PerforationGunChargeType.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  
