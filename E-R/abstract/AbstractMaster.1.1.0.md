@@ -66,13 +66,17 @@ Properties shared with all master-data schema instances.
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |
+| Included by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | allOf | one |  |
 | Included by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | allOf | one |  |
+| Included by | [Reservoir.0.0.0](../master-data/Reservoir.0.0.0.md) | allOf | one |  |
+| Included by | [ReservoirSegment.0.0.0](../master-data/ReservoirSegment.0.0.0.md) | allOf | one |  |
 | Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.2.0](../master-data/SeismicProcessingProject.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
+| Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
