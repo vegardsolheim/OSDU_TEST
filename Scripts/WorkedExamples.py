@@ -33,16 +33,22 @@ class WorkedExamples(object):
         WorkedExamples.INVENTORY = None
 
     def __get_all_mds(self):
+        ignore = os.path.join(*Constants.WORKED_EXAMPLES_GUIDE_FOLDER)
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT, self.README)  # all README
         self.mds = files
         for file in files:
+            if ignore in file:
+                continue
             kinds = self.__get_readme_referenced_kinds(file)
             for kind in kinds:
                 self.__add_to_readme_to_dictionary(kind, file)
 
     def __get_all_json(self):
+        ignore = os.path.join(*Constants.WORKED_EXAMPLES_GUIDE_FOLDER)
         files = Utility.find_files(Constants.WORKED_EXAMPLES_FOLDER, Constants.SCHEMA_ROOT)  # all .json
         for file in files:
+            if ignore in file:
+                continue
             js = Utility.load_json(file)
             if isinstance(js, dict):
                 kind = js.get(Constants.SYS_KIND)
