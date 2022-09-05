@@ -22,15 +22,10 @@
       },
       "data": {
         "Name": "None",
-        "NameAlias": [
-          {
-            "AliasName": "None"
-          }
-        ],
         "Description": "None",
         "Code": "None",
-        "Source": "Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 0030e161.",
-        "CommitDate": "2022-07-10T12:53:25+02:00"
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -56,8 +51,8 @@
         "Name": "Mechanical Bow Spring Centralizer",
         "Description": "Mechanical Bow Spring Centralizer",
         "Code": "MechanicalBowSpringCentralizer",
-        "Source": "Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 596b66fd.",
-        "CommitDate": "2022-08-03T17:28:06+00:00"
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -83,8 +78,8 @@
         "Name": "Finned Sub ",
         "Description": "Finned Sub and Rings",
         "Code": "FinnedSub",
-        "Source": "Workbook Authoring/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 596b66fd.",
-        "CommitDate": "2022-08-03T17:28:06+00:00"
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     }
   ]
