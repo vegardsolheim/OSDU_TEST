@@ -11,7 +11,6 @@ An auto-generated placeholder schema representing work-product-component group-t
 * Link to &rarr; [Generated Schema GenericWorkProductComponent.1.0.0.json](../../Generated/manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource GenericWorkProductComponent.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//manifest/GenericWorkProductComponent.1.0.0.json)
 * Link to &rarr; [Example Record GenericWorkProductComponent.1.0.0.json](../../Examples/manifest/GenericWorkProductComponent.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Sample Records for the Usage Guide](../../Examples/WorkedExamples/_Guide/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
