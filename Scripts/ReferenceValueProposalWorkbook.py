@@ -99,22 +99,25 @@ class ReferenceValueProposalWorkbook(object):
                 add_row = True
             if col := self.lut.get(self.NAME):
                 self.ws.cell(self.last_row, col, name)
-            add_row = True
+                add_row = True
             if col := self.lut.get(self.DESCRIPTION):
                 self.ws.cell(self.last_row, col, description)
                 add_row = True
-            self.__add_data_block_content(data_block)
             if add_row:
+                self.__add_data_block_content(data_block)
                 self.last_row += 1
 
     def __add_data_block_content(self, data_block: dict):
         for key, value in data_block.items():
             column_name = f'{key}[]' if isinstance(value, list) else key
             if col := self.lut.get(column_name):
-                try:
-                    cell_value = json.dumps(value)
-                    if isinstance(value, dict):
-                        cell_value = f'{self.UNPACK_JSON}{cell_value}'
-                except json.decoder.JSONDecodeError:
+                if isinstance(value, (list, dict)):
+                    try:
+                        cell_value = json.dumps(value)
+                        if isinstance(value, dict):
+                            cell_value = f'{self.UNPACK_JSON}{cell_value}'
+                    except json.decoder.JSONDecodeError:
+                        cell_value = value
+                else:
                     cell_value = value
                 self.ws.cell(self.last_row, col, cell_value)
