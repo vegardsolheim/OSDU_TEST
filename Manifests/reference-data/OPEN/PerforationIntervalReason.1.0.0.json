@@ -22,10 +22,10 @@
       },
       "data": {
         "Name": "Cement Squeeze",
-        "Description": "Perforations created to enable cement squeeze behind casing",
+        "Description": "Perforations created to enable cement squeeze behind casing.",
         "Code": "CementSqueeze",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -49,10 +49,10 @@
       },
       "data": {
         "Name": "Chemical Injection",
-        "Description": "Perforations created to enable Chemical Injection",
+        "Description": "Perforations created to enable Chemical Injection.",
         "Code": "ChemicalInjection",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -76,10 +76,10 @@
       },
       "data": {
         "Name": "Circulation",
-        "Description": "Perforations created to enable circulation behind pipe",
+        "Description": "Perforations created to enable circulation behind pipe.",
         "Code": "Circulation",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -103,10 +103,10 @@
       },
       "data": {
         "Name": "Gas Lift",
-        "Description": "Perforations created to support Gas Lift",
+        "Description": "Perforations created to support Gas Lift.",
         "Code": "GasLift",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -130,10 +130,10 @@
       },
       "data": {
         "Name": "Injection",
-        "Description": "Perforations created to enable injection into reservoir",
+        "Description": "Perforations created to enable injection into reservoir.",
         "Code": "Injection",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -157,10 +157,10 @@
       },
       "data": {
         "Name": "Production",
-        "Description": "Perforations created to enable production from reservoir",
+        "Description": "Perforations created to enable production from reservoir.",
         "Code": "Production",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     },
     {
@@ -184,10 +184,10 @@
       },
       "data": {
         "Name": "Re-Perforation",
-        "Description": "Perforations created to re-perforate an interval",
+        "Description": "Perforations created to re-perforate an interval.",
         "Code": "RePerforation",
-        "Source": "Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.",
-        "CommitDate": "2022-08-03T22:34:52+00:00"
+        "Source": "Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
       }
     }
   ]
