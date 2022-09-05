@@ -153,8 +153,17 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 ```
 </details>
 
+#### Figure 1. Location Map
 
 ![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
+
+#### Figure 2. Conceptual Model
+
+![RockSampleAnalysisConceptualModel.png](../../../Guides/Chapters/Illustrations/12/RockSampleAnalysisConceptualModel.png)
+
+The following sections will refer to entities shown in this data model and provide examples. See also the section
+[12.1 Rock Samples](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#121-rock-samples) in the Schema Usage
+Guide.
 
 ## Well
 
@@ -164,7 +173,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 &rarr; [`master-data--Wellbore` record](./master-data/wellbore-kks1.json) with bottom hole location from report page 12.
 
-## Cores
+## Cores (Coring)
 
 Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
