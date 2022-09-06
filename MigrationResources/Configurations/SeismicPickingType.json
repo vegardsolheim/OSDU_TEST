@@ -1,11 +1,11 @@
 {
-  "{{partition-id}}:reference-data--SeismicPickingType:Autotracked:": {
-    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Automatic:"
+  "{{NAMESPACE}}:reference-data--SeismicPickingType:Autotracked:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic:"
   },
-  "{{partition-id}}:reference-data--SeismicPickingType:InterpolatedSeed:": {
-    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Mixed:"
+  "{{NAMESPACE}}:reference-data--SeismicPickingType:InterpolatedSeed:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Mixed:"
   },
-  "{{partition-id}}:reference-data--SeismicPickingType:PrimarySeed:": {
-    "SupersededBy": "{{partition-id}}:reference-data--SeismicPickingType:Automatic:"
+  "{{NAMESPACE}}:reference-data--SeismicPickingType:PrimarySeed:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--SeismicPickingType:Automatic:"
   }
 }

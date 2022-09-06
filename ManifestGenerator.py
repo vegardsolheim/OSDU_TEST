@@ -1034,7 +1034,7 @@ class MigrationResources(object):
     MIGRATION_RESOURCES = 'MigrationResources'
     CONFIGURATIONS = 'Configurations'
     DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead. ([^\]]+)\|')
-    PARTITION_ID = '{{partition-id}}'
+    PARTITION_ID = Constants.SRN_NAMESPACE_PREFIX  # use the same variable as in the rest of the system.
     RESOURCES_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES)
     CONFIGURATION_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES, CONFIGURATIONS)
 

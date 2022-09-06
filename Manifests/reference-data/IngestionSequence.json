@@ -633,7 +633,7 @@
     "kind": "reference-data--MigrationResourceSpecification:1.0.0",
     "Key": "MigrationResourceSpecification.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/MigrationResourceSpecification.1.0.0.json",
-    "LastCommitDate": "2022-09-05T13:13:53+02:00"
+    "LastCommitDate": "2022-09-06T08:09:34+02:00"
   },
   {
     "kind": "reference-data--MudClass:1.0.0",

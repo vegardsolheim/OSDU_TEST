@@ -1,77 +1,77 @@
 {
-  "{{partition-id}}:reference-data--VerticalMeasurementType:AP:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:ArbitraryPoint:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:AP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ArbitraryPoint:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:CF:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:CH:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CH:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:CO:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:Conductor:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CO:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Conductor:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:CV:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:SwabValve:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CV:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SwabValve:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:DF:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:DrillFloor:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DrillFloor:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:ES:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:EllipsoidSurface:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:ES:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:EllipsoidSurface:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:FCS:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:FluidContactSurface:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FCS:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:FluidContactSurface:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:GR:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:GroundLevel:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GR:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:GroundLevel:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:KB:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:KellyBushing:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KB:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KellyBushing:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:KOP:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:KickOffPoint:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KOP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KickOffPoint:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:LAT:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:LowestAstronomicalTide:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LAT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:LowestAstronomicalTide:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:MSL:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:MeanSeaLevel:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MSL:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:MeanSeaLevel:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:PBD:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:PlugBackDepth:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PBD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PlugBackDepth:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:PT:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:PT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:CasingHeadFlange:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:RB:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:KellyBushing:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RB:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:KellyBushing:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:RF:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:DrillFloor:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:DrillFloor:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:RT:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:RotaryTable:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RT:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:RotaryTable:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:SF:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:Seafloor:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:Seafloor:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:SRD:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:SeismicReferenceDatum:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SRD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:SeismicReferenceDatum:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:TBF:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:TopBottomFlange:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TBF:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TopBottomFlange:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:TC:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:TopCellar:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TC:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TopCellar:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:TD:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:TotalDepth:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TD:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TotalDepth:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:TH:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:TubingHeadFlange:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TH:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TubingHeadFlange:"
   },
-  "{{partition-id}}:reference-data--VerticalMeasurementType:TIP:": {
-    "SupersededBy": "{{partition-id}}:reference-data--VerticalMeasurementType:TieInPoint:"
+  "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TIP:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--VerticalMeasurementType:TieInPoint:"
   }
 }
