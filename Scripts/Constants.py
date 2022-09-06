@@ -47,6 +47,7 @@ class Constants(object):
     MANIFESTS_FOLDER = ['Manifests']
     EXAMPLES_FOLDER = ['Examples']
     WORKED_EXAMPLES_FOLDER = ['Examples', 'WorkedExamples']
+    WORKED_EXAMPLES_GUIDE_FOLDER = [*WORKED_EXAMPLES_FOLDER, '_Guide']
     MIGRATION_FOLDER = ['Guides', 'MigrationGuides']
     REFERENCE_VALUES_REPO = os.getenv('REFERENCE_VALUES_REPO')
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
