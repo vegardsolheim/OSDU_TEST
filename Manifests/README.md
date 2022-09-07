@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-09-06T06:09:34+00:00 UTC**
+**Youngest commit date for all manifests: 2022-09-07T06:37:20+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -112,7 +112,7 @@ There are some interdependencies between different reference value types, which 
 |MarkerPropertyType:1.0.0|OPEN|Published|63|`42cd3dfb`|Committed|&rarr; [MarkerPropertyType.1.0.0.xlsx](../Published/MarkerPropertyType.1.0.0.xlsx)|&rarr; [MarkerPropertyType.1.0.0.json](reference-data/OPEN/MarkerPropertyType.1.0.0.json) [102]|<tt>2021&#8209;08&#8209;02T08:11:14</tt>|
 |MarkerType:1.0.0|OPEN|Published|7|`38615b34`|Committed|&rarr; [MarkerType.1.0.0.xlsx](../Published/MarkerType.1.0.0.xlsx)|&rarr; [MarkerType.1.0.0.json](reference-data/OPEN/MarkerType.1.0.0.json) [103]|<tt>2021&#8209;02&#8209;25T14:18:48</tt>|
 |~~MaterialType:1.0.0~~|~~OPEN (DEPRECATED)~~|~~Published~~|48|`c8784395`|Committed|&rarr; [MaterialType.1.0.0.xlsx](../Published/MaterialType.1.0.0.xlsx)|&rarr; [MaterialType.1.0.0.json](reference-data/OPEN/MaterialType.1.0.0.json) [104]|<tt>2022&#8209;04&#8209;05T05:52:27</tt>|
-|MigrationResourceSpecification:1.0.0|LOCAL|Authoring|39|`869088d3`|Committed|&rarr; [MigrationResourceSpecification.1.0.0.xlsx](../Authoring/MigrationResourceSpecification.1.0.0.xlsx)|&rarr; [MigrationResourceSpecification.1.0.0.json](reference-data/LOCAL/MigrationResourceSpecification.1.0.0.json) [105]|<tt>2022&#8209;09&#8209;06T06:09:34</tt>|
+|MigrationResourceSpecification:1.0.0|LOCAL|Authoring|39|`47ccd318`|Committed|&rarr; [MigrationResourceSpecification.1.0.0.xlsx](../Authoring/MigrationResourceSpecification.1.0.0.xlsx)|&rarr; [MigrationResourceSpecification.1.0.0.json](reference-data/LOCAL/MigrationResourceSpecification.1.0.0.json) [105]|<tt>2022&#8209;09&#8209;07T06:37:20</tt>|
 |MudClass:1.0.0|OPEN|Published|5|`3cedce91`|Committed|&rarr; [MudClass.1.0.0.xlsx](../Published/MudClass.1.0.0.xlsx)|&rarr; [MudClass.1.0.0.json](reference-data/OPEN/MudClass.1.0.0.json) [106]|<tt>2022&#8209;01&#8209;13T16:47:11</tt>|
 |OAuth2FlowType:1.0.0|OPEN|Published|5|`a32f0561`|Committed|&rarr; [OAuth2FlowType.1.0.0.xlsx](../Published/OAuth2FlowType.1.0.0.xlsx)|&rarr; [OAuth2FlowType.1.0.0.json](reference-data/OPEN/OAuth2FlowType.1.0.0.json) [107]|<tt>2022&#8209;07&#8209;01T16:30:40</tt>|
 |OSDUJsonExtensions:1.0.0|FIXED|Published|19|`d7359417`|Committed|&rarr; [OSDUJsonExtensions.1.0.0.xlsx](../Published/OSDUJsonExtensions.1.0.0.xlsx)|&rarr; [OSDUJsonExtensions.1.0.0.json](reference-data/FIXED/OSDUJsonExtensions.1.0.0.json) [108]|<tt>2022&#8209;06&#8209;22T19:11:26</tt>|
