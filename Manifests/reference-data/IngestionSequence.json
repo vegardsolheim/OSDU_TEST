@@ -375,7 +375,7 @@
     "kind": "reference-data--FacilityType:1.0.0",
     "Key": "FacilityType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/FacilityType.1.0.0.json",
-    "LastCommitDate": "2021-09-26T13:26:30+02:00"
+    "LastCommitDate": "2022-09-07T10:48:01+02:00"
   },
   {
     "kind": "reference-data--FaultThrowType:1.0.0",
@@ -538,6 +538,12 @@
     "Key": "InterpolationMethod.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/InterpolationMethod.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
+  },
+  {
+    "kind": "reference-data--IsolatedIntervalType:1.0.0",
+    "Key": "IsolatedIntervalType.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json",
+    "LastCommitDate": "2022-09-07T10:33:49+02:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
