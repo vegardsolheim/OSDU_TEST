@@ -8549,6 +8549,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "1",
+        "name": "IsolatedIntervalTypeID",
+        "targetEntity": "IsolatedIntervalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "*",
         "name": "IsolatedIntervalBases[].WellboreID",
         "targetEntity": "Wellbore",
@@ -8568,6 +8575,29 @@
         "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
         "type": "relation"
+      }
+    ]
+  },
+  "IsolatedIntervalType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ]
   },
@@ -19836,7 +19866,6 @@
   "WellboreOpening.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.1.0",
-      "AbstractFacility.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreOpening",
@@ -19848,13 +19877,6 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractMaster.1.1.0",
-        "targetGroup": "abstract",
-        "type": "composition"
-      },
-      {
-        "cardinality": "1",
-        "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
@@ -19874,21 +19896,14 @@
       },
       {
         "cardinality": "1",
-        "name": "AssociatedPerforationIntervalID",
+        "name": "PerforationIntervalID",
         "targetEntity": "PerforationInterval",
         "targetGroup": "master-data",
         "type": "relation"
       },
       {
         "cardinality": "*",
-        "name": "AssociatedWellComponentIDs[]",
-        "targetEntity": "WellboreOpening",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "AssociatedWellComponentIDs[]",
+        "name": "IsolatedIntervalIDs[]",
         "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
         "type": "relation"

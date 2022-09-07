@@ -36,7 +36,6 @@
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
       "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
-        "FacilitySpecifications[0].FacilitySpecificationQuantity",
         "VerticalMeasurement.VerticalMeasurement",
         "MeasuredDepthTop",
         "MeasuredDepthBase"
@@ -160,48 +159,9 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
-    "FacilityID": "Example External Facility Identifier",
-    "FacilityTypeID": "namespace:reference-data--FacilityType:Well:",
-    "FacilityOperators": [
-      {
-        "FacilityOperatorID": "Example Facility Operator ID",
-        "FacilityOperatorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "CurrentOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "DataSourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-    "OperatingEnvironmentID": "namespace:reference-data--OperatingEnvironment:Onshore:",
-    "FacilityName": "Example FacilityName",
-    "FacilityStates": [
-      {
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Closed:"
-      }
-    ],
-    "FacilityEvents": [
-      {
-        "FacilityEventTypeID": "namespace:reference-data--FacilityEventType:Abandon:",
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
-      }
-    ],
-    "FacilitySpecifications": [
-      {
-        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilitySpecificationQuantity": 12345.6,
-        "FacilitySpecificationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilitySpecificationIndicator": true,
-        "FacilitySpecificationText": "Example FacilitySpecificationText",
-        "UnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
-        "ParameterTypeID": "namespace:reference-data--ParameterType:SlotName:"
-      }
-    ],
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "Name": "Example Name",
+    "Description": "Example Description",
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,
@@ -219,8 +179,8 @@
     "IsGravelPack": true,
     "MeasuredDepthTop": 12345.6,
     "MeasuredDepthBase": 12345.6,
-    "AssociatedPerforationIntervalID": "namespace:master-data--PerforationInterval:SomeUniquePerforationIntervalID:",
-    "AssociatedWellComponentIDs": [
+    "PerforationIntervalID": "namespace:master-data--PerforationInterval:SomeUniquePerforationIntervalID:",
+    "IsolatedIntervalIDs": [
       "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
     ],
     "ReservoirID": "namespace:master-data--Reservoir:SomeUniqueReservoirID:",

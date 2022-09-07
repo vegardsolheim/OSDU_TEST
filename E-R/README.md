@@ -255,6 +255,7 @@
 * [InSARPolarisation.1.0.0](reference-data/InSARPolarisation.1.0.0.md) &mdash; _the reference value type defining the radar polarisation utilised for the image acquisition. The polarisation being the direction of the electromagnetic wave._
 * [InSARProcessingType.1.0.0](reference-data/InSARProcessingType.1.0.0.md) &mdash; _Describes what main process or workflow manipulated the data before arriving at its current state or that it is as acquired_
 * [InterpolationMethod.1.0.0](reference-data/InterpolationMethod.1.0.0.md) &mdash; _Mathematical form of velocity interpolation between discretely sample nodes, such as linear in space, bicubic spline, linear in time, trilinear, horizon-based, constant vertically up, constant vertically down, constant vertically both ways._
+* [IsolatedIntervalType.1.0.0](reference-data/IsolatedIntervalType.1.0.0.md) &mdash; _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._
 * [KDirectionType.1.0.0](reference-data/KDirectionType.1.0.0.md) &mdash; _An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not monotonic._
 * [LegalStatus.1.0.0](reference-data/LegalStatus.1.0.0.md) &mdash; _The status of a legal status evaluation. Typical values are "compliant" and "incompliant"._
 * [LicenseState.1.0.0](reference-data/LicenseState.1.0.0.md) &mdash; _The record's license state. Typical values are: "Proprietary", "Licensed", "Unlicensed"._

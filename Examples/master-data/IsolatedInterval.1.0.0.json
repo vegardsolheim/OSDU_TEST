@@ -220,6 +220,7 @@
     },
     "IsolatedIntervalID": "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:",
     "SequenceNumber": 2,
+    "IsolatedIntervalTypeID": "namespace:reference-data--IsolatedIntervalType:CasedHole.FullString:",
     "MeasuredDepthTop": 12345.6,
     "TrueVerticalDepthTop": 12345.6,
     "IsolatedIntervalBases": [

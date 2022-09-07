@@ -136,6 +136,18 @@
               "title": "SequenceNumber",
               "description": "The sequential number assigned to a Isolated Interval in the order it is created in the Wellbore."
             },
+            "IsolatedIntervalTypeID": {
+              "type": "string",
+              "title": "IsolatedIntervalTypeID",
+              "description": "Denotes the category or type of the Isolated Interval. Reference Values: \"Open hole\"  or \"Cased Hole\"",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-IsolatedIntervalType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "IsolatedIntervalType"
+                }
+              ]
+            },
             "MeasuredDepthTop": {
               "type": "number",
               "title": "Measured Depth Top",

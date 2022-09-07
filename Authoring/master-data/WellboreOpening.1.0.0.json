@@ -10,7 +10,7 @@
       "type": "string",
       "priority": [
         {
-          "path": "data.FacilityName"
+          "path": "data.Name"
         }
       ]
     },
@@ -28,9 +28,6 @@
       "$ref": "../abstract/AbstractMaster.1.1.0.json"
     },
     {
-      "$ref": "../abstract/AbstractFacility.1.0.0.json"
-    },
-    {
       "type": "object",
       "properties": {
         "WellboreID": {
@@ -40,6 +37,18 @@
           "x-osdu-attribution-authority": "OSDU",
           "x-osdu-attribution-revision": "evergreen",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "Name/Label for WellboreOpening i.e. for display on log",
+          "x-osdu-attribution-authority": "OSDU"
+        },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A remark comment of generic description.",
+          "x-osdu-attribution-authority": "OSDU"
         },
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
@@ -71,19 +80,19 @@
           "x-osdu-attribution-publication": "The OSDU Data Platform",
           "x-osdu-attribution-revision": "Evergreen"
         },
-        "AssociatedPerforationIntervalID": {
+        "PerforationIntervalID": {
           "type": "string",
           "title": "Associated Perforation Interval ID",
           "description": "Perf Interval which created the Wellbore Opening \u2014 this would be absent for open hole or slotted liner.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-PerforationInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
-        "AssociatedWellComponentIDs": {
+        "IsolatedIntervalIDs": {
           "type": "array",
-          "title": "Associated Well Component IDs",
-          "description": "A list of Associated Well Component IDs, i.e., related WellboreOpening and/or IsolatedInterval instances.",
+          "title": "Associated Isolated Interval IDs",
+          "description": "A list of Associated Isolated Interval IDs",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-WellboreOpening|master-data\\-\\-IsolatedInterval):[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-IsolatedInterval:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "ReservoirID": {
