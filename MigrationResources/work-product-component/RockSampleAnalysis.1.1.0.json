@@ -27,7 +27,7 @@
     }
   ],
   "ExpectedResults": {
-    "kind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+    "kind": "osdu:wks:master-data--RockSampleAnalysisType:1.1.0",
     "data": {
       "AnalysisTypeIDs": [
         "{{NAMESPACE}}:reference-data--RockSampleAnalysisType:RoutineCoreAnalysis:"
