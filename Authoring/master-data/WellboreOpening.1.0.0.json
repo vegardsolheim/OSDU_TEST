@@ -47,7 +47,7 @@
         "Description": {
           "type": "string",
           "title": "Description",
-          "description": "A remark comment of generic description.",
+          "description": "A remark, comment or generic description.",
           "x-osdu-attribution-authority": "OSDU"
         },
         "VerticalMeasurement": {

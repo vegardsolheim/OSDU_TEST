@@ -39,6 +39,11 @@
           "description": "The record id  of the upper most isolation point within the wellbore object, to which this record belongs",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
         },
+        "Description": {
+          "type": "string",
+          "title": "Description",
+          "description": "A remark, comment or generic description."
+        },
         "VerticalMeasurement": {
           "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
           "title": "VerticalMeasurement",

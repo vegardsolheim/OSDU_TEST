@@ -114,6 +114,11 @@
                 }
               ]
             },
+            "Description": {
+              "type": "string",
+              "title": "Description",
+              "description": "A remark, comment or generic description."
+            },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "VerticalMeasurement",
