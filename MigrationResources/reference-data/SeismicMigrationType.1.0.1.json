@@ -15,5 +15,8 @@
         "#osdu:wks:reference-data--SeismicMigrationType:1\\.0\\.1": "kind"
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:reference-data--SeismicMigrationType:1.0.1"
+  }
 }

@@ -1,0 +1,60 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-governance-model": "LOCAL",
+  "x-osdu-governance-authorities": [
+    "OSDU"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/MigrationResourceSpecification.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MigrationResourceSpecification",
+  "description": "A reference list containing migration specifications feeding the OSDU schema migration tool.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "SourceKind": {
+          "type": "string",
+          "title": "Source Kind",
+          "description": "The source schema kind specification, i.e., the kind to be migrated from."
+        },
+        "TargetKind": {
+          "type": "string",
+          "title": "Target Kind",
+          "description": "The target schema kind specification, i.e., the kind to be migrated to."
+        },
+        "JoltConfigurations": {
+          "type": "array",
+          "title": "JOLT Configurations",
+          "description": "The array of JOLT operations to apply to the record of kind SourceKind.",
+          "items": {
+            "type": "object"
+          }
+        },
+        "ExpectedResults": {
+          "type": "object",
+          "title": "Expected Results",
+          "description": "An optional dictionary of expected \"PropertyName\": \"Value\" for testing the configuration."
+        }
+      },
+      "required": [
+        "SourceKind",
+        "TargetKind",
+        "JoltConfigurations"
+      ]
+    }
+  ]
+}

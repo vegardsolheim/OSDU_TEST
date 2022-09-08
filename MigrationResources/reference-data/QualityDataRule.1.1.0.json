@@ -15,5 +15,8 @@
         "#osdu:wks:reference-data--QualityDataRule:1\\.1\\.0": "kind"
       }
     }
-  ]
+  ],
+  "ExpectedResults": {
+    "kind": "osdu:wks:reference-data--QualityDataRule:1.1.0"
+  }
 }
