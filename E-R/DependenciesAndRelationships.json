@@ -19540,7 +19540,7 @@
       }
     ],
     "superseded_by": "WellboreMarkerSet.1.1.0",
-    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
+    "superseded_by_latest": "WellboreMarkerSet.1.2.1"
   },
   "WellboreMarkerSet.1.1.0": {
     "dependencies": [
@@ -19616,7 +19616,7 @@
       }
     ],
     "superseded_by": "WellboreMarkerSet.1.2.0",
-    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
+    "superseded_by_latest": "WellboreMarkerSet.1.2.1"
   },
   "WellboreMarkerSet.1.2.0": {
     "dependencies": [
@@ -19726,7 +19726,118 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "WellboreMarkerSet.1.2.0"
+    "superseded_by": "WellboreMarkerSet.1.2.1",
+    "superseded_by_latest": "WellboreMarkerSet.1.2.1"
+  },
+  "WellboreMarkerSet.1.2.1": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellboreMarkerSet",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableMarkerProperties[].MarkerPropertyTypeID",
+        "targetEntity": "MarkerPropertyType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "AvailableMarkerProperties[].MarkerPropertyUnitID",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "HorizonInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "FaultInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Markers[].InterpretationID",
+        "targetEntity": "GeobodyBoundaryInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Markers[].MarkerTypeID",
+        "targetEntity": "MarkerType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "Markers[].FeatureTypeID",
+        "targetEntity": "FeatureType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnID",
+        "targetEntity": "StratigraphicColumn",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StratigraphicColumnRankInterpretationID",
+        "targetEntity": "StratigraphicColumnRankInterpretation",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "WellboreMarkerSet.1.2.1"
   },
   "WellboreTrajectory.1.0.0": {
     "dependencies": [

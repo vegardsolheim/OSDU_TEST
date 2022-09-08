@@ -1,8 +1,8 @@
-<a name="TOC"></a> Previous Chapter: [11 Well Planning and Execution](11-WellPlanningExecution.md)
+<a name="TOC"></a> Previous Chapter: [12 Rock and Fluid Sample Analysis](12-RockAndFluidSampleAnalysis.md)
 
 [[_TOC_]]
 
-# 12 Earth Modelling
+# 13 Earth Modelling
 
 This is a placeholder for a more detailed introduction to Earth Modelling. For the time being, please refer to
 the [Worked Examples](../../Examples/WorkedExamples/Reservoir%20Data/README.md).

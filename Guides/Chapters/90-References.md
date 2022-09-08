@@ -1,4 +1,4 @@
-<a name="TOC"></a> Previous Chapter: [12 Earth Modelling](12-EarthModelling.md)
+<a name="TOC"></a> Previous Chapter: [13 Earth Modelling](13-EarthModelling.md)
 
 # Appendix A References
 
