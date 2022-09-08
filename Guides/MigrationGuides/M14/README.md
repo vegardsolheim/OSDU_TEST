@@ -20,6 +20,11 @@ in [the individual migration page](ConnectedSourceRegistryEntry.1.0.0.md).
 
 [RockSampleAnalysis:1.1.0](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) supports additional support for GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. In order to filter search results by analysis type, the migration should consider setting defaults for `data.AnalysisTypeIDs[]`. Details in the migration page [migration page](RockSampleAnalysis.1.0.0.md)
 
+# WellboreMarkerSet:1.2.1
+
+A missing description for a property was added to the schema, which does not change the schema
+structure. [No action required](WellboreMarkerSet.1.2.0.md).
+
 ---
 
 # Links
