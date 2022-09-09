@@ -1,6 +1,5 @@
 import json
 import os
-import sys
 import subprocess
 from typing import Union
 
@@ -8,7 +7,6 @@ from Scripts.Constants import Constants
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Utility import Utility
 from Scripts.MigrationConfiguration import MigrationConfiguration, JoltConfiguration
-from Scripts.SelfContainedSchema import SelfContainedSchema
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 
 
@@ -27,36 +25,38 @@ class MigrationConfigurationTester(object):
                 records = Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
                                              source_entity_version + Constants.JSON_EXTENSION)
                 if records:
-                    spec_path = os.path.join(Constants.SCHEMA_ROOT, MigrationConfiguration.MIGRATION_RESOURCES,
-                                             self.TEMP, 'spec.json')
-                    Utility.save_json(jolt_configuration.jolt_operations, spec_path)
-                    record = self.__run_tester(spec_path, records[0])
-                    self.__validate_dict(record, jolt_configuration.expected_results)
-                    if not self.__errors:
-                        self.__validate_against_schema(entity_version, record)
-                    if self.__errors:
-                        errors = '\n  '.join(self.__errors)
-                        Logger.log_error_or_warning(f'Error migrating {source_entity_version}: \n  {errors}')
-                    if not self.__errors:
-                        os.remove(spec_path)
+                    record = records[0]
+                    self.__validate_one(source_entity_version, entity_version, jolt_configuration, record)
+
+    def __validate_one(self, source_entity_version, entity_version, jolt_configuration, record):
+        spec_path = os.path.join(Constants.SCHEMA_ROOT, MigrationConfiguration.MIGRATION_RESOURCES,
+                                 self.TEMP, 'spec.json')
+        Utility.save_json(jolt_configuration.jolt_operations, spec_path)
+        record = self.__run_tester(spec_path, record)
+        self.__validate_dict(record, jolt_configuration.expected_results)
+        if not self.__errors:
+            self.__validate_against_schema(entity_version, record)
+        if self.__errors:
+            errors = '\n  '.join(self.__errors)
+            Logger.log_error_or_warning(f'Error migrating {source_entity_version}: \n  {errors}')
+        if not self.__errors:
+            os.remove(spec_path)
 
     def __run_tester(self, spec_path: str, record_path: str) -> dict:
         sep = ';' if os.name == 'nt' else ':'
         command = self.COMMAND_FMT.format(sep, spec_path, record_path)
         process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True, stdout=subprocess.PIPE,
-                                   stderr=subprocess.PIPE)
-        for line in process.stderr:
-            sys.stdout.write(line.decode('utf-8'))
-            raise FatalOsduComposerException('Migration failed.\n{}'.format(line.decode('utf-8')))
+                                   stderr=subprocess.PIPE, universal_newlines=True)
+        response, errors = process.communicate()
+        if errors:
+            raise FatalOsduComposerException(f'Migration failed.\n{errors}')
 
-        for line in process.stdout:
-            response = line.decode('utf-8')
-            try:
-                record = json.loads(response)
-                return record
-            except json.decoder.JSONDecodeError as err:
-                Logger.log_error_or_warning(f'Error org.osdu.Migrate response is not a JSON record: {str(err)}')
-            return {}
+        try:
+            record = json.loads(response)
+            return record
+        except json.decoder.JSONDecodeError as err:
+            Logger.log_error_or_warning(f'Error org.osdu.Migrate response is not a JSON record: {str(err)}')
+        return {}
 
     def __validate_dict(self, record: dict, expected_results: dict):
         for key, expected_value in expected_results.items():
