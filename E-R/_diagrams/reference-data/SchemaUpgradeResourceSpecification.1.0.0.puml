@@ -16,12 +16,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "MigrationResourceSpecification.1.0.0 Entity" <<rectangle>>
+package "SchemaUpgradeResourceSpecification.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of ReferenceType" <<ReferenceType>>
-"Abstraction of ReferenceType" <|-- "MigrationResourceSpecification"
-class "MigrationResourceSpecification" <<reference-data>>
-   note top of "MigrationResourceSpecification" : Class evaluated\nin this E-R diagram
+"Abstraction of ReferenceType" <|-- "SchemaUpgradeResourceSpecification"
+class "SchemaUpgradeResourceSpecification" <<reference-data>>
+   note top of "SchemaUpgradeResourceSpecification" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -102,7 +102,7 @@ class "MigrationResourceSpecification" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   "MigrationResourceSpecification" *-- "1" "AbstractReferenceType" : "allOf"
+   "SchemaUpgradeResourceSpecification" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
