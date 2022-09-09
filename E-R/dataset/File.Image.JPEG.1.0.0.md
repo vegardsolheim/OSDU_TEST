@@ -17,7 +17,7 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of File.Image.JPEG System Properties (Version Image.JPEG.1.0.0)
+## 1. Table of File.Image.JPEG System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

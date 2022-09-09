@@ -154,8 +154,9 @@ class EntityDependencies(object):
                                     entity + Constants.JSON_EXTENSION)
                 if os.path.isfile(path):
                     js = Utility.load_json(path)
+                    experimental = EntityDependencies.__is_experimental(js)
                     status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
-                    if status != accepted:
+                    if status != accepted and not experimental:
                         issues.append(f'Review status warning: {status} for {gt}/{entity}')
                     msg = EntityDependencies.__check_description(js)
                     if msg is not None:
@@ -170,6 +171,13 @@ class EntityDependencies(object):
         if issues:
             Logger.log_error_or_warning('\nReport of all entities with Review Status issues:\n')
             Logger.log_error_or_warning('\n'.join(sorted(issues)))
+
+    @staticmethod
+    def __is_experimental(schema: dict) -> bool:
+        if kind := schema.get(Constants.X_SCHEMA_SOURCE):
+            major = kind.split(':')[-1].split('.')[0]
+            return major == '0'
+        return False
 
     @staticmethod
     def __check_description(js: dict) -> Union[str, None]:

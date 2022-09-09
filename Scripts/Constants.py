@@ -441,3 +441,10 @@ class Constants(object):
         entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         version = kind.split(':')[3]
         return f'{entity_type}.{version}'
+
+    @staticmethod
+    def major_version_from_kind(kind: str) -> str:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
+            return '1'
+        return kind.split(':')[-1].split('.')[0]
+
