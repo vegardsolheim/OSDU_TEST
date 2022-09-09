@@ -192,6 +192,9 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    # Exception property names
+    JOLT_CONFIGURATIONS = 'JoltConfigurations'
+    EXPECTED = 'ExpectedResults'
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
@@ -432,3 +435,10 @@ class Constants(object):
     def entity_name_from_entity_version(entity_version: str) -> str:
         parts = entity_version.split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
+
+    @staticmethod
+    def major_version_from_kind(kind: str) -> str:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
+            return '1'
+        return kind.split(':')[-1].split('.')[0]
+

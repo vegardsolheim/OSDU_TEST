@@ -62,6 +62,7 @@ class MainExampleGenerator(object):
         AllSchemaProperties.reset()
         ReferenceValueExamples.reset()
         ReferenceValueExamples.initialize()
+        self.__errors = []
         all_entities = []
         self.fragments = {}
         if arguments.v is None and arguments.e is None:
@@ -107,7 +108,12 @@ class MainExampleGenerator(object):
                 self.__validate_spatial_catalogs(entity, schema, arguments)
                 Progress.increment_examples()
         AllSchemaProperties.report()
+        self.__errors = Logger.ERRORS
         Logger.report(report_spelling=False)
+
+    @property
+    def get_errors(self):
+        return self.__errors
 
     @staticmethod
     def __log_resolution_error_for_kind(kind: str):

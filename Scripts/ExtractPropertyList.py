@@ -43,8 +43,12 @@ class ExtractPropertyList(object):
         elif typ == 'array':
             items = schema['items']
             self.__process_schema(items, cumulative_name + '[]', parent_type)
-        elif 'oneOf' in schema or 'anyOf' in schema:
+        elif 'oneOf' in schema or 'anyOf' in schema or 'allOf' in schema:
             self.__process_schema_of(cumulative_name, parent_type, schema)
+        elif typ == 'object' and \
+                cumulative_name.startswith(Constants.SYS_DATA) and \
+                cumulative_name != f'{Constants.SYS_DATA}.{Constants.EXTENSION_PROPERTIES}':
+            self.property_set.add(cumulative_name)
 
     def __process_schema_properties(self, cumulative_name: str, parent_type: str, schema: dict):
         for key, value in schema['properties'].items():
