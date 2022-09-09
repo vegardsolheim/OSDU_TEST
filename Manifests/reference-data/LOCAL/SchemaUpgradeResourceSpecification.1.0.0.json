@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -44,13 +44,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0",
         "TargetKind": "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--FluidsReport:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--FluidsReport:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -91,13 +91,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--FluidsReport:1.0.0",
         "TargetKind": "osdu:wks:master-data--FluidsReport:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Organisation:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--Organisation:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -138,13 +138,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--Organisation:1.0.0",
         "TargetKind": "osdu:wks:master-data--Organisation:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -185,13 +185,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.0.0",
         "TargetKind": "osdu:wks:master-data--Seismic2DInterpretationSet:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -232,13 +232,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.0.0",
         "TargetKind": "osdu:wks:master-data--Seismic3DInterpretationSet:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -279,13 +279,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
         "TargetKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -326,13 +326,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
         "TargetKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -373,13 +373,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--SeismicProcessingProject:1.0.0",
         "TargetKind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--SeismicProcessingProject:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -420,13 +420,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--SeismicProcessingProject:1.1.0",
         "TargetKind": "osdu:wks:master-data--SeismicProcessingProject:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Well:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--Well:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -467,13 +467,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--Well:1.0.0",
         "TargetKind": "osdu:wks:master-data--Well:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:master-data--Wellbore:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:master-data--Wellbore:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -514,13 +514,13 @@
         ],
         "SourceKind": "osdu:wks:master-data--Wellbore:1.0.0",
         "TargetKind": "osdu:wks:master-data--Wellbore:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--BitType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--BitType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -561,13 +561,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--BitType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--BitType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -608,13 +608,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateReferenceSystem:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--CoordinateTransformation:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--CoordinateTransformation:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -655,13 +655,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--CoordinateTransformation:1.0.0",
         "TargetKind": "osdu:wks:reference-data--CoordinateTransformation:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--LogCurveFamily:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--LogCurveFamily:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -702,13 +702,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--LogCurveFamily:1.0.0",
         "TargetKind": "osdu:wks:reference-data--LogCurveFamily:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--LogCurveType:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--LogCurveType:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -749,13 +749,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--LogCurveType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--LogCurveType:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--QualityDataRule:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--QualityDataRule:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -796,13 +796,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--QualityDataRule:1.0.0",
         "TargetKind": "osdu:wks:reference-data--QualityDataRule:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -843,13 +843,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--QualityDataRuleSet:1.0.0",
         "TargetKind": "osdu:wks:reference-data--QualityDataRuleSet:2.0.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicMigrationType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--SeismicMigrationType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -890,13 +890,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SeismicMigrationType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SeismicMigrationType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicPickingType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--SeismicPickingType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -937,13 +937,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SeismicPickingType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SeismicPickingType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -984,13 +984,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SeismicProcessingStageType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--SeismicWaveType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--SeismicWaveType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1031,13 +1031,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--SeismicWaveType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--SeismicWaveType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1078,13 +1078,13 @@
         ],
         "SourceKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.0",
         "TargetKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--DataQuality:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--DataQuality:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1125,13 +1125,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--DataQuality:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--DataQuality:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1172,13 +1172,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--FaultSystem:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--FaultSystem:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--FaultSystem:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1219,13 +1219,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--FaultSystem:1.1.0",
         "TargetKind": "osdu:wks:work-product-component--FaultSystem:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1281,13 +1281,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 47ccd318.",
-        "CommitDate": "2022-09-07T08:37:20+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicHorizon:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--SeismicHorizon:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1328,13 +1328,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--SeismicHorizon:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--SeismicHorizon:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1375,13 +1375,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1422,13 +1422,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.1.0",
         "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1469,13 +1469,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--TubularComponent:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--TubularComponent:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1516,13 +1516,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--TubularComponent:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--TubularComponent:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1563,13 +1563,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--UnsealedSurfaceFramework:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--VelocityModeling:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--VelocityModeling:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1610,13 +1610,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--VelocityModeling:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--VelocityModeling:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellLog:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--WellLog:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1657,13 +1657,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--WellLog:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--WellLog:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellLog:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--WellLog:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1704,13 +1704,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--WellLog:1.1.0",
         "TargetKind": "osdu:wks:work-product-component--WellLog:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1751,13 +1751,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1798,13 +1798,13 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0",
         "TargetKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--MigrationResourceSpecification:osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
-      "kind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeResourceSpecification:osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -1845,8 +1845,8 @@
         ],
         "SourceKind": "osdu:wks:work-product-component--WellboreTrajectory:1.0.0",
         "TargetKind": "osdu:wks:work-product-component--WellboreTrajectory:1.1.0",
-        "Source": "Workbook Authoring/MigrationResourceSpecification.1.0.0.xlsx; commit SHA 4d74d107.",
-        "CommitDate": "2022-09-05T13:13:53+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeResourceSpecification.1.0.0.xlsx; commit SHA 91062d86.",
+        "CommitDate": "2022-09-09T20:43:54+02:00"
       }
     }
   ]

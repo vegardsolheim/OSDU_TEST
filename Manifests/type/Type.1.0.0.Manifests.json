@@ -5981,43 +5981,6 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:type--Type:MigrationResourceSpecification",
-      "kind": "osdu:wks:type.Type:1.0.0",
-      "acl": {
-        "owners": [
-          "{{DATA_OWNERS_GROUP}}"
-        ],
-        "viewers": [
-          "{{DATA_VIEWERS_GROUP}}"
-        ]
-      },
-      "legal": {
-        "legaltags": [
-          "{{LEGAL_TAG}}"
-        ],
-        "otherRelevantDataCountries": [
-          "{{ISO_3166_ALPHA_2_CODE}}"
-        ]
-      },
-      "data": {
-        "Name": "MigrationResourceSpecification",
-        "Description": "A reference list containing migration specifications feeding the OSDU schema migration tool.",
-        "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/MigrationResourceSpecification.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--MigrationResourceSpecification:1.0.0",
-        "GroupType": "reference-data",
-        "IsReferenceValueType": true,
-        "GovernanceAuthorities": [
-          "OSDU"
-        ],
-        "NaturalKeys": [
-          "data.Code",
-          "data.Name"
-        ],
-        "GovernanceModel": "LOCAL"
-      }
-    },
-    {
       "id": "{{NAMESPACE}}:type--Type:MudClass",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -8901,6 +8864,43 @@
           "data.Name"
         ],
         "GovernanceModel": "OPEN"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:SchemaUpgradeResourceSpecification",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "SchemaUpgradeResourceSpecification",
+        "Description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeResourceSpecification.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "LOCAL"
       }
     },
     {
@@ -13460,8 +13460,8 @@
         "Name": "WellboreMarkerSet",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.2.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

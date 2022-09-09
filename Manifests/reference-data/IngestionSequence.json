@@ -630,12 +630,6 @@
     "LastCommitDate": "2021-06-22T16:46:22+00:00"
   },
   {
-    "kind": "reference-data--MigrationResourceSpecification:1.0.0",
-    "Key": "MigrationResourceSpecification.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/MigrationResourceSpecification.1.0.0.json",
-    "LastCommitDate": "2022-09-07T08:37:20+02:00"
-  },
-  {
     "kind": "reference-data--MudClass:1.0.0",
     "Key": "MudClass.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/MudClass.1.0.0.json",
@@ -1084,6 +1078,12 @@
     "Key": "SchemaFormatType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SchemaFormatType.1.0.0.json",
     "LastCommitDate": "2022-06-15T20:21:07+02:00"
+  },
+  {
+    "kind": "reference-data--SchemaUpgradeResourceSpecification:1.0.0",
+    "Key": "SchemaUpgradeResourceSpecification.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeResourceSpecification.1.0.0.json",
+    "LastCommitDate": "2022-09-09T20:43:54+02:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
