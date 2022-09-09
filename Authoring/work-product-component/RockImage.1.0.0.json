@@ -1,0 +1,137 @@
+{
+  "x-osdu-review-status": "Pending",
+  "x-osdu-supported-file-formats": [
+    "JPEG",
+    "DICOM"
+  ],
+  "$id": "https://schema.osdu.opengroup.org/json/work-product-component/RockImage.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "RockImage",
+  "description": "Enter a meaningful description for RockImage.",
+  "type": "object",
+  "x-osdu-virtual-properties": {
+    "data.VirtualProperties.DefaultName": {
+      "type": "string",
+      "priority": [
+        {
+          "path": "data.Name"
+        }
+      ]
+    },
+    "data.VirtualProperties.DefaultLocation": {
+      "type": "object",
+      "priority": [
+        {
+          "path": "data.SpatialArea"
+        },
+        {
+          "path": "data.SpatialPoint"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractWPCGroupType.1.0.0.json"
+    },
+    {
+      "$ref": "../abstract/AbstractWorkProductComponent.1.1.0.json"
+    },
+    {
+      "type": "object",
+      "properties": {
+        "RockSampleIDs": {
+          "type": "array",
+          "title": "RockSampleID",
+          "description": "The rock sample that this image relates to. One or many RockSample are permitted. Preferred relationship",
+          "items": {
+            "type": "string",
+            "pattern": "^[\\w\\-\\.]+:master-data\\-\\-RockSample:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+          }
+        },
+        "WellboreID": {
+          "type": "string",
+          "title": "WellboreID",
+          "description": "The associated wellbore. Optional relationship if RockSampleID is populated and WellboreID is populated",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "CoringID": {
+          "type": "string",
+          "title": "CoringID",
+          "description": "The associated coring activity. Optional relationship if RockSampleID is populated and CoringID is populated",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Coring:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "RockImageTypeID": {
+          "type": "string",
+          "title": "Rock Image Type ID",
+          "description": "The type of rock image. Examples include Photograph, Computed Tomography (CT), etc",
+          "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "TopDepthMeasuredDepth": {
+          "type": "number",
+          "title": "Top Depth Measured Depth",
+          "description": "The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same",
+          "example": 3000,
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "BaseDepthMeasuredDepth": {
+          "type": "number",
+          "title": "Base Depth Measured Depth",
+          "description": "The measured base depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same",
+          "example": 3000,
+          "x-osdu-frame-of-reference": "UOM:length"
+        },
+        "WellLogID": {
+          "type": "string",
+          "title": "Well LogID",
+          "description": "Relationship to a  depth shift WellLog",
+          "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ExternalImageIdentifier": {
+          "type": "string",
+          "title": "External Image Identifier",
+          "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system.",
+          "example": 12345678910
+        },
+        "AcquisitionDate": {
+          "type": "string",
+          "title": "Acquisition Date",
+          "description": "The date the image was originally taken or acquired",
+          "format": "date-time",
+          "example": 44813,
+          "x-osdu-frame-of-reference": "DateTime"
+        },
+        "ServiceCompanyID": {
+          "type": "string",
+          "title": "Service CompanyID",
+          "description": "The organisation or contractor any that originally took or acquired the image",
+          "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReferenceIdentifier": {
+          "type": "string",
+          "title": "Image Reference Identifier",
+          "description": "Unique or Distinctive Image Reference Number, Job Number, File Number, Identifier, Label, Name, etc. Typically given by the original image acquisition supplier  and as indicated in the report or file. Use this attribute to allow correlation back to the original source document, file, etc.",
+          "example": "X12A"
+        },
+        "Remark": {
+          "type": "string",
+          "title": "Remark",
+          "description": "Remarks regarding the image acquisition and processing environment or parameters",
+          "example": "Natural light. Taken in the field."
+        },
+        "ActiveIndicator": {
+          "type": "boolean",
+          "title": "Active Image Indicator",
+          "description": "A flag indicating if the image is currently active or valid within its lifecycle stage"
+        },
+        "FormatInterval": {
+          "type": "number",
+          "title": "Format Interval",
+          "description": "The interval included in the image. Typically used for conventional  core. For example 1m or 4m",
+          "example": 4,
+          "x-osdu-frame-of-reference": "UOM:length"
+        }
+      }
+    }
+  ]
+}
