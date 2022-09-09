@@ -17,7 +17,7 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of File.OGC.GeoTIFF System Properties (Version OGC.GeoTIFF.1.0.0)
+## 1. Table of File.OGC.GeoTIFF System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
