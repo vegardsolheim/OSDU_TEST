@@ -435,3 +435,9 @@ class Constants(object):
     def entity_name_from_entity_version(entity_version: str) -> str:
         parts = entity_version.split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
+
+    @staticmethod
+    def entity_version_from_kind(kind: str) -> str:
+        entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        version = kind.split(':')[3]
+        return f'{entity_type}.{version}'
