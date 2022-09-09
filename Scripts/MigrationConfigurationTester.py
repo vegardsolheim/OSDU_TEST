@@ -11,7 +11,7 @@ from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorA
 
 
 class MigrationConfigurationTester(object):
-    COMMAND_FMT = 'java -classpath "_jar/json-migration-0.0.1-SNAPSHOT.jar{}_jar/lib/*" org.osdu.Migrate {} {}'
+    COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
     TEMP = '_temp'
 
     def __init__(self, entity_version: str):
@@ -45,6 +45,7 @@ class MigrationConfigurationTester(object):
     def __run_tester(self, spec_path: str, record_path: str) -> dict:
         sep = ';' if os.name == 'nt' else ':'
         command = self.COMMAND_FMT.format(sep, spec_path, record_path)
+        command = self.COMMAND_FMT.format(spec_path, record_path)
         process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True, stdout=subprocess.PIPE,
                                    stderr=subprocess.PIPE, universal_newlines=True)
         response, errors = process.communicate()
