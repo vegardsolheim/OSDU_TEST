@@ -52,7 +52,10 @@ The `kind`, or schema id, consists of four parts separated by a colon `:`
    part, see above. The entity type identifier is used to constrain the target object types in relationships (via a
    regular expression value associated with the `pattern` JSON schema keyword in the schema definition).
 4. The semantic version number of the schema. This is a three-part number separated by dots `.`. See also the 
-   [semantic version website](https://semver.org).
+   [semantic version website](https://semver.org). <br>**Note:** The version number is composed of
+   `{major}.{minor}.{patch}`numbers. In OSDU the `{major}` version `"0"` is understood as an **_experimental_** schema,
+   which is by definition treated as in status `DEVELOPMENT`. It is not recommended to use such schemas in production as
+   the schema content may change in place and require re-indexing.
 
 For references to the Schema Service, please refer to [Appendix A.2 OSDU System Services](90-References.md#appendix-a2-osdu-system-services).
 

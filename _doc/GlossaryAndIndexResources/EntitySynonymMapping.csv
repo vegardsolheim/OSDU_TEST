@@ -194,3 +194,4 @@ Routine Core Analysis,Synonym,OSDU,A kind of rock sample analysis containing in 
 RCA,Synonym,OSDU,Acronym for [Routine Core Analysis](#Routine-Core-Analysis).,,
 EDS,Synonym,OSDU Connected Data Source,"OSDU platform support for external, connected data sources.",master-data--ConnectedSourceDataJob master-data--ConnectedSourceRegistryEntry dataset--ConnectedSource.Generic,
 CDS,Synonym,OSDU Connected Data Source,"OSDU platform support for external, connected data sources.",master-data--ConnectedSourceDataJob master-data--ConnectedSourceRegistryEntry dataset--ConnectedSource.Generic,
+Experimental Schemas,Synonym,OSDU Data Definition,"In rare cases, OSDU publishes schemas in experimental state. The major semantic version number is in these cases ""0"". The schema state will remain as `DEVELOPMENT`, allowing in-place updates.",,06-LifecycleProperties.md#612-record-kind
