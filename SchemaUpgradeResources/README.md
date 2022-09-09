@@ -1,9 +1,9 @@
 # Schema Migration Configuration Resources
 
-List of [migration target `kind`s and their sources](MigrationConfiguration.json).
+List of [migration target `kind`s and their sources](SchemaUpgradeConfiguration.json).
 The table below is also organized by Target `kind`.The source `kind` is identified inside the configuration, followed by the JOLT migration configurations.
 
-There are 39 configurations defined.
+There are 40 configurations defined.
 
 | Target `kind` | Configuration State |
 |---|---|
@@ -45,4 +45,5 @@ There are 39 configurations defined.
 |[osdu:wks:work-product-component--WellLog:1.2.0](work-product-component/WellLog.1.2.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.1.0](work-product-component/WellboreMarkerSet.1.1.0.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreMarkerSet:1.2.0](work-product-component/WellboreMarkerSet.1.2.0.json)|_Default_|
+|[osdu:wks:work-product-component--WellboreMarkerSet:1.2.1](work-product-component/WellboreMarkerSet.1.2.1.json)|_Default_|
 |[osdu:wks:work-product-component--WellboreTrajectory:1.1.0](work-product-component/WellboreTrajectory.1.1.0.json)|_Default_|

@@ -6,17 +6,17 @@ from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Utility import Utility
-from Scripts.MigrationConfiguration import MigrationConfiguration, JoltConfiguration
+from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, JoltConfiguration
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 
 
-class MigrationConfigurationTester(object):
+class SchemaUpgradeConfigurationTester(object):
     COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
     TEMP = '_temp'
 
     def __init__(self, entity_version: str):
         self.__errors = []
-        spec_files = Utility.find_files([MigrationConfiguration.MIGRATION_RESOURCES], Constants.SCHEMA_ROOT,
+        spec_files = Utility.find_files([SchemaUpgradeConfiguration.MIGRATION_RESOURCES], Constants.SCHEMA_ROOT,
                                         entity_version + Constants.JSON_EXTENSION)
         if spec_files:
             if configuration := Utility.load_json(spec_files[0]):
@@ -29,7 +29,7 @@ class MigrationConfigurationTester(object):
                     self.__validate_one(source_entity_version, entity_version, jolt_configuration, record)
 
     def __validate_one(self, source_entity_version, entity_version, jolt_configuration, record):
-        spec_path = os.path.join(Constants.SCHEMA_ROOT, MigrationConfiguration.MIGRATION_RESOURCES,
+        spec_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
                                  self.TEMP, 'spec.json')
         Utility.save_json(jolt_configuration.jolt_operations, spec_path)
         record = self.__run_tester(spec_path, record)
@@ -79,7 +79,7 @@ class MigrationConfigurationTester(object):
             self.__validate_list(actual_value, expected_value)
 
     def __validate_against_schema(self, entity_version: str, record: dict):
-        record_path = os.path.join(Constants.SCHEMA_ROOT, MigrationConfiguration.MIGRATION_RESOURCES,
+        record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
                                    self.TEMP, f'{entity_version}.{Constants.JSON_EXTENSION}')
         Utility.save_json(record, record_path)
         args = ExampleGeneratorArguments()
@@ -92,4 +92,4 @@ class MigrationConfigurationTester(object):
 
 
 if __name__ == '__main__':
-    MigrationConfigurationTester('RockSampleAnalysis.1.1.0')
+    SchemaUpgradeConfigurationTester('RockSampleAnalysis.1.1.0')

@@ -85,10 +85,10 @@ class JoltConfiguration(object):
         return self.__expected_results
 
 
-class MigrationConfiguration(object):
-    MIGRATION_RESOURCES = 'MigrationResources'
+class SchemaUpgradeConfiguration(object):
+    MIGRATION_RESOURCES = 'SchemaUpgradeResources'
     RESOURCE_PATH = os.path.join(Constants.SCHEMA_ROOT, MIGRATION_RESOURCES)
-    CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'MigrationConfiguration.json')
+    CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'SchemaUpgradeConfiguration.json')
     READ_ME_FILE = os.path.join(RESOURCE_PATH, 'README.md')
 
     def __init__(self):
@@ -178,9 +178,9 @@ class MigrationConfigurationReferenceCatalog(object):
         self.wb.save_wb()
 
     def __process_migration_resources(self):
-        resource_files = Utility.find_files([], MigrationConfiguration.RESOURCE_PATH)
+        resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
-            if file == MigrationConfiguration.CONFIGURATION_FILE:
+            if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE:
                 continue
             resource = JoltConfiguration.from_dict(Utility.load_json(file))
             if isinstance(resource, JoltConfiguration):
@@ -196,4 +196,4 @@ class MigrationConfigurationReferenceCatalog(object):
 
 if __name__ == '__main__':
     MigrationConfigurationReferenceCatalog()
-    MigrationConfiguration().save()
+    SchemaUpgradeConfiguration().save()

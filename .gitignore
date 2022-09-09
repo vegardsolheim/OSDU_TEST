@@ -37,6 +37,6 @@ Proposals/*/ProposalTest.xlsx
 
 .PairedRepositories.json
 
-/MigrationResources/_temp
+/SchemaUpgradeResources/_temp
 
 .DS_Store

@@ -21,7 +21,7 @@ from Scripts.DerivedPropertiesAndRelationships import DerivedPropertiesAndRelati
 from Scripts.VirtualProperties import VirtualProperties
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.Progress import Progress
-from Scripts.MigrationConfiguration import MigrationConfiguration
+from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration
 
 
 class OsduSchemaComposer(object):
@@ -134,7 +134,7 @@ class OsduSchemaComposer(object):
         ChangeReport(self.entity_dependencies)
         if not arguments.speculative:
             EntityDependencies.report_non_approved_schemas(Progress.increment_schemas)
-        MigrationConfiguration().save()
+        SchemaUpgradeConfiguration().save()
         Logger.report()
         self.spell.export()
 
