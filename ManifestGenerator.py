@@ -1128,7 +1128,7 @@ class IntegrityTest(object):
 
     def __check_referential_integrity_dict(self, record: dict):
         for key, value in record.items():
-            if key not in [Constants.SYS_ID, Constants.SYS_KIND, 'RelationshipTargetKind']:
+            if key not in [Constants.SYS_ID, Constants.SYS_KIND, Constants.DESCRIPTION, 'RelationshipTargetKind']:
                 self.__scan_external_references(value)
 
     def __scan_external_references(self, value):
@@ -1136,7 +1136,8 @@ class IntegrityTest(object):
             self.__check_referential_integrity_dict(value)
         elif isinstance(value, list):
             self.__check_referential_integrity_list(value)
-        elif isinstance(value, str) and Constants.REF_DATA in value and Constants.GROUP_TYPE_SEPARATOR in value:
+        elif isinstance(value, str) and Constants.REF_DATA in value and Constants.GROUP_TYPE_SEPARATOR in value and \
+                not value.startswith(Constants.SCHEMA_AUTHORITY_SOURCE):
             sid = value[:-1]  # strip the colon
             if sid not in self.known_ids:
                 Logger.log_error_or_warning(
