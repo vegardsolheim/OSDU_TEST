@@ -17,7 +17,7 @@ The dataset linked to a connected source.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of ConnectedSource.Generic System Properties (Version Generic.1.0.0)
+## 1. Table of ConnectedSource.Generic System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
