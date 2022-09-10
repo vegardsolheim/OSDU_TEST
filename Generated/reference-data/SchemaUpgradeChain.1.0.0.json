@@ -1,25 +1,25 @@
 {
   "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeResourceSpecification.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeChain.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "x-osdu-schema-source": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
-  "title": "SchemaUpgradeResourceSpecification",
-  "description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool.",
+  "x-osdu-schema-source": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+  "title": "SchemaUpgradeChain",
+  "description": "Given a kind (via the Code/id), list the SchemaUpgradeSpecification ids, to which upgrade specifications exist and list the source kinds, which can ultimately be upgraded to the current (target) kind.",
   "type": "object",
   "properties": {
     "id": {
       "description": "Previously called ResourceID or SRN which identifies this OSDU resource object without version.",
       "title": "Entity ID",
       "type": "string",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaUpgradeResourceSpecification:[\\w\\-\\.\\:\\%]+$",
-      "example": "namespace:reference-data--SchemaUpgradeResourceSpecification:298ec59a-9e26-5af4-9730-17f81bbb1b72"
+      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaUpgradeChain:[\\w\\-\\.\\:\\%]+$",
+      "example": "namespace:reference-data--SchemaUpgradeChain:3f9b73a9-1241-52dd-a97b-c26f86399b83"
     },
     "kind": {
       "description": "The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.",
       "title": "Entity Kind",
       "type": "string",
       "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-      "example": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0"
+      "example": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0"
     },
     "version": {
       "description": "The version number of this OSDU resource; set by the framework.",
@@ -99,35 +99,31 @@
         {
           "type": "object",
           "properties": {
-            "SourceKind": {
-              "type": "string",
-              "title": "Source Kind",
-              "description": "The source schema kind specification, i.e., the kind to be migrated from."
-            },
-            "TargetKind": {
-              "type": "string",
-              "title": "Target Kind",
-              "description": "The target schema kind specification, i.e., the kind to be migrated to."
-            },
-            "JoltConfigurations": {
+            "SourceKinds": {
               "type": "array",
-              "title": "JOLT Configurations",
-              "description": "The array of JOLT operations to apply to the record of kind SourceKind.",
+              "title": "Source Kinds",
+              "description": "The list of schema IDs, aka. `kind`, which can be schema-upgraded to the kind specified in `data.Code`.",
               "items": {
-                "type": "object"
+                "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+                "type": "string"
               }
             },
-            "ExpectedResults": {
-              "type": "object",
-              "title": "Expected Results",
-              "description": "An optional dictionary of expected \"PropertyName\": \"Value\" for testing the configuration."
+            "SchemaUpgradeSpecificationIDs": {
+              "type": "array",
+              "title": "Schema Upgrade Specification IDs",
+              "description": "The schema upgrade specification IDs, to which this kind (given in `data.Code`) can be upgraded to.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-SchemaUpgradeSpecification:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "reference-data",
+                    "EntityType": "SchemaUpgradeSpecification"
+                  }
+                ]
+              }
             }
           },
-          "required": [
-            "SourceKind",
-            "TargetKind",
-            "JoltConfigurations"
-          ],
           "title": "IndividualProperties"
         },
         {

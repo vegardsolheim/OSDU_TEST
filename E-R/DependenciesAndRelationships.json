@@ -13067,11 +13067,11 @@
       }
     ]
   },
-  "SchemaUpgradeResourceSpecification.1.0.0": {
+  "SchemaUpgradeChain.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
-    "entity_name": "SchemaUpgradeResourceSpecification",
+    "entity_name": "SchemaUpgradeChain",
     "group": "reference-data",
     "inherited_from": [
       {
@@ -13079,7 +13079,37 @@
         "name": "ReferenceType"
       }
     ],
-    "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
+    "kind": "osdu:wks:reference-data--SchemaUpgradeChain:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "SchemaUpgradeSpecificationIDs[]",
+        "targetEntity": "SchemaUpgradeSpecification",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "SchemaUpgradeSpecification.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SchemaUpgradeSpecification",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
     "relations": [
       {
         "cardinality": "1",

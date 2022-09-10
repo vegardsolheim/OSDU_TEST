@@ -229,7 +229,8 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [SatelliteMission.1.0.0](../reference-data/SatelliteMission.1.0.0.md) | allOf | one |  |
 | Included by | [SaturationMethodType.1.0.0](../reference-data/SaturationMethodType.1.0.0.md) | allOf | one |  |
 | Included by | [SchemaFormatType.1.0.0](../reference-data/SchemaFormatType.1.0.0.md) | allOf | one |  |
-| Included by | [SchemaUpgradeResourceSpecification.1.0.0](../reference-data/SchemaUpgradeResourceSpecification.1.0.0.md) | allOf | one |  |
+| Included by | [SchemaUpgradeChain.1.0.0](../reference-data/SchemaUpgradeChain.1.0.0.md) | allOf | one |  |
+| Included by | [SchemaUpgradeSpecification.1.0.0](../reference-data/SchemaUpgradeSpecification.1.0.0.md) | allOf | one |  |
 | Included by | [SectionType.1.0.0](../reference-data/SectionType.1.0.0.md) | allOf | one |  |
 | Included by | [SecuritySchemeType.1.0.0](../reference-data/SecuritySchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicAcquisitionType.1.0.0](../reference-data/SeismicAcquisitionType.1.0.0.md) | allOf | one |  |

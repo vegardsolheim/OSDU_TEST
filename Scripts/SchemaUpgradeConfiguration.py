@@ -101,6 +101,8 @@ class SchemaUpgradeConfiguration(object):
 
     def __create_configuration(self):
         for old_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP) == Constants.ABSTRACT:
+                continue  # ignore abstract group-type
             if Constants.SUPERSEDED_BY in dep:
                 next_version = dep.get(Constants.SUPERSEDED_BY)
                 self.__append_version(next_version, old_version)
@@ -158,11 +160,11 @@ class SchemaUpgradeConfiguration(object):
 
     def __save_report(self):
         cfg = os.path.basename(self.CONFIGURATION_FILE)
-        lines = ['# Schema Migration Configuration Resources', '',
-                 f'List of [migration target `kind`s and their sources]({cfg}).',
+        lines = ['# Schema Upgrade Configuration Resources', '',
+                 f'List of [upgrade target `kind`s and their sources]({cfg}).',
                  'The table below is also organized by Target `kind`.'
                  'The source `kind` is identified inside the configuration, '
-                 'followed by the JOLT migration configurations.', '',
+                 'followed by the JOLT upgrade configurations.', '',
                  f'There are {len(self.__report_items)} configurations defined.', '',
                  '| Target `kind` | Configuration State |',
                  '|---|---|', *sorted(self.__report_items.values())]
@@ -170,28 +172,67 @@ class SchemaUpgradeConfiguration(object):
 
 
 class MigrationConfigurationReferenceCatalog(object):
-    __MIG_RESOURCE_SPEC = 'MigrationResourceSpecification.1.0.0'
+    __UPGRADE_SPEC = 'SchemaUpgradeSpecification.1.0.0'
+    __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1.0.0'
+    __SOURCE_KINDS = 'SourceKinds'
+    __UPGRADE_SPEC_IDS = 'SchemaUpgradeSpecificationIDs'
+    __UPGRADE_SPEC_KIND = Constants.REFERENCE_DATA_GROUP_TYPE + Constants.SEPARATOR_UNESCAPED + \
+                          __UPGRADE_SPEC.split('.')[0]
 
     def __init__(self):
-        self.wb = ReferenceValueProposalWorkbook(self.__MIG_RESOURCE_SPEC, overwrite=True)
-        self.__process_migration_resources()
+        self.wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC, overwrite=True)
+        self.__process_upgrade_resources()
+        self.wb.save_wb()
+        self.wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
+        self.__process_upgrade_chain_resources()
         self.wb.save_wb()
 
-    def __process_migration_resources(self):
+    def __process_upgrade_resources(self):
         resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
             if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE:
                 continue
             resource = JoltConfiguration.from_dict(Utility.load_json(file))
             if isinstance(resource, JoltConfiguration):
-                self.__add_one_resource(resource)
+                self.__add_one_upgrade_resource(resource)
 
-    def __add_one_resource(self, resource: JoltConfiguration):
+    def __add_one_upgrade_resource(self, resource: JoltConfiguration):
         code = resource.target_kind
         name = resource.target_kind
-        description = f'Migration instructions for the migration of records from kind ' \
+        description = f'Schema upgrade instructions for Storage records from kind ' \
                       f'{resource.source_kind} to {resource.target_kind}'
         self.wb.add_record(code, name, description, resource.to_json())
+
+    def __process_upgrade_chain_resources(self):
+        resource = Utility.load_json(SchemaUpgradeConfiguration.CONFIGURATION_FILE)
+        result = {}
+        for target_kind, old_kinds in resource.items():
+            result[target_kind] = {
+                self.__SOURCE_KINDS: old_kinds,
+                self.__UPGRADE_SPEC_IDS: []}
+        for target_kind, old_kinds in resource.items():
+            upgrade_id = self.__relationship_to(target_kind)
+            for kind in old_kinds:
+                item = result.get(kind, {})
+                spec_ids = item.get(self.__UPGRADE_SPEC_IDS, [])
+                spec_ids.append(upgrade_id)
+                item[self.__UPGRADE_SPEC_IDS] = spec_ids
+                result[kind] = item
+        for target_kind, spec in result.items():
+            self.__add_one_upgrade_chain_resource(target_kind, spec)
+
+    @staticmethod
+    def __relationship_to(kind) -> str:
+        return f'{Constants.MANIFEST_SRN_NAMESPACE}:' \
+               f'{MigrationConfigurationReferenceCatalog.__UPGRADE_SPEC_KIND}:{kind}:'
+
+    def __add_one_upgrade_chain_resource(self, target_kind: str, resource: dict):
+        description = f'Schema upgrade chain(s) for Storage records from and to kind {target_kind}. ' \
+                      f'{self.__SOURCE_KINDS} specify the sourced, from which upgrades are possible ' \
+                      f'(empty for initial versions). {self.__UPGRADE_SPEC_IDS} specify the upgrade ' \
+                      f'record IDs, wo which upgrade specifications are available (empty for latest ' \
+                      f'schema versions).'
+        self.wb.add_record(target_kind, target_kind, description, resource)
 
 
 if __name__ == '__main__':

@@ -4,9 +4,9 @@
   "x-osdu-governance-authorities": [
     "OSDU"
   ],
-  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeResourceSpecification.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/SchemaUpgradeSpecification.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "SchemaUpgradeResourceSpecification",
+  "title": "SchemaUpgradeSpecification",
   "description": "A reference list containing schema upgrade specifications feeding the OSDU schema upgrade tool.",
   "type": "object",
   "x-osdu-virtual-properties": {

@@ -1,6 +1,6 @@
 {
-  "id": "namespace:reference-data--SchemaUpgradeResourceSpecification:298ec59a-9e26-5af4-9730-17f81bbb1b72",
-  "kind": "osdu:wks:reference-data--SchemaUpgradeResourceSpecification:1.0.0",
+  "id": "namespace:reference-data--SchemaUpgradeSpecification:830acc8b-8315-5e91-bb43-f312a163277f",
+  "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [

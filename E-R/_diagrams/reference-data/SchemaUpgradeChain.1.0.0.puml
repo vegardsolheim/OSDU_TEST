@@ -16,12 +16,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "SchemaUpgradeResourceSpecification.1.0.0 Entity" <<rectangle>>
+package "SchemaUpgradeChain.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of ReferenceType" <<ReferenceType>>
-"Abstraction of ReferenceType" <|-- "SchemaUpgradeResourceSpecification"
-class "SchemaUpgradeResourceSpecification" <<reference-data>>
-   note top of "SchemaUpgradeResourceSpecification" : Class evaluated\nin this E-R diagram
+"Abstraction of ReferenceType" <|-- "SchemaUpgradeChain"
+class "SchemaUpgradeChain" <<reference-data>>
+   note top of "SchemaUpgradeChain" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -102,7 +102,10 @@ class "SchemaUpgradeResourceSpecification" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   "SchemaUpgradeResourceSpecification" *-- "1" "AbstractReferenceType" : "allOf"
+   "SchemaUpgradeChain" *-- "1" "AbstractReferenceType" : "allOf"
+   class "SchemaUpgradeSpecification" <<reference-data>>
+   "SchemaUpgradeChain" --> "*" "SchemaUpgradeSpecification" : "SchemaUpgradeSpecificationIDs[]"
+   "SchemaUpgradeSpecification" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

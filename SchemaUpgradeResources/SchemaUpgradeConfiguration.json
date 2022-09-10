@@ -1,22 +1,4 @@
 {
-  "osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0": [
-    "osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0"
-  ],
-  "osdu:wks:AbstractMaster:1.1.0": [
-    "osdu:wks:AbstractMaster:1.0.0"
-  ],
-  "osdu:wks:AbstractQualityMetric:1.1.0": [
-    "osdu:wks:AbstractQualityMetric:1.0.0"
-  ],
-  "osdu:wks:AbstractReferencePropertyType:1.1.0": [
-    "osdu:wks:AbstractReferencePropertyType:1.0.0"
-  ],
-  "osdu:wks:AbstractSpatialLocation:1.1.0": [
-    "osdu:wks:AbstractSpatialLocation:1.0.0"
-  ],
-  "osdu:wks:AbstractWorkProductComponent:1.1.0": [
-    "osdu:wks:AbstractWorkProductComponent:1.0.0"
-  ],
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
