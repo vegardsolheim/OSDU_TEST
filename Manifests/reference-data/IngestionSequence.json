@@ -1080,10 +1080,16 @@
     "LastCommitDate": "2022-06-15T20:21:07+02:00"
   },
   {
-    "kind": "reference-data--SchemaUpgradeResourceSpecification:1.0.0",
-    "Key": "SchemaUpgradeResourceSpecification.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeResourceSpecification.1.0.0.json",
-    "LastCommitDate": "2022-09-09T20:43:54+02:00"
+    "kind": "reference-data--SchemaUpgradeSpecification:1.0.0",
+    "Key": "SchemaUpgradeSpecification.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeSpecification.1.0.0.json",
+    "LastCommitDate": "2022-09-10T13:56:50+02:00"
+  },
+  {
+    "kind": "reference-data--SchemaUpgradeChain:1.0.0",
+    "Key": "SchemaUpgradeChain.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SchemaUpgradeChain.1.0.0.json",
+    "LastCommitDate": "2022-09-10T13:56:50+02:00"
   },
   {
     "kind": "reference-data--SectionType:1.0.0",
