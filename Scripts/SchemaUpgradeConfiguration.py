@@ -5,6 +5,7 @@ from Scripts.Constants import Constants
 from Scripts.EntityDependencies import EntityDependencies
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
+from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
 
 
 class VersionComparator(object):
@@ -83,6 +84,35 @@ class JoltConfiguration(object):
     @property
     def expected_results(self) -> dict:
         return self.__expected_results
+
+
+class UpgradeSpecCompare(object):
+    def __init__(self, spec: dict, record: dict):
+        self.__same = True
+        self.__compare_spec_content(spec, record)
+
+    def __compare_spec_content(self, spec, record):
+        if not self.__same:
+            return
+        if isinstance(spec, dict):
+            for key, value in spec.items():
+                other_value = record.get(key)
+                if other_value is not None:
+                    self.__compare_spec_content(value, other_value)
+                else:
+                    self.__same = False
+        elif isinstance(spec, list):
+            for i, value in enumerate(spec):
+                if isinstance(record, list) and i < len(record):
+                    self.__compare_spec_content(value, record[i])
+                else:
+                    self.__same = False
+        elif isinstance(spec, (str, int, float, bool)):
+            self.__same = type(spec) == type(record) and spec == record
+
+    @property
+    def is_different(self):
+        return not self.__same
 
 
 class SchemaUpgradeConfiguration(object):
@@ -171,7 +201,7 @@ class SchemaUpgradeConfiguration(object):
         Utility.save_md(lines, self.READ_ME_FILE)
 
 
-class MigrationConfigurationReferenceCatalog(object):
+class SchemaUpgradeReferenceCatalog(object):
     __UPGRADE_SPEC = 'SchemaUpgradeSpecification.1.0.0'
     __UPGRADE_SPEC_CHAIN = 'SchemaUpgradeChain.1.0.0'
     __SOURCE_KINDS = 'SourceKinds'
@@ -180,14 +210,19 @@ class MigrationConfigurationReferenceCatalog(object):
                           __UPGRADE_SPEC.split('.')[0]
 
     def __init__(self):
-        self.wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC, overwrite=True)
+        self.__write_the_wb = False
+        self.__scanner = ReferenceValueRepoScanner(['Published', 'Authoring'])
+        self.__reference_records = {}
+        self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC, overwrite=True)
         self.__process_upgrade_resources()
-        self.wb.save_wb()
-        self.wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
+        self.__save_wb()
+        self.__write_the_wb = False
+        self.__wb = ReferenceValueProposalWorkbook(self.__UPGRADE_SPEC_CHAIN, overwrite=True)
         self.__process_upgrade_chain_resources()
-        self.wb.save_wb()
+        self.__save_wb()
 
     def __process_upgrade_resources(self):
+        self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
         resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
             if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE:
@@ -201,9 +236,12 @@ class MigrationConfigurationReferenceCatalog(object):
         name = resource.target_kind
         description = f'Schema upgrade instructions for Storage records from kind ' \
                       f'{resource.source_kind} to {resource.target_kind}'
-        self.wb.add_record(code, name, description, resource.to_json())
+        resource_as_dict = resource.to_json()
+        self.__compare_to_manifest(self.__UPGRADE_SPEC, resource.target_kind, resource_as_dict)
+        self.__wb.add_record(code, name, description, resource_as_dict)
 
     def __process_upgrade_chain_resources(self):
+        self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC_CHAIN)
         resource = Utility.load_json(SchemaUpgradeConfiguration.CONFIGURATION_FILE)
         result = {}
         for target_kind, old_kinds in resource.items():
@@ -224,7 +262,7 @@ class MigrationConfigurationReferenceCatalog(object):
     @staticmethod
     def __relationship_to(kind) -> str:
         return f'{Constants.MANIFEST_SRN_NAMESPACE}:' \
-               f'{MigrationConfigurationReferenceCatalog.__UPGRADE_SPEC_KIND}:{kind}:'
+               f'{SchemaUpgradeReferenceCatalog.__UPGRADE_SPEC_KIND}:{kind}:'
 
     def __add_one_upgrade_chain_resource(self, target_kind: str, resource: dict):
         description = f'Schema upgrade chain(s) for Storage records from and to kind {target_kind}. ' \
@@ -232,9 +270,35 @@ class MigrationConfigurationReferenceCatalog(object):
                       f'(empty for initial versions). {self.__UPGRADE_SPEC_IDS} specify the upgrade ' \
                       f'record IDs, wo which upgrade specifications are available (empty for latest ' \
                       f'schema versions).'
-        self.wb.add_record(target_kind, target_kind, description, resource)
+        self.__compare_to_manifest(self.__UPGRADE_SPEC_CHAIN, target_kind, resource)
+        self.__wb.add_record(target_kind, target_kind, description, resource)
+
+    def __get_manifest_file(self, entity_version) -> list:
+        if path := self.__scanner.manifests.get(entity_version):
+            manifest = Utility.load_json(path)
+            return manifest.get(Constants.MANIFEST_REF_DATA)
+        return []
+
+    def __compare_to_manifest(self, reference_data_type: str, target_kind: str, resource_as_dict: dict):
+        if self.__write_the_wb:
+            return  # no need to spend the effort, need to write anyway
+        et = f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}{reference_data_type.split(".")[0]}'
+        rid = f'{Constants.MANIFEST_SRN_NAMESPACE}:{et}:{target_kind}'
+        found = {}
+        for record in self.__reference_records:
+            if m_rid := record.get(Constants.SYS_ID):
+                if m_rid == rid:
+                    found = record.get(Constants.SYS_DATA, {})
+                    break
+        self.__write_the_wb = UpgradeSpecCompare(resource_as_dict, found).is_different
+
+    def __save_wb(self):
+        if self.__write_the_wb:
+            self.__wb.save_wb()
+        else:
+            print(f'No update required for {self.__wb.xls_path}')
 
 
 if __name__ == '__main__':
-    MigrationConfigurationReferenceCatalog()
     SchemaUpgradeConfiguration().save()
+    SchemaUpgradeReferenceCatalog()
