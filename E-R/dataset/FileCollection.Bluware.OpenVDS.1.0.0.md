@@ -18,7 +18,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of FileCollection.Bluware.OpenVDS System Properties (Version Bluware.OpenVDS.1.0.0)
+## 1. Table of FileCollection.Bluware.OpenVDS System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

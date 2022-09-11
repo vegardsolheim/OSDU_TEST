@@ -617,12 +617,13 @@ class ProposalRecord(object):
         else:
             prp_dict[Constants.ITEMS] = {}
             self.create_pattern_or_dollar_ref(schema=prp_dict[Constants.ITEMS])
-            if not prp_dict[Constants.ITEMS]:
+            if Constants.TYPE not in prp_dict[Constants.ITEMS] and Constants.D_REF not in prp_dict[Constants.ITEMS]:
                 typ, item = self.__item_type_and_item_from_format(self.format)
                 if item is not None:
-                    prp_dict[Constants.ITEMS] = {Constants.TYPE: typ, Constants.ITEMS: item}
+                    prp_dict[Constants.ITEMS][Constants.TYPE] = typ
+                    prp_dict[Constants.ITEMS][Constants.ITEMS] = item
                 elif typ is not None:
-                    prp_dict[Constants.ITEMS] = {Constants.TYPE: self.format}
+                    prp_dict[Constants.ITEMS][Constants.TYPE] = self.format
                 else:
                     Logger.error_abort('Error: Unable to derive the value type for the array property "{}"'.format(
                         self.prp.get(ProposalConstants.HDR_PRP[ProposalConstants.HDR_PRP_NAM],
@@ -691,7 +692,7 @@ class ProposalRecord(object):
                 prp_dict[Constants.PATTERN] = Constants.ANY_NUMBER_PATTERN
         if self.example is not None:
             self.__example_or_enum(prp_dict)
-        if self.pattern is not None:
+        if self.pattern is not None and not self.__is_array():
             prp_dict[Constants.PATTERN] = self.pattern
         if self.default is not None:
             prp_dict[Constants.DEFAULT] = self.default
@@ -702,7 +703,7 @@ class ProposalRecord(object):
             try:
                 js = json.loads(self.indexer_hint)
                 prp_dict[Constants.OSDU_INDEXING_TAG] = js
-            except Exception:
+            except json.JSONDecodeError:
                 pass
         if self.frame_of_reference:
             prp_dict[Constants.OSDU_FOR_TAG] = self.frame_of_reference
@@ -761,8 +762,11 @@ class ProposalRecord(object):
                 schema[Constants.PATTERN] = Constants.create_pattern(ref_gty, ref_obj)
         elif is_rfo_set or is_gty_set:  # something is incomplete - wildcards are acceptable but not empty cells
             Logger.log_error_or_warning(
-                f'Warning for {self.context}: Incomplete relationship, only one of "Related Object" and "RO Group Type" is populated for {self.name}'
+                f'Warning for {self.context}: Incomplete relationship, only one of "Related Object" and '
+                f'"RO Group Type" is populated for {self.name}'
             )
+        elif self.pattern is not None:
+            schema[Constants.PATTERN] = self.pattern
 
         if prp is not None:
             prp[self.name] = schema

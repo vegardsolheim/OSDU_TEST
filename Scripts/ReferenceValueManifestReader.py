@@ -1,3 +1,4 @@
+import json
 import os
 import html
 import copy
@@ -102,7 +103,11 @@ class ReferenceValueManifestReader(object):
         return n
 
     def __flatten_manifest_record(self, record: dict, key: str, value):
-        if isinstance(value, dict):
+        if key in [Constants.JOLT_CONFIGURATIONS, Constants.EXPECTED]:
+            record[key] = json.dumps(value).replace('\n', '<br>')
+            if key not in self.headers:
+                self.headers.append(key)
+        elif isinstance(value, dict):
             for k, v in value.items():
                 self.__flatten_manifest_record(record, f'{key}.{k}', v)
         elif isinstance(value, list):
