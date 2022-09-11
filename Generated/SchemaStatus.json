@@ -409,6 +409,7 @@
   "osdu:wks:reference-data--WellRole:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WellSiteProductType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WellStatusSummary:1.0.0": "PUBLISHED",
+  "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0": "DEVELOPMENT",
   "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WordFormatType:1.0.0": "PUBLISHED",
   "osdu:wks:reference-data--WorkflowPersonaType:1.0.0": "PUBLISHED",

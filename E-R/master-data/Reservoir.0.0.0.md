@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# Reservoir [Status: Pending]
+# Reservoir [Status: Pending, Experimental]
 Preliminary placeholder for the Reservoir schema.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--Reservoir:0.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: DEVELOPMENT - Experimental schema, which will be updated in place and require re-indexing of data.
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook Reservoir.0.0.0.xlsx](../../Proposals/master-data/Reservoir.0.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema Reservoir.0.0.0.json](../../Authoring/master-data/Reservoir.0.0.0.json)
