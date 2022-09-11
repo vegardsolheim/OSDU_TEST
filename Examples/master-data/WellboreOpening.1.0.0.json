@@ -162,6 +162,14 @@
     "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
     "Name": "Example Name",
     "Description": "Example Description",
+    "WellboreOpeningStates": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "WellboreOpeningStateTypeID": "namespace:reference-data--WellboreOpeningStateType:Open:",
+        "Remark": "Example Remark"
+      }
+    ],
     "VerticalMeasurement": {
       "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
       "VerticalMeasurement": 12345.6,

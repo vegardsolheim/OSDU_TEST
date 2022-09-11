@@ -19999,6 +19999,13 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "WellboreOpeningStates[].WellboreOpeningStateTypeID",
+        "targetEntity": "WellboreOpeningStateType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "VerticalMeasurement",
         "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",

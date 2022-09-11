@@ -125,6 +125,52 @@
               "description": "A remark, comment or generic description.",
               "x-osdu-attribution-authority": "OSDU"
             },
+            "WellboreOpeningStates": {
+              "type": "array",
+              "title": "Wellbore Opening States",
+              "description": "The history of life cycle states this WellboreOpening has been through.",
+              "x-osdu-indexing": {
+                "type": "nested"
+              },
+              "items": {
+                "type": "object",
+                "title": "WellboreOpeningState",
+                "description": "The life cycle status of a WellboreOpening at some point in time.",
+                "properties": {
+                  "EffectiveDateTime": {
+                    "type": "string",
+                    "title": "Effective Date Time",
+                    "description": "The date and time at which the WellboreOpening state becomes effective.",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "TerminationDateTime": {
+                    "type": "string",
+                    "title": "Termination Date Time",
+                    "description": "The date and time at which the WellboreOpening state is no longer in effect.",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime"
+                  },
+                  "WellboreOpeningStateTypeID": {
+                    "type": "string",
+                    "title": "WellboreOpening State Type ID",
+                    "description": "WellboreOpening State Type is a set of major phases that are significant to regulators and/or business stakeholders.",
+                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellboreOpeningStateType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                    "x-osdu-relationship": [
+                      {
+                        "GroupType": "reference-data",
+                        "EntityType": "WellboreOpeningStateType"
+                      }
+                    ]
+                  },
+                  "Remark": {
+                    "type": "string",
+                    "title": "Remark",
+                    "description": "A comment or remark attributed to the state."
+                  }
+                }
+              }
+            },
             "VerticalMeasurement": {
               "$ref": "../abstract/AbstractFacilityVerticalMeasurement.1.0.0.json",
               "title": "VerticalMeasurement",
