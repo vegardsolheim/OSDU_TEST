@@ -44,6 +44,10 @@ class AllSchemaProperties(object):
         if all_of := schema.get(Constants.ONE_OF):
             for one in all_of:
                 self.__traverse_dict(one, prefix)
+        if all_of := schema.get('anyOf'):
+            for one in all_of:
+                self.__traverse_dict(one, prefix)
+
 
     def scan_record(self, record: dict, path: str):
         self.suspicious_properties = []

@@ -12,9 +12,10 @@ from Scripts.WorkedExamples import WorkedExamples
 from Scripts.ReferenceValueExamples import ReferenceValueExamples
 from Scripts.ExampleGenerator import ExampleGenerator
 from Scripts.ExampleValidator import ExampleValidator
-from Scripts.Logger import Logger, FatalOsduComposerException
+from Scripts.Logger import Logger
 from Scripts.AllSchemaProperties import AllSchemaProperties
 from Scripts.Progress import Progress
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class ExampleGeneratorArguments(object):
@@ -50,9 +51,11 @@ class MainExampleGenerator(object):
                                 default=None)
             parser.add_argument('-s', action='store_true', help='Save self-contained schemas (default false)',
                                 default=False)
-            parser.add_argument('-q', action='store_true', help='Quick, skip reference-value validation (default false)',
+            parser.add_argument('-q', action='store_true',
+                                help='Quick, skip reference-value validation (default false)',
                                 default=False)
-            parser.add_argument('-file', action='store_true', help='print file name prior to validation (default false)',
+            parser.add_argument('-file', action='store_true',
+                                help='print file name prior to validation (default false)',
                                 default=False)
             arguments = parser.parse_args()
         elif isinstance(in_app, ExampleGeneratorArguments):
@@ -126,7 +129,7 @@ class MainExampleGenerator(object):
     def __validate(arguments: argparse.Namespace):
         records = MainExampleGenerator.__extract_records(arguments)
         for record in records:
-            kind = record.get(Constants.SYS_KIND)
+            kind = EntityDependencies.determine_kind_from_json_record(record)
             if kind is None:
                 Logger.log_error_or_warning('Error: kind not found in record.')
                 continue
@@ -144,7 +147,7 @@ class MainExampleGenerator(object):
 
     @staticmethod
     def __validate_one_json_record(record: dict):
-        kind = record.get(Constants.SYS_KIND)
+        kind = EntityDependencies.determine_kind_from_json_record(record)
         if kind is None:
             Logger.log_error_or_warning('Error: kind not found in record.')
             return
@@ -170,14 +173,16 @@ class MainExampleGenerator(object):
         MainExampleGenerator.__match_generic_kind(schema, record)
         validator = ExampleValidator(schema, record)
         if validator.validate():
-            if 'wks:Manifest' in record.get(Constants.SYS_KIND):
+            kind = EntityDependencies.determine_kind_from_json_record(record)
+            kind = kind if kind else ''
+            if 'wks:Manifest' in kind:
                 print('Manifest schema validation passed, analysing manifest components.')
                 MainExampleGenerator.__validate_manifest(record)
             else:
                 app = AllSchemaProperties(schema)
                 app.scan_record(record, MainExampleGenerator.RECORD_IN_CONTEXT)
                 print('The record {} was successfully validated against schema {}.'.format(
-                    os.path.basename(record.get(Constants.SYS_ID, 'no id')),
+                    os.path.basename(record.get(Constants.SYS_ID, '(with no id)')),
                     os.path.basename(path)
                 ))
         else:
@@ -186,7 +191,8 @@ class MainExampleGenerator(object):
 
     @staticmethod
     def __match_generic_kind(schema: dict, record: dict):
-        record_kind = record.get(Constants.SYS_KIND, '')
+        kind = EntityDependencies.determine_kind_from_json_record(record)
+        record_kind = kind if kind is not None else ''
         schema_kind = Constants.get_kind(schema)
         if record_kind != schema_kind:
             parts = [Constants.SRN_NAMESPACE_PREFIX_P, record_kind.split(':')[2], Constants.ANY_PATTERN]
@@ -230,13 +236,13 @@ class MainExampleGenerator(object):
             return paths[0]
         group = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
         if group == Constants.DATASET_DATA_GROUP_TYPE and entity.startswith(
-            'FileCollection'
+                'FileCollection'
         ):
             entity = 'FileCollection.Generic*.*'
         elif (
-            group == Constants.DATASET_DATA_GROUP_TYPE
-            and not entity.startswith('FileCollection')
-            and entity.startswith('File')
+                group == Constants.DATASET_DATA_GROUP_TYPE
+                and not entity.startswith('FileCollection')
+                and entity.startswith('File')
         ):
             entity = 'File.Generic*.*'
         else:

@@ -6,6 +6,7 @@ from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
+from Scripts.EntityDependencies import EntityDependencies
 
 
 class WorkedExamples(object):
@@ -51,10 +52,10 @@ class WorkedExamples(object):
                 continue
             js = Utility.load_json(file)
             if isinstance(js, dict):
-                kind = js.get(Constants.SYS_KIND)
-                self.__add_to_kind_dictionary(kind, file)
-                if kind and kind.startswith('osdu:wks:Manifest'):
-                    self.__scan_manifest_for_kinds(js, file)
+                if kind := EntityDependencies.determine_kind_from_json_record(js):
+                    self.__add_to_kind_dictionary(kind, file)
+                    if kind and kind.startswith('osdu:wks:Manifest'):
+                        self.__scan_manifest_for_kinds(js, file)
 
     def __add_to_kind_dictionary(self, kind: Union[str, None], file: str):
         if kind is not None and kind not in ['Unit', 'CRS', 'DateTime', 'AzimuthReference']:
