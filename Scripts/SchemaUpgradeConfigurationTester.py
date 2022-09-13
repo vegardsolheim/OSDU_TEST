@@ -1,6 +1,7 @@
 import json
 import os
 import subprocess
+import argparse
 from typing import Union
 
 from Scripts.Constants import Constants
@@ -91,5 +92,19 @@ class SchemaUpgradeConfigurationTester(object):
             self.__errors.extend(errors)
 
 
+class SchemaUpgradeConfigurationTesterWrapper(object):
+    def __init__(self):
+        parser = argparse.ArgumentParser(
+            description="Test Schema Upgrade Configurations")
+        parser.add_argument('-e', type=str,
+                            help='The entity name and version test (must match a file name with the same name).',
+                            default=None)
+        arguments = parser.parse_args()
+        if entity_version := arguments.e:
+            SchemaUpgradeConfigurationTester(entity_version)
+        else:
+            print('No target entity-name.version supplied, example: RockSampleAnalysis.1.1.0')
+
+
 if __name__ == '__main__':
-    SchemaUpgradeConfigurationTester('RockSampleAnalysis.1.1.0')
+    SchemaUpgradeConfigurationTesterWrapper()
