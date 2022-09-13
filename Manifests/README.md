@@ -5,7 +5,7 @@ Please use the arrow keys on your keyboard or the scrollbar below the table to s
 
 There are some interdependencies between different reference value types, which require a specific manifest processing/loading sequence. This sequence is published in &rarr; [IngestionSequence](reference-data/IngestionSequence.json).
  
-**Youngest commit date for all manifests: 2022-09-01T14:52:36+00:00 UTC**
+**Youngest commit date for all manifests: 2022-09-13T15:31:55+00:00 UTC**
  
 |Reference Value Type (Schema Version)|Governance Model|Source Folder|Value Count|Commit SHA|Status|Workbook|Manifest<br>[Sequence No.]|Last Commit Date (UTC)|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -13,7 +13,7 @@ There are some interdependencies between different reference value types, which 
 |ActivityLevel:1.0.0|FIXED|Published|10|`951f2a10`|Committed|&rarr; [ActivityLevel.1.0.0.xlsx](../Published/ActivityLevel.1.0.0.xlsx)|&rarr; [ActivityLevel.1.0.0.json](reference-data/FIXED/ActivityLevel.1.0.0.json) [1]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|
 |ActivityOutcome:1.0.0|FIXED|Published|2|`f5dc1f98`|Committed|&rarr; [ActivityOutcome.1.0.0.xlsx](../Published/ActivityOutcome.1.0.0.xlsx)|&rarr; [ActivityOutcome.1.0.0.json](reference-data/FIXED/ActivityOutcome.1.0.0.json) [3]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
 |ActivityOutcomeDetail:1.0.0|FIXED|Published|9|`f5dc1f98`|Committed|&rarr; [ActivityOutcomeDetail.1.0.0.xlsx](../Published/ActivityOutcomeDetail.1.0.0.xlsx)|&rarr; [ActivityOutcomeDetail.1.0.0.json](reference-data/FIXED/ActivityOutcomeDetail.1.0.0.json) [4]|<tt>2022&#8209;01&#8209;10T16:09:39</tt>|
-|ActivityStatus:1.0.0|FIXED|Authoring|5|`431a3a21`|Committed|&rarr; [ActivityStatus.1.0.0.xlsx](../Authoring/ActivityStatus.1.0.0.xlsx)|&rarr; [ActivityStatus.1.0.0.json](reference-data/FIXED/ActivityStatus.1.0.0.json) [5]|<tt>2022&#8209;09&#8209;01T14:52:36</tt>|
+|ActivityStatus:1.0.0|OPEN|Authoring|5|`1e0903e9`|Committed|&rarr; [ActivityStatus.1.0.0.xlsx](../Authoring/ActivityStatus.1.0.0.xlsx)|&rarr; [ActivityStatus.1.0.0.json](reference-data/OPEN/ActivityStatus.1.0.0.json) [5]|<tt>2022&#8209;09&#8209;13T15:31:55</tt>|
 |ActivityType:1.0.0|LOCAL|Published|2|`c1d72417`|Committed|&rarr; [ActivityType.1.0.0.xlsx](../Published/ActivityType.1.0.0.xlsx)|&rarr; [ActivityType.1.0.0.json](reference-data/LOCAL/ActivityType.1.0.0.json) [6]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |~~ActualIndicatorType:1.0.0~~|~~LOCAL (DEPRECATED)~~|~~Published~~|3|`c1d72417`|Committed|&rarr; [ActualIndicatorType.1.0.0.xlsx](../Published/ActualIndicatorType.1.0.0.xlsx)|&rarr; [ActualIndicatorType.1.0.0.json](reference-data/LOCAL/ActualIndicatorType.1.0.0.json) [7]|<tt>2021&#8209;03&#8209;16T10:23:02</tt>|
 |AdditiveType:1.0.0|FIXED|Published|48|`951f2a10`|Committed|&rarr; [AdditiveType.1.0.0.xlsx](../Published/AdditiveType.1.0.0.xlsx)|&rarr; [AdditiveType.1.0.0.json](reference-data/FIXED/AdditiveType.1.0.0.json) [8]|<tt>2021&#8209;12&#8209;06T10:34:44</tt>|

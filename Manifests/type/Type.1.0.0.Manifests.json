@@ -2382,7 +2382,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "FIXED"
+        "GovernanceModel": "OPEN"
       }
     },
     {

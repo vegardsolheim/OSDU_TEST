@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "In Progress",
-        "Description": "A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.",
+        "Description": "A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.",
         "Code": "InProgress",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.",
-        "CommitDate": "2022-09-01T16:52:36+02:00"
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.",
+        "CommitDate": "2022-09-13T17:31:55+02:00"
       }
     },
     {
@@ -78,15 +78,15 @@
       },
       "data": {
         "Name": "Suspended",
-        "Description": "The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Abandoned (abort).",
+        "Description": "The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.",
         "Code": "Suspended",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.",
-        "CommitDate": "2022-09-01T16:52:36+02:00"
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.",
+        "CommitDate": "2022-09-13T17:31:55+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Completed",
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:SuccessfullyFinished",
       "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
       "acl": {
         "owners": [
@@ -105,16 +105,16 @@
         ]
       },
       "data": {
-        "Name": "Completed",
-        "Description": "The ongoing (InProgress) activity transitioned into the finished, completed state. This is the final ActivityStatus for a successful completion. The activity or project is ready for evaluation or retrospective.",
-        "Code": "Completed",
+        "Name": "Successfully Finished",
+        "Description": "The ongoing (InProgress) activity transitioned into the successfully finished, completed state. This is the final ActivityStatus for a successful completion.",
+        "Code": "SuccessfullyFinished",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.",
-        "CommitDate": "2022-09-01T16:52:36+02:00"
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.",
+        "CommitDate": "2022-09-13T17:31:55+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Abandoned",
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Aborted",
       "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
       "acl": {
         "owners": [
@@ -133,11 +133,11 @@
         ]
       },
       "data": {
-        "Name": "Abandoned",
-        "Description": "The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is unsuccessfully completed, the final state. The activity or project is ready for evaluation or retrospective.",
-        "Code": "Abandoned",
-        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.",
-        "CommitDate": "2022-09-01T16:52:36+02:00"
+        "Name": "Aborted",
+        "Description": "The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is unsuccessfully finished, the final state.",
+        "Code": "Aborted",
+        "Source": "Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.",
+        "CommitDate": "2022-09-13T17:31:55+02:00"
       }
     }
   ]
