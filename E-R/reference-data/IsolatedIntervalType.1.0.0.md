@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# IsolatedIntervalType [Status: Pending]
+# IsolatedIntervalType [Status: Accepted]
 The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--IsolatedIntervalType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook IsolatedIntervalType.1.0.0.xlsx](../../Proposals/reference-data/IsolatedIntervalType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)

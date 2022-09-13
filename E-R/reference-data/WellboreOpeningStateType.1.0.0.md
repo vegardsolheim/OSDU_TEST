@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# WellboreOpeningStateType [Status: Pending]
+# WellboreOpeningStateType [Status: Accepted]
 Wellbore Opening State Type describes a major phase that is significant to regulators and/or business stakeholders.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellboreOpeningStateType.1.0.0.xlsx](../../Proposals/reference-data/WellboreOpeningStateType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)

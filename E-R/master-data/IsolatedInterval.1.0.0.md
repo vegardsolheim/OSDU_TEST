@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# IsolatedInterval [Status: Pending]
+# IsolatedInterval [Status: Accepted]
 An isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--IsolatedInterval:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Link to &rarr; [Proposal workbook IsolatedInterval.1.0.0.xlsx](../../Proposals/master-data/IsolatedInterval.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema IsolatedInterval.1.0.0.json](../../Authoring/master-data/IsolatedInterval.1.0.0.json)
