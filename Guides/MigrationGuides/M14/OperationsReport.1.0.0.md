@@ -17,10 +17,18 @@ to [OperationsReport.1.1.0](../../../E-R/master-data/OperationsReport.1.1.0.md)
 ~~data.StewardingCompanyID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company ID.|
 ~~data.StewardingCompanyTeamID~~|~~string~~|Use WellActivity.1.0.0.  It has a property to WellActivityStewardingOrg.1.0.0 for Stewarding Company Team ID.|
 ~~Drill Activity nested object Duration property~~|~~string~~|In OperationsReport.1.1.0 it is numeric with UOM:Time.|
+~~Drill Activity~~|~~string~~|In OperationsReport.1.1.0 use Operations Activity.|
+~~DrillReportStatusInfo~~|~~string~~|In OperationsReport.1.1.0 use Operations Report Status Info.|
+~~Forecast24Hr~~|~~string~~|In OperationsReport.1.1.0 use Operations Report Status Info.Forecast24Hr.|
+~~Duration~~|~~string~~|In OperationsReport.1.1.0 use Operations Activity.ActualDuraction.|
 
 ## Record Migration
 
 Nothing to be done because the information to create WellActivity record is incomplete.
+
+|Property|Value Type|Migration Instructions|
+|--------|----------|----------------------|
+|DrillingActivityStatusReport.Status Info|array|In OperationsReport.1.1.0 use Operations Report Status Info.|
 
 ## Application Update
 
