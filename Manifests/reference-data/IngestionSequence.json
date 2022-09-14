@@ -1386,10 +1386,10 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--VerticalMeasurementType:1.0.1",
-    "Key": "VerticalMeasurementType.1.0.1",
-    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.1.json",
-    "LastCommitDate": "2022-06-10T10:34:25+02:00"
+    "kind": "reference-data--VerticalMeasurementType:1.0.2",
+    "Key": "VerticalMeasurementType.1.0.2",
+    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json",
+    "LastCommitDate": "2022-08-28T14:36:52+02:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",
