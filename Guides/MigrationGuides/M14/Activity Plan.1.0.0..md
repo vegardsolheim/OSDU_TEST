@@ -2,24 +2,21 @@
 
 # Migration to `osdu:wks:master-data--ActivityPlan:1.1.0`
 
-For owners and consumers of Operations Report data, please find below the migration instructions based on changes
+For owners and consumers of Activity Plan data, please find below the migration instructions based on changes
 from [ActivityPlan.1.0.0](../../../E-R/master-data/ActivityPlan.1.0.0.md)
 to [ActivityPlan.1.1.0](../../../E-R/master-data/ActivityPlan.1.1.0.md)
 
 ## Deprecated Properties
 
-|Property|Value Type|Migration Instructions|
-|--------|----------|----------------------|
-~~WellPlanningActivities->PlannedDuration property~~|~~string~~|In ActivityPlan.1.1.0 EstimatedDuration is numeric with UOM:Time.| 
+|Deprecated|Superseded |Superseded Name| Description
+|--------|----------|----------------------|--------|
+partition-id:master-data--ActivityPlan:1.0.0:WellPlanningActivity.PlannedDuration|partition-id:master-data--ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration|Estimated Duration|DEPRECATED: PlannedDuration property of type string was replaced with EstimatedDuration property of type number UOM:Time in ActivityPlan1.1.0.  Migrate and use ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration for this property.
 
 
-## Record Migration
-
-Migrate to the new version using a numeric value for Estimated Duration.
 
 ## Application Update
 
-Applications should embrace Activity Plan's new version.
+Applications should migrate to Activity Plan v1.1.0 when possible.
 
 # Links
 
