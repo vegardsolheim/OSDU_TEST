@@ -6,7 +6,9 @@ Changes since: 2022-07-22
 
 * [Detailed Change Log](ChangesAfter-2022-07-22.md) for reference values.
 
-# Perforation Related Reference Value Types
+# Wellbore Completion Related Reference Value Types
+
+## Perforation Related Reference Value Types
 
 With M13 a number of provisional reference value lists were added and kept in the Authoring folder with the intent to be
 reviewed and consolidated. This work has been completed for M14. Some codes have been changed or removed when deemed not
@@ -31,6 +33,40 @@ required. Since the values were still in the authoring phase, codes were not dep
 | OPEN            | [PerforationIntervalWLSize.1.0.0.json](../../Manifests/reference-data/OPEN/PerforationIntervalWLSize.1.0.0.json)                     | Wireline Diameter as string value, always measured in inches  (=0.0254 m).                                                                |
 | LOCAL           | [PerforationGunCarrierModel:1.0.0](../../Manifests/reference-data/LOCAL/PerforationGunCarrierModel.1.0.0.json)                       | The Perforating Gun Carrier Model used in a perforation interval.                                                                         |
 | LOCAL           | [PerforationPillType.1.0.0.json](../../Manifests/reference-data/LOCAL/PerforationPillType.1.0.0.json)                                | Liquid pill pumped to optimise perforation job, e.g., debris prevention.                                                                  |
+
+[Back to TOC](#TOC)
+
+---
+
+## IsolatedIntervalType
+
+_The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner
+and OpenHole._
+
+The governance mode is FIXED, [IsolatedIntervalType.1.0.0.json manifest](../../Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json)
+
+| `id`                                                                        | Name                       | Description                                     |
+|-----------------------------------------------------------------------------|----------------------------|-------------------------------------------------|
+| partition-id:reference-data--IsolatedIntervalType:CasedHole.FullString      | CasedHole, FullString      | Completion by Cased Hole, Full String.          |-|
+| partition-id:reference-data--IsolatedIntervalType:CasedHole.ProductionLiner | CasedHole, ProductionLiner | Completion by Cased Hole with Production Liner. |-|
+| partition-id:reference-data--IsolatedIntervalType:OpenHole                  | OpenHole                   | Open-hole completion.                           |-|
+
+[Back to TOC](#TOC)
+
+---
+
+## WellboreOpeningStateType
+
+_Wellbore Opening State Type describes a major phase that is significant to regulators and/or business stakeholders._
+
+The governance mode is OPEN, [WellboreOpeningStateType.1.0.0.json manifest](../../Manifests/reference-data/OPEN/WellboreOpeningStateType.1.0.0.json)
+
+| `id`                                                           | Name    | Description                                                                                                                                                                                                                                                               |
+|----------------------------------------------------------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--WellboreOpeningStateType:Closed   | Closed  | The WellboreOpening is in Closed state. Flow is disabled.                                                                                                                                                                                                                 |-|
+| partition-id:reference-data--WellboreOpeningStateType:Open     | Open    | The WellboreOpening is in Open state. Flow is enabled.                                                                                                                                                                                                                    |-|
+| partition-id:reference-data--WellboreOpeningStateType:Squeezed | Squeeze | The WellboreOpening undergoes careful application of pump pressure to force a treatment fluid or slurry into a planned treatment zone. In most cases, a squeeze treatment will be performed at downhole injection pressure below that of the formation fracture pressure. |-|
+
 
 [Back to TOC](#TOC)
 

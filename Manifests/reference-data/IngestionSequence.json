@@ -543,7 +543,7 @@
     "kind": "reference-data--IsolatedIntervalType:1.0.0",
     "Key": "IsolatedIntervalType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/IsolatedIntervalType.1.0.0.json",
-    "LastCommitDate": "2022-09-07T10:33:49+02:00"
+    "LastCommitDate": "2022-09-14T11:28:34+02:00"
   },
   {
     "kind": "reference-data--KDirectionType:1.0.0",
@@ -1479,7 +1479,7 @@
     "kind": "reference-data--WellboreOpeningStateType:1.0.0",
     "Key": "WellboreOpeningStateType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/WellboreOpeningStateType.1.0.0.json",
-    "LastCommitDate": "2022-09-11T16:32:56+02:00"
+    "LastCommitDate": "2022-09-14T11:28:34+02:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",
