@@ -903,8 +903,7 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
 
 TODO:
 * It would be good to have the WellboreOpening/IsolatedInterval identifying picture here.
-* A conceptual data model picture should be added here
-* IsolatedInterval example record is missing (with `id: IsolatedInterval:11000091175501.1`)
+* A conceptual data model picture should be added here.
 
 <details>
 
@@ -1409,6 +1408,109 @@ TODO:
 ---
 
 ## IsolatedInterval
+
+<details>
+
+<summary markdown="span">IsolatedInterval:11000091175501.1</summary>
+
+<OsduImportJSON>[IsolatedInterval 11000091175501.1, full record](master-data/IsolatedInterval-MSR.1.0.0.json#only.data)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHostRegionIDs": [
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+    ],
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "Source": "Example Data Source",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+    "NameAliases": [
+      {
+        "AliasName": "12345678901234",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "partition-id:reference-data--StandardsOrganisation:API:",
+        "EffectiveDateTime": "2022-09-01T00:00:00.000Z"
+      }
+    ],
+    "GeoContexts": [
+      {
+        "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+      }
+    ],
+    "VersionCreationReason": "Initial Completion",
+    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+    "FacilityID": "11000091175501.1",
+    "FacilityTypeID": "partition-id:reference-data--FacilityType:IsolatedInterval:",
+    "FacilityOperators": [
+      {
+        "FacilityOperatorID": "Example Facility Operator ID",
+        "FacilityOperatorOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "EffectiveDateTime": "2022-09-01T00:00:00.00Z"
+      }
+    ],
+    "InitialOperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "CurrentOperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "DataSourceOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+    "OperatingEnvironmentID": "partition-id:reference-data--OperatingEnvironment:Onshore:",
+    "FacilityName": "Initial Completion",
+    "FacilityStates": [
+      {
+        "EffectiveDateTime": "2022-09-01T00:00:00.00Z",
+        "FacilityStateTypeID": "partition-id:reference-data--FacilityStateType:Active:"
+      }
+    ],
+    "FacilityEvents": [
+      {
+        "FacilityEventTypeID": "partition-id:reference-data--FacilityEventType:Creation:",
+        "EffectiveDateTime": "2022-09-01T00:00:00.00Z"
+      }
+    ],
+    "FacilitySpecifications": [
+      {
+        "EffectiveDateTime": "2022-09-01T00:00:00.00Z",
+        "FacilitySpecificationQuantity": 12345.6,
+        "FacilitySpecificationDateTime": "2020-02-13T09:13:15.55Z",
+        "FacilitySpecificationIndicator": true,
+        "FacilitySpecificationText": "Example FacilitySpecificationText",
+        "UnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "ParameterTypeID": "partition-id:reference-data--ParameterType:SlotName:"
+      }
+    ],
+    "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+    "Description": "Initial Completion",
+    "VerticalMeasurement": {
+      "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+      "VerticalMeasurement": 954.1,
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+      "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+      "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+    },
+    "IsolatedIntervalID": "partition-id:master-data--IsolatedInterval:11000091175501.1:",
+    "SequenceNumber": 1,
+    "IsolatedIntervalTypeID": "partition-id:reference-data--IsolatedIntervalType:CasedHole.FullString:",
+    "MeasuredDepthTop": 5400.0,
+    "TrueVerticalDepthTop": 5100.0,
+    "IsolatedIntervalBases": [
+      {
+        "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+        "MeasuredDepthBase": 5550.0,
+        "TrueVerticalDepthBase": 5250.0
+      }
+    ],
+    "WellComponentIDs": [
+      "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+    ],
+    "ExtensionProperties": {}
+  }
+}
+```
+</details>
+
 
 [Back to TOC](#TOC)
 

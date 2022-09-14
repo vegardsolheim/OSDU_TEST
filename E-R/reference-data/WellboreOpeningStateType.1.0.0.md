@@ -97,16 +97,16 @@ Wellbore Opening State Type describes a major phase that is significant to regul
 
 # Reference Values for WellboreOpeningStateType.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--WellboreOpeningStateType:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Closed|Closed|Closed|CLOSED|The WellboreOpening is in Closed state. Flow is disabled.|OSDU|Workbook Authoring/WellboreOpeningStateType.1.0.0.xlsx; commit SHA 37feffe7.|2022-09-11T16:32:56+02:00|
-|Open|Open|Open|OPEN|The WellboreOpening is in Open state. Flow is enabled.|OSDU|Workbook Authoring/WellboreOpeningStateType.1.0.0.xlsx; commit SHA 37feffe7.|2022-09-11T16:32:56+02:00|
-|Squeezed|Squeezed|Squeeze|SQUEEZED|The WellboreOpening undergoes careful application of pump pressure to force a treatment fluid or slurry into a planned treatment zone. In most cases, a squeeze treatment will be performed at downhole injection pressure below that of the formation fracture pressure.|OSDU|Workbook Authoring/WellboreOpeningStateType.1.0.0.xlsx; commit SHA 37feffe7.|2022-09-11T16:32:56+02:00|
+|Closed|Closed|Closed|CLOSED|The WellboreOpening is in Closed state. Flow is disabled.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|Open|Open|Open|OPEN|The WellboreOpening is in Open state. Flow is enabled.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
+|Squeezed|Squeezed|Squeeze|SQUEEZED|The WellboreOpening undergoes careful application of pump pressure to force a treatment fluid or slurry into a planned treatment zone. In most cases, a squeeze treatment will be performed at downhole injection pressure below that of the formation fracture pressure.|OSDU|Workbook Published/WellboreOpeningStateType.1.0.0.xlsx; commit SHA c28000e6.|2022-09-14T11:28:34+02:00|
 
 
  
