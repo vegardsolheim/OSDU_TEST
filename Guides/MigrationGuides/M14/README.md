@@ -9,6 +9,7 @@ superseding values indicated. If operators want to migrate to the PPDM reference
 is presented in the individual migration pages:
 
 1. [SeismicProcessingStageType:1.0.1 Migration](SeismicProcessingStageType.1.0.0.md)
+2. [VerticalMeasurementType:1.0.2](VerticalMeasurementType.1.0.1.md) (Schema description changed, no value changes)
 
 # ConnectedSourceRegistryEntry:1.1.0
 
