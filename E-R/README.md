@@ -13,6 +13,7 @@
 
 * [AbstractAccessControlList.1.0.0](abstract/AbstractAccessControlList.1.0.0.md) &mdash; _The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._
 * [AbstractActivityParameter.1.0.0](abstract/AbstractActivityParameter.1.0.0.md) &mdash; _General parameter value used in one instance of activity.[Without inheritance, combined specializations.]_
+* [AbstractActivityState.1.0.0](abstract/AbstractActivityState.1.0.0.md) &mdash; _One step/interval in an Activity's or ProjectActivity's state._
 * [AbstractAliasNames.1.0.0](abstract/AbstractAliasNames.1.0.0.md) &mdash; _A list of alternative names for an object.  The preferred name is in a separate, scalar property.  It may or may not be repeated in the alias list, though a best practice is to include it if the list is present, but to omit the list if there are no other names.  Note that the abstract entity is an array so the $ref to it is a simple property reference._
 * [AbstractAnyCrsFeatureCollection.1.1.0](abstract/AbstractAnyCrsFeatureCollection.1.1.0.md) &mdash; _A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on https://geojson.org/schema/FeatureCollection.json. Attention: the coordinate order is fixed: Longitude/Easting/Westing/X first, followed by Latitude/Northing/Southing/Y, optionally height as third coordinate._
 * [AbstractBinGrid.1.0.0](abstract/AbstractBinGrid.1.0.0.md) &mdash; _The shared properties for a bin grid._
@@ -168,7 +169,7 @@
 * [ActivityLevel.1.0.0](reference-data/ActivityLevel.1.0.0.md) &mdash; _Proposed reference values: L1, L2, L3, L4, L5, L6_
 * [ActivityOutcome.1.0.0](reference-data/ActivityOutcome.1.0.0.md) &mdash; _Possible outcomes from a drilling activity_
 * [ActivityOutcomeDetail.1.0.0](reference-data/ActivityOutcomeDetail.1.0.0.md) &mdash; _Detailed outcomes from a drilling activity_
-* [ActivityStatus.1.0.0](reference-data/ActivityStatus.1.0.0.md) &mdash; _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle._
+* [ActivityStatus.1.0.0](reference-data/ActivityStatus.1.0.0.md) &mdash; _Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle._
 * [ActivityType.1.0.0](reference-data/ActivityType.1.0.0.md) &mdash; _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._
 * [ActualIndicatorType.1.0.0](reference-data/ActualIndicatorType.1.0.0.md) &mdash; _~~DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.~~_
 * [AdditiveType.1.0.0](reference-data/AdditiveType.1.0.0.md) &mdash; _Items added to cement slurry or cement spacers, washes and fluids_

@@ -31,23 +31,6 @@
         }
       ]
     },
-    "ActivityStatusID": {
-      "type": "string",
-      "title": "Activity Status ID",
-      "description": "The relationship to a ActivityStatus reference value record indicating the status, e.g., Planned, InProgress, Completed, etc.",
-      "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-      "x-osdu-relationship": [
-        {
-          "GroupType": "reference-data",
-          "EntityType": "ActivityStatus"
-        }
-      ]
-    },
-    "RetrospectiveDone": {
-      "type": "boolean",
-      "title": "Retrospective Done",
-      "description": "Boolean indicator whether a Retrospective after completing/abandoning the project or activity was done."
-    },
     "Parameters": {
       "type": "array",
       "title": "Parameters",
@@ -58,6 +41,22 @@
       "items": {
         "$ref": "../abstract/AbstractActivityParameter.1.0.0.json"
       }
+    },
+    "ActivityStates": {
+      "type": "array",
+      "title": "Activity States",
+      "description": "The (non-overlapping) historical activity states and effective start and termination dates. The last state is replicated in the single LastActivityState for simpler queries.",
+      "x-osdu-indexing": {
+        "type": "flattened"
+      },
+      "items": {
+        "$ref": "../abstract/AbstractActivityState.1.0.0.json"
+      }
+    },
+    "LastActivityState": {
+      "$ref": "../abstract/AbstractActivityState.1.0.0.json",
+      "title": "Last Activity State",
+      "description": "The current or last state this activity transitioned to. It is a copy of the last element in ActivityStates[]."
     }
   },
   "x-osdu-inheriting-from-kind": []

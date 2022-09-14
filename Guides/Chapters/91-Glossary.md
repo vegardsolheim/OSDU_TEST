@@ -42,7 +42,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.0.0.md)
 <a name="Activity-Status"></a>
 * **Activity Status**<br>
-  (OSDU entity type **ActivityStatus** in group-type reference-data) Description: _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle._<br>
+  (OSDU entity type **ActivityStatus** in group-type reference-data) Description: _Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ActivityStatus](../../E-R/reference-data/ActivityStatus.1.0.0.md)
 <a name="Activity-Template"></a>
 * **Activity Template**<br>

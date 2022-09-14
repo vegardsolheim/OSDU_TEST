@@ -39,6 +39,10 @@ abstract class "AbstractProjectActivity" <<abstract>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractActivityState" <<abstract>>
+   class "ActivityStatus" <<reference-data>>
+   "AbstractActivityState" --> "1" "ActivityStatus" : "ActivityStatusID"
+   "ActivityStatus" *-- "1" "AbstractReferenceType" : "allOf"
    class "ActivityTemplate" <<master-data>>
    "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
    abstract class "AbstractMaster" <<abstract>>
@@ -155,10 +159,9 @@ abstract class "AbstractProjectActivity" <<abstract>>
    "ActivityTemplate" --> "*" "UnitQuantity" : "Parameters[].UnitQuantityID"
    class "master-data/AnyObject" <<master-data>>
    "AbstractProjectActivity" --> "1" "master-data/AnyObject" : "ParentProjectID"
-   class "ActivityStatus" <<reference-data>>
-   "AbstractProjectActivity" --> "1" "ActivityStatus" : "ActivityStatusID"
-   "ActivityStatus" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractProjectActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
+   "AbstractProjectActivity" *-- "*" "AbstractActivityState" : "ActivityStates[]"
+   "AbstractProjectActivity" *-- "1" "AbstractActivityState" : "LastActivityState"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

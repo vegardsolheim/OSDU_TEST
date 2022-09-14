@@ -14,9 +14,11 @@ is presented in the individual migration pages:
 # Activity:1.1.0
 
 [AbstractProjectActivity](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) and
-[AbstractWPCActivity](../../../E-R/abstract/AbstractWPCActivity.1.1.0.md) are extended by a new `ActivityStatusID`
-property, which indicates the status. The reference values are documented with
-[reference-data--ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md) (`FIXED` governance). the
+[AbstractWPCActivity](../../../E-R/abstract/AbstractWPCActivity.1.1.0.md) are extended by new `ActivityStates[]` and
+`LastActiityState` ([AbstractActivityState](../../../E-R/abstract/AbstractActivityState.1.0.0.md) properties. 
+The fragment contains an effective time interval and a reference to 
+[reference-data--ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md), the activity lifecycle status. 
+The reference values are documented with (`OPEN` governance). the
 concrete, generic [Activity](../../../E-R/work-product-component/Activity.1.1.0.md) is upgraded to version 1.1.0 to
 include the revised AbstractWPCActivity. The update of the current AbstractProjectActivity consumers is deferred until
 changes to Coring, SeismicAcquisitionSurvey, SeismicProcessingProject, Seismic2DInterpretationSet and

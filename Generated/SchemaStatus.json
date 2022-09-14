@@ -1,6 +1,7 @@
 {
   "osdu:wks:AbstractAccessControlList:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractActivityParameter:1.0.0": "PUBLISHED",
+  "osdu:wks:AbstractActivityState:1.0.0": "DEVELOPMENT",
   "osdu:wks:AbstractAliasNames:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractAnyCrsFeatureCollection:1.0.0": "PUBLISHED",
   "osdu:wks:AbstractAnyCrsFeatureCollection:1.1.0": "PUBLISHED",

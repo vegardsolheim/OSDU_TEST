@@ -39,6 +39,10 @@ abstract class "AbstractWPCActivity" <<abstract>>
    class "UnitQuantity" <<reference-data>>
    "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
    "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
+   abstract class "AbstractActivityState" <<abstract>>
+   class "ActivityStatus" <<reference-data>>
+   "AbstractActivityState" --> "1" "ActivityStatus" : "ActivityStatusID"
+   "ActivityStatus" *-- "1" "AbstractReferenceType" : "allOf"
    class "ActivityTemplate" <<master-data>>
    "AbstractWPCActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
    abstract class "AbstractMaster" <<abstract>>
@@ -157,11 +161,10 @@ abstract class "AbstractWPCActivity" <<abstract>>
    "AbstractWPCActivity" --> "1" "master-data/AnyObject" : "ParentProjectID"
    class "work-product-component/AnyObject" <<work-product-component>>
    "AbstractWPCActivity" --> "1" "work-product-component/AnyObject" : "ParentActivityID"
-   class "ActivityStatus" <<reference-data>>
-   "AbstractWPCActivity" --> "1" "ActivityStatus" : "ActivityStatusID"
-   "ActivityStatus" *-- "1" "AbstractReferenceType" : "allOf"
    "AbstractWPCActivity" *-- "*" "AbstractActivityParameter" : "Parameters[]"
    "AbstractWPCActivity" --> "*" "work-product-component/AnyObject" : "PriorActivityIDs[]"
+   "AbstractWPCActivity" *-- "*" "AbstractActivityState" : "ActivityStates[]"
+   "AbstractWPCActivity" *-- "1" "AbstractActivityState" : "LastActivityState"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

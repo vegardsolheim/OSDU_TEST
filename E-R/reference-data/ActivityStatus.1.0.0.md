@@ -4,11 +4,11 @@
 [[_TOC_]]
 
 # ActivityStatus [Status: Accepted]
-Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a FIXED value list. State transitions follow the activity's life cycle.
+Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--ActivityStatus:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Reference value type, governance model: FIXED
+* Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook ActivityStatus.1.0.0.xlsx](../../Proposals/reference-data/ActivityStatus.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityStatus.1.0.0.json](../../Authoring/reference-data/ActivityStatus.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityStatus.1.0.0.json](../../Generated/reference-data/ActivityStatus.1.0.0.json)
@@ -99,17 +99,17 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 # Reference Values for ActivityStatus.1.0.0
 
 * Status: Authoring
-* Governance: FIXED
+* Governance: OPEN
 * The table below shows all 5 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--ActivityStatus:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|Abandoned|Abandoned|Abandoned|The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is unsuccessfully completed, the final state. The activity or project is ready for evaluation or retrospective.|-|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.|2022-09-01T16:52:36+02:00|
-|Completed|Completed|Completed|The ongoing (InProgress) activity transitioned into the finished, completed state. This is the final ActivityStatus for a successful completion. The activity or project is ready for evaluation or retrospective.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.|2022-09-01T16:52:36+02:00|
-|InProgress|InProgress|In Progress|A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.|2022-09-01T16:52:36+02:00|
+|Aborted|Aborted|Aborted|The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is unsuccessfully finished, the final state.|-|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.|2022-09-13T17:31:55+02:00|
+|InProgress|InProgress|In Progress|A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.|2022-09-13T17:31:55+02:00|
 |Planned|Planned|Planned|The activity is in planned state, the first of all states in the activity life cycle.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 11b26f8c.|2022-08-24T12:03:37+02:00|
-|Suspended|Suspended|Suspended|The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Abandoned (abort).|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 431a3a21.|2022-09-01T16:52:36+02:00|
+|SuccessfullyFinished|SuccessfullyFinished|Successfully Finished|The ongoing (InProgress) activity transitioned into the successfully finished, completed state. This is the final ActivityStatus for a successful completion.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.|2022-09-13T17:31:55+02:00|
+|Suspended|Suspended|Suspended|The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.|OSDU|Workbook Authoring/ActivityStatus.1.0.0.xlsx; commit SHA 1e0903e9.|2022-09-13T17:31:55+02:00|
 
 
  
@@ -120,8 +120,7 @@ Workflow status for the state of the Activity, e.g., Planned, InProgress, Comple
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ActivityStatusID | one |  |
-| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ActivityStatusID | one |  |
+| Referred to by | [AbstractActivityState.1.0.0](../abstract/AbstractActivityState.1.0.0.md) | ActivityStatusID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

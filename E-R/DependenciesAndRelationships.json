@@ -107,6 +107,22 @@
       }
     ]
   },
+  "AbstractActivityState.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractActivityState",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractActivityState:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ActivityStatusID",
+        "targetEntity": "ActivityStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractAliasNames.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractAliasNames",
@@ -1370,7 +1386,8 @@
   },
   "AbstractProjectActivity.1.1.0": {
     "dependencies": [
-      "AbstractActivityParameter.1.0.0"
+      "AbstractActivityParameter.1.0.0",
+      "AbstractActivityState.1.0.0"
     ],
     "entity_name": "AbstractProjectActivity",
     "group": "abstract",
@@ -1392,16 +1409,23 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "ActivityStatusID",
-        "targetEntity": "ActivityStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "Parameters[]",
         "targetEntity": "AbstractActivityParameter.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "ActivityStates[]",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LastActivityState",
+        "targetEntity": "AbstractActivityState.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
@@ -2046,7 +2070,8 @@
   },
   "AbstractWPCActivity.1.1.0": {
     "dependencies": [
-      "AbstractActivityParameter.1.0.0"
+      "AbstractActivityParameter.1.0.0",
+      "AbstractActivityState.1.0.0"
     ],
     "entity_name": "AbstractWPCActivity",
     "group": "abstract",
@@ -2075,13 +2100,6 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "ActivityStatusID",
-        "targetEntity": "ActivityStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
         "cardinality": "*",
         "name": "Parameters[]",
         "targetEntity": "AbstractActivityParameter.1.0.0",
@@ -2094,6 +2112,20 @@
         "targetEntity": "AnyObject",
         "targetGroup": "work-product-component",
         "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ActivityStates[]",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LastActivityState",
+        "targetEntity": "AbstractActivityState.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
       }
     ],
     "superseded_by_latest": "AbstractWPCActivity.1.1.0"
