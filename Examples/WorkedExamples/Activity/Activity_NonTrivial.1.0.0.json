@@ -46,8 +46,32 @@
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:NonTrivialExample-778a069c-df38-4c48-bc19-304fd50634d4:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
+    "ActivityStates": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-07-21T10:09:02.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
+        "Remark": "Rather long planning phase."
+      },
+      {
+        "EffectiveDateTime": "2020-07-21T10:09:02.00Z",
+        "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:InProgress:",
+        "Remark": "Example Remark"
+      },
+      {
+        "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
+        "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+        "Remark": "Success"
+      }
+    ],
+    "LastActivityState": {
+      "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
+      "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "Remark": "Success"
+    },
     "Parameters": [
       {
         "Title": "Horizon Above Contact",

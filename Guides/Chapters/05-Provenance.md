@@ -144,16 +144,16 @@ workflows. This is achieved by [ActivityTemplateArcs](../../E-R/master-data/Acti
 ActivityTemplates to inputs of succeeding ActivityTemplates.
 
 The flexibility and power of the OSDU Activity model may be hard to grasp at the beginning. The schema documentation
-delivers [WorkedExamples](../../Examples/WorkedExamples/Activity/README.md)
-, which show simple examples. The [Activity](../../E-R/work-product-component/Activity.1.1.0.md)
+delivers [WorkedExamples for Activity](../../Examples/WorkedExamples/Activity/README.md), which show simple examples. 
+More complex workflows are demonstrated in the 
+[WorkedExamples for Seismic Well-Tie](../../Examples/WorkedExamples/SeismicWellTie/README.md) 
+The [Activity](../../E-R/work-product-component/Activity.1.1.0.md)
 documentation may lead to more worked examples in different domains.
 
-From Milestone 14 on, activities can indicate the state vie the `ActivityStatusID`. The following diagram shows the expected state transitions:
+From Milestone 14 on, activities can record a sequence of `data.ActivityStates[]`, each referring to a 
+`ActivityStatusID`. The following diagram shows the expected state transitions:
 
 ![ActivityStatusStates](Illustrations/05/ActivityStatusStates.png)
-
-After the final state `Completed` or `Abandoned` is reached, a retrospective can be carried out and lessons learned can
-be recorded. Once the evaluation of the activity or project is finished, the flag `RetrospectiveDone` is set to `true`.
 
 ## 5.5 System Properties
 

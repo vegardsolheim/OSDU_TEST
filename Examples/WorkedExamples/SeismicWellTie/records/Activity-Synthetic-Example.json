@@ -37,11 +37,15 @@
     "IsDiscoverable": true,
     "Name": "Calculate Synthetic",
     "Description": "Example activity record demonstrating calculation of a synthetic trace",
-    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "CreationDateTime": "2021-04-04T09:15:28.33Z",
     "LineageAssertions": [],
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:GenerateSynthetics-example1:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
+    "LastActivityState": {
+      "EffectiveDateTime": "2021-04-04T09:15:32.13Z",
+      "TerminationDateTime": "2021-04-04T09:12:32.13Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "Remark": "Success"
+    },
     "Parameters": [
       {
         "Title": "Log with Reflection Coefficients Curve",

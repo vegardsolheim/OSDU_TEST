@@ -37,11 +37,15 @@
     "IsDiscoverable": true,
     "Name": "Calculate Impedance and RC Activity",
     "Description": "Example activity record demonstrating calculation of impedance and rcs'.",
-    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "CreationDateTime": "2021-04-04T09:12:01.25Z",
     "LineageAssertions": [],
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:Compute-Impedance-RC-example1:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
+    "LastActivityState": {
+      "EffectiveDateTime": "2021-04-04T09:12:05.28Z",
+      "TerminationDateTime": "2021-04-04T09:12:05.28Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "Remark": "Success"
+    },
     "Parameters": [
       {
         "Title": "WellLog with Sonic Curve",

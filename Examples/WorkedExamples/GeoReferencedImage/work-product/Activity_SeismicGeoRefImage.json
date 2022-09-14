@@ -35,8 +35,6 @@
     "Name": "Seismic Image Extraction",
     "CreationDateTime": "2021-09-14T09:08:15.55Z",
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:SeismicGeoRefImage-0001:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Seismic Volume",

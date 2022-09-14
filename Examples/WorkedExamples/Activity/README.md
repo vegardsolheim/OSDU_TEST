@@ -30,41 +30,10 @@ The example record below reflects this case.
 <details>
 <summary markdown="span">Simple Activity Example Record</summary>
 
-<OsduImportJSON>[Simple Activity Example, full Activity record](Activity_Simple.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[Simple Activity Example, full Activity record](Activity_Simple.1.0.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
-  "id": "namespace:work-product-component--Activity:SimpleExample-d3ff5ea3-3070-51ec-aba2-d67370b1ed2b",
-  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
-  "version": 1562066009929332,
-  "acl": {
-    "owners": [
-      "someone@company.com"
-    ],
-    "viewers": [
-      "someone@company.com"
-    ]
-  },
-  "legal": {
-    "legaltags": [
-      "Example legaltags"
-    ],
-    "otherRelevantDataCountries": [
-      "US"
-    ],
-    "status": "compliant"
-  },
-  "tags": {
-    "NameOfKey": "String value"
-  },
-  "createTime": "2020-12-16T11:46:20.163Z",
-  "createUser": "some-user@some-company-cloud.com",
-  "modifyTime": "2020-12-16T11:52:24.477Z",
-  "modifyUser": "some-user@some-company-cloud.com",
-  "ancestry": {
-    "parents": []
-  },
-  "meta": [],
   "data": {
     "Source": "Made-up Example",
     "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
@@ -81,8 +50,6 @@ The example record below reflects this case.
     ],
     "ActivityTemplateID": "namespace:master-data--ActivityTemplate:SimpleExample-44d649a3-8d8b-532c-8b77-b10f589a876b:",
     "ParentActivityID": "namespace:work-product-component--AnyActivity:AnyActivity-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
     "Parameters": [
       {
         "Title": "Horizon Above Contact",
@@ -1295,14 +1262,55 @@ instances can be linked - even in a non-linear way by of pairs **without** shari
 
 # ActivityStatus 
 
-From milestone 14 on, activity carry a new `ActivityStateID` property, which indicates the current status of the
-activity. The [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md) is a `FIXED` reference value list
-with pre-defined values. The following state transitions are possible:
+From milestone 14 on, activity carry a new `ActivityStates[]` array property, which indicates the historical record of
+activity states with the effective time intervals and potential remarks.
+
+<details>
+
+<summary markdown="span">ActivityStates array and LastActivityState</summary>
+
+<OsduImportJSON>[Full Activity record](Activity_NonTrivial.1.0.0.json#only.data.ActivityStates|LastActivityState)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ActivityStates": [
+      {
+        "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
+        "TerminationDateTime": "2020-07-21T10:09:02.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Planned:",
+        "Remark": "Rather long planning phase."
+      },
+      {
+        "EffectiveDateTime": "2020-07-21T10:09:02.00Z",
+        "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:InProgress:",
+        "Remark": "Example Remark"
+      },
+      {
+        "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
+        "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+        "Remark": "Success"
+      }
+    ],
+    "LastActivityState": {
+      "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
+      "TerminationDateTime": "2020-07-25T14:07:45.00Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "Remark": "Success"
+    }
+  }
+}
+```
+
+</details>
+
+[ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md) is a `OPEN` reference value list
+with pre-defined values. The following state transitions are possible according to the OSDU set of values:
 
 ![ActivityStatusStates](../../../Guides/Chapters/Illustrations/05/ActivityStatusStates.png)
 
-After the final state `Completed` or `Abandoned` is reached, a retrospective can be carried out and lessons learned can
-be recorded. Once the evaluation of the activity or project is finished, the flag `RetrospectiveDone` is set to `true`.
 
 [Back to TOC](#TOC)
 

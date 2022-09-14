@@ -16,22 +16,19 @@ state ActivityStatus {
 
     state Planned <<Happy>>
     state InProgress <<Happy>>
-    state Completed <<Happy>>
+    state SuccessfullyFinished <<Happy>>
     state Suspended <<Suspended>>
-    state Abandoned <<Exception>>
+    state Aborted <<Exception>>
     state Finished <<join>>
     Planned -[#green,bold]-> InProgress : Starting
-    Planned -[#red]-> Abandoned : Never\nstarting
+    Planned -[#red]-> Aborted : Never\nstarting
     InProgress -[#green,dotted]-> Suspended : Temporarily\nstopped
     InProgress <-[#green,dotted]- Suspended : Continue
-    InProgress -[#red]-> Abandoned : Permanently\nstopped
-    Suspended -[#red]-> Abandoned : Permanently\nstopped
-    InProgress -[#green,bold]-> Completed : Successfully\nfinished
-    Completed --> Finished
-    Abandoned --> Finished
+    InProgress -[#red]-> Aborted : Permanently\nstopped
+    Suspended -[#red]-> Aborted : Permanently\nstopped
+    InProgress -[#green,bold]-> SuccessfullyFinished : Successfully\nfinished
+    SuccessfullyFinished --> Finished
+    Aborted --> Finished
 }
-state ActivityEvaluation <<Evaluation>>
-Finished --> ActivityEvaluation : The final state is recorded in ActivityStateID.
-ActivityEvaluation --> [*] : Once the evaluation is finished, the RetrospectiveDone\n flag is set on the Activity or Project record.
 
 @enduml

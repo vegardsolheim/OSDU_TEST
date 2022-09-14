@@ -37,10 +37,14 @@
     "IsDiscoverable": true,
     "Name": "Calculate 40 Hz Ricker Wavelet",
     "Description": "Example activity record demonstrating calculation of a Ricker Wavelet",
-    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "CreationDateTime": "2021-04-04T09:13:14.01Z",
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:GenerateWavelet:",
-    "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
-    "RetrospectiveDone": true,
+    "LastActivityState": {
+      "EffectiveDateTime": "2021-04-04T09:13:15.55Z",
+      "TerminationDateTime": "2021-04-04T09:13:15.55Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "Remark": "Success"
+    },
     "Parameters": [
       {
         "Title": "Wavelet Type",
