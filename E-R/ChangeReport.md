@@ -893,3 +893,28 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
 4. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+5. **WellCompletions**<br>
+   _PerforationIntervals_ (M13) are now 'connected' to the surrounding reservoir via **_WellboreOpening_** and
+   inside the wellbore to the **_IsolatedInterval_**. The usage of the new types is explained in
+   the [WorkedExamples/WellCompletions](../Examples/WorkedExamples/WellCompletions/README.md). The new types are:
+    1. [`osdu:wks:master-data--IsolatedInterval:1.0.0`](../E-R/master-data/IsolatedInterval.1.0.0.md) _An isolated
+       interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be
+       capable of isolating a fluid flow for continuous measurement._
+   2. [`osdu:wks:master-data--WellboreOpening:1.0.0`](../E-R/master-data/WellboreOpening.1.0.0.md) _A measured depth
+      range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for
+      the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically
+      aligned, regardless of type._
+   3. **_Experimental, preliminary_** [`osdu:wks:master-data--Reservoir:0.0.0`](../E-R/master-data/Reservoir.0.0.0.md)
+      for the purpose of defining a "Reservoir" relationship target for `WellboreOpening`. This version 0.0.0 is
+      expected to undergo potentially breaking changes until the first revision is published (Schema status 
+      DEVELOPMENT).
+   4. **_Experimental, preliminary_** [`osdu:wks:master-data--ReservoirSegment:0.0.0`](../E-R/master-data/ReservoirSegment.0.0.0.md)
+      for the purpose of defining a "ReservoirSegment" relationship target for `WellboreOpening`. This version 0.0.0 is
+      expected to undergo potentially breaking changes until the first revision is published (Schema status 
+      DEVELOPMENT).
+   5. [`osdu:wks:reference-data--IsolatedIntervalType:1.0.0`](../E-R/reference-data/IsolatedIntervalType.1.0.0.md)
+      _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString,
+      CaseHole.ProductionLiner and OpenHole._
+   6. [`osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`](../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
+      _Wellbore Opening State Type describes a major phase that is significant to regulators and/or business
+      stakeholders._

@@ -898,3 +898,518 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
 [Back to TOC](#TOC)
 
 ---
+
+## WellboreOpening
+
+TODO:
+* It would be good to have the WellboreOpening/IsolatedInterval identifying picture here.
+* A conceptual data model picture should be added here
+* IsolatedInterval example record is missing (with `id: IsolatedInterval:11000091175501.1`)
+
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.B.1 Record, Zone B, No. 1</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[0].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone B Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.B.1",
+      "Description": "Reservoir X Zone B Stage #1",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T10:45:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone B Perforation Stage #1"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5534.25,
+      "MeasuredDepthBase": 5534.56,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.1:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.B.2 Record, Zone B, No. 2</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[1].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone B Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.B.2",
+      "Description": "Reservoir X Zone B Stage #2",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T11:00:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone B Perforation Stage #2"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5518.71,
+      "MeasuredDepthBase": 5519.01,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.B.2:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.B.3 Record, Zone B, No. 3</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[2].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone B Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.B.3",
+      "Description": "Reservoir X Zone B Stage #3",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T11:15:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone B Perforation Stage #3"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5502.86,
+      "MeasuredDepthBase": 5503.16,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.B.3:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.B.4 Record, Zone B, No. 4</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[3].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone B Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.B.4",
+      "Description": "Reservoir X Zone B Stage #4",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T11:30:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone B Perforation Stage #4"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5487.31,
+      "MeasuredDepthBase": 5487.62,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.B.4:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.A.1 Record, Zone A, No. 1</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[4].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone A Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.A.1",
+      "Description": "Reservoir X Zone A Stage #1",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T16:45:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone A Perforation Stage #1"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5471.46,
+      "MeasuredDepthBase": 5471.77,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.A.1:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.A.2 Record, Zone A, No. 2</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[5].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone A Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.A.2",
+      "Description": "Reservoir X Zone A Stage #2",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T17:00:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone A Perforation Stage #2"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5455.92,
+      "MeasuredDepthBase": 5456.23,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.A.2:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.A.3 Record, Zone A, No. 3</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[6].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone A Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.A.3",
+      "Description": "Reservoir X Zone A Stage #3",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T17:15:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone A Perforation Stage #3"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5440.07,
+      "MeasuredDepthBase": 5440.38,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.A.3:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+<details>
+
+<summary markdown="span">WellboreOpening:11000091175501.A.4 Record, Zone A, No. 4</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[7].data)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
+      "ResourceHostRegionIDs": [
+        "partition-id:reference-data--OSDURegion:AWSEastUSA:"
+      ],
+      "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+      "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+      "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
+      "Source": "Example Data Source",
+      "ExistenceKind": "partition-id:reference-data--ExistenceKind:ACTUAL:",
+      "GeoContexts": [
+        {
+          "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+          "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
+        }
+      ],
+      "VersionCreationReason": "Reservoir X Zone A Perforation",
+      "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
+      "WellboreID": "partition-id:master-data--Wellbore:11000091175501:",
+      "Name": "X.A.4",
+      "Description": "Reservoir X Zone A Stage #4",
+      "WellboreOpeningStates": [
+        {
+          "EffectiveDateTime": "2022-08-14T17:30:00.000",
+          "WellboreOpeningStateTypeID": "partition-id:reference-data--WellboreOpeningStateType:Open:",
+          "Remark": "Zone A Perforation Stage #4"
+        }
+      ],
+      "VerticalMeasurement": {
+        "EffectiveDateTime": "2022-06-08T10:00:00.00Z",
+        "VerticalMeasurement": 954.1,
+        "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DrillFloor:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
+        "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
+        "VerticalCRSID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:"
+      },
+      "IsGravelPack": false,
+      "MeasuredDepthTop": 5424.22,
+      "MeasuredDepthBase": 5424.53,
+      "PerforationIntervalID": "partition-id:master-data--PerforationInterval:11000091175501.A.4:",
+      "IsolatedIntervalIDs": [
+        "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+      ],
+      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
+      ],
+      "ExtensionProperties": {}
+    }
+  }
+}
+```
+</details>
+
+
+[Back to TOC](#TOC)
+
+---
+
+## IsolatedInterval
+
+[Back to TOC](#TOC)
+
+---
