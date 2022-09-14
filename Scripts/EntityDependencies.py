@@ -50,7 +50,7 @@ class EntityDependencies(object):
     @staticmethod
     def __find_orphaned_types() -> dict:
         prefix = f'^{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:'
-        has_semver = re.compile('^.+\\.[0-9]+\\.[0-9]+\\.[0-9]+$')
+        has_semver = re.compile('^.+\\.\\d+\\.\\d+\\.\\d+$')  # in the schema we use [0-9] but this is same as \d
         wild_card_sem_ver = ':[0-9]+.[0-9]+.[0-9]+$'
         e_dep = EntityDependencies()
         used_by = {}
@@ -103,7 +103,7 @@ class EntityDependencies(object):
         for kind in kinds_to_test:
             for pattern in to_match:
                 match = re.compile(pattern)
-                if matches := match.search(kind):
+                if _ := match.search(kind):
                     kinds_not_orphaned.append(kind)
                     break
         hot_candidates = []
@@ -154,8 +154,9 @@ class EntityDependencies(object):
                                     entity + Constants.JSON_EXTENSION)
                 if os.path.isfile(path):
                     js = Utility.load_json(path)
+                    experimental = EntityDependencies.__is_experimental(js)
                     status = js.get(Constants.OSDU_REVIEW_STATUS, accepted)  # json only means accepted
-                    if status != accepted:
+                    if status != accepted and not experimental:
                         issues.append(f'Review status warning: {status} for {gt}/{entity}')
                     msg = EntityDependencies.__check_description(js)
                     if msg is not None:
@@ -170,6 +171,13 @@ class EntityDependencies(object):
         if issues:
             Logger.log_error_or_warning('\nReport of all entities with Review Status issues:\n')
             Logger.log_error_or_warning('\n'.join(sorted(issues)))
+
+    @staticmethod
+    def __is_experimental(schema: dict) -> bool:
+        if kind := schema.get(Constants.X_SCHEMA_SOURCE):
+            major = kind.split(':')[-1].split('.')[0]
+            return major == '0'
+        return False
 
     @staticmethod
     def __check_description(js: dict) -> Union[str, None]:
@@ -233,15 +241,42 @@ class EntityDependencies(object):
         dtd = 'domain to be defined'
         for en in sorted(masters, key=str.casefold):
             key = f'master-data--{en}'
-            result[key] =dtd
+            result[key] = dtd
         for en in sorted(wpc, key=str.casefold):
             key = f'work-product-component--{en}'
             result[key] = dtd
         print(json.dumps(result, indent=2))
 
+    @staticmethod
+    def __find_latest_version_for_name(entity_name: str) -> Union[str, None]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        candidates = []
+        for name_version in EntityDependencies.ENTITY_DEPENDENCIES.keys():
+            if name_version.startswith(entity_name):
+                candidates.append(name_version)
+        for candidate in candidates:
+            if Constants.SUPERSEDED_BY_LATEST in EntityDependencies.ENTITY_DEPENDENCIES[candidate]:
+                superseded = EntityDependencies.ENTITY_DEPENDENCIES[candidate][Constants.SUPERSEDED_BY_LATEST]
+                return EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND)
+            else:
+                return EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
+        return None
+
+    @staticmethod
+    def determine_kind_from_json_record(record: dict) -> Union[str, None]:
+        if kind := record.get(Constants.SYS_KIND):
+            return kind
+        if r_type := record.get(Constants.TYPE):
+            if r_type == 'FeatureCollection':
+                return EntityDependencies.__find_latest_version_for_name('GeoJsonWithOsduProperties')
+            elif r_type == 'AnyCrsFeatureCollection':
+                return EntityDependencies.__find_latest_version_for_name('AnyCrsGeoJsonWithOsduProperties')
+        return None
+
 
 if __name__ == '__main__':
     EntityDependencies.domain_association()
-    # EntityDependencies.multi_target_relationships()
-    # EntityDependencies.report_orphans()
-    # EntityDependencies.report_non_approved_schemas()
+    # test EntityDependencies.multi_target_relationships()
+    # test EntityDependencies.report_orphans()
+    # test EntityDependencies.report_non_approved_schemas()

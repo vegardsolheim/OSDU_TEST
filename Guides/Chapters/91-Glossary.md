@@ -560,6 +560,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Existence Kind**<br>
   (OSDU entity type **ExistenceKind** in group-type reference-data) Description: _ExistenceKind describes at which stage the instance is in the cradle-to-grave span of its existence. Typical values are: "Proposed", "Planned", "Active", "Inactive", "Marked for Disposal"._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ExistenceKind](../../E-R/reference-data/ExistenceKind.1.0.0.md)
+<a name="Experimental-Schemas"></a>
+* **Experimental Schemas**<br>
+  (OSDU Data Definition) In rare cases, OSDU publishes schemas in experimental state. The major semantic version number is in these cases "0". The schema state will remain as `DEVELOPMENT`, allowing in-place updates.<br>
+    &rarr; _Schema Usage Guide:_ [6.1.2 Record `kind`](06-LifecycleProperties.md#612-record-kind)
 <a name="External-Catalog-Namespace"></a>
 * **External Catalog Namespace**<br>
   (OSDU entity type **ExternalCatalogNamespace** in group-type reference-data) Description: _A namespace for a group of catalog records. This is used in conjunction with external catalogs to group records of a particular kind belonging together to achieve unique code and name look-ups._<br>
@@ -1098,7 +1102,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Marker-Marker-Set"></a>
 * **Marker, Marker Set**<br>
   (OSDU) Interpretations and representations of intersections of boundary features with the wellbore path (trajectory).<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.2.1.md)
 <a name="Massive-Margin-Inversion"></a>
 * **Massive Margin Inversion**<br>
   (BasinType) Redeposition of passive margin basin sediments on margins of uplift caused by later reverse movement on one or more continental margin extension faults. Massive Margin Inversion is represented as BasinType in OSDU.<br>
@@ -2264,8 +2268,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--VerticalMeasurementSource](../../E-R/reference-data/VerticalMeasurementSource.1.0.0.md)
 <a name="Vertical-Measurement-Type"></a>
 * **Vertical Measurement Type**<br>
-  (OSDU entity type **VerticalMeasurementType** in group-type reference-data) Description: _The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VerticalMeasurementType](../../E-R/reference-data/VerticalMeasurementType.1.0.1.md)
+  (OSDU entity type **VerticalMeasurementType** in group-type reference-data) Description: _A horizontal plane of reference for well depth and elevation measurements._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VerticalMeasurementType](../../E-R/reference-data/VerticalMeasurementType.1.0.2.md)
 <a name="Village"></a>
 * **Village**<br>
   (GeoPoliticalEntityType) Area governed by a Village-like related system. Village is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -2381,7 +2385,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore-Marker-Set"></a>
 * **Wellbore Marker Set**<br>
   (OSDU entity type **WellboreMarkerSet** in group-type work-product-component) Description: _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.2.1.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
   (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>

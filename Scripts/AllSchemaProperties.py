@@ -44,6 +44,10 @@ class AllSchemaProperties(object):
         if all_of := schema.get(Constants.ONE_OF):
             for one in all_of:
                 self.__traverse_dict(one, prefix)
+        if all_of := schema.get('anyOf'):
+            for one in all_of:
+                self.__traverse_dict(one, prefix)
+
 
     def scan_record(self, record: dict, path: str):
         self.suspicious_properties = []
@@ -64,6 +68,8 @@ class AllSchemaProperties(object):
                                                                                                            bool):
             if prefix in self.all_properties or \
                     '.tags.' in prefix or \
+                    'data.ExpectedResults' in prefix or \
+                    'data.JoltConfigurations' in prefix or \
                     'data.ExtensionProperties' in prefix or \
                     'Wgs84Coordinates.features[].properties' in prefix or \
                     'AsIngestedCoordinates.features[].properties' in prefix:
