@@ -1228,6 +1228,7 @@ bhvt
 bhy
 biblio
 bibliography
+bicone
 bicubic
 bidimensional
 bif
@@ -1455,6 +1456,7 @@ bupr
 buqc
 burdigalian
 burkina
+burrfree
 burundi
 butanes
 bv
@@ -2307,6 +2309,7 @@ conll
 connate
 connectkillchokelines
 connectorinstallationrunotheractivities
+connex
 const
 constructaccessroadandlocation
 constructandlinereservepits
@@ -3066,6 +3069,7 @@ demobilise
 demobilising
 demodulation
 demultiple
+demultiplex
 demx
 denb
 denfdi
@@ -3241,6 +3245,7 @@ differencing
 differental
 diffpres
 diffpress
+diffractions
 diffusivity
 difp
 difv
@@ -3249,6 +3254,7 @@ dihv
 diin
 dimater
 dimensionless
+dinotropyridine
 diof
 dioritoid
 diou
@@ -3334,6 +3340,7 @@ dmho
 dmhz
 dmin
 dmins
+dml
 dmn
 dmob
 dmr
@@ -3858,6 +3865,7 @@ dxxw
 dydt
 dylv
 dyn
+dyna
 dyrv
 dys
 dywf
@@ -4134,6 +4142,7 @@ enca
 encr
 energistics
 energyml
+enerjet
 enfr
 engageandtestcasingstub
 engageandtestcasingtieback
@@ -4843,6 +4852,7 @@ fkgf
 fkm
 fkp
 fl
+flanged
 flapa
 flapb
 flapc
@@ -4882,6 +4892,7 @@ flocculated
 floco
 flof
 floian
+flojet
 florate
 florateavg
 flosetpnt
@@ -5886,6 +5897,7 @@ hdth
 hdx
 heatc
 heatsink
+hec
 hectogram
 hectolitre
 hectometre
@@ -5902,6 +5914,7 @@ hettangian
 hevi
 hexahedral
 hexahedron
+hexanitrosilbene
 hexar
 hexarbsmp
 hexdip
@@ -6106,6 +6119,7 @@ hnpi
 hnpo
 hnpu
 hnrh
+hns
 hntdt
 hof
 holeopeningrunotheractivities
@@ -6200,7 +6214,9 @@ hryvnia
 hs
 hsbhf
 hsbhn
+hsc
 hscl
+hsd
 hsdsi
 hse
 hsfe
@@ -6342,6 +6358,7 @@ hydrocarb
 hydrolog
 hydrophilic
 hydros
+hydroxyethyl
 hydroxylapatite
 hydrpres
 hydtelbtemp
@@ -6350,7 +6367,9 @@ hydteltemp
 hydtemp
 hypa
 hypb
+hyperdome
 hyperfine
+hyperjet
 hypg
 hyph
 hypm
@@ -6931,12 +6950,14 @@ jrco
 jrpa
 jrpb
 js
+jsc
 jsmc
 json
 jsr
 jst
 jtps
 jv
+jwt
 k
 kalsilitic
 kams
@@ -7069,6 +7090,7 @@ kohm
 koil
 komatiitic
 kompsat
+kone
 kop
 koruna
 kp
@@ -8398,6 +8420,7 @@ multiplexer
 multiplicative
 multiprobe
 multishot
+multistrand
 mup
 mura
 murata
@@ -8606,7 +8629,9 @@ ncapac
 ncbi
 ncbl
 ncca
+ncf
 ncfe
+ncfv
 nck
 ncksum
 ncl
@@ -9123,6 +9148,7 @@ omf
 omic
 omir
 omis
+omnikone
 omr
 onb
 onbottom
@@ -9501,6 +9527,7 @@ peq
 peqe
 perb
 perflength
+perforator
 performacidtreatment
 performcementtopjob
 performcirculationtest
@@ -9730,6 +9757,7 @@ pitvol
 pixler
 pjva
 pk
+pkce
 pkcf
 pkch
 pkdt
@@ -9975,6 +10003,9 @@ pouds
 poudso
 poudsw
 poundal
+powerflow
+powerjet
+powerspiral
 powertune
 powrs
 pp
@@ -10427,6 +10458,7 @@ pyr
 pyri
 pyroxenite
 pyw
+pyx
 pzcdl
 pzcls
 pzcss
@@ -11259,6 +11291,7 @@ rdtc
 rdte
 rdv
 rdvp
+rdx
 rdzr
 readme
 reamer
@@ -12562,6 +12595,8 @@ sembstep
 sembstrt
 sembtr
 semd
+semiexpandable
+semiexpendable
 semisubmersible
 senst
 seq
@@ -12911,6 +12946,7 @@ silicious
 siltstone
 silu
 silv
+silverjet
 sincl
 sinemurian
 singlestringcompletionrunotheractivities
@@ -12952,6 +12988,7 @@ slgd
 slgn
 slickline
 slicklinerunotheractivities
+slimkone
 slir
 slk
 sll
@@ -12998,6 +13035,7 @@ smim
 smin
 smix
 smlt
+smm
 smmce
 smno
 smnx
@@ -13384,6 +13422,7 @@ srxl
 ss
 ssamp
 ssat
+ssb
 ssc
 sschnl
 sscn
@@ -13586,6 +13625,7 @@ strf
 strh
 strikeslip
 stringweight
+stripjet
 stripmap
 striptank
 strl
@@ -14328,6 +14368,7 @@ trgt
 triaxial
 tribcnk
 tribeta
+tricone
 tridimensional
 tridpd
 triec
@@ -14421,6 +14462,7 @@ tsmag
 tsn
 tsng
 tsoc
+tsp
 tspd
 tspk
 tspm
@@ -14754,6 +14796,7 @@ ulsw
 ult
 ultr
 ultrabasic
+ultrajet
 umho
 umol
 umsd
@@ -14804,6 +14847,7 @@ unidad
 unidades
 unidimensional
 uniexponential
+unijet
 uninvaded
 unipole
 unitization
@@ -14826,6 +14870,7 @@ unsetmechanicalplug
 unsetpacker
 unsmooth
 unsmoothed
+unspsc
 unst
 unstacked
 untaken
@@ -15310,6 +15355,7 @@ wavef
 waveformm
 wavelenght
 wavenumber
+waveshape
 wavetrain
 waxman
 wb
@@ -15793,6 +15839,7 @@ xx
 xxai
 xxar
 xxfd
+xxiii
 xxpat
 xxx
 xyai
@@ -15980,6 +16027,7 @@ zł
 ¼
 åland
 ƒ
+μm
 ден
 дин
 км

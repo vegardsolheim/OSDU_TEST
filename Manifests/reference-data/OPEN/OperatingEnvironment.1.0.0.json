@@ -52,7 +52,17 @@
         "Name": "Onshore.Flowing Water",
         "NameAlias": [
           {
-            "AliasName": "River, Creek, Stream",
+            "AliasName": "River",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Creek",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Stream",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -87,7 +97,17 @@
         "Name": "Onshore.Forest",
         "NameAlias": [
           {
-            "AliasName": "Jungle, Rainforest, Boreal",
+            "AliasName": "Jungle",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Rainforest",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Boreal",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -95,8 +115,8 @@
         "Code": "Onshore.Forest",
         "Description": "A land area dominated by trees.",
         "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
-        "CommitDate": "2022-01-30T16:04:24+01:00"
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
       }
     },
     {
@@ -122,16 +142,25 @@
         "Name": "Onshore.Grassland",
         "NameAlias": [
           {
-            "AliasName": "Prairie, Savannah, Steppe",
+            "AliasName": "Prairie",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Savannah",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Steppe",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "Onshore.Grassland",
-        "Description": "A land area dominated by grasses.",
         "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
-        "CommitDate": "2022-01-30T16:04:24+01:00"
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
       }
     },
     {
@@ -192,7 +221,22 @@
         "Name": "Onshore.Marsh",
         "NameAlias": [
           {
-            "AliasName": "Bog, Wetland, Swamp, Taiga",
+            "AliasName": "Bog",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Wetland",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Swamp",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Taiga",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -200,8 +244,8 @@
         "Code": "Onshore.Marsh",
         "Description": "A wetland dominated by herbaceous plants.",
         "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
-        "CommitDate": "2022-01-30T16:04:24+01:00"
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
       }
     },
     {
@@ -353,16 +397,30 @@
         "Name": "Midshore.Transition",
         "NameAlias": [
           {
-            "AliasName": "Tidal waters, Delta, Estuary, shallow water",
+            "AliasName": "Tidal waters",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Delta",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Estuary",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "shallow water",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
         ],
         "Code": "Midshore.Transition",
-        "Description": "An area with a gradient of change between land and wet (usually marine) zones.",
         "AttributionAuthority": "PPDM",
-        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA d14af85f.",
-        "CommitDate": "2022-01-30T16:04:24+01:00"
+        "Source": "Workbook Published/OperatingEnvironment.1.0.0.xlsx; commit SHA 95947839.",
+        "CommitDate": "2022-06-10T10:29:35+02:00"
       }
     },
     {
