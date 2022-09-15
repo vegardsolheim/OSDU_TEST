@@ -6,6 +6,11 @@ Changes since: 2022-07-22
 
 * [Detailed Change Log](ChangesAfter-2022-07-22.md) for reference values.
 
+# CoordinateReferenceSystem Name Changes
+
+As a consequence of issue [reference-values#149](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/reference-values/-/issues/149)
+421 out of 1277 BoundCRS names were corrected. The full list of old versus new names [is available here](CRS-Catalog-Changes.md).
+
 # Wellbore Completion Related Reference Value Types
 
 ## Perforation Related Reference Value Types
