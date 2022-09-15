@@ -188,9 +188,9 @@ class UsageGuide(object):
         Utility.save_md(toc, self.GUIDE_TOC)
 
     def __determine_links_to_swap(self, base_file_name: str, content: str, headers: list) -> list:
-        links = dict(self.INLINE_LINK_RE.findall(content))
+        links = list(self.INLINE_LINK_RE.findall(content))
         to_swap = []
-        for key, value in links.items():
+        for key, value in links:
             if '#' in value and value != '#TOC':
                 anchor = value.split('#')[-1]
                 anchor_wo = Header.strip_number(anchor)
@@ -570,8 +570,8 @@ class ValidateInternalLinks(object):
             self.__extract_anchors(md_path, content)
 
     def __extract_outgoing_links(self, md_path: str, content: str):
-        links = dict(UsageGuide.INLINE_LINK_RE.findall(content))
-        for key, value in links.items():
+        links = list(UsageGuide.INLINE_LINK_RE.findall(content))
+        for key, value in links:
             if not value.startswith('http'):  # internal link
                 link_specs = self.outgoings.get(md_path, [])
                 link_specs.append((key, value))
@@ -641,5 +641,5 @@ class ValidateInternalLinks(object):
 
 
 if __name__ == '__main__':
-    Glossary(UsageGuide())
     ValidateInternalLinks().validate()
+    Glossary(UsageGuide())

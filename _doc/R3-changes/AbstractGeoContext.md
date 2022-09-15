@@ -3,26 +3,26 @@
 The [AbstractGeoContext](../../Authoring/abstract/AbstractGeoContext.1.0.0.json) structure contains one 
 type of specific geographic contexts. These types of geographic context are defined:
 * `AbstractGeoPoliticalContext`, 
-  ([markdown](../../E-R/reference-data/AbstractGeoPoliticalContext.md), 
+  ([markdown](../../E-R/abstract/AbstractGeoPoliticalContext.1.0.0.md), 
   [schema](../../Authoring/abstract/AbstractGeoPoliticalContext.1.0.0.json)), 
   which was previously a nested array item of `GeoContext` property. The 
   `GeoPoliticalEntityTypeID` is renamed to `GeoType`.
 * `AbstractGeoBasinContext` 
-  ([markdown](../../E-R/reference-data/AbstractGeoBasinContext.md),
+  ([markdown](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractGeoBasinContext.1.0.0.json)), modelled after
   `AbstractGeoPoliticalContext` using the [BasinType](../../Authoring/reference-data/BasinType.1.0.0.json) as
   `GeoType`.
 * `AbstractGeoFieldContext` 
-  ([markdown](../../E-R/reference-data/AbstractGeoFieldContext.md), 
+  ([markdown](../../E-R/abstract/AbstractGeoFieldContext.1.0.0.md), 
   [schema](../../Authoring/abstract/AbstractGeoFieldContext.1.0.0.json)) using a constant
   as `GeoType`.
 * `AbstractGeoPlayContext` 
-  ([markdown](../../E-R/reference-data/AbstractGeoPlayContext.md),
+  ([markdown](../../E-R/abstract/AbstractGeoPlayContext.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractGeoPlayContext.1.0.0.json)), modelled after
   `AbstractGeoPoliticalContext` using the [PlayType](../../Authoring/reference-data/PlayType.1.0.0.json) as
   `GeoType`.
 * `AbstractGeoProspectContext` 
-  ([markdown](../../E-R/reference-data/AbstractGeoProspectContext.md),
+  ([markdown](../../E-R/abstract/AbstractGeoProspectContext.1.0.0.md),
   [schema](../../Authoring/abstract/AbstractGeoProspectContext.1.0.0.json)), modelled after
   `AbstractGeoPoliticalContext` using the [ProspectType](../../Authoring/reference-data/ProspectType.1.0.0.json) as
   `GeoType`.
