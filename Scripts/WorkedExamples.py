@@ -132,8 +132,8 @@ class WorkedExamples(object):
         if os.path.isfile(md_path):
             with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
-            links = dict(WorkedExamples.INLINE_LINK_RE.findall(content))
-            for key, value in links.items():
+            links = list(WorkedExamples.INLINE_LINK_RE.findall(content))
+            for key, value in links:
                 if Constants.ER_FOLDER[0] in value:
                     kind = WorkedExamples.__kind_from_rel_path(value)
                     if kind not in result:
