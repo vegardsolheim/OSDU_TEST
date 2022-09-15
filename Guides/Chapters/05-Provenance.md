@@ -161,7 +161,7 @@ just the final state is relevant and recorded as the only state. The `data.Activ
 case. 
 
 A worked example for a longer running activity is demonstrated with [Activity](../../Examples/WorkedExamples/Activity/README.md#activitystatus).
-A worked example for a 'single state' Activity is given in context of the [Seismic Well-Tie example](../../Examples/WorkedExamples/SeismicWellTie/README.md#activitystate)
+A worked example for a 'single state' Activity is given in context of the [Seismic Well-Tie example](../../Examples/WorkedExamples/SeismicWellTie/README.md#activitystate).
 
 ## 5.5 System Properties
 

@@ -359,7 +359,7 @@ record [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md). An
 
 <details>
 
-<summary markdown="span">WellLog:Impedance--RC ActivityState capture.</summary>
+<summary markdown="span">Activity:Impedance--RC ActivityState capture.</summary>
 
 <OsduImportJSON>[Activity:Impedance--RC, full record](records/Activity-Impedance-RC-Example.json#only.data.LastActivityState)</OsduImportJSON>
 
