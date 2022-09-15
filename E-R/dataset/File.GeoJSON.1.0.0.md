@@ -18,7 +18,7 @@ GeoJSON is an open standard format designed for representing simple geographical
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of File.GeoJSON System Properties (Version GeoJSON.1.0.0)
+## 1. Table of File.GeoJSON System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|

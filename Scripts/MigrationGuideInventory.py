@@ -53,6 +53,7 @@ class MigrationGuideInventory(object):
                         lines.append(f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})')
                     else:
                         lines.append(f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})')
+            lines = reversed(lines)  # latest first
         return lines
 
     @staticmethod
@@ -83,8 +84,8 @@ class MigrationGuideInventory(object):
             for word in words:
                 if 'osdu:wks:' in word:
                     fragment = word.replace('`', '') if name_to_search in word else None
-                    links = dict(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
-                    for key, value in links.items():
+                    links = list(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
+                    for key, value in links:
                         return key
                     return fragment
         return None

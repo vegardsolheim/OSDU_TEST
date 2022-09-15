@@ -97,20 +97,20 @@ Reason why the perforation interval was constructed.
 
 # Reference Values for PerforationIntervalReason.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 7 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--PerforationIntervalReason:`|Code|Name|Description|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|
-|CementSqueeze|CementSqueeze|Cement Squeeze|Perforations created to enable cement squeeze behind casing|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|ChemicalInjection|ChemicalInjection|Chemical Injection|Perforations created to enable Chemical Injection|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|Circulation|Circulation|Circulation|Perforations created to enable circulation behind pipe|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|GasLift|GasLift|Gas Lift|Perforations created to support Gas Lift|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|Injection|Injection|Injection|Perforations created to enable injection into reservoir|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|Production|Production|Production|Perforations created to enable production from reservoir|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
-|RePerforation|RePerforation|Re-Perforation|Perforations created to re-perforate an interval|Workbook Authoring/PerforationIntervalReason.1.0.0.xlsx; commit SHA ffa6162d.|2022-08-03T22:34:52+00:00|
+|CementSqueeze|CementSqueeze|Cement Squeeze|Perforations created to enable cement squeeze behind casing.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|ChemicalInjection|ChemicalInjection|Chemical Injection|Perforations created to enable Chemical Injection.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Circulation|Circulation|Circulation|Perforations created to enable circulation behind pipe.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|GasLift|GasLift|Gas Lift|Perforations created to support Gas Lift.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Injection|Injection|Injection|Perforations created to enable injection into reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|Production|Production|Production|Perforations created to enable production from reservoir.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
+|RePerforation|RePerforation|Re-Perforation|Perforations created to re-perforate an interval.|Workbook Published/PerforationIntervalReason.1.0.0.xlsx; commit SHA 65d9f2cb.|2022-08-04T09:24:50+02:00|
 
 
  

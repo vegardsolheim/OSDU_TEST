@@ -15,7 +15,7 @@ time being, please refer to the following worked examples:
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
-2. Next Chapter: [12 Earth Modelling](12-EarthModelling.md)
+2. Next Chapter: [12 Rock and Fluid Sample Analysis](12-RockAndFluidSampleAnalysis.md)
 3. Browse to the [Schema Usage Guide Table of Contents](../README.md)
 
 ---
