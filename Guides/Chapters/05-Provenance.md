@@ -155,6 +155,14 @@ From Milestone 14 on, activities can record a sequence of `data.ActivityStates[]
 
 ![ActivityStatusStates](Illustrations/05/ActivityStatusStates.png)
 
+For convenience, the `data.LastActivityState` is replicated outside the array `data.ActivityStates[]` to enable simple
+queries about the current or last recorded state. This structure can also be used to short-running activities, where
+just the final state is relevant and recorded as the only state. The `data.ActivityStates[]` can stay empty in this
+case. 
+
+A worked example for a longer running activity is demonstrated with [Activity](../../Examples/WorkedExamples/Activity/README.md#activitystatus).
+A worked example for a 'single state' Activity is given in context of the [Seismic Well-Tie example](../../Examples/WorkedExamples/SeismicWellTie/README.md#activitystate)
+
 ## 5.5 System Properties
 
 The root-level properties that all information resources possess describe some essential provenance characteristics at a
