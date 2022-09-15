@@ -282,14 +282,14 @@ information goes here.
 
 [Back to TOC](#TOC)
 
-#### Drill Activity
+#### Operations Activity
 
 Most operations reports will have an associated "time log" that details specific activities with the start and end time,
 duration, and a narrative text comment. These activities may also have metadata related to depths, proprietary activity
 codes, and flags for whether an activity was on the critical path and whether it was considered productive or
 non-productive.
 
-The Drill Activity object also has other properties that are particularly relevant to drilling operations, but this
+The Operations Activity object also has other properties that are particularly relevant to drilling operations, but this
 object is definitely NOT restricted to just drilling operations.
 
 > **_NOTE:_** Proprietary activity codes specific to a given operator may be cross-referenced to individual activity 
