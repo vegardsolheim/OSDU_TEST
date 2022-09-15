@@ -53,8 +53,8 @@ class MarkdownJsonFragmentMerger(object):
     def __process(md_path: str, content: str, fragment_specs: list) -> str:
         md_dir = os.path.dirname(md_path)
         for value in fragment_specs:
-            link = dict(MarkdownJsonFragmentMerger.INLINE_LINK_RE.findall(value))
-            for title, rel_path in link.items():
+            links = list(MarkdownJsonFragmentMerger.INLINE_LINK_RE.findall(value))
+            for title, rel_path in links:
                 file_path = rel_path.split('#')[0]
                 cum_path = None if rel_path.count('#') == 0 else rel_path.split('#')[-1]
                 json_path = os.path.join(md_dir, file_path)
@@ -162,4 +162,4 @@ class MarkdownJsonFragmentMerger(object):
 
 if __name__ == '__main__':
     MarkdownJsonFragmentMerger().merge_json_fragments(
-        '/Users/admin/Public/PyCharm/osdu-schema/Examples/WorkedExamples/SeismicWellTie/README.md')
+        '/Users/admin/Public/PyCharm/osdu-schema/Guides/Chapters/04-FrameOfReference.md')

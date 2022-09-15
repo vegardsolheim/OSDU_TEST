@@ -87,8 +87,9 @@ class Report(object):
     def __create_report(self, entity, schema, all_properties, path):
         md_path = Utility.make_md_path(path)
         self.group_type = os.path.basename(os.path.dirname(path))
-        parts = entity.split('.')
-        version = '.'.join(parts[1:])
+        kind = schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')
+        version = '1.0.0' if kind == Constants.SYSTEM_PROPERTIES_KIND else kind.split(':')[-1]
+
         title, schema_status = self.__get_title_and_status(entity, schema)
         lines = [
             '<a name="TOC"></a>\n### Table of Contents\n\n[[_TOC_]]\n',
@@ -98,7 +99,6 @@ class Report(object):
         if Constants.DESCRIPTION in schema:
             lines.append(schema[Constants.DESCRIPTION])
         self.__report_side_car_info(schema, lines)
-        kind = schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')
         if Constants.DEPRECATED in schema.get(Constants.DESCRIPTION):
             lines.append('* **_Warning: Stop using this entity._**')
         lines.append(f'* Source `kind` (`{Constants.X_SCHEMA_SOURCE}`): `{kind}`')
@@ -222,7 +222,11 @@ class Report(object):
         lines = []
         if kind := schema.get(Constants.X_SCHEMA_SOURCE):
             status = SchemaInfo.get_schema_status(kind)
-            lines.append(f'* Schema status: {status}')
+            major = Constants.major_version_from_kind(kind)
+            is_experimental = ' - Experimental schema, which will be updated in place and require re-indexing of data.' \
+                if major == "0" else ''
+            lines.append(f'* Schema status: {status}{is_experimental}')
+
         governance_model = Constants.get_governance_model(schema)
         governance_authorities = Constants.get_governance_authorities(schema)
         ref_val = Constants.is_schema_a_reference_data_type(schema)
@@ -238,10 +242,17 @@ class Report(object):
     @staticmethod
     def __get_title_and_status(entity: str, schema: dict):
         title = schema.get(Constants.TITLE, entity)
+        kind = schema.get(Constants.X_SCHEMA_SOURCE, 'Not defined')
+        major = Constants.major_version_from_kind(kind)
+        is_experimental = ', Experimental' if major == "0" else ''
         deprecated = Constants.DEPRECATED if schema.get(Constants.DESCRIPTION).startswith(Constants.DEPRECATED) else ''
         schema_status = schema.get(Constants.OSDU_REVIEW_STATUS, deprecated)
         if len(schema_status) > 0:
-            schema_status = f'[Status: {schema_status}]'
+            schema_status = f'[Status: {schema_status}{is_experimental}]'
+        elif is_experimental:
+            schema_status = f'[Status: {is_experimental[2:]}]'
+        elif deprecated:
+            schema_status = f'[Status: {deprecated}]'
         return title, schema_status
 
     @staticmethod

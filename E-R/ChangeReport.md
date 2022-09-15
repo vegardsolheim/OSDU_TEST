@@ -865,6 +865,8 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required. See also
        [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
+   2. [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](./reference-data/VerticalMeasurementType.1.0.2.md) -
+      new description by PPDM required a new patch version. No value changes.
 2. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
@@ -892,3 +894,4 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
+4. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
