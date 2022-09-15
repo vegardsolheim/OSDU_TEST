@@ -84,8 +84,8 @@ class MigrationGuideInventory(object):
             for word in words:
                 if 'osdu:wks:' in word:
                     fragment = word.replace('`', '') if name_to_search in word else None
-                    links = dict(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
-                    for key, value in links.items():
+                    links = list(MigrationGuideInventory.INLINE_LINK_RE.findall(fragment))
+                    for key, value in links:
                         return key
                     return fragment
         return None
