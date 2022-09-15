@@ -11,6 +11,9 @@ to [ActivityPlan.1.1.0](../../../E-R/master-data/ActivityPlan.1.1.0.md)
 |Deprecated|Superseded |Superseded Name| Description
 |--------|----------|----------------------|--------|
 partition-id:master-data--ActivityPlan:1.0.0:WellPlanningActivity.PlannedDuration|partition-id:master-data--ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration|Estimated Duration|DEPRECATED: PlannedDuration property of type string was replaced with EstimatedDuration property of type number UOM:Time in ActivityPlan1.1.0.  Migrate and use ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration for this property.
+partition-id:master-data--ActivityPlan:1.0.0:WellPlanningActivity.PlannedDuration|partition-id:master-data--ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration|Estimated Duration|DEPRECATED: PlannedDuration property of type string was replaced with EstimatedDuration property of type number UOM:Time in ActivityPlan1.1.0.  Migrate and use ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration for this property.
+partition-id:master-data--ActivityPlan:1.0.0:WellPlanningActivity.PlannedDuration|partition-id:master-data--ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration|Estimated Duration|DEPRECATED: PlannedDuration property of type string was replaced with EstimatedDuration property of type number UOM:Time in ActivityPlan1.1.0.  Migrate and use ActivityPlan:1.1.0:WellPlanningActivity.EstimatedDuration for this property.
+
 
 
 
