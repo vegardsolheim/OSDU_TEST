@@ -903,7 +903,8 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
 
 TODO:
 * It would be good to have the WellboreOpening/IsolatedInterval identifying picture here.
-* A conceptual data model picture should be added here.
+
+![ConceptualModelWellboreOpeningIsolatedInterval](Illustrations/ConceptualModelOpeningIsolatedInterval.png)
 
 [WellboreOpening](../../../E-R/master-data/WellboreOpening.1.0.0.md) records link perforation intervals and isolated
 intervals to reservoir elements, either the main [Reservoir](../../../E-R/master-data/Reservoir.0.0.0.md) or — in finer
@@ -1457,6 +1458,14 @@ Wellbore Openings in examples:
 ---
 
 ## IsolatedInterval
+
+For convenience, the conceptual model is repeated here. An [IsolatedInterval](../../../E-R/master-data/IsolatedInterval.1.0.0.md)
+is related to the main wellbore by `data.MeasuredDepthTop` and most commonly by a single element in
+`data.IsolatedIntervalBases[].MeasuredDepthBase` in the **_same_** wellbore. In exceptional cases, it is, however,
+possible define multiple `data.IsolatedIntervalBases[].MeasuredDepthBase` in different lateral wellbore (indicated by
+the gray relationship to Wellbore).
+
+![ConceptualModelWellboreOpeningIsolatedInterval](Illustrations/ConceptualModelOpeningIsolatedInterval.png)
 
 <details>
 
