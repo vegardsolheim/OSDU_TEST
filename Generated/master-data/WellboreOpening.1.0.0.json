@@ -228,22 +228,25 @@
                 ]
               }
             },
-            "ReservoirID": {
-              "type": "string",
-              "title": "Reservoir ID",
-              "description": "The relationship to the reservoir, to which this WellboreOpening connects.",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "Reservoir"
-                }
-              ]
+            "ReservoirIDs": {
+              "type": "array",
+              "title": "Reservoir IDs",
+              "description": "The relationships to reservoirs, to which this WellboreOpening connects. In the most common cases this will be a single reservoir. This array can be left empty when the ReservoirSegmentIDs property is populated since each ReservoirSegment will identify a unique Reservoir.",
+              "items": {
+                "type": "string",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "x-osdu-relationship": [
+                  {
+                    "GroupType": "master-data",
+                    "EntityType": "Reservoir"
+                  }
+                ]
+              }
             },
             "ReservoirSegmentIDs": {
               "type": "array",
               "title": "Reservoir Segment IDs",
-              "description": "The relationship to the ReservoirSegments, to which this WellboreOpening connects.",
+              "description": "The relationship to the ReservoirSegments, to which this WellboreOpening connects. ReservoirSegments offer a finer granularity of connection. ReservoirSegmentIDs may stay empty in case of reservoirs not sub-divided into ReservoirSegments.",
               "items": {
                 "type": "string",
                 "pattern": "^[\\w\\-\\.]+:master-data\\-\\-ReservoirSegment:[\\w\\-\\.\\:\\%]+:[0-9]*$",

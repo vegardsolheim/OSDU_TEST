@@ -905,6 +905,39 @@ TODO:
 * It would be good to have the WellboreOpening/IsolatedInterval identifying picture here.
 * A conceptual data model picture should be added here.
 
+[WellboreOpening](../../../E-R/master-data/WellboreOpening.1.0.0.md) records link perforation intervals and isolated
+intervals to reservoir elements, either the main [Reservoir](../../../E-R/master-data/Reservoir.0.0.0.md) or — in finer
+granularity — [ReservoirSegment](../../../E-R/master-data/ReservoirSegment.0.0.0.md). WellboreOpening records do not
+have to relate to both Reservoir and ReservoirSegment. ReservoirSegment refers to its (main) Reservoir itself, so that
+the list of ReservoirIDs could be omitted to avoid redundancy and de-normalization.
+
+<details>
+
+The examples show **both** properties populated — which is not required. When referring to ReservoirSegments
+via `ReservoirSegmentIDs`, populating `ReservoirIDs` can be omitted.
+
+<summary markdown="span">WellboreOpening:1100009117550 to Reservoir/ReservoirSegment relationships.</summary>
+
+<OsduImportJSON>[WellboreOpening, full manifest record](master-data/WellboreOpening-MSR.1.0.0.json#only.MasterData[7].data.ReservoirIDs|ReservoirSegmentIDs)</OsduImportJSON>
+
+```json
+{
+  "MasterData": {
+    "data": {
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
+      "ReservoirSegmentIDs": [
+        "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
+      ]
+    }
+  }
+}
+```
+</details>
+
+Wellbore Openings in examples:
+
 <details>
 
 <summary markdown="span">WellboreOpening:11000091175501.B.1 Record, Zone B, No. 1</summary>
@@ -957,7 +990,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
       ],
@@ -1019,7 +1054,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
       ],
@@ -1081,7 +1118,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
       ],
@@ -1143,7 +1182,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneBID:"
       ],
@@ -1205,7 +1246,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
       ],
@@ -1267,7 +1310,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
       ],
@@ -1329,7 +1374,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
       ],
@@ -1391,7 +1438,9 @@ TODO:
       "IsolatedIntervalIDs": [
         "partition-id:master-data--IsolatedInterval:11000091175501.1:"
       ],
-      "ReservoirID": "partition-id:master-data--Reservoir:ReservoirXID:",
+      "ReservoirIDs": [
+        "partition-id:master-data--Reservoir:ReservoirXID:"
+      ],
       "ReservoirSegmentIDs": [
         "partition-id:master-data--ReservoirSegment:ReservoirXZoneAID:"
       ],

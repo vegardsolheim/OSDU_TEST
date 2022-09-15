@@ -148,6 +148,7 @@
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
     "Name": "Example Name",
+    "ReservoirID": "namespace:master-data--Reservoir:SomeUniqueReservoirID:",
     "ExtensionProperties": {}
   }
 }

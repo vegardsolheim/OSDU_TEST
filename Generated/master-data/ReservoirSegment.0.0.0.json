@@ -103,6 +103,18 @@
               "type": "string",
               "title": "Name",
               "description": "The name of the ReservoirSegment."
+            },
+            "ReservoirID": {
+              "type": "string",
+              "title": "Reservoir ID",
+              "description": "The relationship to the (main) reservoir.",
+              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Reservoir:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "master-data",
+                  "EntityType": "Reservoir"
+                }
+              ]
             }
           },
           "title": "IndividualProperties"

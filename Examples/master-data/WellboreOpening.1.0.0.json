@@ -191,7 +191,9 @@
     "IsolatedIntervalIDs": [
       "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
     ],
-    "ReservoirID": "namespace:master-data--Reservoir:SomeUniqueReservoirID:",
+    "ReservoirIDs": [
+      "namespace:master-data--Reservoir:SomeUniqueReservoirID:"
+    ],
     "ReservoirSegmentIDs": [
       "namespace:master-data--ReservoirSegment:SomeUniqueReservoirSegmentID:"
     ],

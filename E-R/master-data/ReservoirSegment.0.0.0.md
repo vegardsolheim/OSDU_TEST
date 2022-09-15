@@ -13,6 +13,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 * Link to &rarr; [Generated Schema ReservoirSegment.0.0.0.json](../../Generated/master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ReservoirSegment.0.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ReservoirSegment.0.0.0.json)
 * Link to &rarr; [Example Record ReservoirSegment.0.0.0.json](../../Examples/master-data/ReservoirSegment.0.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to worked examples in context &rarr; [Topic: Well Completion Life Cycle](../../Examples/WorkedExamples/WellCompletions/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -102,6 +103,7 @@ Preliminary placeholder for the ReservoirSegment schema.
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.Name| |string|optional|Name|The name of the ReservoirSegment.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.ReservoirID &rarr; [Reservoir](Reservoir.0.0.0.md)| |string|optional|Reservoir ID|The relationship to the (main) reservoir.|<code>^[\w\-\.]+:master-data\-\-Reservoir:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Reservoir](Reservoir.0.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

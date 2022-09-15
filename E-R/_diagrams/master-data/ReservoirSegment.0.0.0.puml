@@ -103,6 +103,9 @@ class "ReservoirSegment" <<master-data>>
    "AbstractAnyCrsFeatureCollection" --> "1" "UnitOfMeasure" : "VerticalUnitID"
    abstract class "AbstractFeatureCollection" <<abstract>>
    "ReservoirSegment" *-- "1" "AbstractMaster" : "allOf"
+   class "Reservoir" <<master-data>>
+   "ReservoirSegment" --> "1" "Reservoir" : "ReservoirID"
+   "Reservoir" *-- "1" "AbstractMaster" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

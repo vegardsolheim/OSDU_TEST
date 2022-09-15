@@ -11995,6 +11995,13 @@
         "targetEntity": "AbstractMaster.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
       }
     ]
   },
@@ -20027,8 +20034,8 @@
         "type": "relation"
       },
       {
-        "cardinality": "1",
-        "name": "ReservoirID",
+        "cardinality": "*",
+        "name": "ReservoirIDs[]",
         "targetEntity": "Reservoir",
         "targetGroup": "master-data",
         "type": "relation"
