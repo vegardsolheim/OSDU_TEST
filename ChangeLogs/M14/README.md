@@ -66,16 +66,16 @@ deprecated because PPDM thought they belonged to a different activity rather tha
 
 # ActivityStatus
 
-This new reference value list allows the state classification. The reference list is under OSDU's FIXED governance to
-ensure interoperability. The following new values are defined:
+This new reference value list allows the state classification. The reference list is under OSDU's OPEN governance. The
+following new values are defined:
 
-| `id`                                                               | Name                    | Description                                                                                                                                    |
-|--------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| partition-id:reference-data--ActivityStatus:Planned                | Planned                 | The activity is in planned state, the first of all states in the activity life cycle.                                                          |-|
-| partition-id:reference-data--ActivityStatus:InProgress             | In Progress             | A Planned activity has changes state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Abandoned.        |-|
-| partition-id:reference-data--ActivityStatus:Suspended              | Suspended               | The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress or Abandoned.      |-|
-| partition-id:reference-data--ActivityStatus:Abandoned              | Abandoned               | The activity state transitioned from InProgress or Suspended to an aborted state. The activity is unsuccessfully completed.                    |-|
-| partition-id:reference-data--ActivityStatus:Completed              | Completed               | The ongoing (InProgress) activity transitioned into the finished, completed state. Optionally the next state can be a QC phase, Retrospective. |-|
+| `id`                                                             | Name                  | Description                                                                                                                                                   |
+|------------------------------------------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--ActivityStatus:Planned              | Planned               | The activity is in planned state, the first of all states in the activity life cycle.                                                                         |
+| partition-id:reference-data--ActivityStatus:InProgress           | In Progress           | A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.            |
+| partition-id:reference-data--ActivityStatus:Suspended            | Suspended             | The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted.            |
+| partition-id:reference-data--ActivityStatus:Aborted              | Aborted               | The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is unsuccessfully finished, the final state.          |
+| partition-id:reference-data--ActivityStatus:SuccessfullyFinished | Successfully Finished | The ongoing (InProgress) activity transitioned into the successfully finished, completed state. This is the final ActivityStatus for a successful completion. |
 
 [Back to TOC](#TOC)
 
