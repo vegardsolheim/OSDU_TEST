@@ -100,7 +100,7 @@ The reference description looks like:
     "EmbeddedReferenceLevel": {
       "Height": 0.0,
       "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
-      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
       "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalUncertainty": 0.3,
       "SeismicReplacementVelocity": 1480.0
@@ -170,7 +170,7 @@ seismic reference datum (SRD) aligned with Mean Sea Level.
     "Description": "The seismic reference datum at Mean Sea Level.",
     "Height": 0.0,
     "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical::EPSG::5714:",
-    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+    "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
     "WellboreTVDTrajectoryID": "partition-id:work-product-component--WellboreTrajectory:WellboreTrajectory-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "VerticalUncertainty": 0.3,
     "SeismicReplacementVelocity": 1480.0,

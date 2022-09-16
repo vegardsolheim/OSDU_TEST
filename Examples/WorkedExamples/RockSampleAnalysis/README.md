@@ -153,8 +153,17 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 ```
 </details>
 
+#### Figure 1. Location Map
 
 ![Illustrations/KKS1-location.png](Illustrations/KKS1-location.png)
+
+#### Figure 2. Conceptual Model
+
+![RockSampleAnalysisConceptualModel.png](../../../Guides/Chapters/Illustrations/12/RockSampleAnalysisConceptualModel.png)
+
+The following sections will refer to entities shown in this data model and provide examples. See also the section
+[12.1 Rock Samples](../../../Guides/Chapters/12-RockAndFluidSampleAnalysis.md#121-rock-samples) in the Schema Usage
+Guide.
 
 ## Well
 
@@ -164,7 +173,7 @@ generic `work-product-component--Document` referring to a `dataset--File.Generic
 
 &rarr; [`master-data--Wellbore` record](./master-data/wellbore-kks1.json) with bottom hole location from report page 12.
 
-## Cores
+## Cores (Coring)
 
 Please refer to the Core schema [documentation master-data--Coring:1.0.0](../../../E-R/master-data/Coring.1.0.0.md).
 **_Important:_** A Coring record is **_either_** a conventional core **_or_** a sidewall core. This is easily identified
@@ -1254,7 +1263,9 @@ The schema documentation for RockSampleAnalysis can be found
 experiment made on a particular [RockSample](../../../E-R/master-data/RockSample.1.0.0.md). The analysis record 
 **_refers_** to a sample (but it is an optional relationship).
 
-### RCA for Plug 10A
+### Routine Core Analysis
+
+#### RCA for Plug 10A
 
 RCA for core plugs are found on pages 453. The analysis results in one record with two `RCAMeasurements` because of two
 stress conditions.
@@ -1307,7 +1318,7 @@ drying. This is useful when this information is used in context of the analysis.
 [Activity](../../../E-R/work-product-component/Activity.1.0.0.md) record can record this information for the entire set 
 of analyses with references to the analysis records. This option is not worked out.
 
-#### General Information Plug 10A
+##### General Information Plug 10A
 
 1. The letter A means Horizontal plug, report page 26 &rarr; `SampleOrientationType:Horizontal`.
 2. Permeability measurement type is given in page 452 "...Steady-state Air permeability..." &rarr; `PermeabilityMeasurementType:Gas`.
@@ -1436,7 +1447,7 @@ of analyses with references to the analysis records. This option is not worked o
 
 [Back to TOC](#TOC)
 
-### RCA for SidewallCore Sample 22
+#### RCA for SidewallCore Sample 22
 
 Page 634 has the results for RCA for sidewall cores. Only one experiment with 1280 psi confining stress is available.
 
@@ -1489,7 +1500,7 @@ drying. This is useful when this information is used in context of the analysis.
 of analyses with references to the analysis records. This option is not worked out.
 
 
-#### General Information SidewallCore Sample 22
+##### General Information SidewallCore Sample 22
 
 1. The report page 631 says "Permeability, horz, steady state" assuming this means &rarr; `SampleOrientationType:Horizontal`.
 2. Permeability measurement type is given in page 634 SS Kair  &rarr; `PermeabilityMeasurementType:Gas`.
@@ -1541,6 +1552,138 @@ of analyses with references to the analysis records. This option is not worked o
 ````
 
 </details>
+
+### Grain Size Analysis
+
+A Grain Size Analysis result is only exposed as a summary. Details, i.e., the full content with all results, are kept in
+the dataset associated to the `work-product-component--RockSampleAnalysis`: the `data.Datasets[]` refers to the 
+document - in our example a [dry sieve results spreadsheet associated with dataset](./dataset/File.Generic-KKS1-DrySieve.json)
+and [LPSA results spreadsheet associated with dataset](./dataset/File.Generic-KKS1-LPSA.json).
+
+There are 4 example analysis records, which demonstrate:
+
+1. Multiple analysis records can refer to the same dataset, eventually the
+   spreadsheets [CHEVRON_Kentish_Knock_South_904833_DrySieve.xlsx](./dataset/content/CHEVRON_Kentish_Knock_South_904833_DrySieve.xlsx)
+   and [CHEVRON_Kentish_Knock_South_904833_LPSA](./dataset/content/CHEVRON_Kentish_Knock_South_904833_LPSA.xlsx).
+2. GrainSizeAnalysis records can refer to explicit RockSample records or implicit by `LabSampleIdentifier` (no recorded
+   RockSample record).
+   1. Dry sieve analysis KK-36 with explicit KK-36 RockSample relationship
+   2. Dry sieve analysis KK-37 with implicit sample via LabSampleIdentifier 
+   3. LPSA KK-36 with explicit KK-36 RockSample relationship
+   4. LPSA KK-37 with implicit sample via LabSampleIdentifier
+
+<details>
+
+<summary markdown="span">1. Dry sieve analysis KK-36 with explicit KK-36 RockSample</summary>
+
+<OsduImportJSON>[1. Dry sieve analysis KK-36 with explicit KK-36 RockSample, Full record](./work-product-component/RockSampleAnalysis-kks1-DrySieve-KK-36.json#only.data.RockSampleID|Name|TopDepth|BottomDepth|AnalysisTypeIDs|GrainSizeAnalysis)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RockSampleID": "partition-id:master-data--RockSample:KKS1-Sample-KK-36:",
+    "Name": "KK-36",
+    "TopDepth": 2434.97,
+    "BottomDepth": 2434.97,
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"
+    ],
+    "GrainSizeAnalysis": {
+      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:SieveAnalysis:",
+      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",
+      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:ISO.Sand.MediumSand:",
+      "MedianGrainSize": 0.294
+    }
+  }
+}
+````
+
+</details>
+
+<details>
+
+<summary markdown="span">2. Dry sieve analysis KK-37 with implicit sample</summary>
+
+<OsduImportJSON>[2. Dry sieve analysis KK-37 with implicit sample, Full record](./work-product-component/RockSampleAnalysis-kks1-DrySieve-KK-37.json#only.data.LabSampleIdentifier|Name|TopDepth|BottomDepth|AnalysisTypeIDs|GrainSizeAnalysis)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabSampleIdentifier": "KK-37",
+    "Name": "KK-37",
+    "TopDepth": 2435.15,
+    "BottomDepth": 2435.15,
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"
+    ],
+    "GrainSizeAnalysis": {
+      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:SieveAnalysis:",
+      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",
+      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:ISO.Sand.FineSand:",
+      "MedianGrainSize": 0.306
+    }
+  }
+}
+````
+
+</details>
+
+<details>
+
+<summary markdown="span">3. LPSA KK-36 with explicit KK-36 RockSample relationship</summary>
+
+<OsduImportJSON>[3. LPSA KK-36 with explicit KK-36 RockSample relationship, Full record](./work-product-component/RockSampleAnalysis-kks1-LPSA-KK-36.json#only.data.RockSampleID|Name|TopDepth|BottomDepth|AnalysisTypeIDs|GrainSizeAnalysis)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "RockSampleID": "partition-id:master-data--RockSample:KKS1-Sample-KK-36:",
+    "Name": "KK-36",
+    "TopDepth": 2434.97,
+    "BottomDepth": 2434.97,
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"
+    ],
+    "GrainSizeAnalysis": {
+      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:LPSA:",
+      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",
+      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:ISO.Sand.MediumSand:",
+      "MedianGrainSize": 0.266
+    }
+  }
+}
+````
+
+</details>
+
+<details>
+
+<summary markdown="span">4. LPSA KK-37 with implicit sample via LabSampleIdentifier</summary>
+
+<OsduImportJSON>[4. LPSA KK-37 with implicit sample via LabSampleIdentifier, Full record](./work-product-component/RockSampleAnalysis-kks1-LPSA-KK-37.json#only.data.LabSampleIdentifier|Name|TopDepth|BottomDepth|AnalysisTypeIDs|GrainSizeAnalysis)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LabSampleIdentifier": "KK-37",
+    "Name": "KK-37",
+    "TopDepth": 2435.15,
+    "BottomDepth": 2435.15,
+    "AnalysisTypeIDs": [
+      "partition-id:reference-data--RockSampleAnalysisType:GrainSizeAnalysis:"
+    ],
+    "GrainSizeAnalysis": {
+      "GrainSizeMethodTypeID": "namespace:reference-data--GrainSizeAnalysisMethod:LPSA:",
+      "GrainSizeClassificationSchemeID": "namespace:reference-data--GrainSizeClassificationScheme:WesternAustraliaOffshore-6-Classes:",
+      "MeanGrainSizeClassificationID": "namespace:reference-data--GrainSizeClassification:ISO.Sand.FineSand:",
+      "MedianGrainSize": 0.43
+    }
+  }
+}
+````
+
+</details>
+
 
 
 [Back to TOC](#TOC)

@@ -734,7 +734,7 @@ the [example SRD](work-product-component/WellLog.in-seismic-time.json#L74), whic
   "data": {
     "SeismicReferenceElevation": {
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SRD:",
+      "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:SeismicReferenceDatum:",
       "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:ELEV:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",

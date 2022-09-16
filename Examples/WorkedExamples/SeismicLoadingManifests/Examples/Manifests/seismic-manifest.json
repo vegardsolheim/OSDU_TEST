@@ -36,7 +36,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -108,7 +108,7 @@
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
-          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
           "ReplacementVelocity": 12345.6,
           "ShiftApplied": 12345.6,
           "Precision": {
@@ -155,7 +155,8 @@
           "Name": "Dataset X221/15",
           "Description": "As originally delivered by ACME.com.",
           "TotalSize": "13245217273",
-          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+          "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG-Y:",
+          "SEGYRevision": "rev 0",
           "Endian": "BIG",
           "DatasetProperties": {
             "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",

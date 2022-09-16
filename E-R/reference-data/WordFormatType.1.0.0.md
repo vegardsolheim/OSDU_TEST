@@ -11,6 +11,7 @@ Reference data for primitive data format types which describe the computer inter
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema WordFormatType.1.0.0.json](../../Authoring/reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Generated Schema WordFormatType.1.0.0.json](../../Generated/reference-data/WordFormatType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WordFormatType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WordFormatType.1.0.0.json)
 * Link to &rarr; [Example Record WordFormatType.1.0.0.json](../../Examples/reference-data/WordFormatType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ Reference data for primitive data format types which describe the computer inter
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | WordFormat | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | WordFormat | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | WordFormat | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

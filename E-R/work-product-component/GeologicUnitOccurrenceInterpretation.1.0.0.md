@@ -13,9 +13,10 @@ An ordering criteria indicates the reason for the order (age, apparent depth or 
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--GeologicUnitOccurrenceInterpretation:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook GeologicUnitOccurrenceInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook GeologicUnitOccurrenceInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema GeologicUnitOccurrenceInterpretation.1.0.0.json](../../Authoring/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicUnitOccurrenceInterpretation.1.0.0.json](../../Generated/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeologicUnitOccurrenceInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record GeologicUnitOccurrenceInterpretation.1.0.0.json](../../Examples/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -7,10 +7,11 @@
 Generic quality metric schema fragment containing the universal properties for data profiling and data metrics of OSDU objects.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractQualityMetric:1.1.0`
 * Schema status: PUBLISHED
-* **Migration Guide** to schema kind [`osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractQualityMetric.1.1.0.xlsx](../../Proposals/abstract/AbstractQualityMetric.1.1.0.xlsx)
+* **Migration Guide** [`osdu:wks:AbstractQualityMetric:1.0.0` &rarr; `osdu:wks:AbstractQualityMetric:1.1.0`](../../Guides/MigrationGuides/M12/AbstractQualityMetric.1.0.0.md)
+* Link to &rarr; [Proposal workbook AbstractQualityMetric.1.1.0.xlsx](../../Proposals/abstract/AbstractQualityMetric.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractQualityMetric.1.1.0.json](../../Authoring/abstract/AbstractQualityMetric.1.1.0.json)
 * Link to &rarr; [Generated Schema AbstractQualityMetric.1.1.0.json](../../Generated/abstract/AbstractQualityMetric.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractQualityMetric.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractQualityMetric.1.1.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--DataQuality`](../../Examples/WorkedExamples/DataQuality/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

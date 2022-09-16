@@ -9,9 +9,10 @@ The sample orientation direction, which describes the core sample's relationship
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/SampleOrientationType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook SampleOrientationType.1.0.0.xlsx](../../Proposals/reference-data/SampleOrientationType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SampleOrientationType.1.0.0.json](../../Authoring/reference-data/SampleOrientationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SampleOrientationType.1.0.0.json](../../Generated/reference-data/SampleOrientationType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SampleOrientationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SampleOrientationType.1.0.0.json)
 * Link to &rarr; [Example Record SampleOrientationType.1.0.0.json](../../Examples/reference-data/SampleOrientationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -122,6 +123,7 @@ The sample orientation direction, which describes the core sample's relationship
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SampleOrientationID | one |  |
+| Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SampleOrientationID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

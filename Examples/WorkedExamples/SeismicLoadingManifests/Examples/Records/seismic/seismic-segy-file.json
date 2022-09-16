@@ -32,7 +32,7 @@
     "Name": "ST0202R08-PS_PSDM_FULL_OFFSET_DEPTH",
     "Description": "As originally delivered by ACME.com.",
     "TotalSize": "13245217273",
-    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG.SEG-Y.Rev0:",
+    "SchemaFormatTypeID": "partition-id:reference-data--SchemaFormatType:SEG-Y:",
     "Endian": "BIG",
     "DatasetProperties": {
       "FileCollectionPath": "s3://default_bucket/opendes/data/vds-dataset/",

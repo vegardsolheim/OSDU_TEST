@@ -8,9 +8,10 @@ Geologic information associated to horizon-related object types (marker, seismic
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--HorizonInterpretation:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook HorizonInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/HorizonInterpretation.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook HorizonInterpretation.1.0.0.xlsx](../../Proposals/work-product-component/HorizonInterpretation.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema HorizonInterpretation.1.0.0.json](../../Authoring/work-product-component/HorizonInterpretation.1.0.0.json)
 * Link to &rarr; [Generated Schema HorizonInterpretation.1.0.0.json](../../Generated/work-product-component/HorizonInterpretation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource HorizonInterpretation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/HorizonInterpretation.1.0.0.json)
 * Link to &rarr; [Example Record HorizonInterpretation.1.0.0.json](../../Examples/work-product-component/HorizonInterpretation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
@@ -199,6 +200,7 @@ Geologic information associated to horizon-related object types (marker, seismic
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StartBoundaryInterpretationID | many (as array) |  |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].StopBoundaryInterpretationID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | Markers[].InterpretationID | many (as array) |  |
+| Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | Markers[].InterpretationID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

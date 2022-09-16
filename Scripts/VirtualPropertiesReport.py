@@ -200,4 +200,4 @@ class VirtualPropertiesReport(object):
             VirtualPropertiesReport.SPC_PRIORITY[kind][
                 VirtualPropertiesReport.SCHEMA_NAM] = \
                 VirtualProperties.get_default_priority_from_schema(schema, Constants.VIRTUAL_DEFAULT_NAME)
-            vp = VirtualProperties(schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}))
+            VirtualProperties(schema.get(Constants.OSDU_VIRTUAL_PROPERTIES, {}))

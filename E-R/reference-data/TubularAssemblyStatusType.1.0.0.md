@@ -11,6 +11,7 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyStatusType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyStatusType.1.0.0.json](../../Generated/reference-data/TubularAssemblyStatusType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssemblyStatusType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TubularAssemblyStatusType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyStatusType.1.0.0.json](../../Examples/reference-data/TubularAssemblyStatusType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -127,10 +128,10 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 |KillString|KillString|Kill String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |LockdownAssembly|LockdownAssembly|Lockdown Assembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |MechanicalItem|MechanicalItem|Mechanical Item|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
-|MillString|MillString|Mill String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |MillingString|MillingString|Milling String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|milling ; dressing ; cutting|
-|PackerWithTail|PackerWithTail|Packer with Tail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|MillString|MillString|Mill String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |PackerlessLinerTopPBR|PackerlessLinerTopPBR|Packerless - Liner top PBR|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|PackerWithTail|PackerWithTail|Packer with Tail|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionCasing|ProductionCasing|Production Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionLiner|ProductionLiner|Production Liner|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionPackerAssembly|ProductionPackerAssembly|Production Packer Assembly|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
@@ -144,8 +145,8 @@ Used to describe the status of the Tubular Assembly, such as Pulled, Installed,.
 |SuckerRods|SuckerRods|Sucker Rods|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |SurfaceCasing|SurfaceCasing|Surface Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |SwagedCasing|SwagedCasing|Swaged Casing|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
-|TCPString|TCPString|TCP String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |TaperedString|TaperedString|Tapered String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|TCPString|TCPString|TCP String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |TiebackString|TiebackString|Tieback String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |VelocityString|VelocityString|Velocity String|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |Whipstock|Whipstock|Whipstock|Workbook Published/TubularAssemblyStatusType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|

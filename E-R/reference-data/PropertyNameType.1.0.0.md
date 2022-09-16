@@ -11,6 +11,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Authoring Schema PropertyNameType.1.0.0.json](../../Authoring/reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyNameType.1.0.0.json](../../Generated/reference-data/PropertyNameType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PropertyNameType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PropertyNameType.1.0.0.json)
 * Link to &rarr; [Example Record PropertyNameType.1.0.0.json](../../Examples/reference-data/PropertyNameType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -114,6 +115,7 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyNameTypes[] | many (as array) |  |
+| Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | PropertyNameTypes[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

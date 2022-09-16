@@ -22,7 +22,7 @@ definition. Bounded context by a domain is added by a side-car schema. The side-
 entity extension refers to the shared context by `id`. This is illustrated in the 
 following diagram:
 
-![Domain Specific Extensions using Side-Car Schemas](./_illustrations/DomainSpecificExtensions.png)
+![Domain Specific Extensions using Side-Car Schemas](../Guides/Chapters/Illustrations/90-Appendix/DomainSpecificExtensions.png)
 
 The center column shows the shared context. Generic discoverability is provided via
 platform services like Search and GIS.

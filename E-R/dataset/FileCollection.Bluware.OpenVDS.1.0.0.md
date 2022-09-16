@@ -9,15 +9,16 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 * Schema status: PUBLISHED
 * Governance Authorities: Bluware
 * Supported formats: `OVDS`
-* Link to &rarr; [Proposal workbook FileCollection.Bluware.OpenVDS.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook FileCollection.Bluware.OpenVDS.1.0.0.xlsx](../../Proposals/dataset/FileCollection.Bluware.OpenVDS.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FileCollection.Bluware.OpenVDS.1.0.0.json](../../Authoring/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 * Link to &rarr; [Generated Schema FileCollection.Bluware.OpenVDS.1.0.0.json](../../Generated/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FileCollection.Bluware.OpenVDS.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/FileCollection.Bluware.OpenVDS.1.0.0.json)
 * Link to &rarr; [Example Record FileCollection.Bluware.OpenVDS.1.0.0.json](../../Examples/dataset/FileCollection.Bluware.OpenVDS.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of FileCollection.Bluware.OpenVDS System Properties (Version Bluware.OpenVDS.1.0.0)
+## 1. Table of FileCollection.Bluware.OpenVDS System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -122,6 +123,7 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

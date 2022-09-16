@@ -9,8 +9,11 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--SeismicMigrationType:1.0.1`](SeismicMigrationType.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--SeismicMigrationType:1.0.0` &rarr; `osdu:wks:reference-data--SeismicMigrationType:1.0.1`](../../Guides/MigrationGuides/M13/SeismicMigrationType.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicMigrationType.1.0.0.json](../../Authoring/reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicMigrationType.1.0.0.json](../../Generated/reference-data/SeismicMigrationType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource SeismicMigrationType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/SeismicMigrationType.1.0.0.json)
 * Link to &rarr; [Example Record SeismicMigrationType.1.0.0.json](../../Examples/reference-data/SeismicMigrationType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
@@ -85,23 +88,32 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for SeismicMigrationType.1.0.0
+# Reference Values for SeismicMigrationType.1.0.1
 
+* **Note:** The example records refer to a newer schema version SeismicMigrationType.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 8 values in the reference-values repository's manifest.
+* The table below shows all 16 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|DepthMig-Kirch|DepthMig-Kirch|Poststack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|DepthMig|DepthMig|Poststack Depth|Imaging with lateral velocity gradients applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|PSDM-Kirch|PSDM-Kirch|Prestack Depth - Kirchhoff|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|PSDM|PSDM|Prestack Depth|Imaging with lateral velocity gradients applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|PSTM-Kirch|PSTM-Kirch|Prestack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|PSTM|PSTM|Prestack Time|Imaging with approximately flat earth assumption applied to gathers|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|TimeMig-Kirch|TimeMig-Kirch|Poststack Time - Kirchhoff|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
-|TimeMig|TimeMig|Poststack Time|Imaging with approximately flat earth assumption applied to stacked traces|Workbook Published/SeismicMigrationType.1.0.0.xlsx; commit SHA 5ced7813.|2020-09-30T17:47:12-04:00|
+|`id` with prefix `namespace:reference-data--SeismicMigrationType:`|Code|Name|InactiveIndicator|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|DepthMig-Kirch|~~DepthMig-Kirch~~|~~DepthMig-Kirch~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PoststackDepthKirchhoff&quot; with Name=&quot;Poststack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|DepthMig|~~DepthMig~~|~~DepthMig~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PoststackDepth&quot; with Name=&quot;Poststack depth&quot; instead. Imaging with lateral velocity gradients applied to stacked traces~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|PoststackDepthKirchhoff|PoststackDepthKirchhoff|Poststack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to stacked traces using Kirchhoff algorithm|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PoststackDepth|PoststackDepth|Poststack depth|-|Imaging with lateral velocity gradients applied to stacked traces|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PoststackTimeKirchhoff|PoststackTimeKirchhoff|Poststack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PoststackTime|PoststackTime|Poststack time|-|Imaging with approximately flat earth assumption applied to stacked traces|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PrestackDepthKirchhoff|PrestackDepthKirchhoff|Prestack depth - Kirchhoff|-|Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PrestackDepth|PrestackDepth|Prestack depth|-|Imaging with lateral velocity gradients applied to gathers|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PrestackTimeKirchhoff|PrestackTimeKirchhoff|Prestack time - Kirchhoff|-|Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PrestackTime|PrestackTime|Prestack time|-|Imaging with approximately flat earth assumption applied to gathers|PPDM Members|Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.|2022-06-25T15:58:03+02:00|
+|PSDM-Kirch|~~PSDM-Kirch~~|~~PSDM-Kirch~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PrestackDepthKirchhoff&quot; with Name=&quot;Prestack depth - Kirchhoff&quot; instead. Imaging with lateral velocity gradients applied to gathers  using Kirchhoff algorithm~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|PSDM|~~PSDM~~|~~PSDM~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PrestackDepth&quot; with Name=&quot;Prestack depth&quot; instead. Imaging with lateral velocity gradients applied to gathers~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|PSTM-Kirch|~~PSTM-Kirch~~|~~PSTM-Kirch~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PrestackTimeKirchhoff&quot; with Name=&quot;Prestack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to gathers using Kirchhoff algorithm~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|PSTM|~~PSTM~~|~~PSTM~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PrestackTime&quot; with Name=&quot;Prestack time&quot; instead. Imaging with approximately flat earth assumption applied to gathers~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|TimeMig-Kirch|~~TimeMig-Kirch~~|~~TimeMig-Kirch~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PoststackTimeKirchhoff&quot; with Name=&quot;Poststack time - Kirchhoff&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces using Kirchhoff algorithm~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
+|TimeMig|~~TimeMig~~|~~TimeMig~~|~~True~~|~~DEPRECATED: Please use Code=&quot;PoststackTime&quot; with Name=&quot;Poststack time&quot; instead. Imaging with approximately flat earth assumption applied to stacked traces~~|~~OSDU~~|~~Workbook Published/SeismicMigrationType.1.0.1.xlsx; commit SHA 4bab5ae7.~~|~~2022-06-25T15:58:03+02:00~~|
 
 
  
@@ -117,6 +129,7 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicMigrationTypeID | one |  |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicMigrationTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

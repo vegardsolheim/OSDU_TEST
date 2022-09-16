@@ -7,9 +7,10 @@
 The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize) included by types carrying embedded table properties. Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractColumnBasedTable:1.0.0`
 * Schema status: PUBLISHED
-* Link to &rarr; [Proposal workbook AbstractColumnBasedTable.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook AbstractColumnBasedTable.1.0.0.xlsx](../../Proposals/abstract/AbstractColumnBasedTable.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractColumnBasedTable.1.0.0.json](../../Authoring/abstract/AbstractColumnBasedTable.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractColumnBasedTable.1.0.0.json](../../Generated/abstract/AbstractColumnBasedTable.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractColumnBasedTable.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractColumnBasedTable.1.0.0.json)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--StratigraphicColumn:1.0.0`](../../Examples/WorkedExamples/Reservoir%20Data/Stratigraphy/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

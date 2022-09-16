@@ -9,9 +9,10 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook PropertyType.1.0.0.xlsx](../../Proposals/reference-data/PropertyType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook PropertyType.1.0.0.xlsx](../../Proposals/reference-data/PropertyType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema PropertyType.1.0.0.json](../../Authoring/reference-data/PropertyType.1.0.0.json)
 * Link to &rarr; [Generated Schema PropertyType.1.0.0.json](../../Generated/reference-data/PropertyType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PropertyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PropertyType.1.0.0.json)
 * Link to &rarr; [Example Record PropertyType.1.0.0.json](../../Examples/reference-data/PropertyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Consistent Application Context using UnitOfMeasureConfiguration](../../Examples/WorkedExamples/UnitOfMeasureConfiguration/README.md)
  

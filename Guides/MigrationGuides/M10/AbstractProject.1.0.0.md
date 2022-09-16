@@ -6,7 +6,7 @@ M10 changes the indexing hints for [`osdu:wks:AbstractProject:1.0.0`](../../../E
 
 * `data.Contractors[]` changes from `flattened` to `nested` for better scoped search responses.
 
-# Migration
+# Migration to `osdu:wks:AbstractProject:1.0.0`
 
 In order to become effective, the records including the `AbstractProject` fragment must be re-indexed.
 

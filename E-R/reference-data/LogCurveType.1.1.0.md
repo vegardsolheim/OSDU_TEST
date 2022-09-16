@@ -9,10 +9,11 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
 * Schema status: PUBLISHED
 * Governance Authorities: Energistics
 * Reference value type, governance model: LOCAL
-* **Migration Guide** to schema kind [`osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
-* Link to &rarr; [Proposal workbook LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/LogCurveType.1.1.0.xlsx)
+* **Migration Guide** [`osdu:wks:reference-data--LogCurveType:1.0.0` &rarr; `osdu:wks:reference-data--LogCurveType:1.1.0`](../../Guides/MigrationGuides/M10/LogCurveType.1.0.0.md)
+* Link to &rarr; [Proposal workbook LogCurveType.1.1.0.xlsx](../../Proposals/reference-data/LogCurveType.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema LogCurveType.1.1.0.json](../../Authoring/reference-data/LogCurveType.1.1.0.json)
 * Link to &rarr; [Generated Schema LogCurveType.1.1.0.json](../../Generated/reference-data/LogCurveType.1.1.0.json)
+* Link to &rarr; [Community Schema Registration Resource LogCurveType.1.1.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/LogCurveType.1.1.0.json)
 * Link to &rarr; [Example Record LogCurveType.1.1.0.json](../../Examples/reference-data/LogCurveType.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

@@ -9,9 +9,10 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook TestSubType.1.0.0.xlsx](../../Proposals/reference-data/TestSubType.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook TestSubType.1.0.0.xlsx](../../Proposals/reference-data/TestSubType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema TestSubType.1.0.0.json](../../Authoring/reference-data/TestSubType.1.0.0.json)
 * Link to &rarr; [Generated Schema TestSubType.1.0.0.json](../../Generated/reference-data/TestSubType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TestSubType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TestSubType.1.0.0.json)
 * Link to &rarr; [Example Record TestSubType.1.0.0.json](../../Examples/reference-data/TestSubType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -117,24 +118,24 @@ Well Barrier Element test sub-types for the barrier component being tested such 
 |Emergency%20System%20Test|Emergency System Test|Emergency System Test|Emergency System Test|IPTGlobal|Emergency%20System%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |FIT%20%2F%20LOT|FIT / LOT|FIT / LOT|FIT / LOT|IPTGlobal|FIT%20%2F%20LOT|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Function%20Test|Function Test|Function Test|Function Test|IPTGlobal|Function%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IPTGlobal|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Injection%20Test|Injection Test|Injection Test|Injection Test|IPTGlobal|Injection%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IRS / CWOR / WCP Test|IPTGlobal|IRS%20%2F%20CWOR%20%2F%20WCP%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Line%20Test|Line Test|Line Test|Line Test|IPTGlobal|Line%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Lower%20Completions%20Test|Lower Completions Test|Lower Completions Test|Lower Completions Test|IPTGlobal|Lower%20Completions%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Lubricator%20Test|Lubricator Test|Lubricator Test|Lubricator Test|IPTGlobal|Lubricator%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|MPD%20Manifold%20Test|MPD Manifold Test|MPD Manifold Test|MPD Manifold Test|IPTGlobal|MPD%20Manifold%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Manifold%20Test|Manifold Test|Manifold Test|Manifold Test|IPTGlobal|Manifold%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Miscellaneous%20Test|Miscellaneous Test|Miscellaneous Test|Miscellaneous Test|IPTGlobal|Miscellaneous%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|MPD%20Manifold%20Test|MPD Manifold Test|MPD Manifold Test|MPD Manifold Test|IPTGlobal|MPD%20Manifold%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Negative%20%2F%20Inflow%20Test|Negative / Inflow Test|Negative / Inflow Test|Negative / Inflow Test|IPTGlobal|Negative%20%2F%20Inflow%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Operator%20Test|Operator Test|Operator Test|Operator Test|IPTGlobal|Operator%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Packer%20%2F%20Hanger%20Test|Packer / Hanger Test|Packer / Hanger Test|Packer / Hanger Test|IPTGlobal|Packer%20%2F%20Hanger%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Pilot%20Test|Pilot Test|Pilot Test|Pilot Test|IPTGlobal|Pilot%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Plug%20Test|Plug Test|Plug Test|Plug Test|IPTGlobal|Plug%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Quick%20Test%20Sub|Quick Test Sub|Quick Test Sub|Quick Test Sub|IPTGlobal|Quick%20Test%20Sub|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|ROV%20Verification%20Test|ROV Verification Test|ROV Verification Test|ROV Verification Test|IPTGlobal|ROV%20Verification%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Recommission%20BOP%20Component|Recommission BOP Component|Recommission BOP Component|Recommission BOP Component|IPTGlobal|Recommission%20BOP%20Component|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Rigid%20Conduit%20%2F%20Boost%20Line%20Test|Rigid Conduit / Boost Line Test|Rigid Conduit / Boost Line Test|Rigid Conduit / Boost Line Test|IPTGlobal|Rigid%20Conduit%20%2F%20Boost%20Line%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Riser%20Test|Riser Test|Riser Test|Riser Test|IPTGlobal|Riser%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|ROV%20Verification%20Test|ROV Verification Test|ROV Verification Test|ROV Verification Test|IPTGlobal|ROV%20Verification%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |SCSSV%20Test|SCSSV Test|SCSSV Test|SCSSV Test|IPTGlobal|SCSSV%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Shear%20Rams%20Test|Shear Rams Test|Shear Rams Test|Shear Rams Test|IPTGlobal|Shear%20Rams%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Shop%20Test|Shop Test|Shop Test|Shop Test|IPTGlobal|Shop%20Test|Workbook Published/TestSubType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|

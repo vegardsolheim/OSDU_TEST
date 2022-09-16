@@ -37,7 +37,7 @@
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.0.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
         "version": 1605873241000221,
         "acl": {
           "owners": [
@@ -110,7 +110,7 @@
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
-          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:DepthMigratedDepth:",
+          "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel:",
           "ReplacementVelocity": 12345.6,
           "ShiftApplied": 12345.6,
           "Precision": {

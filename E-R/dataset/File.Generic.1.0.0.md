@@ -8,18 +8,19 @@ The Generic File template.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:dataset--File.Generic:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
-* Link to &rarr; [Proposal workbook File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook File.Generic.1.0.0.xlsx](../../Proposals/dataset/File.Generic.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema File.Generic.1.0.0.json](../../Authoring/dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Generated Schema File.Generic.1.0.0.json](../../Generated/dataset/File.Generic.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource File.Generic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//dataset/File.Generic.1.0.0.json)
 * Link to &rarr; [Example Record File.Generic.1.0.0.json](../../Examples/dataset/File.Generic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Time Depth Curves and VSP](../../Examples/WorkedExamples/CheckshotVSP/README.md)
 * Link to worked examples in context &rarr; [Topic: Rock Sample Analysis, Kentish Knock South 1](../../Examples/WorkedExamples/RockSampleAnalysis/README.md)
 * Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellLog`](../../Examples/WorkedExamples/WellLog/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of File.Generic System Properties (Version Generic.1.0.0)
+## 1. Table of File.Generic System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -121,6 +122,7 @@ The Generic File template.
 | Referred to by | [AbstractWPCGroupType.1.0.0](../abstract/AbstractWPCGroupType.1.0.0.md) | Artefacts[].ResourceID | many (as array) | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
+| Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

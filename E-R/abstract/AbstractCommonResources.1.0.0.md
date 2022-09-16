@@ -7,10 +7,11 @@
 Common resources to be injected at root 'data' level for every entity, which is persistable in Storage. The insertion is performed by the OsduSchemaComposer script.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractCommonResources:1.0.0`
 * Schema status: PUBLISHED
-* **Migration Guide** to schema kind [`osdu:wks:AbstractCommonResources:1.0.0`](../../Guides/MigrationGuides/M12/AbstractCommonResources.1.0.0.md)
-* Link to &rarr; [Proposal workbook AbstractCommonResources.1.0.0.xlsx](../../Proposals/abstract/AbstractCommonResources.1.0.0.xlsx)
+* **Migration Guide** [`osdu:wks:AbstractCommonResources:1.0.0`](../../Guides/MigrationGuides/M12/AbstractCommonResources.1.0.0.md)
+* Link to &rarr; [Proposal workbook AbstractCommonResources.1.0.0.xlsx](../../Proposals/abstract/AbstractCommonResources.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractCommonResources.1.0.0.json](../../Authoring/abstract/AbstractCommonResources.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractCommonResources.1.0.0.json](../../Generated/abstract/AbstractCommonResources.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource AbstractCommonResources.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractCommonResources.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

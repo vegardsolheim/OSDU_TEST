@@ -11,6 +11,7 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema PPFGCurveMnemonic.1.0.0.json](../../Authoring/reference-data/PPFGCurveMnemonic.1.0.0.json)
 * Link to &rarr; [Generated Schema PPFGCurveMnemonic.1.0.0.json](../../Generated/reference-data/PPFGCurveMnemonic.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource PPFGCurveMnemonic.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/PPFGCurveMnemonic.1.0.0.json)
 * Link to &rarr; [Example Record PPFGCurveMnemonic.1.0.0.json](../../Examples/reference-data/PPFGCurveMnemonic.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -178,10 +179,10 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
 |SHAZ|SHAZ|SHAZ|Maximum Horizontal Stress Azimuth|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |SHmaxG|SHmaxG|SHmaxG|Max Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |SHmax|SHmax|SHmax|Max Horizontal Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|SVG|SVG|SVG|Vertical Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|SV|SV|SV|Vertical Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |ShminG|ShminG|ShminG|Minimum Horizontal Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Shmin|Shmin|Shmin|Minimum Horizontal Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|SVG|SVG|SVG|Vertical Stress Gradient|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|SV|SV|SV|Vertical Stress|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |TEMPA|TEMPA|TEMP A|Temperature Annular |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |TEMPBHA|TEMPBHA|TEMP BHA|Temperature BHA |OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |TEMPC|TEMPC|TEMP C|Corrected Temperature|OSDU|Workbook Published/PPFGCurveMnemonic.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

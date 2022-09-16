@@ -9,9 +9,10 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook FluidPropertyName.1.0.0.xlsx](../../Proposals/reference-data/FluidPropertyName.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook FluidPropertyName.1.0.0.xlsx](../../Proposals/reference-data/FluidPropertyName.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema FluidPropertyName.1.0.0.json](../../Authoring/reference-data/FluidPropertyName.1.0.0.json)
 * Link to &rarr; [Generated Schema FluidPropertyName.1.0.0.json](../../Generated/reference-data/FluidPropertyName.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource FluidPropertyName.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/FluidPropertyName.1.0.0.json)
 * Link to &rarr; [Example Record FluidPropertyName.1.0.0.json](../../Examples/reference-data/FluidPropertyName.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -119,9 +120,9 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
 |Ph|Ph|Ph|Ph|Ph|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Potassium|Potassium|Potassium|Potassium|Potassium|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Pv|Pv|Pv|Pv|Pv|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|Tau0|Tau0|Tau0|Tau0|Tau0|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |TCT|TCT|TCT|TCT|TCT|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |TSS|TSS|TSS|TSS|TSS|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Tau0|Tau0|Tau0|Tau0|Tau0|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Type|Type|Type|Type|Type|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 |Yp|Yp|Yp|Yp|Yp|Workbook Published/FluidPropertyName.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
 

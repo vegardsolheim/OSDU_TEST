@@ -28,6 +28,8 @@ rudimentary support; however, only stating that the property carries a `DateTime
 
 </details>
 
+[Back to TOC](#TOC)
+
 ## 4.1 Challenge
 
 One of the principles of the OSDU Data Platform is to keep data unconverted in its original FoR context. This enables
@@ -104,6 +106,8 @@ are represented in three different units, `us`, `ms` and `s`.
 > record - in the example the `TraceDomainUOM` (see schema for 
 > [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.1.0.md)) is not present. 
 > This avoids confusion.
+
+[Back to TOC](#TOC)
 
 ### 4.1.2 Data Consistency and Validation
 
@@ -308,6 +312,8 @@ actual description to the record.
 The Azimuth reference is listed here for completeness and future specification. The goal is to describe the Azimuth
 context completely for magnetic North, map, or grid North *versus* true North/geographic North.
 
+[Back to TOC](#TOC)
+
 ### 4.2.2 FoR in Records
 
 The system property `meta[]` is part of every OSDU schema and contains the FoR contexts for the record. The schema is
@@ -316,7 +322,9 @@ the `kind` property value.
 
 Currently, the properties `kind`, `name`, and `persistableReference` are common for all. `persistableReference` strings
 are serialized JSON structures; their schema is defined
-in [`AbstractPersistableReference`](../../E-R/abstract/AbstractPersistableReference.1.0.0.md). The optional `name`
+in [`AbstractPersistableReference`](../../E-R/abstract/AbstractPersistableReference.1.0.0.md). Code generators
+like [quicktype](https://quicktype.io) can be employed to create code, which, embedded in applications, can produce the
+persistable reference strings. The optional `name`
 property is acting as a human-readable, natural key, and may help in checking and validating the records.
 Specialized `meta` array items contain additional references to the OSDU reference value types, such as `UnitOfMeasure`
 and `CoordinateReferenceSystem`. The following contexts are described:
@@ -552,6 +560,8 @@ follows the same pattern as for the other `meta` specializations.
 The code `GridNorth` will eventually require a CRS reference, and `MagneticNorth` would require the model reference and
 the measurement epoch.
 
+[Back to TOC](#TOC)
+
 ### 4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation
 
 OSDU ships a comprehensive list of `CoordinateReferenceSystem` (CRS) and `CoordinateTransformation` (CT) reference value
@@ -637,6 +647,8 @@ The record `id` then becomes:
 > * `data-partition-id:reference-data--CoordinateTransformation:EPSG::15851`
 > * `data-partition-id:reference-data--CoordinateTransformation:EPSG::1613`
 
+[Back to TOC](#TOC)
+
 ## 4.3 Ingestion, Mapping to Platform Unit of Measure Standard
 
 The OSDU platform standard for _Unit of Measure_ is based on Energistics. Unit quantities and unit of measure
@@ -701,6 +713,298 @@ diagram looks like this:
 
 ![Overview-E-R.png](../../Examples/WorkedExamples/UnitOfMeasureLookUp/Illustrations/InstanceDiagram-LIS-LAS--F.png)
 
+[Back to TOC](#TOC)
+
+## 4.4 Finding the correct CoordinateReferenceSystem
+
+The goal is to provide a reference to a CoordinateReferenceSystem (CRS), which supports the 'normalization'
+of `AsIngestedCoordinates` to `Wgs84Coordinates` in the
+[AbstractSpatialLocation](../../E-R/abstract/AbstractSpatialLocation.1.1.0.md) structures. For this to work, the CRS
+needs to be bound to a transformation to WGS 84 so that the normalizer is provided with the details to perform the
+transformation to WGS 84. Such CRSs are called BoundCRS, a geographic or projected CRS bound to a transformation to WGS
+84[^4].
+
+It can be challenging to find the correct EPSG codes for a coordinate reference system and coordinate transformation. If
+possible, delegate the task to a Geomatics subject-matter expert, or at least confirm the findings with that role.
+
+First, review some basics: 
+
+1. Schemas for [Coordinate Reference System](../../E-R/reference-data/CoordinateReferenceSystem.1.1.0.md), 
+   [Coordinate Transformation](../../E-R/reference-data/CoordinateTransformation.1.1.0.md). 
+2. Section [4.2.3 Conventions for CoordinateReferenceSystem and CoordinateTransformation](#423-conventions-for-coordinatereferencesystem-and-coordinatetransformation) above. 
+
+Then, collect contextual spatial information about the data instance. Typically, some hints are available, for example,
+textual information in a seismic EBCDIC header. Use these hints to narrow the search for coordinate reference systems.
+
+Even without the OSDU reference-value catalogs for coordinate reference systems and coordinate transformations there is
+some help via the [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html) [^3] provided. The following
+use cases demonstrate strategies about how to narrow in on good candidates and enabling decent choices.
+
+[Back to TOC](#TOC)
+
+### 4.4.1 Finding the unbound CRS from Textual Hints
+
+This is using Text Search in [EPSG Geodetic Parameter Dataset](https://epsg.org/home.html) [^3]. Let us assume that the
+following text fragments are considered as hints, which can be useful. Taking the example of the Volve seismic volume 
+in the [OSDU Open Test Data](https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/tree/master/),
+one finds the spatial reference in the TextualFileHeader:
+
+```text
+C37 GEODETIC DATUM ED50(NOR) PROJECTION UTM ZONE 31N CENTRAL MERID.3 0 0.000E   
+C38 FALSE EASTING: 500000.00E  SPHEROID INT. ORIGO GRID ROTATION IN SECONDS     
+```
+
+The keywords to use in EPSG are `ED50`, `UTM`, `31N`
+
+![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositorySearch23031ByNames.png)
+
+Select the CRSs tab in the results table. With these keywords the search resulted in one CRS, "ED50 / UTM zone 31N" with code 23031. The EBCDIC header contained a
+few other parameters to cross-check with the detailed report (by clicking on the link in the Name column) from the EPSG 
+GeoRepository:
+
+- [x] from the header: `GEODETIC DATUM ED50` &rarr; this aligns with 23031's Base CRS: "ED50"
+- [x] from the header: `(NOR)` &rarr; this does not contradict 23031's Extent, which includes Norway
+- [x] from the header: `CENTRAL MERID.3 0 0.000E` &rarr; this aligns with 23031's Conversion parameter "Longitude of natural origin": 3 degree (a positive number means E)
+- [x] from the header: `FALSE EASTING: 500000.00` &rarr; this aligns with 23031's Conversion parameter "False easting": 500000 metre
+- [x] from the header: `SPHEROID INT.` &rarr; this does not contradict with 23031's  Base CRS &rarr; Datum &rarr; Ellipsoid: "International 1924" 
+
+Some clues like `ORIGO GRID ROTATION IN SECONDS` remain a mystery and cannot be associated. It is likely part of the bin
+grid definition.
+
+For the next step in defining the transformation to WGS 84, the 'normalized spatial reference' for spatial indexing, it
+is important to extract the Geographic CRS name "ED50". It happened to be part of the original hints, but it is
+important to get the correct name and spelling confirmed.
+
+[Back to TOC](#TOC)
+
+### 4.4.2 Finding the unbound CRS via a Code
+
+Often an EPSG code, a 4-5 digit number, is provided. This method is more precise and easier to use. The EPSG code 
+number is simply entered in the Text Search field:
+
+![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositorySearch23031ByNumber.png)
+
+Via the link in the Name column the name of the Geographic CRS can be found, which is important for the next step, the 
+definition of the transformation to WGS 84.
+
+[Back to TOC](#TOC)
+
+### 4.4.3 Finding the CoordinateTransformation to WGS 84
+
+For the global spatial indexing it is required to select a common Geographic CRS as the basis for normalization - just
+as the SI base units are used for numeric values in unit of measure context.
+
+The hints for the selection are given by 
+
+1. An approximate, representative location (in WGS 84 latitude and longitude) and a box drawn on the EPSG
+   GeoRepository's map selector.
+2. The name of the Geographic CRS, as discovered in the previous steps.
+3. The name of the WGS 84 Geographic CRS itself to narrow the filter.
+
+After clearing any previous search conditions, select the "Map Search" option, which opens a map.
+
+![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositoryMapSearch.png)
+
+As representative position a well location in the vicinity is selected - but the precision of the location is less
+important. Select "Search By Point" and enter the numbers for latitude and longitude. Box and polygon selections are
+also possible by require 'knowing' where the area of interest is, which may be difficult offshore.
+
+The resulting list is now filtered by the Geographic CRS names — in our example `ED50` and `WGS 84`
+
+![EpsgGeoRepositorySearch23031.png](Illustrations/04/EpsgGeoRepositoryCTSearch.png)
+
+Select the **Transformations** tab in the search results table. In this case the filtering left only one item, The
+CoordinateTransformation "ED50 to WGS 84 (24)" with code `1613`. Such successful filtering is not always guaranteed,
+however, the remaining list is usually short. When multiple choices are left it is good practice to look at the "
+Accuracy" property in the detailed report. It is recommended to select the CoordinateTransformation with the highest
+accuracy.
+
+If multiple CoordinateTransformations are offered, please also doublecheck the area of use for the selected
+Transformation. Click on the link, e.g., "ED50 to WGS 84 (24)" and expand the EXTENT tab (the given Point is guaranteed 
+to be inside the drawn polygon area, rectangles and polygons may not):
+
+![EpsgGeoRepositoryCTValidation.png](Illustrations/04/EpsgGeoRepositoryCTValidation.png)
+
+With the code `1613` the context to identify the bound CRS for spatial normalization is complete: CRS `23031`, CT: `1613`.
+
+### 4.4.4 Finding the BoundCRS
+
+OSDU provides default CRS catalog content as part in the community resource 
+[ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json](https://community.opengroup.org/osdu/data/data-definitions/-/blob/master/ReferenceValues/Manifests/reference-data/LOCAL/CRS_CT.json).
+This is a large file, which — after downloading — can be subjected to a simple test search.
+
+The record `id` for BoundCRSs is constructed using the EPSG code of the unbound CRS and the CoordinateTransformation combined in this format:
+
+```text
+EPSG::{{CRS_CODE}}_EPSG::{{CT_CODE}}
+```
+
+When replacing the variables {{CRS_CODE}} and {{CT_CODE}} in the current example, the text search value is:
+
+
+```text
+EPSG::23031_EPSG::1613
+```
+
+
+<details>
+<summary>The CRS_CT.json manifest contains a complete BoundCRS definition - search for <code>EPSG::23031_EPSG::1613</code>.</summary>
+
+The `{{NAMESPACE}}` is to be replaced by the data-partition-id for the environment in question.
+
+```json
+{
+   "id": "{{NAMESPACE}}:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613",
+   "data": {
+      "ID": "BoundProjected:EPSG::23031_EPSG::1613",
+      "Kind": "BoundProjected",
+      "Name": "ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]",
+      "PersistableReference": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],OPERATIONACCURACY[1.0],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}"
+   }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
+
+### 4.4.5 Platform Native Search
+
+When running live on the OSDU platform, a similar procedure can be applied using the 
+[CRS Catalog Service (V3)](https://community.opengroup.org/osdu/platform/system/reference/crs-catalog-service/-/blob/master/docs/api_spec/crs-catalog-openapi-v3.yaml#/Coordinate%20Reference%20Systems/post_coordinate_reference_system).
+The query payload to be POSTED needs to be populated with the hints as exercised above in the GeoRepository example. 
+
+If no CRS, no transformation or no BoundCRS could be found, this is a case for the Geomatics subject-matter expert to
+augment the CRS catalog if necessary. 
+
+### 4.4.6 Setting the AsIngestedCoordinates CRS
+
+The purpose of section [4.4 Finding the correct CoordinateReferenceSystem](#44-finding-the-correct-coordinatereferencesystem) 
+is to identify the CRS, which has to be inserted in the [AbstractSpatialLocation](../../E-R/abstract/AbstractSpatialLocation.1.1.0.md)'s `AsIngestedCoordinates.CoordinateReferenceSystemID`. Please expand the section below to inspect the relevant details.
+
+<details>
+
+<summary>Worked Example, SeismicTraceData, LiveTraceOutline AsIngestedCoordinates</summary>
+
+<OsduImportJSON>[Full example record](../../Examples/WorkedExamples/SeismicLoadingManifests/Examples/Records/seismic/seismic-wpc.json#only.data.LiveTraceOutline.AsIngestedCoordinates.type|CoordinateReferenceSystemID|persistableReferenceCrs|features)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LiveTraceOutline": {
+      "AsIngestedCoordinates": {
+        "type": "AnyCrsFeatureCollection",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::23031_EPSG::1613:",
+        "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"23031024\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"23031\"},\"name\":\"ED_1950_UTM_Zone_31N\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"ED_1950_UTM_Zone_31N\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Transverse_Mercator\\\"],PARAMETER[\\\"False_Easting\\\",500000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",3.0],PARAMETER[\\\"Scale_Factor\\\",0.9996],PARAMETER[\\\"Latitude_Of_Origin\\\",0.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",23031]]\"},\"name\":\"ED50 * EPSG-Nor S62 2001 / UTM zone 31N [23031,1613]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1613\"},\"name\":\"ED_1950_To_WGS_1984_24\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1950_To_WGS_1984_24\\\",GEOGCS[\\\"GCS_European_1950\\\",DATUM[\\\"D_European_1950\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-90.365],PARAMETER[\\\"Y_Axis_Translation\\\",-101.13],PARAMETER[\\\"Z_Axis_Translation\\\",-123.384],PARAMETER[\\\"X_Axis_Rotation\\\",0.333],PARAMETER[\\\"Y_Axis_Rotation\\\",0.077],PARAMETER[\\\"Z_Axis_Rotation\\\",0.894],PARAMETER[\\\"Scale_Difference\\\",1.994],OPERATIONACCURACY[1.0],AUTHORITY[\\\"EPSG\\\",1613]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
+        "features": [
+          {
+            "type": "AnyCrsFeature",
+            "properties": {},
+            "geometry": {
+              "type": "AnyCrsPolygon",
+              "coordinates": [
+                [
+                  [
+                    438727.0,
+                    6475514.4
+                  ],
+                  [
+                    431401.3,
+                    6477341.0
+                  ],
+                  [
+                    432562.5,
+                    6481998.4
+                  ],
+                  [
+                    439888.3,
+                    6480171.9
+                  ],
+                  [
+                    438727.0,
+                    6475514.4
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}
+```
+</details>
+
+With this information present, the [CRS Converter](https://community.opengroup.org/osdu/platform/system/reference/crs-conversion-service/-/blob/master/docs/v3/api_spec/crs_converter_openapi.json#/CRS%20Conversion/convertGeoJson) 
+can provide the WGS 84 normalized GeoJSON for spatial indexing. The data can also be persisted in the Storage records under Wgs84Coordinates:
+
+<details>
+
+<summary>Worked Example, SeismicTraceData, LiveTraceOutline Wgs84Coordinates</summary>
+
+<OsduImportJSON>[Full example record](../../Examples/WorkedExamples/SeismicLoadingManifests/Examples/Records/seismic/seismic-wpc.json#only.data.LiveTraceOutline.AppliedOperations|Wgs84Coordinates)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LiveTraceOutline": {
+      "AppliedOperations": [
+        "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 5 points converted",
+        "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 5 points successfully transformed"
+      ],
+      "Wgs84Coordinates": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "properties": {},
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    1.823767236,
+                    58.42946998
+                  ],
+                  [
+                    1.949673713,
+                    58.4141567
+                  ],
+                  [
+                    1.968324105,
+                    58.45614207
+                  ],
+                  [
+                    1.84227351,
+                    58.47147214
+                  ],
+                  [
+                    1.823767236,
+                    58.42946998
+                  ]
+                ]
+              ]
+            }
+          }
+        ],
+        "bbox": [
+          1.823767236,
+          58.4141567,
+          1.968324105,
+          58.45614207
+        ]
+      }
+    }
+  }
+}
+```
+</details>
+
+The CRS Converter logs the `operationsApplied` in the response, which are recommended to be stored
+in `data.LiveTraceOutline.Wgs84Coordinates.AppliedOperations` for traceability.
+
+[Back to TOC](#TOC)
+
 ---
 
 ## Links
@@ -715,3 +1019,4 @@ Footnotes
 however is populated such that a schema frame of reference evaluation **_can_** be performed.
 [^2]: For more information about WGS 84, please refer to: https://en.wikipedia.org/wiki/World_Geodetic_System.
 [^3]: For EPSG, see [The EPSG Geodetic Parameter Set](https://epsg.org/home.html) and [IOGP Geomatics](https://www.iogp.org/geomatics/).
+[^4]: There is an exception to this rule: CRSs based on WGS 84 do **_not_** have to be associated with a transformation to achieve the normalization to WGS 84. 

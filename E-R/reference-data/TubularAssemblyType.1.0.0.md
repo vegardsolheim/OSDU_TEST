@@ -11,6 +11,7 @@ Used to describe the type of tubular assemblies.
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema TubularAssemblyType.1.0.0.json](../../Authoring/reference-data/TubularAssemblyType.1.0.0.json)
 * Link to &rarr; [Generated Schema TubularAssemblyType.1.0.0.json](../../Generated/reference-data/TubularAssemblyType.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource TubularAssemblyType.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TubularAssemblyType.1.0.0.json)
 * Link to &rarr; [Example Record TubularAssemblyType.1.0.0.json](../../Examples/reference-data/TubularAssemblyType.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -127,10 +128,10 @@ Used to describe the type of tubular assemblies.
 |KillString|KillString|Kill String|&#x27;Kill String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |LockdownAssembly|LockdownAssembly|Lockdown Assembly|&#x27;Lockdown Assembly&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |MechanicalItem|MechanicalItem|Mechanical Item|&#x27;Mechanical Item&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
-|MillString|MillString|Mill String|&#x27;Mill String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |MillingString|MillingString|Milling String|&#x27;Milling String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|milling ; dressing ; cutting|
-|PackerWithTail|PackerWithTail|Packer with Tail|&#x27;Packer with Tail&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|MillString|MillString|Mill String|&#x27;Mill String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |PackerlessLinerTopPBR|PackerlessLinerTopPBR|Packerless - Liner top PBR|&#x27;Packerless - Liner top PBR&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|PackerWithTail|PackerWithTail|Packer with Tail|&#x27;Packer with Tail&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionCasing|ProductionCasing|Production Casing|&#x27;Production Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionLiner|ProductionLiner|Production Liner|&#x27;Production Liner&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |ProductionPackerAssembly|ProductionPackerAssembly|Production Packer Assembly|&#x27;Production Packer Assembly&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
@@ -144,8 +145,8 @@ Used to describe the type of tubular assemblies.
 |SuckerRods|SuckerRods|Sucker Rods|&#x27;Sucker Rods&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |SurfaceCasing|SurfaceCasing|Surface Casing|&#x27;Surface Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |SwagedCasing|SwagedCasing|Swaged Casing|&#x27;Swaged Casing&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
-|TCPString|TCPString|TCP String|&#x27;TCP String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |TaperedString|TaperedString|Tapered String|&#x27;Tapered String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
+|TCPString|TCPString|TCP String|&#x27;TCP String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |TiebackString|TiebackString|Tieback String|&#x27;Tieback String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |VelocityString|VelocityString|Velocity String|&#x27;Velocity String&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|
 |Whipstock|Whipstock|Whipstock|&#x27;Whipstock&#x27; typed Assembly|Workbook Published/TubularAssemblyType.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|None|

@@ -434,6 +434,7 @@ class "GenericProperty" <<work-product-component>>
    class "VelocityAnalysisMethod" <<reference-data>>
    "VelocityModeling" --> "1" "VelocityAnalysisMethod" : "VelocityAnalysisMethodID"
    "VelocityModeling" --> "1" "SeismicBinGrid" : "BinGridID"
+   "VelocityModeling" --> "*" "SeismicLineGeometry" : "SeismicLineGeometries[]"
    "SeismicHorizon" --> "*" "UnitOfMeasure" : "SeismicAttributes[].SeismicAttributeUOM"
    class "SeismicTraceData" <<work-product-component>>
    "SeismicHorizon" --> "*" "SeismicTraceData" : "SeismicTraceDataID[]"
@@ -542,11 +543,13 @@ class "GenericProperty" <<work-product-component>>
    "SeismicProcessingProject" *-- "1" "AbstractProject" : "allOf"
    "SeismicProcessingProject" *-- "1" "AbstractProjectActivity" : "allOf"
    "SeismicProcessingProject" --> "*" "SeismicAcquisitionSurvey" : "SeismicAcquisitionSurveys[]"
+   "SeismicProcessingProject" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicTraceData" --> "1" "Seismic3DInterpretationSet" : "Preferred3DInterpretationSetID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    class "SeismicTraceSortOrder" <<reference-data>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
+   "SeismicTraceData" --> "1" "TimeSeries" : "TimeSeriesID"
    "SeismicHorizon" --> "1" "SeismicBinGrid" : "BinGridID"
    "SeismicHorizon" --> "*" "SeismicLineGeometry" : "SeismicLineGeometryIDs[]"
    "SeismicHorizon" --> "1" "RepresentationRole" : "Role"

@@ -90,6 +90,7 @@ A new minor version of SeismicAcquisitionSurvey is provided supporting the Verti
 to source and receiver configurations relating to wellbores. Details about the additional properties can be found in 
 this [SeismicAcquisitionSurvey migration page](./SeismicAcquisitionSurvey.1.1.0.md).
 
+
 # Links
 
 * [Back to Migration Guides](../README.md)

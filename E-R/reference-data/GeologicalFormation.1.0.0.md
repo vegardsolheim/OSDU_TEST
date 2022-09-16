@@ -11,6 +11,7 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 * Reference value type, governance model: LOCAL
 * Link to &rarr; [Authoring Schema GeologicalFormation.1.0.0.json](../../Authoring/reference-data/GeologicalFormation.1.0.0.json)
 * Link to &rarr; [Generated Schema GeologicalFormation.1.0.0.json](../../Generated/reference-data/GeologicalFormation.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource GeologicalFormation.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/GeologicalFormation.1.0.0.json)
 * Link to &rarr; [Example Record GeologicalFormation.1.0.0.json](../../Examples/reference-data/GeologicalFormation.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -96,9 +97,9 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 |Bakken|Bakken|Bakken|Bakken Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |EagleFord|EagleFord|Eagle Ford|Eagle Ford Formation|USA|PPDM Members|https://pubs.usgs.gov/of/1994/0461/report.pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Ekofisk|Ekofisk|Ekofisk|Ekofisk Formation|North Sea|PPDM Members|https://www.npd.no/en/facts/geology/lithostratigraphy/|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
+|Kingfisher.HeartMember|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |KingFisher.Shale|KingFisher.Shale|Kingfisher Shale|Kingfisher Shale|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |KingFisher|KingFisher|Kingfisher|Kingfisher Formation|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
-|Kingfisher.HeartMember|Kingfisher.HeartMember|Heart Member|Kingfisher Heart Member|Australia|PPDM Members|https://asud.ga.gov.au/search-stratigraphic-units|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |Lodgepole|Lodgepole|Lodgepole|Lodgepole Formation|USA|PPDM Members|https://www.dmr.nd.gov/ndgs/documents/Publication_List/pdf/Strat-column-NDGS-(2009).pdf|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |VikingASand|VikingASand|Viking A|Viking A Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|
 |VikingBSand|VikingBSand|Viking B|Viking B Sand|Western Canada|PPDM Members|https://ags.aer.ca/publication/alberta-table-formations|Workbook Published/GeologicalFormation.1.0.0.xlsx; commit SHA c1d72417.|2021-03-16T11:23:02+01:00|

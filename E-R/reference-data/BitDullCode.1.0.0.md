@@ -9,9 +9,10 @@ The IADC bit dull codes
 * Schema status: PUBLISHED
 * Governance Authorities: IADC
 * Reference value type, governance model: FIXED
-* Link to &rarr; [Proposal workbook BitDullCode.1.0.0.xlsx](../../Proposals/reference-data/BitDullCode.1.0.0.xlsx)
+* Link to &rarr; [Proposal workbook BitDullCode.1.0.0.xlsx](../../Proposals/reference-data/BitDullCode.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema BitDullCode.1.0.0.json](../../Authoring/reference-data/BitDullCode.1.0.0.json)
 * Link to &rarr; [Generated Schema BitDullCode.1.0.0.json](../../Generated/reference-data/BitDullCode.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource BitDullCode.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/BitDullCode.1.0.0.json)
 * Link to &rarr; [Example Record BitDullCode.1.0.0.json](../../Examples/reference-data/BitDullCode.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -127,9 +128,9 @@ The IADC bit dull codes
 |SD|SD|SD|Shirttail Damage|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |SS|SS|SS|Self-Sharpening Wear|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |TR|TR|TR|Tracking|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
+|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |WO|WO|WO|WashOut on Bit|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 |WT|WT|WT|Worn Teeth/Cutters|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
-|unknown|unknown|unknown|The value is not known. This value should not be used in normal situations. All reasonable attempts should be made to determine the appropriate                value. Use of this value may result in rejection in some situations.|IADC|Workbook Published/BitDullCode.1.0.0.xlsx; commit SHA f5dc1f98.|2022-01-10T17:09:39+01:00|
 
 
  

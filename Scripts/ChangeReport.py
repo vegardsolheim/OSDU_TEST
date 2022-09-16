@@ -11,6 +11,7 @@ from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.ProposalSheet import ProposalSheet
 
 
 class ChangeReport(object):
@@ -38,6 +39,8 @@ class ChangeReport(object):
 
     def __init__(self, dependencies: dict):
         self.last_upd = ''
+        SchemaInfo.reset()
+        SchemaInfo.load_schema_status_dictionary()
         self.dependencies = dependencies
         self.COMMUNITY = os.getenv('COMMUNITY_SCHEMA_REPO')
         print(f'ChangeReport.COMMUNITY: {str(self.COMMUNITY)}')
@@ -46,7 +49,6 @@ class ChangeReport(object):
         self.__count = 0
         self.__parent_key = ''
         self.baseline_schemas = {}
-        self.schema_status = self.__load_schema_status()
         self.local_schemas = {}
         self.lines = ['[[_TOC_]]', '', '# Change Report']
         if self.COMMUNITY is not None:
@@ -58,7 +60,7 @@ class ChangeReport(object):
             self.__load_reference_schema_paths()
             self.__load_local_schema_paths()
             self.__save_report()
-            self.__save_schema_status()
+            SchemaInfo.save_schema_status_dictionary()
 
     def __load_reference_schema_paths(self):
         path = os.path.join(self.COMMUNITY, *self.LOAD_PATH, self.LOAD_SEQUENCE)
@@ -81,11 +83,14 @@ class ChangeReport(object):
                 continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
+            review_status = schema.get(Constants.OSDU_REVIEW_STATUS,
+                                       ProposalSheet.ACCEPTED)
+            # old schemas, not processed via Proposal workbooks are assumed to be ACCEPTED
             if kind in self.SKIP:
                 continue
-            if kind is not None and kind not in self.schema_status:
-                self.schema_status[kind] = Constants.SCHEMA_STATUS_DEVELOPMENT  # default; status is set manually
-            status_loc = self.schema_status.get(kind, Constants.SCHEMA_STATUS_DEVELOPMENT)
+            if kind is not None:
+                SchemaInfo.set_schema_status(kind, review_status)
+            status_loc = SchemaInfo.get_schema_status(kind)
             sem_version_report = self.__check_semantic_version(older, file)
             older = file
             gty = os.path.basename(os.path.dirname(file))
@@ -171,19 +176,13 @@ class ChangeReport(object):
                      f'[{self.last_upd}](./{self.CHANGE_REPORTS_FOLDER}/ChangeReport-{self.last_upd}.md).'
         for i, line in enumerate(content):
             if line.startswith(search_hdr) and \
-                    ((i + 1 < len(content) and (content[i + 1].startswith(search_lnk))) or \
+                    ((i + 1 < len(content) and (content[i + 1].startswith(search_lnk))) or
                      (i + 2 < len(content) and (content[i + 2].startswith(search_lnk)))):
                 return  # we found a header already
         content.extend(
             ['\n', '\n', search_hdr + '\n', '\n', search_lnk + '\n'])  # add a header and link to the new change report
         with open(path, "w", encoding=Constants.UTF8) as text_file:
             text_file.writelines(''.join(content))
-
-    def __load_schema_status(self) -> dict:
-        return SchemaInfo.get_schema_status_dictionary()
-
-    def __save_schema_status(self):
-        SchemaInfo.save_schema_status_dictionary(self.schema_status)
 
     def __analyse(self, kind: str, schema: dict) -> str:
         b_schema = Utility.load_json(self.baseline_schemas[kind])

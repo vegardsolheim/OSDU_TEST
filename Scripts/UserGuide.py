@@ -58,6 +58,7 @@ class UsageGuide(object):
     LINKS = '## Links'
 
     def __init__(self):
+        self.__toc_link_to_chapter_name = {}
         files = Utility.find_files([], self.USAGE_GUIDE, '*.md')
         sorted_files = sorted(files)
         self.base_names = [os.path.basename(f) for f in sorted_files]
@@ -173,6 +174,9 @@ class UsageGuide(object):
         for header in headers:
             rel_path = pathlib.Path(Utility.get_relative_path(header.full_path, toc_file_path)).as_posix()
             toc.append(f"{(header.level - 1) * '  '}* [{header.heading}]({rel_path}#{header.anchor})")
+            if header.level == 1:
+                self.__toc_link_to_chapter_name[f'{os.path.basename(header.full_path)}'] = header.heading
+            self.__toc_link_to_chapter_name[f'{os.path.basename(header.full_path)}#{header.anchor}'] = header.heading
 
         toc.extend([
             '',
@@ -184,9 +188,9 @@ class UsageGuide(object):
         Utility.save_md(toc, self.GUIDE_TOC)
 
     def __determine_links_to_swap(self, base_file_name: str, content: str, headers: list) -> list:
-        links = dict(self.INLINE_LINK_RE.findall(content))
+        links = list(self.INLINE_LINK_RE.findall(content))
         to_swap = []
-        for key, value in links.items():
+        for key, value in links:
             if '#' in value and value != '#TOC':
                 anchor = value.split('#')[-1]
                 anchor_wo = Header.strip_number(anchor)
@@ -213,6 +217,9 @@ class UsageGuide(object):
                     content = f.read()
                 headers.extend(self.__extract_headers(content.split('\n'), md_path, chapter_no))
         return headers
+
+    def toc_link_to_chapter_name(self, toc_link: str) -> Union[str, None]:
+        return self.__toc_link_to_chapter_name.get(toc_link)
 
     @staticmethod
     def __extract_headers(lines: list, file: str, c_no: int) -> list:
@@ -282,11 +289,17 @@ class GlossaryItem(object):
            'OSDU-Entities': '__osdu_entities',
            'Explanation': '__explanation',
            'SeeAlso': '__see_also',
-           'RelatedObjects': '__related_objects'}
+           'RelatedObjects': '__related_objects',
+           'UsageGuideLinks': '__usage_guide_links'}
+    __FILE_TO_CHAPTER_NAMES = None
 
-    def __init__(self, properties: dict):
+    def __init__(self, properties: dict, usage_guide: UsageGuide):
+        self.__usage_guide = usage_guide
+        GlossaryItem.__FILE_TO_CHAPTER_NAMES = Glossary.get_guide_chapters()
         for k, v in properties.items():
             if k in self.PRP:
+                if isinstance(v, str):
+                    v = v.replace('\r\n', '\n')  # Windows text file exception
                 self.__setattr__(self.PRP[k], v)
 
     def term(self) -> Union[str, None]:
@@ -325,11 +338,29 @@ class GlossaryItem(object):
         except AttributeError:
             return None
 
+    def usage_guide_links(self) -> Union[str, None]:
+        try:
+            return self.__getattribute__(self.PRP['UsageGuideLinks'])
+        except AttributeError:
+            return None
+
     def get_link(self) -> Union[str, None]:
         references = []
         if self.see_also() is not None:
             target = '#' + '-'.join(ValidateInternalLinks.clean_anchor(self.see_also()).split())
             references.append(f'&rarr; _See also_ {UsageGuide.MD_LINK.format(self.see_also(), target)}.')
+        if self.usage_guide_links() is not None:
+            md_links = []
+            for item in self.usage_guide_links().split():
+                md_base_name = item.split('#', 1)[0]  # get the md filename
+                chapter = self.__usage_guide.toc_link_to_chapter_name(item)
+                md_full_path = GlossaryItem.__FILE_TO_CHAPTER_NAMES.get(md_base_name)
+                if md_full_path and chapter:
+                    rel_path = Utility.get_relative_path(md_full_path, os.path.dirname(Glossary.GLOSSARY_PATH))
+                    rel_path = f'{pathlib.Path(rel_path).as_posix()}#{item.split("#", 1)[-1]}'
+                    md_links.append(UsageGuide.MD_LINK.format(chapter, rel_path))
+            if md_links:
+                references.append(f"&rarr; _Schema Usage Guide:_ {', '.join(md_links)}")
 
         if self.related_objects() is not None:
             md_links = []
@@ -341,7 +372,7 @@ class GlossaryItem(object):
                     md_links.append(UsageGuide.MD_LINK.format(item, pathlib.Path(rel_path).as_posix()))
             if md_links:
                 references.append(f"&rarr; _OSDU types/schemas:_ {', '.join(md_links)}")
-        return '   <br>\n{}'.join(references) if references else None
+        return '   <br>'.join(references) if references else None
 
     def __str__(self):
         return f'{str(self.term())} -> {str(self.explanation())}'
@@ -351,14 +382,18 @@ class Glossary(object):
     GLOSSARY_XLSX = ['_doc', 'GlossaryAndIndexResources', 'Glossary.xlsx']
     MAPPING_CSV = ['_doc', 'GlossaryAndIndexResources', 'EntitySynonymMapping.csv']
     GLOSSARY_DOC = ['Guides', 'Chapters', '91-Glossary.md']
+    PREV_CHAPTER_MD = '90-References.md'
+    NEXT_CHAPTER_MD = '92-Proposals.md'
     SHEET_NAME = 'Glossary'
     MD_KIND_LOOKUP = None
+    GUIDE_CHAPTERS = None
     GLOSSARY_PATH = None
     LINK_TO_INDEX = '<LINK TO INDEX>'
     GROUP_TYPES = [Constants.DATASET_DATA_GROUP_TYPE, Constants.MASTER_DATA_GROUP_TYPE,
                    Constants.REFERENCE_DATA_GROUP_TYPE, Constants.WPC_GROUP_TYPE, Constants.WP_GROUP_TYPE]
 
-    def __init__(self):
+    def __init__(self, usage_guide: UsageGuide):
+        self.__usage_guide = usage_guide
         Glossary.MD_KIND_LOOKUP = EntityTypeToMarkdown()
         Glossary.GLOSSARY_PATH = os.path.join(Constants.SCHEMA_ROOT, *self.GLOSSARY_DOC)
         self.glossary_items = self.__read_glossary_xlsx()
@@ -367,7 +402,7 @@ class Glossary(object):
         self.__create_glossary()
 
     def __create_glossary(self):
-        lines = ['# Glossary of Terms', '']
+        lines = self.__get_header()
         toc_line = 'Quick Navigation: '
         terms = {}
         for glossary_item in self.glossary_items:
@@ -403,7 +438,28 @@ class Glossary(object):
         toc_line += ' - [Top of Page](#TOC)'
         for i, line in enumerate(lines):
             lines[i] = lines[i].replace(self.LINK_TO_INDEX, toc_line)
+        lines.extend(self.__get_footer())
         Utility.save_md(lines, self.GLOSSARY_PATH)
+
+    @staticmethod
+    def get_guide_chapters() -> dict:
+        files = Utility.find_files(Glossary.GLOSSARY_DOC[:2], Constants.SCHEMA_ROOT, '*.md')
+        return {os.path.basename(file): file for file in files}
+
+    def __get_header(self) -> list:
+        title = self.__usage_guide.toc_link_to_chapter_name(Glossary.PREV_CHAPTER_MD)
+        prev_link = UsageGuide.MD_LINK.format(title, Glossary.PREV_CHAPTER_MD)
+        this_chapter = f'# {self.__usage_guide.toc_link_to_chapter_name(Glossary.GLOSSARY_DOC[-1])}'
+        return [f'<a name="TOC"></a> Previous Chapter: {prev_link}', '', this_chapter, '']
+
+    def __get_footer(self) -> list:
+        title = self.__usage_guide.toc_link_to_chapter_name(Glossary.NEXT_CHAPTER_MD)
+        next_link = UsageGuide.MD_LINK.format(title, Glossary.NEXT_CHAPTER_MD)
+        return ['', '---', '',
+                '## Links', '',
+                '1. Return to the [Beginning of the Chapter](#TOC)',
+                f'2. Next Chapter: {next_link}',
+                '3. Browse to the [Schema Usage Guide Table of Contents](../README.md)']
 
     @staticmethod
     def __add_a_single_item(term: str, explanation: str, indent: str) -> list:
@@ -427,7 +483,7 @@ class Glossary(object):
     def __read_glossary_csv(self) -> list:
         items = []
         path = os.path.join(Constants.SCHEMA_ROOT, *self.MAPPING_CSV)
-        with open(path, newline='') as csvfile:
+        with open(path, newline='', encoding=Constants.UTF8) as csvfile:
             csv_reader = csv.reader(csvfile)
             header = []
             for row in csv_reader:
@@ -435,11 +491,11 @@ class Glossary(object):
                     header = row
                 else:
                     record = {header[i]: v for i, v in enumerate(row)}
-                    items.append(GlossaryItem(record))
+                    items.append(GlossaryItem(record, self.__usage_guide))
         return items
 
     def __entity_type_list(self) -> list:
-        headers = ['Term', 'MappingKind', 'OSDU-Entities', 'Explanation', 'RelatedObjects']
+        headers = ['Term', 'MappingKind', 'OSDU-Entities', 'Explanation', 'RelatedObjects', 'UsageGuideLinks']
         items = []
         for key, js_path in Glossary.MD_KIND_LOOKUP.entity_json.items():
             gt = os.path.basename(os.path.dirname(js_path))
@@ -452,12 +508,14 @@ class Glossary(object):
                     item = {headers[0]: term, headers[1]: 'Synonym',
                             headers[2]: f'OSDU entity type **{key}** in group-type {gt}',
                             headers[3]: f'Description: _{description.strip()}_',
-                            headers[4]: f'{gt}{Constants.SEPARATOR_UNESCAPED}{key}'}
-                    items.append(GlossaryItem(item))
+                            headers[4]: f'{gt}{Constants.SEPARATOR_UNESCAPED}{key}',
+                            headers[5]: None}
+                    items.append(GlossaryItem(item, self.__usage_guide))
         return items
 
     @staticmethod
     def __beautify_type_name(text: str) -> str:
+        text = text.replace('.', '')
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text).split(' ')
         final = []
         for word in words:
@@ -488,11 +546,13 @@ class Glossary(object):
                     elif cell.value is not None:
                         record[header[cell.column]] = cell.value
                 if record:
-                    items.append(GlossaryItem(record))
+                    items.append(GlossaryItem(record, self.__usage_guide))
         return items
 
 
 class ValidateInternalLinks(object):
+    SKIP = ['DefinitionOfDoneChecklist.md']
+
     def __init__(self):
         self.outgoings = {}
         self.anchors = {}
@@ -502,14 +562,16 @@ class ValidateInternalLinks(object):
         self.anchors = {}
         files = Utility.find_files([], Constants.SCHEMA_ROOT, '*.md')
         for md_path in files:
+            if os.path.basename(md_path) in self.SKIP:
+                continue
             with open(md_path, encoding=Constants.UTF8) as f:
                 content = f.read()
             self.__extract_outgoing_links(md_path, content)
             self.__extract_anchors(md_path, content)
 
     def __extract_outgoing_links(self, md_path: str, content: str):
-        links = dict(UsageGuide.INLINE_LINK_RE.findall(content))
-        for key, value in links.items():
+        links = list(UsageGuide.INLINE_LINK_RE.findall(content))
+        for key, value in links:
             if not value.startswith('http'):  # internal link
                 link_specs = self.outgoings.get(md_path, [])
                 link_specs.append((key, value))
@@ -579,6 +641,5 @@ class ValidateInternalLinks(object):
 
 
 if __name__ == '__main__':
-    Glossary()
     ValidateInternalLinks().validate()
-    UsageGuide()
+    Glossary(UsageGuide())
