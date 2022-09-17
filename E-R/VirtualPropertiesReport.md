@@ -36,6 +36,7 @@ The tables below list entity types with spatial location information and/or name
 |Kind|`data.VirtualProperties.DefaultLocation`<br>(Priority List)|`data.VirtualProperties.DefaultName`<br>(Priority List)|Comment|
 |----|----|----|----|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md) |  data.SpatialLocation | data.ProjectName<br>data.Name | |
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md) |  data.SpatialLocation | data.ProjectName<br>data.Name | |
 |&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ActivityTemplateArc:1.0.0](master-data/ActivityTemplateArc.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Agreement:1.0.0](master-data/Agreement.1.0.0.md) |  data.SpatialLocation | data.AgreementName | |
@@ -57,6 +58,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--HoleSection:1.0.0](master-data/HoleSection.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--ModelFeature:1.0.0](master-data/ModelFeature.1.0.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md) |  data.SpatialLocation | data.Name | |
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md) |  data.SpatialLocation | data.Name | |
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--Organisation:1.1.0](master-data/Organisation.1.1.0.md) |  data.SpatialLocation | data.OrganisationName | |
 |&rarr; [osdu:wks:master-data--PerforationInterval:1.0.0](master-data/PerforationInterval.1.0.0.md) |  data.SpatialLocation | data.Name | |
@@ -84,6 +86,7 @@ The tables below list entity types with spatial location information and/or name
 |&rarr; [osdu:wks:master-data--SurveyProgram:1.0.0](master-data/SurveyProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--Well:1.0.0](master-data/Well.1.0.0.md) |  data.SpatialLocation | data.FacilityName | |
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md) |  data.SpatialLocation | data.FacilityName | |
+|&rarr; [osdu:wks:master-data--WellActivity:1.0.0](master-data/WellActivity.1.0.0.md) |  data.SpatialLocation |  | No name found|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--WellBarrierElementTest:1.0.0](master-data/WellBarrierElementTest.1.0.0.md) |  data.SpatialLocation | data.ProjectName | |
 |&rarr; [osdu:wks:master-data--WellPlanningWell:1.0.0](master-data/WellPlanningWell.1.0.0.md) |  - | data.Name | No location defined in schema|

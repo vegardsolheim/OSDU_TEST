@@ -121,6 +121,18 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].ProductiveTimeStatistics[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].NonProductiveTimeStatistics[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityPlan:1.0.0](master-data/ActivityPlan.1.0.0.md)|data.WellPlanningActivities[].RateOfPenetrationStatistics[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.ProjectNames[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.FundsAuthorizations[]|nested|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.Contractors[]|nested|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.Personnel[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.ProjectSpecifications[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.ProjectStates[]|flattened|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.WellPlanningActivities[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.WellPlanningActivities[].ProductiveTimeStatistics[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.WellPlanningActivities[].NonProductiveTimeStatistics[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--ActivityPlan:1.1.0](master-data/ActivityPlan.1.1.0.md)|data.WellPlanningActivities[].RateOfPenetrationStatistics[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--ActivityTemplate:1.0.0](master-data/ActivityTemplate.1.0.0.md)|data.Parameters[]|nested|-|
@@ -262,6 +274,27 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md)|data.MudLosses[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md)|data.JobContact[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--OperationsReport:1.0.0](master-data/OperationsReport.1.0.0.md)|data.GasReading[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.GeoContexts[]|nested|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.BitRecord[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.DrillActivity[]|object (default)|Deprecated|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.DrillActivity[].ProprietaryActivityCode[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.OperationsActivity[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.OperationsActivity[].ProprietaryActivityCode[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.WellboreAlias[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.StatusInfo[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.TimedComments[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.Weather[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.Personnel[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.PumpOp[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.MudVolume[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.Inventory[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.Cost[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.HSE[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.Incident[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.MudLosses[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.JobContact[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--OperationsReport:1.1.0](master-data/OperationsReport.1.1.0.md)|data.GasReading[]|object (default)|-|
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--Organisation:1.0.0](master-data/Organisation.1.0.0.md)|data.OrganisationNameAliases[]|object (default)|Deprecated|
@@ -444,6 +477,8 @@ OSDU Data Definitions decorates arrays of objects with hints to the (Elastic) in
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md)|data.FacilitySpecifications[]|flattened|-|
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md)|data.VerticalMeasurements[]|nested|-|
 |&rarr; [osdu:wks:master-data--Well:1.1.0](master-data/Well.1.1.0.md)|data.HistoricalInterests[]|object (default)|-|
+|&rarr; [osdu:wks:master-data--WellActivity:1.0.0](master-data/WellActivity.1.0.0.md)|data.NameAliases[]|nested|-|
+|&rarr; [osdu:wks:master-data--WellActivity:1.0.0](master-data/WellActivity.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.NameAliases[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.GeoContexts[]|nested|-|
 |&rarr; [osdu:wks:master-data--WellActivityProgram:1.0.0](master-data/WellActivityProgram.1.0.0.md)|data.ProjectNames[]|object (default)|Deprecated|

@@ -97,8 +97,8 @@ Name of the role or personas that the record is technical assurance value is val
 
 # Reference Values for WorkflowPersonaType.1.0.0
 
-* Status: Authoring
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 

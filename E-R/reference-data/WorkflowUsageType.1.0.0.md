@@ -97,8 +97,8 @@ Describes the workflows that the technical assurance value is valid or not valid
 
 # Reference Values for WorkflowUsageType.1.0.0
 
-* Status: Authoring
-* Governance: LOCAL
+* Status: Unknown
+* Governance: Unknown
 * The table below shows all 3 values in the reference-values repository's manifest.
 
 

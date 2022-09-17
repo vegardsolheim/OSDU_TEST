@@ -184,6 +184,7 @@ Possible risk potentially encountered during the run of a drilling program or a 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
+| Referred to by | [ActivityPlan.1.1.0](ActivityPlan.1.1.0.md) | WellPlanningActivities[].RiskIDs[] | many (as array) |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
