@@ -4,22 +4,75 @@
 # Well Execution
 
 ## Well Activity Overview
-A Well Activity is a discrete body of work conducted on a “Facility” (in our case, a Well) to achieve a defined objective. 
+A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well. 
 
-Multiple Ops Reports may belong to a single Well Activity; hence, a Well Activity is a “collection of ops reports” that pertain to a single objective.
+Depending on the commercial or in-house-developed well operations reporting system used, a Well Activity may be referred to as a Job, Well Activity, Well Program, or Well Event. Each of these names can be problematic since the nomenclature is not exclusive and may be confused with other concepts with the same name.
 
-A Well Activity may only be related to a single Facility (Well), but may span multiple Wellbores.
+(In the case of the chosen name, Well Activity, care must be taken not to confuse this with the more discrete "Activity" which occurs over a distinct time interval within a single Operations Report.)
 
-Need to say something about Well Activity also called a Job?
+A Well Activity may be comprised of multiple Operations Reports; hence, a Well Activity is a “collection of operations reports” that pertain to a single objective.
+
+As shown in the diagram below, a Well Activity can only be associated with a single Well, but may be associated with multiple Wellbores through the Operations Reports that comprise the Well Activity.
+
 
 ![Well Activity Entity Relationships](Illustrations/Well%20Activity%20Entity%20Relationships.jpg)
 
-### Example of a Well Activity
-Provide an example of what Well Activity is before it is part of the Operations Report.
+<hr>
 
-Can we get the same Well file from Tartan with a less detailed Job based report?  For now, using the Job portion of the Ops Report. 
+## Example of a Well Activity
+The illustration below shows a typical Operations Report that could be generated from a commercial well operations reporting system.  Note that the section entitled "Job Information" contains data that can be mapped into an OSDU Well Activity object.
+
+
 ![Well Activity Section in Ops Report](Illustrations/Ops%20Report%20-%20Well%20Activity%20Section.jpg)
 
+
+<details>
+
+<summary markdown="span"><code>Customer</code> = DC JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "Customer": "DC"
+  }
+}
+```
+</details>
+ 
+<details>
+
+<summary markdown="span"><code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "StewardingCompany": "DC"
+  }
+}
+```
+</details>
+
+
+<details>
+
+<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "StewardingCompanyTeam": "KMM"
+  }
+}
+```
+</details>
+<p>
+<hr>
 
 ## Operations Report Overview
 
@@ -29,13 +82,11 @@ This is what a typical operations report might look like:
 
 ### Typical Usage
 
-An Operations Report is primarily intended to be used as a daily report for drilling or well maintenance activities,
-although it is flexible to use for any time duration and for other work activities beyond drilling or well maintenance.
+An Operations Report is primarily intended to be used as a daily report for drilling, completions or well maintenance activities, although it is flexible to use for any time duration and for other work activities beyond drilling, completions or well maintenance.
 
 ![Typical Usage](Illustrations/Typical_Usage.png)
 
-In the case of drilling or wellwork operations, the Operations Report would contain an entry at the main level along
-with the appropriate sections that correspond to the day's activities.
+In the case of drilling, completions or wellwork operations, the Operations Report would contain an entry at the main level along with the appropriate sections that correspond to the day's activities.
 
 An Operations Report may reference one or more wellbores but usually only a single well. 
 
@@ -55,7 +106,7 @@ An Operations Report is not the **_PLAN_** of operations for a particular scope 
 WellActivityProgram.
 
 An Operations Report is not intended to capture multiple days for a single well or activities that span across multiple
-wells. An aggregation object (tentatively styled as "WellActivity") will be provided in a future release and may be used
+wells. The WellActivity object may be used
 for this purpose.
 
 [Back to TOC](#TOC)
@@ -65,13 +116,12 @@ for this purpose.
 #### Main
 
 Primarily for identifying the Start and End Date/Time for the report and relationships to other master objects. Some of
-the "header" information on an Operations Report will be sourced from the corresponding Well or Wellbore object rather
+the "header" information on an Operations Report will be sourced from the corresponding Well Activity, Well or Wellbore object rather
 than being stored in the Operations Report directly.
 
-> **_NOTE:_** A number of the elements currently associated with the "Main" Ops Report element either need to be moved 
-> to subordinate objects, or elevated to the future WellActivity object mentioned previously. Specifically, items 
-> referencing the customer, stewarding company and team, total authorized costs and target days should be associated 
-> with the WellActivity object.
+> **_NOTE:_** A number of the elements currently associated with the "Main" Ops Report element have been moved to the Well Activity object with the current release. Specifically, items 
+> referencing the customer, stewarding company and team,  and target days are now associated 
+> with the WellActivity object. Total authorized costs are expected to be incorporated into the WellActivity in a future iteration.
 
 <details>
 
@@ -120,51 +170,6 @@ than being stored in the Operations Report directly.
 ```
 </details>
 
-<details>
-
-<summary markdown="span"><code>Customer</code> = DC JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "Customer": "DC"
-  }
-}
-```
-</details>
- 
-<details>
-
-<summary markdown="span"><code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "StewardingCompany": "DC"
-  }
-}
-```
-</details>
-
-
-<details>
-
-<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "StewardingCompanyTeam": "KMM"
-  }
-}
-```
-</details>
 
 <details>
 
