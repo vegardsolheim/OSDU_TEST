@@ -11,6 +11,14 @@ is presented in the individual migration pages:
 1. [SeismicProcessingStageType:1.0.1 Migration](SeismicProcessingStageType.1.0.0.md)
 2. [VerticalMeasurementType:1.0.2](VerticalMeasurementType.1.0.1.md) (Schema description changed, no value changes)
 
+# ActivityPlan:1.1.0
+
+Some properties representing time durations have been incorrectly declared as strings in version 1.0.0. These properties
+have been deprecated and superseded by properties with different names with type `number` subject to Frame of reference
+conversions (time units like days, hours, etc.) if correctly declared in the `meta[]` block.
+
+Detailed migration instructions are listed in the [individual migration page](ActivityPlan.1.0.0.md).
+
 # ConnectedSourceRegistryEntry:1.1.0
 
 ConnectedSourceRegistryEntry:1.1.0 introduces `data.SmtpSchemes[]` for a "_List of SMTP Server schemes available for use in mailing
