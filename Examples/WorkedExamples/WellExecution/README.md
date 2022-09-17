@@ -28,14 +28,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>Customer</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>CustomerID</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Customer": "DC"
+    "CustomerID": "DC"
   }
 }
 ```
@@ -43,14 +43,14 @@ The illustration below shows a typical Operations Report that could be generated
  
 <details>
 
-<summary markdown="span"><code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompanyID</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompany": "DC"
+    "StewardingCompanyID": "DC"
   }
 }
 ```
@@ -59,14 +59,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompanyTeamID</code> = KMM JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompanyTeam": "KMM"
+    "StewardingCompanyTeamID": "KMM"
   }
 }
 ```
