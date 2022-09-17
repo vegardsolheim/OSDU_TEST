@@ -2003,6 +2003,41 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:type--Type:WellActivity",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "WellActivity",
+        "Description": "A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/WellActivity.1.0.0.json",
+        "SchemaKind": "osdu:wks:master-data--WellActivity:1.0.0",
+        "GroupType": "master-data",
+        "IsReferenceValueType": false,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.ProjectName"
+        ]
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:type--Type:WellActivityProgram",
       "kind": "osdu:wks:type.Type:1.0.0",
       "acl": {
@@ -10959,10 +10994,10 @@
       },
       "data": {
         "Name": "VerticalMeasurementType",
-        "Description": "The horizontal plane of reference for well depth and elevation measurements, where the measured value is zero.",
+        "Description": "A horizontal plane of reference for well depth and elevation measurements.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementType.1.0.1.json",
-        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementType.1.0.2.json",
+        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -13423,8 +13458,8 @@
         "Name": "WellboreMarkerSet",
         "Description": "Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.2.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/WellboreMarkerSet.1.2.1.json",
+        "SchemaKind": "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
