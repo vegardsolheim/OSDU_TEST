@@ -9766,6 +9766,76 @@
         "type": "relation"
       },
       {
+        "cardinality": "*",
+        "name": "DrillActivity[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].ActivityCodeID",
+        "targetEntity": "ActivityCode",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].TypeActivityClassID",
+        "targetEntity": "DrillingActivityClassType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].ActivityOutcomeID",
+        "targetEntity": "ActivityOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].ActivityOutcomeDetailID",
+        "targetEntity": "ActivityOutcomeDetail",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].OperatorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].ServiceProviderID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].TubularID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].AttachmentIDs[]",
+        "targetEntity": "Document",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "OperationsActivity[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
         "cardinality": "1",
         "name": "WellboreID",
         "targetEntity": "Wellbore",
@@ -9875,6 +9945,13 @@
         "name": "GasReading[].ReadingType",
         "targetEntity": "GasReadingType",
         "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityID",
+        "targetEntity": "WellActivity",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ],
