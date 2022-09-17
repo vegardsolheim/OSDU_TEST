@@ -17994,6 +17994,86 @@
     ],
     "superseded_by_latest": "Well.1.1.0"
   },
+  "WellActivity.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractProject.1.0.0"
+    ],
+    "entity_name": "WellActivity",
+    "group": "master-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractProject:1.0.0",
+        "name": "Project"
+      }
+    ],
+    "kind": "osdu:wks:master-data--WellActivity:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProject.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellID",
+        "targetEntity": "Well",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellActivityType",
+        "targetEntity": "WellActivityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellActivityObjective[]",
+        "targetEntity": "WellActivityObjective",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellheadConnection",
+        "targetEntity": "WellheadConnection",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "TechnologyApplied[]",
+        "targetEntity": "TechnologyApplied",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ActivityStatusID[].ActivityStatus",
+        "targetEntity": "ActivityStatus",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StewardingCompanyID",
+        "targetEntity": "WellActivityStewardingOrg",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
   "WellActivityPhaseType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
