@@ -243,10 +243,15 @@ class ExcelProposalParser(object):
                 Logger.log_error_or_warning(
                     f'Error: workbook {self.current_workbook}; forgot to set review State in sheet {rfo}?'
                 )
-
         else:
+            records = []
+            for key, sheet in self.named_objects.items():
+                records.append(f' Object Name: "{key}", in sheet: "{sheet.sheet.title}"')
+            list_of_names = "\n----- ".join(records)
             Logger.log_error_or_warning(
-                f"Error: {self.current_workbook}:{rfo} is not in the list of worksheets: {', '.join(self.named_objects.keys())}"
+                f'Error: '
+                f'{self.current_workbook}: the nested "{rfo}" reference cannot be found in any sheet.'
+                f'\n---The list of known object names and sheet names: {list_of_names}'
             )
 
     def __import_all_of_from_sheet(self, prp_dict, pps):
