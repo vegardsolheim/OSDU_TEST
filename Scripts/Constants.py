@@ -19,6 +19,7 @@ class Constants(object):
     BOOLEAN = 'boolean'
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
+    ANY_OF = 'anyOf'
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
@@ -53,6 +54,8 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
+    ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
     COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
     LICENSE_TEXT = 'License.txt'
