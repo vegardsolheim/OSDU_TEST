@@ -405,13 +405,13 @@
               "x-osdu-attribution-revision": "evergreen",
               "items": {
                 "type": "object",
-                "title": "Operations Activity",
-                "description": "Information regarding an individual activity that is part of the Operations Report",
+                "title": "Drilling Activity",
+                "description": "DEPRECATED: Use data.OperationsReport instead. Information regarding an individual activity that is part of the Drilling Report",
                 "properties": {
                   "ActivityID": {
                     "type": "string",
                     "title": "Activity ID",
-                    "description": "Identifier of the activity.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityID instead. Identifier of the activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -419,7 +419,7 @@
                   "StartDateTime": {
                     "type": "string",
                     "title": "Start Date Time",
-                    "description": "Date and time that activities started.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.StartDateTime instead. Date and time that activities started.",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -429,7 +429,7 @@
                   "EndDateTime": {
                     "type": "string",
                     "title": "End Date Time",
-                    "description": "Date and time that activities ended.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.EndDateTime instead. Date and time that activities ended.",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -439,18 +439,9 @@
                   "Duration": {
                     "type": "string",
                     "title": "Duration",
-                    "description": "DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).",
+                    "description": "DEPRECATED: Transform the string value to a number and assign it to data.OperationsActivity.ActualDuration (and assign the actual unit in meta[]). The activity duration (commonly in hours).",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "ActualDuration": {
-                    "type": "number",
-                    "title": "Actual Duration",
-                    "description": "Actual duration of the activity.",
-                    "x-osdu-frame-of-reference": "UOM:time",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -458,7 +449,7 @@
                   "MeasuredDepth": {
                     "type": "number",
                     "title": "Measured Depth",
-                    "description": "The measured depth to the drilling activity/operation.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.MeasuredDepth instead. The measured depth to the drilling activity/operation.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -467,7 +458,7 @@
                   "TVD": {
                     "type": "number",
                     "title": "TVD",
-                    "description": "True vertical depth to the drilling activity/operation.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.TVD instead. True vertical depth to the drilling activity/operation.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -476,7 +467,7 @@
                   "Phase": {
                     "type": "string",
                     "title": "Phase",
-                    "description": "Phase refers to a large activity classification, e.g., drill surface hole.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.Phase instead. Phase refers to a large activity classification, e.g., drill surface hole.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -484,7 +475,7 @@
                   "ActivityCodeID": {
                     "type": "string",
                     "title": "Activity Code",
-                    "description": "The activity code of the activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityCodeID instead. The activity code of the activity",
                     "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityCode:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                     "x-osdu-relationship": [
                       {
@@ -496,7 +487,7 @@
                   "DetailActivity": {
                     "type": "string",
                     "title": "Detail Activity",
-                    "description": "Custom string to further define an activity.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.DetailActivity instead. Custom string to further define an activity.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -504,7 +495,7 @@
                   "TypeActivityClassID": {
                     "type": "string",
                     "title": "Type Activity Class ID",
-                    "description": "Classifier (planned, unplanned, downtime).",
+                    "description": "DEPRECATED: Use data.OperationsActivity.TypeActivityClassID instead. Classifier (planned, unplanned, downtime).",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -519,7 +510,7 @@
                   "ActivityMDTop": {
                     "type": "number",
                     "title": "Activity MD Top",
-                    "description": "Measured depth at the top of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityMDTop instead. Measured depth at the top of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -528,7 +519,7 @@
                   "ActivityMDBase": {
                     "type": "number",
                     "title": "Activity MD Base",
-                    "description": "Measured depth at the base of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityMDBase instead. Measured depth at the base of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -537,7 +528,7 @@
                   "ActivityTVDTop": {
                     "type": "number",
                     "title": "Activity TVD Top",
-                    "description": "TVD at the top of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityTVDTop instead. TVD at the top of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -546,7 +537,7 @@
                   "ActivityTVDBase": {
                     "type": "number",
                     "title": "Activity TVD Base",
-                    "description": "TVD at the base of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityTVDBase instead. TVD at the base of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -555,7 +546,7 @@
                   "BitMDTop": {
                     "type": "number",
                     "title": "Bit MD Top",
-                    "description": "Measured depth of the bit at the top of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.BitMDTop instead. Measured depth of the bit at the top of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -564,7 +555,7 @@
                   "BitMDBase": {
                     "type": "number",
                     "title": "Bit MD Base",
-                    "description": "Measured depth of the bit at the ase of interval over which the activity was conducted.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.BitMDBase instead. Measured depth of the bit at the ase of interval over which the activity was conducted.",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -573,7 +564,7 @@
                   "ActivityOutcomeID": {
                     "type": "string",
                     "title": "Activity Outcome",
-                    "description": "OK, Finish, interrupted, failed, etc.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityOutcomeID instead. OK, Finish, interrupted, failed, etc.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -588,7 +579,7 @@
                   "ActivityOutcomeDetailID": {
                     "type": "string",
                     "title": "Activity Outcome Detail",
-                    "description": "More detail on the outcome of the activity. For Example Injury, Operation Failed, Kick, Circulation Loss, Mud Loss",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ActivityOutcomeDetailID instead. More detail on the outcome of the activity. For Example Injury, Operation Failed, Kick, Circulation Loss, Mud Loss",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -603,7 +594,7 @@
                   "OperatorID": {
                     "type": "string",
                     "title": "Operator ID",
-                    "description": "Reference to the Organisation that represents the Operator",
+                    "description": "DEPRECATED: Use data.OperationsActivity.OperatorID instead. Reference to the Organisation that represents the Operator",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -618,7 +609,7 @@
                   "ServiceProviderID": {
                     "type": "string",
                     "title": "Service Provider ID",
-                    "description": "Reference to the Organisation that represents the Service Provider",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ServiceProviderID instead. Reference to the Organisation that represents the Service Provider",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -633,7 +624,7 @@
                   "TubularID": {
                     "type": "string",
                     "title": "Tubular ID",
-                    "description": "A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.TubularID instead. A pointer to the tubular object related to this activity. Not the Hole Section that you are operating within.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -648,7 +639,7 @@
                   "IsOptimum": {
                     "type": "boolean",
                     "title": "Is Optimum",
-                    "description": "Is the activity optimum? Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+                    "description": "DEPRECATED: Use data.OperationsActivity.IsOptimum instead. Is the activity optimum? Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -656,7 +647,7 @@
                   "IsProductive": {
                     "type": "boolean",
                     "title": "Is Productive",
-                    "description": "Does activity bring closer to objective?  Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+                    "description": "DEPRECATED: Use data.OperationsActivity.IsProductive instead. Does activity bring closer to objective?  Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -664,7 +655,7 @@
                   "IsOffline": {
                     "type": "boolean",
                     "title": "Is Offline",
-                    "description": "Is the activity an Offline activity, Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
+                    "description": "DEPRECATED: Use data.OperationsActivity.IsOffline instead. Is the activity an Offline activity, Values are \"true\" (or \"1\") and \"false\" (or \"0\").",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -672,7 +663,7 @@
                   "ItemState": {
                     "type": "string",
                     "title": "Item State",
-                    "description": "The item state for the data object. (Actual, Planned, Unknown and Modeled)",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ItemState instead. The item state for the data object. (Actual, Planned, Unknown and Modeled)",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -680,7 +671,7 @@
                   "Comments": {
                     "type": "string",
                     "title": "Comments",
-                    "description": "Comments and remarks.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.Comments instead. Comments and remarks.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -688,7 +679,7 @@
                   "ProprietaryActivityCode": {
                     "type": "array",
                     "title": "Proprietary Activity Code",
-                    "description": "Alternate proprietary activity code. For example contractor specific activity code",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ProprietaryActivityCode instead. Alternate proprietary activity code. For example contractor specific activity code",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -731,7 +722,7 @@
                   "ParentID": {
                     "type": "string",
                     "title": "Parent ID",
-                    "description": "The UID of the parent activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ParentID instead. The UID of the parent activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -739,7 +730,7 @@
                   "PredecessorID": {
                     "type": "string",
                     "title": "Predecessor ID",
-                    "description": "The UID of the preceding activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.PredecessorID instead. The UID of the preceding activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -747,7 +738,7 @@
                   "PlannedHoleDepthIn": {
                     "type": "number",
                     "title": "Planned Hole Depth In",
-                    "description": "The planned hole depth at the start of the activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.PlannedHoleDepthIn  instead. The planned hole depth at the start of the activity",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -756,7 +747,7 @@
                   "PlannedHoleDepthOut": {
                     "type": "number",
                     "title": "Planned Hole Depth Out",
-                    "description": "The planned hole depth at the end of the activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.PlannedHoleDepthOut instead. The planned hole depth at the end of the activity",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -765,7 +756,7 @@
                   "PlannedDuration": {
                     "type": "number",
                     "title": "Planned Duration",
-                    "description": "The planned duration for the activity.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.PlannedDuration instead. The planned duration for the activity.",
                     "x-osdu-frame-of-reference": "UOM:time",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -774,7 +765,7 @@
                   "TargetDepth": {
                     "type": "number",
                     "title": "Target Depth",
-                    "description": "The target depth of the activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.TargetDepth instead. The target depth of the activity",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -783,7 +774,7 @@
                   "OperationalNotes": {
                     "type": "string",
                     "title": "Operational Notes",
-                    "description": "Notes associated with the operation",
+                    "description": "DEPRECATED: Use data.OperationsActivity.OperationalNotes instead. Notes associated with the operation",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
@@ -791,7 +782,7 @@
                   "AttachmentIDs": {
                     "type": "array",
                     "title": "Attachment IDs",
-                    "description": "Attachments associated with the activity",
+                    "description": "DEPRECATED: Use data.OperationsActivity.AttachmentIDs instead. Attachments associated with the activity",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen",
@@ -809,7 +800,7 @@
                   "SectionDiameter": {
                     "type": "number",
                     "title": "Section Diameter",
-                    "description": "The Diameter of the section in which the activity took place",
+                    "description": "DEPRECATED: Use data.OperationsActivity.SectionDiameter instead. The Diameter of the section in which the activity took place",
                     "x-osdu-frame-of-reference": "UOM:length",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -818,25 +809,10 @@
                   "ObjectReference": {
                     "type": "string",
                     "title": "Object Reference",
-                    "description": "link to an external object or document. For example Regulatory submission, Tour sheet.",
+                    "description": "DEPRECATED: Use data.OperationsActivity.ObjectReference instead. link to an external object or document. For example Regulatory submission, Tour sheet.",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "WellboreID": {
-                    "type": "string",
-                    "title": "Wellbore ID",
-                    "description": "A Reference to the wellbore in which the activities take place.",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen",
-                    "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Wellbore:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                    "x-osdu-relationship": [
-                      {
-                        "GroupType": "master-data",
-                        "EntityType": "Wellbore"
-                      }
-                    ]
                   }
                 }
               }
@@ -875,16 +851,6 @@
                     "type": "string",
                     "title": "End Date Time",
                     "description": "Date and time that activities ended.",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "Duration": {
-                    "type": "string",
-                    "title": "Duration",
-                    "description": "DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "DateTime",
                     "x-osdu-attribution-authority": "The Open Group",
@@ -1391,7 +1357,7 @@
               "x-osdu-attribution-revision": "evergreen",
               "items": {
                 "type": "object",
-                "title": "OperationsReportStatusInfo",
+                "title": "DrillingReportStatusInfo",
                 "description": "Status information related to a Drilling Report",
                 "properties": {
                   "StatusDateTime": {

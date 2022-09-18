@@ -231,7 +231,6 @@ class "OperationsReport" <<master-data>>
    "OperationsReport" --> "*" "Document" : "DrillActivity[].AttachmentIDs[]"
    "Document" *-- "1" "AbstractWPCGroupType" : "allOf"
    "Document" *-- "1" "AbstractWorkProductComponent" : "allOf"
-   "OperationsReport" --> "*" "Wellbore" : "DrillActivity[].WellboreID"
    "OperationsReport" --> "*" "ActivityCode" : "OperationsActivity[].ActivityCodeID"
    "OperationsReport" --> "*" "ActivityOutcome" : "OperationsActivity[].ActivityOutcomeID"
    "OperationsReport" --> "*" "ActivityOutcomeDetail" : "OperationsActivity[].ActivityOutcomeDetailID"

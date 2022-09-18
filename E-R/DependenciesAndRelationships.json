@@ -9767,13 +9767,6 @@
       },
       {
         "cardinality": "*",
-        "name": "DrillActivity[].WellboreID",
-        "targetEntity": "Wellbore",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
         "name": "OperationsActivity[].ActivityCodeID",
         "targetEntity": "ActivityCode",
         "targetGroup": "reference-data",
