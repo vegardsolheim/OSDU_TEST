@@ -436,6 +436,7 @@
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementSource:1.0.0`](../reference-data/VerticalMeasurementSource.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.0`](../reference-data/VerticalMeasurementType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.1`](../reference-data/VerticalMeasurementType.1.0.1.md)|No Changes; Conformal with semantic versioning|PUBLISHED|PUBLISHED|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../reference-data/VerticalMeasurementType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:reference-data--WeatherType:1.0.0`](../reference-data/WeatherType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellActivityPhaseType:1.0.0`](../reference-data/WellActivityPhaseType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
 |&rarr; [`osdu:wks:reference-data--WellActivityProgramType:1.0.0`](../reference-data/WellActivityProgramType.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
@@ -546,7 +547,7 @@
 |&rarr; [`osdu:wks:work-product--WorkProduct:1.0.0`](../work-product/WorkProduct.1.0.0.md)|No Changes|PUBLISHED|PUBLISHED|
  
 # Summary of New Schemas
-**Number of new Schemas: 10**
+**Number of new Schemas: 11**
  
 |Kind|Status|Status Local|Status Community|
 |----|----|----|----|
@@ -558,5 +559,6 @@
 |`osdu:wks:reference-data--SchemaUpgradeChain:1.0.0`|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0`](../reference-data/SchemaUpgradeSpecification.1.0.0.md)|**New schema**|DEVELOPMENT|-|
 |&rarr; [`osdu:wks:reference-data--SeismicProcessingStageType:1.0.1`](../reference-data/SeismicProcessingStageType.1.0.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
+|&rarr; [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](../reference-data/VerticalMeasurementType.1.0.2.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](../work-product-component/RockSampleAnalysis.1.1.0.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|
 |&rarr; [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](../work-product-component/WellboreMarkerSet.1.2.1.md)|**New schema**; Conformal with semantic versioning|PUBLISHED|-|

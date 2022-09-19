@@ -87,6 +87,7 @@ class OsduSchemaComposer(object):
         for path in all_files:
             self.inherited_from = []
             self.raw_schema = Utility.load_json(path)
+            self.__augment_raw_schema(path)
             self.schema = copy.deepcopy(self.template_schema)
             self.entity_info = self.__get_entity_info(self.raw_schema, path)
             target = Utility.get_target_path(path, Constants.GENERATED_FOLDER[0])
@@ -363,7 +364,7 @@ class OsduSchemaComposer(object):
             if versions := names.get(name, []):
                 item[Constants.SUPERSEDED_BY_LATEST] = versions[0]
                 if idx := versions.index(entity) if entity in versions else None:
-                    item[Constants.SUPERSEDED_BY] = versions[max(idx-1, 0)]
+                    item[Constants.SUPERSEDED_BY] = versions[max(idx - 1, 0)]
 
     @staticmethod
     def __get_group_from_entity(entity: str):
@@ -1285,3 +1286,41 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __check_for_orphans():
         EntityDependencies.report_orphans()
+
+    def __augment_raw_schema(self, path: str):
+        """Check for special types, which need on-demand, on-the-fly extensions like GeoJSON with OSDU properties"""
+        if Constants.GEO_JSON_OSDU_PROPERTIES in path or Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES in path:
+            properties_block = self.raw_schema.get(Constants.PROPERTIES, {}). \
+                get('features', {}). \
+                get(Constants.ITEMS, {}). \
+                get(Constants.PROPERTIES, {}). \
+                get(Constants.PROPERTIES, {}). \
+                get(Constants.ONE_OF, [])[-1]. \
+                get(Constants.ITEMS, {}).get(Constants.ANY_OF)
+            if properties_block is not None:
+                fragments = self.__find_geo_json_fragments(os.path.dirname(path))
+                self.raw_schema[Constants.PROPERTIES]['features'][Constants.ITEMS][Constants.PROPERTIES][
+                    Constants.PROPERTIES][Constants.ONE_OF][-1][Constants.ITEMS][Constants.ANY_OF] = fragments
+
+    @staticmethod
+    def __find_geo_json_fragments(target_path: str) -> list:
+        search = f'AbstractGeoJson.*.json'
+        files = Utility.find_files([*Constants.AUTHORING_FOLDER, Constants.ABSTRACT], Constants.SCHEMA_ROOT,
+                                   search_expression=search)
+        latest_versions = {}
+        dir_name = ''
+        for file in files:
+            dir_name = os.path.dirname(file)
+            base_name = os.path.basename(file)
+            entity_name = '.'.join(os.path.basename(file).split('.')[:-4])
+            if latest_version := latest_versions.get(entity_name):
+                if SemanticVersionComparison.compare(base_name, latest_version) > 0:
+                    latest_versions[entity_name] = base_name
+            else:
+                latest_versions[entity_name] = base_name
+        result = []
+        for file in sorted(latest_versions.keys()):
+            fragment = os.path.join(dir_name, latest_versions[file])
+            ref_path = Utility.get_relative_path(fragment, target_path)
+            result.append({Constants.D_REF: ref_path})
+        return result

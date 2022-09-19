@@ -269,9 +269,9 @@ class EntityDependencies(object):
             return kind
         if r_type := record.get(Constants.TYPE):
             if r_type == 'FeatureCollection':
-                return EntityDependencies.__find_latest_version_for_name('GeoJsonWithOsduProperties')
+                return EntityDependencies.__find_latest_version_for_name(Constants.GEO_JSON_OSDU_PROPERTIES)
             elif r_type == 'AnyCrsFeatureCollection':
-                return EntityDependencies.__find_latest_version_for_name('AnyCrsGeoJsonWithOsduProperties')
+                return EntityDependencies.__find_latest_version_for_name(Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES)
         return None
 
 
