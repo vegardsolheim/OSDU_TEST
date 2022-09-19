@@ -248,7 +248,7 @@
       },
       "data": {
         "Name": "InLine",
-        "Description": "For 3D data, the\u00a0inline direction\u00a0is\u00a0(a)\u00a0that in which the survey was acquired, where 3D data were acquired as a series of parallel lines, or\u00a0(b)\u00a0the direction of the line of sources, where acquired by perpendicular source and receiver lines, or\u00a0(c)\u00a0an arbitrary direction where acquired in other ways.",
+        "Description": "Traces are sorted by inline number.   The sort order indicates the sorting of the primary dataset, and may not be applicable to derived volumes. ",
         "Code": "InLine",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG Wiki",
@@ -277,7 +277,7 @@
       },
       "data": {
         "Name": "CrossLine",
-        "Description": "1. The direction at right angles to the direction in which the data were acquired.\u00a02. Generally the direction parallel to that of the source lines in 3D surveys, where receiver lines are perpendicular to source lines, the direction of the receiver lines.\u00a03. A vertical section extracted from a 3D data volume in the crossline direction.\u00a04. A\u00a0cross-spread\u00a0(q.v.).",
+        "Description": "Traces are sorted by crossline.  The sort order indicates the sorting of the primary dataset and may not be applicable to derived volumes. ",
         "Code": "CrossLine",
         "AttributionAuthority": "SEG",
         "AttributionPublication": "SEG Wiki",
