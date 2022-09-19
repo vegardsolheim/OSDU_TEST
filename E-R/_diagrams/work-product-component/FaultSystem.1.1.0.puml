@@ -297,6 +297,10 @@ class "FaultSystem" <<work-product-component>>
    "Seismic3DInterpretationSet" *-- "1" "AbstractProjectActivity" : "allOf"
    "Seismic3DInterpretationSet" --> "1" "SeismicBinGrid" : "SeismicBinGridID"
    "SeismicTraceData" --> "1" "Seismic2DInterpretationSet" : "Preferred2DInterpretationSetID"
+   class "SeismicPhase" <<reference-data>>
+   "SeismicTraceData" --> "1" "SeismicPhase" : "SeismicPhaseID"
+   class "SeismicPolarity" <<reference-data>>
+   "SeismicTraceData" --> "1" "SeismicPolarity" : "SeismicPolarityID"
    "SeismicTraceData" --> "1" "UnitOfMeasure" : "TraceDomainUOM"
    class "SeismicTraceSortOrder" <<reference-data>>
    "SeismicTraceData" --> "1" "SeismicTraceSortOrder" : "SortOrderID"
