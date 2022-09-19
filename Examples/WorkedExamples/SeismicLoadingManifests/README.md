@@ -157,7 +157,7 @@ The use case is the following:
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
         "acl": {
           "owners": [
             "someone@company.com"
@@ -224,8 +224,8 @@ The use case is the following:
           "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
           "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
           "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
-          "Phase": "0",
-          "Polarity": "Normal",
+          "SeismicPhaseID": "partition-id:reference-data--SeismicPhase:ZeroPhase:",
+          "SeismicPolarityID": "partition-id:reference-data--SeismicPolarity:PositiveSEG:",
           "Difference": false,
           "StartTime": 0.0,
           "EndTime": 10200.0,
@@ -309,7 +309,7 @@ Outcome (WorkProduct instance is omitted):
 ```json
 {
   "id": "partition-id:work-product-component--SeismicTraceData:1f855537-dea8-5b2a-a6d6-63fc9a0bbac1",
-  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+  "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
   "version": 1605873241000221,
   "acl": {
     "owners": [
@@ -438,28 +438,30 @@ Outcome (WorkProduct instance is omitted):
             "properties": {},
             "geometry": {
               "type": "AnyCrsPolygon",
-              "coordinates": [[
+              "coordinates": [
                 [
-                  438727.0,
-                  6475514.4
-                ],
-                [
-                  431401.3,
-                  6477341.0
-                ],
-                [
-                  432562.5,
-                  6481998.4
-                ],
-                [
-                  439888.3,
-                  6480171.9
-                ],
-                [
-                  438727.0,
-                  6475514.4
+                  [
+                    438727.0,
+                    6475514.4
+                  ],
+                  [
+                    431401.3,
+                    6477341.0
+                  ],
+                  [
+                    432562.5,
+                    6481998.4
+                  ],
+                  [
+                    439888.3,
+                    6480171.9
+                  ],
+                  [
+                    438727.0,
+                    6475514.4
+                  ]
                 ]
-              ]]
+              ]
             }
           }
         ],
@@ -533,8 +535,8 @@ Outcome (WorkProduct instance is omitted):
     "SeismicMigrationTypeID": "partition-id:reference-data--SeismicMigrationType:PSDM-Kirch:",
     "SeismicStackingTypeID": "partition-id:reference-data--SeismicStackingType:Full:",
     "SeismicFilteringTypeID": "partition-id:reference-data--SeismicFilteringType:Taup:",
-    "Phase": "0",
-    "Polarity": "Normal",
+    "SeismicPhaseID": "partition-id:reference-data--SeismicPhase:ZeroPhase:",
+    "SeismicPolarityID": "partition-id:reference-data--SeismicPolarity:PositiveSEG:",
     "SampleInterval": 5.0,
     "SampleCount": 901,
     "Difference": false,
