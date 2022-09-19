@@ -14,7 +14,6 @@ class ExampleValidator(object):
         except jsonschema.ValidationError as err:
             msg = self.__fish_error_hints(str(err))
             if msg:
-                print(msg)
                 Logger.log_error_or_warning(msg)  # short enough to report here
             else:  # report all
                 print(err)

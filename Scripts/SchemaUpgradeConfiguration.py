@@ -2,7 +2,9 @@ import os
 from typing import Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
+from Scripts.Progress import Progress
 from Scripts.EntityDependencies import EntityDependencies
+from Scripts.OsduSchemaComposer import FatalOsduComposerException
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
@@ -38,7 +40,7 @@ class JoltConfiguration(object):
             self.__expected_results = {Constants.SYS_KIND: self.__target_kind}
 
     @classmethod
-    def from_dict(cls, resource_as_dict: dict):
+    def from_dict(cls, resource_as_dict: dict, file: str):
         source_kind = ''
         target_kind = ''
         operations = None
@@ -52,6 +54,9 @@ class JoltConfiguration(object):
                 operations = value
             elif key == Constants.EXPECTED:
                 expected = value
+        if not source_kind or not target_kind:
+            raise FatalOsduComposerException(f'Fatal error in JoltConfiguration: '
+                                             f'could not extract source or target kind: {file}.')
         return cls(source_kind, target_kind, operations, expected)
 
     def __to_json(self) -> dict:
@@ -126,8 +131,28 @@ class SchemaUpgradeConfiguration(object):
         self.__report_items = {}
         self.__preliminary_configuration = {}
         self.__version_configuration = {}
+        self.__nof_configurations = 0
+        self.__how_much_to_do()
         self.__create_configuration()
         self.__sort_configuration()
+
+    @property
+    def nof_configuration(self):
+        return self.__nof_configurations
+
+    @property
+    def entity_versions_to_upgrade(self) -> list:
+        return list(self.__preliminary_configuration.keys())
+
+    def __how_much_to_do(self):
+        n = 0
+        for old_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP) == Constants.ABSTRACT:
+                continue  # ignore abstract group-type
+            if Constants.SUPERSEDED_BY in dep:
+                n += 1
+        self.__nof_configurations = n
+        Progress.SCHEMA_UPGRADE_RANGE = 2 * n
 
     def __create_configuration(self):
         for old_version, dep in self.__dependencies.items():
@@ -137,6 +162,7 @@ class SchemaUpgradeConfiguration(object):
                 next_version = dep.get(Constants.SUPERSEDED_BY)
                 self.__append_version(next_version, old_version)
                 self.__set_default_configuration(next_version, old_version)
+                Progress.increment_schema_upgrade()
 
     def __append_version(self, next_version: str, old_version: str):
         previous_list = self.__preliminary_configuration.get(next_version, [])

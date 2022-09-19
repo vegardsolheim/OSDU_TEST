@@ -7,6 +7,7 @@ from typing import Union
 from Scripts.Constants import Constants
 from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Utility import Utility
+from Scripts.Progress import Progress
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, JoltConfiguration
 from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
 
@@ -14,33 +15,37 @@ from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorA
 class SchemaUpgradeConfigurationTester(object):
     COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
     TEMP = '_temp'
+    __VALIDATOR = None
 
     def __init__(self, entity_version: str):
-        self.__errors = []
+        if SchemaUpgradeConfigurationTester.__VALIDATOR is None:
+            SchemaUpgradeConfigurationTester.__VALIDATOR = MainExampleGenerator.multi_record_validator()
+        self.__errors = len(Logger.ERRORS)
         spec_files = Utility.find_files([SchemaUpgradeConfiguration.MIGRATION_RESOURCES], Constants.SCHEMA_ROOT,
                                         entity_version + Constants.JSON_EXTENSION)
-        if spec_files:
+        if spec_files and len(spec_files) == 1 and isinstance(spec_files[0], str):
             if configuration := Utility.load_json(spec_files[0]):
-                jolt_configuration = JoltConfiguration.from_dict(configuration)
+                jolt_configuration = JoltConfiguration.from_dict(configuration, spec_files[0])
                 source_entity_version = Constants.entity_version_from_kind(jolt_configuration.source_kind)
                 records = Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
                                              source_entity_version + Constants.JSON_EXTENSION)
                 if records:
                     record = records[0]
-                    self.__validate_one(source_entity_version, entity_version, jolt_configuration, record)
+                    self.__validate_one(entity_version, jolt_configuration, record)
 
-    def __validate_one(self, source_entity_version, entity_version, jolt_configuration, record):
+    @staticmethod
+    def reset():
+        SchemaUpgradeConfigurationTester.__VALIDATOR = None
+
+    def __validate_one(self, entity_version, jolt_configuration, record):
         spec_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
                                  self.TEMP, 'spec.json')
         Utility.save_json(jolt_configuration.jolt_operations, spec_path)
         record = self.__run_tester(spec_path, record)
         self.__validate_dict(record, jolt_configuration.expected_results)
-        if not self.__errors:
+        if len(Logger.ERRORS) == self.__errors:
             self.__validate_against_schema(entity_version, record)
-        if self.__errors:
-            errors = '\n  '.join(self.__errors)
-            Logger.log_error_or_warning(f'Error migrating {source_entity_version}: \n  {errors}')
-        if not self.__errors:
+        if len(Logger.ERRORS) == self.__errors:
             os.remove(spec_path)
 
     def __run_tester(self, spec_path: str, record_path: str) -> dict:
@@ -51,7 +56,7 @@ class SchemaUpgradeConfigurationTester(object):
                                    stderr=subprocess.PIPE, universal_newlines=True)
         response, errors = process.communicate()
         if errors:
-            raise FatalOsduComposerException(f'Migration failed.\n{errors}')
+            raise FatalOsduComposerException(f'Schema upgrade failed.\n{errors}')
 
         try:
             record = json.loads(response)
@@ -73,7 +78,8 @@ class SchemaUpgradeConfigurationTester(object):
     def __validate_json_element(self, key: Union[str, int], expected_value, actual_value):
         if isinstance(expected_value, (str, bool, int, float)):
             if expected_value != actual_value:
-                self.__errors.append(f'Error "{key}": expected: {expected_value}; actual: {actual_value}')
+                Logger.log_error_or_warning(f'Upgrade error "{key}": expected: {expected_value}; '
+                                            f'actual: {actual_value}')
         elif isinstance(expected_value, dict):
             self.__validate_dict(actual_value, expected_value)
         elif isinstance(expected_value, list):
@@ -81,15 +87,19 @@ class SchemaUpgradeConfigurationTester(object):
 
     def __validate_against_schema(self, entity_version: str, record: dict):
         record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                   self.TEMP, f'{entity_version}.{Constants.JSON_EXTENSION}')
+                                   self.TEMP, f'{entity_version}.test_record{Constants.JSON_EXTENSION}')
         Utility.save_json(record, record_path)
-        args = ExampleGeneratorArguments()
-        args.v = record_path
-        errors = MainExampleGenerator(args).get_errors
-        if not errors:
+        SchemaUpgradeConfigurationTester.__VALIDATOR.validate(record_path)
+        had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.get_errors
+        if not had_errors:
             os.remove(record_path)
-        else:
-            self.__errors.extend(errors)
+
+
+class SchemaUpgradeTester(object):
+    def __init__(self, configuration: SchemaUpgradeConfiguration):
+        for entity_version in configuration.entity_versions_to_upgrade:
+            SchemaUpgradeConfigurationTester(entity_version)
+            Progress.increment_schema_upgrade()
 
 
 class SchemaUpgradeConfigurationTesterWrapper(object):
@@ -102,6 +112,7 @@ class SchemaUpgradeConfigurationTesterWrapper(object):
         arguments = parser.parse_args()
         if entity_version := arguments.e:
             SchemaUpgradeConfigurationTester(entity_version)
+            Logger.report(report_spelling=False)
         else:
             print('No target entity-name.version supplied, example: RockSampleAnalysis.1.1.0')
 
