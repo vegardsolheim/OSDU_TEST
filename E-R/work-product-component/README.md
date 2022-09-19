@@ -50,6 +50,7 @@
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.0.0](SeismicTraceData.1.0.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.1.0](SeismicTraceData.1.1.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.2.0](SeismicTraceData.1.2.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.3.0](SeismicTraceData.1.3.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](StratigraphicColumn.1.0.0.md)|Representation describing the vertical location of rock units in a particular area|`RESQML`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0](StratigraphicColumnRankInterpretation.1.0.0.md)|A global hierarchy containing an ordered list of stratigraphic unit interpretations|`RESQML`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0](StratigraphicColumnRankInterpretation.1.1.0.md)|A global hierarchy containing an ordered list of stratigraphic unit interpretations|`RESQML`|

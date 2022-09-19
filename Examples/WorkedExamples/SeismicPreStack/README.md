@@ -260,7 +260,7 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -478,8 +478,8 @@ additional steps which include Tau-P filtering, pre-stack depth migration, and t
           "SeismicMigrationTypeID": "osdu:reference-data--SeismicMigrationType:PSDM-Kirch:",
           "SeismicStackingTypeID": "osdu:reference-data--SeismicStackingType:Stk:",
           "SeismicFilteringTypeID": "osdu:reference-data--SeismicFilteringType:TauP:",
-          "Phase": "0",
-          "Polarity": "Normal",
+          "SeismicPhaseID": "osdu:reference-data--SeismicPhase:ZeroPhase:",
+          "SeismicPolarityID": "osdu:reference-data--SeismicPolarity:PositiveSEG:",
           "SampleInterval": 4.0,
           "SampleCount": 1126,
           "Difference": false,
@@ -705,7 +705,7 @@ Offset. The gathers are available for testing.
     "WorkProductComponents": [
       {
         "id": "surrogate-key:wpc-1",
-        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
         "acl": {
           "owners": [
             "data.volve.owners@volve.volve-company.com"
@@ -920,8 +920,8 @@ Offset. The gathers are available for testing.
           "SeismicTraceDataDimensionalityTypeID": "osdu:reference-data--SeismicTraceDataDimensionalityType:3D:",
           "SeismicDomainTypeID": "osdu:reference-data--SeismicDomainType:Time:",
           "SeismicFilteringTypeID": "osdu:reference-data--SeismicFilteringType:TauP:",
-          "Phase": "0",
-          "Polarity": "Normal",
+          "SeismicPhaseID": "osdu:reference-data--SeismicPhase:ZeroPhase:",
+          "SeismicPolarityID": "osdu:reference-data--SeismicPolarity:PositiveSEG:",
           "SampleInterval": 4.0,
           "SampleCount": 1126,
           "Difference": false,
