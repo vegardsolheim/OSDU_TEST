@@ -14745,6 +14745,29 @@
     ],
     "superseded_by_latest": "SeismicMigrationType.1.0.1"
   },
+  "SeismicPhase.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicPhase",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicPhase:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "SeismicPickingType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -14793,6 +14816,29 @@
       }
     ],
     "superseded_by_latest": "SeismicPickingType.1.0.1"
+  },
+  "SeismicPolarity.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicPolarity",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicPolarity:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "SeismicProcessingProject.1.0.0": {
     "dependencies": [
@@ -15218,7 +15264,7 @@
       }
     ],
     "superseded_by": "SeismicTraceData.1.1.0",
-    "superseded_by_latest": "SeismicTraceData.1.2.0"
+    "superseded_by_latest": "SeismicTraceData.1.3.0"
   },
   "SeismicTraceData.1.1.0": {
     "dependencies": [
@@ -15413,7 +15459,7 @@
       }
     ],
     "superseded_by": "SeismicTraceData.1.2.0",
-    "superseded_by_latest": "SeismicTraceData.1.2.0"
+    "superseded_by_latest": "SeismicTraceData.1.3.0"
   },
   "SeismicTraceData.1.2.0": {
     "dependencies": [
@@ -15614,7 +15660,223 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "SeismicTraceData.1.2.0"
+    "superseded_by": "SeismicTraceData.1.3.0",
+    "superseded_by_latest": "SeismicTraceData.1.3.0"
+  },
+  "SeismicTraceData.1.3.0": {
+    "dependencies": [
+      "AbstractWPCGroupType.1.0.0",
+      "AbstractWorkProductComponent.1.1.0",
+      "AbstractSpatialLocation.1.1.0"
+    ],
+    "entity_name": "SeismicTraceData",
+    "group": "work-product-component",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractWPCGroupType:1.0.0",
+        "name": "WorkProductComponent"
+      }
+    ],
+    "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWPCGroupType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "LiveTraceOutline",
+        "targetEntity": "AbstractSpatialLocation.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "BinGridID",
+        "targetEntity": "SeismicBinGrid",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "HorizontalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicLineGeometryID",
+        "targetEntity": "SeismicLineGeometry",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TraceRelationFileID",
+        "targetEntity": "AnyObject",
+        "targetGroup": "dataset",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PrincipalAcquisitionProjectID",
+        "targetEntity": "SeismicAcquisitionSurvey",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ProcessingProjectID",
+        "targetEntity": "SeismicProcessingProject",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Preferred3DInterpretationSetID",
+        "targetEntity": "Seismic3DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "Preferred2DInterpretationSetID",
+        "targetEntity": "Seismic2DInterpretationSet",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicTraceDataDimensionalityTypeID",
+        "targetEntity": "SeismicTraceDataDimensionalityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicDomainTypeID",
+        "targetEntity": "SeismicDomainType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicMigrationTypeID",
+        "targetEntity": "SeismicMigrationType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicStackingTypeID",
+        "targetEntity": "SeismicStackingType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicAttributeTypeID",
+        "targetEntity": "SeismicAttributeType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicFilteringTypeID",
+        "targetEntity": "SeismicFilteringType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicPhaseID",
+        "targetEntity": "SeismicPhase",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicPolarityID",
+        "targetEntity": "SeismicPolarity",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicProcessingStageTypeID",
+        "targetEntity": "SeismicProcessingStageType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TraceDomainUOM",
+        "targetEntity": "UnitOfMeasure",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurementTypeID",
+        "targetEntity": "VerticalMeasurementType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WordFormat",
+        "targetEntity": "WordFormatType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ProcessingParameters[].ProcessingParameterTypeID",
+        "targetEntity": "ProcessingParameterType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SeismicWaveTypeID",
+        "targetEntity": "SeismicWaveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SortOrderID",
+        "targetEntity": "SeismicTraceSortOrder",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "GatherTypeID",
+        "targetEntity": "SeismicGatherType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TimeSeriesID",
+        "targetEntity": "TimeSeries",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "SeismicTraceData.1.3.0"
   },
   "SeismicTraceDataDimensionalityType.1.0.0": {
     "dependencies": [

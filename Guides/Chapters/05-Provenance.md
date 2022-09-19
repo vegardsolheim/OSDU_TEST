@@ -194,7 +194,7 @@ approach, so some ambiguity and gaps may arise. Here are some examples:
   companies that did the work.
 - `data.Contractors[]` – Seismic projects, these relate to the companies that did the work.
 - `data.ProcessingParameters`, `data.SeismicProcessingStageTypeID`, `data.SeismicMigrationTypeID`, and others –
-  in [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.0.0.md) has numerous ways to describe the
+  in [SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md) has numerous ways to describe the
   processes that have been applied to a dataset. Some of these may be superseded by `Activity`.
 
 ---
