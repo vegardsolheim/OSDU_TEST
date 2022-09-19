@@ -249,7 +249,7 @@
     "kind": "CRS_CT",
     "Key": "CRS_CT",
     "FileName": "Manifests/reference-data/LOCAL/CRS_CT.json",
-    "LastCommitDate": "2022-04-13T18:29:10+02:00"
+    "LastCommitDate": "2022-09-01T11:38:28+02:00"
   },
   {
     "kind": "reference-data--CorePreservationType:1.0.0",
@@ -1170,10 +1170,22 @@
     "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
+    "kind": "reference-data--SeismicPhase:1.0.0",
+    "Key": "SeismicPhase.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json",
+    "LastCommitDate": "2022-08-29T08:23:14+02:00"
+  },
+  {
     "kind": "reference-data--SeismicPickingType:1.0.1",
     "Key": "SeismicPickingType.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json",
     "LastCommitDate": "2022-06-25T15:58:03+02:00"
+  },
+  {
+    "kind": "reference-data--SeismicPolarity:1.0.0",
+    "Key": "SeismicPolarity.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SeismicPolarity.1.0.0.json",
+    "LastCommitDate": "2022-09-19T14:23:56+02:00"
   },
   {
     "kind": "reference-data--SeismicProcessingStageType:1.0.1",
@@ -1203,7 +1215,7 @@
     "kind": "reference-data--SeismicTraceSortOrder:1.0.0",
     "Key": "SeismicTraceSortOrder.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json",
-    "LastCommitDate": "2021-12-08T19:13:29+01:00"
+    "LastCommitDate": "2022-08-29T08:23:14+02:00"
   },
   {
     "kind": "reference-data--SeismicWaveType:1.0.1",
@@ -1398,10 +1410,10 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--VerticalMeasurementType:1.0.1",
-    "Key": "VerticalMeasurementType.1.0.1",
-    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.1.json",
-    "LastCommitDate": "2022-06-10T10:34:25+02:00"
+    "kind": "reference-data--VerticalMeasurementType:1.0.2",
+    "Key": "VerticalMeasurementType.1.0.2",
+    "FileName": "Manifests/reference-data/OPEN/VerticalMeasurementType.1.0.2.json",
+    "LastCommitDate": "2022-08-28T14:36:52+02:00"
   },
   {
     "kind": "reference-data--WeatherType:1.0.0",
