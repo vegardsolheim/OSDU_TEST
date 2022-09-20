@@ -267,7 +267,7 @@ class "RockImage" <<work-product-component>>
    "RockSample" --> "1" "Organisation" : "SampleOwnerID"
    "RockImage" --> "1" "Wellbore" : "WellboreID"
    "RockImage" --> "1" "Coring" : "CoringID"
-   "RockImage" --> "1" "WellLog" : "WellLogID"
+   "RockImage" --> "1" "WellLog" : "DepthShiftID"
    "RockImage" --> "1" "Organisation" : "ServiceCompanyID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {

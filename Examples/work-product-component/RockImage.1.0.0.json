@@ -303,13 +303,11 @@
     "RockImageTypeID": "namespace:reference-data--RockImageType:SomeUniqueRockImageTypeID:",
     "TopDepthMeasuredDepth": 3000.0,
     "BaseDepthMeasuredDepth": 3000.0,
-    "WellLogID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
-    "ExternalImageIdentifier": "12345678910",
+    "DepthShiftID": "namespace:work-product-component--WellLog:WellLog-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
     "AcquisitionDate": 44813,
     "ServiceCompanyID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
     "ReferenceIdentifier": "X12A",
     "Remark": "Natural light. Taken in the field.",
-    "ActiveIndicator": true,
     "FormatInterval": 4.0,
     "ExtensionProperties": {}
   }

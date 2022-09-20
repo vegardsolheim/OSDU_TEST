@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--RockImage:1.0.0",
   "title": "RockImage",
-  "description": "Enter a meaningful description for RockImage.",
+  "description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample. \n**RENAME TO RockSampleImage\"",
   "type": "object",
   "properties": {
     "id": {
@@ -167,10 +167,10 @@
               "example": 3000,
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "WellLogID": {
+            "DepthShiftID": {
               "type": "string",
-              "title": "Well LogID",
-              "description": "Relationship to a  depth shift WellLog",
+              "title": "Depth Shift ID",
+              "description": "The WellLog representation carrying the preferred sample-depth to logging-depth correction or mapping",
               "pattern": "^[\\w\\-\\.]+:work-product-component\\-\\-WellLog:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -178,12 +178,6 @@
                   "EntityType": "WellLog"
                 }
               ]
-            },
-            "ExternalImageIdentifier": {
-              "type": "string",
-              "title": "External Image Identifier",
-              "description": "Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the \"Source\" property should identify that source system.",
-              "example": 12345678910
             },
             "AcquisitionDate": {
               "type": "string",
@@ -216,11 +210,6 @@
               "title": "Remark",
               "description": "Remarks regarding the image acquisition and processing environment or parameters",
               "example": "Natural light. Taken in the field."
-            },
-            "ActiveIndicator": {
-              "type": "boolean",
-              "title": "Active Image Indicator",
-              "description": "A flag indicating if the image is currently active or valid within its lifecycle stage"
             },
             "FormatInterval": {
               "type": "number",

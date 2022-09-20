@@ -4,7 +4,8 @@
 [[_TOC_]]
 
 # RockImage [Status: Pending]
-Enter a meaningful description for RockImage.
+An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample. 
+**RENAME TO RockSampleImage"
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:work-product-component--RockImage:1.0.0`
 * Schema status: DEVELOPMENT
 * Governance Authorities: OSDU
@@ -155,13 +156,11 @@ Enter a meaningful description for RockImage.
 |data.RockImageTypeID &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)| |string|optional|Rock Image Type ID|The type of rock image. Examples include Photograph, Computed Tomography (CT), etc|<code>^[\w\-\.]+:reference-data\-\-RockImageType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [RockImageType](../reference-data/RockImageType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopDepthMeasuredDepth| |number|optional|Top Depth Measured Depth|The measured top depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
 |data.BaseDepthMeasuredDepth| |number|optional|Base Depth Measured Depth|The measured base depth in a wellbore relevant to the image. For a singular point depth the top and base depth should be the same|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|3000|
-|data.WellLogID &rarr; [WellLog](WellLog.1.2.0.md)| |string|optional|Well LogID|Relationship to a  depth shift WellLog|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.ExternalImageIdentifier| |string|optional|External Image Identifier|Native identifier from a Master Data Management System or other trusted source external to OSDU - stored here in order to allow for multi-system connection and synchronization. If used, the "Source" property should identify that source system.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|12345678910|
+|data.DepthShiftID &rarr; [WellLog](WellLog.1.2.0.md)| |string|optional|Depth Shift ID|The WellLog representation carrying the preferred sample-depth to logging-depth correction or mapping|<code>^[\w\-\.]+:work-product-component\-\-WellLog:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [WellLog](WellLog.1.2.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.AcquisitionDate| |string|optional|Acquisition Date|The date the image was originally taken or acquired|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|44813|
 |data.ServiceCompanyID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Service CompanyID|The organisation or contractor any that originally took or acquired the image|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReferenceIdentifier| |string|optional|Image Reference Identifier|Unique or Distinctive Image Reference Number, Job Number, File Number, Identifier, Label, Name, etc. Typically given by the original image acquisition supplier  and as indicated in the report or file. Use this attribute to allow correlation back to the original source document, file, etc.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|X12A|
 |data.Remark| |string|optional|Remark|Remarks regarding the image acquisition and processing environment or parameters|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Natural light. Taken in the field.|
-|data.ActiveIndicator| |boolean|optional|Active Image Indicator|A flag indicating if the image is currently active or valid within its lifecycle stage|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.FormatInterval| |number|optional|Format Interval|The interval included in the image. Typically used for conventional  core. For example 1m or 4m|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|4|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
