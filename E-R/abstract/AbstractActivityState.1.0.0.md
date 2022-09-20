@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# AbstractActivityState [Status: Pending]
+# AbstractActivityState [Status: Accepted]
 One step/interval in an Activity's or ProjectActivity's state.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractActivityState:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Link to &rarr; [Proposal workbook AbstractActivityState.1.0.0.xlsx](../../Proposals/abstract/AbstractActivityState.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AbstractActivityState.1.0.0.json](../../Authoring/abstract/AbstractActivityState.1.0.0.json)
 * Link to &rarr; [Generated Schema AbstractActivityState.1.0.0.json](../../Generated/abstract/AbstractActivityState.1.0.0.json)
@@ -19,7 +19,7 @@ One step/interval in an Activity's or ProjectActivity's state.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |EffectiveDateTime| |string|optional|Effective Date Time|The date and time at which the activity status becomes effective.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the activity status is no longer in effect For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the activity status is no longer in effect. For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |ActivityStatusID &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)| |string|optional|Activity Status ID|The ActivityStatus is a set of major activity phases that are significant to business stakeholders.|<code>^[\w\-\.]+:reference-data\-\-ActivityStatus:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityStatus](../reference-data/ActivityStatus.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |Remark| |string|optional|Remark|An optional remark associated with the ActivityStatus and time interval.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractActivityState.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "AbstractActivityState",
@@ -16,7 +16,7 @@
     "TerminationDateTime": {
       "type": "string",
       "title": "Termination Date Time",
-      "description": "The date and time at which the activity status is no longer in effect For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.",
+      "description": "The date and time at which the activity status is no longer in effect. For still effective activity states, the TerminationDateTime is left absent. For zero-duration intervals (events), the TerminationDateTime set to the same value as EffectiveDateTime.",
       "format": "date-time",
       "x-osdu-frame-of-reference": "DateTime"
     },

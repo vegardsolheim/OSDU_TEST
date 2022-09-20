@@ -871,7 +871,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    1. With the new reference value [`osdu:wks:reference-data--ActivityStatus:1.0.0`](./reference-data/ActivityStatus.1.0.0.md)
       the following fragments have been updated to include a new property `ActivityStatusID`:
        1. [`osdu:wks:AbstractActivityState:1.0.0`](./abstract/AbstractActivityState.1.0.0.md), a member of an
-          `ActivityStates[]` array in the following two fragments:
+          `ActivityStates[]` array for activity state history and the `LastActivityState` in the following two fragments:
        2. [`osdu:wks:AbstractProjectActivity:1.1.0`](./abstract/AbstractProjectActivity.1.1.0.md) and
        3. [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md)
    2. [`osdu:wks:work-product-component--Activity:1.1.0`](./work-product-component/Activity.1.1.0.md) was added
