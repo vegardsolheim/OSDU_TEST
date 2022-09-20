@@ -148,14 +148,7 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
               "items": {
-                "type": "string",
-                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellActivityObjective:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                "x-osdu-relationship": [
-                  {
-                    "GroupType": "reference-data",
-                    "EntityType": "WellActivityObjective"
-                  }
-                ]
+                "type": "string"
               }
             },
             "EstimatedDuration": {
@@ -275,6 +268,16 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             },
+            "PerformanceBenchmarkSubmittedDate": {
+              "type": "string",
+              "title": "Performance Benchmark Submitted Date",
+              "description": "Date Performance Benchmark was submitted",
+              "format": "date-time",
+              "x-osdu-frame-of-reference": "DateTime",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
             "Comments": {
               "type": "string",
               "title": "Comments",
@@ -283,100 +286,35 @@
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             },
-            "ActivityStatusID": {
-              "type": "array",
-              "title": "Activity Status ID",
-              "description": "Workflow status for the state of the Well Activity",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
-              "items": {
-                "type": "object",
-                "title": "Well Activity Status",
-                "description": "Enter a meaningful description for WellActivityStatus.",
-                "properties": {
-                  "ActivityStatus": {
-                    "type": "string",
-                    "title": "Activity Status",
-                    "description": "Workflow status for the state of the Well Activity",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen",
-                    "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ActivityStatus:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-                    "x-osdu-relationship": [
-                      {
-                        "GroupType": "reference-data",
-                        "EntityType": "ActivityStatus"
-                      }
-                    ]
-                  },
-                  "StatusReason": {
-                    "type": "string",
-                    "title": "Status Reason",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "StartDateTime": {
-                    "type": "string",
-                    "title": "Start Date Time",
-                    "description": "Date and time that the reporting period started. A report period is commonly 24 hours.",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "EndDateTime": {
-                    "type": "string",
-                    "title": "End Date Time",
-                    "description": "Date and time that the reporting period ended. A report period is commonly 24 hours.",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
-                  "Comments": {
-                    "type": "string",
-                    "title": "Comments",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  }
-                }
-              }
-            },
-            "StewardingCompanyID": {
+            "StewardingCompany": {
               "type": "string",
-              "title": "Stewarding Company ID",
+              "title": "Stewarding Company",
               "description": "Company or corporate division that is responsible for executing the work.",
-              "x-osdu-attribution-authority": "The Open Group",
-              "x-osdu-attribution-publication": "The OSDU Data Platform",
-              "x-osdu-attribution-revision": "evergreen",
-              "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellActivityStewardingOrg:[\\w\\-\\.\\:\\%]+:[0-9]*$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "master-data",
-                  "EntityType": "WellActivityStewardingOrg"
-                }
-              ]
-            },
-            "StewardingCompanyTeamID": {
-              "type": "none",
-              "title": "Stewarding Company Team ID",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             },
-            "CustomerID": {
-              "type": "none",
-              "title": "Customer ID",
+            "StewardingCompanyTeam": {
+              "type": "string",
+              "title": "Stewarding Company Team",
+              "description": "Team within a company, or corporate division that is responsible for executing the work.",
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform",
+              "x-osdu-attribution-revision": "evergreen"
+            },
+            "Customer": {
+              "type": "string",
+              "title": "Customer",
+              "description": "Individual, company, or corporate division that work is being executed on behalf of.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen"
             }
           },
+          "required": [
+            "WellID",
+            "WellActivityType"
+          ],
           "title": "IndividualProperties"
         },
         {
@@ -397,7 +335,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultName": {
       "type": "string",
