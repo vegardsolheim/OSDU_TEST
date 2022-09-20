@@ -162,7 +162,6 @@
         "AuthorizationUrl": "https://login.microsoftonline.com/.../oauth2/v2.0/authorize",
         "TokenUrl": "https://login.microsoftonline.com/.../oauth2/v2.0/token",
         "ScopesKeyName": "tgs_account_scopes",
-        "ClientID": "Example Client ID",
         "ClientSecretKeyName": "tgs_account_client_secret",
         "Audience": "tgs_account_audience",
         "RefreshTokenKeyName": "tgs_account_refresh_token",
@@ -170,7 +169,8 @@
         "APIKeyKeyName": "tgs_account_apikey",
         "UsernameKeyName": "tgs_account_username",
         "PasswordKeyName": "tgs_account_password",
-        "SecretRepoUrl": "https://myvault.vault.azure.net/secrets/"
+        "SecretRepoUrl": "https://myvault.vault.azure.net/secrets/",
+        "ClientIDKeyName": "tgs_client_id"
       }
     ],
     "SmtpSchemes": [
@@ -190,11 +190,13 @@
           "def@gmail.com"
         ],
         "ReportStartDate": "2022-07-22T00:00:00.000000",
-        "ReportEndDate": "2022-07-22T00:00:00.000000"
+        "ReportEndDate": "2022-07-22T00:00:00.000000",
+        "EmailTriggerFrequency": "2 4 1 * wed"
       }
     ],
     "AirflowStableAPIUrl": "https://osdu-gcz.com/api/airflow/api/v1",
     "SourceOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+    "ReferenceMappingSchemas": {},
     "ExtensionProperties": {}
   }
 }

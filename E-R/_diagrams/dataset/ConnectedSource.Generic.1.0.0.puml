@@ -115,6 +115,7 @@ class "ConnectedSource:Generic" <<dataset>>
    "ConnectedSourceDataJob" *-- "1" "AbstractLegalTags" : "OnIngestionLegalTags"
    abstract class "AbstractAccessControlList" <<abstract>>
    "ConnectedSourceDataJob" *-- "1" "AbstractAccessControlList" : "OnIngestionAcl"
+   "ConnectedSourceDataJob" --> "*" "any-group-type/AnyObject" : "FailedRecords[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

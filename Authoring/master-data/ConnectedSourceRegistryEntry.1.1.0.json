@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Accepted",
+  "x-osdu-review-status": "Pending",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceRegistryEntry",
@@ -149,7 +149,7 @@
               "ClientID": {
                 "type": "string",
                 "title": "Client ID",
-                "description": "Client ID",
+                "description": "DEPRECATED: Superseded  by ClientIDKeyName. Client ID",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
@@ -222,6 +222,15 @@
                 "title": "Secret repository Url",
                 "description": "Url of the secret repository containing secrets for this security scheme",
                 "example": "https://myvault.vault.azure.net/secrets/",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
+              },
+              "ClientIDKeyName": {
+                "type": "string",
+                "title": "Secret Key for Client ID",
+                "description": "Key for obtaining the client id for use in the OAuth2 flows from the se",
+                "example": "tgs_client_id",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
@@ -369,6 +378,15 @@
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
                 "x-osdu-attribution-revision": "Evergreen"
+              },
+              "EmailTriggerFrequency": {
+                "type": "string",
+                "title": "Email Trigger Frequency",
+                "description": "Email Trigger Frequency for the EDS report, cron job format",
+                "example": "2 4 1 * wed",
+                "x-osdu-attribution-authority": "The Open Group",
+                "x-osdu-attribution-publication": "The OSDU Data Platform",
+                "x-osdu-attribution-revision": "Evergreen"
               }
             },
             "required": [
@@ -390,6 +408,15 @@
           "title": "Source Organisation ID",
           "description": "Identifier of the organisation that the registered source belongs to.",
           "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+        },
+        "ReferenceMappingSchemas": {
+          "type": "object",
+          "title": "Reference mapping Dictionary",
+          "description": "Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.",
+          "example": {},
+          "x-osdu-attribution-authority": "The Open Group",
+          "x-osdu-attribution-publication": "The OSDU Data Platform",
+          "x-osdu-attribution-revision": "Evergreen"
         }
       },
       "required": [

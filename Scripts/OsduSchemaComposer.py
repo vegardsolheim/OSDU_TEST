@@ -58,7 +58,7 @@ class OsduSchemaComposer(object):
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        Progress.SCHEMA_RANGE = 2 * len(all_files)
+        Progress.SCHEMA_RANGE = len(all_files) if arguments.speculative else 2 * len(all_files)
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
