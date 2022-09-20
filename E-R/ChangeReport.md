@@ -865,8 +865,8 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        respective [migration guide](../Guides/MigrationGuides/M14/SeismicProcessingStageType.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required. See also
        [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
-   2. [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](./reference-data/VerticalMeasurementType.1.0.2.md) -
-      new description by PPDM required a new patch version. No value changes.
+    2. [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](./reference-data/VerticalMeasurementType.1.0.2.md) -
+       new description by PPDM required a new patch version. No value changes.
 2. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
@@ -894,7 +894,12 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
-4. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+4. **Seismic Domain**
+   * Improved interoperability by new FIXED governance reference value type and list:
+     1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
+     2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
+     3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
+   * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
 5. **WellCompletions**<br>
    _PerforationIntervals_ (M13) are now 'connected' to the surrounding reservoir via **_WellboreOpening_** and
    inside the wellbore to the **_IsolatedInterval_**. The usage of the new types is explained in
@@ -920,3 +925,4 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    6. [`osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`](../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
       _Wellbore Opening State Type describes a major phase that is significant to regulators and/or business
       stakeholders._
+6. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
