@@ -901,9 +901,6 @@ After executing the PerforationJon (1.3), four more PerforationInterval record i
 
 ## WellboreOpening
 
-TODO:
-* It would be good to have the WellboreOpening/IsolatedInterval identifying picture here.
-
 ![ConceptualModelWellboreOpeningIsolatedInterval](Illustrations/ConceptualModelOpeningIsolatedInterval.png)
 
 [WellboreOpening](../../../E-R/master-data/WellboreOpening.1.0.0.md) records link perforation intervals and isolated
@@ -911,6 +908,10 @@ intervals to reservoir elements, either the main [Reservoir](../../../E-R/master
 granularity — [ReservoirSegment](../../../E-R/master-data/ReservoirSegment.0.0.0.md). WellboreOpening records do not
 have to relate to both Reservoir and ReservoirSegment. ReservoirSegment refers to its (main) Reservoir itself, so that
 the list of ReservoirIDs could be omitted to avoid redundancy and de-normalization.
+
+![WellboreOpeningIsolatedInterval](Illustrations/WellboreOpeningIsolatedInterval.png)
+
+The examples below refer to the sketch in the figure above.
 
 <details>
 
