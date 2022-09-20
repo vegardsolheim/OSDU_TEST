@@ -16,7 +16,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 * Link to &rarr; [Example Record CoordinateReferenceSystem.1.1.0.json](../../Examples/reference-data/CoordinateReferenceSystem.1.1.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
 * Link to worked examples in context &rarr; [Topic: Generic Geometries](../../Examples/WorkedExamples/GenericGeometries/README.md)
 * Link to worked examples in context &rarr; [Topic: Geo-Referenced Images](../../Examples/WorkedExamples/GeoReferencedImage/README.md)
-* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet:1.1.0`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
+* Link to worked examples in context &rarr; [Topic: Usage of `work-product-component--WellboreMarkerSet`](../../Examples/WorkedExamples/WellboreMarkerSet/README.md)
 * Link to worked examples in context &rarr; [Topic: Trajectory Usage](../../Examples/WorkedExamples/WellboreTrajectory/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
@@ -356,6 +356,7 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | HorizontalCRSID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | HorizontalCRSID | one |  |
 | Referred to by | [Well.1.0.0](../master-data/Well.1.0.0.md) | DefaultVerticalCRSID | one |  |

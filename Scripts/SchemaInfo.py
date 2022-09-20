@@ -38,7 +38,11 @@ class SchemaInfo(object):
     @staticmethod
     def set_schema_status(kind: str, review_status: str):
         if kind and review_status:
-            status = SchemaInfo.__REVIEW_LUT.get(review_status, SchemaInfo.DEVELOPMENT)
+            major = kind.split(':')[-1].split('.')[0]
+            if major == "0":
+                status = SchemaInfo.DEVELOPMENT
+            else:
+                status = SchemaInfo.__REVIEW_LUT.get(review_status, SchemaInfo.DEVELOPMENT)
             SchemaInfo.__STATUS_DICT[kind] = status
 
     @staticmethod

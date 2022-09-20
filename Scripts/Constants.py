@@ -19,6 +19,7 @@ class Constants(object):
     BOOLEAN = 'boolean'
     ALL_OF = 'allOf'
     ONE_OF = 'oneOf'
+    ANY_OF = 'anyOf'
     TYPE = 'type'
     OBJECT = 'object'
     ARRAY = 'array'
@@ -53,6 +54,8 @@ class Constants(object):
     PROPOSAL_TEMPLATE = 'Proposals_Template.xlsx'
     ER_FOLDER = ['E-R']
     DIAGRAMS_FOLDER = '_diagrams'
+    GEO_JSON_OSDU_PROPERTIES = 'GeoJsonWithOsduProperties'
+    ANY_CRS_GEO_JSON_OSDU_PROPERTIES = 'AnyCrsGeoJsonWithOsduProperties'
     RESOURCES = 'AbstractSystemProperties.1.0.0.json'
     COMMON_RESOURCES = {D_REF: '../abstract/AbstractCommonResources.1.0.0.json'}
     LICENSE_TEXT = 'License.txt'
@@ -192,6 +195,9 @@ class Constants(object):
     VIRTUAL_DEFAULT_LOCATION = 'data.VirtualProperties.DefaultLocation'
     VIRTUAL_PRIORITY = 'priority'
     PATH = 'path'
+    # Exception property names
+    JOLT_CONFIGURATIONS = 'JoltConfigurations'
+    EXPECTED = 'ExpectedResults'
     # frequently used
     TOC_ANCHOR = '<a name="TOC"></a>'
     BACK_TO_TOC = '[Back to TOC](#TOC)'
@@ -432,3 +438,16 @@ class Constants(object):
     def entity_name_from_entity_version(entity_version: str) -> str:
         parts = entity_version.split('.')
         return '.'.join(parts[:-3]) if len(parts) > 3 else entity_version
+
+    @staticmethod
+    def entity_version_from_kind(kind: str) -> str:
+        entity_type = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        version = kind.split(':')[3]
+        return f'{entity_type}.{version}'
+
+    @staticmethod
+    def major_version_from_kind(kind: str) -> str:
+        if kind == Constants.SYSTEM_PROPERTIES_KIND:
+            return '1'
+        return kind.split(':')[-1].split('.')[0]
+

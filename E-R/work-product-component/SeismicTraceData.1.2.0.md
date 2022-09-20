@@ -9,15 +9,14 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](SeismicTraceData.1.3.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md)
 * Link to &rarr; [Proposal workbook SeismicTraceData.1.2.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.2.0.json](../../Authoring/work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.2.0.json](../../Generated/work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.2.0.json](../../Examples/work-product-component/SeismicTraceData.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -204,7 +203,7 @@ A single logical dataset containing seismic samples.
 |data.InlineIncrement| |number|optional|Inline Increment|Sampling interval of inlines in this dataset (difference in labels between neighboring inlines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.CrosslineIncrement| |number|optional|Crossline Increment|Sampling interval of crosslines in this dataset (difference in labels between neighboring crosslines).|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.VerticalDatumOffset| |number|optional|Vertical Datum Offset|Datum value, the elevation of zero time/depth on the vertical axis in the domain of SeismicDomainType relative to the vertical reference datum used (usually MSL). Positive is upward from zero elevation to seismic datum).|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.VerticalMeasurementTypeID &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)| |string|optional|Vertical Measurement Type Id|Identifies a vertical reference datum type. E.g. mean sea level, ground level, mudline.|<code>^[\w\-\.]+:reference-data\-\-VerticalMeasurementType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [VerticalMeasurementType](../reference-data/VerticalMeasurementType.1.0.2.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ReplacementVelocity| |number|optional|Replacement Velocity|Value used to produce vertical static shifts in data|(No pattern)|(No format)|UOM:length per time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.ShiftApplied| |number|optional|Shift Applied|Indicates how much the data has been shifted from the Vertical Datum (seismic reference datum) in the domain and units of SeismicDomainType and in the sense that a positive number causes a sample to move downward in physical space (lower elevation).|(No pattern)|(No format)|UOM_via_property:TraceDomainUOM|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.Precision_| |_object_|_optional_|_Precision_|_Sample data format in terms of sample value precision 8bit Integer, 16bit Floating Point etc._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
