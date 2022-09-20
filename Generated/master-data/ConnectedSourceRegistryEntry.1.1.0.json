@@ -502,9 +502,9 @@
                 }
               ]
             },
-            "ReferenceMappingSchemas": {
+            "ReferenceValueMappings": {
               "type": "object",
-              "title": "Reference mapping Dictionary",
+              "title": "Reference Value Mappings",
               "description": "Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.",
               "example": {},
               "x-osdu-attribution-authority": "The Open Group",
