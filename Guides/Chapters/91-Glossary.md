@@ -10,7 +10,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="4D"></a>
 * **4D**<br>
   (OSDU Seismic) 3D seismic data that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new 3D seismic over an existing 3D survey, typically using the previous 3D survey geometry<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.2.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -452,6 +452,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Deposition Geometry Type**<br>
   (OSDU entity type **DepositionGeometryType** in group-type reference-data) Description: _The Deposition Geometry classification (corresponding to Energistics RESQML DepositionMode). Examples are parallel to top, parallel to bottom, etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DepositionGeometryType](../../E-R/reference-data/DepositionGeometryType.1.0.0.md)
+<a name="Deprecation"></a>
+* **Deprecation**<br>
+  (OSDU Data Definition) OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them DEPRECATED. The properties are still indexed and the schemas are still including the definitions.<br>
+    &rarr; _Schema Usage Guide:_ [Appendix C.10 Deprecation](92-Proposals.md#appendix-c10-deprecation)
 <a name="Dimension"></a>
 * **Dimension**<br>
   (PPDM) Dimensions describe the number and kind of spatial and temporal properties. A 2D object is linear, 3D objects are polygonal, 4D objects include time. Example: 2D, 3D, 4D, 5D,…
@@ -1860,10 +1864,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Seismic Migration Type**<br>
   (OSDU entity type **SeismicMigrationType** in group-type reference-data) Description: _Methods to rearrange seismic information elements so that reflections and diffractions are plotted at their true locations._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicMigrationType](../../E-R/reference-data/SeismicMigrationType.1.0.1.md)
+<a name="Seismic-Phase"></a>
+* **Seismic Phase**<br>
+  (OSDU entity type **SeismicPhase** in group-type reference-data) Description: _Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet contains a broad range of frequencies. A zero phase wavelet is symmetric around  time zero, while mixed phase or minimum-phase are asymmetric._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicPhase](../../E-R/reference-data/SeismicPhase.1.0.0.md)
 <a name="Seismic-Picking-Type"></a>
 * **Seismic Picking Type**<br>
   (OSDU entity type **SeismicPickingType** in group-type reference-data) Description: _The method that is used to make the seismic picks._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicPickingType](../../E-R/reference-data/SeismicPickingType.1.0.1.md)
+<a name="Seismic-Polarity"></a>
+* **Seismic Polarity**<br>
+  (OSDU entity type **SeismicPolarity** in group-type reference-data) Description: _Seismic polarity describes the appearance of the seismic response to an isolated impedance contrast._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicPolarity](../../E-R/reference-data/SeismicPolarity.1.0.0.md)
 <a name="Seismic-Processing-Project"></a>
 * **Seismic Processing Project**<br>
   (OSDU entity type **SeismicProcessingProject** in group-type master-data) Description: _A seismic processing project is a type of business project which manages the creation of processed seismic work products. It is not the same as the geometry of the processed traces (binning or bin grid), which is a work product component, although it typically defines a single binning.  A processing project may merge data from multiple field surveys, so it is not required to be equated to a single field survey.  Original processing and re-processing activities generate separate and independent processing projects._<br>
@@ -1883,7 +1895,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Seismic-Trace-Data"></a>
 * **Seismic Trace Data**<br>
   (OSDU entity type **SeismicTraceData** in group-type work-product-component) Description: _A single logical dataset containing seismic samples._<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.2.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md)
 <a name="Seismic-Trace-Data-Dimensionality-Type"></a>
 * **Seismic Trace Data Dimensionality Type**<br>
   (OSDU entity type **SeismicTraceDataDimensionalityType** in group-type reference-data) Description: _The dimensionality of trace data sets (not as acquired but as in the dataset), such as 2D, 3D, 4D._<br>
@@ -2107,7 +2119,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Timelapse-Seismic"></a>
 * **Timelapse Seismic**<br>
   (OSDU Seismic) Seismic that is acquired to assess changes in the subsurface over time and is accomplished by acquiring new seismic over an existing survey, typically using the previous survey acquisition geometry.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.2.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--SeismicAcquisitionSurvey](../../E-R/master-data/SeismicAcquisitionSurvey.1.2.0.md), [master-data--SeismicProcessingProject](../../E-R/master-data/SeismicProcessingProject.1.2.0.md), [work-product-component--SeismicTraceData](../../E-R/work-product-component/SeismicTraceData.1.3.0.md), [work-product-component--TimeSeries](../../E-R/work-product-component/TimeSeries.1.0.0.md)
 <a name="Town"></a>
 * **Town**<br>
   (GeoPoliticalEntityType) Area governed by a Town-like related system. Town is represented as GeoPoliticalEntityType in OSDU.<br>

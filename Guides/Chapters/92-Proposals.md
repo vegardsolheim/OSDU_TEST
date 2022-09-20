@@ -1103,6 +1103,88 @@ the update example with Wellbore.1.1.0, updated versions are marked in the **Act
 
 ---
 
+## Appendix C.10 Deprecation
+
+OSDU Data Definitions may discourage usage of properties or entire entity types by declaring them **_DEPRECATED_**. The
+properties are still indexed and the schemas are still including the definitions.
+
+### Appendix C.10.1 Property Deprecation
+
+Properties in higher semantic versions are deprecated by prefixing the `description` with DEPRECATED in capital letters,
+typically followed by a colon and an instruction, which property to use instead.
+
+<details>
+
+<summary markdown="span">Property Deprecation Example</summary>
+
+<OsduImportJSON>[master-data--SeismicAcquisitionSurvey, Full schema](../../Authoring/master-data/SeismicAcquisitionSurvey.1.1.0.json#only.allOf[3].properties.ShotpointIncrementDistance)</OsduImportJSON>
+
+```json
+{
+  "allOf": {
+    "properties": {
+      "ShotpointIncrementDistance": {
+        "type": "number",
+        "description": "DEPRECATED: Use SourceConfigurations[].ShotpointSpacing.  Horizontal distance between shotpoint locations.",
+        "x-osdu-frame-of-reference": "UOM:length"
+      }
+    }
+  }
+}
+```
+
+</details>
+
+When working with Proposal workbooks, the Description cell content is prefixed by DEPRECATED accordingly.
+
+**_Consequences_**
+
+Deprecated properties are 
+* listed in the schema documentation in strike-through font, e.g.: ~~data.ShotpointIncrementDistance~~,
+* omitted in auto-generated example records.
+
+### Appendix C.10.2 Entity Type Deprecation
+
+Similar to property deprecation, entity types deprecations works the same way: The entity type `description` property is
+prefixed by the string DEPRECATED.
+
+<details>
+
+<summary markdown="span">Entity Type Deprecation Example</summary>
+
+<OsduImportJSON>[reference-data--ActualIndicatorType, Full schema](../../Authoring/reference-data/ActualIndicatorType.1.0.0.json)</OsduImportJSON>
+
+```json
+{
+  "$id": "https://schema.osdu.opengroup.org/json/reference-data/ActualIndicatorType.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ActualIndicatorType",
+  "description": "DEPRECATED: (not used anywhere) Object that describes the actual planning status of an object - such as Tubular Assembly - to indicate if it is planned, concrete, prototyped or any other relevant status.",
+  "x-osdu-governance-authorities": [
+    "None"
+  ],
+  "x-osdu-governance-model": "LOCAL",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
+    }
+  ]
+}
+
+
+
+```
+
+</details>
+
+**_Consequences_**
+
+In the entity list the [E-R/README.md "reference-data" Schemas](../../E-R/README.md) shows the entity type description in
+strike-through font, see ActualIndicatorType.1.0.0.
+
+--- 
+
 ## Links
 
 1. Return to the [Beginning of the Chapter](#TOC)
