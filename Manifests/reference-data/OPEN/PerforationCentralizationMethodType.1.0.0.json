@@ -1,0 +1,86 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationCentralizationMethodType:None",
+      "kind": "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "None",
+        "Description": "None",
+        "Code": "None",
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationCentralizationMethodType:MechanicalBowSpringCentralizer",
+      "kind": "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Mechanical Bow Spring Centralizer",
+        "Description": "Mechanical Bow Spring Centralizer",
+        "Code": "MechanicalBowSpringCentralizer",
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--PerforationCentralizationMethodType:FinnedSub",
+      "kind": "osdu:wks:reference-data--PerforationCentralizationMethodType:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Finned Sub ",
+        "Description": "Finned Sub and Rings",
+        "Code": "FinnedSub",
+        "Source": "Workbook Published/PerforationCentralizationMethodType.1.0.0.xlsx; commit SHA 65d9f2cb.",
+        "CommitDate": "2022-08-04T09:24:50+02:00"
+      }
+    }
+  ]
+}

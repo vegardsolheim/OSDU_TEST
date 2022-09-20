@@ -1426,13 +1426,26 @@ class EpsgManifestGenerator(object):
                          crs: CoordinateReferenceSystem.CoordinateReferenceSystem,
                          trf: CoordinateTransformation.CoordinateTransformation) -> str:
         trf_version = trf.coord_tfm_version
+        suffix = f' [{self.crs},{self.trf}]'
         if crs.coordinate_reference_system_type.value == 'ProjectedCRS':
             geo_name = crs.base_crs.name
-            op_name = crs.projection.name
-            return f'{geo_name} * {trf_version} / {op_name} [{self.crs},{self.trf}]'
+            crs_name = crs.name  # e.g., 'ED50 / UTM zone 31N' or 'SWEREF99 TM'
+            if '/' in crs_name:
+                # First check if name contains a forward slash and use that.
+                return crs_name.replace('/', f'* {trf_version} /', 1) + suffix
+            # Else, check if name contains the base crs (it always should)
+            # and replace that with the binding to the CT version.
+            # I put this not as the always working first condition because this way we have the
+            # option in OSDU to always add a slash after the base name :)
+            if geo_name in crs_name:
+                # return crs_name.replace(geo_name, geo_name + ' * ' + trf_version + ' /', 1)   # option to add a slash
+                return crs_name.replace(geo_name, f'{geo_name} * {trf_version}', 1) + suffix
+            else:  # else do your best constructing a bound name from the base geogCRS name and conversion name.
+                op_name = crs.projection.name
+                return f'{geo_name} * {trf_version} / {op_name}{suffix}'
         else:
             geo_name = crs.name
-            return f'{geo_name} * {trf_version} [{self.crs},{self.trf}]'
+            return f'{geo_name} * {trf_version}{suffix}'
 
     @staticmethod
     def __preferred_usage_to_usages(pu: CoordinateReferenceSystem.PreferredUsage) -> \

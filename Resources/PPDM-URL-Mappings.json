@@ -11,6 +11,12 @@
   "BasinType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Basin_Type"
   ],
+  "BitType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type"
+  ],
+  "BitType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Drill_Bit_Type"
+  ],
   "CalculationMethodType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Directional Survey Compute Method"
   ],
@@ -50,14 +56,29 @@
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
   ],
+  "SeismicMigrationType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"
+  ],
+  "SeismicPickingType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Picking_Method"
+  ],
+  "SeismicProcessingStageType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Processing_Stage_Method"
+  ],
+  "SeismicWaveType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Wave_Type"
+  ],
   "TubularMaterialType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
   "VerticalMeasurementPath.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Depth Measurement Path"
   ],
-  "VerticalMeasurementType.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Datum Type"
+  "VerticalMeasurementType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
+  ],
+  "VerticalMeasurementType.1.0.2": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"
   ],
   "WellBusinessIntention.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Business Intention"
