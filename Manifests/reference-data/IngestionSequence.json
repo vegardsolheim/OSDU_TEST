@@ -1164,10 +1164,22 @@
     "LastCommitDate": "2022-06-25T15:58:03+02:00"
   },
   {
+    "kind": "reference-data--SeismicPhase:1.0.0",
+    "Key": "SeismicPhase.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SeismicPhase.1.0.0.json",
+    "LastCommitDate": "2022-08-29T08:23:14+02:00"
+  },
+  {
     "kind": "reference-data--SeismicPickingType:1.0.1",
     "Key": "SeismicPickingType.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/SeismicPickingType.1.0.1.json",
     "LastCommitDate": "2022-06-25T15:58:03+02:00"
+  },
+  {
+    "kind": "reference-data--SeismicPolarity:1.0.0",
+    "Key": "SeismicPolarity.1.0.0",
+    "FileName": "Manifests/reference-data/FIXED/SeismicPolarity.1.0.0.json",
+    "LastCommitDate": "2022-09-19T14:23:56+02:00"
   },
   {
     "kind": "reference-data--SeismicProcessingStageType:1.0.1",
@@ -1197,7 +1209,7 @@
     "kind": "reference-data--SeismicTraceSortOrder:1.0.0",
     "Key": "SeismicTraceSortOrder.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/SeismicTraceSortOrder.1.0.0.json",
-    "LastCommitDate": "2021-12-08T19:13:29+01:00"
+    "LastCommitDate": "2022-08-29T08:23:14+02:00"
   },
   {
     "kind": "reference-data--SeismicWaveType:1.0.1",

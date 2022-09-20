@@ -226,6 +226,64 @@
         "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 3b2195ed.",
         "CommitDate": "2021-12-08T19:13:29+01:00"
       }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:InLine",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "InLine",
+        "Description": "Traces are sorted by inline number.   The sort order indicates the sorting of the primary dataset, and may not be applicable to derived volumes. ",
+        "Code": "InLine",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG Wiki",
+        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SeismicTraceSortOrder:CrossLine",
+      "kind": "osdu:wks:reference-data--SeismicTraceSortOrder:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "CrossLine",
+        "Description": "Traces are sorted by crossline.  The sort order indicates the sorting of the primary dataset and may not be applicable to derived volumes. ",
+        "Code": "CrossLine",
+        "AttributionAuthority": "SEG",
+        "AttributionPublication": "SEG Wiki",
+        "Source": "Workbook Published/SeismicTraceSortOrder.1.0.0.xlsx; commit SHA 4d0e5334.",
+        "CommitDate": "2022-08-29T08:23:14+02:00"
+      }
     }
   ]
 }
