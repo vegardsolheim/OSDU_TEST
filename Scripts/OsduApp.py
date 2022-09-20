@@ -322,6 +322,10 @@ class OsduApp(wx.Frame):
 
     def __try_set_branch(self, repo_path: Union[str, None], branch: str) -> bool:
         repo = LocalRepo(repo_path)
+        if branch not in repo.repo.heads:
+            with wx.GenericMessageDialog(self, f'Branch {branch} no longer exists', style=wx.OK) as message:
+                message.ShowModal()
+            return False
         try:
             br = repo.repo.heads[branch]
             br.checkout()
