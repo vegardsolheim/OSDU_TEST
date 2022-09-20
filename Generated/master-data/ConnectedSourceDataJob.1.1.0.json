@@ -338,7 +338,7 @@
             "FailedRecords": {
               "type": "array",
               "title": "Failed Record List",
-              "description": "The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.",
+              "description": "A temporary solution before these references are stored in a related, external record for scalability: The data type/schema/kind of data being retrieved form the external source. The returned value should validate against the corresponding registered schema in the OSDU schema service.",
               "example": [
                 "osdu:master-data--Well:AutoTest_999627606747:",
                 "osdu:master-data--Well:AutoTest_999759740759:"
@@ -383,7 +383,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

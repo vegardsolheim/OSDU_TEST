@@ -316,7 +316,7 @@
                   "ClientIDKeyName": {
                     "type": "string",
                     "title": "Secret Key for Client ID",
-                    "description": "Key for obtaining the client id for use in the OAuth2 flows from the se",
+                    "description": "Key for obtaining the client id for use in the OAuth2 flows from the secret repository",
                     "example": "tgs_client_id",
                     "x-osdu-attribution-authority": "The Open Group",
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
@@ -536,7 +536,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

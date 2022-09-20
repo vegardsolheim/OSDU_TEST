@@ -3,10 +3,10 @@
 
 [[_TOC_]]
 
-# ConnectedSourceRegistryEntry [Status: Pending]
+# ConnectedSourceRegistryEntry [Status: Accepted]
 System-level object containing business and technical metadata for an external OSDU-compliant data source, used for registration of that source within the OSDU external data framework.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * **Migration Guide** [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0` &rarr; `osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](../../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md)
 * Link to &rarr; [Proposal workbook ConnectedSourceRegistryEntry.1.1.0.xlsx](../../Proposals/master-data/ConnectedSourceRegistryEntry.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -124,7 +124,7 @@ System-level object containing business and technical metadata for an external O
 |data.SecuritySchemes[].UsernameKeyName| |string|optional|Secret key for Username|Key for obtaining Username from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_username|
 |data.SecuritySchemes[].PasswordKeyName| |string|optional|Secret key for Password|Key for obtaining Password from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_password|
 |data.SecuritySchemes[].SecretRepoUrl| |string|optional|Secret repository Url|Url of the secret repository containing secrets for this security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://myvault.vault.azure.net/secrets/|
-|~~data.SecuritySchemes[].ClientIDKeyName~~| |~~string~~|~~optional~~|~~Secret Key for Client ID~~|~~Key for obtaining the client id for use in the OAuth2 flows from the se~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~tgs_client_id~~|
+|data.SecuritySchemes[].ClientIDKeyName| |string|optional|Secret Key for Client ID|Key for obtaining the client id for use in the OAuth2 flows from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_client_id|
 |_data.SmtpSchemes[]_| |_object_|_optional_|_SmtpScheme_|_List of SMTP server schemes available for use in mailing the detailed EDS's report. Fragment Description: Metadata used to mail the EDS's Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SmtpSchemes[].Name| |string|required|SMTP Server scheme name|Unique name given to a SMTP scheme.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
 |data.SmtpSchemes[].SmtpUserKeyName| |string|optional|SMTP User|Key for the SMTP user.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_smtp_username|

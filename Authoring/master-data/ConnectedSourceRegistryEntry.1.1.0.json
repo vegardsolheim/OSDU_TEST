@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceRegistryEntry.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "ConnectedSourceRegistryEntry",
@@ -229,7 +229,7 @@
               "ClientIDKeyName": {
                 "type": "string",
                 "title": "Secret Key for Client ID",
-                "description": "Key for obtaining the client id for use in the OAuth2 flows from the se",
+                "description": "Key for obtaining the client id for use in the OAuth2 flows from the secret repository",
                 "example": "tgs_client_id",
                 "x-osdu-attribution-authority": "The Open Group",
                 "x-osdu-attribution-publication": "The OSDU Data Platform",
