@@ -30,7 +30,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <summary markdown="span"><code>CustomerID</code> = DC JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Customer)</OsduImportJSON>
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.Customer)</OsduImportJSON>
 
 ```json
 {
