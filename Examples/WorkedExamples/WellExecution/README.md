@@ -30,12 +30,12 @@ The illustration below shows a typical Operations Report that could be generated
 
 <summary markdown="span"><code>WellID</code> = DC JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json)</OsduImportJSON>
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellID)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "WellID": "partition-id:master-data--Well:xxxxx:"
+    "WellID": "partition-id:master-data--Well:SomeUniqueWellID:"
   }
 }
 ```
@@ -43,14 +43,14 @@ The illustration below shows a typical Operations Report that could be generated
  
 <details>
 
-<summary markdown="span"><code>StewardingCompanyID</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityType</code> = DC JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityType)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompanyID": "DC"
+    "WellActivityType": "partition-id:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:",
   }
 }
 ```
@@ -59,14 +59,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompanyTeamID</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompanyTeamID": "KMM"
+    "WellActivityDescription": "Example Well Activity Description"
   }
 }
 ```
