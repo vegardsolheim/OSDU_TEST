@@ -252,6 +252,7 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ActivityPlan.1.0.0](ActivityPlan.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [ActivityPlan.1.1.0](ActivityPlan.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [BHARun.1.0.0](BHARun.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [CasingDesign.1.0.0](CasingDesign.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [Coring.1.0.0](Coring.1.0.0.md) | WellboreID | one |  |
@@ -266,6 +267,8 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [GeometricTargetSet.1.0.0](GeometricTargetSet.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [HoleSection.1.0.0](HoleSection.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | WellboreID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].WellboreID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | OffsetWellboreIDs[] | many (as array) |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | WellboreID | one |  |
