@@ -11,7 +11,7 @@ is presented in the individual migration pages:
 1. [SeismicProcessingStageType:1.0.1 Migration](SeismicProcessingStageType.1.0.0.md)
 2. [VerticalMeasurementType:1.0.2](VerticalMeasurementType.1.0.1.md) (Schema description changed, no value changes)
 
-# Activity:1.1.0
+## Activity:1.1.0
 
 [AbstractProjectActivity](../../../E-R/abstract/AbstractProjectActivity.1.1.0.md) and
 [AbstractWPCActivity](../../../E-R/abstract/AbstractWPCActivity.1.1.0.md) are extended by new `ActivityStates[]` and
@@ -26,28 +26,36 @@ Seismic3DInterpretationSet are required.
 
 Detailed information in the [individual migration page](Activity.1.0.0.md).
 
-# ConnectedSource/External Data Sources (EDS)
+## ConnectedSource/External Data Sources (EDS)
 
-## ConnectedSourceRegistryEntry:1.1.0
+### ConnectedSourceRegistryEntry:1.1.0
 
 ConnectedSourceRegistryEntry:1.1.0 introduces `data.SmtpSchemes[]` for a "_List of SMTP Server schemes available for use
 in mailing the detailed eds's report_" and a `data.AirflowStableAPIUrl` specification. The `ClientID` is deprecated in favor
 of `ClientIDKeyName`. The temporary storage `ReferenceValueMappings` is added as object without search support. Details
 are listed in [the individual migration page](ConnectedSourceRegistryEntry.1.0.0.md).
 
-## ConnectedSourceDataJob:1.1.0
+### ConnectedSourceDataJob:1.1.0
 
 [ConnectedSourceDataJob:1.1.0](ConnectedSourceDataJob.1.0.0.md) only introduces optional new properties; no migration required.
 
-# SeismicTraceData:1.3.0
+## SeismicTraceData:1.3.0
 
 The free text properties `data.Phase` and `data.Polarity` have been deprecated in favour of reference value lists. More details in the [individual migration page](SeismicTraceData.1.2.0.md).
 
-# RockSampleAnalysis:1.1.0
+## RockSampleAnalysis:1.1.0
 
 [RockSampleAnalysis:1.1.0](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) supports additional support for GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. In order to filter search results by analysis type, the migration should consider setting defaults for `data.AnalysisTypeIDs[]`. Details in the migration page [migration page](RockSampleAnalysis.1.0.0.md)
 
-# WellboreMarkerSet:1.2.1
+
+## Patches in the Well Domain
+
+### Wellbore:1.1.1
+
+Version Wellbore:1.1.0 contained a duplicate property. This is deprecated in version Wellbore:1.1.1. See details in
+the [following page](Wellbore.1.1.0.md).
+
+### WellboreMarkerSet:1.2.1
 
 A missing description for a property was added to the schema, which does not change the schema
 structure. [No action required](WellboreMarkerSet.1.2.0.md).
