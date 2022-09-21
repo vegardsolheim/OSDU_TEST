@@ -1284,12 +1284,6 @@
     "LastCommitDate": "2021-12-10T07:55:27+01:00"
   },
   {
-    "kind": "reference-data--TechnologyApplied:1.0.0",
-    "Key": "TechnologyApplied.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/TechnologyApplied.1.0.0.json",
-    "LastCommitDate": "2022-09-20T18:59:26+00:00"
-  },
-  {
     "kind": "reference-data--TectonicSettingType:1.0.0",
     "Key": "TectonicSettingType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/TectonicSettingType.1.0.0.json",
@@ -1498,6 +1492,12 @@
     "Key": "WellStatusSummary.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/WellStatusSummary.1.0.0.json",
     "LastCommitDate": "2022-04-27T12:05:47+02:00"
+  },
+  {
+    "kind": "reference-data--WellTechnologyApplied:1.0.0",
+    "Key": "WellTechnologyApplied.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/WellTechnologyApplied.1.0.0.json",
+    "LastCommitDate": "2022-09-21T17:45:05+02:00"
   },
   {
     "kind": "reference-data--WellboreTrajectoryType:1.0.0",

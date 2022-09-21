@@ -2,8 +2,8 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_kelly_driven",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:rotary_kelly_driven",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -25,13 +25,13 @@
         "Description": "Rotary kelly driven",
         "Code": "rotary_kelly_driven",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_top_drive_driven",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:rotary_top_drive_driven",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -53,13 +53,13 @@
         "Description": "Rotary top drive driven",
         "Code": "rotary_top_drive_driven",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_steerable",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:rotary_steerable",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -81,13 +81,13 @@
         "Description": "Rotary steerable",
         "Code": "rotary_steerable",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:non-rotary_steerable_%28mud_motor%29",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:non-rotary_steerable_%28mud_motor%29",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -109,13 +109,13 @@
         "Description": "Non-rotary steerable (mud motor)",
         "Code": "non-rotary_steerable_(mud_motor)",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:coil_tubing",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:coil_tubing",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -137,13 +137,13 @@
         "Description": "Coil tubing",
         "Code": "coil_tubing",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:hammer_drilling",
-      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "id": "{{NAMESPACE}}:reference-data--WellTechnologyApplied:hammer_drilling",
+      "kind": "osdu:wks:reference-data--WellTechnologyApplied:1.0.0",
       "acl": {
         "owners": [
           "{{DATA_OWNERS_GROUP}}"
@@ -165,8 +165,8 @@
         "Description": "Hammer drilling",
         "Code": "hammer_drilling",
         "AttributionAuthority": "Rushmore",
-        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
-        "CommitDate": "2022-09-20T18:59:26+00:00"
+        "Source": "Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.",
+        "CommitDate": "2022-09-21T17:45:05+02:00"
       }
     }
   ]
