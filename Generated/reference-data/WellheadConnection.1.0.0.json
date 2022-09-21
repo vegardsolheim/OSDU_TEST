@@ -125,17 +125,6 @@
     "OSDU"
   ],
   "x-osdu-virtual-properties": {
-    "data.VirtualProperties.DefaultLocation": {
-      "type": "object",
-      "priority": [
-        {
-          "path": "data.SpatialArea"
-        },
-        {
-          "path": "data.SpatialPoint"
-        }
-      ]
-    },
     "data.VirtualProperties.DefaultName": {
       "type": "string",
       "priority": [

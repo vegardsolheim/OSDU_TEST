@@ -6,7 +6,7 @@
 # TechnologyApplied [Status: Accepted]
 Benchmarking categories.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnologyApplied:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook TechnologyApplied.1.0.0.xlsx](../../Proposals/reference-data/TechnologyApplied.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -95,6 +95,27 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for TechnologyApplied.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 6 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--TechnologyApplied:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|coil_tubing|coil_tubing|Coil tubing|Coil tubing|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|hammer_drilling|hammer_drilling|Hammer drilling|Hammer drilling|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|non-rotary_steerable_%28mud_motor%29|non-rotary_steerable_(mud_motor)|Non-rotary steerable (mud motor)|Non-rotary steerable (mud motor)|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|rotary_kelly_driven|rotary_kelly_driven|Rotary kelly driven|Rotary kelly driven|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|rotary_steerable|rotary_steerable|Rotary steerable|Rotary steerable|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|rotary_top_drive_driven|rotary_top_drive_driven|Rotary top drive driven|Rotary top drive driven|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # TechnologyApplied.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
@@ -103,6 +124,14 @@ Benchmarking categories.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | TechnologyApplied[] | many (as array) |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram TechnologyApplied
+ 
+![TechnologyApplied.1.0.0](../_diagrams/reference-data/TechnologyApplied.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

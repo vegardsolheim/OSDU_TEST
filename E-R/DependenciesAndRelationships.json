@@ -16678,6 +16678,29 @@
       }
     ]
   },
+  "TechnologyApplied.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "TechnologyApplied",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "TectonicSettingType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -18509,7 +18532,8 @@
   "WellActivity.1.0.0": {
     "dependencies": [
       "AbstractMaster.1.1.0",
-      "AbstractProject.1.0.0"
+      "AbstractProject.1.0.0",
+      "AbstractProjectActivity.1.1.0"
     ],
     "entity_name": "WellActivity",
     "group": "master-data",
@@ -18517,6 +18541,10 @@
       {
         "kind": "osdu:wks:AbstractProject:1.0.0",
         "name": "Project"
+      },
+      {
+        "kind": "osdu:wks:AbstractProjectActivity:1.1.0",
+        "name": "Activity"
       }
     ],
     "kind": "osdu:wks:master-data--WellActivity:1.0.0",
@@ -18537,6 +18565,13 @@
       },
       {
         "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractProjectActivity.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
         "name": "WellID",
         "targetEntity": "Well",
         "targetGroup": "master-data",
@@ -18546,13 +18581,6 @@
         "cardinality": "1",
         "name": "WellActivityType",
         "targetEntity": "WellActivityType",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "WellActivityObjective[]",
-        "targetEntity": "WellActivityObjective",
         "targetGroup": "reference-data",
         "type": "relation"
       },
@@ -18568,20 +18596,6 @@
         "name": "TechnologyApplied[]",
         "targetEntity": "TechnologyApplied",
         "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "ActivityStatusID[].ActivityStatus",
-        "targetEntity": "ActivityStatus",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
-        "name": "StewardingCompanyID",
-        "targetEntity": "WellActivityStewardingOrg",
-        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -18744,6 +18758,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--WellActivityProgramType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellActivityType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellActivityType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellActivityType:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -20861,6 +20898,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--WellboreTrajectoryType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "WellheadConnection.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellheadConnection",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellheadConnection:1.0.0",
     "relations": [
       {
         "cardinality": "1",

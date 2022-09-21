@@ -73,6 +73,7 @@ Properties shared with all master-data schema instances.
 | Included by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicProcessingProject.1.2.0](../master-data/SeismicProcessingProject.1.2.0.md) | allOf | one |  |
 | Included by | [Well.1.1.0](../master-data/Well.1.1.0.md) | allOf | one |  |
+| Included by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | allOf | one |  |
  

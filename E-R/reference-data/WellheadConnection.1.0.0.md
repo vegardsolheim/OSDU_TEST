@@ -6,7 +6,7 @@
 # WellheadConnection [Status: Accepted]
 Current wellhead connection
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellheadConnection:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook WellheadConnection.1.0.0.xlsx](../../Proposals/reference-data/WellheadConnection.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -95,6 +95,26 @@ Current wellhead connection
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for WellheadConnection.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 5 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--WellheadConnection:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|2g_acme|2g_acme|2G Acme|2G Acme|OSDU|Workbook Authoring/WellheadConnection.1.0.0.xlsx; commit SHA fab2efe7.|2022-09-20T19:00:21+00:00|
+|4g_acme|4g_acme|4G Acme|4G Acme|OSDU|Workbook Authoring/WellheadConnection.1.0.0.xlsx; commit SHA fab2efe7.|2022-09-20T19:00:21+00:00|
+|4g_stub_acme|4g_stub_acme|4G Stub Acme|4G Stub Acme|OSDU|Workbook Authoring/WellheadConnection.1.0.0.xlsx; commit SHA fab2efe7.|2022-09-20T19:00:21+00:00|
+|blind_flange|blind_flange|Blind Flange|Blind Flange|OSDU|Workbook Authoring/WellheadConnection.1.0.0.xlsx; commit SHA fab2efe7.|2022-09-20T19:00:21+00:00|
+|h4|h4|H4|H4|OSDU|Workbook Authoring/WellheadConnection.1.0.0.xlsx; commit SHA fab2efe7.|2022-09-20T19:00:21+00:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # WellheadConnection.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
@@ -103,6 +123,14 @@ Current wellhead connection
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | WellheadConnection | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellheadConnection
+ 
+![WellheadConnection.1.0.0](../_diagrams/reference-data/WellheadConnection.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

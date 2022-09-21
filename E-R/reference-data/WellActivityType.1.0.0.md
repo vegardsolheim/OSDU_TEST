@@ -6,7 +6,7 @@
 # WellActivityType [Status: Accepted]
 The type of well activity being conducted.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellActivityType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
 * Link to &rarr; [Proposal workbook WellActivityType.1.0.0.xlsx](../../Proposals/reference-data/WellActivityType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -95,6 +95,33 @@ The type of well activity being conducted.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for WellActivityType.1.0.0
+
+* Status: Authoring
+* Governance: FIXED
+* The table below shows all 12 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--WellActivityType:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|
+|completion|completion|Completion|Completion is a series of processes performed on a well in order to prepare it for production. Can include conditioning the hole, running and cementing of the production casing and/or tieback of liners, running the completions string, perforation and installing the completions equipment, and testing the wellhead.|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|construction|construction|Construction|Includes all activities that are not considered wellbore operations (e.g., overdriving a caisson, spud can inspection, BOP verification, rig commissioning, rig modifications, rig stacks, subsea installations, manifold and jumper installations, pad construction etc).|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|drilling_and_completion|drilling_and_completion|Drilling and Completion|Drilling and completing are often perfomed as one continuous activity. This activity covers the drilling of wellbore(s) and completing the same wellbore(s)|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|drilling|drilling|Drilling|Drilling can be perfomed for the purpose of extracting a natural resource such as  water, brine, condensate, natural gas or petroleum, for the injection of a fluid from surface to a subsurface reservoir or for subsurface formation evaluation or monitoring.|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|mobilization|mobilization|Mobilization|Covers time spent moving the rig to a new well location or within operational proximity (e.g., safe zone). Includes subsequent demobilisation activities and tasks associated with securing and rigging up the drilling rig to the point it is ready to begin drilling operations.|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|plug_%26_abandon|plug_&amp;_abandon|Plug &amp; Abandon|Permanent abandonment of a well typically involves setting and testing cement plugs across distinct permeable zones (e.g., open hydrocarbon bearing formations, casing shoes, freshwater aquifers, and other areas near the surface of the wellbore).|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|re-entry|re-entry|Re-Entry|The planned sidetrack or deepening of any original wellbore for the purpose of drilling to a different geologic bottom-hole location. |OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|reclamation|reclamation|Reclamation|After a well is abandoned, the land around it must be returned to its original state. |OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|recompletion|recompletion|Recompletion|Used for work performed to change the producing horizon or addition of a new producing horizon without any planned drilling.|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|temp_abandonment|temp_abandonment|Temporary Abandonment|Includes all activities involved in the isolation of the completed interval or intervals within a wellbore from the surface by means of a cement retainer, cast iron bridge plug, cement plug, tubing, and packer with tubing plug, or any combination.|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|well_work|well_work|Well work|A well intervention, or well work, includes activities that do not break the tubing hanger seal and do not result in a change in the downhole hardware configuration but alters the state of the well or well geometry, provides well diagnostics, or manages the production of the well (e.g., re-perforate, add perforations to existing horizon, stimulation)|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+|workover|workover|Workover|A workover is an operation that is carried out to an existing well involving activities that involve breaking the tubing hanger or wellhead seal and/or result in a change of the downhole hardware configuration|OSDU|Workbook Authoring/WellActivityType.1.0.0.xlsx; commit SHA 76e0eaee.|2022-09-20T18:59:56+00:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # WellActivityType.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
@@ -103,6 +130,14 @@ The type of well activity being conducted.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivity.1.0.0](../master-data/WellActivity.1.0.0.md) | WellActivityType | one |  |
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+ 
+# E-R Diagram WellActivityType
+ 
+![WellActivityType.1.0.0](../_diagrams/reference-data/WellActivityType.1.0.0.png)
+ 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -31,8 +31,16 @@
       "$ref": "../abstract/AbstractProject.1.0.0.json"
     },
     {
+      "$ref": "../abstract/AbstractProjectActivity.1.1.0.json"
+    },
+    {
       "type": "object",
       "properties": {
+        "Name": {
+          "type": "string",
+          "title": "Name",
+          "description": "The name of this Well Activity"
+        },
         "WellID": {
           "type": "string",
           "title": "Well ID",

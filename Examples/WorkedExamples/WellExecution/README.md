@@ -50,7 +50,7 @@ The illustration below shows a typical Operations Report that could be generated
 ```json
 {
   "data": {
-    "WellActivityType": "partition-id:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:",
+    "WellActivityType": "partition-id:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:"
   }
 }
 ```
@@ -392,7 +392,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "StartDateTime": "2022-01-22T06:00:00.00Z"
+    "StartDateTime": "2020-02-13T09:13:15.55Z"
   }
 }
 ```
@@ -408,7 +408,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "EndDateTime": "2022-02-23T00:00:00.00Z"
+    "EndDateTime": "2020-02-13T09:13:15.55Z"
   }
 }
 ```
@@ -424,7 +424,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "WellboreID": "partition-id:master-data--Wellbore:GSK:"
+    "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
   }
 }
 ```
@@ -440,7 +440,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "TotalCost": 32967
+    "TotalCost": 12345.6
   }
 }
 ```
@@ -455,7 +455,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "TotalDays": 5.98
+    "TotalDays": 12345.6
   }
 }
 ```
@@ -472,7 +472,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "TotalNPT": 0.0
+    "TotalNPT": 12345.6
   }
 }
 ```
@@ -488,7 +488,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "CostDay": 2945
+    "CostDay": 12345.6
   }
 }
 ```
@@ -504,7 +504,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "Name": "SDFN"
+    "Name": "Example Name"
   }
 }
 ```
@@ -520,7 +520,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-   "WellActivityID": "partition-id:master-data--WellActivity:SomeUniqueWellActivityID:"
+    "WellActivityID": "partition-id:master-data--WellActivity:SomeUniqueWellActivityID:"
   }
 }
 ```
@@ -596,11 +596,63 @@ information goes here.
   "data": {
     "StatusInfo": [
       {
-        "StatusDateTime": "2022-01-22T06:00:00.00Z",
-        "Summary24Hr": "RU PCE. RIH w/ 2.25 gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md.",
-        "Forecast24Hr": "Continue GSK well plug installation procedure.",
-        "Rig": "Slickline Unit",
-        "Engineer": "Well Ops Supervisor, XYZ OIL CORP, Harry, F, 1234"
+        "StatusDateTime": "2020-02-13T09:13:15.55Z",
+        "ReportEndMD": 12345.6,
+        "ReportEndTVD": 12345.6,
+        "PlugTopMD": 12345.6,
+        "DiameterHole": 12345.6,
+        "DiameterHoleStartMD": 12345.6,
+        "DiameterPilot": 12345.6,
+        "DiameterPilotPlanMD": 12345.6,
+        "DiameterPilotPlanTVD": 12345.6,
+        "TypeWellbore": "Example Wellbore Type",
+        "KickoffMD": 12345.6,
+        "KickoffTVD": 12345.6,
+        "FormationStrength": 12345.6,
+        "FormationStrengthMD": 12345.6,
+        "FormationStrengthTVD": 12345.6,
+        "CasingDiameterLast": 12345.6,
+        "CasingMDLast": 12345.6,
+        "CasingTVDLast": 12345.6,
+        "PresTestType": "Example Pressure Test Type",
+        "MdPlanned": 12345.6,
+        "DrilledDistance": 12345.6,
+        "Summary24Hr": "Example 24Hr Summary",
+        "Forecast24Hr": "Example 24Hr Forecast",
+        "RopCurrent": 12345.6,
+        "Rig": "Example Rig",
+        "ElapsedTimeStart": 12345.6,
+        "ElapsedTimeSpud": 12345.6,
+        "ElapsedTimeLoc": 12345.6,
+        "ElapsedTimeDrill": 12345.6,
+        "RopAverage": 12345.6,
+        "Supervisor": "Example Supervisor",
+        "Engineer": "Example Engineer",
+        "Geologist": "Example Geologist",
+        "ElapsedTimeDrillRot": 12345.6,
+        "ElapsedTimeDrillSlid": 12345.6,
+        "ElapsedTimeCirc": 12345.6,
+        "ElapsedTimeReam": 12345.6,
+        "ElapsedTimeHold": 12345.6,
+        "ElapsedTimeSteering": 12345.6,
+        "DistDrillRot": 12345.6,
+        "DistDrillSlid": 12345.6,
+        "DistReam": 12345.6,
+        "DistHold": 12345.6,
+        "DistSteering": 12345.6,
+        "NumPOB": 2,
+        "NumContract": 2,
+        "NumOperator": 2,
+        "NumService": 2,
+        "NumAFE": "Example AFE number",
+        "ConditionHole": "Example Hole Condition",
+        "TvdLot": 12345.6,
+        "PresLotEmw": 12345.6,
+        "PresKickTol": 12345.6,
+        "VolKickTol": 12345.6,
+        "MAASP": 12345.6,
+        "Tubular": "Example Tubular",
+        "CostDayMud": 12345.6
       }
     ]
   }
@@ -635,60 +687,51 @@ object is definitely NOT restricted to just drilling operations.
   "data": {
     "OperationsActivity": [
       {
-        "StartDateTime": "2022-01-22T06:00:00.00Z",
-        "EndDateTime": "2022-01-22T08:00:00.00Z",
-        "ActualDuration": "2022-02-22T02:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
+        "ActivityID": "Example Activity ID",
+        "StartDateTime": "2020-02-13T09:13:15.55Z",
+        "EndDateTime": "2020-02-13T09:13:15.55Z",
+        "ActualDuration": 12345.6,
+        "MeasuredDepth": 12345.6,
+        "TVD": 12345.6,
+        "Phase": "Example Phase",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:root:",
+        "DetailActivity": "Example Detail Activity",
         "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
+        "ActivityMDTop": 12345.6,
+        "ActivityMDBase": 12345.6,
+        "ActivityTVDTop": 12345.6,
+        "ActivityTVDBase": 12345.6,
+        "BitMDTop": 12345.6,
+        "BitMDBase": 12345.6,
         "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
+        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:injury:",
+        "OperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ServiceProviderID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "TubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "IsOptimum": true,
         "IsProductive": true,
-        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video.",
-        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
-      },
-      {
-        "StartDateTime": "2022-01-22T10:45:00.00Z",
-        "EndDateTime": "2022-01-22T11:30:00.00Z",
-        "ActualDuration": "2022-02-22T00:45:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Personnel transited from AA to CC via BB. ",
-        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
-      },
-      {
-        "StartDateTime": "2022-01-22T11:30:00.00Z",
-        "EndDateTime": "2022-01-22T11:45:00.00Z",
-        "ActualDuration": "2022-02-22T00:15:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Held tool box talk.",
-        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
-      },
-      {
-        "StartDateTime": "2022-01-22T11:45:00.00Z",
-        "EndDateTime": "2022-01-22T15:45:00.00Z",
-        "ActualDuration": "2022-02-22T04:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft).",
-        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
-      },
-      {
-        "StartDateTime": "2022-01-22T15:45:00.00Z",
-        "EndDateTime": "2022-01-22T16:45:00.00Z",
-        "ActualDuration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. ",
-        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
-      },
-      {
-        "StartDateTime": "2022-01-22T16:45:00.00Z",
-        "EndDateTime": "2022-01-22T18:00:00.00Z",
-        "ActualDuration": "2022-02-22T01:00:00.00Z",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
-        "IsProductive": true,
-        "Comments": "Personnel transited from CC to AA via BB.",
+        "IsOffline": true,
+        "ItemState": "Example Item State",
+        "Comments": "Example Comments",
+        "ProprietaryActivityCode": [
+          {
+            "Identifier": "Example Identifier",
+            "Description": "Example Description",
+            "Authority": "Example Authority"
+          }
+        ],
+        "ParentID": "Example Parent ID",
+        "PredecessorID": "Example Predecessor ID",
+        "PlannedHoleDepthIn": 12345.6,
+        "PlannedHoleDepthOut": 12345.6,
+        "PlannedDuration": 12345.6,
+        "TargetDepth": 12345.6,
+        "OperationalNotes": "Example Operational Notes",
+        "AttachmentIDs": [
+          "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+        ],
+        "SectionDiameter": 12345.6,
+        "ObjectReference": "Example Object Reference",
         "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       }
     ]
@@ -740,18 +783,12 @@ personnel info.
   "data": {
     "Personnel": [
       {
-        "OrganizationID": "partition-id:master-data--Organisation:1:",
-        "HeadCount": 1,
-        "TotalTime": 0.0,
-        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Harry - Days Offshore - 21 Service"
-      },
-      {
-        "OrganizationID": "partition-id:master-data--Organisation:2:",
-        "HeadCount": 4,
-        "TotalTime": 0.0,
-        "ServiceType": "partition-id:reference-data--PersonnelServiceType:Supervision:",
-        "Comments": "Slickline - Days Offshore: 10"
+        "OrganizationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "HeadCount": 12345.6,
+        "TotalTime": 12345.6,
+        "OrganizationRole": "partition-id:reference-data--PersonnelOrganisationRole:rig_contractor:",
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:cementing:",
+        "Comments": "Example Comments"
       }
     ]
   }
@@ -778,14 +815,12 @@ captured in the Job Contact object.
   "data": {
     "JobContact": [
       {
-        "PhoneNumber": "1-222-555-7777",
-        "RoleTypeID": "partition-id:reference-data--ContactRoleType:TechnicalSupport:",
-        "Name": "Benson"
-      },
-      {
-        "PhoneNumber": "1-222-555-8888",
-        "RoleTypeID": "partition-id:reference-data--ContactRoleType:SeniorObserver:",
-        "Name": "Stephen"
+        "EmailAddress": "support@company.com",
+        "PhoneNumber": "1-555-281-5555",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:AccountOwner:",
+        "Comment": "Example Comment",
+        "OrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "Name": "Example Name"
       }
     ]
   }
@@ -853,7 +888,34 @@ object should be used.
   "data": {
     "HSE": [
       {
-        "Comments": "Safety Topic: Exercise"
+        "Comments": "Example Comments",
+        "DaysIncidentFree": 2,
+        "VolumeFluidDischarged": 12345.6,
+        "LastAbandonDrillDate": "2020-02-13T09:13:15.55Z",
+        "LastBopDrillDate": "2020-02-13T09:13:15.55Z",
+        "LastBopPressureTestDate": "2020-02-13T09:13:15.55Z",
+        "LastCasingPressureTestDate": "2020-02-13T09:13:15.55Z",
+        "LastDiverterDrillDate": "2020-02-13T09:13:15.55Z",
+        "LastFireBoatDrillDate": "2020-02-13T09:13:15.55Z",
+        "LastRigInspectionDate": "2020-02-13T09:13:15.55Z",
+        "LastSafetyInspectionDate": "2020-02-13T09:13:15.55Z",
+        "LastSafetyMeetingDate": "2020-02-13T09:13:15.55Z",
+        "LastTripDrillDate": "2020-02-13T09:13:15.55Z",
+        "NextBopPresTestDate": "2020-02-13T09:13:15.55Z",
+        "NonComplianceIssued": true,
+        "TotalStopCards": 2,
+        "PressureAnnular": 12345.6,
+        "PressureChokeLine": 12345.6,
+        "PressureChokeMan": 12345.6,
+        "PressureDiverter": 12345.6,
+        "PressureKellyHose": 12345.6,
+        "PressureLastCasing": 12345.6,
+        "PressureBOPRam": 12345.6,
+        "PressureStandPipeManifold": 12345.6,
+        "RegulatoryAgencyInspection": true,
+        "VolumeCuttingDischarged": 12345.6,
+        "VolumeOilCuttingDischarge": 12345.6,
+        "VolumeWasteDischarged": 12345.6
       }
     ]
   }
@@ -884,9 +946,9 @@ This object may be relocated to be with the Well object in a future release.
 {
   "data": {
     "WellAlias": {
-      "Identifier": "MN_ABC_2",
-      "Description": "GSK",
-      "Authority": "Producing KMM"
+      "Identifier": "Example Identifier",
+      "Description": "Example Description",
+      "Authority": "Example Authority"
     }
   }
 }
@@ -911,9 +973,9 @@ This object may be relocated to be with the Wellbore object in a future release.
   "data": {
     "WellboreAlias": [
       {
-        "Identifier": "MN_ABC_2",
-        "Description": "GSK",
-        "Authority": "Producing KMM"
+        "Identifier": "Example Identifier",
+        "Description": "Example Description",
+        "Authority": "Example Authority"
       }
     ]
   }
