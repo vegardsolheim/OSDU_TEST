@@ -857,6 +857,16 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
+                  "Duration": {
+                    "type": "string",
+                    "title": "Duration",
+                    "description": "DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).",
+                    "format": "date-time",
+                    "x-osdu-frame-of-reference": "DateTime",
+                    "x-osdu-attribution-authority": "The Open Group",
+                    "x-osdu-attribution-publication": "The OSDU Data Platform",
+                    "x-osdu-attribution-revision": "evergreen"
+                  },
                   "ActualDuration": {
                     "type": "number",
                     "title": "Actual Duration",
@@ -3815,7 +3825,8 @@
               "type": "string",
               "title": "Name",
               "description": "Name of Operations Report",
-              "x-osdu-attribution-authority": "The Open Group"
+              "x-osdu-attribution-authority": "The Open Group",
+              "x-osdu-attribution-publication": "The OSDU Data Platform"
             },
             "WellActivityID": {
               "type": "string",
@@ -3882,7 +3893,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

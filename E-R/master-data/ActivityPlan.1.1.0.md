@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# ActivityPlan [Status: Pending]
+# ActivityPlan [Status: Accepted]
 Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.1.0`
 * Schema status: DEVELOPMENT
@@ -179,10 +179,10 @@ Information about a series of planned activities.
 |data.WellPlanningActivities[].ActivityLevel &rarr; [ActivityLevel](../reference-data/ActivityLevel.1.0.0.md)| |string|optional|Activity Level|The activity level of this activity. Levels go from L1 to L6|<code>^[\w\-\.]+:reference-data\-\-ActivityLevel:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [ActivityLevel](../reference-data/ActivityLevel.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].PlannedStartTime| |string|optional|Planned Start Time|Date/Time the activity is planned to start|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].PlannedEndTime| |string|optional|Planned End Time|Date/Time the activity is planned to end|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].PlannedDuration| |string|optional|Planned Duration|DEPRECATE: Overall duration as planned for the activity|(No pattern)|date-time|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.WellPlanningActivities[].PlannedDuration~~| |~~string~~|~~optional~~|~~Planned Duration~~|~~DEPRECATED: Overall duration as planned for the activity~~|~~(No pattern)~~|~~date-time~~|~~UOM:time~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.WellPlanningActivities[].RiskIDs[] &rarr; [Risk](Risk.1.0.0.md)| |string|optional|Risk IDs|A reference to the object that holds the information about the risks that apply to the activity|<code>^[\w\-\.]+:master-data\-\-Risk:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Risk](Risk.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].IsOptional| |boolean|optional|Is Optional|Flag used to indicates this particular activity is optional in the plan.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|data.WellPlanningActivities[].EstimatedDuration| |number|optional|Estimated Duration|Need description here please|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellPlanningActivities[].EstimatedDuration| |number|optional|Estimated Duration|Estimated duration for the planned activity.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.Name| |string|optional|Name|Name of Activity Plan|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

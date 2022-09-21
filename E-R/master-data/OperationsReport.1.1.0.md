@@ -3,7 +3,7 @@
 
 [[_TOC_]]
 
-# OperationsReport [Status: Pending]
+# OperationsReport [Status: Accepted]
 A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--OperationsReport:1.1.0`
 * Schema status: DEVELOPMENT
@@ -178,6 +178,7 @@ A standard report of all drilling, completion or well work events conducted on a
 |data.OperationsActivity[].ActivityID| |string|optional|Activity ID|Identifier of the activity.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].StartDateTime| |string|optional|Start Date Time|Date and time that activities started.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].EndDateTime| |string|optional|End Date Time|Date and time that activities ended.|(No pattern)|date-time|DateTime|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.OperationsActivity[].Duration~~| |~~string~~|~~optional~~|~~Duration~~|~~DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).~~|~~(No pattern)~~|~~date-time~~|~~DateTime~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.OperationsActivity[].ActualDuration| |number|optional|Actual Duration|Actual duration of the activity.|(No pattern)|(No format)|UOM:time|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].MeasuredDepth| |number|optional|Measured Depth|The measured depth to the drilling activity/operation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.OperationsActivity[].TVD| |number|optional|TVD|True vertical depth to the drilling activity/operation.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|

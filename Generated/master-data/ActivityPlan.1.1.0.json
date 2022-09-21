@@ -353,7 +353,7 @@
                   "PlannedDuration": {
                     "type": "string",
                     "title": "Planned Duration",
-                    "description": "DEPRECATE: Overall duration as planned for the activity",
+                    "description": "DEPRECATED: Overall duration as planned for the activity",
                     "format": "date-time",
                     "x-osdu-frame-of-reference": "UOM:time"
                   },
@@ -380,7 +380,7 @@
                   "EstimatedDuration": {
                     "type": "number",
                     "title": "Estimated Duration",
-                    "description": "Need description here please",
+                    "description": "Estimated duration for the planned activity.",
                     "x-osdu-frame-of-reference": "UOM:time"
                   }
                 },
@@ -418,7 +418,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

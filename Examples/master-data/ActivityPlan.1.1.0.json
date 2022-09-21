@@ -275,7 +275,6 @@
         "ActivityLevel": "namespace:reference-data--ActivityLevel:L1:",
         "PlannedStartTime": "2020-02-13T09:13:15.55Z",
         "PlannedEndTime": "2020-02-13T09:13:15.55Z",
-        "PlannedDuration": "2020-02-13T09:13:15.55Z",
         "RiskIDs": [
           "namespace:master-data--Risk:SomeUniqueRiskID:"
         ],
