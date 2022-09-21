@@ -56,6 +56,84 @@ The illustration below shows a typical Operations Report that could be generated
 ```
 </details>
 
+<details>
+
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityDescription": "Example Well Activity Description"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityObjective</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityObjective)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityObjective": [
+      "Example WellActivityObjective"
+    ]
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>EstimatedDuration</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.EstimatedDuration)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "EstimatedDuration": 12345.6
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellheadConnection</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellheadConnection)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellheadConnection": "partition-id:reference-data--WellheadConnection:SomeUniqueWellheadConnectionID:"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>TechnologyApplied</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.TechnologyApplied)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "TechnologyApplied": [
+      "partition-id:reference-data--TechnologyApplied:SomeUniqueTechnologyAppliedID:"
+    ]
+  }
+}
+```
+</details>
 
 <details>
 
@@ -71,6 +149,68 @@ The illustration below shows a typical Operations Report that could be generated
 }
 ```
 </details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityDescription": "Example Well Activity Description"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityDescription": "Example Well Activity Description"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityDescription": "Example Well Activity Description"
+  }
+}
+```
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "WellActivityDescription": "Example Well Activity Description"
+  }
+}
+```
+</details>
+
+
 <p>
 <hr>
 
