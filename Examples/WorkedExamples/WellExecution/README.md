@@ -28,14 +28,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>CustomerID</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellID</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "CustomerID": "DC"
+    "WellID": "partition-id:master-data--Well:xxxxx:"
   }
 }
 ```
