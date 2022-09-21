@@ -870,9 +870,13 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 2. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
-      email notifications and `AirflowStableAPIUrl`.
+      email notifications and `AirflowStableAPIUrl`. The `ClientID` is deprecated in favor of `ClientIDKeyName`.
+      The temporary storage `ReferenceValueMappings` is added as object without search support.  
         * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
         * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
+    * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is 
+      augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This 
+      list may be kept externally in future releases. No [migration](../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md) required.
 3. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
