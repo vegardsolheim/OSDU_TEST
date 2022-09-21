@@ -16,19 +16,19 @@ state ActivityStatus {
 
     state Planned <<Happy>>
     state InProgress <<Happy>>
-    state SuccessfullyFinished <<Happy>>
+    state Finished <<Happy>>
     state Suspended <<Suspended>>
     state Aborted <<Exception>>
-    state Finished <<join>>
+    state FinalState <<join>> 
     Planned -[#green,bold]-> InProgress : Starting
     Planned -[#red]-> Aborted : Never\nstarting
     InProgress -[#green,dotted]-> Suspended : Temporarily\nstopped
     InProgress <-[#green,dotted]- Suspended : Continue
     InProgress -[#red]-> Aborted : Permanently\nstopped
     Suspended -[#red]-> Aborted : Permanently\nstopped
-    InProgress -[#green,bold]-> SuccessfullyFinished : Successfully\nfinished
-    SuccessfullyFinished --> Finished
-    Aborted --> Finished
+    InProgress -[#green,bold]-> Finished : Completed
+    Finished --> FinalState
+    Aborted --> FinalState
 }
 
 @enduml

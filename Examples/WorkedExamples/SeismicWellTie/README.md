@@ -369,7 +369,7 @@ record [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md). An
     "LastActivityState": {
       "EffectiveDateTime": "2021-04-04T09:12:05.28Z",
       "TerminationDateTime": "2021-04-04T09:12:05.28Z",
-      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
       "Remark": "Success"
     }
   }

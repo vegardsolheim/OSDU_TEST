@@ -62,14 +62,14 @@
       {
         "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
         "TerminationDateTime": "2020-07-25T14:07:45.00Z",
-        "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
         "Remark": "Success"
       }
     ],
     "LastActivityState": {
       "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
       "TerminationDateTime": "2020-07-25T14:07:45.00Z",
-      "ActivityStatusID": "namespace:reference-data--ActivityStatus:SuccessfullyFinished:",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
       "Remark": "Success"
     },
     "Parameters": [
