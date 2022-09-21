@@ -1,0 +1,173 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_kelly_driven",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary kelly driven",
+        "Description": "Rotary kelly driven",
+        "Code": "rotary_kelly_driven",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_top_drive_driven",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary top drive driven",
+        "Description": "Rotary top drive driven",
+        "Code": "rotary_top_drive_driven",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:rotary_steerable",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Rotary steerable",
+        "Description": "Rotary steerable",
+        "Code": "rotary_steerable",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:non-rotary_steerable_%28mud_motor%29",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Non-rotary steerable (mud motor)",
+        "Description": "Non-rotary steerable (mud motor)",
+        "Code": "non-rotary_steerable_(mud_motor)",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:coil_tubing",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Coil tubing",
+        "Description": "Coil tubing",
+        "Code": "coil_tubing",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--TechnologyApplied:hammer_drilling",
+      "kind": "osdu:wks:reference-data--TechnologyApplied:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "Hammer drilling",
+        "Description": "Hammer drilling",
+        "Code": "hammer_drilling",
+        "AttributionAuthority": "Rushmore",
+        "Source": "Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.",
+        "CommitDate": "2022-09-20T18:59:26+00:00"
+      }
+    }
+  ]
+}
