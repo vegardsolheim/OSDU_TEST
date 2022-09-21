@@ -84,7 +84,7 @@ this phase and the order in which they should be performed.
 
 <summary markdown="span">ActivityPlan Example Record</summary>
 
-<OsduImportJSON>[ActivityPlan Example Record, Full](./master-data/ActivityPlan.json#only.data)</OsduImportJSON>
+<OsduImportJSON>[ActivityPlan Example Record, Full](./master-data/ActivityPlan.1.1.0.json#only.data)</OsduImportJSON>
 
 ```json
 {
