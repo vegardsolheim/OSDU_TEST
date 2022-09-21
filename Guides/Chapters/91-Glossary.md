@@ -19,7 +19,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Activity"></a>
 * **Activity**<br>
   (OSDU entity type **Activity** in group-type work-product-component) Description: _Instance of a given activity_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.1.0.md)
 <a name="Activity-Code"></a>
 * **Activity Code**<br>
   (OSDU entity type **ActivityCode** in group-type reference-data) Description: _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_<br>
@@ -40,6 +40,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Activity Plan**<br>
   (OSDU entity type **ActivityPlan** in group-type master-data) Description: _Information about a series of planned activities._<br>
     &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.0.0.md)
+<a name="Activity-Status"></a>
+* **Activity Status**<br>
+  (OSDU entity type **ActivityStatus** in group-type reference-data) Description: _Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ActivityStatus](../../E-R/reference-data/ActivityStatus.1.0.0.md)
 <a name="Activity-Template"></a>
 * **Activity Template**<br>
   (OSDU entity type **ActivityTemplate** in group-type master-data) Description: _Description of one type of activity, e.g., a work-step in a workflow._<br>
@@ -231,7 +235,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="CDS"></a>
 * **CDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Cell-Shape-Type"></a>
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
@@ -303,11 +307,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Connected-Data-Source"></a>
 * **Connected Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Connected-Source-Data-Job"></a>
 * **Connected Source Data Job**<br>
   (OSDU entity type **ConnectedSourceDataJob** in group-type master-data) Description: _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md)
 <a name="Connected-Source-Generic"></a>
 * **Connected Source Generic**<br>
   (OSDU entity type **ConnectedSource.Generic** in group-type dataset) Description: _The dataset linked to a connected source._<br>
@@ -522,7 +526,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="EDS"></a>
 * **EDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -571,7 +575,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="External-Data-Source"></a>
 * **External Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="External-Unit-Of-Measure"></a>
 * **External Unit Of Measure**<br>
   (OSDU entity type **ExternalUnitOfMeasure** in group-type reference-data) Description: _A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped._<br>
@@ -596,7 +600,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -1954,7 +1958,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A reference value type for Sidewall Cores._<br>
@@ -2397,7 +2401,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore"></a>
 * **Wellbore**<br>
   (OSDU entity type **Wellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>

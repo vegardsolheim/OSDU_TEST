@@ -867,13 +867,29 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
     2. [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](./reference-data/VerticalMeasurementType.1.0.2.md) -
        new description by PPDM required a new patch version. No value changes.
-2. **External Data Sources, also known as Connected Data Sources**<br>
+2. **Activity**
+   1. With the new reference value [`osdu:wks:reference-data--ActivityStatus:1.0.0`](./reference-data/ActivityStatus.1.0.0.md)
+      the following fragments have been updated to include a new property `ActivityStatusID`:
+       1. [`osdu:wks:AbstractActivityState:1.0.0`](./abstract/AbstractActivityState.1.0.0.md), a member of an
+          `ActivityStates[]` array for activity state history and the `LastActivityState` in the following two fragments:
+       2. [`osdu:wks:AbstractProjectActivity:1.1.0`](./abstract/AbstractProjectActivity.1.1.0.md) and
+       3. [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md)
+   2. [`osdu:wks:work-product-component--Activity:1.1.0`](./work-product-component/Activity.1.1.0.md) was added
+      including the [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md). See also
+      the [migration guide](../Guides/MigrationGuides/M14/Activity.1.0.0.md).
+   3. The master-data types including [`osdu:wks:AbstractProjectActivity:1.0.0`](./abstract/AbstractProjectActivity.1.0.0.md) have
+      **_not_** been updated yet.
+3. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
-      email notifications and `AirflowStableAPIUrl`.
+      email notifications and `AirflowStableAPIUrl`. The `ClientID` is deprecated in favor of `ClientIDKeyName`.
+      The temporary storage `ReferenceValueMappings` is added as object without search support.  
         * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
         * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
-3. **RockSampleAnalysis Enhancements**<br>
+    * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is 
+      augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This 
+      list may be kept externally in future releases. No [migration](../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md) required.
+4. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
    * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
@@ -925,4 +941,6 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    6. [`osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`](../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
       _Wellbore Opening State Type describes a major phase that is significant to regulators and/or business
       stakeholders._
-6. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+6. **Patch Changes in Well Domain** 
+   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+   2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.

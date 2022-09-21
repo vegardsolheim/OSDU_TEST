@@ -8,12 +8,13 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ConnectedSourceDataJob:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](ConnectedSourceDataJob.1.1.0.md)
+* **Migration Guide** [`osdu:wks:master-data--ConnectedSourceDataJob:1.0.0` &rarr; `osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](../../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md)
 * Link to &rarr; [Proposal workbook ConnectedSourceDataJob.1.0.0.xlsx](../../Proposals/master-data/ConnectedSourceDataJob.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ConnectedSourceDataJob.1.0.0.json](../../Authoring/master-data/ConnectedSourceDataJob.1.0.0.json)
 * Link to &rarr; [Generated Schema ConnectedSourceDataJob.1.0.0.json](../../Generated/master-data/ConnectedSourceDataJob.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ConnectedSourceDataJob.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ConnectedSourceDataJob.1.0.0.json)
 * Link to &rarr; [Example Record ConnectedSourceDataJob.1.0.0.json](../../Examples/master-data/ConnectedSourceDataJob.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: External Data Services](../../Examples/WorkedExamples/ExternalDataServices/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -144,6 +145,8 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceDataJobID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

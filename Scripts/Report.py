@@ -396,10 +396,12 @@ class Report(object):
 
     def __watch_deprecation(self, cumulative_name, schema):
         description = schema.get(Constants.DESCRIPTION, '')
+        deprecated = False
         if Constants.DEPRECATED in description or Constants.DEPRECATED in '; '.join(self.description_in_context):
+            deprecated = True
             self.is_deprecated = cumulative_name
-            self.is_deprecated_prefix = cumulative_name
-        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix)
+            self.is_deprecated_prefix = f'{cumulative_name}.'
+        self.is_deprecated = cumulative_name.startswith(self.is_deprecated_prefix) or deprecated
 
     def __add_object_description(self, schema: dict, cumulative_name: str, all_properties: list, parent_type,
                                  parent_schema, required):

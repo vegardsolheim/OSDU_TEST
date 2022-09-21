@@ -766,7 +766,7 @@ In a Proposal Excel workbook, select `work-product-component/Activity` in the Gr
 </details>
 
 A complete list of `osdu:wks:AbstractWPCActivity:1.0.0` Properties (Version 1.0.0) can be found
-at [here](../../E-R/abstract/AbstractWPCActivity.1.0.0.md#table-of-abstractwpcactivity-properties-version-100).
+at [here](../../E-R/abstract/AbstractWPCActivity.1.1.0.md#table-of-abstractwpcactivity-properties-version-110).
 
 ## Appendix C.6 Reference Data
 
