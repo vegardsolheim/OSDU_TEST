@@ -387,7 +387,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StartDateTime)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.StartDateTime)</OsduImportJSON>
 
 ```json
 {
@@ -403,7 +403,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>EndDateTime</code> = 2022-01-23T06:00:00.00Z JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.EndDateTime)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.EndDateTime)</OsduImportJSON>
 
 ```json
 {
@@ -419,7 +419,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>WellboreID</code> = GSK JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreID)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellboreID)</OsduImportJSON>
 
 ```json
 {
@@ -435,7 +435,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalCost</code> = 32967 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalCost)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalCost)</OsduImportJSON>
 
 ```json
 {
@@ -450,7 +450,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalDays</code> = 5.98 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalDays)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalDays)</OsduImportJSON>
 
 ```json
 {
@@ -467,7 +467,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>TotalNPT</code> = 0.00 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.TotalNPT)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.TotalNPT)</OsduImportJSON>
 
 ```json
 {
@@ -483,7 +483,7 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>CostDay</code> = 2945 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.CostDay)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.CostDay)</OsduImportJSON>
 
 ```json
 {
@@ -499,12 +499,76 @@ than being stored in the Operations Report directly.
 
 <summary markdown="span"><code>Name</code> = SDFN JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Name)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.Name)</OsduImportJSON>
 
 ```json
 {
   "data": {
     "Name": "SDFN"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span"><code>WellActivityID</code> = JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellActivityID)</OsduImportJSON>
+
+```json
+{
+  "data": {
+   "WellActivityID": "partition-id:master-data--WellActivity:SomeUniqueWellActivityID:"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span"><code>ReportNumber</code> = JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportNumber)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ReportNumber": "Example Report Number"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span"><code>ReportDescription</code> = JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportDescription)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ReportDescription": "Example Report Description"
+  }
+}
+```
+
+</details>
+
+<details>
+
+<summary markdown="span"><code>ReportRemarks</code> = JSON Schema Fragment Example</summary>
+
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportRemarks)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "ReportRemarks": "Example Report Remarks"
   }
 }
 ```
@@ -525,7 +589,7 @@ information goes here.
 
 <summary markdown="span"><code>StatusInfo</code> for <code>Rig</code> = Slickline Unit JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.StatusInfo)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.StatusInfo)</OsduImportJSON>
 
 ```json
 {
@@ -564,62 +628,68 @@ object is definitely NOT restricted to just drilling operations.
 
 <summary markdown="span">Listing of All <code>OperationsActivity</code> JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.DrillActivity)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.OperationsActivity)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "DrillActivity": [
+    "OperationsActivity": [
       {
         "StartDateTime": "2022-01-22T06:00:00.00Z",
         "EndDateTime": "2022-01-22T08:00:00.00Z",
-        "Duration": "2022-02-22T02:00:00.00Z",
+        "ActualDuration": "2022-02-22T02:00:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
         "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
         "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "IsProductive": true,
-        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video."
+        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video.",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       },
       {
         "StartDateTime": "2022-01-22T10:45:00.00Z",
         "EndDateTime": "2022-01-22T11:30:00.00Z",
-        "Duration": "2022-02-22T00:45:00.00Z",
+        "ActualDuration": "2022-02-22T00:45:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
         "IsProductive": true,
-        "Comments": "Personnel transited from AA to CC via BB. "
+        "Comments": "Personnel transited from AA to CC via BB. ",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       },
       {
         "StartDateTime": "2022-01-22T11:30:00.00Z",
         "EndDateTime": "2022-01-22T11:45:00.00Z",
-        "Duration": "2022-02-22T00:15:00.00Z",
+        "ActualDuration": "2022-02-22T00:15:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "IsProductive": true,
-        "Comments": "Held tool box talk."
+        "Comments": "Held tool box talk.",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       },
       {
         "StartDateTime": "2022-01-22T11:45:00.00Z",
         "EndDateTime": "2022-01-22T15:45:00.00Z",
-        "Duration": "2022-02-22T04:00:00.00Z",
+        "ActualDuration": "2022-02-22T04:00:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Makeupslicklinetoolstring_dr_ds_cs_cw_wcic:",
         "IsProductive": true,
-        "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft)."
+        "Comments": "RU PCE on GSK. OilQuest hydraulic mast was used. SITP=350psi. PCP = 150psi. SCP=30psi. Pressure tested PCE with wellbore pressure, 350 psi. No leaks. Applied 4500psi on SCSSV with hydraulic hand pump. Allowed for 15 minutes, no pressure loss BHA to run 2.25 \" gauge cutter Tool OD Length (in) Rope socket (QLS) 1-1/2 \" 9 Roller Stem (QLS) 1-1/2 \" 60 Roller Stem (QLS) 1-1/2 \" 36 Knuckle joint (QLS) 1-1/2 \" 12 Spang jar (20 strokes) (QLS) 1-1/2 \" 72 (open) x/over 1-1/2 \" 6 2.25 \" GC (SR) 1-1/2 \" 9 Total length 204 in (17.0 ft).",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       },
       {
         "StartDateTime": "2022-01-22T15:45:00.00Z",
         "EndDateTime": "2022-01-22T16:45:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
+        "ActualDuration": "2022-02-22T01:00:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Runinslicklinetodepth_driftr_ds_cs_cw_wcic:",
         "IsProductive": true,
-        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. "
+        "Comments": "RIH w/2.25\u201d gauge cutter to 1069 ft md/ 1000 ft wd. POOH due to time constraint. Target depth is F-Nipple at 7729 ft md. Secured well. Depressurized PCE. ",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       },
       {
         "StartDateTime": "2022-01-22T16:45:00.00Z",
         "EndDateTime": "2022-01-22T18:00:00.00Z",
-        "Duration": "2022-02-22T01:00:00.00Z",
+        "ActualDuration": "2022-02-22T01:00:00.00Z",
         "ActivityCodeID": "partition-id:reference-data--ActivityCode:Transportrigtonewlocation_mrnl_rmnl_irm_cw_wcic:",
         "IsProductive": true,
-        "Comments": "Personnel transited from CC to AA via BB."
+        "Comments": "Personnel transited from CC to AA via BB.",
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       }
     ]
   }
@@ -663,7 +733,7 @@ personnel info.
 
 <summary markdown="span"><code>Personnel</code> data as captured in Status Info JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.Personnel)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.Personnel)</OsduImportJSON>
 
 ```json
 {
@@ -701,7 +771,7 @@ captured in the Job Contact object.
 
 <summary markdown="span"><code>JobContact</code> information for Key Personnel On Site JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.JobContact)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.JobContact)</OsduImportJSON>
 
 ```json
 {
@@ -776,7 +846,7 @@ object should be used.
 
 <summary markdown="span"><code>HSE</code> related to Safety Topic: Exercise JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.HSE)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.HSE)</OsduImportJSON>
 
 ```json
 {
@@ -808,7 +878,7 @@ This object may be relocated to be with the Well object in a future release.
 
 <summary markdown="span"><code>WellAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellAlias)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellAlias)</OsduImportJSON>
 
 ```json
 {
@@ -834,7 +904,7 @@ This object may be relocated to be with the Wellbore object in a future release.
 
 <summary markdown="span"><code>WellboreAlias.Identifier</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
-<OsduImportJSON>[OperationsReport:1.0.0 JSON, Full](master-data/OperationsReport.1.0.0.json#only.data.WellboreAlias)</OsduImportJSON>
+<OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.WellboreAlias)</OsduImportJSON>
 
 ```json
 {

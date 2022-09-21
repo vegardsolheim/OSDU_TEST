@@ -1,5 +1,5 @@
 {
-  "id": "namespace:master-data--OperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
+  "id": "partition-id:master-data--OperationsReport:292b3eb6-4e71-5b07-939a-fc50bfdabe3a",
   "kind": "osdu:wks:master-data--OperationsReport:1.1.0",
   "version": 1562066009929332,
   "acl": {
@@ -34,7 +34,7 @@
       "kind": "Unit",
       "name": "m",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"L\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
       "propertyNames": [
         "BitRecord[].DiameterBit",
         "BitRecord[].DiameterPassThrough",
@@ -99,7 +99,7 @@
       "kind": "Unit",
       "name": "s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"s\",\"baseMeasurement\":{\"ancestry\":\"T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:s:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:s:",
       "propertyNames": [
         "OperationsActivity[].ActualDuration",
         "OperationsActivity[].PlannedDuration",
@@ -122,7 +122,7 @@
       "kind": "Unit",
       "name": "kg/m3",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg/m3\",\"baseMeasurement\":{\"ancestry\":\"M/L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg%2Fm3:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:kg%2Fm3:",
       "propertyNames": [
         "StatusInfo[].FormationStrength",
         "StatusInfo[].PresLotEmw"
@@ -132,7 +132,7 @@
       "kind": "Unit",
       "name": "m/s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m/s\",\"baseMeasurement\":{\"ancestry\":\"L/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m%2Fs:",
       "propertyNames": [
         "StatusInfo[].RopCurrent",
         "StatusInfo[].RopAverage",
@@ -144,7 +144,7 @@
       "kind": "Unit",
       "name": "Pa",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"Pa\",\"baseMeasurement\":{\"ancestry\":\"M/LT2\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:Pa:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:Pa:",
       "propertyNames": [
         "StatusInfo[].PresKickTol",
         "StatusInfo[].MAASP",
@@ -164,7 +164,7 @@
       "kind": "Unit",
       "name": "m3",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3\",\"baseMeasurement\":{\"ancestry\":\"L3\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3:",
       "propertyNames": [
         "StatusInfo[].VolKickTol",
         "MudVolume[].MudVolumeStart",
@@ -202,7 +202,7 @@
       "kind": "Unit",
       "name": "rad",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad\",\"baseMeasurement\":{\"ancestry\":\"A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:rad:",
       "propertyNames": [
         "Weather[].SeaCurrentDirection",
         "Weather[].WaveDirection",
@@ -213,7 +213,7 @@
       "kind": "Unit",
       "name": "K",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"K\",\"baseMeasurement\":{\"ancestry\":\"K\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:K:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:K:",
       "propertyNames": [
         "Weather[].SeaTemp",
         "Weather[].SurfaceTempMin",
@@ -225,7 +225,7 @@
       "kind": "Unit",
       "name": "W/W",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"W/W\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:W%2FW:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:W%2FW:",
       "propertyNames": [
         "PumpOp[].PumpEfficiency"
       ]
@@ -234,7 +234,7 @@
       "kind": "Unit",
       "name": "m3/s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/s\",\"baseMeasurement\":{\"ancestry\":\"L3/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3%2Fs:",
       "propertyNames": [
         "PumpOp[].PumpOutput"
       ]
@@ -243,7 +243,7 @@
       "kind": "Unit",
       "name": "rad/s",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"rad/s\",\"baseMeasurement\":{\"ancestry\":\"A/T\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:rad%2Fs:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:rad%2Fs:",
       "propertyNames": [
         "PumpOp[].StrokeRate"
       ]
@@ -252,7 +252,7 @@
       "kind": "Unit",
       "name": "m3/rad",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/rad\",\"baseMeasurement\":{\"ancestry\":\"L3/A\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Frad:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3%2Frad:",
       "propertyNames": [
         "PumpOp[].PumpDisplacement"
       ]
@@ -261,7 +261,7 @@
       "kind": "Unit",
       "name": "kg",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"kg\",\"baseMeasurement\":{\"ancestry\":\"M\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:kg:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:kg:",
       "propertyNames": [
         "Inventory[].WeightItem"
       ]
@@ -270,7 +270,7 @@
       "kind": "Unit",
       "name": "m3/m3",
       "persistableReference": "{\"abcd\":{\"a\":0.0,\"b\":1.0,\"c\":1.0,\"d\":0.0},\"symbol\":\"m3/m3\",\"baseMeasurement\":{\"ancestry\":\"1\",\"type\":\"UM\"},\"type\":\"UAD\"}",
-      "unitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m3%2Fm3:",
+      "unitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m3%2Fm3:",
       "propertyNames": [
         "GasReading[].TotalGasMax",
         "GasReading[].TotalGasMin",
@@ -285,34 +285,34 @@
     }
   ],
   "data": {
-    "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
+    "ResourceHomeRegionID": "partition-id:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
-      "namespace:reference-data--OSDURegion:AWSEastUSA:"
+      "partition-id:reference-data--OSDURegion:AWSEastUSA:"
     ],
-    "ResourceCurationStatus": "namespace:reference-data--ResourceCurationStatus:CREATED:",
-    "ResourceLifecycleStatus": "namespace:reference-data--ResourceLifecycleStatus:LOADING:",
-    "ResourceSecurityClassification": "namespace:reference-data--ResourceSecurityClassification:RESTRICTED:",
+    "ResourceCurationStatus": "partition-id:reference-data--ResourceCurationStatus:CREATED:",
+    "ResourceLifecycleStatus": "partition-id:reference-data--ResourceLifecycleStatus:LOADING:",
+    "ResourceSecurityClassification": "partition-id:reference-data--ResourceSecurityClassification:RESTRICTED:",
     "Source": "Example Data Source",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Prototype:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Prototype:",
     "NameAliases": [
       {
         "AliasName": "Example AliasName",
-        "AliasNameTypeID": "namespace:reference-data--AliasNameType:RegulatoryIdentifier:",
-        "DefinitionOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "AliasNameTypeID": "partition-id:reference-data--AliasNameType:RegulatoryIdentifier:",
+        "DefinitionOrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z"
       }
     ],
     "GeoContexts": [
       {
-        "BasinID": "namespace:master-data--Basin:SomeUniqueBasinID:",
-        "GeoTypeID": "namespace:reference-data--BasinType:ArcWrenchOceanContinent:"
+        "BasinID": "partition-id:master-data--Basin:SomeUniqueBasinID:",
+        "GeoTypeID": "partition-id:reference-data--BasinType:ArcWrenchOceanContinent:"
       }
     ],
     "SpatialLocation": {
       "SpatialLocationCoordinatesDate": "2020-02-13T09:13:15.55Z",
-      "QuantitativeAccuracyBandID": "namespace:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
-      "QualitativeSpatialAccuracyTypeID": "namespace:reference-data--QualitativeSpatialAccuracyType:Assumed:",
+      "QuantitativeAccuracyBandID": "partition-id:reference-data--QuantitativeAccuracyBand:Length.LessThan1m:",
+      "QualitativeSpatialAccuracyTypeID": "partition-id:reference-data--QualitativeSpatialAccuracyType:Assumed:",
       "CoordinateQualityCheckPerformedBy": "Example CoordinateQualityCheckPerformedBy",
       "CoordinateQualityCheckDateTime": "2020-02-13T09:13:15.55Z",
       "CoordinateQualityCheckRemarks": [
@@ -320,9 +320,9 @@
       ],
       "AsIngestedCoordinates": {
         "type": "AnyCrsFeatureCollection",
-        "CoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
-        "VerticalCoordinateReferenceSystemID": "namespace:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
-        "VerticalUnitID": "namespace:reference-data--UnitOfMeasure:m:",
+        "CoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:BoundProjected:EPSG::32021_EPSG::15851:",
+        "VerticalCoordinateReferenceSystemID": "partition-id:reference-data--CoordinateReferenceSystem:Vertical:EPSG::5714:",
+        "VerticalUnitID": "partition-id:reference-data--UnitOfMeasure:m:",
         "persistableReferenceCrs": "{\"authCode\":{\"auth\":\"OSDU\",\"code\":\"32021079\"},\"lateBoundCRS\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"32021\"},\"name\":\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"PROJCS[\\\"NAD_1927_StatePlane_North_Dakota_South_FIPS_3302\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],PROJECTION[\\\"Lambert_Conformal_Conic\\\"],PARAMETER[\\\"False_Easting\\\",2000000.0],PARAMETER[\\\"False_Northing\\\",0.0],PARAMETER[\\\"Central_Meridian\\\",-100.5],PARAMETER[\\\"Standard_Parallel_1\\\",46.18333333333333],PARAMETER[\\\"Standard_Parallel_2\\\",47.48333333333333],PARAMETER[\\\"Latitude_Of_Origin\\\",45.66666666666666],UNIT[\\\"Foot_US\\\",0.3048006096012192],AUTHORITY[\\\"EPSG\\\",32021]]\"},\"name\":\"NAD27 * OGP-Usa Conus / North Dakota CS27 South zone [32021,15851]\",\"singleCT\":{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15851\"},\"name\":\"NAD_1927_To_WGS_1984_79_CONUS\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD_1927_To_WGS_1984_79_CONUS\\\",GEOGCS[\\\"GCS_North_American_1927\\\",DATUM[\\\"D_North_American_1927\\\",SPHEROID[\\\"Clarke_1866\\\",6378206.4,294.9786982]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"NADCON\\\"],PARAMETER[\\\"Dataset_conus\\\",0.0],OPERATIONACCURACY[5.0],AUTHORITY[\\\"EPSG\\\",15851]]\"},\"type\":\"EBC\",\"ver\":\"PE_10_9_1\"}",
         "persistableReferenceVerticalCrs": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5714\"},\"name\":\"MSL_Height\",\"type\":\"LBC\",\"ver\":\"PE_10_9_1\",\"wkt\":\"VERTCS[\\\"MSL_Height\\\",VDATUM[\\\"Mean_Sea_Level\\\"],PARAMETER[\\\"Vertical_Shift\\\",0.0],PARAMETER[\\\"Direction\\\",1.0],UNIT[\\\"Meter\\\",1.0],AUTHORITY[\\\"EPSG\\\",5714]]\"}",
         "persistableReferenceUnitZ": "{\"scaleOffset\":{\"scale\":1.0,\"offset\":0.0},\"symbol\":\"m\",\"baseMeasurement\":{\"ancestry\":\"Length\",\"type\":\"UM\"},\"type\":\"USO\"}",
@@ -396,11 +396,11 @@
         "conversion from ED_1950_UTM_Zone_31N to GCS_European_1950; 1 points converted",
         "transformation GCS_European_1950 to GCS_WGS_1984 using ED_1950_To_WGS_1984_24; 1 points successfully transformed"
       ],
-      "SpatialParameterTypeID": "namespace:reference-data--SpatialParameterType:Outline:",
-      "SpatialGeometryTypeID": "namespace:reference-data--SpatialGeometryType:Point:"
+      "SpatialParameterTypeID": "partition-id:reference-data--SpatialParameterType:Outline:",
+      "SpatialGeometryTypeID": "partition-id:reference-data--SpatialGeometryType:Point:"
     },
     "VersionCreationReason": "Example VersionCreationReason",
-    "TechnicalAssuranceTypeID": "namespace:reference-data--TechnicalAssuranceType:Certified:",
+    "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",
     "BitRecord": [
@@ -410,27 +410,27 @@
         "DiameterPassThrough": 12345.6,
         "DiameterPilot": 12345.6,
         "Manufacturer": "Example Manufacturer",
-        "TypeBit": "namespace:reference-data--BitType:BiCenter:",
+        "TypeBit": "partition-id:reference-data--BitType:BiCenter:",
         "Cost": 12345.6,
         "CostCurrency": "Example Cost Currency",
         "MfgCode": "Example Manufacturer Code",
         "IADCCode": "Example IADC code",
         "InitialConditionInner": 12345.6,
         "InitialConditionOuter": 12345.6,
-        "InitialConditionDull": "namespace:reference-data--BitDullCode:BC:",
+        "InitialConditionDull": "partition-id:reference-data--BitDullCode:BC:",
         "InitialConditionLocation": "Example Initial Condition Location",
         "InitialConditionBearing": "Example Initial Condition Bearing",
         "InitialConditionGauge": "Example Initial Condition Gauge",
         "InitialConditionOther": "Example Initial Condition Other",
-        "InitialConditionReason": "namespace:reference-data--BitReasonPulled:BHA:",
+        "InitialConditionReason": "partition-id:reference-data--BitReasonPulled:BHA:",
         "FinalConditionInner": 12345.6,
         "FinalConditionOuter": 12345.6,
-        "FinalConditionDull": "namespace:reference-data--BitDullCode:BC:",
+        "FinalConditionDull": "partition-id:reference-data--BitDullCode:BC:",
         "FinalConditionLocation": "Example Final Condition Location",
         "FinalConditionBearing": "Example Final Condition Bearing",
         "FinalConditionGauge": "Example Final Condition Gauge",
         "FinalConditionOther": "Example Final Condition Other",
-        "FinalConditionReason": "namespace:reference-data--BitReasonPulled:BHA:",
+        "FinalConditionReason": "partition-id:reference-data--BitReasonPulled:BHA:",
         "DriveType": "Example Drive Type",
         "BitClass": "Example Bit Class"
       }
@@ -444,20 +444,20 @@
         "MeasuredDepth": 12345.6,
         "TVD": 12345.6,
         "Phase": "Example Phase",
-        "ActivityCodeID": "namespace:reference-data--ActivityCode:root:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:root:",
         "DetailActivity": "Example Detail Activity",
-        "TypeActivityClassID": "namespace:reference-data--DrillingActivityClassType:planned:",
+        "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
         "ActivityMDTop": 12345.6,
         "ActivityMDBase": 12345.6,
         "ActivityTVDTop": 12345.6,
         "ActivityTVDBase": 12345.6,
         "BitMDTop": 12345.6,
         "BitMDBase": 12345.6,
-        "ActivityOutcomeID": "namespace:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "namespace:reference-data--ActivityOutcomeDetail:injury:",
-        "OperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "ServiceProviderID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
-        "TubularID": "namespace:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
+        "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
+        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:injury:",
+        "OperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "ServiceProviderID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
+        "TubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
         "IsOptimum": true,
         "IsProductive": true,
         "IsOffline": true,
@@ -478,14 +478,14 @@
         "TargetDepth": 12345.6,
         "OperationalNotes": "Example Operational Notes",
         "AttachmentIDs": [
-          "namespace:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+          "partition-id:work-product-component--Document:Document-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
         ],
         "SectionDiameter": 12345.6,
         "ObjectReference": "Example Object Reference",
-        "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:"
+        "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:"
       }
     ],
-    "WellboreID": "namespace:master-data--Wellbore:SomeUniqueWellboreID:",
+    "WellboreID": "partition-id:master-data--Wellbore:SomeUniqueWellboreID:",
     "WellAlias": {
       "Identifier": "Example Identifier",
       "Description": "Example Description",
@@ -560,10 +560,10 @@
       }
     ],
     "FluidsIDs": [
-      "namespace:master-data--FluidsReport:SomeUniqueFluidsReportID:"
+      "partition-id:master-data--FluidsReport:SomeUniqueFluidsReportID:"
     ],
     "PorePressure": [
-      "namespace:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
+      "partition-id:work-product-component--PPFGDataset:PPFGDataset-911bb71f-06ab-4deb-8e68-b8c9229dc76b:"
     ],
     "TimedComments": [
       {
@@ -593,18 +593,18 @@
         "SurfaceTempMin": 12345.6,
         "SurfaceTempMax": 12345.6,
         "WindChillTemp": 12345.6,
-        "WeatherType": "namespace:reference-data--WeatherType:rain:",
+        "WeatherType": "partition-id:reference-data--WeatherType:rain:",
         "WindSpeed": 12345.6,
         "Visibility": 12345.6
       }
     ],
     "Personnel": [
       {
-        "OrganizationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "OrganizationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "HeadCount": 12345.6,
         "TotalTime": 12345.6,
-        "OrganizationRole": "namespace:reference-data--PersonnelOrganisationRole:rig_contractor:",
-        "ServiceType": "namespace:reference-data--PersonnelServiceType:cementing:",
+        "OrganizationRole": "partition-id:reference-data--PersonnelOrganisationRole:rig_contractor:",
+        "ServiceType": "partition-id:reference-data--PersonnelServiceType:cementing:",
         "Comments": "Example Comments"
       }
     ],
@@ -619,7 +619,7 @@
         "PumpNumber": "Example Pump Number",
         "PumpOutput": 12345.6,
         "StrokeRate": 12345.6,
-        "OperationType": "namespace:reference-data--PumpOpType:drilling:",
+        "OperationType": "partition-id:reference-data--PumpOpType:drilling:",
         "Comments": "Example Comments",
         "PumpDisplacement": 12345.6,
         "PumpModelName": "Example Pump Model Name"
@@ -690,9 +690,9 @@
         "VendorNumber": "Example Vendor Number",
         "CostPoolName": "Example Cost Pool Name",
         "TotalQuantityItemsUsed": 2,
-        "ActivityPhaseID": "namespace:reference-data--WellActivityPhaseType:LCOMP:",
+        "ActivityPhaseID": "partition-id:reference-data--WellActivityPhaseType:LCOMP:",
         "InUse": true,
-        "ProductType": "namespace:reference-data--WellSiteProductType:cement:"
+        "ProductType": "partition-id:reference-data--WellSiteProductType:cement:"
       }
     ],
     "HSE": [
@@ -742,7 +742,7 @@
         "TotalMinorInjury": 2,
         "RemedialActionDescription": "Example Remedial Action Description",
         "IncidentReporterName": "Example Incident Reporter Name",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:"
+        "OrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:"
       }
     ],
     "MudLosses": [
@@ -772,9 +772,9 @@
       {
         "EmailAddress": "support@company.com",
         "PhoneNumber": "1-555-281-5555",
-        "RoleTypeID": "namespace:reference-data--ContactRoleType:AccountOwner:",
+        "RoleTypeID": "partition-id:reference-data--ContactRoleType:AccountOwner:",
         "Comment": "Example Comment",
-        "OrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
+        "OrganisationID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "Name": "Example Name"
       }
     ],
@@ -792,7 +792,7 @@
         "Isobutane": 12345.6,
         "Norbutane": 12345.6,
         "Isopentane": 12345.6,
-        "ReadingType": "namespace:reference-data--GasReadingType:background_gas:"
+        "ReadingType": "partition-id:reference-data--GasReadingType:background_gas:"
       }
     ],
     "ConditionHole": "Example Hole Condition",
@@ -805,7 +805,7 @@
     "TotalDays": 12345.6,
     "TotalNPT": 12345.6,
     "Name": "Example Name",
-    "WellActivityID": "namespace:master-data--WellActivity:SomeUniqueWellActivityID:",
+    "WellActivityID": "partition-id:master-data--WellActivity:SomeUniqueWellActivityID:",
     "ReportNumber": "Example Report Number",
     "ReportDescription": "Example Report Description",
     "ReportRemarks": "Example Report Remarks",
