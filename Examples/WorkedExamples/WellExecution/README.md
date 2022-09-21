@@ -28,7 +28,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellID</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellID</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellID)</OsduImportJSON>
 
@@ -43,7 +43,7 @@ The illustration below shows a typical Operations Report that could be generated
  
 <details>
 
-<summary markdown="span"><code>WellActivityType</code> = DC JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityType</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityType)</OsduImportJSON>
 
@@ -58,7 +58,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellActivityDescription</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityDescription</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
 
@@ -73,7 +73,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellActivityObjective</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityObjective</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityObjective)</OsduImportJSON>
 
@@ -90,7 +90,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>EstimatedDuration</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>EstimatedDuration</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.EstimatedDuration)</OsduImportJSON>
 
@@ -105,7 +105,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellheadConnection</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellheadConnection</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellheadConnection)</OsduImportJSON>
 
@@ -120,7 +120,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>TechnologyApplied</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>TechnologyApplied</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.TechnologyApplied)</OsduImportJSON>
 
@@ -137,7 +137,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StartDateTime</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StartDateTime</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StartDateTime)</OsduImportJSON>
 
@@ -152,7 +152,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>EndDateTime</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>EndDateTime</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.EndDateTime)</OsduImportJSON>
 
@@ -167,7 +167,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>DataQCName</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>DataQCName</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.DataQCName)</OsduImportJSON>
 
@@ -182,7 +182,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>DataQCDate</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>DataQCDate</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.DataQCDate)</OsduImportJSON>
 
@@ -197,7 +197,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>OffProductionDateTime</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>OffProductionDateTime</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.OffProductionDateTime)</OsduImportJSON>
 
@@ -212,7 +212,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>OnProductionDateTime</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>OnProductionDateTime</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.OnProductionDateTime)</OsduImportJSON>
 
@@ -227,7 +227,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>IsPerformanceBenchmarkSubmitted</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>IsPerformanceBenchmarkSubmitted</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.IsPerformanceBenchmarkSubmitted)</OsduImportJSON>
 
@@ -242,7 +242,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>PerformanceBenchmarkSubmitter</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>PerformanceBenchmarkSubmitter</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.PerformanceBenchmarkSubmitter)</OsduImportJSON>
 
@@ -257,7 +257,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>PerformanceBenchmarkSubmittedDate</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>PerformanceBenchmarkSubmittedDate</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.PerformanceBenchmarkSubmittedDate)</OsduImportJSON>
 
@@ -272,7 +272,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>Comments</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Comments</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.Comments)</OsduImportJSON>
 
@@ -287,7 +287,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompany</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompany</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
 
@@ -302,7 +302,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompanyTeam</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
 
@@ -317,7 +317,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>Customer</code> = KMM JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Customer</code> = JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.Customer)</OsduImportJSON>
 
