@@ -350,6 +350,37 @@ Similar to the input, the target WellLog record `id` and `data.Curves[].CurveID`
 
 ---
 
+### ActivityState
+
+It is good practice to record the status of the activity. For short running activities it is not required the populate
+the `data.ActivityStates[]` array, which can hold the history of the activity lifecycle. In this case only
+the `data.LastActivityState` is populated to
+record [ActivityStatus](../../../E-R/reference-data/ActivityStatus.1.0.0.md). An example is given below:
+
+<details>
+
+<summary markdown="span">Activity:Impedance--RC ActivityState capture.</summary>
+
+<OsduImportJSON>[Activity:Impedance--RC, full record](records/Activity-Impedance-RC-Example.json#only.data.LastActivityState)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LastActivityState": {
+      "EffectiveDateTime": "2021-04-04T09:12:05.28Z",
+      "TerminationDateTime": "2021-04-04T09:12:05.28Z",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
+      "Remark": "Success"
+    }
+  }
+}
+```
+</details>
+
+[Back to TOC](#TOC)
+
+---
+
 ### Activity Template for Impedance and Reflection Coefficients
 
 The next level of abstraction is achieved by the introduction of

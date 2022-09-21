@@ -867,7 +867,19 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        [documentation](./reference-data/SeismicProcessingStageType.1.0.1.md).
     2. [`osdu:wks:reference-data--VerticalMeasurementType:1.0.2`](./reference-data/VerticalMeasurementType.1.0.2.md) -
        new description by PPDM required a new patch version. No value changes.
-2. **External Data Sources, also known as Connected Data Sources**<br>
+2. **Activity**
+   1. With the new reference value [`osdu:wks:reference-data--ActivityStatus:1.0.0`](./reference-data/ActivityStatus.1.0.0.md)
+      the following fragments have been updated to include a new property `ActivityStatusID`:
+       1. [`osdu:wks:AbstractActivityState:1.0.0`](./abstract/AbstractActivityState.1.0.0.md), a member of an
+          `ActivityStates[]` array for activity state history and the `LastActivityState` in the following two fragments:
+       2. [`osdu:wks:AbstractProjectActivity:1.1.0`](./abstract/AbstractProjectActivity.1.1.0.md) and
+       3. [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md)
+   2. [`osdu:wks:work-product-component--Activity:1.1.0`](./work-product-component/Activity.1.1.0.md) was added
+      including the [`osdu:wks:AbstractWPCActivity:1.1.0`](./abstract/AbstractWPCActivity.1.1.0.md). See also
+      the [migration guide](../Guides/MigrationGuides/M14/Activity.1.0.0.md).
+   3. The master-data types including [`osdu:wks:AbstractProjectActivity:1.0.0`](./abstract/AbstractProjectActivity.1.0.0.md) have
+      **_not_** been updated yet.
+3. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
       email notifications and `AirflowStableAPIUrl`. The `ClientID` is deprecated in favor of `ClientIDKeyName`.
@@ -877,7 +889,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
     * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is 
       augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This 
       list may be kept externally in future releases. No [migration](../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md) required.
-3. **RockSampleAnalysis Enhancements**<br>
+4. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
    * [`osdu:wks:work-product-component--RockSampleAnalysis:1.1.0`](./work-product-component/RockSampleAnalysis.1.1.0.md), 
@@ -898,10 +910,10 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
-4. **Seismic Domain**
+5. **Seismic Domain**
    * Improved interoperability by new FIXED governance reference value type and list:
      1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
      2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
      3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
    * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
-5. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+6. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
