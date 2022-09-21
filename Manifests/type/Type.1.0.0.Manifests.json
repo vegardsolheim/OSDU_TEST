@@ -1012,8 +1012,8 @@
         "Name": "ConnectedSourceDataJob",
         "Description": "Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.0.0.json",
-        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/master-data/ConnectedSourceDataJob.1.1.0.json",
+        "SchemaKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
         "GroupType": "master-data",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [
@@ -2474,6 +2474,43 @@
           "data.Name"
         ],
         "GovernanceModel": "FIXED"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:type--Type:ActivityStatus",
+      "kind": "osdu:wks:type.Type:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "ActivityStatus",
+        "Description": "Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle.",
+        "Schema": "http://json-schema.org/draft-07/schema#",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/ActivityStatus.1.0.0.json",
+        "SchemaKind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
+        "GroupType": "reference-data",
+        "IsReferenceValueType": true,
+        "GovernanceAuthorities": [
+          "OSDU"
+        ],
+        "NaturalKeys": [
+          "data.Code",
+          "data.Name"
+        ],
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -11938,8 +11975,8 @@
         "Name": "Activity",
         "Description": "Instance of a given activity",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.0.0.json",
-        "SchemaKind": "osdu:wks:work-product-component--Activity:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/work-product-component/Activity.1.1.0.json",
+        "SchemaKind": "osdu:wks:work-product-component--Activity:1.1.0",
         "GroupType": "work-product-component",
         "IsReferenceValueType": false,
         "GovernanceAuthorities": [

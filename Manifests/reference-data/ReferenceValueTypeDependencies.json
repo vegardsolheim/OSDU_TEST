@@ -46,6 +46,7 @@
     "ActivityCode.1.0.0",
     "ActivityOutcome.1.0.0",
     "ActivityOutcomeDetail.1.0.0",
+    "ActivityStatus.1.0.0",
     "ActivityType.1.0.0",
     "ActualIndicatorType.1.0.0",
     "AdditiveType.1.0.0",

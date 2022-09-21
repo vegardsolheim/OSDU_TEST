@@ -30,6 +30,12 @@
     "LastCommitDate": "2022-01-10T17:09:39+01:00"
   },
   {
+    "kind": "reference-data--ActivityStatus:1.0.0",
+    "Key": "ActivityStatus.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/ActivityStatus.1.0.0.json",
+    "LastCommitDate": "2022-09-21T09:03:43+02:00"
+  },
+  {
     "kind": "reference-data--ActivityType:1.0.0",
     "Key": "ActivityType.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ActivityType.1.0.0.json",
