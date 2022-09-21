@@ -168,7 +168,7 @@
             "IsolatedIntervalBases": {
               "type": "array",
               "title": "Isolated Interval Bases",
-              "description": "An array of one ore more Wellbore(s) that complete the base of the interval. Can be used for Isolated Intervals that span multiple Wellbores within the same Well.",
+              "description": "An array of one or more Wellbore(s) that complete the base of the interval. Can be used for Isolated Intervals that span multiple Wellbores within the same Well.",
               "x-osdu-indexing": {
                 "type": "nested"
               },
@@ -204,21 +204,17 @@
                 }
               }
             },
-            "WellComponentIDs": {
+            "WellboreOpeningIDs": {
               "type": "array",
-              "title": "Well Component IDs",
-              "description": "A list of Associated Well Component IDs.",
+              "title": "WellboreOpeningIDs",
+              "description": "A list of associated Wellbore Opening IDs.",
               "items": {
                 "type": "string",
-                "pattern": "^[\\w\\-\\.]+:(master-data\\-\\-WellboreOpening|master-data\\-\\-IsolatedInterval):[\\w\\-\\.\\:\\%]+:[0-9]*$",
+                "pattern": "^[\\w\\-\\.]+:master-data\\-\\-WellboreOpening:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                 "x-osdu-relationship": [
                   {
                     "GroupType": "master-data",
                     "EntityType": "WellboreOpening"
-                  },
-                  {
-                    "GroupType": "master-data",
-                    "EntityType": "IsolatedInterval"
                   }
                 ]
               }

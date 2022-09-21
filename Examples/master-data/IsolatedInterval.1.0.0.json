@@ -231,8 +231,8 @@
         "TrueVerticalDepthBase": 12345.6
       }
     ],
-    "WellComponentIDs": [
-      "namespace:master-data--IsolatedInterval:SomeUniqueIsolatedIntervalID:"
+    "WellboreOpeningIDs": [
+      "namespace:master-data--WellboreOpening:SomeUniqueWellboreOpeningID:"
     ],
     "ExtensionProperties": {}
   }

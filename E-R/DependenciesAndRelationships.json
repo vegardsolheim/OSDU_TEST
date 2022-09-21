@@ -8814,15 +8814,8 @@
       },
       {
         "cardinality": "*",
-        "name": "WellComponentIDs[]",
+        "name": "WellboreOpeningIDs[]",
         "targetEntity": "WellboreOpening",
-        "targetGroup": "master-data",
-        "type": "relation"
-      },
-      {
-        "cardinality": "*",
-        "name": "WellComponentIDs[]",
-        "targetEntity": "IsolatedInterval",
         "targetGroup": "master-data",
         "type": "relation"
       }

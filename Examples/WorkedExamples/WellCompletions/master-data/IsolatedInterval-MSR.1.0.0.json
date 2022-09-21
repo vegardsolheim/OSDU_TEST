@@ -131,8 +131,15 @@
         "TrueVerticalDepthBase": 5250.00
       }
     ],
-    "WellComponentIDs": [
-      "partition-id:master-data--IsolatedInterval:11000091175501.1:"
+    "WellboreOpeningIDs": [
+      "partition-id:master-data--WellboreOpening:11000091175501.B.1:",
+      "partition-id:master-data--WellboreOpening:11000091175501.B.2:",
+      "partition-id:master-data--WellboreOpening:11000091175501.B.3:",
+      "partition-id:master-data--WellboreOpening:11000091175501.B.4:",
+      "partition-id:master-data--WellboreOpening:11000091175501.A.1:",
+      "partition-id:master-data--WellboreOpening:11000091175501.A.2:",
+      "partition-id:master-data--WellboreOpening:11000091175501.A.3:",
+      "partition-id:master-data--WellboreOpening:11000091175501.A.4:"
     ],
     "ExtensionProperties": {}
   }

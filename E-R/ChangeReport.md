@@ -910,13 +910,13 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
-4. **Seismic Domain**
+5. **Seismic Domain**
    * Improved interoperability by new FIXED governance reference value type and list:
      1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
      2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
      3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
    * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
-5. **WellCompletions**<br>
+6. **WellCompletions**<br>
    _PerforationIntervals_ (M13) are now 'connected' to the surrounding reservoir via **_WellboreOpening_** and
    inside the wellbore to the **_IsolatedInterval_**. The usage of the new types is explained in
    the [WorkedExamples/WellCompletions](../Examples/WorkedExamples/WellCompletions/README.md). The new types are:
@@ -941,6 +941,6 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    6. [`osdu:wks:reference-data--WellboreOpeningStateType:1.0.0`](../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
       _Wellbore Opening State Type describes a major phase that is significant to regulators and/or business
       stakeholders._
-6. **Patch Changes in Well Domain** 
+7. **Patch Changes in Well Domain** 
    1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
    2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.

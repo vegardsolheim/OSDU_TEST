@@ -267,7 +267,7 @@ class "WellboreOpening" <<master-data>>
    "IsolatedInterval" --> "1" "IsolatedInterval" : "IsolatedIntervalID"
    "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases[].WellboreID"
    class "WellboreOpening" <<master-data>>
-   "IsolatedInterval" --> "*" "WellboreOpening" : "WellComponentIDs[]"
+   "IsolatedInterval" --> "*" "WellboreOpening" : "WellboreOpeningIDs[]"
    class "Reservoir" <<master-data>>
    "WellboreOpening" --> "*" "Reservoir" : "ReservoirIDs[]"
    "Reservoir" *-- "1" "AbstractMaster" : "allOf"
@@ -275,7 +275,6 @@ class "WellboreOpening" <<master-data>>
    "WellboreOpening" --> "*" "ReservoirSegment" : "ReservoirSegmentIDs[]"
    "ReservoirSegment" *-- "1" "AbstractMaster" : "allOf"
    "ReservoirSegment" --> "1" "Reservoir" : "ReservoirID"
-   "IsolatedInterval" --> "*" "IsolatedInterval" : "WellComponentIDs[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

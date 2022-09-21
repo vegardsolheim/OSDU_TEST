@@ -211,7 +211,7 @@ class "IsolatedInterval" <<master-data>>
    "IsolatedInterval" --> "1" "IsolatedInterval" : "IsolatedIntervalID"
    "IsolatedInterval" --> "*" "Wellbore" : "IsolatedIntervalBases[].WellboreID"
    class "WellboreOpening" <<master-data>>
-   "IsolatedInterval" --> "*" "WellboreOpening" : "WellComponentIDs[]"
+   "IsolatedInterval" --> "*" "WellboreOpening" : "WellboreOpeningIDs[]"
    "WellboreOpening" *-- "1" "AbstractMaster" : "allOf"
    "WellboreOpening" --> "1" "Wellbore" : "WellboreID"
    "WellboreOpening" *-- "1" "AbstractFacilityVerticalMeasurement" : "VerticalMeasurement"
@@ -269,7 +269,6 @@ class "IsolatedInterval" <<master-data>>
    class "PerforationGunChargeSize" <<reference-data>>
    "PerforationInterval" --> "1" "PerforationGunChargeSize" : "ChargeSize"
    "WellboreOpening" --> "*" "IsolatedInterval" : "IsolatedIntervalIDs[]"
-   "IsolatedInterval" --> "*" "IsolatedInterval" : "WellComponentIDs[]"
    class "Reservoir" <<master-data>>
    "WellboreOpening" --> "*" "Reservoir" : "ReservoirIDs[]"
    "Reservoir" *-- "1" "AbstractMaster" : "allOf"
