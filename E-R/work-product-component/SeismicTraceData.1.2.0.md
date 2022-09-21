@@ -9,15 +9,14 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](SeismicTraceData.1.3.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.1.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.2.0`](../../Guides/MigrationGuides/M13/SeismicTraceData.1.1.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.2.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.3.0`](../../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md)
 * Link to &rarr; [Proposal workbook SeismicTraceData.1.2.0.xlsx](../../Proposals/work-product-component/SeismicTraceData.1.2.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.2.0.json](../../Authoring/work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.2.0.json](../../Generated/work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Community Schema Registration Resource SeismicTraceData.1.2.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//work-product-component/SeismicTraceData.1.2.0.json)
 * Link to &rarr; [Example Record SeismicTraceData.1.2.0.json](../../Examples/work-product-component/SeismicTraceData.1.2.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: 4D Seismic Definition & Examples](../../Examples/WorkedExamples/Seismic4D/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Manifest Loading](../../Examples/WorkedExamples/SeismicLoadingManifests/README.md)
-* Link to worked examples in context &rarr; [Topic: Seismic Pre-Stack](../../Examples/WorkedExamples/SeismicPreStack/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -255,6 +254,8 @@ A single logical dataset containing seismic samples.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |

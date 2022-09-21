@@ -52,6 +52,7 @@ Generic reference object containing the universal group-type properties of a Wor
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Activity.1.0.0](../work-product-component/Activity.1.0.0.md) | allOf | one |  |
+| Included by | [Activity.1.1.0](../work-product-component/Activity.1.1.0.md) | allOf | one |  |
 | Included by | [AquiferInterpretation.1.0.0](../work-product-component/AquiferInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | allOf | one |  |
 | Included by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | allOf | one |  |
@@ -97,6 +98,7 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [SeismicTraceData.1.0.0](../work-product-component/SeismicTraceData.1.0.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | allOf | one |  |
+| Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumn.1.0.0](../work-product-component/StratigraphicColumn.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | allOf | one |  |
 | Included by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | allOf | one |  |

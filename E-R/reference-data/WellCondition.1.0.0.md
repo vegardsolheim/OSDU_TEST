@@ -125,6 +125,7 @@ Condition [Well Condition] is the operational state of a well component relative
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | ConditionID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | ConditionID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | ConditionID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ConditionID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

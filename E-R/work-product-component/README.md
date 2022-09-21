@@ -5,6 +5,7 @@
 | Schema ID (kind) | Description | Supported File Formats / Standards|
 |----|----|----|
 |&rarr; [osdu:wks:work-product-component--Activity:1.0.0](Activity.1.0.0.md)|Instance of a given activity||
+|&rarr; [osdu:wks:work-product-component--Activity:1.1.0](Activity.1.1.0.md)|Instance of a given activity||
 |&rarr; [osdu:wks:work-product-component--AquiferInterpretation:1.0.0](AquiferInterpretation.1.0.0.md)|An interpretation of a RockVolumeFeature as water-bearing rocks||
 |&rarr; [osdu:wks:work-product-component--ColumnBasedTable:1.0.0](ColumnBasedTable.1.0.0.md)|A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize). Columns have a Property Kind, UnitOfMeasure and Facet. There are KeyColumns (index columns) and Columns (for look-up values). Examples are KrPc, PVT and Facies tables.||
 |&rarr; [osdu:wks:work-product-component--DataQuality:1.0.0](DataQuality.1.0.0.md)|This is used to store result from a run of Data Quality Metric Evaluation engine. Captures summary information, such as which Business rule-set(s) and rule(s) have been used, when this was run and by whom. Detailed result (such as which rule failed, for which meta data item and what was offending value causing the rule to fail) is meant to be made available in a file that is linked to this work-product component. Through Lineage Assertion, this can relate to the entities which were used for the run of Evaluation engine, such as a collection of wells whose meta data were inspected by using a set of rules.|`csv`|
@@ -50,6 +51,7 @@
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.0.0](SeismicTraceData.1.0.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.1.0](SeismicTraceData.1.1.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.2.0](SeismicTraceData.1.2.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
+|&rarr; [osdu:wks:work-product-component--SeismicTraceData:1.3.0](SeismicTraceData.1.3.0.md)|A single logical dataset containing seismic samples.|`SEGY`, `OpenVDS`, `OpenZGY`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumn:1.0.0](StratigraphicColumn.1.0.0.md)|Representation describing the vertical location of rock units in a particular area|`RESQML`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.0.0](StratigraphicColumnRankInterpretation.1.0.0.md)|A global hierarchy containing an ordered list of stratigraphic unit interpretations|`RESQML`|
 |&rarr; [osdu:wks:work-product-component--StratigraphicColumnRankInterpretation:1.1.0](StratigraphicColumnRankInterpretation.1.1.0.md)|A global hierarchy containing an ordered list of stratigraphic unit interpretations|`RESQML`|

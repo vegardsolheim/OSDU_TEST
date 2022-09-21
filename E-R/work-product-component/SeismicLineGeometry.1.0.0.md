@@ -199,6 +199,8 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.2.0](FaultSystem.1.2.0.md) | SeismicLineGeometries[] | many (as array) |  |
@@ -213,6 +215,7 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SeismicTraceData.1.0.0](SeismicTraceData.1.0.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.1.0](SeismicTraceData.1.1.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](SeismicTraceData.1.2.0.md) | SeismicLineGeometryID | one |  |
+| Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | SeismicLineGeometryID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |

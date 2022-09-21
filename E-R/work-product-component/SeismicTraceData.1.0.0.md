@@ -9,7 +9,7 @@ A single logical dataset containing seismic samples.
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Supported formats: `SEGY`, `OpenVDS`, `OpenZGY`
-* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.2.0`](SeismicTraceData.1.2.0.md)
+* **Superseded by** &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.1.0`](SeismicTraceData.1.1.0.md); **latest version**  &rarr; [`osdu:wks:work-product-component--SeismicTraceData:1.3.0`](SeismicTraceData.1.3.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--SeismicTraceData:1.0.0` &rarr; `osdu:wks:work-product-component--SeismicTraceData:1.1.0`](../../Guides/MigrationGuides/M10/SeismicTraceData.1.0.0.md)
 * Link to &rarr; [Authoring Schema SeismicTraceData.1.0.0.json](../../Authoring/work-product-component/SeismicTraceData.1.0.0.json)
 * Link to &rarr; [Generated Schema SeismicTraceData.1.0.0.json](../../Generated/work-product-component/SeismicTraceData.1.0.0.json)
@@ -239,6 +239,8 @@ A single logical dataset containing seismic samples.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](FaultSystem.1.0.0.md) | SeismicTraceDataIDs[] | many (as array) |  |
