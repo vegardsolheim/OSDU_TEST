@@ -3,26 +3,26 @@
 
 [[_TOC_]]
 
-# TechnologyApplied [Status: Accepted]
-Benchmarking categories.
-* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--TechnologyApplied:1.0.0`
+# WellTechnologyApplied [Status: Accepted]
+Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
+* Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--WellTechnologyApplied:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
 * Reference value type, governance model: OPEN
-* Link to &rarr; [Proposal workbook TechnologyApplied.1.0.0.xlsx](../../Proposals/reference-data/TechnologyApplied.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
-* Link to &rarr; [Authoring Schema TechnologyApplied.1.0.0.json](../../Authoring/reference-data/TechnologyApplied.1.0.0.json)
-* Link to &rarr; [Generated Schema TechnologyApplied.1.0.0.json](../../Generated/reference-data/TechnologyApplied.1.0.0.json)
-* Link to &rarr; [Community Schema Registration Resource TechnologyApplied.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/TechnologyApplied.1.0.0.json)
-* Link to &rarr; [Example Record TechnologyApplied.1.0.0.json](../../Examples/reference-data/TechnologyApplied.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
+* Link to &rarr; [Proposal workbook WellTechnologyApplied.1.0.0.xlsx](../../Proposals/reference-data/WellTechnologyApplied.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; [Authoring Schema WellTechnologyApplied.1.0.0.json](../../Authoring/reference-data/WellTechnologyApplied.1.0.0.json)
+* Link to &rarr; [Generated Schema WellTechnologyApplied.1.0.0.json](../../Generated/reference-data/WellTechnologyApplied.1.0.0.json)
+* Link to &rarr; [Community Schema Registration Resource WellTechnologyApplied.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/WellTechnologyApplied.1.0.0.json)
+* Link to &rarr; [Example Record WellTechnologyApplied.1.0.0.json](../../Examples/reference-data/WellTechnologyApplied.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## 1. Table of TechnologyApplied System Properties (Version 1.0.0)
+## 1. Table of WellTechnologyApplied System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-TechnologyApplied:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--TechnologyApplied:8f5c179e-d482-5459-8374-a43826c0e5f1|
-|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--TechnologyApplied:1.0.0|
+|id| |string|optional|Entity ID|Previously called ResourceID or SRN which identifies this OSDU resource object without version.|<code>^[\w\-\.]+:reference-data\-\-WellTechnologyApplied:[\w\-\.\:\%]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--WellTechnologyApplied:4118895f-1478-51b3-ba1a-44a10276bff7|
+|kind| |string|required|Entity Kind|The schema identification for the OSDU resource object following the pattern {Namespace}:{Source}:{Type}:{VersionMajor}.{VersionMinor}.{VersionPatch}. The versioning scheme follows the semantic versioning, https://semver.org/.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.]+:[0-9]+.[0-9]+.[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|osdu:wks:reference-data--WellTechnologyApplied:1.0.0|
 |version| |integer|optional|Version Number|The version number of this OSDU resource; set by the framework.|(No pattern)|int64|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1562066009929332|
 |_acl_|_[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)_|_object_|_required_|_Access Control List_|_The access control tags associated with this entity. Fragment Description: The access control tags associated with this entity. This structure is included by the SystemProperties "acl", which is part of all OSDU records. Not extensible._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |acl.owners[]|[AbstractAccessControlList.1.0.0](../abstract/AbstractAccessControlList.1.0.0.md)|string|required|List of Owners|The list of owners of this data record formatted as an email (core.common.model.storage.validation.ValidationDoc.EMAIL_REGEX).|<code>^[a-zA-Z0-9_+&amp;*-]+(?:\.[a-zA-Z0-9_+&amp;*-]+)*@(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,7}$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -44,7 +44,7 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 2. Table of TechnologyApplied Data Properties, Section AbstractCommonResources
+## 2. Table of WellTechnologyApplied Data Properties, Section AbstractCommonResources
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -53,7 +53,7 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 3. Table of TechnologyApplied Data Properties, Section AbstractReferenceType
+## 3. Table of WellTechnologyApplied Data Properties, Section AbstractReferenceType
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -77,7 +77,7 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 4. Table of TechnologyApplied Data Properties, Section IndividualProperties
+## 4. Table of WellTechnologyApplied Data Properties, Section IndividualProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -86,7 +86,7 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-## 5. Table of TechnologyApplied Data Properties, Section ExtensionProperties
+## 5. Table of WellTechnologyApplied Data Properties, Section ExtensionProperties
 
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -95,28 +95,28 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for TechnologyApplied.1.0.0
+# Reference Values for WellTechnologyApplied.1.0.0
 
 * Status: Authoring
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--TechnologyApplied:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
+|`id` with prefix `namespace:reference-data--WellTechnologyApplied:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|coil_tubing|coil_tubing|Coil tubing|Coil tubing|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
-|hammer_drilling|hammer_drilling|Hammer drilling|Hammer drilling|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
-|non-rotary_steerable_%28mud_motor%29|non-rotary_steerable_(mud_motor)|Non-rotary steerable (mud motor)|Non-rotary steerable (mud motor)|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
-|rotary_kelly_driven|rotary_kelly_driven|Rotary kelly driven|Rotary kelly driven|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
-|rotary_steerable|rotary_steerable|Rotary steerable|Rotary steerable|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
-|rotary_top_drive_driven|rotary_top_drive_driven|Rotary top drive driven|Rotary top drive driven|Rushmore|Workbook Authoring/TechnologyApplied.1.0.0.xlsx; commit SHA bb1a8cec.|2022-09-20T18:59:26+00:00|
+|coil_tubing|coil_tubing|Coil tubing|Coil tubing|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|hammer_drilling|hammer_drilling|Hammer drilling|Hammer drilling|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|non-rotary_steerable_%28mud_motor%29|non-rotary_steerable_(mud_motor)|Non-rotary steerable (mud motor)|Non-rotary steerable (mud motor)|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|rotary_kelly_driven|rotary_kelly_driven|Rotary kelly driven|Rotary kelly driven|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|rotary_steerable|rotary_steerable|Rotary steerable|Rotary steerable|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|rotary_top_drive_driven|rotary_top_drive_driven|Rotary top drive driven|Rotary top drive driven|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
 
 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# TechnologyApplied.1.0.0 Usage
+# WellTechnologyApplied.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
@@ -128,9 +128,9 @@ Benchmarking categories.
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
  
-# E-R Diagram TechnologyApplied
+# E-R Diagram WellTechnologyApplied
  
-![TechnologyApplied.1.0.0](../_diagrams/reference-data/TechnologyApplied.1.0.0.png)
+![WellTechnologyApplied.1.0.0](../_diagrams/reference-data/WellTechnologyApplied.1.0.0.png)
  
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)

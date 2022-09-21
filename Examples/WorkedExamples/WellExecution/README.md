@@ -128,7 +128,7 @@ The illustration below shows a typical Operations Report that could be generated
 {
   "data": {
     "TechnologyApplied": [
-      "partition-id:reference-data--TechnologyApplied:SomeUniqueTechnologyAppliedID:"
+      "partition-id:reference-data--WellTechnologyApplied:SomeUniqueTechnologyAppliedID:"
     ]
   }
 }

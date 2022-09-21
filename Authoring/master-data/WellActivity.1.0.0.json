@@ -104,7 +104,7 @@
           "x-osdu-attribution-revision": "evergreen",
           "items": {
             "type": "string",
-            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-TechnologyApplied:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-WellTechnologyApplied:[\\w\\-\\.\\:\\%]+:[0-9]*$"
           }
         },
         "StartDateTime": {

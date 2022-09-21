@@ -2085,10 +2085,6 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Technical Assurance Type**<br>
   (OSDU entity type **TechnicalAssuranceType** in group-type reference-data) Description: _The reference value type describing a record's overall suitability for general business consumption based on data quality. Clarifications: Since Certified is the highest classification of suitable quality, any further change or versioning of a Certified record should be carefully considered and justified. If a Technical Assurance value is not populated then one can assume the data has not been evaluated or its quality is unknown  (=Unevaluated). Technical Assurance values are not intended to be used for the identification of a single "preferred" or "definitive" record by comparison with other records._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--TechnicalAssuranceType](../../E-R/reference-data/TechnicalAssuranceType.1.0.0.md)
-<a name="Technology-Applied"></a>
-* **Technology Applied**<br>
-  (OSDU entity type **TechnologyApplied** in group-type reference-data) Description: _Benchmarking categories._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--TechnologyApplied](../../E-R/reference-data/TechnologyApplied.1.0.0.md)
 <a name="Tectonic-Setting-Type"></a>
 * **Tectonic Setting Type**<br>
   (OSDU entity type **TectonicSettingType** in group-type reference-data) Description: _Reference object to offer a list of values to describe the Tectonic Setting - which is a scenario used for Planning and Pore Pressure Practitioners - such as 'Strike Slip'_<br>
@@ -2391,6 +2387,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellStatusSummary](../../E-R/reference-data/WellStatusSummary.1.0.0.md)
+<a name="Well-Technology-Applied"></a>
+* **Well Technology Applied**<br>
+  (OSDU entity type **WellTechnologyApplied** in group-type reference-data) Description: _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellTechnologyApplied](../../E-R/reference-data/WellTechnologyApplied.1.0.0.md)
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. 

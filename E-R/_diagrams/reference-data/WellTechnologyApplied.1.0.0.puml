@@ -16,12 +16,12 @@ skinparam class {
     BackgroundColor<<FileCollection>> LightSkyBlue
     packageStyle rectangle
 }
-package "TechnologyApplied.1.0.0 Entity" <<rectangle>>
+package "WellTechnologyApplied.1.0.0 Entity" <<rectangle>>
 {
 abstract class "Abstraction of ReferenceType" <<ReferenceType>>
-"Abstraction of ReferenceType" <|-- "TechnologyApplied"
-class "TechnologyApplied" <<reference-data>>
-   note top of "TechnologyApplied" : Class evaluated\nin this E-R diagram
+"Abstraction of ReferenceType" <|-- "WellTechnologyApplied"
+class "WellTechnologyApplied" <<reference-data>>
+   note top of "WellTechnologyApplied" : Class evaluated\nin this E-R diagram
    abstract class "AbstractReferenceType" <<abstract>>
    abstract class "AbstractAliasNames" <<abstract>>
    class "StandardsOrganisation" <<reference-data>>
@@ -102,7 +102,7 @@ class "TechnologyApplied" <<reference-data>>
    "Prospect" *-- "*" "AbstractAliasNames" : "ProspectNameAliases[]"
    "Organisation" *-- "*" "AbstractAliasNames" : "OrganisationNameAliases[]"
    "Organisation" --> "1" "Organisation" : "ParentOrganisationID"
-   "TechnologyApplied" *-- "1" "AbstractReferenceType" : "allOf"
+   "WellTechnologyApplied" *-- "1" "AbstractReferenceType" : "allOf"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>

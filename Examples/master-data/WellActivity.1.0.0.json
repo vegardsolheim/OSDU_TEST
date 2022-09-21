@@ -258,7 +258,7 @@
     "EstimatedDuration": 12345.6,
     "WellheadConnection": "namespace:reference-data--WellheadConnection:4g_acme:",
     "TechnologyApplied": [
-      "namespace:reference-data--TechnologyApplied:rotary_kelly_driven:"
+      "namespace:reference-data--WellTechnologyApplied:rotary_kelly_driven:"
     ],
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",

@@ -216,7 +216,7 @@
     "EstimatedDuration": 12345.6,
     "WellheadConnection": "partition-id:reference-data--WellheadConnection:SomeUniqueWellheadConnectionID:",
     "TechnologyApplied": [
-      "partition-id:reference-data--TechnologyApplied:SomeUniqueTechnologyAppliedID:"
+      "partition-id:reference-data--WellTechnologyApplied:SomeUniqueTechnologyAppliedID:"
     ],
     "StartDateTime": "2020-02-13T09:13:15.55Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",

@@ -252,8 +252,8 @@ class "WellActivity" <<master-data>>
    "Wellbore" --> "1" "WellStatusSummary" : "StatusSummaryID"
    class "WellheadConnection" <<reference-data>>
    "WellActivity" --> "1" "WellheadConnection" : "WellheadConnection"
-   class "TechnologyApplied" <<reference-data>>
-   "WellActivity" --> "*" "TechnologyApplied" : "TechnologyApplied[]"
+   class "WellTechnologyApplied" <<reference-data>>
+   "WellActivity" --> "*" "WellTechnologyApplied" : "TechnologyApplied[]"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
