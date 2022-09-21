@@ -26,11 +26,18 @@ Seismic3DInterpretationSet are required.
 
 Detailed information in the [individual migration page](Activity.1.0.0.md).
 
-# ConnectedSourceRegistryEntry:1.1.0
+# ConnectedSource/External Data Sources (EDS)
 
-ConnectedSourceRegistryEntry:1.1.0 introduces `data.SmtpSchemes[]` for a "_List of SMTP Server schemes available for use in mailing
-the detailed eds's report_" and a `data.AirflowStableAPIUrl` specification. Details are listed
-in [the individual migration page](ConnectedSourceRegistryEntry.1.0.0.md).
+## ConnectedSourceRegistryEntry:1.1.0
+
+ConnectedSourceRegistryEntry:1.1.0 introduces `data.SmtpSchemes[]` for a "_List of SMTP Server schemes available for use
+in mailing the detailed eds's report_" and a `data.AirflowStableAPIUrl` specification. The `ClientID` is deprecated in favor
+of `ClientIDKeyName`. The temporary storage `ReferenceValueMappings` is added as object without search support. Details
+are listed in [the individual migration page](ConnectedSourceRegistryEntry.1.0.0.md).
+
+## ConnectedSourceDataJob:1.1.0
+
+[ConnectedSourceDataJob:1.1.0](ConnectedSourceDataJob.1.0.0.md) only introduces optional new properties; no migration required.
 
 # SeismicTraceData:1.3.0
 

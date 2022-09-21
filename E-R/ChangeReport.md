@@ -882,9 +882,13 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 3. **External Data Sources, also known as Connected Data Sources**<br>
     * The [`osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0`](./master-data/ConnectedSourceRegistryEntry.1.1.0.md) 
       is augmented to contain `SmtpSchemes[]` for the
-      email notifications and `AirflowStableAPIUrl`.
+      email notifications and `AirflowStableAPIUrl`. The `ClientID` is deprecated in favor of `ClientIDKeyName`.
+      The temporary storage `ReferenceValueMappings` is added as object without search support.  
         * [Documentation](./master-data/ConnectedSourceRegistryEntry.1.1.0.md)
         * [Migration guide](../Guides/MigrationGuides/M14/ConnectedSourceRegistryEntry.1.0.0.md).
+    * The [`osdu:wks:master-data--ConnectedSourceDataJob:1.1.0`](./master-data/ConnectedSourceDataJob.1.1.0.md)  is 
+      augmented with a temporary list of `FailedRecords[]` capturing the record ids, which failed synchronization. This 
+      list may be kept externally in future releases. No [migration](../Guides/MigrationGuides/M14/ConnectedSourceDataJob.1.0.0.md) required.
 4. **RockSampleAnalysis Enhancements**<br>
    M14 extends support to cover GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. This
    introduces a new version of
@@ -906,10 +910,10 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
      work-product-component--RockSampleAnalysis. Examples are RoutineCoreAnalysis, GrainSizeAnalysis. Using these values
      it will be possible to query for RockSampleAnalysis records containing a specific kind of analysis. This list is
      fixed and governed by OSDU._
-4. **Seismic Domain**
+5. **Seismic Domain**
    * Improved interoperability by new FIXED governance reference value type and list:
      1. [SeismicPhase](./reference-data/SeismicPhase.1.0.0.md), and
      2. [SeismicPolarity](./reference-data/SeismicPolarity.1.0.0.md), which are used by a revised
      3. [osdu:wks:work-product-component--SeismicTraceData:1.3.0](./work-product-component/SeismicTraceData.1.3.0.md) with new reference value relationships. [Migration details here](../Guides/MigrationGuides/M14/SeismicTraceData.1.2.0.md).
    * Additional two reference values for [SeismicTraceSortOrder](./reference-data/SeismicTraceSortOrder.1.0.0.md) to support Crossline and Inline sort order for completeness.
-5. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+6. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
