@@ -43,14 +43,14 @@ The illustration below shows a typical Operations Report that could be generated
  
 <details>
 
-<summary markdown="span"><code>WellActivityType</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityType</code> = Workover JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityType)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "WellActivityType": "partition-id:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:"
+    "WellActivityType": "partition-id:reference-data--WellActivityType:Workover:"
   }
 }
 ```
@@ -58,14 +58,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellActivityDescription</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellActivityDescription</code> = Tubing Repair JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellActivityDescription)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "WellActivityDescription": "Example Well Activity Description"
+    "WellActivityDescription": "Tubing Repair"
   }
 }
 ```
@@ -81,7 +81,7 @@ The illustration below shows a typical Operations Report that could be generated
 {
   "data": {
     "WellActivityObjective": [
-      "Example WellActivityObjective"
+      "To eliminate the sustained high production casing pressure in GSK by setting a plug in GSK that will isolate the leak point in the tubing."
     ]
   }
 }
@@ -90,29 +90,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>EstimatedDuration</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.EstimatedDuration)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "EstimatedDuration": 12345.6
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>WellheadConnection</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellheadConnection</code> = H4 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellheadConnection)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "WellheadConnection": "partition-id:reference-data--WellheadConnection:SomeUniqueWellheadConnectionID:"
+    "WellheadConnection": "partition-id:reference-data--WellheadConnection:H4:"
   }
 }
 ```
@@ -120,31 +105,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>TechnologyApplied</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.TechnologyApplied)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "TechnologyApplied": [
-      "partition-id:reference-data--WellTechnologyApplied:SomeUniqueTechnologyAppliedID:"
-    ]
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>StartDateTime</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StartDateTime</code> = 2022-01-22T06:00:00.00Z JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StartDateTime)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StartDateTime": "2020-02-13T09:13:15.55Z"
+    "StartDateTime": "2022-01-22T06:00:00.00Z"
   }
 }
 ```
@@ -152,59 +120,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>EndDateTime</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.EndDateTime)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "EndDateTime": "2020-02-13T09:13:15.55Z"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>DataQCName</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.DataQCName)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "DataQCName": "2020-02-13T09:13:15.55Z"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>DataQCDate</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.DataQCDate)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "DataQCDate": "2020-02-13T09:13:15.55Z"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>OffProductionDateTime</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>OffProductionDateTime</code> = 2022-01-22T12:00:00.00Z JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.OffProductionDateTime)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "OffProductionDateTime": "2020-02-13T09:13:15.55Z"
+    "OffProductionDateTime": "2022-01-22T12:00:00.00Z"
   }
 }
 ```
@@ -212,67 +135,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>OnProductionDateTime</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.OnProductionDateTime)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "OnProductionDateTime": "2020-02-13T09:13:15.55Z"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>IsPerformanceBenchmarkSubmitted</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.IsPerformanceBenchmarkSubmitted)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "IsPerformanceBenchmarkSubmitted": true
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>PerformanceBenchmarkSubmitter</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.PerformanceBenchmarkSubmitter)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "PerformanceBenchmarkSubmitter": "Example Performance Benchmark Submitter"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>PerformanceBenchmarkSubmittedDate</code> = JSON Schema Fragment Example</summary>
-
-<OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.PerformanceBenchmarkSubmittedDate)</OsduImportJSON>
-
-```json
-{
-  "data": {
-    "PerformanceBenchmarkSubmittedDate": "2020-02-13T09:13:15.55Z"
-  }
-}
-```
-</details>
-
-<details>
-
-<summary markdown="span"><code>Comments</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Comments</code> = Example Comments JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.Comments)</OsduImportJSON>
 
@@ -287,14 +150,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompany</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompany</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StewardingCompany)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompany": "Example Stewarding Company"
+    "StewardingCompany": "DC"
   }
 }
 ```
@@ -302,14 +165,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>StewardingCompanyTeam</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>StewardingCompanyTeam</code> = KMM JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.StewardingCompanyTeam)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "StewardingCompanyTeam": "Example Stewarding Company Team"
+    "StewardingCompanyTeam": "KMM"
   }
 }
 ```
@@ -317,14 +180,14 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>Customer</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>Customer</code> = DC JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.Customer)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "Customer": "Example Customer"
+    "Customer": "DC"
   }
 }
 ```
