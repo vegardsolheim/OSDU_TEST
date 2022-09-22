@@ -133,7 +133,7 @@
 * [GeometricTargetSet.1.0.0](master-data/GeometricTargetSet.1.0.0.md) &mdash; _Targets (in the geometrical point of view) for a drilling plan_
 * [GeoPoliticalEntity.1.0.0](master-data/GeoPoliticalEntity.1.0.0.md) &mdash; _A named geographical area which is defined and administered by an official entity._
 * [HoleSection.1.0.0](master-data/HoleSection.1.0.0.md) &mdash; _A section of a wellbore of a constant diameter_
-* [IsolatedInterval.1.0.0](master-data/IsolatedInterval.1.0.0.md) &mdash; _An isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
+* [IsolatedInterval.1.0.0](master-data/IsolatedInterval.1.0.0.md) &mdash; _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._
 * [ModelFeature.1.0.0](master-data/ModelFeature.1.0.0.md) &mdash; _A ModelFeature is an explicit description of the relationships between geologic features such as rock volume features (e.g. stratigraphic units, geobodies, phase unit) and boundary features (e.g., genetic, tectonic, and fluid boundaries)._
 * [OperationsReport.1.0.0](master-data/OperationsReport.1.0.0.md) &mdash; _Information about a series of drilling activities._
 * [Organisation.1.1.0](master-data/Organisation.1.1.0.md) &mdash; _A legal or administrative body, institution, or company, or any of its divisions._
@@ -161,7 +161,7 @@
 * [WellBarrierElementTest.1.0.0](master-data/WellBarrierElementTest.1.0.0.md) &mdash; _Describes a complete sequence to test for the Well Integrity_
 * [Wellbore.1.1.1](master-data/Wellbore.1.1.1.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 * [WellboreArchitecture.1.0.0](master-data/WellboreArchitecture.1.0.0.md) &mdash; _Describes the physical structures for a borehole_
-* [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type._
+* [WellboreOpening.1.0.0](master-data/WellboreOpening.1.0.0.md) &mdash; _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._
 * [WellPlanningWell.1.0.0](master-data/WellPlanningWell.1.0.0.md) &mdash; _Information about a single well. A well is a unique surface location from which wellbores are drilled into the Earth for the purpose of either (1) finding or producing underground resources; or (2) providing services related to the production of underground resources._
 * [WellPlanningWellbore.1.0.0](master-data/WellPlanningWellbore.1.0.0.md) &mdash; _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._
 
@@ -413,7 +413,7 @@
 * [WeatherType.1.0.0](reference-data/WeatherType.1.0.0.md) &mdash; _Type of weather observed during the operations reporting period_
 * [WellActivityPhaseType.1.0.0](reference-data/WellActivityPhaseType.1.0.0.md) &mdash; _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_
 * [WellActivityProgramType.1.0.0](reference-data/WellActivityProgramType.1.0.0.md) &mdash; _Type of well activity program. Can be "Primary" or "Contingency"_
-* [WellboreOpeningStateType.1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) &mdash; _Wellbore Opening State Type describes a major phase that is significant to regulators and/or business stakeholders._
+* [WellboreOpeningStateType.1.0.0](reference-data/WellboreOpeningStateType.1.0.0.md) &mdash; _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._
 * [WellboreTrajectoryType.1.0.0](reference-data/WellboreTrajectoryType.1.0.0.md) &mdash; _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._
 * [WellBusinessIntention.1.0.0](reference-data/WellBusinessIntention.1.0.0.md) &mdash; _Business Intention [Well Business Intention] is the general purpose for which resources are approved for drilling a new well or subsequent wellbore(s)._
 * [WellBusinessIntentionOutcome.1.0.0](reference-data/WellBusinessIntentionOutcome.1.0.0.md) &mdash; _Outcome [Well Business Intention Outcome] is the result of attempting to accomplish the Business Intention [Well Business Intention]._

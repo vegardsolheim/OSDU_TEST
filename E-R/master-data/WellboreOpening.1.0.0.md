@@ -4,7 +4,7 @@
 [[_TOC_]]
 
 # WellboreOpening [Status: Accepted]
-A measured depth range within a Wellbore that is intended to put the Wellbore in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreContactIntervals ranges are always stratigraphically aligned, regardless of type.
+A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--WellboreOpening:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU

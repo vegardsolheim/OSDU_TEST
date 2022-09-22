@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0",
   "title": "WellboreOpeningStateType",
-  "description": "Wellbore Opening State Type describes a major phase that is significant to regulators and/or business stakeholders.",
+  "description": "Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed.",
   "type": "object",
   "properties": {
     "id": {
