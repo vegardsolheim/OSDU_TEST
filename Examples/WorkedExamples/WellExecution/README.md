@@ -35,7 +35,7 @@ The illustration below shows a typical Operations Report that could be generated
 ```json
 {
   "data": {
-    "WellID": "partition-id:master-data--Well:SomeUniqueWellID:"
+    "WellID": "partition-id:master-data--Well:MN_ABC_2:"
   }
 }
 ```
