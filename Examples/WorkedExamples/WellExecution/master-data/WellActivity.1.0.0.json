@@ -207,30 +207,30 @@
         "ProjectStateTypeID": "partition-id:reference-data--ProjectStateType:Prop:"
       }
     ],
-    "WellID": "partition-id:master-data--Well:SomeUniqueWellID:",
-    "WellActivityType": "partition-id:reference-data--WellActivityType:SomeUniqueWellActivityTypeID:",
-    "WellActivityDescription": "Example Well Activity Description",
+    "WellID": "partition-id:master-data--Well:MN_ABC_2:",
+    "WellActivityType": "partition-id:reference-data--WellActivityType:Workover:",
+    "WellActivityDescription": "Tubing Repair",
     "WellActivityObjective": [
-      "Example WellActivityObjective"
+      "To eliminate the sustained high production casing pressure in GSK by setting a plug in GSK that will isolate the leak point in the tubing."
     ],
     "EstimatedDuration": 12345.6,
-    "WellheadConnection": "partition-id:reference-data--WellheadConnection:SomeUniqueWellheadConnectionID:",
+    "WellheadConnection": "partition-id:reference-data--WellheadConnection:H4:",
     "TechnologyApplied": [
       "partition-id:reference-data--WellTechnologyApplied:SomeUniqueTechnologyAppliedID:"
     ],
-    "StartDateTime": "2020-02-13T09:13:15.55Z",
+    "StartDateTime": "2022-01-22T06:00:00.00Z",
     "EndDateTime": "2020-02-13T09:13:15.55Z",
     "DataQCName": "2020-02-13T09:13:15.55Z",
     "DataQCDate": "2020-02-13T09:13:15.55Z",
-    "OffProductionDateTime": "2020-02-13T09:13:15.55Z",
+    "OffProductionDateTime": "2022-01-22T12:00:00.00Z",
     "OnProductionDateTime": "2020-02-13T09:13:15.55Z",
     "IsPerformanceBenchmarkSubmitted": true,
     "PerformanceBenchmarkSubmitter": "Example Performance Benchmark Submitter",
     "PerformanceBenchmarkSubmittedDate": "2020-02-13T09:13:15.55Z",
     "Comments": "Example Comments",
-    "StewardingCompany": "Example Stewarding Company",
-    "StewardingCompanyTeam": "Example Stewarding Company Team",
-    "Customer": "Example Customer",
+    "StewardingCompany": "DC",
+    "StewardingCompanyTeam": "KMM",
+    "Customer": "DC",
     "ExtensionProperties": {}
   }
 }
