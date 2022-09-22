@@ -28,7 +28,7 @@ The illustration below shows a typical Operations Report that could be generated
 
 <details>
 
-<summary markdown="span"><code>WellID</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>WellID</code> = MN_ABC_2 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[WellActivity:1.0.0 JSON, Full](master-data/WellActivity.1.0.0.json#only.data.WellID)</OsduImportJSON>
 
