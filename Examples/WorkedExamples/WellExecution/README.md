@@ -392,14 +392,14 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>ReportNumber</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>ReportNumber</code> = 12 JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportNumber)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "ReportNumber": "Example Report Number"
+    "ReportNumber": "12"
   }
 }
 ```
@@ -408,14 +408,14 @@ than being stored in the Operations Report directly.
 
 <details>
 
-<summary markdown="span"><code>ReportDescription</code> = JSON Schema Fragment Example</summary>
+<summary markdown="span"><code>ReportDescription</code> = Well Servicing Workover JSON Schema Fragment Example</summary>
 
 <OsduImportJSON>[OperationsReport:1.1.0 JSON, Full](master-data/OperationsReport.1.1.0.json#only.data.ReportDescription)</OsduImportJSON>
 
 ```json
 {
   "data": {
-    "ReportDescription": "Example Report Description"
+    "ReportDescription": "Well Servicing Workover"
   }
 }
 ```
