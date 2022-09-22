@@ -857,16 +857,6 @@
                     "x-osdu-attribution-publication": "The OSDU Data Platform",
                     "x-osdu-attribution-revision": "evergreen"
                   },
-                  "Duration": {
-                    "type": "string",
-                    "title": "Duration",
-                    "description": "DEPRECATED: Transform the string value to a number and assign it to ActualDuration (assign the actual unit in meta[]). The activity duration (commonly in hours).",
-                    "format": "date-time",
-                    "x-osdu-frame-of-reference": "DateTime",
-                    "x-osdu-attribution-authority": "The Open Group",
-                    "x-osdu-attribution-publication": "The OSDU Data Platform",
-                    "x-osdu-attribution-revision": "evergreen"
-                  },
                   "ActualDuration": {
                     "type": "number",
                     "title": "Actual Duration",
@@ -1945,7 +1935,7 @@
             "CustomerId": {
               "type": "string",
               "title": "Customer ID",
-              "description": "DEPRECATED: Reference to the Organisation that represents the Customer. With 1.1.0 or higher, please move this value to the associated Well Activity record (data.WellActivityID), i.e. data.Customer.",
+              "description": "DEPRECATED: Reference to the Organisation that represents the Customer. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.Customer value in the Well Activity record (via data.WellActivityID).",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -1960,7 +1950,7 @@
             "StewardingCompanyID": {
               "type": "string",
               "title": "Stewarding Company ID",
-              "description": "DEPRECATED: Reference to the Organisation that represents the Stewarding Company. With 1.1.0 or higher, please move this value to the associated Well Activity record (data.WellActivityID), i.e. data.StewardingCompany.",
+              "description": "DEPRECATED: Reference to the Organisation that represents the StewardingCompany. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.StewardingCompany value in the Well Activity record.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -1975,7 +1965,7 @@
             "StewardingCompanyTeamID": {
               "type": "string",
               "title": "Stewarding Company Team ID",
-              "description": "DEPRECATED: Reference to the Organisation that represents the Stewarding Company Team. With 1.1.0 or higher, please move this value to the associated Well Activity record (data.WellActivityID), i.e. data.StewardingCompanyTeam.",
+              "description": "DEPRECATED: Reference to the Organisation that represents the StewardingCompanyTeam. With 1.1.0 or higher, please obtain the Organisation's data.Name and set it as data.StewardingCompanyTeam value in the Well Activity record.",
               "x-osdu-attribution-authority": "The Open Group",
               "x-osdu-attribution-publication": "The OSDU Data Platform",
               "x-osdu-attribution-revision": "evergreen",
@@ -3741,7 +3731,7 @@
             "Forecast24Hr": {
               "type": "string",
               "title": "Next 24hr Activity Forecast",
-              "description": "DEPRECATED: Forecast of activities for the next 24 hrs.",
+              "description": "DEPRECATED: Forecast of activities for the next 24 hrs. This is a redundant property given the data.StatusInfo[].Forecast24Hr. Consolidate in StatusInfo.",
               "x-osdu-attribution-authority": "Energistics",
               "x-osdu-attribution-publication": "WITSML",
               "x-osdu-attribution-revision": "1.0.0"
