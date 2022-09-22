@@ -205,7 +205,7 @@ The governance mode is OPEN, [WellboreOpeningStateType.1.0.0.json manifest](../.
 
 ---
 
-# Well Execution
+# Well Planning and Execution
 
 New reference value catalogs:
 
