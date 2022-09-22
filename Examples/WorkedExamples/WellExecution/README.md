@@ -520,7 +520,7 @@ than being stored in the Operations Report directly.
 ```json
 {
   "data": {
-    "WellActivityID": "partition-id:master-data--WellActivity:SomeUniqueWellActivityID:"
+    "WellActivityID": "partition-id:master-data--WellActivity:GlobalUniqueID1234.1:"
   }
 }
 ```
