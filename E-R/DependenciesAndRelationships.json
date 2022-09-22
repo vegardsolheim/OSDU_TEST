@@ -8835,6 +8835,98 @@
       }
     ]
   },
+  "IsolatedInterval.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacility.1.0.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "IsolatedInterval",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--IsolatedInterval:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "IsolatedIntervalID",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "IsolatedIntervalTypeID",
+        "targetEntity": "IsolatedIntervalType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "IsolatedIntervalBases[].WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreOpeningIDs[]",
+        "targetEntity": "WellboreOpening",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "IsolatedIntervalType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "IsolatedIntervalType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--IsolatedIntervalType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "KDirectionType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -12382,6 +12474,24 @@
       }
     ]
   },
+  "Reservoir.0.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0"
+    ],
+    "entity_name": "Reservoir",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Reservoir:0.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "ReservoirCompartmentInterpretation.1.0.0": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
@@ -12487,6 +12597,31 @@
         "name": "BoundaryIDs[]",
         "targetEntity": "GeobodyBoundaryInterpretation",
         "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ]
+  },
+  "ReservoirSegment.0.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0"
+    ],
+    "entity_name": "ReservoirSegment",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ReservoirSegment:0.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ReservoirID",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
         "type": "relation"
       }
     ]
@@ -21069,6 +21204,97 @@
       }
     ],
     "superseded_by_latest": "WellboreMarkerSet.1.2.1"
+  },
+  "WellboreOpening.1.0.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "WellboreOpening",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--WellboreOpening:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "Wellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "WellboreOpeningStates[].WellboreOpeningStateTypeID",
+        "targetEntity": "WellboreOpeningStateType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurement",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "PerforationIntervalID",
+        "targetEntity": "PerforationInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "IsolatedIntervalIDs[]",
+        "targetEntity": "IsolatedInterval",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReservoirIDs[]",
+        "targetEntity": "Reservoir",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "ReservoirSegmentIDs[]",
+        "targetEntity": "ReservoirSegment",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ]
+  },
+  "WellboreOpeningStateType.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "WellboreOpeningStateType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--WellboreOpeningStateType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
   },
   "WellboreTrajectory.1.0.0": {
     "dependencies": [
