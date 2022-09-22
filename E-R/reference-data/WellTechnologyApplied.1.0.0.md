@@ -97,19 +97,19 @@ Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
 
 # Reference Values for WellTechnologyApplied.1.0.0
 
-* Status: Authoring
+* Status: Published
 * Governance: OPEN
 * The table below shows all 6 values in the reference-values repository's manifest.
 
 
 |`id` with prefix `namespace:reference-data--WellTechnologyApplied:`|Code|Name|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|
-|coil_tubing|coil_tubing|Coil tubing|Coil tubing|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
-|hammer_drilling|hammer_drilling|Hammer drilling|Hammer drilling|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
-|non-rotary_steerable_%28mud_motor%29|non-rotary_steerable_(mud_motor)|Non-rotary steerable (mud motor)|Non-rotary steerable (mud motor)|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
-|rotary_kelly_driven|rotary_kelly_driven|Rotary kelly driven|Rotary kelly driven|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
-|rotary_steerable|rotary_steerable|Rotary steerable|Rotary steerable|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
-|rotary_top_drive_driven|rotary_top_drive_driven|Rotary top drive driven|Rotary top drive driven|Rushmore|Workbook Authoring/WellTechnologyApplied.1.0.0.xlsx; commit SHA 4157bc73.|2022-09-21T17:45:05+02:00|
+|coil_tubing|coil_tubing|Coil tubing|Coil tubing|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|hammer_drilling|hammer_drilling|Hammer drilling|Hammer drilling|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|non-rotary_steerable__mud_motor|non-rotary_steerable__mud_motor|Non-rotary steerable (mud motor)|Non-rotary steerable (mud motor)|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|rotary_kelly_driven|rotary_kelly_driven|Rotary kelly driven|Rotary kelly driven|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|rotary_steerable|rotary_steerable|Rotary steerable|Rotary steerable|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
+|rotary_top_drive_driven|rotary_top_drive_driven|Rotary top drive driven|Rotary top drive driven|Rushmore|Workbook Published/WellTechnologyApplied.1.0.0.xlsx; commit SHA 47d1e1d2.|2022-09-22T09:02:27+02:00|
 
 
  
