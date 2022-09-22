@@ -88,7 +88,7 @@ this phase and the order in which they should be performed.
 
 ```json
 {
- "data": {
+  "data": {
     "ResourceHomeRegionID": "namespace:reference-data--OSDURegion:AWSEastUSA:",
     "ResourceHostRegionIDs": [
       "namespace:reference-data--OSDURegion:AWSEastUSA:"

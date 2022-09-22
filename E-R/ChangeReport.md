@@ -943,9 +943,6 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
        _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for
        monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and
        Squeezed._
-7. **Patch Changes in Well Domain** 
-   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
-   2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
 7. **Well Execution**
    1. New  [`osdu:wks:master-data--WellActivity:1.0.0`](./master-data/WellActivity.1.0.0.md) _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._
    2. Revised [`osdu:wks:master-data--OperationsReport:1.1.0`](./master-data/OperationsReport.1.1.0.md) _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._ [Migration information](../Guides/MigrationGuides/M14/OperationsReport.1.0.0.md).
@@ -954,3 +951,7 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
       1. [`osdu:wks:reference-data--WellActivityType:1.0.0`](./reference-data/WellActivityType.1.0.0.md)
       2. [`osdu:wks:reference-data--WellheadConnection:1.0.0`](./reference-data/WellheadConnection.1.0.0.md)
       3. [`osdu:wks:reference-data--WellTechnologyApplied:1.0.0`](./reference-data/WellTechnologyApplied.1.0.0.md)
+8. **Patch Changes in Well Domain** 
+   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+   2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
+
