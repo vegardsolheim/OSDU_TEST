@@ -401,8 +401,8 @@
     },
     "VersionCreationReason": "Example VersionCreationReason",
     "TechnicalAssuranceTypeID": "partition-id:reference-data--TechnicalAssuranceType:Certified:",
-    "StartDateTime": "2020-02-13T09:13:15.55Z",
-    "EndDateTime": "2020-02-13T09:13:15.55Z",
+    "StartDateTime": "2022-01-22T06:00:00.00Z",
+    "EndDateTime": "2022-02-23T00:00:00.00Z",
     "BitRecord": [
       {
         "NumBit": "Example Identifier",
@@ -438,13 +438,13 @@
     "OperationsActivity": [
       {
         "ActivityID": "Example Activity ID",
-        "StartDateTime": "2020-02-13T09:13:15.55Z",
-        "EndDateTime": "2020-02-13T09:13:15.55Z",
+        "StartDateTime": "2022-01-22T06:00:00.00Z",
+        "EndDateTime": "2022-01-22T08:00:00.00Z",
         "ActualDuration": 12345.6,
         "MeasuredDepth": 12345.6,
         "TVD": 12345.6,
         "Phase": "Example Phase",
-        "ActivityCodeID": "partition-id:reference-data--ActivityCode:root:",
+        "ActivityCodeID": "partition-id:reference-data--ActivityCode:Safetymeeting_wa_sw_cs_cw_wcic:",
         "DetailActivity": "Example Detail Activity",
         "TypeActivityClassID": "partition-id:reference-data--DrillingActivityClassType:planned:",
         "ActivityMDTop": 12345.6,
@@ -454,7 +454,7 @@
         "BitMDTop": 12345.6,
         "BitMDBase": 12345.6,
         "ActivityOutcomeID": "partition-id:reference-data--ActivityOutcome:OK:",
-        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:injury:",
+        "ActivityOutcomeDetailID": "partition-id:reference-data--ActivityOutcomeDetail:success:",
         "OperatorID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "ServiceProviderID": "partition-id:master-data--Organisation:SomeUniqueOrganisationID:",
         "TubularID": "partition-id:work-product-component--TubularAssembly:TubularAssembly-911bb71f-06ab-4deb-8e68-b8c9229dc76b:",
@@ -462,7 +462,7 @@
         "IsProductive": true,
         "IsOffline": true,
         "ItemState": "Example Item State",
-        "Comments": "Example Comments",
+        "Comments": "Morning meetings - GSK morning meeting. Wellwork operations daily call. Watched Surfer safety video.",
         "ProprietaryActivityCode": [
           {
             "Identifier": "Example Identifier",
