@@ -39,7 +39,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Activity-Plan"></a>
 * **Activity Plan**<br>
   (OSDU entity type **ActivityPlan** in group-type master-data) Description: _Information about a series of planned activities._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.1.0.md)
 <a name="Activity-Status"></a>
 * **Activity Status**<br>
   (OSDU entity type **ActivityStatus** in group-type reference-data) Description: _Workflow status for the state of the Activity, e.g., Planned, InProgress, SuccessfullyCompleted and more. This is a OPEN value list. State transitions follow the activity's life cycle._<br>
@@ -1222,8 +1222,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   Operational data is data that is tied to the specific problem being addressed in the Platform or solution. It’s schema, lifecycle, format and footprint match and evolves with the needs of the platform.
 <a name="Operations-Report"></a>
 * **Operations Report**<br>
-  (OSDU entity type **OperationsReport** in group-type master-data) Description: _Information about a series of drilling activities._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.0.0.md)
+  (OSDU entity type **OperationsReport** in group-type master-data) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.1.0.md)
 <a name="Ordering-Criteria-Type"></a>
 * **Ordering Criteria Type**<br>
   (OSDU entity type **OrderingCriteriaType** in group-type reference-data) Description: _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_<br>
@@ -2327,6 +2327,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well**<br>
   (OSDU entity type **Well** in group-type master-data) Description: _The origin of a set of wellbores._<br>
     &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.1.0.md)
+<a name="Well-Activity"></a>
+* **Well Activity**<br>
+  (OSDU entity type **WellActivity** in group-type master-data) Description: _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellActivity](../../E-R/master-data/WellActivity.1.0.0.md)
 <a name="Well-Activity-Phase-Type"></a>
 * **Well Activity Phase Type**<br>
   (OSDU entity type **WellActivityPhaseType** in group-type reference-data) Description: _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_<br>
@@ -2339,6 +2343,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Activity Program Type**<br>
   (OSDU entity type **WellActivityProgramType** in group-type reference-data) Description: _Type of well activity program. Can be "Primary" or "Contingency"_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellActivityProgramType](../../E-R/reference-data/WellActivityProgramType.1.0.0.md)
+<a name="Well-Activity-Type"></a>
+* **Well Activity Type**<br>
+  (OSDU entity type **WellActivityType** in group-type reference-data) Description: _The type of well activity being conducted._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellActivityType](../../E-R/reference-data/WellActivityType.1.0.0.md)
 <a name="Well-Barrier-Element-Test"></a>
 * **Well Barrier Element Test**<br>
   (OSDU entity type **WellBarrierElementTest** in group-type master-data) Description: _Describes a complete sequence to test for the Well Integrity_<br>
@@ -2395,6 +2403,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellStatusSummary](../../E-R/reference-data/WellStatusSummary.1.0.0.md)
+<a name="Well-Technology-Applied"></a>
+* **Well Technology Applied**<br>
+  (OSDU entity type **WellTechnologyApplied** in group-type reference-data) Description: _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellTechnologyApplied](../../E-R/reference-data/WellTechnologyApplied.1.0.0.md)
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. 
@@ -2430,6 +2442,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Trajectory Type**<br>
   (OSDU entity type **WellboreTrajectoryType** in group-type reference-data) Description: _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreTrajectoryType](../../E-R/reference-data/WellboreTrajectoryType.1.0.0.md)
+<a name="Wellhead-Connection"></a>
+* **Wellhead Connection**<br>
+  (OSDU entity type **WellheadConnection** in group-type reference-data) Description: _Current wellhead connection_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellheadConnection](../../E-R/reference-data/WellheadConnection.1.0.0.md)
 <a name="WKE"></a>
 * **WKE**<br>
   An entity which **best** represents that entity type. E.g., A Wellbore that is created by merging the most correct information from various sources available for that Wellbore. A log that is tagged as the best log by a SME. WKE has the same schema as the WKS for that domain data type.<br>

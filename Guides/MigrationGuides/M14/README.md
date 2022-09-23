@@ -47,6 +47,18 @@ The free text properties `data.Phase` and `data.Polarity` have been deprecated i
 
 [RockSampleAnalysis:1.1.0](../../../E-R/work-product-component/RockSampleAnalysis.1.0.0.md) supports additional support for GrainSizeAnalysis in addition to the previously supported RoutineCoreAnalysis. In order to filter search results by analysis type, the migration should consider setting defaults for `data.AnalysisTypeIDs[]`. Details in the migration page [migration page](RockSampleAnalysis.1.0.0.md)
 
+## Well Planning and Execution
+
+### ActivityPlan Corrections 
+
+Some duration properties were incorrectly defined as strings or not properly associate to a frame-of-reference
+context. [Detailed migration instructions](./ActivityPlan.1.0.0.md).
+
+### OperationsReport Corrections 
+
+Some properties migrate to the new [WellActivity](../../../E-R/master-data/WellActivity.1.0.0.md). Similar to
+ActivityPlan, some duration properties were incorrectly defined as strings or not properly associate to a
+frame-of-reference context. [Detailed migration instructions](./OperationsReport.1.0.0.md)
 
 ## Patches in the Well Domain
 
