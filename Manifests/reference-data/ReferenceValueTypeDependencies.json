@@ -282,6 +282,7 @@
     "WeatherType.1.0.0",
     "WellActivityPhaseType.1.0.0",
     "WellActivityProgramType.1.0.0",
+    "WellActivityType.1.0.0",
     "WellBusinessIntention.1.0.0",
     "WellBusinessIntentionOutcome.1.0.0",
     "WellCondition.1.0.0",
@@ -292,8 +293,10 @@
     "WellRole.1.0.0",
     "WellSiteProductType.1.0.0",
     "WellStatusSummary.1.0.0",
+    "WellTechnologyApplied.1.0.0",
     "WellboreOpeningStateType.1.0.0",
     "WellboreTrajectoryType.1.0.0",
+    "WellheadConnection.1.0.0",
     "WordFormatType.1.0.0",
     "WorkflowPersonaType.1.0.0",
     "WorkflowUsageType.1.0.0"
