@@ -50,11 +50,11 @@
       },
       "data": {
         "Name": "In Progress",
-        "Description": "A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Finished, Suspended nor Aborted.",
+        "Description": "A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted.",
         "Code": "InProgress",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.",
-        "CommitDate": "2022-09-21T09:03:43+02:00"
+        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.",
+        "CommitDate": "2022-09-23T08:52:02+02:00"
       }
     },
     {
@@ -86,7 +86,7 @@
       }
     },
     {
-      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Finished",
+      "id": "{{NAMESPACE}}:reference-data--ActivityStatus:Completed",
       "kind": "osdu:wks:reference-data--ActivityStatus:1.0.0",
       "acl": {
         "owners": [
@@ -105,12 +105,12 @@
         ]
       },
       "data": {
-        "Name": "Finished",
-        "Description": "The ongoing (InProgress) activity transitioned into the finished, completed state. This is the final ActivityStatus for a successful completion.",
-        "Code": "Finished",
+        "Name": "Completed",
+        "Description": "The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.",
+        "Code": "Completed",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA c95af075.",
-        "CommitDate": "2022-09-21T09:03:43+02:00"
+        "Source": "Workbook Published/ActivityStatus.1.0.0.xlsx; commit SHA f16e66cd.",
+        "CommitDate": "2022-09-23T08:52:02+02:00"
       }
     },
     {
