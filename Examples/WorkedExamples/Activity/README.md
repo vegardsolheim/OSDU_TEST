@@ -1290,14 +1290,14 @@ activity states with the effective time intervals and potential remarks.
       {
         "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
         "TerminationDateTime": "2020-07-25T14:07:45.00Z",
-        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
+        "ActivityStatusID": "namespace:reference-data--ActivityStatus:Completed:",
         "Remark": "Success"
       }
     ],
     "LastActivityState": {
       "EffectiveDateTime": "2020-07-25T14:07:45.00Z",
       "TerminationDateTime": "2020-07-25T14:07:45.00Z",
-      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Finished:",
+      "ActivityStatusID": "namespace:reference-data--ActivityStatus:Completed:",
       "Remark": "Success"
     }
   }

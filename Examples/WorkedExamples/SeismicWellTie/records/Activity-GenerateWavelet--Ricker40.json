@@ -42,7 +42,7 @@
     "LastActivityState": {
       "EffectiveDateTime": "2021-04-04T09:13:15.55Z",
       "TerminationDateTime": "2021-04-04T09:13:15.55Z",
-      "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Finished:",
+      "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
       "Remark": "Success"
     },
     "Parameters": [
