@@ -36,14 +36,16 @@ deprecated because PPDM thought they belonged to a different activity rather tha
 
 # ActivityStatus
 
-This new reference value list allows the state classification. The reference list is under OSDU's OPEN governance. The
-following new values are defined:
+This new reference value list allows the state classification: _Workflow status for the state of the Activity, e.g.,
+Planned, InProgress, Completed and more. This is a OPEN value list. State transitions follow the activity's life cycle._
+
+The reference list is under OSDU's OPEN governance. The following new values are defined:
 
 | `id`                                                   | Name        | Description                                                                                                                                        |
 |--------------------------------------------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--ActivityStatus:Aborted    | Aborted     | The activity state transitioned from Planned, InProgress or Suspended to an aborted state. The activity is not completed, the final state.         |-|
-| partition-id:reference-data--ActivityStatus:Finished   | Finished    | The ongoing (InProgress) activity transitioned into the finished, completed state. This is the final ActivityStatus for a successful completion.   |-|
-| partition-id:reference-data--ActivityStatus:InProgress | In Progress | A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Finished, Suspended nor Aborted.  |-|
+| partition-id:reference-data--ActivityStatus:Completed  | Completed   | The ongoing (InProgress) activity transitioned into the completed state. This is the final ActivityStatus for a successful completion.             |-|
+| partition-id:reference-data--ActivityStatus:InProgress | In Progress | A Planned or Suspended activity has changed state to InProgress, which means the activity is ongoing but neither Completed, Suspended nor Aborted. |-|
 | partition-id:reference-data--ActivityStatus:Planned    | Planned     | The activity is in planned state, the first of all states in the activity life cycle.                                                              |-|
 | partition-id:reference-data--ActivityStatus:Suspended  | Suspended   | The activity was previously in InProgress state but has been paused temporarily. The next state transition is to InProgress (continue) or Aborted. |-|
 
