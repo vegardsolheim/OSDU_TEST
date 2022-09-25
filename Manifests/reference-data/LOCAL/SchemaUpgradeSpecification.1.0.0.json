@@ -2,6 +2,100 @@
   "kind": "osdu:wks:Manifest:1.0.0",
   "ReferenceData": [
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ActivityPlan:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ActivityPlan:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ActivityPlan:1.0.0 to osdu:wks:master-data--ActivityPlan:1.1.0",
+        "Code": "osdu:wks:master-data--ActivityPlan:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ActivityPlan:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ActivityPlan:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--ActivityPlan:1.0.0",
+        "TargetKind": "osdu:wks:master-data--ActivityPlan:1.1.0",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--ConnectedSourceDataJob:1.0.0 to osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+        "Code": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--ConnectedSourceDataJob:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+        "TargetKind": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -93,6 +187,53 @@
         "TargetKind": "osdu:wks:master-data--FluidsReport:1.1.0",
         "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA c7b28504.",
         "CommitDate": "2022-09-10T13:56:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--OperationsReport:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--OperationsReport:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--OperationsReport:1.0.0 to osdu:wks:master-data--OperationsReport:1.1.0",
+        "Code": "osdu:wks:master-data--OperationsReport:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--OperationsReport:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--OperationsReport:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--OperationsReport:1.0.0",
+        "TargetKind": "osdu:wks:master-data--OperationsReport:1.1.0",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
       }
     },
     {
@@ -264,23 +405,81 @@
         },
         "JoltConfigurations": [
           {
-            "operation": "remove",
-            "spec": {
-              "kind": ""
-            }
-          },
-          {
             "operation": "shift",
             "spec": {
-              "*": "&",
-              "#osdu:wks:master-data--SeismicAcquisitionSurvey:1\\.1\\.0": "kind"
+              "acl": "acl",
+              "data": {
+                "ResourceHomeRegionID": "data.ResourceHomeRegionID",
+                "ResourceHostRegionIDs": "data.ResourceHostRegionIDs",
+                "ResourceCurationStatus": "data.ResourceCurationStatus",
+                "ResourceLifecycleStatus": "data.ResourceLifecycleStatus",
+                "ResourceSecurityClassification": "data.ResourceSecurityClassification",
+                "Source": "data.Source",
+                "ExistenceKind": "data.ExistenceKind",
+                "NameAliases": "data.NameAliases",
+                "GeoContexts": "data.GeoContexts",
+                "SpatialLocation": "data.SpatialLocation",
+                "VersionCreationReason": "data.VersionCreationReason",
+                "TechnicalAssuranceTypeID": "data.TechnicalAssuranceTypeID",
+                "ProjectID": "data.ProjectID",
+                "ProjectName": "data.ProjectName",
+                "Purpose": "data.Purpose",
+                "ProjectBeginDate": "data.ProjectBeginDate",
+                "ProjectEndDate": "data.ProjectEndDate",
+                "FundsAuthorizations": "data.FundsAuthorizations",
+                "ContractIDs": "data.ContractIDs",
+                "Operator": "data.Operator",
+                "Contractors": "data.Contractors",
+                "Personnel": "data.Personnel",
+                "ProjectSpecifications": "data.ProjectSpecifications",
+                "ProjectStates": "data.ProjectStates",
+                "ActivityTemplateID": "data.ActivityTemplateID",
+                "ParentProjectID": "data.ParentProjectID",
+                "Parameters": "data.Parameters",
+                "SeismicGeometryTypeID": "data.SeismicGeometryTypeID",
+                "AcquisitionTypeID": "data.AcquisitionTypeID",
+                "OperatingEnvironmentID": "data.OperatingEnvironmentID",
+                "AreaCalculated": "data.AreaCalculated",
+                "AreaNominal": "data.AreaNominal",
+                "SampleInterval": "data.SampleInterval",
+                "RecordLength": "data.RecordLength",
+                "ShootingAzimuthAngle": "data.ShootingAzimuthAngle",
+                "MinOffsetDistance": "data.MinOffsetDistance",
+                "FoldCount": "data.FoldCount",
+                "ExtensionProperties": "data.ExtensionProperties",
+                "ShotpointIncrementDistance": "data.SourceConfigurations[0].ShotpointSpacing",
+                "EnergySourceTypeID": "data.SourceConfigurations[0].EnergySourceTypeID",
+                "SourceArrayCount": "data.SourceConfigurations[0].SourceArrayCount",
+                "SourceArraySeparationDistance": "data.SourceConfigurations[0].SourceArraySpacing",
+                "CableCount": "data.ReceiverConfigurations[0].CableCount",
+                "CableLength": "data.ReceiverConfigurations[0].CableLength",
+                "CableSpacingDistance": "data.ReceiverConfigurations[0].CableSpacing",
+                "VesselNames": {
+                  "0": "data.SourceConfigurations[0].VesselName"
+                }
+              },
+              "ancestry": "ancestry",
+              "createTime": "createTime",
+              "createUser": "createUser",
+              "id": "id",
+              "kind": {
+                "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": {
+                  "#osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0": "kind"
+                }
+              },
+              "legal": "legal",
+              "modifyTime": "modifyTime",
+              "modifyUser": "modifyUser",
+              "tags": "tags",
+              "version": "version",
+              "meta": "meta"
             }
           }
         ],
         "SourceKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
         "TargetKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
-        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA c7b28504.",
-        "CommitDate": "2022-09-10T13:56:50+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
       }
     },
     {
@@ -516,6 +715,53 @@
         "TargetKind": "osdu:wks:master-data--Wellbore:1.1.0",
         "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA c7b28504.",
         "CommitDate": "2022-09-10T13:56:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:master-data--Wellbore:1.1.1",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:master-data--Wellbore:1.1.1",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:master-data--Wellbore:1.1.0 to osdu:wks:master-data--Wellbore:1.1.1",
+        "Code": "osdu:wks:master-data--Wellbore:1.1.1",
+        "ExpectedResults": {
+          "kind": "osdu:wks:master-data--Wellbore:1.1.1"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:master-data--Wellbore:1\\.1\\.1": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:master-data--Wellbore:1.1.0",
+        "TargetKind": "osdu:wks:master-data--Wellbore:1.1.1",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
       }
     },
     {
@@ -1083,6 +1329,100 @@
       }
     },
     {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:reference-data--VerticalMeasurementType:1.0.1 to osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+        "Code": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+        "ExpectedResults": {
+          "kind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:reference-data--VerticalMeasurementType:1\\.0\\.2": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.1",
+        "TargetKind": "osdu:wks:reference-data--VerticalMeasurementType:1.0.2",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--Activity:1.1.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--Activity:1.1.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--Activity:1.0.0 to osdu:wks:work-product-component--Activity:1.1.0",
+        "Code": "osdu:wks:work-product-component--Activity:1.1.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--Activity:1.1.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--Activity:1\\.1\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:work-product-component--Activity:1.0.0",
+        "TargetKind": "osdu:wks:work-product-component--Activity:1.1.0",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
+      }
+    },
+    {
       "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--DataQuality:1.1.0",
       "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
       "acl": {
@@ -1424,6 +1764,53 @@
         "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
         "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA c7b28504.",
         "CommitDate": "2022-09-10T13:56:50+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--SchemaUpgradeSpecification:osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+      "kind": "osdu:wks:reference-data--SchemaUpgradeSpecification:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+        "Description": "Schema upgrade instructions for Storage records from kind osdu:wks:work-product-component--SeismicTraceData:1.2.0 to osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+        "Code": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+        "ExpectedResults": {
+          "kind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0"
+        },
+        "JoltConfigurations": [
+          {
+            "operation": "remove",
+            "spec": {
+              "kind": ""
+            }
+          },
+          {
+            "operation": "shift",
+            "spec": {
+              "*": "&",
+              "#osdu:wks:work-product-component--SeismicTraceData:1\\.3\\.0": "kind"
+            }
+          }
+        ],
+        "SourceKind": "osdu:wks:work-product-component--SeismicTraceData:1.2.0",
+        "TargetKind": "osdu:wks:work-product-component--SeismicTraceData:1.3.0",
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
+        "CommitDate": "2022-09-25T17:28:43+02:00"
       }
     },
     {
