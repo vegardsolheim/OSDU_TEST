@@ -955,3 +955,8 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
    1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
    2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
 
+
+
+# Snapshot 2022-09-23 (towards M15)
+
+Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
