@@ -4,7 +4,7 @@ from Scripts.Utility import Utility
 from Scripts.Constants import Constants
 from Scripts.Progress import Progress
 from Scripts.EntityDependencies import EntityDependencies
-from Scripts.OsduSchemaComposer import FatalOsduComposerException
+from Scripts.Logger import FatalOsduComposerException
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
