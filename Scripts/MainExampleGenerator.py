@@ -25,7 +25,7 @@ class ExampleGeneratorArguments(object):
         self.q = True
         self.s = True
         self.file = False
-        self.just_initialize = True
+        self.just_initialize = False
 
 
 class MainExampleGenerator(object):
@@ -124,11 +124,12 @@ class MainExampleGenerator(object):
         return cls(arguments)
 
     def validate(self, record_path: str):
+        self.__errors = len(Logger.ERRORS)
         record = Utility.load_json(record_path)
         self.__validate_one_json_record(record)
 
     @property
-    def get_errors(self) -> bool:
+    def had_validation_errors(self) -> bool:
         return len(Logger.ERRORS) > self.__errors
 
     @staticmethod

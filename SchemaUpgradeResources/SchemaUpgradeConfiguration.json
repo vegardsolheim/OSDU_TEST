@@ -1,6 +1,15 @@
 {
+  "osdu:wks:work-product-component--Activity:1.1.0": [
+    "osdu:wks:work-product-component--Activity:1.0.0"
+  ],
+  "osdu:wks:master-data--ActivityPlan:1.1.0": [
+    "osdu:wks:master-data--ActivityPlan:1.0.0"
+  ],
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
+  ],
+  "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0": [
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0"
   ],
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0": [
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0"
@@ -29,6 +38,9 @@
   ],
   "osdu:wks:reference-data--LogCurveType:1.1.0": [
     "osdu:wks:reference-data--LogCurveType:1.0.0"
+  ],
+  "osdu:wks:master-data--OperationsReport:1.1.0": [
+    "osdu:wks:master-data--OperationsReport:1.0.0"
   ],
   "osdu:wks:master-data--Organisation:1.1.0": [
     "osdu:wks:master-data--Organisation:1.0.0"
@@ -120,6 +132,10 @@
   ],
   "osdu:wks:master-data--Wellbore:1.1.0": [
     "osdu:wks:master-data--Wellbore:1.0.0"
+  ],
+  "osdu:wks:master-data--Wellbore:1.1.1": [
+    "osdu:wks:master-data--Wellbore:1.0.0",
+    "osdu:wks:master-data--Wellbore:1.1.0"
   ],
   "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
     "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0"

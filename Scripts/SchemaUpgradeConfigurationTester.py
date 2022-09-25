@@ -1,5 +1,6 @@
 import json
 import os
+import shutil
 import subprocess
 import argparse
 from typing import Union
@@ -9,12 +10,12 @@ from Scripts.Logger import Logger, FatalOsduComposerException
 from Scripts.Utility import Utility
 from Scripts.Progress import Progress
 from Scripts.SchemaUpgradeConfiguration import SchemaUpgradeConfiguration, JoltConfiguration
-from Scripts.MainExampleGenerator import MainExampleGenerator, ExampleGeneratorArguments
+from Scripts.MainExampleGenerator import MainExampleGenerator
 
 
 class SchemaUpgradeConfigurationTester(object):
-    COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
-    TEMP = '_temp'
+    __COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
+    __TEMP = SchemaUpgradeConfiguration.TEMP_PATH_NAME
     __VALIDATOR = None
 
     def __init__(self, entity_version: str):
@@ -30,34 +31,31 @@ class SchemaUpgradeConfigurationTester(object):
                 records = Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
                                              source_entity_version + Constants.JSON_EXTENSION)
                 if records:
-                    record = records[0]
-                    self.__validate_one(entity_version, jolt_configuration, record)
+                    record_path = records[0]
+                    self.__validate_one(entity_version, jolt_configuration, record_path)
 
     @staticmethod
     def reset():
         SchemaUpgradeConfigurationTester.__VALIDATOR = None
 
-    def __validate_one(self, entity_version, jolt_configuration, record):
+    def __validate_one(self, entity_version, jolt_configuration, record_path: str):
         spec_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                 self.TEMP, 'spec.json')
+                                 self.__TEMP, 'spec.json')
         Utility.save_json(jolt_configuration.jolt_operations, spec_path)
-        record = self.__run_tester(spec_path, record)
+        self.__errors = len(Logger.ERRORS)
+        record = self.__run_tester(spec_path, record_path)
         self.__validate_dict(record, jolt_configuration.expected_results)
         if len(Logger.ERRORS) == self.__errors:
-            self.__validate_against_schema(entity_version, record)
-        if len(Logger.ERRORS) == self.__errors:
-            os.remove(spec_path)
+            self.__validate_against_schema(entity_version, record, spec_path)
 
     def __run_tester(self, spec_path: str, record_path: str) -> dict:
-        sep = ';' if os.name == 'nt' else ':'
-        command = self.COMMAND_FMT.format(sep, spec_path, record_path)
-        command = self.COMMAND_FMT.format(spec_path, record_path)
+        # in case we need to include a java classpath, then separator = ';' if os.name == 'nt' else ':'
+        command = self.__COMMAND_FMT.format(spec_path, record_path)
         process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True, stdout=subprocess.PIPE,
                                    stderr=subprocess.PIPE, universal_newlines=True)
         response, errors = process.communicate()
         if errors:
             raise FatalOsduComposerException(f'Schema upgrade failed.\n{errors}')
-
         try:
             record = json.loads(response)
             return record
@@ -85,14 +83,16 @@ class SchemaUpgradeConfigurationTester(object):
         elif isinstance(expected_value, list):
             self.__validate_list(actual_value, expected_value)
 
-    def __validate_against_schema(self, entity_version: str, record: dict):
+    def __validate_against_schema(self, entity_version: str, record: dict, spec_path: str):
         record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                   self.TEMP, f'{entity_version}.test_record{Constants.JSON_EXTENSION}')
+                                   self.__TEMP, f'{entity_version}.test_record{Constants.JSON_EXTENSION}')
         Utility.save_json(record, record_path)
         SchemaUpgradeConfigurationTester.__VALIDATOR.validate(record_path)
-        had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.get_errors
+        had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.had_validation_errors
         if not had_errors:
-            os.remove(record_path)
+            target_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
+                                       self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}')
+            shutil.move(spec_path, target_path)
 
 
 class SchemaUpgradeTester(object):

@@ -123,16 +123,20 @@ class UpgradeSpecCompare(object):
 class SchemaUpgradeConfiguration(object):
     MIGRATION_RESOURCES = 'SchemaUpgradeResources'
     RESOURCE_PATH = os.path.join(Constants.SCHEMA_ROOT, MIGRATION_RESOURCES)
+    TEMP_PATH_NAME = '_temp'
+    TEMP_PATH = os.path.join(RESOURCE_PATH, TEMP_PATH_NAME)
     CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'SchemaUpgradeConfiguration.json')
     READ_ME_FILE = os.path.join(RESOURCE_PATH, 'README.md')
 
-    def __init__(self):
+    def __init__(self, ):
+        self.__incrementer_func = Progress.increment_schema_upgrade
         self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         self.__report_items = {}
         self.__preliminary_configuration = {}
         self.__version_configuration = {}
         self.__nof_configurations = 0
         self.__how_much_to_do()
+        Progress.SCHEMA_UPGRADE_RANGE = 2 * self.__nof_configurations
         self.__create_configuration()
         self.__sort_configuration()
 
@@ -152,7 +156,6 @@ class SchemaUpgradeConfiguration(object):
             if Constants.SUPERSEDED_BY in dep:
                 n += 1
         self.__nof_configurations = n
-        Progress.SCHEMA_UPGRADE_RANGE = 2 * n
 
     def __create_configuration(self):
         for old_version, dep in self.__dependencies.items():
@@ -162,7 +165,7 @@ class SchemaUpgradeConfiguration(object):
                 next_version = dep.get(Constants.SUPERSEDED_BY)
                 self.__append_version(next_version, old_version)
                 self.__set_default_configuration(next_version, old_version)
-                Progress.increment_schema_upgrade()
+                self.__incrementer_func()
 
     def __append_version(self, next_version: str, old_version: str):
         previous_list = self.__preliminary_configuration.get(next_version, [])
@@ -251,9 +254,10 @@ class SchemaUpgradeReferenceCatalog(object):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
         resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
-            if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE:
+            if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE or \
+                    file.startswith(SchemaUpgradeConfiguration.TEMP_PATH):
                 continue
-            resource = JoltConfiguration.from_dict(Utility.load_json(file))
+            resource = JoltConfiguration.from_dict(Utility.load_json(file), file)
             if isinstance(resource, JoltConfiguration):
                 self.__add_one_upgrade_resource(resource)
 
