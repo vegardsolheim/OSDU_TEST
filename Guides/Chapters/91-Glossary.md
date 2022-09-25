@@ -19,7 +19,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Activity"></a>
 * **Activity**<br>
   (OSDU entity type **Activity** in group-type work-product-component) Description: _Instance of a given activity_<br>
-    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [work-product-component--Activity](../../E-R/work-product-component/Activity.1.1.0.md)
 <a name="Activity-Code"></a>
 * **Activity Code**<br>
   (OSDU entity type **ActivityCode** in group-type reference-data) Description: _ActivityCode for Well Construction and Intervention (for L1), Construct well (for L2), Intervene well (for L2), …_<br>
@@ -39,7 +39,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Activity-Plan"></a>
 * **Activity Plan**<br>
   (OSDU entity type **ActivityPlan** in group-type master-data) Description: _Information about a series of planned activities._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ActivityPlan](../../E-R/master-data/ActivityPlan.1.1.0.md)
+<a name="Activity-Status"></a>
+* **Activity Status**<br>
+  (OSDU entity type **ActivityStatus** in group-type reference-data) Description: _Workflow status for the state of the Activity, e.g., Planned, InProgress, Completed and more. This is a OPEN value list. State transitions follow the activity's life cycle._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--ActivityStatus](../../E-R/reference-data/ActivityStatus.1.0.0.md)
 <a name="Activity-Template"></a>
 * **Activity Template**<br>
   (OSDU entity type **ActivityTemplate** in group-type master-data) Description: _Description of one type of activity, e.g., a work-step in a workflow._<br>
@@ -231,7 +235,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="CDS"></a>
 * **CDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Cell-Shape-Type"></a>
 * **Cell Shape Type**<br>
   (OSDU entity type **CellShapeType** in group-type reference-data) Description: _An enumeration of cell shape types based on the RESQML model, i.e. tetrahedral, pyramidal, prism, hexahedral, polyhedral._<br>
@@ -303,11 +307,11 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Connected-Data-Source"></a>
 * **Connected Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Connected-Source-Data-Job"></a>
 * **Connected Source Data Job**<br>
   (OSDU entity type **ConnectedSourceDataJob** in group-type master-data) Description: _Scheduling, data fetch, and ingestion configuration for automated jobs against a registered connected data source._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md)
 <a name="Connected-Source-Generic"></a>
 * **Connected Source Generic**<br>
   (OSDU entity type **ConnectedSource.Generic** in group-type dataset) Description: _The dataset linked to a connected source._<br>
@@ -522,7 +526,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="EDS"></a>
 * **EDS**<br>
   (OSDU Connected Data Source) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="Empire"></a>
 * **Empire**<br>
   (GeoPoliticalEntityType) Area governed by a Empire-like related system. Empire is represented as GeoPoliticalEntityType in OSDU.<br>
@@ -571,7 +575,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="External-Data-Source"></a>
 * **External Data Source**<br>
   (OSDU) OSDU platform support for external, connected data sources.<br>
-    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.0.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--ConnectedSourceDataJob](../../E-R/master-data/ConnectedSourceDataJob.1.1.0.md), [master-data--ConnectedSourceRegistryEntry](../../E-R/master-data/ConnectedSourceRegistryEntry.1.1.0.md), [dataset--ConnectedSource.Generic](../../E-R/dataset/ConnectedSource.Generic.1.0.0.md)
 <a name="External-Unit-Of-Measure"></a>
 * **External Unit Of Measure**<br>
   (OSDU entity type **ExternalUnitOfMeasure** in group-type reference-data) Description: _A unit of measure description belonging to an external system, which is intended to be mapped or related to a platform-standard UnitOfMeasure record. Mappings can be exact or not. This is expressed by he MapStatus. MapStatus:identical means that the external unit reference can be swapped out by the platform standard reference. MapStatus:corrected indicates same concept but differences in the conversion parameters. Data must be treated or re-labeled; the decision can only be taken on a case by case basis. Finally  MapStatus:unsupported means that there is no equivalent platform standard reference. An ExternalUnitOfMeasure record can be seen as an 'alias' for the UnitOfMeasureID it refers to. Adding NameAliases to UnitOfMeasure is, however, not recommended because local overrides may be lost when new OSDU updates are shipped._<br>
@@ -596,7 +600,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -979,6 +983,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Intramontane Wrench Continent-Continent**<br>
   (BasinType) Pullapart (strike slip) basin developed within mountainous collision zone where continental crust is obliquely colliding with another continental plate. Intramontane Wrench Continent-Continent is represented as BasinType in OSDU.<br>
     &rarr; _OSDU types/schemas:_ [AbstractGeoBasinContext](../../E-R/abstract/AbstractGeoBasinContext.1.0.0.md), [master-data--Basin](../../E-R/master-data/Basin.1.0.0.md)
+<a name="Isolated-Interval"></a>
+* **Isolated Interval**<br>
+  (OSDU entity type **IsolatedInterval** in group-type master-data) Description: _A hydraulic/pressure isolated interval in one or more Wellbores that functions to produce or inject fluids. The isolated interval must be capable of isolating a fluid flow for continuous measurement._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--IsolatedInterval](../../E-R/master-data/IsolatedInterval.1.0.0.md)
+<a name="Isolated-Interval-Type"></a>
+* **Isolated Interval Type**<br>
+  (OSDU entity type **IsolatedIntervalType** in group-type reference-data) Description: _The classification of an IsolatedInterval (aka. Completion). Values are CasedHole.FullString, CaseHole.ProductionLiner and OpenHole._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--IsolatedIntervalType](../../E-R/reference-data/IsolatedIntervalType.1.0.0.md)
 
 Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Z](#z) - [Top of Page](#TOC)
 
@@ -1210,8 +1222,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
   Operational data is data that is tied to the specific problem being addressed in the Platform or solution. It’s schema, lifecycle, format and footprint match and evolves with the needs of the platform.
 <a name="Operations-Report"></a>
 * **Operations Report**<br>
-  (OSDU entity type **OperationsReport** in group-type master-data) Description: _Information about a series of drilling activities._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.0.0.md)
+  (OSDU entity type **OperationsReport** in group-type master-data) Description: _A standard report of all drilling, completion or well work events conducted on a well during a given period, usually a 24-hour day._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--OperationsReport](../../E-R/master-data/OperationsReport.1.1.0.md)
 <a name="Ordering-Criteria-Type"></a>
 * **Ordering Criteria Type**<br>
   (OSDU entity type **OrderingCriteriaType** in group-type reference-data) Description: _Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation_<br>
@@ -1595,10 +1607,18 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Representation Type**<br>
   (OSDU entity type **RepresentationType** in group-type reference-data) Description: _The type of a representation, such as, for example, 'PointSet', 'Polyline', 'PolylineSet', 'TriangulatedSurface', etc._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--RepresentationType](../../E-R/reference-data/RepresentationType.1.0.0.md)
+<a name="Reservoir"></a>
+* **Reservoir**<br>
+  (OSDU entity type **Reservoir** in group-type master-data) Description: _Preliminary placeholder for the Reservoir schema._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--Reservoir](../../E-R/master-data/Reservoir.0.0.0.md)
 <a name="Reservoir-Compartment-Interpretation"></a>
 * **Reservoir Compartment Interpretation**<br>
   (OSDU entity type **ReservoirCompartmentInterpretation** in group-type work-product-component) Description: _A portion of a reservoir rock which is differentiated laterally from other portions of the same reservoir stratum. This differentiation could be due to being in a different fault block or a different channel or other stratigraphic or structural aspect. A reservoir compartment may or may not be in contact with other reservoir compartments._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--ReservoirCompartmentInterpretation](../../E-R/work-product-component/ReservoirCompartmentInterpretation.1.0.0.md)
+<a name="Reservoir-Segment"></a>
+* **Reservoir Segment**<br>
+  (OSDU entity type **ReservoirSegment** in group-type master-data) Description: _Preliminary placeholder for the ReservoirSegment schema._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--ReservoirSegment](../../E-R/master-data/ReservoirSegment.0.0.0.md)
 <a name="Resource-Curation-Status"></a>
 * **Resource Curation Status**<br>
   (OSDU entity type **ResourceCurationStatus** in group-type reference-data) Description: _Used to describe the resource curation statuses._<br>
@@ -1938,7 +1958,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A reference value type for Sidewall Cores._<br>
@@ -2307,6 +2327,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well**<br>
   (OSDU entity type **Well** in group-type master-data) Description: _The origin of a set of wellbores._<br>
     &rarr; _OSDU types/schemas:_ [master-data--Well](../../E-R/master-data/Well.1.1.0.md)
+<a name="Well-Activity"></a>
+* **Well Activity**<br>
+  (OSDU entity type **WellActivity** in group-type master-data) Description: _A Well Activity is a operation performed on a well to accomplish a predetermined objective. This may be as short as a few hours in duration, or may last several days, weeks or even months. It will have one or more associated daily Operations Reports, and may have other associated data as well._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellActivity](../../E-R/master-data/WellActivity.1.0.0.md)
 <a name="Well-Activity-Phase-Type"></a>
 * **Well Activity Phase Type**<br>
   (OSDU entity type **WellActivityPhaseType** in group-type reference-data) Description: _Key milestones in a well activity program, usually based on the major sections of the well or non well-related work_<br>
@@ -2319,6 +2343,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Activity Program Type**<br>
   (OSDU entity type **WellActivityProgramType** in group-type reference-data) Description: _Type of well activity program. Can be "Primary" or "Contingency"_<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellActivityProgramType](../../E-R/reference-data/WellActivityProgramType.1.0.0.md)
+<a name="Well-Activity-Type"></a>
+* **Well Activity Type**<br>
+  (OSDU entity type **WellActivityType** in group-type reference-data) Description: _The type of well activity being conducted._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellActivityType](../../E-R/reference-data/WellActivityType.1.0.0.md)
 <a name="Well-Barrier-Element-Test"></a>
 * **Well Barrier Element Test**<br>
   (OSDU entity type **WellBarrierElementTest** in group-type master-data) Description: _Describes a complete sequence to test for the Well Integrity_<br>
@@ -2375,13 +2403,17 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Well Status Summary**<br>
   (OSDU entity type **WellStatusSummary** in group-type reference-data) Description: _Identifies the status of a well component in a way that may combine and-or summarize concepts found in other status facets. For example, a Well Status Summary of Gas Injector Shut-in, which contains commonly desired business information, combines concepts from Product Type, Fluid Direction, and Condition._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellStatusSummary](../../E-R/reference-data/WellStatusSummary.1.0.0.md)
+<a name="Well-Technology-Applied"></a>
+* **Well Technology Applied**<br>
+  (OSDU entity type **WellTechnologyApplied** in group-type reference-data) Description: _Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellTechnologyApplied](../../E-R/reference-data/WellTechnologyApplied.1.0.0.md)
 <a name="Well-known-Schema"></a>
 * **Well-known Schema**<br>
   A standardized schema associated with a 'type' of the data, i.e. `kind` within a data domain. The schema will be most accommodative for that data domain type. It is a schema that is used to understand and/or process data in particular for discovery, exchange and default consumption. Schemas delivered by OSDU Data Definitions all carry the `wks` identifier in the `kind` and are well-known by definition. 
 <a name="Wellbore"></a>
 * **Wellbore**<br>
   (OSDU entity type **Wellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>
@@ -2394,6 +2426,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Marker Set**<br>
   (OSDU entity type **WellboreMarkerSet** in group-type work-product-component) Description: _Wellbore Markers identify the depth in a wellbore, measured below a reference elevation, at which a person or an automated process identifies a noteworthy observation, which is usually a change in the rock that intersects that wellbore. Formation Marker data includes attributes/properties that put these depths in context. Formation Markers are sometimes known as picks or formation tops._<br>
     &rarr; _OSDU types/schemas:_ [work-product-component--WellboreMarkerSet](../../E-R/work-product-component/WellboreMarkerSet.1.2.1.md)
+<a name="Wellbore-Opening"></a>
+* **Wellbore Opening**<br>
+  (OSDU entity type **WellboreOpening** in group-type master-data) Description: _A measured depth range within a Wellbore that is constructed to put the Wellbore annulus in contact with one or more stratigraphic zones for the purpose of injection, production or service. WellboreOpening interval ranges are always stratigraphically aligned, regardless of type._<br>
+    &rarr; _OSDU types/schemas:_ [master-data--WellboreOpening](../../E-R/master-data/WellboreOpening.1.0.0.md)
+<a name="Wellbore-Opening-State-Type"></a>
+* **Wellbore Opening State Type**<br>
+  (OSDU entity type **WellboreOpeningStateType** in group-type reference-data) Description: _Wellbore Opening State Type describes the physical state history of the Wellbore Opening that is significant for monitoring the completion and inform regulators and/or business stakeholders. Values are Open, Closed and Squeezed._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellboreOpeningStateType](../../E-R/reference-data/WellboreOpeningStateType.1.0.0.md)
 <a name="Wellbore-Trajectory"></a>
 * **Wellbore Trajectory**<br>
   (OSDU entity type **WellboreTrajectory** in group-type work-product-component) Description: _Work Product Component describing an individual instance of a wellbore trajectory data object. Also called a deviation survey, wellbore trajectory is data that is used to calculate the position and spatial uncertainty of a planned or actual wellbore in 2-dimensional and 3-dimensional space._<br>
@@ -2402,6 +2442,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Wellbore Trajectory Type**<br>
   (OSDU entity type **WellboreTrajectoryType** in group-type reference-data) Description: _Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geometry of the wellbore relative to the vertical plane. The specific criteria may vary by operator or regulator. The facet value may change if conditions encountered during drilling are not what was planned or permitted._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--WellboreTrajectoryType](../../E-R/reference-data/WellboreTrajectoryType.1.0.0.md)
+<a name="Wellhead-Connection"></a>
+* **Wellhead Connection**<br>
+  (OSDU entity type **WellheadConnection** in group-type reference-data) Description: _Current wellhead connection_<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--WellheadConnection](../../E-R/reference-data/WellheadConnection.1.0.0.md)
 <a name="WKE"></a>
 * **WKE**<br>
   An entity which **best** represents that entity type. E.g., A Wellbore that is created by merging the most correct information from various sources available for that Wellbore. A log that is tagged as the best log by a SME. WKE has the same schema as the WKS for that domain data type.<br>

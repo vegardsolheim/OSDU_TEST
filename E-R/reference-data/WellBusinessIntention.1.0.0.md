@@ -124,6 +124,7 @@ Business Intention [Well Business Intention] is the general purpose for which re
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | BusinessIntentionID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | BusinessIntentionID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | BusinessIntentionID | one |  |
+| Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | BusinessIntentionID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
