@@ -207,6 +207,5 @@ class EsriWktDynamicGenerator(object):
             Logger.log_error_or_warning("No Coordinate Transformation can be found for code:" + code_value)
             return None
 
-
 if __name__ == '__main__':
     EsriWktDynamicGenerator()
