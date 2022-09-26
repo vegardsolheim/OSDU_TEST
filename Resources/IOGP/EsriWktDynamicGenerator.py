@@ -80,7 +80,7 @@ class EsriWktDynamicGenerator(object):
         except json.decoder.JSONDecodeError as err:
             Logger.error_abort('Error decoding JSON {}: {}.'.format(request_url, str(err)))
 
-    # The method is used for checking the accepted projection methods and doing the wkt string conversion from
+    #  The method is used for checking the accepted projection methods and doing the wkt string conversion from
     # ogc to esri format for crs code.
     @staticmethod
     def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str,code_value: str):
@@ -126,8 +126,7 @@ class EsriWktDynamicGenerator(object):
                             esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
                         else:
                             Logger.log_error_or_warning(
-                                'No XY_Plane_Rotation value found for crs code!!! '+code_value)
-                            return
+                                'No XY_Plane_Rotation value found for crs code!!! '+code_value +" for Parameter "+parameter.split(',')[0].replace('[',''))
 
                 # EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
                 # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
@@ -183,10 +182,9 @@ class EsriWktDynamicGenerator(object):
         esri_wkt_output = re.sub('Coordinate_Frame_rotation_geog2D_domain', 'Coordinate_Frame', esri_wkt_output,
                                  flags=re.IGNORECASE)
         esri_wkt_output = re.sub('-Axis', '_Axis', esri_wkt_output, flags=re.IGNORECASE)
-
-        authority_value = ','.join(esri_wkt_output.split(',')[-2:])
-        if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
-            [esri_wkt_output[:-1], authority_value])
+        esri_wkt_output = re.sub('Geographic2D_offsets', 'Geographic_2D_Offset', esri_wkt_output, flags=re.IGNORECASE)
+        esri_wkt_output = re.sub('Latitude offset', 'Latitude_Offset', esri_wkt_output, flags=re.IGNORECASE)
+        esri_wkt_output = re.sub('Longitude offset', 'Longitude_Offset', esri_wkt_output, flags=re.IGNORECASE)
         return esri_wkt_output
 
     @staticmethod
@@ -206,6 +204,7 @@ class EsriWktDynamicGenerator(object):
         else:
             Logger.log_error_or_warning("No Coordinate Transformation can be found for code:" + code_value)
             return None
+
 
 if __name__ == '__main__':
     EsriWktDynamicGenerator()
