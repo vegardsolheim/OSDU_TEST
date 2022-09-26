@@ -17,6 +17,7 @@ class SchemaUpgradeConfigurationTester(object):
     __COMMAND_FMT = 'java -classpath "_jar/json-migration.jar" org.osdu.Migrate {} {}'
     __TEMP = SchemaUpgradeConfiguration.TEMP_PATH_NAME
     __VALIDATOR = None
+    __KEEP_FILES = os.getenv('KEEP_UPGRADE_FILES')
 
     def __init__(self, entity_version: str):
         if SchemaUpgradeConfigurationTester.__VALIDATOR is None:
@@ -46,7 +47,7 @@ class SchemaUpgradeConfigurationTester(object):
         record = self.__run_tester(spec_path, record_path)
         self.__validate_dict(record, jolt_configuration.expected_results)
         if len(Logger.ERRORS) == self.__errors:
-            self.__validate_against_schema(entity_version, record, spec_path)
+            self.__validate_against_schema(entity_version, record, record_path, spec_path)
 
     def __run_tester(self, spec_path: str, record_path: str) -> dict:
         # in case we need to include a java classpath, then separator = ';' if os.name == 'nt' else ':'
@@ -83,16 +84,23 @@ class SchemaUpgradeConfigurationTester(object):
         elif isinstance(expected_value, list):
             self.__validate_list(actual_value, expected_value)
 
-    def __validate_against_schema(self, entity_version: str, record: dict, spec_path: str):
+    def __validate_against_schema(self, entity_version: str, record: dict, source_path: str, spec_path: str):
         record_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
-                                   self.__TEMP, f'{entity_version}.test_record{Constants.JSON_EXTENSION}')
-        Utility.save_json(record, record_path)
+                                   self.__TEMP, f'{entity_version}.upgrade_record{Constants.JSON_EXTENSION}')
+        Utility.save_json(record, record_path, sort_keys=True)
         SchemaUpgradeConfigurationTester.__VALIDATOR.validate(record_path)
         had_errors = SchemaUpgradeConfigurationTester.__VALIDATOR.had_validation_errors
-        if not had_errors:
+        if had_errors or self.__KEEP_FILES is not None:
+            source_record = Utility.load_json(source_path)
+            source_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
+                                       self.__TEMP, f'{entity_version}.source_record{Constants.JSON_EXTENSION}')
+            Utility.save_json(source_record, source_path, sort_keys=True)
             target_path = os.path.join(Constants.SCHEMA_ROOT, SchemaUpgradeConfiguration.MIGRATION_RESOURCES,
                                        self.__TEMP, f'{entity_version}.jolt_spec{Constants.JSON_EXTENSION}')
             shutil.move(spec_path, target_path)
+        else:  # remove the successful files
+            os.remove(spec_path)
+            os.remove(record_path)
 
 
 class SchemaUpgradeTester(object):
