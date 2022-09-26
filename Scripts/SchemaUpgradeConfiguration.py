@@ -126,11 +126,13 @@ class SchemaUpgradeConfiguration(object):
     TEMP_PATH_NAME = '_temp'
     TEMP_PATH = os.path.join(RESOURCE_PATH, TEMP_PATH_NAME)
     CONFIGURATION_FILE = os.path.join(RESOURCE_PATH, 'SchemaUpgradeConfiguration.json')
+    REF_USAGE_FILE = os.path.join(RESOURCE_PATH, 'ReferenceDataUsage.json')
     READ_ME_FILE = os.path.join(RESOURCE_PATH, 'README.md')
 
-    def __init__(self, ):
+    def __init__(self):
         self.__incrementer_func = Progress.increment_schema_upgrade
         self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        ReferenceValueUsage(self.REF_USAGE_FILE)
         self.__report_items = {}
         self.__preliminary_configuration = {}
         self.__version_configuration = {}
@@ -228,6 +230,68 @@ class SchemaUpgradeConfiguration(object):
                  '| Target `kind` | Configuration State |',
                  '|---|---|', *sorted(self.__report_items.values())]
         Utility.save_md(lines, self.READ_ME_FILE)
+
+
+class ReferenceValueUsage(object):
+    def __init__(self, path: str):
+        self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        reference_data_types = self.__find_reference_data_types()
+        reference_data_types_usage = self.__scan_usage(reference_data_types)
+        Utility.save_json(reference_data_types_usage, path, sort_keys=True)
+
+    def __find_reference_data_types(self) -> list:
+        result = []
+        for entity_version, dep in self.__dependencies.items():
+            if et := dep.get(EntityDependencies.ENTITY_NAME):
+                if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE:
+                    if et not in result:
+                        result.append(et)
+        return result
+
+    def __scan_usage(self, reference_data_types: list) -> dict:
+        result = {}
+        for reference_data_type in reference_data_types:
+            all_references = {}
+            result[reference_data_type] = self.__find_all_usages(reference_data_type, all_references, 'data')
+        return result
+
+    def __find_all_usages(self, reference_data_type: str, all_references: dict, prefix: str) -> dict:
+        for entity_version, dep in self.__dependencies.items():
+            if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
+                continue
+            self.__scan_dependencies('', reference_data_type, prefix, dep, all_references)
+        return all_references
+
+    def __scan_dependencies(self, kind: str, reference_data_type: str, prefix: str, dep: dict, all_references: dict):
+        if relations := dep.get('relations'):
+            for relation in relations:
+                if kind == '':
+                    kind = dep.get(Constants.SYS_KIND)
+                name = relation.get(Constants.NAME)
+                typ = relation.get(Constants.TYPE)
+                if typ == 'relation' and \
+                        relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        relation.get('targetEntity', '') == reference_data_type and kind and name:
+                    usages = all_references.get(kind, [])
+                    value = f'{prefix}.{name}'
+                    if value not in usages:
+                        usages.append(value)
+                    all_references[kind] = usages
+                elif typ == 'composition':
+                    n_prefix = prefix if (
+                                name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
+                        else f'{prefix}.{name}'
+                    self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix, relation,
+                                                            all_references)
+
+    def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
+                                           relation: dict, all_references: dict):
+        abstract_et = relation.get('targetEntity', '')
+        if other_def := self.__dependencies.get(abstract_et):
+            name = other_def.get(Constants.NAME)
+            n_prefix = prefix if (name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
+                else f'{prefix}.{name}'
+            self.__scan_dependencies(kind, reference_data_type, n_prefix, other_def, all_references)
 
 
 class SchemaUpgradeReferenceCatalog(object):
@@ -331,4 +395,4 @@ class SchemaUpgradeReferenceCatalog(object):
 
 if __name__ == '__main__':
     SchemaUpgradeConfiguration().save()
-    SchemaUpgradeReferenceCatalog()
+    # SchemaUpgradeReferenceCatalog()
