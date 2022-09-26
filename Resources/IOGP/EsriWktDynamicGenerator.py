@@ -80,7 +80,7 @@ class EsriWktDynamicGenerator(object):
         except json.decoder.JSONDecodeError as err:
             Logger.error_abort('Error decoding JSON {}: {}.'.format(request_url, str(err)))
 
-    #  The method is used for checking the accepted projection methods and doing the wkt string conversion from
+    # The method is used for checking the accepted projection methods and doing the wkt string conversion from
     # ogc to esri format for crs code.
     @staticmethod
     def generate_esri_wkt_formatted_output_crs(ogc_wkt_output: str,code_value: str):
