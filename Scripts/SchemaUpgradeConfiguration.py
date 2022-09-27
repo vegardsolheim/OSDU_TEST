@@ -1,4 +1,5 @@
 import os
+import pathlib
 from typing import Union
 from Scripts.Utility import Utility
 from Scripts.Constants import Constants
@@ -216,7 +217,7 @@ class SchemaUpgradeConfiguration(object):
             existing = Utility.load_json(configuration_path)
             if existing != new_configuration:
                 status = '**Customized**'
-        rel_path = Utility.get_relative_path(configuration_path, self.RESOURCE_PATH)
+        rel_path = pathlib.Path(Utility.get_relative_path(configuration_path, self.RESOURCE_PATH)).as_posix()
         self.__report_items[kind] = '|'.join(['', f'[{kind}]({rel_path})', status, ''])
 
     def __save_report(self):
