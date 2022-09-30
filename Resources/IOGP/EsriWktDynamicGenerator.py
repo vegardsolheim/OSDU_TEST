@@ -117,17 +117,23 @@ class EsriWktDynamicGenerator(object):
                     esri_wkt_output = re.sub('Hotine_Oblique_Mercator_Azimuth_Center',
                                              'Rectified_Skew_Orthomorphic_Center',
                                              esri_wkt_output, flags=re.IGNORECASE)
+                    check_xy_rotation_param = 0
                     ogc_parameters = ogc_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
                     for parameter in ogc_parameters:
                         if EsriWktDynamicGenerator.ANGLE_FROM_RECTIFIED_TO_SKEW_GRID in parameter:
+                            check_xy_rotation_param += 1
                             xy_plain_rotation_parameter = parameter.split(',')[1]
                             esri_wkt_output = esri_wkt_output.split(EsriWktDynamicGenerator.PARAMETER)
                             esri_wkt_output.insert(-3, '["XY_Plane_Rotation",{}], '.format(xy_plain_rotation_parameter))
                             esri_wkt_output = EsriWktDynamicGenerator.PARAMETER.join(esri_wkt_output)
-                        else:
-                            Logger.log_error_or_warning(
-                                'No XY_Plane_Rotation value found for crs code!!! '+code_value)
-                            return
+                    if check_xy_rotation_param == 1:
+                        Logger.log_error_or_warning('Successfull change method '
+                                                    'Hotine_Oblique_Mercator_Azimuth_Center to '
+                                                    'Rectified_Skew_Orthomorphic_Center')
+                    else:
+                        Logger.log_error_or_warning('Something went wrong changing method '
+                                                    'Hotine_Oblique_Mercator_Azimuth_Center to '
+                                                    'Rectified_Skew_Orthomorphic_Center for CODE ' + code_value)
 
                 # EPSG method 'Lambert_Conformal_Conic (1SP)' has 5 parameters.
                 # It gets translated by pyproj to 'Lambert_Conformal_Conic' which has 6 (or 7 overloaded) parameters in
@@ -183,10 +189,7 @@ class EsriWktDynamicGenerator(object):
         esri_wkt_output = re.sub('Coordinate_Frame_rotation_geog2D_domain', 'Coordinate_Frame', esri_wkt_output,
                                  flags=re.IGNORECASE)
         esri_wkt_output = re.sub('-Axis', '_Axis', esri_wkt_output, flags=re.IGNORECASE)
-
-        authority_value = ','.join(esri_wkt_output.split(',')[-2:])
-        if EsriWktDynamicGenerator.AUTHORITY in authority_value: esri_wkt_output = ','.join(
-            [esri_wkt_output[:-1], authority_value])
+        esri_wkt_output = re.sub('Geographic2D_offsets', 'Geographic_2D_Offset', esri_wkt_output, flags=re.IGNORECASE)
         return esri_wkt_output
 
     @staticmethod
