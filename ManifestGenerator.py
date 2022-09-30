@@ -1787,8 +1787,7 @@ class ManifestGenerator(object):
         folder = d.get(Constants.PATH)
         return exceptional, d, folder
 
-    @staticmethod
-    def __desired_osdu_crs_catalog_exception(data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+    def __desired_osdu_crs_catalog_exception(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
         exceptional = True
         d = None
         folder = None
@@ -1797,6 +1796,12 @@ class ManifestGenerator(object):
                 d = v
                 folder = k
                 break
+        if d is not None:  # overwrite the date by the CRS_CT.json last change
+            seq = Constants.load_json(self.ingestion_seq_path)
+            for one_type in seq:
+                if one_type.get(Constants.SYS_KIND, '') == 'CRS_CT':
+                    if lcd := one_type.get('LastCommitDate'):
+                        d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
         return exceptional, d, folder
 
     def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:
