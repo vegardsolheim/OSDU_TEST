@@ -5,10 +5,10 @@
 
 |Reference Information|Community Repository|Branch|
 |----|----|----|
-|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : master</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
-|Last updated|2022-09-23 12:58:16+00:00|2022-09-23 07:38:23+00:00|
-|Last changed by|Thomas Gehrmann [SLB]|Thomas Gehrmann [SLB]|
-|Commit SHA|b9cabe90caa7cc18d513e0f3d27c4db31ffc9f47|9cf2ae037d3d44b7b81594ef1adb11069a8c0d1a|
+|Repository|url: [https://community.opengroup.org/osdu/data/data-definitions.git](https://community.opengroup.org/osdu/data/data-definitions.git)|Data Definitions : 439-ingestion-sequence</br>url: [https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git](https://gitlab.opengroup.org/osdu/subcommittees/data-def/work-products/schema.git)|
+|Last updated|2022-09-23 12:58:16+00:00|_To be updated manually when publishing to the community repository._|
+|Last changed by|Thomas Gehrmann [SLB]|_To be updated manually when publishing to the community repository._|
+|Commit SHA|b9cabe90caa7cc18d513e0f3d27c4db31ffc9f47|_To be updated manually when publishing to the community repository._|
 
 
 

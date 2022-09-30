@@ -392,11 +392,14 @@ class OsduSchemaComposer(object):
         my_relations = []
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
+        deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
                                                                        'inherited_from': self.inherited_from,
                                                                        'relations': my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
                                                                        'group': self.entity_info.group_type}
+        if deprecated:
+            self.entity_dependencies[self.entity_info.entity_version()][Constants.DEPRECATED] = True
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
@@ -1132,6 +1135,7 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
                and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
+               and not dep.get(Constants.DEPRECATED, False)
         ]
         increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
