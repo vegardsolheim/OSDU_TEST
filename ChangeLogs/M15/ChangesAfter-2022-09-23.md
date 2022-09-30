@@ -3,6 +3,3 @@
 [[_TOC_]]
 
 # Reference Value Changes
-
-
-[Back to TOC](#TOC)
