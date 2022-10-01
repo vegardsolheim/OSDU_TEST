@@ -1055,14 +1055,17 @@ class MigrationResources(object):
     def __scan(self, lines: list):
         for line in lines:
             if _ := self.DEPRECATED_RE.findall(line):
-                columns = line.split('|')
-                deprecated = columns[1].strip()
-                superseded = columns[2].strip()
-                source_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
-                target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}'
-                deprecated = self.__handle_partition(deprecated)
-                superseded = self.__handle_partition(superseded)
-                self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
+                try:
+                    columns = line.split('|')
+                    deprecated = columns[1].strip()
+                    superseded = columns[2].strip()
+                    source_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
+                    target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}'
+                    deprecated = self.__handle_partition(deprecated)
+                    superseded = self.__handle_partition(superseded)
+                    self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
+                except IndexError:
+                    pass
 
     def __add_one_mapping(self, source_kind: str, target_kind: str, deprecated: str, superseded: str) -> None:
         source_kind_config = self.__migration_resources.get(source_kind, {})
