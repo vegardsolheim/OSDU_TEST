@@ -690,6 +690,8 @@ class PPDMWorkbook(object):
     VST_REJECTED = 'Rejected'
     VST_DEPRECATED = 'Deprecated'
     VST_DUPLICATE = 'Duplicate/Alias'
+    ALIAS_SPLIT_DEFAULT = '|'
+    ALIAS_WITH_COMMAS = ['BitType']
     NAME1 = HDR[0]
     NAME2 = HDR[1]
     NAME3 = HDR[2]
@@ -711,6 +713,7 @@ class PPDMWorkbook(object):
         self.ok = self.is_ppdm()
         self.osdu_entity_file_name = osdu_entity_file_name
         osdu_entity_type_name = '.'.join(osdu_entity_file_name.split('.')[:-3])
+        self.alias_split = ',' if osdu_entity_type_name in self.ALIAS_WITH_COMMAS else self.ALIAS_SPLIT_DEFAULT
         self.osdu_entity_type_name = osdu_entity_type_name
         self.entity_type_name = ''
         self.entity_description = ''
@@ -865,27 +868,29 @@ class PPDMWorkbook(object):
 
             table.append(record)
 
-    @staticmethod
-    def __add_alias_name(value: str, alias_type: str, record: dict):
+    def __add_alias_name(self, value: str, alias_type: str, record: dict):
+        splitter = self.alias_split
         alias_names = [] if WorkbookReader.ALIAS_NAMES not in record else \
-            record[WorkbookReader.ALIAS_NAMES].split('|')
+            record[WorkbookReader.ALIAS_NAMES].split(splitter)
         alias_name_types = [] if WorkbookReader.ALIAS_NAME_TYPES not in record else \
-            record[WorkbookReader.ALIAS_NAME_TYPES].split('|')
+            record[WorkbookReader.ALIAS_NAME_TYPES].split(splitter)
         definition_org = [] if WorkbookReader.DEFINITION_ORG not in record else \
-            record[WorkbookReader.DEFINITION_ORG].split('|')
-        n = len(value.split('|'))
-        alias_names.extend(value.split('|'))
-        if n > len(alias_type.split('|')):
+            record[WorkbookReader.DEFINITION_ORG].split(splitter)
+        n = len(value.split(splitter))
+        alias_names.extend(value.split(splitter))
+        if n > len(alias_type.split(splitter)):
             for _ in range(n):
                 alias_name_types.append(alias_type)
         else:
-            alias_name_types.extend(alias_type.split('|'))
+            alias_name_types.extend(alias_type.split(splitter))
         for _ in range(n):
             definition_org.append('PPDM')
-        record[WorkbookReader.ALIAS_NAMES] = '|'.join(PPDMWorkbook.__strip_string_values_in_array(alias_names))
-        record[WorkbookReader.ALIAS_NAME_TYPES] = '|'.join(
+        record[WorkbookReader.ALIAS_NAMES] = self.ALIAS_SPLIT_DEFAULT.join(
+            PPDMWorkbook.__strip_string_values_in_array(alias_names))
+        record[WorkbookReader.ALIAS_NAME_TYPES] = self.ALIAS_SPLIT_DEFAULT.join(
             PPDMWorkbook.__strip_string_values_in_array(alias_name_types))
-        record[WorkbookReader.DEFINITION_ORG] = '|'.join(PPDMWorkbook.__strip_string_values_in_array(definition_org))
+        record[WorkbookReader.DEFINITION_ORG] = self.ALIAS_SPLIT_DEFAULT.join(
+            PPDMWorkbook.__strip_string_values_in_array(definition_org))
 
     @staticmethod
     def __strip_string_values_in_array(values: list) -> list:
@@ -1860,8 +1865,7 @@ class ManifestGenerator(object):
         folder = d.get(Constants.PATH)
         return exceptional, d, folder
 
-    @staticmethod
-    def __desired_osdu_crs_catalog_exception(data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
+    def __desired_osdu_crs_catalog_exception(self, data: dict) -> Tuple[bool, Union[dict, None], Union[str, None]]:
         exceptional = True
         d = None
         folder = None
@@ -1870,6 +1874,12 @@ class ManifestGenerator(object):
                 d = v
                 folder = k
                 break
+        if d is not None:  # overwrite the date by the CRS_CT.json last change
+            seq = Constants.load_json(self.ingestion_seq_path)
+            for one_type in seq:
+                if one_type.get(Constants.SYS_KIND, '') == 'CRS_CT':
+                    if lcd := one_type.get('LastCommitDate'):
+                        d['date'] = datetime.datetime.fromisoformat(lcd).astimezone(pytz.utc).isoformat()
         return exceptional, d, folder
 
     def __coordinate_catalog_exceptions(self, d: dict, folder: str) -> Tuple[bool, Union[dict, None], Union[str, None]]:

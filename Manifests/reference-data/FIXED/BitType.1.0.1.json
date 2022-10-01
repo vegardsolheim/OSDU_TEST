@@ -325,7 +325,12 @@
         "Name": "Roller cone",
         "NameAlias": [
           {
-            "AliasName": "Tricone, Bicone",
+            "AliasName": "Tricone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Bicone",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -334,8 +339,8 @@
         "Description": "The bit has conical teeth, usually on 3 rollers (tricone.) Bicone is much less common.",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "http://www.rock-drill-bit.com/iadc-classification.html",
-        "Source": "Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.",
-        "CommitDate": "2022-06-24T12:46:54+02:00"
+        "Source": "Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.",
+        "CommitDate": "2022-07-11T12:48:46+02:00"
       }
     },
     {
@@ -550,7 +555,12 @@
         "Name": "Roller cone",
         "NameAlias": [
           {
-            "AliasName": "Tricone, Bicone",
+            "AliasName": "Tricone",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "Bicone",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryName:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }

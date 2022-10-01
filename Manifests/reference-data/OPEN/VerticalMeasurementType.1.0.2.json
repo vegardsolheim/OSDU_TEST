@@ -274,7 +274,17 @@
         "Name": "Kelly bushing",
         "NameAlias": [
           {
-            "AliasName": "KB, RKB, RB",
+            "AliasName": "KB",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "RKB",
+            "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
+            "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
+          },
+          {
+            "AliasName": "RB",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:Abbreviation:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:PPDM:"
           }
@@ -282,8 +292,8 @@
         "Code": "KellyBushing",
         "Description": "A device on top of the rotary table, used to transmit torque to the kelly (a special section of the drill pipe.)",
         "AttributionAuthority": "OSDU",
-        "Source": "Workbook Published/VerticalMeasurementType.1.0.2.xlsx; commit SHA bb8250bb.",
-        "CommitDate": "2022-08-28T14:36:52+02:00"
+        "Source": "Workbook Published/VerticalMeasurementType.1.0.2.xlsx; commit SHA 4b619f8f.",
+        "CommitDate": "2022-09-30T13:55:50+02:00"
       }
     },
     {

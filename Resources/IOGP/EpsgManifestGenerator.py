@@ -1600,6 +1600,8 @@ class EpsgManifestGenerator(object):
             data.source_crs = self.__extract_crs_from_dict(trf.get('SourceCrs'), CoordinateTransformation.SourceCRS())
             data.target_crs = self.__extract_crs_from_dict(trf.get('TargetCrs'), CoordinateTransformation.TargetCRS())
             self.__extract_usage(trf, data)
+            if remark := trf.get('Remark'):
+                data.description = remark
             data.coord_tfm_version = trf.get('CoordTfmVersion')
             data.method = self.__extract_trf_method(trf.get('Method'))
             data.accuracy = trf.get('Accuracy')

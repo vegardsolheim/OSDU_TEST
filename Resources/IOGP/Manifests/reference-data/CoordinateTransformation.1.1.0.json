@@ -27,6 +27,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Civ",
+        "Description": "Derived in Abidjan for use in the immediate area, but used by E&P industry onshore and offshore. Accuracy is submetre in Abidjan but unknown elsewhere. A similar CT (tfm code 6872) was used by Western Geophysical for offshore surveys in the 1990s.",
         "ID": "EPSG::1470",
         "Kind": "Transformation",
         "Method": {
@@ -174,6 +175,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "MCE-Gha",
+        "Description": "Derived at 3 common points.",
         "ID": "EPSG::1569",
         "Kind": "Transformation",
         "Method": {
@@ -321,6 +323,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Eth Sud",
+        "Description": "Derived at 22 stations. Accuracy 5m in each axis.",
         "ID": "EPSG::1100",
         "Kind": "Transformation",
         "Method": {
@@ -468,6 +471,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mli",
+        "Description": "Derived at 1 station connected to the Adindan (Blue Nile 1958) network through the 1968-69 12th parallel traverse. Accuracy 25m in each axis. Note: the Adindan (Blue Nile 1958) CRS is used in Ethiopia and Sudan, not Mali.",
         "ID": "EPSG::1104",
         "Kind": "Transformation",
         "Method": {
@@ -615,6 +619,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Som",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1107",
         "Kind": "Transformation",
         "Method": {
@@ -762,6 +767,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Auslig-Aus 5m",
+        "Description": "Given to greater precision but no better accuracy at http://www.dehaa.sa.gov.au For higher accuracy requirements see various regional transformations. May be taken as approximate transformation AGD66 to WGS 84 - see code 15788. Derived at 162 stations.",
         "ID": "EPSG::1278",
         "Kind": "Transformation",
         "Method": {
@@ -909,6 +915,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ICSM-Aus 0.1m",
+        "Description": "Replaces AGD66 to GDA94 variants 6, 7 and 10 (codes 1506 1507 1596). Input expects longitudes to be positive west; source and target CRSs AGD66 (code 4202) and GDA94 (code 4283) both have longitudes positive east.",
         "ID": "EPSG::1803",
         "Kind": "Transformation",
         "Method": {
@@ -1056,6 +1063,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Qcl-Png PFTB 2007",
+        "Description": "Derived at 25 stations in 2007. Accuracy 2m in 2007. Replaced by AGD66 to PNG94 (4) (code 6939).",
         "ID": "EPSG::5662",
         "Kind": "Transformation",
         "Method": {
@@ -1203,6 +1211,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Aus",
+        "Description": "Derived at 105 stations. Accuracy 3m in each axis. Replaced by AGD66 to WGS 84 (20) (code 6905).",
         "ID": "EPSG::1108",
         "Kind": "Transformation",
         "Method": {
@@ -1350,6 +1359,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-NT 1m",
+        "Description": "Parameter values from AGD66 to GDA94 (9) (code 1595). Approximation assuming WGS 84 is equivalent to GDA94; ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::1668",
         "Kind": "Transformation",
         "Method": {
@@ -1497,6 +1507,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Aus 5m",
+        "Description": "Parameter values from AGD66 to GDA94 (1) (code 1278). Approximation assuming WGS 84 is equivalent to GDA94; ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::15788",
         "Kind": "Transformation",
         "Method": {
@@ -1644,6 +1655,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Aus 0.1m",
+        "Description": "Parameter values from AGD66 to GDA94 (11) (code 1803). Approximation assuming WGS 84 is equivalent to GDA94; ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::15786",
         "Kind": "Transformation",
         "Method": {
@@ -1791,6 +1803,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Aus off",
+        "Description": "Parameter values from AGD66 to GDA94 (12) (code 15979). Assumes WGS 84 is equivalent to GDA94; ignores low accuracy of ensemble and tectonic plate motion. Use only offshore: onshore CTs 1665-68 for ACT, NSW/Vic, Tas and NT respectively are more accurate.",
         "ID": "EPSG::15980",
         "Kind": "Transformation",
         "Method": {
@@ -1938,6 +1951,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Qcl-Png Mainland",
+        "Description": "Parameter values taken from AGD66 to PNG94 (3) (code 6938). Approximation at the +/- 5m level assuming that PNG94 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::6943",
         "Kind": "Transformation",
         "Method": {
@@ -2085,6 +2099,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Auslig-Aus 0.1m",
+        "Description": "Replaces AGD84 to GDA94 (4) (code 1593) which itself replaced variant 3 (code 1559). Input expects longitudes to be + west; EPSG GeogCRS AGD84 (code 4203) and GDA94 (code 4283) both have longitudes positive east. May be used as tfm to WGS 84 - see 15785",
         "ID": "EPSG::1804",
         "Kind": "Transformation",
         "Method": {
@@ -2232,6 +2247,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Aus",
+        "Description": "Derived at 90 stations. Accuracy 2m in each axis. Note: AGD84 officially adopted only in Queensland, South Australia and Western Australia.",
         "ID": "EPSG::1109",
         "Kind": "Transformation",
         "Method": {
@@ -2379,6 +2395,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Auslig-Aus old",
+        "Description": "\"Higgins parameters\". Replaced by AGD84 to GDA94 (2) (code 1280) and AGD84 to WGS 84 (7) (code 1669). Note: AGD84 officially adopted only in Queensland, South Australia and Western Australia.",
         "ID": "EPSG::1236",
         "Kind": "Transformation",
         "Method": {
@@ -2526,6 +2543,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Aus 1m",
+        "Description": "Parameter values from AGD84 to GDA94 (2) (code 1280). Approximation assuming WGS 84 is equivalent to GDA94; ignores low accuracy of the WGS 84 ensemble and inconsistent application of tectonic plate motion. Replaces AGD84 to WGS 84 (2) (code 1236).",
         "ID": "EPSG::1669",
         "Kind": "Transformation",
         "Method": {
@@ -2673,6 +2691,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Aus 5m",
+        "Description": "Parameter values from AGD84 to GDA94 (1) (code 1279). Approximation assuming WGS 84 is equivalent to GDA94; ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::15789",
         "Kind": "Transformation",
         "Method": {
@@ -2820,6 +2839,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Aus 1m",
+        "Description": "Parameter values from AGD84 to GDA94 (5) (code 1804). Approximation assuming WGS 84 is equivalent to GDA94; ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::15785",
         "Kind": "Transformation",
         "Method": {
@@ -2967,6 +2987,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bhr",
+        "Description": "Derived at 2 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1110",
         "Kind": "Transformation",
         "Method": {
@@ -3114,6 +3135,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Sau",
+        "Description": "Derived at 9 stations. Accuracy 10m in each axis.",
         "ID": "EPSG::1111",
         "Kind": "Transformation",
         "Method": {
@@ -3261,6 +3283,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "WGC-Kwt",
+        "Description": "Derived at station K1.",
         "ID": "EPSG::1055",
         "Kind": "Transformation",
         "Method": {
@@ -3408,6 +3431,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EuG-Esp",
+        "Description": "Determined at 70 points. RMS residual 0.010m.",
         "ID": "EPSG::5429",
         "Kind": "VerticalTransformation",
         "Method": {
@@ -3418,6 +3442,7 @@
           "Name": "Vertical Offset and Slope"
         },
         "Name": "Alicante height to EVRF2000 height (1)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"5429\"},\"name\":\"Alicante_height_to_EVRF2000_height_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"Alicante_height_to_EVRF2000_height_1\\\",VERT_CS[\\\"Alicante_height\\\",VERT_DATUM[\\\"Alicante\\\",2000,AUTHORITY[\\\"EPSG\\\",\\\"5180\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"H\\\",up],AUTHORITY[\\\"EPSG\\\",\\\"5782\\\"]],VERT_CS[\\\"EVRF2000_height\\\",VERT_DATUM[\\\"European_Vertical_Reference_Frame_2000\\\",2000,AUTHORITY[\\\"EPSG\\\",\\\"5129\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"H\\\",up],AUTHORITY[\\\"EPSG\\\",\\\"5730\\\"]],METHOD[\\\"Vertical_Offset_and_Slope\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",146780.000000001,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",-13175.000000001,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Vertical_Offset\\\",-0.486,AUTHORITY[\\\"EPSG\\\",\\\"8603\\\"]],PARAMETER[\\\"Inclination_in_latitude\\\",-0.003,AUTHORITY[\\\"EPSG\\\",\\\"8730\\\"]],PARAMETER[\\\"Inclination_in_longitude\\\",0.006,AUTHORITY[\\\"EPSG\\\",\\\"8731\\\"]],PARAMETER[\\\"EPSG_code_for_Horizontal_CRS\\\",4258,AUTHORITY[\\\"EPSG\\\",\\\"1037\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"5429\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -3554,6 +3579,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Nld",
+        "Description": "Parameter values from Amersfoort to ETRS89 (1) (code 1751) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. Replaces Amersfoort to WGS 84 (1) (code 1112). Replaced by Amersfoort to WGS 84 (3) (code 15934).",
         "ID": "EPSG::1672",
         "Kind": "Transformation",
         "Method": {
@@ -3701,6 +3727,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "UKOOA-CO",
+        "Description": "Recommended CT for UKCS and IrishCS petroleum purposes, known as \"Common Offshore\". Based on ED50 to WGS 72 (precise ephemeris) 6-nations agreement of 1981 with which precise to broadcast and broadcast to WGS 84 transformations have been concatenated.",
         "ID": "EPSG::1311",
         "Kind": "Transformation",
         "Method": {
@@ -3866,6 +3893,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "NAM-Nld 2006",
+        "Description": "Adopted by NAM in 2006, replacing polynomial tfms 1046, 6304, 1050 and 6306.",
         "ID": "EPSG::4837",
         "Kind": "ConcatenatedOperation",
         "Name": "Amersfoort to ED50 (1)",
@@ -4006,6 +4034,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "RDNAP-Nld 2008",
+        "Description": "Consistent to within 1mm with official RNAPTRANS(TM)2008 at ground level onshore and at MSL offshore. The horizontal deviation using this NTv2 grid is approximately 1mm per 50m height difference from ground level or MSL.",
         "ID": "EPSG::7000",
         "Kind": "Transformation",
         "Method": {
@@ -4153,6 +4182,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Nld",
+        "Description": "Parameter values from Amersfoort to ETRS89 (5) (tfm code 4830) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. Replaces Amersfoort to WGS 84 (3) (code 15934).",
         "ID": "EPSG::4833",
         "Kind": "Transformation",
         "Method": {
@@ -4447,6 +4477,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Bra BC BS ES",
+        "Description": "Mean for 3 basins. See Aratu to WGS 84 (10) through (12) (codes 15710-12) for transformations for individual basins. Replaced by Aratu to WGS 84 (13) through (15) (tfm codes 5051, 5053 and 5055) which Petrobras now recommends for the areas.",
         "ID": "EPSG::15754",
         "Kind": "Transformation",
         "Method": {
@@ -4594,6 +4625,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Bra Campos",
+        "Description": "Replaced by Aratu to WGS 84 (14) (tfm code 5053) which Petrobras now recommends for the area.",
         "ID": "EPSG::15710",
         "Kind": "Transformation",
         "Method": {
@@ -4741,6 +4773,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Bra Santos",
+        "Description": "Replaced by Aratu to WGS 84 (13) (tfm code 5051) which Petrobras now recommends for the area.",
         "ID": "EPSG::15711",
         "Kind": "Transformation",
         "Method": {
@@ -4888,6 +4921,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Bra EspS",
+        "Description": "Replaced by Aratu to WGS 84 (15) (tfm code 5055) which Petrobras now recommends for the area.",
         "ID": "EPSG::15712",
         "Kind": "Transformation",
         "Method": {
@@ -5035,6 +5069,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Bra BREC 2002",
+        "Description": "Parameters from Aratu to SIRGAS 2000 (5) (tfm code 5058) assuming that SIRGAS 2000 and WGS 84 are equal within the accuracy of the transformation. Petrobras preferred parameters for all purposes in the area.",
         "ID": "EPSG::5059",
         "Kind": "Transformation",
         "Method": {
@@ -5182,6 +5217,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-mean",
+        "Description": "Derived at 41 stations. Accuracy 20m, 33m and 20m in X, Y and Z axes.",
         "ID": "EPSG::1113",
         "Kind": "Transformation",
         "Method": {
@@ -5329,6 +5365,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bwa",
+        "Description": "Derived at 9 stations. Accuracy 3m, 5m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1114",
         "Kind": "Transformation",
         "Method": {
@@ -5476,6 +5513,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ken Tza",
+        "Description": "Derived at 25 stations. Accuracy 20m in each axis.",
         "ID": "EPSG::1122",
         "Kind": "Transformation",
         "Method": {
@@ -5623,6 +5661,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Ken",
+        "Description": "Derived at 24 stations. Accuracy 4m, 3m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1284",
         "Kind": "Transformation",
         "Method": {
@@ -5770,6 +5809,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Tza",
+        "Description": "Derived at 12 stations. Accuracy 6m, 9m and 10m in X, Y and Z axes.",
         "ID": "EPSG::1285",
         "Kind": "Transformation",
         "Method": {
@@ -5917,6 +5957,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ARCO-Idn ONWJ",
+        "Description": "Used by ARCO offshore NW Java area.",
         "ID": "EPSG::1813",
         "Kind": "Transformation",
         "Method": {
@@ -6064,6 +6105,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "KOM-Idn EJGP",
+        "Description": "Used by PT Komaritim for Nippon Steel during East Java Gas Pipeline construction.",
         "ID": "EPSG::1814",
         "Kind": "Transformation",
         "Method": {
@@ -6211,6 +6253,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Bel 7",
+        "Description": "Scale difference is given by information source as 0.999999. Given in this record in ppm to assist application usage. Very similar parameter values (to slightly less precision) used for BD72 to ETRS89: see code 1652.",
         "ID": "EPSG::1609",
         "Kind": "Transformation",
         "Method": {
@@ -6358,6 +6401,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ner SE",
+        "Description": "Derived by Elf in 1986.",
         "ID": "EPSG::1839",
         "Kind": "Transformation",
         "Method": {
@@ -6505,6 +6549,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ner SE 91",
+        "Description": "Used by Elf / CGG between December 1991 and March 1992. Probably derived from results of concatenated tfm Beduaram to WGS 84 (1) (code 8634).",
         "ID": "EPSG::15849",
         "Kind": "Transformation",
         "Method": {
@@ -6652,6 +6697,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BGP-Chn Ord",
+        "Description": "Provided by BGP to TOTAL in June 2006.",
         "ID": "EPSG::15918",
         "Kind": "Transformation",
         "Method": {
@@ -6799,6 +6845,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Chn YS",
+        "Description": "Derived via WGS 72BE. Original transformation derived in 1979 at 4 stations on Yellow Sea coast.",
         "ID": "EPSG::15919",
         "Kind": "Transformation",
         "Method": {
@@ -6946,6 +6993,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "GSI-Chn SCS",
+        "Description": "Derived via WGS 72BE. Original transformation derived by GSI in 1980-81. The GSI memo incorrectly gave the parameters as from WGS 72 to Beijing 1954, but it has been determined by the OGP that the memo should have stated from Beijing 1954 to WGS 72BE.",
         "ID": "EPSG::15920",
         "Kind": "Transformation",
         "Method": {
@@ -7093,6 +7141,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BGP-Chn Tarim",
+        "Description": "Provided by BGP to ELF in 1994.",
         "ID": "EPSG::15921",
         "Kind": "Transformation",
         "Method": {
@@ -7240,6 +7289,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Gnb",
+        "Description": "Derived at 2 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1547",
         "Kind": "Transformation",
         "Method": {
@@ -7387,6 +7437,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Col",
+        "Description": "Derived in 1987 at 7 stations. Accuracy 6m, 5m and 6m in X, Y and Z axes.",
         "ID": "EPSG::1125",
         "Kind": "Transformation",
         "Method": {
@@ -7534,6 +7585,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Col CusCup",
+        "Description": "Derived in 1995 by WGC at first order stations Recreo and Mena via multi-day ties to 4 IGS stations. Residuals under 20cm.",
         "ID": "EPSG::1597",
         "Kind": "Transformation",
         "Method": {
@@ -7681,6 +7733,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Myt",
+        "Description": "Parameter values taken from Cadastre 1997 to RGM04 (1) (transformation code 4478) assuming that RGM04 is coincident with WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::4290",
         "Kind": "Transformation",
         "Method": {
@@ -7828,6 +7881,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ago N",
+        "Description": "Derived at platform PAL F2 in 1994 by Topnav using Doris.",
         "ID": "EPSG::1327",
         "Kind": "Transformation",
         "Method": {
@@ -8122,6 +8176,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "GSI-Ago",
+        "Description": "Mean of 123 Transit passes at station Cabo Ledo NE base in November 1990. Used by Elf for block 7 up to December 1992 then replaced by Camacupa 1948 to WGS 84 (7). Used by Total in block 8, ExxonMobil block 24, Western Geophysical for spec. data.",
         "ID": "EPSG::1321",
         "Kind": "Transformation",
         "Method": {
@@ -8269,6 +8324,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ago B3 old",
+        "Description": "Derived at station Djeno during coordination of platform PAL F2 in February 1992. Used by Elf for block 3 up to December 1992 then replaced by Camacupa 1948 to WGS 84 (7).",
         "ID": "EPSG::1322",
         "Kind": "Transformation",
         "Method": {
@@ -8416,6 +8472,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ago B7 old",
+        "Description": "Derived at Luanda observatory December 1992.",
         "ID": "EPSG::1323",
         "Kind": "Transformation",
         "Method": {
@@ -8563,6 +8620,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Ago B15",
+        "Description": "Derived at platform PAL F2 in December 1992. For use in blocks 3, 7 and 17, replaced by Camacupa 1948 to WGS 84 (10) (code 1327).",
         "ID": "EPSG::1324",
         "Kind": "Transformation",
         "Method": {
@@ -8710,6 +8768,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SHL-Ago B16",
+        "Description": "Derived by GPS on two Topnav DGPS reference stations at Djeno and Luanda. Replaces Camacupa 1948 to WGS 84 (3). In block 18 replaced by BP from 1999 by Camacupa 1948 to WGS 84 (10).",
         "ID": "EPSG::1326",
         "Kind": "Transformation",
         "Method": {
@@ -8857,6 +8916,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Arg",
+        "Description": "Derived at 20 stations. Accuracy 5m in each axis.",
         "ID": "EPSG::1127",
         "Kind": "Transformation",
         "Method": {
@@ -9004,6 +9064,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Zaf",
+        "Description": "Derived at 5 stations. Accuracy 3m, 6m and 6m in X, Y and Z axes.",
         "ID": "EPSG::1128",
         "Kind": "Transformation",
         "Method": {
@@ -9151,6 +9212,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DSLI-Zaf",
+        "Description": "Parameter values are from Cape to Hartebeesthoek94 (1) (code 1504) assuming that Hartebeesthoek94 and WGS 84 are equivalent within the accuracy of the transformation. Residuals should not exceed 15 metres.",
         "ID": "EPSG::1129",
         "Kind": "Transformation",
         "Method": {
@@ -9298,6 +9360,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Tun",
+        "Description": "Derived at 5 stations. Accuracy 6m, 9m and 8m in X, Y and Z axes.",
         "ID": "EPSG::1130",
         "Kind": "Transformation",
         "Method": {
@@ -9445,6 +9508,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Elf-Tun",
+        "Description": "Derived at station Chaffar January 1995.",
         "ID": "EPSG::1538",
         "Kind": "Transformation",
         "Method": {
@@ -9592,6 +9656,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BfL-CH 2",
+        "Description": "Parameters values from CH1903 to ETRS89 (1) (tfm code 1646) assuming ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation. Replaces CH1903 to WGS 84 (1) (code 1753). Replaced by CH1903 to WGS 84 (3) (code 7788).",
         "ID": "EPSG::1766",
         "Kind": "Transformation",
         "Method": {
@@ -9739,6 +9804,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Arg Neu",
+        "Description": "Derived through common coordinates at 5 stations.",
         "ID": "EPSG::1528",
         "Kind": "Transformation",
         "Method": {
@@ -9886,6 +9952,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Arg Neu",
+        "Description": "Derived through ties at 2 stations (Cerro Colorado and Chihuido Sur) to 4 IGS stations in February 1995",
         "ID": "EPSG::1527",
         "Kind": "Transformation",
         "Method": {
@@ -10051,6 +10118,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "TOT-Arg Neu",
+        "Description": "May be implemented using a single step geocentric translations of dx=+5.5m dY=+176.7m dZ=+141.4m.",
         "ID": "EPSG::8517",
         "Kind": "ConcatenatedOperation",
         "Name": "Chos Malal 1914 to WGS 84 (1)",
@@ -10338,6 +10406,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bra",
+        "Description": "Derived at 17 stations. Accuracy 5m, 3m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1132",
         "Kind": "Transformation",
         "Method": {
@@ -10779,6 +10848,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Elf-Syr Deir 1991",
+        "Description": "Derived by Elf in 1991 from tfm code 1584 concatenated with a tfm from WGS72BE to WGS84.",
         "ID": "EPSG::15741",
         "Kind": "Transformation",
         "Method": {
@@ -10926,6 +10996,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CGG-Syr Isba",
+        "Description": "Derived for 1998 Omar seismic survey and used in 2000 for El Isba seismic survey.",
         "ID": "EPSG::15742",
         "Kind": "Transformation",
         "Method": {
@@ -11073,6 +11144,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Idn",
+        "Description": "Approximation at the +/- 1m level assuming that DGN95 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::15912",
         "Kind": "Transformation",
         "Method": {
@@ -11220,6 +11292,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Deu W 3m",
+        "Description": "Parameter values from DHDN to ETRS89 (2) (code 1776) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. Replaces DHDN to WGS 84 (1) (tfm code 1673).",
         "ID": "EPSG::1777",
         "Kind": "Transformation",
         "Method": {
@@ -11367,6 +11440,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Deu E",
+        "Description": "Parameter values taken from RD/83 to ETRS89 (1) (tfm code 15868) assuming that within the accuracy of the transformation ETRS89 is equivalent to WGS 84 and RD/83 is equivalent to DHDN.",
         "ID": "EPSG::15869",
         "Kind": "Transformation",
         "Method": {
@@ -11514,6 +11588,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Tot-Cmr",
+        "Description": "Derived at Manoca tower assuming the pyramid on the tower and the centre of the tower reservoir are co-located. This assumption carries a few metres uncertainty.",
         "ID": "EPSG::15873",
         "Kind": "Transformation",
         "Method": {
@@ -11661,6 +11736,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ICC-Esp Cat",
+        "Description": "When included in concatenation from and to projected CRSs, gives same results as ED50 / UTM zone 31N to ETRS89 / UTM zone 31N (1) - see CRS code 5166.",
         "ID": "EPSG::5661",
         "Kind": "Transformation",
         "Method": {
@@ -11808,6 +11884,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-mean",
+        "Description": "Derived at 85 stations. Accuracy 3m, 8m and 5m in X, Y and Z axes. In Germany will be accepted by LBA for minerals management purposes as alternative to tfm 1052 or 1998.",
         "ID": "EPSG::1133",
         "Kind": "Transformation",
         "Method": {
@@ -11955,6 +12032,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ita Sard",
+        "Description": "Derived at 2 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1142",
         "Kind": "Transformation",
         "Method": {
@@ -12102,6 +12180,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mlt",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1144",
         "Kind": "Transformation",
         "Method": {
@@ -12249,6 +12328,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Prt Esp",
+        "Description": "Derived at 18 stations. Accuracy 5m, 6m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1145",
         "Kind": "Transformation",
         "Method": {
@@ -12396,6 +12476,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "5Nat-NSea-90",
+        "Description": "Latitude differences from ED50 to ED87 in decimal degrees given by coefficients A0 through A14 where U=(latitude - 55) degrees and V=longitude in decimal degrees. Longitude differences given through coefficients B0 through B14.",
         "ID": "EPSG::15753",
         "Kind": "Transformation",
         "Method": {
@@ -12406,6 +12487,7 @@
           "Name": "Reversible polynomial of degree 4"
         },
         "Name": "ED50 to ED87 (1)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"ED50\\\",DATUM[\\\"European_Datum_1950\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6230\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4230\\\"]],GEOGCS[\\\"ED87\\\",DATUM[\\\"European_Datum_1987\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6231\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4231\\\"]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",198000,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Scaling_factor_for_coord_differences\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"8696\\\"]],PARAMETER[\\\"A0\\\",-0.00000556098,AUTHORITY[\\\"EPSG\\\",\\\"8623\\\"]],PARAMETER[\\\"Au1v0\\\",-0.00000155391,AUTHORITY[\\\"EPSG\\\",\\\"8716\\\"]],PARAMETER[\\\"Au0v1\\\",-4.0262E-07,AUTHORITY[\\\"EPSG\\\",\\\"8717\\\"]],PARAMETER[\\\"Au2v0\\\",-5.09693E-07,AUTHORITY[\\\"EPSG\\\",\\\"8718\\\"]],PARAMETER[\\\"Au1v1\\\",-8.19775E-07,AUTHORITY[\\\"EPSG\\\",\\\"8719\\\"]],PARAMETER[\\\"Au0v2\\\",-2.47592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8720\\\"]],PARAMETER[\\\"Au3v0\\\",1.36682E-07,AUTHORITY[\\\"EPSG\\\",\\\"8721\\\"]],PARAMETER[\\\"Au2v1\\\",1.86198E-07,AUTHORITY[\\\"EPSG\\\",\\\"8722\\\"]],PARAMETER[\\\"Au1v2\\\",1.2335E-07,AUTHORITY[\\\"EPSG\\\",\\\"8723\\\"]],PARAMETER[\\\"Au0v3\\\",5.68797E-08,AUTHORITY[\\\"EPSG\\\",\\\"8632\\\"]],PARAMETER[\\\"Au4v0\\\",-2.32217E-09,AUTHORITY[\\\"EPSG\\\",\\\"8633\\\"]],PARAMETER[\\\"Au3v1\\\",-7.69931E-09,AUTHORITY[\\\"EPSG\\\",\\\"8634\\\"]],PARAMETER[\\\"Au2v2\\\",-7.86953E-09,AUTHORITY[\\\"EPSG\\\",\\\"8635\\\"]],PARAMETER[\\\"Au1v3\\\",-6.12216E-09,AUTHORITY[\\\"EPSG\\\",\\\"8636\\\"]],PARAMETER[\\\"Au0v4\\\",-4.01382E-09,AUTHORITY[\\\"EPSG\\\",\\\"8637\\\"]],PARAMETER[\\\"B0\\\",0.0000148944,AUTHORITY[\\\"EPSG\\\",\\\"8639\\\"]],PARAMETER[\\\"Bu1v0\\\",0.00000268191,AUTHORITY[\\\"EPSG\\\",\\\"8724\\\"]],PARAMETER[\\\"Bu0v1\\\",0.0000024529,AUTHORITY[\\\"EPSG\\\",\\\"8725\\\"]],PARAMETER[\\\"Bu2v0\\\",2.944E-07,AUTHORITY[\\\"EPSG\\\",\\\"8726\\\"]],PARAMETER[\\\"Bu1v1\\\",0.0000015226,AUTHORITY[\\\"EPSG\\\",\\\"8643\\\"]],PARAMETER[\\\"Bu0v2\\\",9.10592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8644\\\"]],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07,AUTHORITY[\\\"EPSG\\\",\\\"8645\\\"]],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07,AUTHORITY[\\\"EPSG\\\",\\\"8646\\\"]],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07,AUTHORITY[\\\"EPSG\\\",\\\"8647\\\"]],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07,AUTHORITY[\\\"EPSG\\\",\\\"8648\\\"]],PARAMETER[\\\"Bu4v0\\\",2.84312E-08,AUTHORITY[\\\"EPSG\\\",\\\"8649\\\"]],PARAMETER[\\\"Bu3v1\\\",6.84853E-08,AUTHORITY[\\\"EPSG\\\",\\\"8650\\\"]],PARAMETER[\\\"Bu2v2\\\",5.00828E-08,AUTHORITY[\\\"EPSG\\\",\\\"8651\\\"]],PARAMETER[\\\"Bu1v3\\\",4.15937E-08,AUTHORITY[\\\"EPSG\\\",\\\"8652\\\"]],PARAMETER[\\\"Bu0v4\\\",7.62236E-09,AUTHORITY[\\\"EPSG\\\",\\\"8653\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"15753\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -12707,10 +12789,11 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "5Nat-NSea90",
+        "Description": "1990 agreement between Denmark, Germany, Great Britain, Netherlands and Norway. Replaces 1981 6-nations agreement between ED50 and WGS72 or WGS72BE. Only actively used offshore Norway but see ED50 to WGS 84 (24) (code 1613) for simpler transformation.",
         "ID": "EPSG::8653",
         "Kind": "ConcatenatedOperation",
         "Name": "ED50 to WGS 84 (14)",
-        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8653\"},\"cts\":[{\"authCode\":null,\"name\":\"ED50 to ED87 (1)\",\"type\":\"ST\",\"ver\":null,\"wkt\":\"No_WKT\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.1047000156510261],PARAMETER[\\\"Y_Axis_Rotation\\\",0.03100160037893858],PARAMETER[\\\"Z_Axis_Rotation\\\",0.08040202147511816],PARAMETER[\\\"Scale_Difference\\\",-0.3143],OPERATIONACCURACY[0.8],AUTHORITY[\\\"EPSG\\\",1146]]\"}],\"name\":\"ED50 to WGS 84 (14)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_9_1\"}",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8653\"},\"cts\":[{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"15753\"},\"name\":\"ED50_to_ED87_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED50_to_ED87_1\\\",GEOGCS[\\\"ED50\\\",DATUM[\\\"European_Datum_1950\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6230\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4230\\\"]],GEOGCS[\\\"ED87\\\",DATUM[\\\"European_Datum_1987\\\",SPHEROID[\\\"International_1924\\\",6378388,297,AUTHORITY[\\\"EPSG\\\",\\\"7022\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6231\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4231\\\"]],METHOD[\\\"Reversible_polynomial_of_degree_4\\\"],PARAMETER[\\\"Ordinate_1_of_evaluation_point\\\",198000,AUTHORITY[\\\"EPSG\\\",\\\"8617\\\"]],PARAMETER[\\\"Ordinate_2_of_evaluation_point\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8618\\\"]],PARAMETER[\\\"Scaling_factor_for_coord_differences\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"8696\\\"]],PARAMETER[\\\"A0\\\",-0.00000556098,AUTHORITY[\\\"EPSG\\\",\\\"8623\\\"]],PARAMETER[\\\"Au1v0\\\",-0.00000155391,AUTHORITY[\\\"EPSG\\\",\\\"8716\\\"]],PARAMETER[\\\"Au0v1\\\",-4.0262E-07,AUTHORITY[\\\"EPSG\\\",\\\"8717\\\"]],PARAMETER[\\\"Au2v0\\\",-5.09693E-07,AUTHORITY[\\\"EPSG\\\",\\\"8718\\\"]],PARAMETER[\\\"Au1v1\\\",-8.19775E-07,AUTHORITY[\\\"EPSG\\\",\\\"8719\\\"]],PARAMETER[\\\"Au0v2\\\",-2.47592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8720\\\"]],PARAMETER[\\\"Au3v0\\\",1.36682E-07,AUTHORITY[\\\"EPSG\\\",\\\"8721\\\"]],PARAMETER[\\\"Au2v1\\\",1.86198E-07,AUTHORITY[\\\"EPSG\\\",\\\"8722\\\"]],PARAMETER[\\\"Au1v2\\\",1.2335E-07,AUTHORITY[\\\"EPSG\\\",\\\"8723\\\"]],PARAMETER[\\\"Au0v3\\\",5.68797E-08,AUTHORITY[\\\"EPSG\\\",\\\"8632\\\"]],PARAMETER[\\\"Au4v0\\\",-2.32217E-09,AUTHORITY[\\\"EPSG\\\",\\\"8633\\\"]],PARAMETER[\\\"Au3v1\\\",-7.69931E-09,AUTHORITY[\\\"EPSG\\\",\\\"8634\\\"]],PARAMETER[\\\"Au2v2\\\",-7.86953E-09,AUTHORITY[\\\"EPSG\\\",\\\"8635\\\"]],PARAMETER[\\\"Au1v3\\\",-6.12216E-09,AUTHORITY[\\\"EPSG\\\",\\\"8636\\\"]],PARAMETER[\\\"Au0v4\\\",-4.01382E-09,AUTHORITY[\\\"EPSG\\\",\\\"8637\\\"]],PARAMETER[\\\"B0\\\",0.0000148944,AUTHORITY[\\\"EPSG\\\",\\\"8639\\\"]],PARAMETER[\\\"Bu1v0\\\",0.00000268191,AUTHORITY[\\\"EPSG\\\",\\\"8724\\\"]],PARAMETER[\\\"Bu0v1\\\",0.0000024529,AUTHORITY[\\\"EPSG\\\",\\\"8725\\\"]],PARAMETER[\\\"Bu2v0\\\",2.944E-07,AUTHORITY[\\\"EPSG\\\",\\\"8726\\\"]],PARAMETER[\\\"Bu1v1\\\",0.0000015226,AUTHORITY[\\\"EPSG\\\",\\\"8643\\\"]],PARAMETER[\\\"Bu0v2\\\",9.10592E-07,AUTHORITY[\\\"EPSG\\\",\\\"8644\\\"]],PARAMETER[\\\"Bu3v0\\\",-3.68241E-07,AUTHORITY[\\\"EPSG\\\",\\\"8645\\\"]],PARAMETER[\\\"Bu2v1\\\",-8.51732E-07,AUTHORITY[\\\"EPSG\\\",\\\"8646\\\"]],PARAMETER[\\\"Bu1v2\\\",-5.66713E-07,AUTHORITY[\\\"EPSG\\\",\\\"8647\\\"]],PARAMETER[\\\"Bu0v3\\\",-1.85188E-07,AUTHORITY[\\\"EPSG\\\",\\\"8648\\\"]],PARAMETER[\\\"Bu4v0\\\",2.84312E-08,AUTHORITY[\\\"EPSG\\\",\\\"8649\\\"]],PARAMETER[\\\"Bu3v1\\\",6.84853E-08,AUTHORITY[\\\"EPSG\\\",\\\"8650\\\"]],PARAMETER[\\\"Bu2v2\\\",5.00828E-08,AUTHORITY[\\\"EPSG\\\",\\\"8651\\\"]],PARAMETER[\\\"Bu1v3\\\",4.15937E-08,AUTHORITY[\\\"EPSG\\\",\\\"8652\\\"]],PARAMETER[\\\"Bu0v4\\\",7.62236E-09,AUTHORITY[\\\"EPSG\\\",\\\"8653\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"15753\\\"]]\"},{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"1146\"},\"name\":\"ED_1987_To_WGS_1984_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"ED_1987_To_WGS_1984_1\\\",GEOGCS[\\\"GCS_European_1987\\\",DATUM[\\\"D_European_1987\\\",SPHEROID[\\\"International_1924\\\",6378388.0,297.0]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],GEOGCS[\\\"GCS_WGS_1984\\\",DATUM[\\\"D_WGS_1984\\\",SPHEROID[\\\"WGS_1984\\\",6378137.0,298.257223563]],PRIMEM[\\\"Greenwich\\\",0.0],UNIT[\\\"Degree\\\",0.0174532925199433]],METHOD[\\\"Position_Vector\\\"],PARAMETER[\\\"X_Axis_Translation\\\",-82.981],PARAMETER[\\\"Y_Axis_Translation\\\",-99.719],PARAMETER[\\\"Z_Axis_Translation\\\",-110.709],PARAMETER[\\\"X_Axis_Rotation\\\",-0.1047000156510261],PARAMETER[\\\"Y_Axis_Rotation\\\",0.03100160037893858],PARAMETER[\\\"Z_Axis_Rotation\\\",0.08040202147511816],PARAMETER[\\\"Scale_Difference\\\",-0.3143],OPERATIONACCURACY[0.8],AUTHORITY[\\\"EPSG\\\",1146]]\"}],\"name\":\"ED50 to WGS 84 (14)\",\"policy\":\"Concatenated\",\"type\":\"CT\",\"ver\":\"PE_10_9_1\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -13012,6 +13095,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "NMA-Nor N65 1991",
+        "Description": "Replaced by codes 8569 and 1612 in 1997 and 2001.\r\nThe concatenation of transformations 1147 and 1146 gives the following position vector tfm: dX=-84.491 dY=-100.559 dZ=-114.209 metres rX= -2.4006 rY=-0.5367 rZ=-2.3742 microradians dS=+0.2947 ppm.",
         "ID": "EPSG::8047",
         "Kind": "ConcatenatedOperation",
         "Name": "ED50 to WGS 84 (15)",
@@ -13152,6 +13236,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Fra",
+        "Description": "These same parameter values are used to transform to ETRS89. See ED50 to ETRS89 (10) (code 1650).",
         "ID": "EPSG::1275",
         "Kind": "Transformation",
         "Method": {
@@ -13446,6 +13531,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-cenEur",
+        "Description": "Derived at 52 stations. Accuracy 3m each axis.",
         "ID": "EPSG::1134",
         "Kind": "Transformation",
         "Method": {
@@ -13593,6 +13679,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Nor N62 2001",
+        "Description": "Parameter values are taken from ED50 to ETRS89 (1), code 1588. Adopted for ED50 to WGS84 transformations offshore Norway north of 62N from April 2001 when it replaced code 1590. Included in Statens Kartverk programme wsktrans from v4.0.",
         "ID": "EPSG::1612",
         "Kind": "Transformation",
         "Method": {
@@ -13740,6 +13827,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Nor S62 2001",
+        "Description": "Approximation to 1 metre of concatenated transformation ED50 to WGS 84 (14), code 8653. 8653 remains the transformation promulgated by Statens Kartverk but 1613 recommended by EPSG for practical oil industry usage.",
         "ID": "EPSG::1613",
         "Kind": "Transformation",
         "Method": {
@@ -13887,6 +13975,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Dnk",
+        "Description": "Parameter values from ED50 to ETRS89 (4) (code 1626). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1627",
         "Kind": "Transformation",
         "Method": {
@@ -14034,6 +14123,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Gib",
+        "Description": "Parameter values from ED50 to ETRS89 (5) (code 1628). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1629",
         "Kind": "Transformation",
         "Method": {
@@ -14181,6 +14271,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Esp Bal",
+        "Description": "Parameter values from ED50 to ETRS89 (6) (code 1630). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1631",
         "Kind": "Transformation",
         "Method": {
@@ -14328,6 +14419,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Esp",
+        "Description": "Parameter values from ED50 to ETRS89 (7) (code 1632). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1633",
         "Kind": "Transformation",
         "Method": {
@@ -14475,6 +14567,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Esp NW",
+        "Description": "Parameter values from ED50 to ETRS89 (8) (code 1634). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1635",
         "Kind": "Transformation",
         "Method": {
@@ -14622,6 +14715,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-midEast",
+        "Description": "Accuracy estimate not available. Note: ED50 is not used in Israel, Lebanon, Kuwait, Saudi Arabia or Syria.",
         "ID": "EPSG::1135",
         "Kind": "Transformation",
         "Method": {
@@ -14769,6 +14863,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Tur",
+        "Description": "Parameter values from ED50 to ETRS89 (9) (code 1783). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1784",
         "Kind": "Transformation",
         "Method": {
@@ -14916,6 +15011,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "wgc72-Egy",
+        "Description": "Derived via concatenation through WGS72. The ED50 to WGS72 step is the Sepplin 1974 value for all Europe.",
         "ID": "EPSG::1810",
         "Kind": "Transformation",
         "Method": {
@@ -15210,6 +15306,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TPAO-Tur",
+        "Description": "Derived in 1987 by Geodetic for TPAO. Used on BP 1991/92 2D seismic surveys in central and eastern Turkish sector of Black Sea. In Turkey, replaced by tfm code 1784. Also adopted for use offshore Israel.",
         "ID": "EPSG::1075",
         "Kind": "Transformation",
         "Method": {
@@ -15357,6 +15454,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Ent-Ire Corrib",
+        "Description": "Derived at a single point in Galway docks.",
         "ID": "EPSG::1853",
         "Kind": "Transformation",
         "Method": {
@@ -15504,6 +15602,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DGEG-Por off",
+        "Description": "Developed by the Portuguese Hydrographic Institute and used by the Directorate of Energy and Geology.",
         "ID": "EPSG::15964",
         "Kind": "Transformation",
         "Method": {
@@ -15651,6 +15750,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Egy",
+        "Description": "Derived at 14 stations. Accuracy 6m, 8m and 8m in X, Y and Z axes.",
         "ID": "EPSG::1137",
         "Kind": "Transformation",
         "Method": {
@@ -15798,6 +15898,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Irl Gbr",
+        "Description": "Derived at 40 stations. Accuracy 3m in each axis.",
         "ID": "EPSG::1138",
         "Kind": "Transformation",
         "Method": {
@@ -15945,6 +16046,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Fin Nor",
+        "Description": "Derived at 20 stations. Accuracy 3m, 5m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1139",
         "Kind": "Transformation",
         "Method": {
@@ -16092,6 +16194,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NCCI-Irn",
+        "Description": "Used for South Pars phases 6, 7 and 8.",
         "ID": "EPSG::1514",
         "Kind": "Transformation",
         "Method": {
@@ -16239,6 +16342,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Eur",
+        "Description": "Derived at 22 stations. Accuracy 3m in each axis.",
         "ID": "EPSG::15752",
         "Kind": "Transformation",
         "Method": {
@@ -16386,6 +16490,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Egy",
+        "Description": "Derived at 14 stations. Accuracy 3m, 6m and 8m in X, Y and Z axes.",
         "ID": "EPSG::1148",
         "Kind": "Transformation",
         "Method": {
@@ -16845,6 +16950,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "MCE-Egy",
+        "Description": "Used by Shell. May be implemented as a single transformation using position vector 7-parameter geocentric transformation method with parameter values dX=-121.8m dY=+98.1m dZ=-10.7m rX=rY=0 sec rZ=+0.554 sec dS=+0.2263 ppm.",
         "ID": "EPSG::8537",
         "Kind": "ConcatenatedOperation",
         "Name": "Egypt 1907 to WGS 84 (2)",
@@ -16985,6 +17091,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Racal-Egy GoS",
+        "Description": "Sometime referred to as \"Egypt 1907 to WGS 84\". However, application to WGS 84 coordinates of the reverse of this tfm results in Gulf of Suez S-650 TL, not Egypt 1907, position. Gulf of Suez S-650 TL and Egypt 1907 CRSs differ by some 20 metres.",
         "ID": "EPSG::15846",
         "Kind": "Transformation",
         "Method": {
@@ -17132,6 +17239,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "REP-Lby MZQ",
+        "Description": "Used by Repsol in Murzuq field, and PetroCanada and previous licence holders in NC177 and 72 (En Naga field). Reliability of connection to ELD79 questionned.",
         "ID": "EPSG::1859",
         "Kind": "Transformation",
         "Method": {
@@ -17279,6 +17387,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Lby MZQ",
+        "Description": "Derived December 2001 by NAGECO. 3-dimensional SD at 11 points is 0.5m. Connected to ITRF via Remsa 2000 data. Used by TotalFinaElf.",
         "ID": "EPSG::1860",
         "Kind": "Transformation",
         "Method": {
@@ -17426,6 +17535,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Lby MBK94",
+        "Description": "Derived by GEOID in 1994 from Transit satellite data. Used by TotalFinaElf.",
         "ID": "EPSG::1861",
         "Kind": "Transformation",
         "Method": {
@@ -17573,6 +17683,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Tot-Lby NC192",
+        "Description": "Derived by Total at stations SDL 130-03, 04 and 05 in May 2005.",
         "ID": "EPSG::15778",
         "Kind": "Transformation",
         "Method": {
@@ -17720,6 +17831,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SDL-Lby",
+        "Description": "Derived at 29 stations throughout Libya in May 2006.",
         "ID": "EPSG::15909",
         "Kind": "Transformation",
         "Method": {
@@ -17867,6 +17979,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-eur",
+        "Description": "ETRS89 and WGS 84 are realizations of ITRS coincident to within 1 metre. This transformation has an accuracy equal to the coincidence figure.",
         "ID": "EPSG::1149",
         "Kind": "Transformation",
         "Method": {
@@ -18161,6 +18274,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Irn Kangan",
+        "Description": "Derived in 1998 in Kangan district by Geoid for Total. Used for South Pars phases 2 and 3.",
         "ID": "EPSG::1513",
         "Kind": "Transformation",
         "Method": {
@@ -18308,6 +18422,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Irn Lavan",
+        "Description": "Derived by Geoid for Elf in 1999. EGM96 geoid used.",
         "ID": "EPSG::1854",
         "Kind": "Transformation",
         "Method": {
@@ -18455,6 +18570,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Irn Kharg",
+        "Description": "Derived by Geoid for Elf in 1999. EGM96 geoid used.",
         "ID": "EPSG::1855",
         "Kind": "Transformation",
         "Method": {
@@ -18602,6 +18718,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Cmr",
+        "Description": "Derived in 1981 by Decca Survey France for Elf Serepca.",
         "ID": "EPSG::1805",
         "Kind": "Transformation",
         "Method": {
@@ -18749,6 +18866,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "GA-Aus 3m",
+        "Description": "Approximation at the 3m level assuming WGS 84 is equivalent to GDA2020. Ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::8450",
         "Kind": "Transformation",
         "Method": {
@@ -18896,6 +19014,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ICSM-Aus",
+        "Description": "Scale difference in ppb where 1/billion = 1E-9. See CT codes 8444-46 for NTv2 method giving equivalent results for Christmas Island, Cocos Islands and Australia respectively. See CT code 8447 for alternative including distortion model for Australia only.",
         "ID": "EPSG::8048",
         "Kind": "Transformation",
         "Method": {
@@ -19043,6 +19162,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Aus",
+        "Description": "Approximation at the 3m level assuming WGS 84 is equivalent to GDA94. Ignores the low accuracy of the WGS 84 ensemble and the inconsistent application of tectonic plate motion to WGS 84 data.",
         "ID": "EPSG::1150",
         "Kind": "Transformation",
         "Method": {
@@ -19190,6 +19310,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Brn",
+        "Description": "Approximation at the +/- 1m level assuming that GDBD2009 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::6701",
         "Kind": "Transformation",
         "Method": {
@@ -19337,6 +19458,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Grl",
+        "Description": "Approximation at the +/- 1m level assuming that GR96 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::15879",
         "Kind": "Transformation",
         "Method": {
@@ -19631,6 +19753,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SB-Bgd",
+        "Description": "Derived at origin station in Dhaka. Source information given to 3 decimal places but rounded by OGP to be commensurate with stated accuracy.",
         "ID": "EPSG::15779",
         "Kind": "Transformation",
         "Method": {
@@ -19778,6 +19901,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Vnm",
+        "Description": "Derived in Vung Tau area.",
         "ID": "EPSG::1544",
         "Kind": "Transformation",
         "Method": {
@@ -19925,6 +20049,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Zaf",
+        "Description": "For many purposes Hartebeesthoek94 datum can be considered to be coincident with WGS 84.",
         "ID": "EPSG::1505",
         "Kind": "Transformation",
         "Method": {
@@ -20072,6 +20197,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "FOMI-Hun",
+        "Description": "Derived at 5 stations. OGP recommends corrected Hungarian standard MSZ 7222 (tfm code 1449) be used in preference to this transformation. May be taken as approximate transformation HD72 to WGS 84 - see code 1830.",
         "ID": "EPSG::1829",
         "Kind": "Transformation",
         "Method": {
@@ -20219,6 +20345,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Hun",
+        "Description": "Parameter values taken from HD72 to ETRS89 (1) (code 1829) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. OGP recommends use of newer MSZ 7222 equivalent (tfm code 1448) in preference to this transformation.",
         "ID": "EPSG::1830",
         "Kind": "Transformation",
         "Method": {
@@ -20366,6 +20493,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELTE-Hun",
+        "Description": "Derived at fundamental point Szolohegy and tested at 99 stations throughout Hungary. Accuracy better than 1m in all three dimensions throughout Hungary. OGP recommends use of newer transformation (tfm code 1242) in preference to this transformation.",
         "ID": "EPSG::1831",
         "Kind": "Transformation",
         "Method": {
@@ -20513,6 +20641,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Afg",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1246",
         "Kind": "Transformation",
         "Method": {
@@ -20660,6 +20789,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Chl",
+        "Description": "Derived at 2 stations. As the source CRS was used for the border survey this transformation is probably also applicable to adjacent areas of Argentina.",
         "ID": "EPSG::1892",
         "Kind": "Transformation",
         "Method": {
@@ -20807,6 +20937,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Arg TdF",
+        "Description": "Derived through ties at 3 stations (RC03, TOTAL11 and MP12) to 3 IGS stations in November 1995",
         "ID": "EPSG::1529",
         "Kind": "Transformation",
         "Method": {
@@ -20954,6 +21085,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "LSD-HKG 2002",
+        "Description": "Derived via ITRF96 @ 1998.121. Published 2002-03-01. Parameter values from Hong Kong 1980 to Hong Kong Geodetic CS (1) (code 9913) assuming Hong Kong Geodetic CS and WGS 84 are equivalent within the accuracy of the CT.",
         "ID": "EPSG::1825",
         "Kind": "Transformation",
         "Method": {
@@ -21101,6 +21233,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Twn",
+        "Description": "Derived at 4 stations. Accuracy 15m in each axis.",
         "ID": "EPSG::1152",
         "Kind": "Transformation",
         "Method": {
@@ -21248,6 +21381,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Rac91-Idn",
+        "Description": "Derived via coordinates of 2 Pulse8 stations. Use of ID74 to WGS 84 (3) (code 1833) is recommended.",
         "ID": "EPSG::1832",
         "Kind": "Transformation",
         "Method": {
@@ -21395,6 +21529,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Bak-Idn",
+        "Description": "Parameter values from ID74 to DGN95 (1) (code 15911) assuming that DGN95 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1833",
         "Kind": "Transformation",
         "Method": {
@@ -21542,6 +21677,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Tot-Cod",
+        "Description": "Derived by Topnav in 1991 at station TSH 85.",
         "ID": "EPSG::15787",
         "Kind": "Transformation",
         "Method": {
@@ -21689,6 +21825,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Irq",
+        "Description": "Approximation at the +/- 1m level assuming that IGRS is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::3894",
         "Kind": "Transformation",
         "Method": {
@@ -21836,6 +21973,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Tha",
+        "Description": "Derived at 11 stations. Accuracy 15m, 6m and 12m in X, Y and Z axes.",
         "ID": "EPSG::1153",
         "Kind": "Transformation",
         "Method": {
@@ -21983,6 +22121,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PV-Vnm",
+        "Description": "Derived in Vung Tau area by Technical Navigation for Deminex in 1978.",
         "ID": "EPSG::1541",
         "Kind": "Transformation",
         "Method": {
@@ -22295,6 +22434,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "PV-Vnm",
+        "Description": "May be implemented as a single transformation using position vector 7-parameter geocentric transformation method with parameter values dX=+199m dY=+931m dZ=+318.9m rX=rY=0 sec rZ=+0.814 sec dS=-0.38 ppm.",
         "ID": "EPSG::8532",
         "Kind": "ConcatenatedOperation",
         "Name": "Indian 1960 to WGS 84 (1)",
@@ -22435,6 +22575,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Tha",
+        "Description": "Derived at 62 stations. Accuracy 3m, 2m and 3m in X, Y and Z axes. Replaced by Indian 1975 to WGS 84 (2) (code 1304).",
         "ID": "EPSG::1154",
         "Kind": "Transformation",
         "Method": {
@@ -22582,6 +22723,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Tha",
+        "Description": "Derived at 62 stations. Accuracy 3m, 2m and 3m in X, Y and Z axes. Replaces Indian 1975 to WGS 84 (1) (code 1154).",
         "ID": "EPSG::1304",
         "Kind": "Transformation",
         "Method": {
@@ -22729,6 +22871,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Fug-Tha",
+        "Description": "Derived in 1995 at point RTSD181.",
         "ID": "EPSG::1537",
         "Kind": "Transformation",
         "Method": {
@@ -23023,6 +23166,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ire",
+        "Description": "Assumes that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. IRENET95 is a regional realisation of ETRS89.",
         "ID": "EPSG::1678",
         "Kind": "Transformation",
         "Method": {
@@ -23170,6 +23314,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Isl",
+        "Description": "For many purposes ISN93 can be considered to be coincident with WGS 84.",
         "ID": "EPSG::1952",
         "Kind": "Transformation",
         "Method": {
@@ -23317,6 +23462,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SoI-Isr",
+        "Description": "For more accurate transformation contact Survey of Israel.",
         "ID": "EPSG::1073",
         "Kind": "Transformation",
         "Method": {
@@ -23464,6 +23610,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "UT-Jam 1m",
+        "Description": "Derived at 4 stations, tested at a further 9. Also used as tfm to JAD69 to JAD2001 (see code 15926).\r\nNote: Info source paper contains an error in sign of dS, subsequently confirmed by primary author and NLA of Jamaica, and corrected in this record.",
         "ID": "EPSG::15927",
         "Kind": "Transformation",
         "Method": {
@@ -23611,6 +23758,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Jpn",
+        "Description": "Excludes area affected by the 2011 Tohoku earthquake. For areas of northern Honshu affected by the earthquake see JGD2000 to WGS 84 (2) (code 9896).",
         "ID": "EPSG::1826",
         "Kind": "Transformation",
         "Method": {
@@ -23758,6 +23906,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Wood-Mrt",
+        "Description": "Derived at 5 points in 2002.",
         "ID": "EPSG::15870",
         "Kind": "Transformation",
         "Method": {
@@ -23905,6 +24054,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bgd",
+        "Description": "Derived at 6 stations. Accuracy 10m, 8m and 12m in X, Y and Z axes.",
         "ID": "EPSG::1155",
         "Kind": "Transformation",
         "Method": {
@@ -24199,6 +24349,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Pak",
+        "Description": "Care! DMA ellipsoid is inconsistent with EPSG ellipsoid - transformation parameter values may not be appropriate. No accuracy estimate available.",
         "ID": "EPSG::1247",
         "Kind": "Transformation",
         "Method": {
@@ -24346,6 +24497,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Pak Indus",
+        "Description": "Derived at Geodetic Survey office in Karachi in 1997.",
         "ID": "EPSG::15701",
         "Kind": "Transformation",
         "Method": {
@@ -24493,6 +24645,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "utp-Pak Badin",
+        "Description": "Derived at station S0001, an approximate offset to Survey of India primary station Kat Baman, in 1992 from 180 single point Transit passes observed in 1991 by Fugro-Geodetic for UTP.",
         "ID": "EPSG::15702",
         "Kind": "Transformation",
         "Method": {
@@ -24640,6 +24793,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "utp-Pak Karachi",
+        "Description": "Derived at Chitrawala triangulation station by Fugro-Geodetic for UTP.",
         "ID": "EPSG::15703",
         "Kind": "Transformation",
         "Method": {
@@ -24787,6 +24941,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ind Npl",
+        "Description": "Derived at 7 stations. Accuracy 12m, 10m and 15m in X, Y and Z axes. Care! DMA ellipsoid is inconsistent with EPSG ellipsoid - transformation parameter values may not be appropriate. Also source CRS may not apply to Nepal.",
         "ID": "EPSG::1156",
         "Kind": "Transformation",
         "Method": {
@@ -24934,6 +25089,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Lka",
+        "Description": "Derived at 3 stations. Accuracy 20m in each axis.",
         "ID": "EPSG::1157",
         "Kind": "Transformation",
         "Method": {
@@ -25081,6 +25237,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OEC-Irq Bas",
+        "Description": "Derived from shifts in UTM rectangular coordinates for one point in Basra area provided by Iraq National Oil Exploration Company. Replaced by Karbala 1979 to WGS 84 (2) (tfm code 5078).",
         "ID": "EPSG::15872",
         "Kind": "Transformation",
         "Method": {
@@ -25228,6 +25385,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Irq 2009",
+        "Description": "Parameter values from Karbala 1979 to IGRS (1) (tfm code 5077) assuming that IGRS is equivalent to WGS 84 within the accuracy of the transformation. Replaces Karbala 1979 to WGS 84 (1) (tfm code 15872).",
         "ID": "EPSG::5078",
         "Kind": "Transformation",
         "Method": {
@@ -25375,6 +25533,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mys Sgp",
+        "Description": "Derived at 6 stations. Accuracy 10m, 8m and 6m in X, Y and Z axes.",
         "ID": "EPSG::1158",
         "Kind": "Transformation",
         "Method": {
@@ -25669,6 +25828,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF-Cmr",
+        "Description": "Derived in 1981 by Decca Survey France for Elf Serepca.",
         "ID": "EPSG::1806",
         "Kind": "Transformation",
         "Method": {
@@ -25974,6 +26134,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGSB-Ven",
+        "Description": "May be used as transformation to WGS 84 - see La Canoa to WGS 84 (13) (code 1096)",
         "ID": "EPSG::1771",
         "Kind": "Transformation",
         "Method": {
@@ -26121,6 +26282,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ven",
+        "Description": "Parameter values are from La Canoa to REGVEN (1) (code 1771) assuming that REGVEN is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1096",
         "Kind": "Transformation",
         "Method": {
@@ -26268,6 +26430,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "LAG-Ven E",
+        "Description": "Parameter values estimated accuracy: \u00b1 2.0m; \u00b1 2.7m; \u00b1 1.3m respectively. Also used for PSAD56 to WGS 84 transformations.",
         "ID": "EPSG::1516",
         "Kind": "Transformation",
         "Method": {
@@ -26415,6 +26578,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Gha",
+        "Description": "Derived at 8 stations. Accuracy 2m, 3m and 2m in X, Y and Z axes.",
         "ID": "EPSG::1159",
         "Kind": "Transformation",
         "Method": {
@@ -26562,6 +26726,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SDL-Lby",
+        "Description": "Derived at 5 stations throughout Libya used to define LGD2006 in May 2006.",
         "ID": "EPSG::15908",
         "Kind": "Transformation",
         "Method": {
@@ -26709,6 +26874,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Lbr",
+        "Description": "Derived at 4 stations. Accuracy 15m in each axis.",
         "ID": "EPSG::1160",
         "Kind": "Transformation",
         "Method": {
@@ -27003,6 +27169,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Lux",
+        "Description": "Parameter values from LUREF to ETRS89 (1) (code 1642). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1643",
         "Kind": "Transformation",
         "Method": {
@@ -27150,6 +27317,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Phl N",
+        "Description": "Derived at 6 stations. Accuracy 8m, 11m and 9m in X, Y and Z axes.",
         "ID": "EPSG::1161",
         "Kind": "Transformation",
         "Method": {
@@ -27297,6 +27465,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG",
+        "Description": "Approximation at the +/- 1m level assuming that MAGNA-SIRGAS is equivalent to WGS 84.",
         "ID": "EPSG::15738",
         "Kind": "Transformation",
         "Method": {
@@ -27591,6 +27760,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CHV-Ago Cab90",
+        "Description": "Derived at station Y in July 1990 through Transit single point positioning using 187 passes by Geodetic Survey Ltd. Replaces Malongo 1987 to WGS 84 (1) (trf code 1330).",
         "ID": "EPSG::1557",
         "Kind": "Transformation",
         "Method": {
@@ -27738,6 +27908,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF94-Cmr",
+        "Description": "Derived at two points, checked at a third by Stolt Comex Seaway and Geoid for Elf.",
         "ID": "EPSG::1796",
         "Kind": "Transformation",
         "Method": {
@@ -27885,6 +28056,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Eth",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1165",
         "Kind": "Transformation",
         "Method": {
@@ -28032,6 +28204,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Mau",
+        "Description": "Mauritania 1999 can be considered to be the same as WGS 84 within the accuracy of this transformation.",
         "ID": "EPSG::15860",
         "Kind": "Transformation",
         "Method": {
@@ -28179,6 +28352,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mar",
+        "Description": "Derived at 9 stations. Accuracy 5m, 3m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1166",
         "Kind": "Transformation",
         "Method": {
@@ -28326,6 +28500,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Mex",
+        "Description": "Approximation at the +/- 1m level assuming that Mexico ITRF2008 is equivalent to WGS 84.\r\n",
         "ID": "EPSG::6373",
         "Kind": "Transformation",
         "Method": {
@@ -28473,6 +28648,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-balk",
+        "Description": "Accuracy estimate not available from information source but established empirically by OGP.",
         "ID": "EPSG::3962",
         "Kind": "Transformation",
         "Method": {
@@ -28620,6 +28796,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Hrv",
+        "Description": "Parameter values from MGI 1901 to ETRS89 (2) (code 3963). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::3964",
         "Kind": "Transformation",
         "Method": {
@@ -28914,6 +29091,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BEV-Aut",
+        "Description": "Same transformation parameters used for MGI to ETRS89 (1) (code 1619).",
         "ID": "EPSG::1618",
         "Kind": "Transformation",
         "Method": {
@@ -29061,6 +29239,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SHL-Nga Gongola",
+        "Description": "Used by Shell SNEPCO for Gongola basin.",
         "ID": "EPSG::1824",
         "Kind": "Transformation",
         "Method": {
@@ -29208,6 +29387,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Stat-Nga",
+        "Description": "Used by Statoil for deep water blocks 210, 213, 217 and 218. Parameter values interpolated from Racal Survey geocentric translation contour charts for each of these four blocks and then meaned.",
         "ID": "EPSG::1067",
         "Kind": "Transformation",
         "Method": {
@@ -29355,6 +29535,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "WGC-Nga 211",
+        "Description": "Derived via WGS 72(BE). Minna to WGS 72(BE) transformation derived in 1981 for Mobil E&P Nigeria (MEPCON) by Geodetic Survey through Transit translocation at six stations in southern Nigeria. Used by MEPCON in blocks OPL 215 and 221.",
         "ID": "EPSG::15705",
         "Kind": "Transformation",
         "Method": {
@@ -29502,6 +29683,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Elf-Nga",
+        "Description": "Used by Elf in Blocks OPL 222 and OPL 223 and by Mobil in 1994.",
         "ID": "EPSG::15706",
         "Kind": "Transformation",
         "Method": {
@@ -29649,6 +29831,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Nga",
+        "Description": "Derived at 6 stations. Accuracy 3m, 6m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1168",
         "Kind": "Transformation",
         "Method": {
@@ -29796,6 +29979,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SHL-Nga S",
+        "Description": "Derived at 8 stations across the Niger delta. Used by Shell SPDC throughout southern Nigeria onshore, delta and shallow offshore from 1994 and by Total in OPL246. Sometimes given with parameter values to greater resolution; values here are adequate.",
         "ID": "EPSG::1754",
         "Kind": "Transformation",
         "Method": {
@@ -29943,6 +30127,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "RSL-Nga",
+        "Description": "Concatenated via WGS 72BE.",
         "ID": "EPSG::1818",
         "Kind": "Transformation",
         "Method": {
@@ -30090,6 +30275,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CON89-Nga",
+        "Description": "Derived by Nortech at station L40 Minna using NNPC 1989 GPS network tied to 4 ADOS stations. Used by Conoco in OPLs 219-220 to cm precision and ExxonMobil in OPL 209 to dm precision..",
         "ID": "EPSG::1820",
         "Kind": "Transformation",
         "Method": {
@@ -30237,6 +30423,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF94-Nga",
+        "Description": "Derived by Elf Petroleum Nigeria in 1994 at 3 stations (M101 onshore, offshore platforms XSW06 and XSV39) and used in OMLs 99-102 and OPLs 222-223.",
         "ID": "EPSG::1821",
         "Kind": "Transformation",
         "Method": {
@@ -30384,6 +30571,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SHL-Nga OPL W",
+        "Description": "Used by Shell SNEPCO for OPLs 209-213 and 316. Derived during 1990 Niger Delta control survey at 4 stations (XSU27, 30 31 and 35).",
         "ID": "EPSG::1822",
         "Kind": "Transformation",
         "Method": {
@@ -30531,6 +30719,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SHL-Nga OPL S",
+        "Description": "Used by Shell SNEPCO for OPLs 217-223. Derived during 1990 Niger Delta control survey at 4 stations (XSU38, 41, 44 and 45).",
         "ID": "EPSG::1823",
         "Kind": "Transformation",
         "Method": {
@@ -30678,6 +30867,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ita Sar",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1169",
         "Kind": "Transformation",
         "Method": {
@@ -31119,6 +31309,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ita Sic",
+        "Description": "Parameter values from Monte Mario to ETRS89 (3) (code 1663). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1664",
         "Kind": "Transformation",
         "Method": {
@@ -31266,6 +31457,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ita main",
+        "Description": "Parameter values from Monte Mario to ETRS89 (1) (code 1659). Assumes ETRS89 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::1660",
         "Kind": "Transformation",
         "Method": {
@@ -32148,6 +32340,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Moz",
+        "Description": "For many purposes Moznet can be considered to be coincident with WGS 84. Accuracy better than 1 metre.",
         "ID": "EPSG::1302",
         "Kind": "Transformation",
         "Method": {
@@ -32295,6 +32488,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Gab",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1163",
         "Kind": "Transformation",
         "Method": {
@@ -32442,6 +32636,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Elf-Gab94",
+        "Description": "Derived as mean of Doris determinations at 3 stations in Port Gentil area in 1994.",
         "ID": "EPSG::1532",
         "Kind": "Transformation",
         "Method": {
@@ -32589,6 +32784,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NGS-Usa Conus",
+        "Description": "Uses NADCON method which expects longitudes positive west; EPSG GeogCRS NAD27 (code 4267) and NAD83 (code 4269) have longitudes positive east. For application in Gulf of Mexico refer to IOGP report 373-26.",
         "ID": "EPSG::1241",
         "Kind": "Transformation",
         "Method": {
@@ -32736,6 +32932,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NGS-Usa AK",
+        "Description": "Uses NADCON method which expects longitudes positive west; EPSG GeogCRS NAD27 (code 4267) and NAD83 (code 4269) have longitudes positive east. May be used as transformation to WGS 84 - see NAD27 to WGS 84 (85) (code 15864).",
         "ID": "EPSG::1243",
         "Kind": "Transformation",
         "Method": {
@@ -32907,6 +33104,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "GC-Can NT2",
+        "Description": "Uses NTv2 data files. Replaces NTv1 (transformation code 1312) except in Quebec. Input expects longitudes to be positive west; EPSG GeogCRS NAD27 (code 4267) and (code 4269) have longitudes positive east. May be used as tfm to WGS 84 - see code 1693.",
         "ID": "EPSG::1313",
         "Kind": "Transformation",
         "Method": {
@@ -33054,6 +33252,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Carib",
+        "Description": "Derived at 15 stations. Accuracy 3m, 9m and 12m in X, Y and Z axes.",
         "ID": "EPSG::1170",
         "Kind": "Transformation",
         "Method": {
@@ -33201,6 +33400,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Can E",
+        "Description": "Derived at 37 stations. Accuracy 6m, 6m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1181",
         "Kind": "Transformation",
         "Method": {
@@ -33348,6 +33548,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Cuba",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1185",
         "Kind": "Transformation",
         "Method": {
@@ -33495,6 +33696,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mex",
+        "Description": "Derived at 22 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1187",
         "Kind": "Transformation",
         "Method": {
@@ -33642,6 +33844,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Cen Am",
+        "Description": "Derived at 19 stations. Accuracy 8m, 3m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1171",
         "Kind": "Transformation",
         "Method": {
@@ -33789,6 +33992,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-AK AluE",
+        "Description": "Derived at 6 stations. Accuracy 6m, 8m and 10m in X, Y and Z axes.",
         "ID": "EPSG::1249",
         "Kind": "Transformation",
         "Method": {
@@ -33936,6 +34140,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-AK AluW",
+        "Description": "Derived at 5 stations. Accuracy 10m in each axis.",
         "ID": "EPSG::1250",
         "Kind": "Transformation",
         "Method": {
@@ -34083,6 +34288,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Can",
+        "Description": "Derived at 112 stations. Accuracy 15m, 11m and 6m in X, Y and Z axes.",
         "ID": "EPSG::1172",
         "Kind": "Transformation",
         "Method": {
@@ -34377,6 +34583,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Can",
+        "Description": "Parameter file is from NAD27 to NAD83 (4) (code 1313) assuming that NAD83 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1693",
         "Kind": "Transformation",
         "Method": {
@@ -34524,6 +34731,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Conus",
+        "Description": "Derived at 405 stations. Accuracy 5m, 5m and 6m in X, Y and Z axes.",
         "ID": "EPSG::1173",
         "Kind": "Transformation",
         "Method": {
@@ -34671,6 +34879,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-ConusW",
+        "Description": "Derived at 276 stations. Accuracy 5m, 3m and 3m in X, Y and Z axes.",
         "ID": "EPSG::1175",
         "Kind": "Transformation",
         "Method": {
@@ -34818,6 +35027,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Usa Conus",
+        "Description": "Parameter files are from NAD27 to NAD83 (1) (code 1241) assuming that NAD83 is equivalent to WGS 84 within the accuracy of this tfm. Uses NADCON method which expects longitudes positive west; EPSG CRS codes 4267 and 4326 have longitudes positive east.",
         "ID": "EPSG::15851",
         "Kind": "Transformation",
         "Method": {
@@ -34965,6 +35175,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bha xSalv",
+        "Description": "Derived at 11 stations. Accuracy 5m, 3m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1177",
         "Kind": "Transformation",
         "Method": {
@@ -35112,6 +35323,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "JECA-Usa GoM C",
+        "Description": "Developed by John E Chance and Associates. Replaced by NAD27 to WGS 84 (79) (tfm code 15851).",
         "ID": "EPSG::15853",
         "Kind": "Transformation",
         "Method": {
@@ -35259,6 +35471,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ESC-Usa GoM",
+        "Description": "Developed by EnSoCo Inc. Replaced by NAD27 to WGS 84 (79) (tfm code 15851).",
         "ID": "EPSG::15856",
         "Kind": "Transformation",
         "Method": {
@@ -35406,6 +35619,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Usa AK",
+        "Description": "Parameter files are from NAD27 to NAD83 (2) (code 1243) assuming that NAD83 is equivalent to WGS 84 within the accuracy of this tfm. Uses NADCON method which expects longitudes positive west; EPSG CRS codes 4267 and 4326 have longitudes positive east.",
         "ID": "EPSG::15864",
         "Kind": "Transformation",
         "Method": {
@@ -35577,6 +35791,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "JECA-Mex GoM CamS",
+        "Description": "Developed by John E Chance and Associates at 19\u00b044'N, 92\u00b021'W. Geoid height used =-13.34m.",
         "ID": "EPSG::15699",
         "Kind": "Transformation",
         "Method": {
@@ -35724,6 +35939,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGNTG-Pan",
+        "Description": "Derived at stations in the provinces of Col\u00f3n, Panam\u00e1, Cocl\u00e9, Veraguas,\r\nHerrera, Los Santos y Chiriqu\u00ed. Standard deviation 0.871m in north and 0.531m in east.",
         "ID": "EPSG::7698",
         "Kind": "Transformation",
         "Method": {
@@ -35871,6 +36087,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bha Salv",
+        "Description": "Derived at 1 station. Accuracy 25m in each axis.",
         "ID": "EPSG::1178",
         "Kind": "Transformation",
         "Method": {
@@ -36028,6 +36245,7 @@
           "Name": "Geocentric translations (geog2D domain)"
         },
         "Name": "NAD83 to NAD83(2011) (1)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"8971\"},\"name\":\"NAD83_to_NAD832011_1\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"NAD83_to_NAD832011_1\\\",GEOGCS[\\\"NAD83\\\",DATUM[\\\"North_American_Datum_1983\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6269\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"4269\\\"]],GEOGCS[\\\"NAD832011\\\",DATUM[\\\"NAD83_National_Spatial_Reference_System_2011\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"1116\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"degree\\\",0.0174532925199433,AUTHORITY[\\\"EPSG\\\",\\\"9102\\\"]],AXIS[\\\"Lat\\\",north],AXIS[\\\"Lon\\\",east],AUTHORITY[\\\"EPSG\\\",\\\"6318\\\"]],METHOD[\\\"Geocentric_Translation\\\"],PARAMETER[\\\"X_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8605\\\"]],PARAMETER[\\\"Y_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8606\\\"]],PARAMETER[\\\"Z_Axis_translation\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8607\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"8971\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -36164,6 +36382,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-N Am",
+        "Description": "Derived at 354 stations. Accuracy 2m in each axis.",
         "ID": "EPSG::1188",
         "Kind": "Transformation",
         "Method": {
@@ -36311,6 +36530,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Can",
+        "Description": "For many purposes NAD83(CSRS) can be considered to be coincident with WGS 84.",
         "ID": "EPSG::1842",
         "Kind": "Transformation",
         "Method": {
@@ -36458,6 +36678,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ADCO-UAE Abd 2013",
+        "Description": "Derived in October 2013 at four control points of the ADCO CRF and evaluated at four others. Estimated horizontal accuracy of 0.14 m at the 95% confidence level.",
         "ID": "EPSG::6999",
         "Kind": "Transformation",
         "Method": {
@@ -36605,6 +36826,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-UAE",
+        "Description": "Derived at 2 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1191",
         "Kind": "Transformation",
         "Method": {
@@ -36752,6 +36974,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-UAE Abk",
+        "Description": "Parameter values adopted by Total are mean of those derived by Oceonics and Geoid through ties at platform AK1 to 4 IGS stations in March 1995.",
         "ID": "EPSG::1531",
         "Kind": "Transformation",
         "Method": {
@@ -36899,6 +37122,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "B&R-Qat off",
+        "Description": "Derived by Brown & Root in 1992 for Qatar General Petroleum Corporation North Field development. Adopted by QGPC for all offshore Qatar.",
         "ID": "EPSG::1536",
         "Kind": "Transformation",
         "Method": {
@@ -37046,6 +37270,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ADMA-UAE Abd",
+        "Description": "Derived via WGS 72BE from Transit observations at station TC58 in 1976 by BP for ADMA.",
         "ID": "EPSG::15938",
         "Kind": "Transformation",
         "Method": {
@@ -37193,6 +37418,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Amoco-Tto Trin",
+        "Description": "Derived in 1989 by ONI for Amoco.",
         "ID": "EPSG::1555",
         "Kind": "Transformation",
         "Method": {
@@ -37340,6 +37566,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Tto",
+        "Description": "CAUTION: IOGP believes that the coordinates used to derive these parameter values include a blunder, leading to an error in the value of tX. If a transformation from DMA is required IOGP recommends use of the 1987 version (EPSG codes 1307 and 1556).",
         "ID": "EPSG::1192",
         "Kind": "Transformation",
         "Method": {
@@ -37487,6 +37714,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Tto Tob",
+        "Description": "DMA does not differentiate between Naparima 1955 (Trinidad) and Naparima 1972 (Tobago). Consequently for Trinidad IOGP has duplicated this transformation as Naparima 1955 to WGS 84 (3) - see code 1556.",
         "ID": "EPSG::1307",
         "Kind": "Transformation",
         "Method": {
@@ -37634,6 +37862,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Alg",
+        "Description": "Derived at 3 stations. Accuracy 25m in each axis.",
         "ID": "EPSG::1253",
         "Kind": "Transformation",
         "Method": {
@@ -37781,6 +38010,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Dza N",
+        "Description": "Derived at 2 stations. Accuracy 25m in each axis. CAUTION: DMA describe Source CRS as Voirol 1960. OGP believes that the data used in the derivation of these parameters contains a blunder. We recommend using CT North Sahara 1959 to WGS84 (1) (code 1253).",
         "ID": "EPSG::1255",
         "Kind": "Transformation",
         "Method": {
@@ -37928,6 +38158,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CGG-Alg HM",
+        "Description": "Derived at IGN monument CFP19 using Transit.",
         "ID": "EPSG::1560",
         "Kind": "Transformation",
         "Method": {
@@ -38093,6 +38324,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "CGG-Alg HM",
+        "Description": "Derived at IGN monument CFP19 using Transit. Can be implemented as a single 7-param Position Vector transformation with parameter values of dX=-156.5m dY=-87.2m dZ=+287.8m; rX=rY=0 rZ=+0.814sec; dS=-0.38ppm.",
         "ID": "EPSG::8562",
         "Kind": "ConcatenatedOperation",
         "Name": "Nord Sahara 1959 to WGS 84 (3)",
@@ -38233,6 +38465,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Alg D3",
+        "Description": "Used by BP in District 3 and In Salah Gas.",
         "ID": "EPSG::1815",
         "Kind": "Transformation",
         "Method": {
@@ -38380,6 +38613,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BPA-Alg InAm",
+        "Description": "Derived at astro station central to concession. Significant and varying differences (>100m) at 4 neighbouring astro stations.",
         "ID": "EPSG::1816",
         "Kind": "Transformation",
         "Method": {
@@ -38527,6 +38761,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ARCO-Alg HBR",
+        "Description": "Derived at astro station Guerrara.",
         "ID": "EPSG::1817",
         "Kind": "Transformation",
         "Method": {
@@ -38674,6 +38909,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ENG-Dza Mou",
+        "Description": "Derived at 11 stations throughout blocks 317b, 319b, 321b and 322b. Network based on station P4 (horizontal) and benchmark RN51 (vertical) using EGM96 geoid height. Used by Statoil in Hassi Mouina.",
         "ID": "EPSG::15874",
         "Kind": "Transformation",
         "Method": {
@@ -38821,6 +39057,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Tot-Dza Ahnet",
+        "Description": "Derived at 1 station (L38).",
         "ID": "EPSG::5630",
         "Kind": "Transformation",
         "Method": {
@@ -38968,6 +39205,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "INCT-Dza",
+        "Description": "Derived in 2006 at 45 points in north and central Algeria. Accuracy at 75 common points better than 1m.",
         "ID": "EPSG::5660",
         "Kind": "Transformation",
         "Method": {
@@ -39115,6 +39353,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Mau",
+        "Description": "Derived by IGN in 1992 at 7 stations within Nouakchott city.",
         "ID": "EPSG::15709",
         "Kind": "Transformation",
         "Method": {
@@ -39409,6 +39648,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Fra",
+        "Description": "These same parameter values are used to transform to ETRS89. See NTF to ETRS89 (1) (code 1651).",
         "ID": "EPSG::1193",
         "Kind": "Transformation",
         "Method": {
@@ -39885,6 +40125,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Nzl",
+        "Description": "Derived at 14 stations. Accuracy 5m, 3m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1151",
         "Kind": "Transformation",
         "Method": {
@@ -40032,6 +40273,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OSG-Nzl 4m",
+        "Description": "These parameter values are taken from NZGD49 to NZGD2000 (2) (code 1701) and assume that NZGD2000 and WGS 84 are coincident to within the accuracy of the transformation. For improved accuracy use NZGD49 to WGS 84 (4) (code 1670).",
         "ID": "EPSG::1564",
         "Kind": "Transformation",
         "Method": {
@@ -40179,6 +40421,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Nzl 1m",
+        "Description": "Parameter file is from NZGD49 to NZGD2000 (3) (code 1568) and assumes WGS 84 is coincident with NZGD2000 to the accuracy of the transformation.",
         "ID": "EPSG::1670",
         "Kind": "Transformation",
         "Method": {
@@ -40326,6 +40569,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "UKOOA-Pet",
+        "Description": "Commonly referred to as the \"OSGB Petroleum transformation\". For a more accurate transformation see ETRS89 to OSGB36 / British National Grid (3) (code 7953).",
         "ID": "EPSG::1314",
         "Kind": "Transformation",
         "Method": {
@@ -40473,6 +40717,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Gbr",
+        "Description": "Derived at 38 stations. Accuracy 10m, 10m and 15m in X, Y and Z axes.",
         "ID": "EPSG::1195",
         "Kind": "Transformation",
         "Method": {
@@ -40620,6 +40865,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-UK Gbr02 NT",
+        "Description": "Parameter values taken from OSGB36 to ETRS89 (1) (tfm code 5338) assuming that ETRS89 is coincident with WGS 84 within the accuracy of the tfm.",
         "ID": "EPSG::5339",
         "Kind": "Transformation",
         "Method": {
@@ -40767,6 +41013,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "bp-Gbr WytchF",
+        "Description": "Derived by CGG for 1994 3D seismic survey.",
         "ID": "EPSG::5622",
         "Kind": "Transformation",
         "Method": {
@@ -40914,6 +41161,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Isr",
+        "Description": "Accuracy: 1m to north and 5m to south of east-west line through Beersheba (31\u00b015'N). Not recognised by Survey of Israel. See Palestine 1923 to WGS 84 (2) (code 8650).",
         "ID": "EPSG::1074",
         "Kind": "Transformation",
         "Method": {
@@ -41061,6 +41309,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SoI-Isr",
+        "Description": "For more accurate transformation contact Survey of Israel.",
         "ID": "EPSG::1071",
         "Kind": "Transformation",
         "Method": {
@@ -41226,6 +41475,7 @@
         ],
         "CoordinateTransformationType": "ConcatenatedOperation",
         "CoordTfmVersion": "SoI-Isr",
+        "Description": "Accuracy: 1m to north and 10m to south of east-west line through Beersheba (31\u00b015'N). Can be implemented as a geocentric translation tfm with param. Values dX = -229m, dY = -67m, dZ= +277m.",
         "ID": "EPSG::8650",
         "Kind": "ConcatenatedOperation",
         "Name": "Palestine 1923 to WGS 84 (2)",
@@ -41366,6 +41616,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CGG94-Cog",
+        "Description": "Derived in 1994 by CGG/Topnav using DORIS system on various stations along the coastline.",
         "ID": "EPSG::1801",
         "Kind": "Transformation",
         "Method": {
@@ -41513,6 +41764,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ELF95-Cog",
+        "Description": "Derived by Geoid for Elf in May 1995 using GPS and IGS data by tying 4 geodetic points to ITRF93 epoch 1995.4. Used for all offshore Congo operations.",
         "ID": "EPSG::1802",
         "Kind": "Transformation",
         "Method": {
@@ -41660,6 +41912,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Arg",
+        "Description": "Approximation at the +/- 1m level assuming that POSGAR 2007 is equivalent to WGS 84.",
         "ID": "EPSG::5351",
         "Kind": "Transformation",
         "Method": {
@@ -41807,6 +42060,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Arg",
+        "Description": "Approximation at the +/- 1m level assuming that POSGAR 94 is equivalent to WGS 84.",
         "ID": "EPSG::1210",
         "Kind": "Transformation",
         "Method": {
@@ -41954,6 +42208,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CGS-Phl",
+        "Description": "Derived during GPS campaign which established PRS92 coordinates at 330 first order stations.",
         "ID": "EPSG::15708",
         "Kind": "Transformation",
         "Method": {
@@ -42101,6 +42356,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-mean",
+        "Description": "Derived at 63 stations. Accuracy 17m, 27m and 27m in X, Y and Z axes. DMA also lists Colombia as area of applicability but PSAD56 is not used in that country.",
         "ID": "EPSG::1201",
         "Kind": "Transformation",
         "Method": {
@@ -42248,6 +42504,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Bol  Mad",
+        "Description": "Derived May 1995 by Geoid for Total. OSU91A geoid model used.",
         "ID": "EPSG::1582",
         "Kind": "Transformation",
         "Method": {
@@ -42395,6 +42652,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Bol  B20",
+        "Description": "Derived July 1997 by Geoid from data recorded by UGA for Total. OSU91A geoid model used.",
         "ID": "EPSG::1583",
         "Kind": "Transformation",
         "Method": {
@@ -42542,6 +42800,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PB-Braz N",
+        "Description": "Used by Petrobras for shelf operations.",
         "ID": "EPSG::1811",
         "Kind": "Transformation",
         "Method": {
@@ -42689,6 +42948,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ven",
+        "Description": "Parameter values are from PSAD56 to REGVEN (1) (code 1769) assuming that REGVEN is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1095",
         "Kind": "Transformation",
         "Method": {
@@ -42836,6 +43096,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bol",
+        "Description": "Derived at 5 stations. Accuracy 5m, 11m and 14m in X, Y and Z axes.",
         "ID": "EPSG::1202",
         "Kind": "Transformation",
         "Method": {
@@ -42983,6 +43244,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Col",
+        "Description": "Derived at 4 stations. Accuracy 15m in each axis. Note that although the PSAD56 network included Colombia the CRS is not used there: see Bogota 1975 (CRS code 4218).",
         "ID": "EPSG::1205",
         "Kind": "Transformation",
         "Method": {
@@ -43130,6 +43392,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Guy",
+        "Description": "Derived at 9 stations. Accuracy 6m, 14m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1207",
         "Kind": "Transformation",
         "Method": {
@@ -43277,6 +43540,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Per",
+        "Description": "Derived at 6 stations. Accuracy 6m, 8m and 12m in X, Y and Z axes.",
         "ID": "EPSG::1208",
         "Kind": "Transformation",
         "Method": {
@@ -43424,6 +43688,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ven",
+        "Description": "Derived at 24 stations. Accuracy 9m, 14m and 15m in X, Y and Z axes.",
         "ID": "EPSG::1209",
         "Kind": "Transformation",
         "Method": {
@@ -43571,6 +43836,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "PDO-Omn 97",
+        "Description": "Residuals 0.5m at 67% probability level. Replaced PSD93 to WGS 84 (2) (code 8581) in 1997.",
         "ID": "EPSG::1439",
         "Kind": "Transformation",
         "Method": {
@@ -43718,6 +43984,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Pri 2m",
+        "Description": "Parameter files are from Puerto Rico to NAD83 (1) (code 1461) assuming that NAD83 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::15841",
         "Kind": "Transformation",
         "Method": {
@@ -43865,6 +44132,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Rus",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1254",
         "Kind": "Transformation",
         "Method": {
@@ -44036,6 +44304,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "KCS-Kaz Cas",
+        "Description": "Mean of 13 stations along entire Kazak coastline.",
         "ID": "EPSG::1303",
         "Kind": "Transformation",
         "Method": {
@@ -44330,6 +44599,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Aze Aioc95",
+        "Description": "Derived via WGS72 values taken from SOCAR Magnavox 1502 manual. Used by AIOC 1995-1997 then replaced by the AIOC97 values (tfm code 1808).\r\nDo not confuse with AIOC95 vertical datum as used in southern Caspian Sea and at Sangachal terminal by AIOC.",
         "ID": "EPSG::1807",
         "Kind": "Transformation",
         "Method": {
@@ -44477,6 +44747,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BP-Aze Aioc97",
+        "Description": "Mean of 3 stations in western Georgia, 4 stations in eastern Georgia and 4 stations in eastern Azerbaijan. Derived for use on AIOC early oil western export pipeline, but adopted for all AIOC work replacing the 1995 AIOC transformation (code 1807).",
         "ID": "EPSG::1808",
         "Kind": "Transformation",
         "Method": {
@@ -44624,6 +44895,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TFE-Aze97",
+        "Description": "Parameter values calculated by Elf Exploration and Production based on geodetic survey carried out by Azerbaijan State Committee for Geodesy and Cartography.",
         "ID": "EPSG::1809",
         "Kind": "Transformation",
         "Method": {
@@ -44771,6 +45043,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Rus",
+        "Description": "Derived via PZ-90 at 30 stations throughout USSR (Former Soviet Union, FSU) through concatenation of Pulkovo 1942 to PZ-90 (1) (tfm code 15844) and PZ-90 to WGS 84 (1) (tfm code 15843).",
         "ID": "EPSG::15865",
         "Kind": "Transformation",
         "Method": {
@@ -44942,6 +45215,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "GOST-Rus 2008",
+        "Description": "Derived through concatenation of Pulkovo 1942 to PZ-90.02 to WGS 84. Replaces Pulkovo 1942 to WGS 84 (17) (code 1267).",
         "ID": "EPSG::5044",
         "Kind": "Transformation",
         "Method": {
@@ -45113,6 +45387,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Kaz",
+        "Description": "Derived at 2 stations.",
         "ID": "EPSG::1291",
         "Kind": "Transformation",
         "Method": {
@@ -45260,6 +45535,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Rom",
+        "Description": "Parameter values taken from Pulkovo 1942(58) to ETRS89 (4) (code 15994) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::15995",
         "Kind": "Transformation",
         "Method": {
@@ -45407,6 +45683,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Pol",
+        "Description": "Derived at 11 stations.",
         "ID": "EPSG::15997",
         "Kind": "Transformation",
         "Method": {
@@ -45554,6 +45831,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Deu E",
+        "Description": "Parameter values from Pulkovo 1942(83) to ETRS89 (1) (code 1674) assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1675",
         "Kind": "Transformation",
         "Method": {
@@ -45701,6 +45979,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "B&R-Qat off",
+        "Description": "Derived by Brown & Root in 1992 for Qatar General Petroleum Corporation.",
         "ID": "EPSG::1562",
         "Kind": "Transformation",
         "Method": {
@@ -45848,6 +46127,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "CGIS-Qat",
+        "Description": "Transformation defines QND95. May be approximated to 1m throughout Qatar by geocentric translation transformation with dX=-127.78098m, dY=-283.37477m, dZ=+21.24081m.",
         "ID": "EPSG::1840",
         "Kind": "Transformation",
         "Method": {
@@ -45995,6 +46275,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Ven",
+        "Description": "Approximation at the +/- 1m level assuming that REGVEN is equivalent to WGS 84.",
         "ID": "EPSG::1768",
         "Kind": "Transformation",
         "Method": {
@@ -46142,6 +46423,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Fra",
+        "Description": "Approximation at the 1m level assuming that ETRS89 is equivalent to WGS 84 within the accuracy of the transformation. (RGF93 v1 is a national realization of ETRS89).",
         "ID": "EPSG::1671",
         "Kind": "Transformation",
         "Method": {
@@ -46289,6 +46571,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGN-Guf 2",
+        "Description": "Replaces RGFG95 to WGS 84 (1) (code 1907) which was not put into official use but issued in error.",
         "ID": "EPSG::4840",
         "Kind": "Transformation",
         "Method": {
@@ -46436,6 +46719,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Swe 2001",
+        "Description": "Parameter values from RT90 to SWEREF99 (1) (code 1895) assuming that SWEREF99 is equivalent to WGS 84 within the accuracy of the transformation. Replaces RT90 to WGS 84 (1) (code 1680).",
         "ID": "EPSG::1896",
         "Kind": "Transformation",
         "Method": {
@@ -46583,6 +46867,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-mean",
+        "Description": "Derived at 84 stations. Accuracy 15m, 6m and 9m in X, Y and Z axes.",
         "ID": "EPSG::1864",
         "Kind": "Transformation",
         "Method": {
@@ -46730,6 +47015,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "IGBE-Bra",
+        "Description": "Derived by Brazilian Institute of Geography and Statistics (IBGE) in 1989 at Chua origin point. In use by Shell throughout Brazil. For use by Petrobras and ANP, replaced by tfm code 5882 from 1994.",
         "ID": "EPSG::1877",
         "Kind": "Transformation",
         "Method": {
@@ -46877,6 +47163,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Bra",
+        "Description": "Parameter values taken from SAD69 to SIRGAS 2000 (1) (tfm code 15485) assuming that SIRGAS 2000 and WGS 84 are equal within the accuracy of the transformation. Used by ANP and Petrobras throughout Brazil from 1994, replacing use of tfm code 1877.",
         "ID": "EPSG::5882",
         "Kind": "Transformation",
         "Method": {
@@ -47024,6 +47311,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Arg",
+        "Description": "Derived at 10 stations. Accuracy 5m in each axis. Note: SAD69 not adopted in Argentina: see Campo Inchauspe (CRS code 4221).",
         "ID": "EPSG::1865",
         "Kind": "Transformation",
         "Method": {
@@ -47171,6 +47459,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Bra",
+        "Description": "Derived at 22 stations. Accuracy 3m, 5m and 5m in X, Y and Z axes.",
         "ID": "EPSG::1867",
         "Kind": "Transformation",
         "Method": {
@@ -47318,6 +47607,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Nam",
+        "Description": "Derived at 3 stations. Accuracy 20m in each axis.\r\nBeware!  Source CRS uses German legal metres, transformation parameter values are in (International) metres. See tfm code 1271 for example.",
         "ID": "EPSG::1226",
         "Kind": "Transformation",
         "Method": {
@@ -47465,6 +47755,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Idn Kal",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1897",
         "Kind": "Transformation",
         "Method": {
@@ -47906,6 +48197,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "TOT-Idn Mah",
+        "Description": "Datum shift derived through ITRF93.",
         "ID": "EPSG::1838",
         "Kind": "Transformation",
         "Method": {
@@ -48053,6 +48345,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Sle",
+        "Description": "Determined at 8 stations, accuracy +/- 15m in each axis. Info. Source has the source CRS as Sierra Leone 1960. Sierra Leone 1968 is a readjustment of the 1960 network: coordinates changed by less than 3 metres.",
         "ID": "EPSG::1614",
         "Kind": "Transformation",
         "Method": {
@@ -48200,6 +48493,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-C&S America",
+        "Description": "Approximation at the +/- 1m level assuming that SIRGAS 2000 is equivalent to WGS 84.",
         "ID": "EPSG::15894",
         "Kind": "Transformation",
         "Method": {
@@ -48347,6 +48641,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Ury",
+        "Description": "Approximation at the +/- 1m level assuming that SIRGAS-ROU98 is equivalent to WGS 84.",
         "ID": "EPSG::5384",
         "Kind": "Transformation",
         "Method": {
@@ -48494,6 +48789,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Yem South",
+        "Description": "Parameter values taken from South Yemen to Yemen NGN96 (1) (code 1539) assuming that NGN96 is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1682",
         "Kind": "Transformation",
         "Method": {
@@ -48641,6 +48937,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Swe",
+        "Description": "Approximation at the +/- 1m level assuming that ETRS89 is equivalent to WGS 84. SWEREF99 is a regional realization of ETRS89.",
         "ID": "EPSG::1879",
         "Kind": "Transformation",
         "Method": {
@@ -48788,6 +49085,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Mdg",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1227",
         "Kind": "Transformation",
         "Method": {
@@ -48935,6 +49233,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Moz A",
+        "Description": "Parameter values taken from Tete to Moznet (2) (code 1298) assuming that Moznet is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1684",
         "Kind": "Transformation",
         "Method": {
@@ -49082,6 +49381,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Moz B",
+        "Description": "Parameter values taken from Tete to Moznet (3) (code 1299) assuming that Moznet is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1685",
         "Kind": "Transformation",
         "Method": {
@@ -49229,6 +49529,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Moz C",
+        "Description": "Parameter values taken from Tete to Moznet (4) (code 1300) assuming that Moznet is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1686",
         "Kind": "Transformation",
         "Method": {
@@ -49376,6 +49677,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EPSG-Moz D",
+        "Description": "Parameter values taken from Tete to Moznet (5) (code 1301) assuming that Moznet is equivalent to WGS 84 within the accuracy of the transformation.",
         "ID": "EPSG::1687",
         "Kind": "Transformation",
         "Method": {
@@ -49523,6 +49825,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SD-Brn",
+        "Description": "May be taken as approximate transformation Timbalai 1948 to WGS 84 - see code 5249.",
         "ID": "EPSG::5878",
         "Kind": "Transformation",
         "Method": {
@@ -49670,6 +49973,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Borneo",
+        "Description": "Derived at 8 stations. Accuracy 10m, 10m and 12m in X, Y and Z axes.",
         "ID": "EPSG::1228",
         "Kind": "Transformation",
         "Method": {
@@ -49817,6 +50121,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "BSP-Brn",
+        "Description": "Originally used by BSP offshore only, use extended to onshore in 2010.",
         "ID": "EPSG::1592",
         "Kind": "Transformation",
         "Method": {
@@ -49964,6 +50269,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "SSB-Mys E",
+        "Description": "Derived by Racal Survey for SSB at 24 coastal stations (including Timbalai fundamental point and 6 other primary triangulation stations) between in Sabah (Kudat southwards) and Sarawak (Sibu northwards).",
         "ID": "EPSG::1852",
         "Kind": "Transformation",
         "Method": {
@@ -50111,6 +50417,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Jpn Kor",
+        "Description": "Derived at 31 stations. Accuracy 20m, 5m and 20m in X, Y and Z axes.",
         "ID": "EPSG::1230",
         "Kind": "Transformation",
         "Method": {
@@ -50258,6 +50565,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Jpn",
+        "Description": "Parameter values from Tokyo to JGD2000 (1) (code 15483). Assumes JGD2000 and WGS 84 can be considered the same to within the accuracy of the transformation.",
         "ID": "EPSG::15484",
         "Kind": "Transformation",
         "Method": {
@@ -50405,6 +50713,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Kor",
+        "Description": "Derived at 29 stations. Accuracy 2m in each axis. Replaces Tokyo to WGS 84 (3) (code 1232).",
         "ID": "EPSG::1305",
         "Kind": "Transformation",
         "Method": {
@@ -50552,6 +50861,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "Amoco-Tto Trin",
+        "Description": "Derived in 1989 by ONI for Amoco.",
         "ID": "EPSG::1296",
         "Kind": "Transformation",
         "Method": {
@@ -50699,6 +51009,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "EOG-Tto Trin",
+        "Description": "Parameter values provided to EOG by Trinidad Ministry of Energy and Energy Industries. Used by EOG offshore Trinidad (including Pelican, Kiskadee and Ibis fields) since 1996.",
         "ID": "EPSG::10085",
         "Kind": "Transformation",
         "Method": {
@@ -50846,6 +51157,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "OGP-Ukr SSGC",
+        "Description": "Rounded parameter values taken from UCS-2000 to ITRF2000 (1) (code 7817) assuming that WGS 84 is equivalent to ITRS2000 within the accuracy of the transformation. Replaces UCS-2000 to WGS 84 (1) (tfm code 5590).",
         "ID": "EPSG::5840",
         "Kind": "Transformation",
         "Method": {
@@ -50993,6 +51305,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NIMA-Dza N",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1294",
         "Kind": "Transformation",
         "Method": {
@@ -51287,6 +51600,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "ONE-Deu/Nld 2014.81",
+        "Description": "Parameter values derived from ITRF2008 to ETRF2000 (1), code 7951, as a time-specific transformation @2014.81, assuming ITRF2008 = WGS 84 (G1762) = WGS 84 and ETRF2000 = ETRS89.",
         "ID": "EPSG::9225",
         "Kind": "Transformation",
         "Method": {
@@ -51297,6 +51611,7 @@
           "Name": "Time-specific Position Vector transform (geocen)"
         },
         "Name": "WGS 84 to ETRS89 (2)",
+        "PersistableReference": "{\"authCode\":{\"auth\":\"EPSG\",\"code\":\"9225\"},\"name\":\"WGS_84_to_ETRS89_2\",\"type\":\"ST\",\"ver\":\"PE_10_9_1\",\"wkt\":\"GEOGTRAN[\\\"WGS_84_to_ETRS89_2\\\",GEOGCS[\\\"WGS_84\\\",DATUM[\\\"World_Geodetic_System_1984_ensemble\\\",SPHEROID[\\\"WGS_84\\\",6378137,298.257223563,AUTHORITY[\\\"EPSG\\\",\\\"7030\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6326\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"X\\\",geocentricX],AXIS[\\\"Y\\\",geocentricY],AXIS[\\\"Z\\\",geocentricZ],AUTHORITY[\\\"EPSG\\\",\\\"4978\\\"]],GEOGCS[\\\"ETRS89\\\",DATUM[\\\"European_Terrestrial_Reference_System_1989_ensemble\\\",SPHEROID[\\\"GRS_1980\\\",6378137,298.257222101,AUTHORITY[\\\"EPSG\\\",\\\"7019\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"6258\\\"]],PRIMEM[\\\"Greenwich\\\",0,AUTHORITY[\\\"EPSG\\\",\\\"8901\\\"]],UNIT[\\\"metre\\\",1,AUTHORITY[\\\"EPSG\\\",\\\"9001\\\"]],AXIS[\\\"X\\\",geocentricX],AXIS[\\\"Y\\\",geocentricY],AXIS[\\\"Z\\\",geocentricZ],AUTHORITY[\\\"EPSG\\\",\\\"4936\\\"]],METHOD[\\\"Time-specific_Position_Vector_transform_geocen\\\"],PARAMETER[\\\"X_Axis_translation\\\",0.054,AUTHORITY[\\\"EPSG\\\",\\\"8605\\\"]],PARAMETER[\\\"Y_Axis_translation\\\",0.051,AUTHORITY[\\\"EPSG\\\",\\\"8606\\\"]],PARAMETER[\\\"Z_Axis_translation\\\",-0.085,AUTHORITY[\\\"EPSG\\\",\\\"8607\\\"]],PARAMETER[\\\"X_Axis_rotation\\\",0.0021,AUTHORITY[\\\"EPSG\\\",\\\"8608\\\"]],PARAMETER[\\\"Y_Axis_rotation\\\",0.0126,AUTHORITY[\\\"EPSG\\\",\\\"8609\\\"]],PARAMETER[\\\"Z_Axis_rotation\\\",-0.0204,AUTHORITY[\\\"EPSG\\\",\\\"8610\\\"]],PARAMETER[\\\"Scale_difference\\\",0.0025,AUTHORITY[\\\"EPSG\\\",\\\"8611\\\"]],PARAMETER[\\\"Transformation_reference_epoch\\\",2014.81,AUTHORITY[\\\"EPSG\\\",\\\"1049\\\"]],AUTHORITY[\\\"EPSG\\\",\\\"9225\\\"]]\"}",
         "PreferredUsage": {
           "AuthorityCode": {
             "Authority": "EPSG",
@@ -51433,6 +51748,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Ury",
+        "Description": "Accuracy estimate not available.",
         "ID": "EPSG::1234",
         "Kind": "Transformation",
         "Method": {
@@ -51874,6 +52190,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "NGA-Sen GeoTrans3-4",
+        "Description": "Derived at 7 stations. Accuracy 3m in each axis.",
         "ID": "EPSG::6903",
         "Kind": "Transformation",
         "Method": {
@@ -52021,6 +52338,7 @@
         "CodeSpace": "EPSG",
         "CoordinateTransformationType": "Transformation",
         "CoordTfmVersion": "DMA-Sur",
+        "Description": "Derived at 5 stations. Accuracy 5m, 5m and 8m in X, Y and Z axes.",
         "ID": "EPSG::1235",
         "Kind": "Transformation",
         "Method": {
