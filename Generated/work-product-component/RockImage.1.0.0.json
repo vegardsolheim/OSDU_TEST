@@ -4,7 +4,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "x-osdu-schema-source": "osdu:wks:work-product-component--RockImage:1.0.0",
   "title": "RockImage",
-  "description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample. \n**RENAME TO RockSampleImage\"",
+  "description": "An image taken of a rock sample such as a core, sidewall core or thin section slide. An image could be a photograph, scan, etc representing a visual representation of the rock sample.",
   "type": "object",
   "properties": {
     "id": {
@@ -217,6 +217,15 @@
               "description": "The interval included in the image. Typically used for conventional  core. For example 1m or 4m",
               "example": 4,
               "x-osdu-frame-of-reference": "UOM:length"
+            },
+            "TexturalHeader": {
+              "type": "array",
+              "title": "Textural Header",
+              "description": "A free text array to capture the image file header or image parameters for knowledge capture, index and search purposes. Header values can be extracted from, e.g., Exchangeable Image File Format (EXIF) properties, Digital Imaging and Communications in Medicine (DICOM) header properties (such as x-ray intensity) and etc.",
+              "example": "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)",
+              "items": {
+                "type": "string"
+              }
             }
           },
           "title": "IndividualProperties"
