@@ -1,0 +1,87 @@
+{
+  "x-osdu-license": "Copyright 2022, The Open Group \\nLicensed under the Apache License, Version 2.0 (the \"License\"); you may not use this file except in compliance with the License. You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0 . Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.",
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDictionaryLookUp.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "x-osdu-schema-source": "osdu:wks:AbstractDictionaryLookUp:1.0.0",
+  "title": "AbstractDictionaryLookUp",
+  "description": "Schema for reference-value migration look-up tables.",
+  "type": "object",
+  "properties": {
+    "UsingKinds": {
+      "type": "object",
+      "patternProperties": {
+        "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$": {
+          "type": "array",
+          "title": "Schema Property Names",
+          "description": "The property name, which refers to the reference-data type in the schema kind represented by the key",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "title": "Using Kinds",
+      "description": "Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas.",
+      "example": {
+        "osdu:wks:master-data--OperationsReport:1.0.0": [
+          "data.BitRecord[].InitialConditionReason",
+          "data.BitRecord[].FinalConditionReason"
+        ],
+        "osdu:wks:master-data--OperationsReport:1.1.0": [
+          "data.BitRecord[].InitialConditionReason",
+          "data.BitRecord[].FinalConditionReason"
+        ]
+      }
+    },
+    "LookUp": {
+      "type": "object",
+      "patternProperties": {
+        "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$": {
+          "type": "object",
+          "title": "Key Value Dictionary",
+          "description": "Key is the old relationship value (record id relationship with trailing colon), value is the superseded value  (record id relationship with trailing colon).",
+          "properties": {
+            "ReferenceDataKind": {
+              "type": "string",
+              "title": "Reference Data Kind",
+              "description": "Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated.",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+            },
+            "SupersededBy": {
+              "type": "string",
+              "title": "Superseded By",
+              "description": "The value (as reference-data relationship), which should be used instead.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data"
+                }
+              ]
+            }
+          },
+          "required": ["SupersededBy"],
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "title": "Reference Value Translation Dictionary",
+      "description": "The translation dictionary key/value pairs: old reference-data value = key, superseded reference value = value.",
+      "example": {
+        "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:unknown:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+        }
+      }
+    }
+  },
+  "x-osdu-inheriting-from-kind": []
+}
