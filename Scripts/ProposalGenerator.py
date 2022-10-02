@@ -147,7 +147,7 @@ class ProposalGenerator(object):
                 schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
                 if len(schema) == 0:  # try SDU
                     schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
-        prp = schema.get(Constants.PROPERTIES)
+        prp = self.__get_properties_dictionary(schema)
         if prp is None:
             if 'oneOf' in schema:
                 Logger.error_abort('Error: Proposals do not support "oneOf" JSON keywords. '
@@ -163,6 +163,16 @@ class ProposalGenerator(object):
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
                 start_idx += 1
         return start_idx
+
+    @staticmethod
+    def __get_properties_dictionary(schema: dict)->Union[dict, None]:
+        for p in [Constants.PROPERTIES, Constants.PATTERN_PROPERTIES]:
+            if p in schema:
+                return schema[p]
+        if Constants.ADDITIONAL_PROPERTIES in schema:
+            result = {Constants.ADDITIONAL_PROPERTIES: schema[Constants.ADDITIONAL_PROPERTIES] }
+            return result
+        return None
 
     def __add_all_of_d_ref_record(self, ws: WS, schema: dict, start_idx: int) -> int:
         ref = schema[Constants.D_REF]
@@ -209,12 +219,23 @@ class ProposalGenerator(object):
                 if Constants.D_REF in prp or Constants.ALL_OF in prp:
                     t = Constants.OBJECT  # default for $ref is object
                 result[Pgc.REC_TYP] = prp.get(Constants.TYPE, t)
+                result[Pgc.REC_TYP] = self.__get_dictionary_type(prp, result[Pgc.REC_TYP])
                 t = result[Pgc.REC_TYP]
                 if t == Constants.ARRAY:
                     self.__make_array(prp, result, name)
                 else:
                     self.__make_simple_property(prp, result)
         return result
+
+    @staticmethod
+    def __get_dictionary_type(schema: dict, default_type: str) -> str:
+        pattern_properties = schema.get(Constants.PATTERN_PROPERTIES)
+        additional_properties = schema.get(Constants.ADDITIONAL_PROPERTIES)
+        if pattern_properties is not None:
+            return f'{default_type}/{Constants.PATTERN_PROPERTIES}'
+        elif additional_properties is not None:
+            return f'{default_type}/{Constants.ADDITIONAL_PROPERTIES}'
+        return default_type
 
     @staticmethod
     def __prepare_example(prp: dict) -> str:
@@ -315,7 +336,7 @@ class ProposalGenerator(object):
         self.__make_relationship(prp, result)
         prp_name = result.get(Pgc.REC_NAM)
         sheet_name = self.__create_sheet_name(result)
-        if Constants.PROPERTIES in prp:
+        if Constants.PROPERTIES in prp or Constants.PATTERN_PROPERTIES in prp or Constants.ADDITIONAL_PROPERTIES in prp:
             self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED, False)
         elif Constants.ALL_OF in prp:
             self.__set_up_nested_sheet(result, prp, sheet_name, prp_name, Constants.NESTED_ALL_OF)

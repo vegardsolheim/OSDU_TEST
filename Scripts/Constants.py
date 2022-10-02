@@ -27,6 +27,8 @@ class Constants(object):
     FORMAT = 'format'
     EXAMPLE = 'example'
     PROPERTIES = 'properties'
+    ADDITIONAL_PROPERTIES = 'additionalProperties'
+    PATTERN_PROPERTIES = 'patternProperties'
     REQUIRED = 'required'
     TITLE = 'title'
     DESCRIPTION = 'description'

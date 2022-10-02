@@ -280,10 +280,20 @@ class ExcelProposalParser(object):
             self.__create_nested_member(properties, proposal, prp_dict)
 
     def __create_nested_member(self, properties: dict, proposal, prp_dict: dict):
-        prp_dict[Constants.PROPERTIES] = properties
-        required = prp_dict.get(Constants.REQUIRED, list())
-        prp_dict[Constants.PROPERTIES][proposal.name] = {}
-        required.extend(proposal.set_record(self, prp_dict[Constants.PROPERTIES][proposal.name]))
+        if Constants.PATTERN_PROPERTIES in prp_dict:
+            key = Constants.PATTERN_PROPERTIES
+            prp_dict[key][proposal.name] = {}
+            fill_in_dict = prp_dict[key][proposal.name]
+        elif Constants.ADDITIONAL_PROPERTIES in prp_dict:
+            key = Constants.ADDITIONAL_PROPERTIES
+            fill_in_dict = prp_dict[key]
+        else:
+            key = Constants.PROPERTIES
+            prp_dict[key] = properties
+            prp_dict[key][proposal.name] = {}
+            fill_in_dict = prp_dict[key][proposal.name]
+        required = prp_dict.get(Constants.REQUIRED, [])
+        required.extend(proposal.set_record(self, fill_in_dict))
         if len(required) > 0:
             prp_dict[Constants.REQUIRED] = required
 
@@ -680,6 +690,13 @@ class ProposalRecord(object):
             prp_dict[Constants.CONST] = self.constant
         elif not self.__is_array() and self.__is_dollar_ref():
             self.create_pattern_or_dollar_ref(schema=prp_dict)
+        elif self.type == f'{Constants.OBJECT}/{Constants.PATTERN_PROPERTIES.lower()}':
+            prp_dict[Constants.TYPE] = Constants.OBJECT
+            prp_dict[Constants.PATTERN_PROPERTIES] = {}
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = False
+        elif self.type == f'{Constants.OBJECT}/{Constants.ADDITIONAL_PROPERTIES.lower()}':
+            prp_dict[Constants.TYPE] = Constants.OBJECT
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = {Constants.TYPE: Constants.OBJECT}
         else:
             prp_dict[Constants.TYPE] = self.type
 
