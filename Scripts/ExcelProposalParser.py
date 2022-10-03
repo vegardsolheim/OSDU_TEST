@@ -569,6 +569,8 @@ class ProposalRecord(object):
                     self.example = js.get(Constants.EXAMPLE)
                 elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
                     self.example = js
+            elif isinstance(js, list):
+                self.example = js
         except json.JSONDecodeError:
             pass
 
