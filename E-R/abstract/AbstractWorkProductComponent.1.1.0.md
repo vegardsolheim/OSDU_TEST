@@ -76,6 +76,7 @@ Generic reference object containing the universal properties of a Work Product C
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Included by | [Activity.1.1.0](../work-product-component/Activity.1.1.0.md) | allOf | one |  |
 | Included by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | allOf | one |  |
 | Included by | [FaultSystem.1.2.0](../work-product-component/FaultSystem.1.2.0.md) | allOf | one |  |
 | Included by | [ProcessedInSAR.1.0.0](../work-product-component/ProcessedInSAR.1.0.0.md) | allOf | one |  |

@@ -1,6 +1,6 @@
 {
   "id": "partition-id:master-data--ConnectedSourceDataJob:77f02eed-9c3a-5795-8eda-84d91cbb2614",
-  "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+  "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0",
   "version": 1628353249929332,
   "acl": {
     "owners": [

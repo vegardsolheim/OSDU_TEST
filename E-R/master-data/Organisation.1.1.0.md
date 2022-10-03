@@ -144,7 +144,9 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |  |
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [AbstractStorageLocation.1.0.0](../abstract/AbstractStorageLocation.1.0.0.md) | StorageOrganisationID | one |  |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [Agreement.1.0.0](Agreement.1.0.0.md) | Counterparties[] | many (as array) |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.0.0](ConnectedSourceRegistryEntry.1.0.0.md) | SourceOrganisationID | one |  |
 | Referred to by | [ConnectedSourceRegistryEntry.1.1.0](ConnectedSourceRegistryEntry.1.1.0.md) | SourceOrganisationID | one |  |
@@ -163,6 +165,15 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | StewardingCompanyTeamID | one |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Personnel[].OrganizationID | many (as array) |  |
 | Referred to by | [OperationsReport.1.0.0](OperationsReport.1.0.0.md) | Incident[].OrganisationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | DrillActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].OperatorID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | OperationsActivity[].ServiceProviderID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | CustomerId | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | StewardingCompanyTeamID | one |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Personnel[].OrganizationID | many (as array) |  |
+| Referred to by | [OperationsReport.1.1.0](OperationsReport.1.1.0.md) | Incident[].OrganisationID | many (as array) |  |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | ServiceCompanyID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | GunCarrierManufacturerID | one |  |
 | Referred to by | [PerforationInterval.1.0.0](PerforationInterval.1.0.0.md) | ChargeManufacturerID | one |  |

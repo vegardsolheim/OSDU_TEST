@@ -7,6 +7,7 @@ from Scripts.Constants import Constants
 from Scripts.CommunityRepo import CommunityRepo
 from Scripts.Utility import Utility
 from Scripts.Logger import Logger
+from Scripts.Progress import Progress
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.BreakingChangeDetection import BreakingChangeDetection
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
@@ -80,6 +81,7 @@ class ChangeReport(object):
         summary_chg = []
         for file in sorted(all_files):
             if os.path.basename(os.path.dirname(file)) == Constants.GENERATED_FOLDER[0]:
+                Progress.increment_schemas()
                 continue
             schema = Utility.load_json(file)
             kind = schema.get(Constants.X_SCHEMA_SOURCE)
@@ -114,6 +116,7 @@ class ChangeReport(object):
 
                 self.lines.append(new_schema)
                 summary_new.append(new_schema)
+            Progress.increment_schemas()
         self.__add_summary_changed_and_new(summary_new, summary_chg)
 
     def __add_summary_changed_and_new(self, summary_new: list, summary_chg: list):

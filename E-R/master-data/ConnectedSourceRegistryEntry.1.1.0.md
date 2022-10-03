@@ -115,7 +115,7 @@ System-level object containing business and technical metadata for an external O
 |data.SecuritySchemes[].AuthorizationUrl| |string|optional|Authorization Url|Authorization endpoint of the identity provider used in OAuth2 flows|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://login.microsoftonline.com/.../oauth2/v2.0/authorize|
 |data.SecuritySchemes[].TokenUrl| |string|optional|Token Url|Token endpoint of the identity provider used in OAuth2 flows|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://login.microsoftonline.com/.../oauth2/v2.0/token|
 |data.SecuritySchemes[].ScopesKeyName| |string|optional|Secret key for Scopes|Key for obtaining the space-delimited scopes list for use in OAuth2 flows from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_scopes|
-|data.SecuritySchemes[].ClientID| |string|optional|Client ID|Client ID|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|~~data.SecuritySchemes[].ClientID~~| |~~string~~|~~optional~~|~~Client ID~~|~~DEPRECATED: Superseded  by ClientIDKeyName. Client ID~~|~~(No pattern)~~|~~(No format)~~|~~(No frame of reference)~~|~~(No indexing hint)~~|~~(Not derived)~~|~~(No natural key)~~|~~(No example)~~|
 |data.SecuritySchemes[].ClientSecretKeyName| |string|optional|Client Secret|Key for obtaining the client secret for use in OAuth2 flows from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_client_secret|
 |data.SecuritySchemes[].Audience| |string|optional|Audience|Audience used in OAuth2 flows|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_audience|
 |data.SecuritySchemes[].RefreshTokenKeyName| |string|optional|Secret key for Refresh token|Key for obtaining a refresh token from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_refresh_token|
@@ -124,6 +124,7 @@ System-level object containing business and technical metadata for an external O
 |data.SecuritySchemes[].UsernameKeyName| |string|optional|Secret key for Username|Key for obtaining Username from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_username|
 |data.SecuritySchemes[].PasswordKeyName| |string|optional|Secret key for Password|Key for obtaining Password from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_password|
 |data.SecuritySchemes[].SecretRepoUrl| |string|optional|Secret repository Url|Url of the secret repository containing secrets for this security scheme|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://myvault.vault.azure.net/secrets/|
+|data.SecuritySchemes[].ClientIDKeyName| |string|optional|Secret Key for Client ID|Key for obtaining the client id for use in the OAuth2 flows from the secret repository|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_client_id|
 |_data.SmtpSchemes[]_| |_object_|_optional_|_SmtpScheme_|_List of SMTP server schemes available for use in mailing the detailed EDS's report. Fragment Description: Metadata used to mail the EDS's Report._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.SmtpSchemes[].Name| |string|required|SMTP Server scheme name|Unique name given to a SMTP scheme.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TGS account|
 |data.SmtpSchemes[].SmtpUserKeyName| |string|optional|SMTP User|Key for the SMTP user.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|tgs_account_smtp_username|
@@ -138,8 +139,11 @@ System-level object containing business and technical metadata for an external O
 |data.SmtpSchemes[].SmtpReceiverMail[]| |string|optional|SMTP Receiver Mail|List of receiver's mail addresses.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|["abc@gmail.com", "def@gmail.com"]|
 |data.SmtpSchemes[].ReportStartDate| |string|optional|SMTP Start Date|Start date from which report is required.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2022-07-22T00:00:00.000000|
 |data.SmtpSchemes[].ReportEndDate| |string|optional|SMTP End Date|End date till report is required.|(No pattern)|date-time|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2022-07-22T00:00:00.000000|
+|data.SmtpSchemes[].EmailTriggerFrequency| |string|optional|Email Trigger Frequency|Email Trigger Frequency for the EDS report, cron job format|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2 4 1 * wed|
 |data.AirflowStableAPIUrl| |string|optional|AirflowStableAPIUrl|Connectivity information for Airflow endpoints to get more information of Manifest Ingestion.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|https://osdu-gcz.com/api/airflow/api/v1|
 |data.SourceOrganisationID &rarr; [Organisation](Organisation.1.1.0.md)| |string|optional|Source Organisation ID|Identifier of the organisation that the registered source belongs to.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|_data.ReferenceValueMappings_| |_object_|_optional_|_Reference Value Mappings_|_Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_{}_|
+|data.ReferenceValueMappings| |object|optional|Reference Value Mappings|Temporary property awaiting a external reference-value mapping framework. A generic dictionary of string reference-data as keys mapping to reference-value as string value. Only predefined reference-data and its values are permitted.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{}|
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -157,8 +161,11 @@ System-level object containing business and technical metadata for an external O
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [ConnectedSource.Generic.1.0.0](../dataset/ConnectedSource.Generic.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [ConnectedSourceDataJob.1.0.0](ConnectedSourceDataJob.1.0.0.md) | ConnectedSourceRegistryEntryID | one |  |
+| Referred to by | [ConnectedSourceDataJob.1.1.0](ConnectedSourceDataJob.1.1.0.md) | ConnectedSourceRegistryEntryID | one |  |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

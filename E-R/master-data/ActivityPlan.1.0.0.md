@@ -8,12 +8,13 @@ Information about a series of planned activities.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:master-data--ActivityPlan:1.0.0`
 * Schema status: PUBLISHED
 * Governance Authorities: OSDU
+* **Superseded by** &rarr; [`osdu:wks:master-data--ActivityPlan:1.1.0`](ActivityPlan.1.1.0.md)
+* **Migration Guide** [`osdu:wks:master-data--ActivityPlan:1.0.0` &rarr; `osdu:wks:master-data--ActivityPlan:1.1.0`](../../Guides/MigrationGuides/M14/ActivityPlan.1.0.0.md)
 * Link to &rarr; [Proposal workbook ActivityPlan.1.0.0.xlsx](../../Proposals/master-data/ActivityPlan.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema ActivityPlan.1.0.0.json](../../Authoring/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Generated Schema ActivityPlan.1.0.0.json](../../Generated/master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource ActivityPlan.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//master-data/ActivityPlan.1.0.0.json)
 * Link to &rarr; [Example Record ActivityPlan.1.0.0.json](../../Examples/master-data/ActivityPlan.1.0.0.json) **Note:** this is auto-generated and not intended to be meaningful from a domain perspective.
-* Link to worked examples in context &rarr; [Topic: Well Planning Worked Examples](../../Examples/WorkedExamples/WellPlanning/README.md)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
@@ -150,7 +151,7 @@ Information about a series of planned activities.
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellboreID &rarr; [Wellbore](Wellbore.1.1.0.md)| |string|optional|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](Wellbore.1.1.1.md)| |string|optional|Wellbore ID|A reference to the wellbore that is the subject of this activity plan|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |_data.WellPlanningActivities[]_| |_object_|_required_|_Well Planning Activity_|_The activities that compose this plan Fragment Description: Information regarding an individual activity that is part of the ActivityPlan_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_object (default)_|_(Not derived)_|_(No natural key)_|_(No example)_|
 |data.WellPlanningActivities[].Name| |string|optional|Name|A name given to this activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellPlanningActivities[].ActivityID| |string|required|Activity ID|Identifier of the activity|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -200,6 +201,8 @@ Information about a series of planned activities.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractProjectActivity.1.1.0](../abstract/AbstractProjectActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentProjectID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.0.0](../work-product-component/DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](../work-product-component/DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

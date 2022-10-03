@@ -25,6 +25,7 @@ b
 baid
 barite
 bbox
+benchmarking
 bh
 bha
 bicubic
@@ -349,6 +350,7 @@ pswc
 pv
 pvt
 pwls
+qc
 radarsat
 raster
 ravinement
@@ -376,6 +378,7 @@ rulebase
 ruleset
 s
 sarid
+scalability
 schemas
 schlumberger
 segy

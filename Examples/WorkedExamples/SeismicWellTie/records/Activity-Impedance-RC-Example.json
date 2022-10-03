@@ -1,6 +1,6 @@
 {
   "id": "partition-id:work-product-component--Activity:Impedance-RC-Example",
-  "kind": "osdu:wks:work-product-component--Activity:1.0.0",
+  "kind": "osdu:wks:work-product-component--Activity:1.1.0",
   "version": 1562066009929332,
   "acl": {
     "owners": [
@@ -37,9 +37,15 @@
     "IsDiscoverable": true,
     "Name": "Calculate Impedance and RC Activity",
     "Description": "Example activity record demonstrating calculation of impedance and rcs'.",
-    "CreationDateTime": "2021-04-04T09:13:15.55Z",
+    "CreationDateTime": "2021-04-04T09:12:01.25Z",
     "LineageAssertions": [],
     "ActivityTemplateID": "partition-id:master-data--ActivityTemplate:Compute-Impedance-RC-example1:",
+    "LastActivityState": {
+      "EffectiveDateTime": "2021-04-04T09:12:05.28Z",
+      "TerminationDateTime": "2021-04-04T09:12:05.28Z",
+      "ActivityStatusID": "partition-id:reference-data--ActivityStatus:Completed:",
+      "Remark": "Success"
+    },
     "Parameters": [
       {
         "Title": "WellLog with Sonic Curve",

@@ -44,6 +44,7 @@ class MigrationGuideInventory(object):
         if MigrationGuideInventory.INVENTORY is None:
             MigrationGuideInventory()
         if guides := MigrationGuideInventory.INVENTORY.get(kind):
+            parts = {}
             for guide in guides:
                 fr_kind = guide.get(MigrationGuideInventory.FROM_SCHEMA)
                 to_kind = guide.get(MigrationGuideInventory.TO_SCHEMA)
@@ -51,10 +52,14 @@ class MigrationGuideInventory(object):
                 if fr_kind and to_kind and guide_md:
                     rel_g_md = pathlib.Path(os.path.relpath(guide_md, os.path.dirname(reference_path))).as_posix()
                     if fr_kind == to_kind:
-                        lines.append(f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})')
+                        line = f'* **Migration Guide** [`{fr_kind}`]({rel_g_md})'
+                        idx = 0
                     else:
-                        lines.append(f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})')
-            lines = reversed(lines)  # latest first
+                        line = f'* **Migration Guide** [`{fr_kind}` &rarr; `{to_kind}`]({rel_g_md})'
+                        idx = 0 if kind == to_kind else 1
+                    parts[idx] = line
+            for key in sorted(parts.keys()):
+                lines.append(parts[key])
         return lines
 
     @staticmethod

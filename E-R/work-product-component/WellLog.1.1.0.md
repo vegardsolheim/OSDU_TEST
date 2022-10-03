@@ -10,8 +10,8 @@ A well log is a data type that correlates a particular measurement or multiple m
 * Governance Authorities: OSDU
 * Supported formats: `WITSML`, `DLIS`, `LIS`, `LAS2`, `LAS3`, `csv`
 * **Superseded by** &rarr; [`osdu:wks:work-product-component--WellLog:1.2.0`](WellLog.1.2.0.md)
-* **Migration Guide** [`osdu:wks:work-product-component--WellLog:1.1.0` &rarr; `osdu:wks:work-product-component--WellLog:1.2.0`](../../Guides/MigrationGuides/M11/WellLog.1.1.0.md)
 * **Migration Guide** [`osdu:wks:work-product-component--WellLog:1.0.0` &rarr; `osdu:wks:work-product-component--WellLog:1.1.0`](../../Guides/MigrationGuides/M07/WellLog.1.0.0.md)
+* **Migration Guide** [`osdu:wks:work-product-component--WellLog:1.1.0` &rarr; `osdu:wks:work-product-component--WellLog:1.2.0`](../../Guides/MigrationGuides/M11/WellLog.1.1.0.md)
 * Link to &rarr; [Proposal workbook WellLog.1.1.0.xlsx](../../Proposals/work-product-component/WellLog.1.1.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema WellLog.1.1.0.json](../../Authoring/work-product-component/WellLog.1.1.0.json)
 * Link to &rarr; [Generated Schema WellLog.1.1.0.json](../../Generated/work-product-component/WellLog.1.1.0.json)
@@ -154,7 +154,7 @@ A well log is a data type that correlates a particular measurement or multiple m
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |_data_| |_object_|_optional_|_IndividualProperties_|_(No description)_|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_(No example)_|
-|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.0.md)| |string|optional|Wellbore Id|The Wellbore where the Well Log Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|data.WellboreID &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)| |string|optional|Wellbore Id|The Wellbore where the Well Log Work Product Component was recorded|<code>^[\w\-\.]+:master-data\-\-Wellbore:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Wellbore](../master-data/Wellbore.1.1.1.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.WellLogTypeID &rarr; [LogType](../reference-data/LogType.1.0.0.md)| |string|optional|Well Log Type Id|Well Log Type short Description such as Raw; Evaluated; Composite;....|<code>^[\w\-\.]+:reference-data\-\-LogType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [LogType](../reference-data/LogType.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.TopMeasuredDepth| |number|optional|Top Measured Depth|Informational Top Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
 |data.BottomMeasuredDepth| |number|optional|Bottom Measured Depth|Informational Bottom Measured Depth of the Well Log. Always populate SamplingStart and SamplingStop, which represents the real sampling of the WellLog, including  non-depth sampling.|(No pattern)|(No format)|UOM:length|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
@@ -247,6 +247,8 @@ A well log is a data type that correlates a particular measurement or multiple m
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | ParentActivityID | one | Untyped relationship |
+| Referred to by | [AbstractWPCActivity.1.1.0](../abstract/AbstractWPCActivity.1.1.0.md) | PriorActivityIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | PreferredDepthShiftsID | one |  |
 | Referred to by | [DataQuality.1.0.0](DataQuality.1.0.0.md) | EvaluatedRecordID | one | Untyped relationship |
 | Referred to by | [DataQuality.1.1.0](DataQuality.1.1.0.md) | EvaluatedRecordID | one | Untyped relationship |

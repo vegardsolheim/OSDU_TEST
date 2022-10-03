@@ -58,7 +58,8 @@ class OsduSchemaComposer(object):
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        Progress.SCHEMA_RANGE = 2 * len(all_files)
+        self.__nof_schemas = len(all_files)
+        Progress.SCHEMA_RANGE = 3 * self.__nof_schemas if arguments.speculative else 4 * self.__nof_schemas
         ExcelProposalParser(self.spell, arguments.force)
         self.assert_file_name_uniqueness()
         self.entity_dependencies = {}
@@ -117,8 +118,7 @@ class OsduSchemaComposer(object):
                 sc = self.schema.get(Constants.X_SIDE_CAR)
                 if sc is not None:
                     dep_entry[Constants.X_SIDE_CAR] = sc
-                dep_entry[Constants.SYS_KIND] = self.schema[
-                    Constants.X_SCHEMA_SOURCE]
+                dep_entry[Constants.SYS_KIND] = self.schema[Constants.X_SCHEMA_SOURCE]
                 if register:
                     self.__register_type(target)
                 Progress.increment_schemas()
@@ -392,11 +392,14 @@ class OsduSchemaComposer(object):
         my_relations = []
         self.__extract_side_car_info()
         self.__process(self.raw_schema, my_dependencies, my_relations, self.entity_info.entity_type)
+        deprecated = self.raw_schema.get(Constants.DESCRIPTION, '').startswith(Constants.DEPRECATED)
         self.entity_dependencies[self.entity_info.entity_version()] = {'dependencies': my_dependencies,
                                                                        'inherited_from': self.inherited_from,
                                                                        'relations': my_relations,
                                                                        'entity_name': self.entity_info.entity_type,
                                                                        'group': self.entity_info.group_type}
+        if deprecated:
+            self.entity_dependencies[self.entity_info.entity_version()][Constants.DEPRECATED] = True
         for dep in my_dependencies:
             path = Utility.get_authoring_path(dep)
             if not os.path.isfile(path):
@@ -1132,18 +1135,26 @@ class OsduSchemaComposer(object):
             if dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE
                and self.__is_reference_data_type(dep)
                and dep.get('superseded_by', fn) == fn  # only use the latest semantic version
+               and not dep.get(Constants.DEPRECATED, False)
         ]
+        increment = self.__nof_schemas / (5 * len(ref_value_types))
         ref_value_types = sorted(ref_value_types)  # deterministic start sequence
         n_done = []
         recursive_types = []
         give_up = 0
         swap = True
         nof_tries = 5
+        cumulative = 0
+        last_count = 0
         while swap and give_up < nof_tries:
             recursive_types.clear()
             swap = False
             give_up += 1
             for i, key in enumerate(ref_value_types):
+                cumulative = cumulative + increment
+                if last_count != int(cumulative):
+                    last_count = int(cumulative)
+                    Progress.increment_schemas()
                 related_types = self.__get_reference_value_relations(key)
                 for dep in related_types:
                     if (
@@ -1162,6 +1173,8 @@ class OsduSchemaComposer(object):
             msg = ''.join('\n  {}'.format(' - '.join(rt)) for rt in recursive_types)
             print('Information: There are cyclic dependencies '
                   'for there following reference value types: {}'.format(msg))
+        for _ in range(last_count, self.__nof_schemas):
+            Progress.increment_schemas()
         if Constants.REFERENCE_VALUES_REPO is None:
             return
         self.__save_reference_value_sequence(ref_value_types, recursive_types)
