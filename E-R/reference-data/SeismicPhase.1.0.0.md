@@ -95,6 +95,24 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
+# Reference Values for SeismicPhase.1.0.0
+
+* Status: Published
+* Governance: FIXED
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--SeismicPhase:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|MaximumPhase|MaximumPhase|Maximum Phase|If a wavelet has maximum energy is maximum at the end of the wavelet, it is maximum phase. |SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
+|MinimumPhase|MinimumPhase|Minimum Phase|If a wavelet has maximum energy at time=0 and no energy before time=0, it is minimum phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
+|ZeroPhase|ZeroPhase|Zero Phase.|A wavelet that is symmetric around time=0 and has it peak amplitude at time=0 is zero-phase.|SEG|https://wiki.seg.org/wiki/Phase_and_polarity_assessment_of_seismic_data#Phase:_Assessment_and_examples|Workbook Authoring/SeismicPhase.1.0.0.xlsx; commit SHA 4d0e5334.|2022-08-29T08:23:14+02:00|
+
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
 # SeismicPhase.1.0.0 Usage
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|

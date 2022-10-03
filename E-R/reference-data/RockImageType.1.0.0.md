@@ -6,7 +6,7 @@
 # RockImageType [Status: Accepted]
 The type of image taken of a rock sample. For example a photograph or CT image
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:reference-data--RockImageType:1.0.0`
-* Schema status: DEVELOPMENT
+* Schema status: PUBLISHED
 * Governance Authorities: SomeAuthority
 * Reference value type, governance model: OPEN
 * Link to &rarr; [Proposal workbook RockImageType.1.0.0.xlsx](../../Proposals/reference-data/RockImageType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
@@ -91,6 +91,24 @@ The type of image taken of a rock sample. For example a photograph or CT image
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |data.ExtensionProperties| |object|optional|Extension Properties|(No description)|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# Reference Values for RockImageType.1.0.0
+
+* Status: Authoring
+* Governance: OPEN
+* The table below shows all 3 values in the reference-values repository's manifest.
+
+
+|`id` with prefix `namespace:reference-data--RockImageType:`|Code|Name|NameAlias[].AliasName|ID|Description|Source|CommitDate|
+|-----|-----|-----|-----|-----|-----|-----|-----|
+|CT|CT|Computed Tomography |CT|CT|An image created using an x-ray source|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
+|Micro|Micrograph|Photomicrograph|Micrograph |Micro|An image created through a microscope and a microscopy camera |Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
+|Photo|Photo|Photograph|Photo|Photo|An image created using a camera|Workbook Authoring/RockImageType.1.0.0.xlsx; commit SHA bf52f60e.|2022-09-09T17:53:05+08:00|
+
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
