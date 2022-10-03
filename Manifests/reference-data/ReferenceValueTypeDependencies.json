@@ -201,6 +201,7 @@
     "QualityDataRuleSet.2.0.0",
     "QuantitativeAccuracyBand.1.0.0",
     "ReasonTripType.1.0.0",
+    "ReferenceValueUpgradeLookUp.1.0.0",
     "RepresentationRole.1.0.0",
     "RepresentationType.1.0.0",
     "ResourceCurationStatus.1.0.0",
