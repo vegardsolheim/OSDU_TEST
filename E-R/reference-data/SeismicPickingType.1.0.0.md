@@ -113,6 +113,7 @@ Picking method used for horizons, faults, and other feature types, such as Prima
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractDictionaryLookUp.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [FaultSystem.1.0.0](../work-product-component/FaultSystem.1.0.0.md) | Faults[].SeismicPickingTypeID | many (as array) |  |
 | Referred to by | [FaultSystem.1.1.0](../work-product-component/FaultSystem.1.1.0.md) | SeismicPickingTypeID | one |  |

@@ -26,12 +26,10 @@
       "description": "Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas.",
       "example": {
         "osdu:wks:master-data--OperationsReport:1.0.0": [
-          "data.BitRecord[].InitialConditionReason",
-          "data.BitRecord[].FinalConditionReason"
+          "data.BitRecord[].TypeBit"
         ],
         "osdu:wks:master-data--OperationsReport:1.1.0": [
-          "data.BitRecord[].InitialConditionReason",
-          "data.BitRecord[].FinalConditionReason"
+          "data.BitRecord[].TypeBit"
         ]
       }
     },

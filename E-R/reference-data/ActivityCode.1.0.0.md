@@ -217,6 +217,7 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
+| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractDictionaryLookUp.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ActivityPlan.1.0.0](../master-data/ActivityPlan.1.0.0.md) | WellPlanningActivities[].ActivityCodeID | many (as array) |  |
 | Referred to by | [ActivityPlan.1.1.0](../master-data/ActivityPlan.1.1.0.md) | WellPlanningActivities[].ActivityCodeID | many (as array) |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

@@ -118,6 +118,7 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnLayerGridPatch.1.0.0](../abstract/AbstractColumnLayerGridPatch.1.0.0.md) | KDirectionID | one |  |
+| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractDictionaryLookUp.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |

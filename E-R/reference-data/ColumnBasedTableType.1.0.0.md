@@ -138,6 +138,7 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Referred to by | [AbstractColumnBasedTable.1.0.0](../abstract/AbstractColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
+| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractDictionaryLookUp.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [ColumnBasedTable.1.0.0](../work-product-component/ColumnBasedTable.1.0.0.md) | ColumnBasedTableType | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
