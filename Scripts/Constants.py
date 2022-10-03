@@ -123,6 +123,7 @@ class Constants(object):
     ANY_GROUP_ENTITY_PATTERN_PREFIX = '[\\w\\-\\.]*'
     ANY_KIND_PATTERN = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     ANY_KIND_PATTERN_OPT_SEMVER = '^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:([0-9]+)?(\\.)?([0-9]+)?(\\.)?([0-9]+)?$'
+    ANY_REFERENCE_DATA_KIND = '^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$'
     WILDCARD = '*'
     CARDINALITY_MANY = WILDCARD
     SURROGATE_KEY = '(surrogate-key:.+|'
@@ -243,8 +244,9 @@ class Constants(object):
     def unpack_pattern(in_pattern: str) -> Tuple[list, list]:
         group_types = []
         entity_types = []
-        if in_pattern is None or in_pattern == Constants.ANY_KIND_PATTERN or \
-                in_pattern == Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+        if in_pattern is None or in_pattern in [Constants.ANY_KIND_PATTERN,
+                                                Constants.ANY_REFERENCE_DATA_KIND,
+                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
             return group_types, entity_types
         elif in_pattern == Constants.ANY_RECORD_ID_PATTERN:
             group_types.append(Constants.ANY_GROUP)

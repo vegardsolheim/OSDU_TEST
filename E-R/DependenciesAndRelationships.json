@@ -464,13 +464,6 @@
     "relations": [
       {
         "cardinality": "1",
-        "name": "ReferenceDataKind",
-        "targetEntity": "AnyObject:reference-data--AnyObject:[0-9]+.[0-9]+.[0-9]+$",
-        "targetGroup": "any-group-type:reference-data--any-group-type:[0-9]+.[0-9]+.[0-9]+$",
-        "type": "relation"
-      },
-      {
-        "cardinality": "1",
         "name": "SupersededBy",
         "targetEntity": "AnyObject",
         "targetGroup": "reference-data",

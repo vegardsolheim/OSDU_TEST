@@ -48,13 +48,7 @@
               "type": "string",
               "title": "Reference Data Kind",
               "description": "Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated.",
-              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
-              "x-osdu-relationship": [
-                {
-                  "GroupType": "any-group-type:reference-data--any-group-type:[0-9]+.[0-9]+.[0-9]+$",
-                  "EntityType": "AnyObject:reference-data--AnyObject:[0-9]+.[0-9]+.[0-9]+$"
-                }
-              ]
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
             },
             "SupersededBy": {
               "type": "string",
@@ -78,7 +72,8 @@
       "description": "The translation dictionary key/value pairs: old reference-data value = key, superseded reference value = value.",
       "example": {
         "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
-          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:",
+          "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
         },
         "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
           "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"

@@ -478,7 +478,10 @@ class OsduSchemaComposer(object):
             Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
                 self.entity_info.entity_type, root))
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
-        if len(groups) == 0 and len(entities) == 0 and raw[Constants.PATTERN] != Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+        if len(groups) == 0 and len(entities) == 0 and \
+                raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
+                                               Constants.ANY_REFERENCE_DATA_KIND,
+                                               Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
             Logger.log_error_or_warning(
                 'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
         for i in range(len(entities)):
