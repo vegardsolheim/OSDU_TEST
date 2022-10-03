@@ -857,6 +857,8 @@ class OsduSchemaComposer(object):
             'XXX',  # matches nothing
             '2476492310478788247734784',  # large number as string
             '24764923104787x8824773474',  # invalid large number as string
+            'osdu:wks:reference-data--SomeType:1.0.0',
+            'wks:reference-data--SomeType:1.0.0',
         ]
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:

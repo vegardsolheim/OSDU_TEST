@@ -15,6 +15,7 @@
           "type": "array",
           "title": "Schema Property Names",
           "description": "The property name, which refers to the reference-data type in the schema kind represented by the key",
+          "additionalProperties": false,
           "items": {
             "type": "string"
           }
@@ -41,12 +42,19 @@
           "type": "object",
           "title": "Key Value Dictionary",
           "description": "Key is the old relationship value (record id relationship with trailing colon), value is the superseded value  (record id relationship with trailing colon).",
+          "additionalProperties": false,
           "properties": {
             "ReferenceDataKind": {
               "type": "string",
               "title": "Reference Data Kind",
               "description": "Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated.",
-              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "any-group-type:reference-data--any-group-type:[0-9]+.[0-9]+.[0-9]+$",
+                  "EntityType": "AnyObject:reference-data--AnyObject:[0-9]+.[0-9]+.[0-9]+$"
+                }
+              ]
             },
             "SupersededBy": {
               "type": "string",
@@ -60,8 +68,9 @@
               ]
             }
           },
-          "required": ["SupersededBy"],
-          "additionalProperties": false
+          "required": [
+            "SupersededBy"
+          ]
         }
       },
       "additionalProperties": false,
@@ -81,6 +90,12 @@
           "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
         }
       }
+    },
+    "IsComplexUpgrade": {
+      "type": "boolean",
+      "title": "Is Complex Upgrade",
+      "description": "Indicator whether the LookUp mappings are complex, i.e., require moving values to different properties with references to different reference-data types. If false or absent, the LookUp table refers only to a single reference-data type list, i.e., the values are simply swapped out in-place.",
+      "example": false
     }
   },
   "x-osdu-inheriting-from-kind": []

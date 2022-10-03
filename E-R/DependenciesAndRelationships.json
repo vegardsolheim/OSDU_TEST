@@ -455,6 +455,29 @@
       }
     ]
   },
+  "AbstractDictionaryLookUp.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractDictionaryLookUp",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractDictionaryLookUp:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "ReferenceDataKind",
+        "targetEntity": "AnyObject:reference-data--AnyObject:[0-9]+.[0-9]+.[0-9]+$",
+        "targetGroup": "any-group-type:reference-data--any-group-type:[0-9]+.[0-9]+.[0-9]+$",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupersededBy",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ]
+  },
   "AbstractFacet.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractFacet",
@@ -12426,6 +12449,37 @@
         "cardinality": "1",
         "name": "allOf",
         "targetEntity": "AbstractReferenceLevel.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "ReferenceValueUpgradeLookUp.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0",
+      "AbstractDictionaryLookUp.1.0.0"
+    ],
+    "entity_name": "ReferenceValueUpgradeLookUp",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractDictionaryLookUp.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }

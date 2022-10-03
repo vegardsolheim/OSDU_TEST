@@ -1,0 +1,88 @@
+{
+  "x-osdu-review-status": "Pending",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDictionaryLookUp.1.0.0.json",
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AbstractDictionaryLookUp",
+  "description": "Schema for reference-value migration look-up tables.",
+  "type": "object",
+  "properties": {
+    "UsingKinds": {
+      "type": "object",
+      "patternProperties": {
+        "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$": {
+          "type": "array",
+          "title": "Schema Property Names",
+          "description": "The property name, which refers to the reference-data type in the schema kind represented by the key",
+          "additionalProperties": false,
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "title": "Using Kinds",
+      "description": "Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas.",
+      "example": {
+        "osdu:wks:master-data--OperationsReport:1.0.0": [
+          "data.BitRecord[].InitialConditionReason",
+          "data.BitRecord[].FinalConditionReason"
+        ],
+        "osdu:wks:master-data--OperationsReport:1.1.0": [
+          "data.BitRecord[].InitialConditionReason",
+          "data.BitRecord[].FinalConditionReason"
+        ]
+      }
+    },
+    "LookUp": {
+      "type": "object",
+      "patternProperties": {
+        "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$": {
+          "type": "object",
+          "title": "Key Value Dictionary",
+          "description": "Key is the old relationship value (record id relationship with trailing colon), value is the superseded value  (record id relationship with trailing colon).",
+          "additionalProperties": false,
+          "properties": {
+            "ReferenceDataKind": {
+              "type": "string",
+              "title": "Reference Data Kind",
+              "description": "Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated.",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+            },
+            "SupersededBy": {
+              "type": "string",
+              "title": "Superseded By",
+              "description": "The value (as reference-data relationship), which should be used instead.",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+            }
+          },
+          "required": [
+            "SupersededBy"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "title": "Reference Value Translation Dictionary",
+      "description": "The translation dictionary key/value pairs: old reference-data value = key, superseded reference value = value.",
+      "example": {
+        "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        },
+        "{{NAMESPACE}}:reference-data--BitType:unknown:": {
+          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+        }
+      }
+    },
+    "IsComplexUpgrade": {
+      "type": "boolean",
+      "title": "Is Complex Upgrade",
+      "description": "Indicator whether the LookUp mappings are complex, i.e., require moving values to different properties with references to different reference-data types. If false or absent, the LookUp table refers only to a single reference-data type list, i.e., the values are simply swapped out in-place.",
+      "example": false
+    }
+  }
+}

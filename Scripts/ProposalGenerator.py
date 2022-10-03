@@ -229,6 +229,7 @@ class ProposalGenerator(object):
 
     @staticmethod
     def __get_dictionary_type(schema: dict, default_type: str) -> str:
+        # default_type = default_type if default_type else Constants.OBJECT
         pattern_properties = schema.get(Constants.PATTERN_PROPERTIES)
         additional_properties = schema.get(Constants.ADDITIONAL_PROPERTIES)
         if pattern_properties is not None:
