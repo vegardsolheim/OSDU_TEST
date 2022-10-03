@@ -1227,6 +1227,8 @@ class ManifestGenerator(object):
                             action='store_true', default=False)
         parser.add_argument('-no_integrity_tests', help='Do not run the referential integrity tests',
                             action='store_true', default=False)
+        self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
+                                               Constants.INGESTION + Constants.JSON)
         arguments = parser.parse_args()
         self.force = arguments.force
         self.to_process = arguments.r
@@ -1252,8 +1254,6 @@ class ManifestGenerator(object):
         self.change_report_dict = ChangesSince()
         if not arguments.no_manifests or arguments.r is not None:
             self.process()
-        self.ingestion_seq_path = os.path.join(Constants.ROOT, Constants.MANIFESTS, Constants.REF_DATA,
-                                               Constants.INGESTION + Constants.JSON)
         self.sequence_look_up = self.__create_ingestion_sequence()
         if not arguments.no_integrity_tests:
             IntegrityTest(self.ingestion_seq_path)
