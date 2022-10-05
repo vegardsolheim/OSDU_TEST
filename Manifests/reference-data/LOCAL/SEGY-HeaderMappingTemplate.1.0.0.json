@@ -1,0 +1,71 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--SEGY-HeaderMappingTemplate:NorthSeaUTM3D",
+      "kind": "osdu:wks:reference-data--SEGY-HeaderMappingTemplate:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "North Sea UTM 3D",
+        "NameAlias": [
+          {
+            "AliasName": "Volve"
+          }
+        ],
+        "Description": "A SEG-Y Template for metric UTM coordinates and 100 scaling, developed for Volve.",
+        "Code": "NorthSeaUTM3D",
+        "SEGYRevision": "rev 0",
+        "VectorHeaderMapping": [
+          {
+            "KeyName": "{{NAMESPACE}}:reference-data--HeaderKeyName:INLINE:",
+            "Position": 189,
+            "ScalarIndicator": "NOSCALE",
+            "WordFormat": "{{NAMESPACE}}:reference-data--WordFormatType:INT32:",
+            "WordWidth": 4
+          },
+          {
+            "KeyName": "{{NAMESPACE}}:reference-data--HeaderKeyName:XLINE:",
+            "Position": 193,
+            "ScalarIndicator": "NOSCALE",
+            "WordFormat": "{{NAMESPACE}}:reference-data--WordFormatType:INT32:",
+            "WordWidth": 4
+          },
+          {
+            "KeyName": "{{NAMESPACE}}:reference-data--HeaderKeyName:CDPY:",
+            "Position": 181,
+            "ScalarIndicator": "OVERRIDE",
+            "ScalarOverride": -100,
+            "UoM": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+            "WordFormat": "{{NAMESPACE}}:reference-data--WordFormatType:UINT:",
+            "WordWidth": 4
+          },
+          {
+            "KeyName": "{{NAMESPACE}}:reference-data--HeaderKeyName:CDPX:",
+            "Position": 185,
+            "ScalarIndicator": "OVERRIDE",
+            "ScalarOverride": -100,
+            "UoM": "{{NAMESPACE}}:reference-data--UnitOfMeasure:m:",
+            "WordFormat": "{{NAMESPACE}}:reference-data--WordFormatType:UINT:",
+            "WordWidth": 4
+          }
+        ],
+        "Source": "Workbook Authoring/SEGY-HeaderMappingTemplate.1.0.0.xlsx; commit SHA No SHA yet."
+      }
+    }
+  ]
+}
