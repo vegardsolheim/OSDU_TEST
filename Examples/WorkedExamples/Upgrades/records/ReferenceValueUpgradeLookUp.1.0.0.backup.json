@@ -1,5 +1,5 @@
 {
-  "id": "namespace:reference-data--ReferenceValueUpgradeLookUp:BitType",
+  "id": "partition-id:reference-data--ReferenceValueUpgradeLookUp:BitType",
   "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
   "version": 1562066009929332,
   "acl": {
@@ -32,7 +32,7 @@
   "meta": [],
   "data": {
     "Source": "OSDU Data Definition",
-    "ExistenceKind": "namespace:reference-data--ExistenceKind:Actual:",
+    "ExistenceKind": "partition-id:reference-data--ExistenceKind:Actual:",
     "Name": "BitType",
     "NameAlias": [],
     "ID": "BitType",
@@ -52,18 +52,18 @@
       ]
     },
     "LookUp": {
-      "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:",
+      "partition-id:reference-data--BitType:diamond%20core:": {
+        "SupersededBy": "partition-id:reference-data--BitType:Core:",
         "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
       },
-      "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "partition-id:reference-data--BitType:insert%20roller%20cone:": {
+        "SupersededBy": "partition-id:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "partition-id:reference-data--BitType:roller%20cone:": {
+        "SupersededBy": "partition-id:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:unknown:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+      "partition-id:reference-data--BitType:unknown:": {
+        "SupersededBy": "partition-id:reference-data--BitType:Unknown:"
       }
     },
     "IsComplexUpgrade": false,

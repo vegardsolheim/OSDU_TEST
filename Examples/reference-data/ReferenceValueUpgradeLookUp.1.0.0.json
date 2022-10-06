@@ -67,18 +67,18 @@
       ]
     },
     "LookUp": {
-      "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:",
+      "namespace:reference-data--BitType:diamond%20core:": {
+        "SupersededBy": "namespace:reference-data--BitType:Core:",
         "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
       },
-      "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "namespace:reference-data--BitType:insert%20roller%20cone:": {
+        "SupersededBy": "namespace:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "namespace:reference-data--BitType:roller%20cone:": {
+        "SupersededBy": "namespace:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:unknown:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+      "namespace:reference-data--BitType:unknown:": {
+        "SupersededBy": "namespace:reference-data--BitType:Unknown:"
       }
     },
     "IsComplexUpgrade": false,
