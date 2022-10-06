@@ -284,7 +284,8 @@ class ExcelProposalParser(object):
             key = Constants.PATTERN_PROPERTIES
             prp_dict[key][proposal.name] = {}
             fill_in_dict = prp_dict[key][proposal.name]
-        elif Constants.ADDITIONAL_PROPERTIES in prp_dict:
+        elif Constants.ADDITIONAL_PROPERTIES in prp_dict and \
+                not isinstance(prp_dict[Constants.ADDITIONAL_PROPERTIES], bool):
             key = Constants.ADDITIONAL_PROPERTIES
             fill_in_dict = prp_dict[key]
         else:
@@ -523,6 +524,7 @@ class ProposalRecord(object):
         self.context = context
         self.spell = spell
         self.default = None
+        self.additional_properties = None
         self.natural_key = None
         self.inclusion_validator = inclusion_validator
         self.prp = prp
@@ -574,8 +576,10 @@ class ProposalRecord(object):
             js = json.loads(self.example)
             if isinstance(js, dict):
                 self.pattern = js.get(Constants.PATTERN)
+                self.additional_properties = js.get(Constants.ADDITIONAL_PROPERTIES)
                 self.default = js.get(Constants.DEFAULT)
-                if self.pattern is not None or self.default is not None:  # only then change example
+                if self.pattern is not None or self.default is not None or \
+                        self.additional_properties is not None:  # only then change example
                     self.example = js.get(Constants.EXAMPLE)
                 elif self.type != Constants.STRING:  # else if target is a string, leave it untouched as string
                     self.example = js
@@ -698,7 +702,8 @@ class ProposalRecord(object):
             prp_dict[Constants.ADDITIONAL_PROPERTIES] = False
         elif self.type == f'{Constants.OBJECT}/{Constants.ADDITIONAL_PROPERTIES.lower()}':
             prp_dict[Constants.TYPE] = Constants.OBJECT
-            prp_dict[Constants.ADDITIONAL_PROPERTIES] = {Constants.TYPE: Constants.OBJECT}
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = {Constants.TYPE: Constants.OBJECT,
+                                                         Constants.ADDITIONAL_PROPERTIES: False}
         else:
             prp_dict[Constants.TYPE] = self.type
 
@@ -720,6 +725,8 @@ class ProposalRecord(object):
             prp_dict[Constants.PATTERN] = self.pattern
         if self.default is not None:
             prp_dict[Constants.DEFAULT] = self.default
+        if self.additional_properties is not None:
+            prp_dict[Constants.ADDITIONAL_PROPERTIES] = self.additional_properties
         derived = self.__is_derived_value_for_schema_definition()
         if derived is not None:
             prp_dict[Constants.OSDU_DERIVED_TAG] = derived
