@@ -144,7 +144,7 @@
             "RockImageTypeID": {
               "type": "string",
               "title": "Rock Image Type ID",
-              "description": "The type of rock image. Examples include Photograph, Computed Tomography (CT), etc",
+              "description": "The type of rock image. Examples include Photograph, Computed Tomography (CT), Thin Section, etc",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-RockImageType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -190,7 +190,7 @@
             "ServiceCompanyID": {
               "type": "string",
               "title": "Service CompanyID",
-              "description": "The organisation or contractor any that originally took or acquired the image",
+              "description": "The organisation or contractor that originally took or acquired the image",
               "pattern": "^[\\w\\-\\.]+:master-data\\-\\-Organisation:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -202,25 +202,25 @@
             "ReferenceIdentifier": {
               "type": "string",
               "title": "Image Reference Identifier",
-              "description": "Unique or Distinctive Image Reference Number, Job Number, File Number, Identifier, Label, Name, etc. Typically given by the original image acquisition supplier  and as indicated in the report or file. Use this attribute to allow correlation back to the original source document, file, etc.",
+              "description": "Unique or Distinctive Image Reference Number, Job Number, File Number, Identifier, Label, Name, etc. Typically given by the original image acquisition supplier and as indicated in the report or file. Use this attribute to allow correlation back to the original source document, file, etc.",
               "example": "X12A"
             },
             "Remark": {
               "type": "string",
               "title": "Remark",
-              "description": "Remarks regarding the image acquisition and processing environment or parameters",
+              "description": "Remarks regarding the image acquisition and or processing environment or parameters",
               "example": "Natural light. Taken in the field."
             },
             "FormatInterval": {
               "type": "number",
               "title": "Format Interval",
-              "description": "The interval included in the image. Typically used for conventional  core. For example 1m or 4m",
+              "description": "The interval included in the image. Typically used for conventional core. For example 1m or 4m",
               "example": 4,
               "x-osdu-frame-of-reference": "UOM:length"
             },
-            "TexturalHeader": {
+            "TextualHeader": {
               "type": "array",
-              "title": "Textural Header",
+              "title": "Textual Header",
               "description": "A free text array to capture the image file header or image parameters for knowledge capture, index and search purposes. Header values can be extracted from, e.g., Exchangeable Image File Format (EXIF) properties, Digital Imaging and Communications in Medicine (DICOM) header properties (such as x-ray intensity) and etc.",
               "example": [
                 "File Size: 322 kB\nFile Type: JPEG\nMIME Type: image/jpeg\nImage Width: 1231\nImage Height: 927\nEncoding Process: Baseline DCT, Huffman coding\nBits Per Sample: 8\nColor Components: 3\nX Resolution: 1\nY Resolution: 1\nSoftware: Google\nYCbCr Sub Sampling: YCbCr4:2:0 (2 2)"
@@ -228,6 +228,24 @@
               "items": {
                 "type": "string"
               }
+            },
+            "LightingConditionID": {
+              "type": "string",
+              "title": "Lighting Condition ID",
+              "description": "The type of lighting conditions captured in the image. Examples include Ultraviolet, White, Natural, etc",
+              "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-ImageLightingCondition:[\\w\\-\\.\\:\\%]+:[0-9]*$",
+              "x-osdu-relationship": [
+                {
+                  "GroupType": "reference-data",
+                  "EntityType": "ImageLightingCondition"
+                }
+              ]
+            },
+            "Magnification": {
+              "type": "number",
+              "title": "Magnification",
+              "description": "Magnification of the image",
+              "example": 5
             }
           },
           "title": "IndividualProperties"
@@ -250,7 +268,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-supported-file-formats": [
     "JPEG",
     "DICOM"
