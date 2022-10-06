@@ -12,14 +12,13 @@ class ExampleValidator(object):
             jsonschema.validate(self.record, self.schema)
             return True
         except jsonschema.ValidationError as err:
-            msg = self.__fish_error_hints(str(err))
-            if msg:
+            if msg := self.__fish_error_hints(str(err)):
                 Logger.log_error_or_warning(msg)  # short enough to report here
             else:  # report all
                 print(err)
             return False
         except jsonschema.exceptions.SchemaError as err:
-            print('Schema error: {}'.format(err))
+            print(f'Schema error: {err}')
             return False
 
     @staticmethod
