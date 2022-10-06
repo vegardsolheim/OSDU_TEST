@@ -269,6 +269,8 @@ class "RockImage" <<work-product-component>>
    "RockImage" --> "1" "Coring" : "CoringID"
    "RockImage" --> "1" "WellLog" : "DepthShiftID"
    "RockImage" --> "1" "Organisation" : "ServiceCompanyID"
+   class "ImageLightingCondition" <<reference-data>>
+   "RockImage" --> "1" "ImageLightingCondition" : "LightingConditionID"
 }
 package "Legend"  <<rectangle>> #EEEEEE {
    abstract class "Super Type" <<Abstraction>>
