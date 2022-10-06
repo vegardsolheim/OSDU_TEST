@@ -254,9 +254,8 @@ class OsduProposalTemplate(object):
         return ws
 
     def __set_up_sheet(self, entity_prp, ws: WS, sheet_name: str):
-        self.sheets[sheet_name] = {self.SHEET: ws,
-                                   self.RECORDS: list(),
-                                   self.LAST_ROW: self.start_row}
+        self.sheets[sheet_name] = {self.SHEET: ws, self.RECORDS: [], self.LAST_ROW: self.start_row}
+
         for key, item in self.headers.items():
             c_no = item['no']
             ws.write(0, c_no, item[self.T_HDR_NAM], item[self.T_HDR_FMT])
@@ -305,7 +304,7 @@ class OsduProposalTemplate(object):
         for name, definition in named_ranges.items():
             col = definition.get('column', 0)
             n_c = definition.get('num_column', 1)
-            ops = definition.get('options', list())
+            ops = definition.get('options', [])
             t_c = col + n_c - 1
             self.validation.write(0, t_c, name, self.bold)
             self.validation.write_column(1, t_c, ops)

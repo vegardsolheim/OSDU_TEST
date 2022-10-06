@@ -144,9 +144,10 @@ class ProposalGenerator(object):
         if schema is None:
             schema = self.generated
             if self.entity_prp[Pgc.HDR_GTY] not in ['abstract', 'data-collection', 'manifest']:
-                schema = schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA, dict())
+                schema = schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {})
                 if len(schema) == 0:  # try SDU
-                    schema = self.generated.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA.title(), dict())
+                    schema = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA.title(), {})
+
         prp = self.__get_properties_dictionary(schema)
         if prp is None:
             if 'oneOf' in schema:
@@ -154,10 +155,10 @@ class ProposalGenerator(object):
                                    'Please edit JSON in Authoring manually.')
             elif Constants.D_REF in schema:
                 start_idx = self.__add_all_of_d_ref_record(ws, schema, start_idx)
-            for one_of in schema.get(Constants.ALL_OF, list()):
+            for one_of in schema.get(Constants.ALL_OF, []):
                 start_idx = self.__scan_properties(ws, one_of, start_idx=start_idx)
         elif not self.__is_extension(schema):
-            required = schema.get(Constants.REQUIRED, list())
+            required = schema.get(Constants.REQUIRED, [])
             for k, p in prp.items():
                 record = self.__make_property_record(k, p, required)
                 self.workbook.add_record_to_sheet(ws, record, start_idx)
@@ -165,14 +166,10 @@ class ProposalGenerator(object):
         return start_idx
 
     @staticmethod
-    def __get_properties_dictionary(schema: dict)->Union[dict, None]:
-        for p in [Constants.PROPERTIES, Constants.PATTERN_PROPERTIES]:
-            if p in schema:
-                return schema[p]
-        if Constants.ADDITIONAL_PROPERTIES in schema:
-            result = {Constants.ADDITIONAL_PROPERTIES: schema[Constants.ADDITIONAL_PROPERTIES] }
-            return result
-        return None
+    def __get_properties_dictionary(schema: dict) -> Union[dict, None]:
+        return next((schema[p] for p in [Constants.PROPERTIES, Constants.PATTERN_PROPERTIES] if p in schema),
+                    {Constants.ADDITIONAL_PROPERTIES: schema[Constants.ADDITIONAL_PROPERTIES]} if
+                    Constants.ADDITIONAL_PROPERTIES in schema else None)
 
     def __add_all_of_d_ref_record(self, ws: WS, schema: dict, start_idx: int) -> int:
         ref = schema[Constants.D_REF]
@@ -180,7 +177,7 @@ class ProposalGenerator(object):
         for test in Pgc.ABSTRACTIONS:
             is_abstraction = is_abstraction or test in ref
         if not is_abstraction:
-            record = self.__make_property_record('allOf', schema, list())
+            record = self.__make_property_record('allOf', schema, [])
             self.workbook.add_record_to_sheet(ws, record, start_idx)
             start_idx += 1
         return start_idx
@@ -189,8 +186,8 @@ class ProposalGenerator(object):
     def __is_extension(schema: dict) -> bool:
         result = False
         if isinstance(schema, dict):
-            properties = schema.get(Constants.PROPERTIES, dict())
-            e_prp = properties.get(Constants.EXTENSION_PROPERTIES, dict())
+            properties = schema.get(Constants.PROPERTIES, {})
+            e_prp = properties.get(Constants.EXTENSION_PROPERTIES, {})
             result = len(properties) == 1 and schema.get(Constants.TYPE) == Constants.OBJECT and e_prp.get(
                 Constants.TYPE) == Constants.OBJECT
         return result
@@ -206,9 +203,7 @@ class ProposalGenerator(object):
             example = self.__prepare_example(prp)
             result[Pgc.REC_EXA] = example
             if 'enum' in prp:
-                result[
-                    Pgc.REC_EXA
-                ] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, list()))}"
+                result[Pgc.REC_EXA] = f"{Constants.ENUM}:{'|'.join(prp.get(Constants.ENUM, []))}"
 
             result[Pgc.REC_ACT] = OsduProposalTemplate.NO_CHANGE  # this is default
             self.__set_flags(name, required, prp, result)
@@ -280,7 +275,7 @@ class ProposalGenerator(object):
         result[Pgc.REC_IDR] = DerivedPropertiesAndRelationships.json_schema_to_proposal_cell(derived)
 
     def __make_array(self, prp: dict, result: dict, parent_name: str):
-        item = prp.get(Constants.ITEMS, dict())
+        item = prp.get(Constants.ITEMS, {})
         typ = self.__get_array_type_from_item(item)
         result[Pgc.REC_FMT] = typ
         self.__make_relationship(item, result)
@@ -297,7 +292,7 @@ class ProposalGenerator(object):
     def __get_array_type_from_item(item: dict) -> str:
         typ = item.get(Constants.TYPE, '')
         if typ == Constants.ARRAY:
-            inner_item = item.get(Constants.ITEMS, dict())
+            inner_item = item.get(Constants.ITEMS, {})
             typ = ProposalGenerator.__get_array_type_from_item(inner_item)
             typ = f'array({typ})'
         return typ
@@ -511,7 +506,6 @@ class ProposalGenerator(object):
     def __set_virtual_property_defaults(self, result: dict):
         vp = self.generated.get(Constants.OSDU_VIRTUAL_PROPERTIES, {})
         if len(vp) == 0:
-            priorities = None
             group_type = result[Pgc.HDR_GTY]
             if group_type == Constants.MASTER_DATA_FACILITY:
                 priorities = [{Constants.PATH: 'data.FacilityName'}]
@@ -540,8 +534,8 @@ class ProposalGenerator(object):
         if side_car is not None:
             result[Pgc.HDR_GTY] = Constants.MASTER_DATA_SIDE_CAR
         else:
-            prp = self.generated.get(Constants.PROPERTIES,
-                                     dict()).get(Constants.SYS_DATA, dict()).get(Constants.ALL_OF, dict())
+            prp = self.generated.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA, {}).get(Constants.ALL_OF, {})
+
             for one in prp:
                 d_ref = one.get(Constants.D_REF, '')
                 if 'AbstractProject' in d_ref:
@@ -617,7 +611,8 @@ class ProposalGenerator(object):
         self.virtual_properties = VirtualProperties(vp)
         fn = os.path.splitext(os.path.basename(proposal_source))[0]
         self.sem_version = '.'.join(fn.split('.')[-3:])
-        self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, '.upd' + Constants.EXCEL_EXTENSION)
+        self.workbook_path = proposal_source.replace(Constants.EXCEL_EXTENSION, f'.upd{Constants.EXCEL_EXTENSION}')
+
         self.workbook = OsduProposalTemplate(self.workbook_path)
         self.included_fragments = IncludedSchemaFragments(self.generated, None)
         self.__read_workbook(proposal_source)
@@ -644,7 +639,7 @@ class ProposalGenerator(object):
             self.workbook.add_virtual_properties_sheet(self.virtual_properties)
             return
         if sheet_name == self.sem_version:
-            ws = self.__setup_main_sheet(dict())
+            ws = self.__setup_main_sheet({})
         else:
             ws = self.__setup_nested_sheet()
         headers, properties, override = self.__extract_properties_from_sheet(sheet)
@@ -716,7 +711,8 @@ class ProposalGenerator(object):
                             else:
                                 action = 'Overrides kept and highlighted.'
                             Logger.log_error_or_warning(
-                                f'Warning: final values were overridden: {result[col]} -> {cell.value}. Action: {action}'
+                                f'Warning: final values were overridden: {result[col]} -> {cell.value}. '
+                                f'Action: {action}'
                             )
 
                 if result:
