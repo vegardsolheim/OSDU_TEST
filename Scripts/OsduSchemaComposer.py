@@ -477,10 +477,11 @@ class OsduSchemaComposer(object):
                                         f', relation property {root}.')
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
         if len(groups) == 0 and len(entities) == 0 and \
-                    raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
+                raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
                                                Constants.ANY_REFERENCE_DATA_KIND,
                                                Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
-            Logger.log_error_or_warning(f'Error: relationship pattern for {root} does not resolve: {raw[Constants.PATTERN]}')
+            Logger.log_error_or_warning(
+                f'Error: relationship pattern for {root} does not resolve: {raw[Constants.PATTERN]}')
 
         for i in range(len(entities)):
             entity = entities[i]
@@ -488,7 +489,8 @@ class OsduSchemaComposer(object):
             path_check = Utility.get_authoring_path(entity, False)
             if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_PATTERN not in entity and
                                        Constants.ANY_ENTITY_PATTERN not in entity):
-                Logger.log_error_or_warning(f'Error on entity {self.entity_info.entity_type}, property {root}: target entity {entity} is not defined as schema.')
+                Logger.log_error_or_warning(
+                    f'Error on entity {self.entity_info.entity_type}, property {root}: target entity {entity} is not defined as schema.')
 
             r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
                  'cardinality': cardinality}
@@ -732,11 +734,11 @@ class OsduSchemaComposer(object):
     @staticmethod
     def __filter_json_artefacts(schema: Any, cumulative_key: str, key: str) -> str:
         if isinstance(schema, dict) and \
-                        schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
-                        key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
+                schema.get(Constants.TYPE, '') == Constants.OBJECT and key == Constants.PROPERTIES or \
+                key == Constants.ALL_OF or key == Constants.ONE_OF or key == Constants.D_REF:
             return cumulative_key
         elif isinstance(schema, dict) and \
-                        schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
+                schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
             return f'{cumulative_key}[]'
         else:
             return f'{cumulative_key}.{key}'
@@ -780,7 +782,6 @@ class OsduSchemaComposer(object):
             errors.update(spell.check_text(title))
             if len(errors) > 0:
                 Logger.log_spelling(f"Generated {spell.context} Spelling [{entity} {key}]: {', '.join(errors)}")
-
 
             for key, value in schema.items():
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
@@ -846,7 +847,9 @@ class OsduSchemaComposer(object):
                     f'authority:namespace:some-group{Constants.SEPARATOR_UNESCAPED}SomeEntity:2.7.112', 'YES', 'NO',
                     'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE', 'REGULAR',
                     'DISCRETE', 'SOURCE', 'some.body@organisation.net', 'XX', 'compliant', 'XXX',
-                    '2476492310478788247734784', '24764923104787x8824773474']
+                    '2476492310478788247734784', '24764923104787x8824773474',
+                    'osdu:wks:reference-data--SomeType:1.0.0'
+                    ]
 
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:
@@ -894,7 +897,6 @@ class OsduSchemaComposer(object):
                 ei.entity_type = entity_path.replace(sem_version, '')
             except (ValueError, IndexError) as err:
                 Logger.error_abort(f'Error: Invalid version {entity_path} for schema in {path}. {str(err)}')
-
 
             # title
             if Constants.TITLE in schema:
