@@ -742,6 +742,8 @@ class PPDMWorkbook(object):
                     value = cell.value.strip().replace('_x000D_', '\n')  # sometimes line breaks come like this
                     if value.startswith(self.LAST_UPDATED[:9]):
                         value = value.replace('-', '')  # this must match self.LAST_UPDATED
+                    elif value == 'SUPERCEDED BY':  # a persistent misspelling
+                        value = 'SUPERSEDED BY'
                     is_header = is_header and value in self.HDR
                     if is_header:
                         self.look_up[value] = cell.column
@@ -801,7 +803,7 @@ class PPDMWorkbook(object):
         for record in table:
             if superseded := record.get(Constants.CHANGE_LOG, {}).get(Constants.SYS_SUPERSEDED_BY):
                 for replacement in table:
-                    if superseded == replacement.get(Constants.NAME):
+                    if superseded in [replacement.get(Constants.NAME), replacement.get(Constants.CODE)]:
                         code = replacement.get(Constants.CODE)
                         if dsc := record.get(Constants.DESCRIPTION):
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \

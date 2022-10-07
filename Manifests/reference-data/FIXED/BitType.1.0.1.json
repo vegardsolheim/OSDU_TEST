@@ -525,11 +525,11 @@
         "Name": "PDC core",
         "Code": "PDC core",
         "InactiveIndicator": true,
-        "Description": "polycrystalline diamond compact fixed cutter bit",
+        "Description": "DEPRECATED: Please use Code=\"PDC\" with Name=\"PDC\" instead. polycrystalline diamond compact fixed cutter bit",
         "AttributionAuthority": "OSDU",
         "AttributionPublication": "http://www.rock-drill-bit.com/iadc-classification.html",
-        "Source": "Workbook Published/BitType.1.0.1.xlsx; commit SHA f8abc8fd.",
-        "CommitDate": "2022-06-24T12:46:54+02:00"
+        "Source": "Workbook Published/BitType.1.0.1.xlsx; commit SHA 2f196795.",
+        "CommitDate": "2022-07-11T12:48:46+02:00"
       }
     },
     {
