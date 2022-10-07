@@ -5,6 +5,7 @@ from typing import Union
 
 from Scripts.Constants import Constants
 from Scripts.Utility import Utility
+from Scripts.Logger import Logger
 from Scripts.EntityTypeToMarkdown import EntityTypeToMarkdown
 from Scripts.EntityDependencies import EntityDependencies
 
@@ -91,6 +92,9 @@ class WorkedExamples(object):
             if md in self.mds:
                 return md
             path = os.path.dirname(path)
+            if path == os.path.dirname(path):
+                Logger.log_error_or_warning(f'Warning: {file} could not be associated with a WorkedExample README.md')
+                return None
         return None
 
     def get_jsons_to_validate(self) -> list:
