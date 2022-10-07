@@ -807,7 +807,7 @@ class PPDMWorkbook(object):
                         code = replacement.get(Constants.CODE)
                         if dsc := record.get(Constants.DESCRIPTION):
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
-                                                            f'Name="{superseded}" instead. {dsc}'
+                                                                f'Name="{superseded}" instead. {dsc}'
                         break  # let's stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):

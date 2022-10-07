@@ -69,6 +69,21 @@ governance is now changed to OPEN.
 
 ---
 
+## VerticalMeasurementPath:1.0.1
+
+The schema was patched to version 1.0.1 to align with PPDM's type description.
+
+| Deprecated `id`                                           | Superseded by ìd`                                                      | Superseded Name   | Description                                                                                                                                                                                                                                                                                                                              |
+|-----------------------------------------------------------|------------------------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--VerticalMeasurementPath:ELEV | Not endorsed by PPDM                                                   | -                 | Measurement is in the positive vertical direction and therefore represents an elevation                                                                                                                                                                                                                                                  |
+| partition-id:reference-data--VerticalMeasurementPath:MD   | partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth     | MeasuredDepth     | DEPRECATED: Please use Code="MeasuredDepth" with Name="MeasuredDepth" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.                                            |
+| partition-id:reference-data--VerticalMeasurementPath:TVD  | partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth | TrueVerticalDepth | DEPRECATED: Please use Code="TrueVerticalDepth" with Name="TrueVerticalDepth" instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey. |
+
+
+[Back to TOC](#TOC)
+
+---
+
 ## VerticalMeasurementType:1.0.2
 
 Update of NameAlias[] for `KellyBushing`, which had incorrectly a single NameAlias with comma separated values intended
