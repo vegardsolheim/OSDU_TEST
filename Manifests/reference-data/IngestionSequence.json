@@ -1050,6 +1050,12 @@
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
   },
   {
+    "kind": "reference-data--SEGY-HeaderMappingTemplate:1.0.0",
+    "Key": "SEGY-HeaderMappingTemplate.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/SEGY-HeaderMappingTemplate.1.0.0.json",
+    "LastCommitDate": "2022-10-07T20:35:35+02:00"
+  },
+  {
     "kind": "reference-data--SampleOrientationType:1.0.0",
     "Key": "SampleOrientationType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/SampleOrientationType.1.0.0.json",
