@@ -108,12 +108,12 @@ class OsduSchemaComposer(object):
                 self.__decorate_relationships(self.schema)
                 self.__set_virtual_properties_default(self.schema)
                 os.makedirs(os.path.dirname(target), exist_ok=True)
-                inherited = self.schema.get(Constants.X_INHERITING_FROM, list())
+                inherited = self.schema.get(Constants.X_INHERITING_FROM, [])
                 inherited.extend(self.inherited_from)
                 self.schema[Constants.X_INHERITING_FROM] = inherited
                 status = 'Generated'
                 Utility.save_json(self.schema, target)
-                dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), dict())
+                dep_entry = self.entity_dependencies.get(self.entity_info.entity_version(), {})
                 register = len(dep_entry) > 0
                 sc = self.schema.get(Constants.X_SIDE_CAR)
                 if sc is not None:
@@ -174,7 +174,7 @@ class OsduSchemaComposer(object):
             Constants.JSON_EXTENSION, '')
         record_kind = f"{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:type.{type_version.replace('.', ':', 1)}"
 
-        print('\nGenerating {}'.format(Constants.TYPE_MANIFESTS.format(type_version)))
+        print(f'\nGenerating {Constants.TYPE_MANIFESTS.format(type_version)}')
         if len(type_version) == 0:
             Logger.error_abort('Error: no Type schema found.')
         for entity, path in self.type_repo.items():
@@ -301,7 +301,7 @@ class OsduSchemaComposer(object):
     def __load_schema_and_iterate(self, natural_keys: dict, nested_path: list, schema_id: str):
         if schema_id.startswith(Constants.HASH_DEFINITIONS):
             fragment = schema_id.split('/')[-1]
-            n_schema = self.schema.get('definitions', dict()).get(fragment, dict())
+            n_schema = self.schema.get('definitions', {}).get(fragment, {})
         else:
             path = Utility.find_file(schema_id.split('/')[-1], Constants.GENERATED_FOLDER,
                                      root=Constants.SCHEMA_ROOT)
@@ -371,9 +371,7 @@ class OsduSchemaComposer(object):
         elif not entity.endswith(Constants.JSON_EXTENSION):
             entity = Utility.make_json_extension(entity)
         path = Utility.find_file(entity, Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
-        if path is not None:
-            return os.path.basename(os.path.dirname(path))
-        return None
+        return os.path.basename(os.path.dirname(path)) if path is not None else None
 
     def __add_super_classes(self):
         for value in Constants.ABSTRACTIONS.values():
@@ -468,19 +466,23 @@ class OsduSchemaComposer(object):
             elif array and key == 'oneOf' or not array:
                 k = key
             else:
-                k = '{}.{}'.format(root, key)  # keep the context
+                k = f'{root}.{key}'
             self.__process(value, my_dependencies, my_relations, k,
                            array or self.__is_array(value) or key == Constants.ITEMS, is_deprecated)
 
     def __process_pattern(self, cardinality, my_relations, raw, root):
         typ = raw.get(Constants.TYPE)
         if typ is None or typ != Constants.STRING:
-            Logger.log_error_or_warning('Error: missing or non-string type for entity {}, relation property {}.'.format(
-                self.entity_info.entity_type, root))
+            Logger.log_error_or_warning(f'Error: missing or non-string type for entity {self.entity_info.entity_type}'
+                                        f', relation property {root}.')
         groups, entities = Constants.unpack_pattern(raw[Constants.PATTERN])
-        if len(groups) == 0 and len(entities) == 0 and raw[Constants.PATTERN] != Constants.ANY_KIND_PATTERN_OPT_SEMVER:
+        if len(groups) == 0 and len(entities) == 0 and \
+                raw[Constants.PATTERN] not in [Constants.ANY_KIND_PATTERN,
+                                               Constants.ANY_REFERENCE_DATA_KIND,
+                                               Constants.ANY_KIND_PATTERN_OPT_SEMVER]:
             Logger.log_error_or_warning(
-                'Error: relationship pattern for {} does not resolve: {}'.format(root, raw[Constants.PATTERN]))
+                f'Error: relationship pattern for {root} does not resolve: {raw[Constants.PATTERN]}')
+
         for i in range(len(entities)):
             entity = entities[i]
             group = groups[i]
@@ -488,8 +490,8 @@ class OsduSchemaComposer(object):
             if path_check is None and (entity != Constants.ANY_OBJECT and Constants.ANY_PATTERN not in entity and
                                        Constants.ANY_ENTITY_PATTERN not in entity):
                 Logger.log_error_or_warning(
-                    'Error on entity {}, property {}: target entity {} is not defined as schema.'.format(
-                        self.entity_info.entity_type, root, entity))
+                    f'Error on entity {self.entity_info.entity_type}, property {root}: target entity {entity} is not defined as schema.')
+
             r = {'name': root, 'targetGroup': group, 'targetEntity': entity, Constants.TYPE: 'relation',
                  'cardinality': cardinality}
             self.__set_side_car_relation_flag(entity, group, r)
@@ -519,14 +521,14 @@ class OsduSchemaComposer(object):
                     relation['isDeprecated'] = True
                 my_relations.append(relation)
             else:
-                Logger.error_abort('Error: incorrect schema inclusion reference format: {}.'.format(value))
+                Logger.error_abort(f'Error: incorrect schema inclusion reference format: {value}.')
 
     def __update_inherited_from(self, entity: str):
         et = entity.split('.')[0]
-        version = entity.replace(et + '.', '')
+        version = entity.replace(f'{et}.', '')
         inherited = Constants.ABSTRACTIONS.get(et)
         if inherited and inherited not in self.inherited_from:
-            kind = '{}:{}:{}:{}'.format(Constants.DEFAULT_KIND_AUTHORITY, Constants.WKS, et, version)
+            kind = f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:{et}:{version}'
             self.inherited_from.append({'name': inherited, 'kind': kind})
 
     @staticmethod
@@ -588,7 +590,7 @@ class OsduSchemaComposer(object):
                 if tag.startswith('x-osdu-'):
                     self.schema[tag] = prp
         except KeyError as err:
-            Logger.error_abort('Unexpected schema error: {}.'.format(str(err)))
+            Logger.error_abort(f'Unexpected schema error: {str(err)}.')
 
     @staticmethod
     def __name_anonymous_objects(all_of: list):
@@ -596,21 +598,20 @@ class OsduSchemaComposer(object):
         for one in all_of:
             t = one.get(Constants.TYPE)
             title = one.get(Constants.TITLE)
-            if one.get(Constants.PROPERTIES, dict()).get(Constants.EXTENSION_PROPERTIES) is not None:
+            if one.get(Constants.PROPERTIES, {}).get(Constants.EXTENSION_PROPERTIES) is not None:
                 new_title = Constants.EXTENSION_PROPERTIES
             else:
                 new_title = 'IndividualProperties'
             if t is not None and title is None:
                 if new_title != Constants.EXTENSION_PROPERTIES:
                     if count > 0:
-                        new_title += '{}_{}'.format(new_title, count)
+                        new_title += f'{new_title}_{count}'
                     count += 1
                 one[Constants.TITLE] = new_title
 
     def __copy_definitions(self):
-        source = self.raw_schema.get('definitions')
-        if source:
-            definitions = self.schema.get('definitions', dict())
+        if source := self.raw_schema.get('definitions'):
+            definitions = self.schema.get('definitions', {})
             for key, value in source.items():
                 definitions[key] = value
             self.schema['definitions'] = definitions
@@ -620,19 +621,19 @@ class OsduSchemaComposer(object):
             e_name = Constants.ANY_ENTITY_PATTERN
         else:
             e_name = self.entity_info.entity_type
-        return '{}:{}{}{}:{}$'.format(Constants.SRN_NAMESPACE_PREFIX_P, self.entity_info.group_type,
-                                      Constants.SLASH_SEPARATOR, e_name, Constants.ANY_PATTERN)
+        return f'{Constants.SRN_NAMESPACE_PREFIX_P}:{self.entity_info.group_type}{Constants.SLASH_SEPARATOR}{e_name}:{Constants.ANY_PATTERN}$'
 
     def __set_id_example(self):
-        guid = uuid.uuid5(uuid.NAMESPACE_URL, 'Unique{}{}{}'.format(self.entity_info.group_type,
-                                                                    Constants.SEPARATOR_UNESCAPED,
-                                                                    self.entity_info.entity_type))  # deterministic guid
-        return '{}:{}{}{}:{}'.format(Constants.SRN_NAMESPACE_PREFIX, self.entity_info.group_type,
-                                     Constants.SEPARATOR_UNESCAPED, self.entity_info.entity_type, guid)
+        # deterministic guid
+        guid = uuid.uuid5(uuid.NAMESPACE_URL, f'Unique{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}'
+                                              f'{self.entity_info.entity_type}')
+
+        return f'{Constants.SRN_NAMESPACE_PREFIX}:{self.entity_info.group_type}{Constants.SEPARATOR_UNESCAPED}' \
+               f'{self.entity_info.entity_type}:{guid}'
 
     def __set_kind_example(self):
-        return 'osdu:wks:{}:{}.{}.{}'.format(self.entity_info.kind_entity_type(), self.entity_info.major_version,
-                                             self.entity_info.minor_version, self.entity_info.patch_version)
+        return f'osdu:wks:{self.entity_info.kind_entity_type()}:{self.entity_info.major_version}.' \
+               f'{self.entity_info.minor_version}.{self.entity_info.patch_version}'
 
     def __test_patterns(self):
         patterns = {}
@@ -665,27 +666,27 @@ class OsduSchemaComposer(object):
                     self.__check_that_property_exists_in_target(entity, info)
                 if len(entities) == 0:
                     prp = info.get(DerivedPropertiesAndRelationships.DERIVE_PROPERTY_NAME).split('.')[-1]
-                    Logger.log_error_or_warning(
-                        'Error in derived property for entity {} {}; '
-                        'target could not be found via pattern {}.'.format(self.entity_info.entity_type, prp, pattern))
+                    Logger.log_error_or_warning(f'Error in derived property for entity {self.entity_info.entity_type} '
+                                                f'{prp}; target could not be found via pattern {pattern}.')
 
     def __check_that_property_exists_in_target(self, entity, info):
-        search_for = '{}.*{}'.format(entity, Constants.JSON_EXTENSION)
+        search_for = f'{entity}.*{Constants.JSON_EXTENSION}'
         paths = Utility.find_files(Constants.GENERATED_FOLDER, Constants.SCHEMA_ROOT, search_for)
         if len(paths) > 0:
             target_schema = Utility.load_json(paths[0])
             prp_list = {}
             self.__create_property_list(target_schema, '', prp_list)
-            check = '.data.{}.{}'.format(
-                info.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY, ''), Constants.TYPE)
+            check = f".data.{info.get(DerivedPropertiesAndRelationships.TARGET_PROPERTY, '')}.{Constants.TYPE}"
+
             if check not in prp_list.keys():
-                Logger.log_error_or_warning(
-                    'Error in derived property definition: '
-                    'entity {}, derived property {}.'.format(self.entity_info.entity_type, info.get('sourceProperty')))
+                Logger.log_error_or_warning(f"Error in derived property definition: entity "
+                                            f"{self.entity_info.entity_type}, derived property "
+                                            f"{info.get('sourceProperty')}.")
+
             elif prp_list[check] != info[DerivedPropertiesAndRelationships.EXPECTED_TYPE]:
-                Logger.log_error_or_warning(
-                    'Error in derived property, mismatching value types: entity {}, '
-                    'derived property {}.'.format(self.entity_info.entity_type, info.get('sourceProperty')))
+                Logger.log_error_or_warning(f"Error in derived property, mismatching value types: entity "
+                                            f"{self.entity_info.entity_type}, derived property "
+                                            f"{info.get('sourceProperty')}.")
 
     def __find_derived_property_info(self, schema: Any, cumulative_key: str,
                                      derived_properties: DerivedPropertiesAndRelationships):
@@ -738,21 +739,19 @@ class OsduSchemaComposer(object):
             return cumulative_key
         elif isinstance(schema, dict) and \
                 schema.get(Constants.TYPE, '') == Constants.ARRAY and key == Constants.ITEMS:
-            return cumulative_key + '[]'
+            return f'{cumulative_key}[]'
         else:
-            return cumulative_key + '.' + key
+            return f'{cumulative_key}.{key}'
 
     def __test_uom_hints(self):
-        uom_hints = {Constants.PROPERTIES: list(), 'unitReferences': list()}
+        uom_hints = {Constants.PROPERTIES: [], 'unitReferences': []}
         self.__find_uom_hints(self.schema, '', uom_hints)
         for uom_spec in uom_hints['unitReferences']:
             for prp, uom in uom_spec.items():
                 found = self.__search_referenced_uom_property(prp, uom, uom_hints[Constants.PROPERTIES])
                 if not found:
-                    Logger.log_error_or_warning(
-                        'Error: {} has "{}" with UOM_via_property, which refers to property "{}", '
-                        'which is not found in the schema.'.format(self.entity_info.entity_type,
-                                                                   prp.split('.')[-1], uom))
+                    Logger.log_error_or_warning(f"""Error: {self.entity_info.entity_type} has "{prp.split('.')[-1]}" 
+                    with UOM_via_property, which refers to property "{uom}", which is not found in the schema.""")
 
     def __search_referenced_uom_property(self, prp, uom, property_candidates):
         found = False
@@ -762,15 +761,15 @@ class OsduSchemaComposer(object):
                 if double_check:
                     found = True
         if not found:
-            Logger.log_error_or_warning(
-                'Warning: {}: UOM_via_property reference not same level for "{}" "{}". '
-                'The normalizer may not support that.'.format(self.entity_info.entity_type, prp, uom))
+            Logger.log_error_or_warning(f'Warning: {self.entity_info.entity_type}: '
+                                        f'UOM_via_property reference not same level for "{prp}" "{uom}". '
+                                        f'The normalizer may not support that.')
+
         return found
 
     def __check_spelling(self):
-        self.spell.context = '{}/{}.{}.{}.{}'.format(self.entity_info.group_type, self.entity_info.entity_type,
-                                                     self.entity_info.major_version, self.entity_info.minor_version,
-                                                     self.entity_info.patch_version)
+        self.spell.context = f'{self.entity_info.group_type}/{self.entity_info.entity_type}.{self.entity_info.major_version}.{self.entity_info.minor_version}.{self.entity_info.patch_version}'
+
         self.__traverse_schema_for_spelling(self.spell, self.schema, self.entity_info.entity_type, 'Root')
 
     @staticmethod
@@ -782,8 +781,7 @@ class OsduSchemaComposer(object):
             errors.update(spell.check_text(description))
             errors.update(spell.check_text(title))
             if len(errors) > 0:
-                Logger.log_spelling(
-                    'Generated {} Spelling [{} {}]: {}'.format(spell.context, entity, key, ', '.join(errors)))
+                Logger.log_spelling(f"Generated {spell.context} Spelling [{entity} {key}]: {', '.join(errors)}")
 
             for key, value in schema.items():
                 OsduSchemaComposer.__traverse_schema_for_spelling(spell, value, entity, key)
@@ -824,7 +822,7 @@ class OsduSchemaComposer(object):
                 uom_hints['unitReferences'].append(element)
         else:
             for key, value in schema.items():
-                k = cumulative_key + '.' + key
+                k = f'{cumulative_key}.{key}'
                 if OsduSchemaComposer.__is_a_relation_candidate(value):
                     uom_hints[Constants.PROPERTIES].append(k)
                 OsduSchemaComposer.__find_uom_hints(value, k, uom_hints)
@@ -839,25 +837,20 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __get_fixed_example_matches():
-        examples = [
-            '40dDEB359BF82F91b5d647AdBF4A8CA7',  # MD5 checksum
-            'namespace:workspace' + Constants.SEPARATOR_UNESCAPED +
-            'Workspace:UniqueName-7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',
-            # wildcard pattern
-            'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeProject:UniqueName$%&:',
-            'namespace:master-data' + Constants.SEPARATOR_UNESCAPED + 'SomeSurvey:UniqueName$%&:',
-            'namespace:work-product-component' + Constants.SEPARATOR_UNESCAPED + 'SomeActivity:UniqueName$%&:',
-            'authority:namespace:SomeEntity:2.7.112',  # Kind
-            'authority:namespace:some-group' + Constants.SEPARATOR_UNESCAPED + 'SomeEntity:2.7.112',  # Kind
-            'YES', 'NO', 'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE',
-            'REGULAR', 'DISCRETE', 'SOURCE',
-            'some.body@organisation.net',  # email as in acl
-            'XX',  # 2-letter country code as in legal
-            'compliant',  # AbstractLegaltags status
-            'XXX',  # matches nothing
-            '2476492310478788247734784',  # large number as string
-            '24764923104787x8824773474',  # invalid large number as string
-        ]
+        examples = ['40dDEB359BF82F91b5d647AdBF4A8CA7',
+                    f'namespace:workspace{Constants.SEPARATOR_UNESCAPED}Workspace:UniqueName-'
+                    f'7a7584f2-9a23-5109-b9cd-fa6817d00aa7:911338',
+                    f'namespace:master-data{Constants.SEPARATOR_UNESCAPED}SomeProject:UniqueName$%&:',
+                    f'namespace:master-data{Constants.SEPARATOR_UNESCAPED}SomeSurvey:UniqueName$%&:',
+                    f'namespace:work-product-component{Constants.SEPARATOR_UNESCAPED}SomeActivity:UniqueName$%&:',
+                    'authority:namespace:SomeEntity:2.7.112',
+                    f'authority:namespace:some-group{Constants.SEPARATOR_UNESCAPED}SomeEntity:2.7.112', 'YES', 'NO',
+                    'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE', 'REGULAR',
+                    'DISCRETE', 'SOURCE', 'some.body@organisation.net', 'XX', 'compliant', 'XXX',
+                    '2476492310478788247734784', '24764923104787x8824773474',
+                    'osdu:wks:reference-data--SomeType:1.0.0'
+                    ]
+
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)
         for file in all_files:
             examples.extend(OsduSchemaComposer.__create_entity_ref_examples(file))
@@ -867,10 +860,9 @@ class OsduSchemaComposer(object):
     def __create_entity_ref_examples(file_name):
         entity = OsduSchemaComposer.__extract_entity_name_from_path(os.path.basename(file_name))
         group = os.path.basename(os.path.dirname(file_name))
-        guid = uuid.uuid5(uuid.NAMESPACE_URL, '{}/{}'.format(group, entity))  # deterministic guid
-        example = '{}:{}{}{}:UniqueName-{}'.format(Constants.SRN_NAMESPACE_PREFIX,
-                                                   group, Constants.SEPARATOR_UNESCAPED, entity, guid)
-        return [example, example + ':123456', '_invalid_' + example, '_invalid' + example + ':123456']
+        guid = uuid.uuid5(uuid.NAMESPACE_URL, f'{group}/{entity}')
+        example = f'{Constants.SRN_NAMESPACE_PREFIX}:{group}{Constants.SEPARATOR_UNESCAPED}{entity}:UniqueName-{guid}'
+        return [example, f'{example}:123456', f'_invalid_{example}', f'_invalid{example}:123456']
 
     @staticmethod
     def __extract_entity_name_from_path(path: str) -> str:
@@ -880,8 +872,7 @@ class OsduSchemaComposer(object):
             sem_version = '.' + '.'.join(versions[-3:])
             return entity_path.replace(sem_version, '')
         except (ValueError, IndexError) as err:
-            Logger.error_abort(
-                'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
+            Logger.error_abort(f'Error: Invalid version {entity_path} for schema in {path}. {str(err)}')
 
     @staticmethod
     def __get_entity_info(schema, path):
@@ -905,36 +896,35 @@ class OsduSchemaComposer(object):
                 sem_version = '.' + '.'.join(versions[-3:])
                 ei.entity_type = entity_path.replace(sem_version, '')
             except (ValueError, IndexError) as err:
-                Logger.error_abort(
-                    'Error: Invalid version {} for schema in {}. {}'.format(entity_path, path, str(err)))
+                Logger.error_abort(f'Error: Invalid version {entity_path} for schema in {path}. {str(err)}')
 
             # title
             if Constants.TITLE in schema:
                 ei.title = schema[Constants.TITLE]
             else:
                 ei.title = ei.entity_type
-                Logger.log_error_or_warning(
-                    'Warning: The title property is missing in the schema: {}'.format(ei.entity_type))
+                Logger.log_error_or_warning(f'Warning: The title property is missing in the schema: {ei.entity_type}')
+
             # description
             if Constants.DESCRIPTION in schema:
                 ei.description = schema[Constants.DESCRIPTION]
             else:
-                ei.description = 'The {} entity. TODO: improve.'.format(ei.entity_type)
-                Logger.log_error_or_warning("Warning: The entity's description is missing: {}".format(ei.entity_type))
+                ei.description = f'The {ei.entity_type} entity. TODO: improve.'
+                Logger.log_error_or_warning(f"Warning: The entity's description is missing: {ei.entity_type}")
+
             return ei
         else:
-            Logger.error_abort('Invalid entity type schema in {}.'.format(path))
+            Logger.error_abort(f'Invalid entity type schema in {path}.')
 
     @staticmethod
     def _report_inconsistencies(group_id, group_path, entity_id, entity_path):
         if entity_id != entity_path:
-            Logger.log_error_or_warning('Warning: inconsistent entity name in $id ({}) and file name ({}). '
-                                        'The generated schema will use the file name derived '
-                                        'entity.'.format(entity_id, entity_path))
+            Logger.log_error_or_warning(f'Warning: inconsistent entity name in $id ({entity_id}) and file name '
+                                        f'({entity_path}). The generated schema will use the file name derived entity.')
+
         if group_id != group_path and not entity_id.startswith(Constants.GENERIC):
-            Logger.log_error_or_warning('Warning: inconsistent group name in $id ({}) and file name({}). '
-                                        'The generated schema will use the file name derived '
-                                        'group.'.format(group_id, group_path))
+            Logger.log_error_or_warning(f'Warning: inconsistent group name in $id ({group_id}) and file name'
+                                        f'({group_path}). The generated schema will use the file name derived group.')
 
     @staticmethod
     def assert_file_name_uniqueness():
@@ -962,7 +952,7 @@ class OsduSchemaComposer(object):
                 group_type = gt
             unique = unique and gt == group_type
             if gt != group_type:
-                Logger.log_error_or_warning('Error: {} in {}'.format(key, ', '.join(value)))
+                Logger.log_error_or_warning(f"Error: {key} in {', '.join(value)}")
         return unique
 
     def __decorate_relationships(self, schema):
@@ -982,8 +972,7 @@ class OsduSchemaComposer(object):
     def __set_virtual_properties_default(schema: dict):
         vp = schema.get(Constants.OSDU_VIRTUAL_PROPERTIES)
         if not vp:
-            vp = VirtualProperties.default_virtual_properties(schema)
-            if vp:
+            if vp := VirtualProperties.default_virtual_properties(schema):
                 schema[Constants.OSDU_VIRTUAL_PROPERTIES] = vp
 
     @staticmethod
@@ -1073,15 +1062,15 @@ class OsduSchemaComposer(object):
             target = s
             pattern = s.get(Constants.PATTERN)
         elif Constants.ITEMS in s:
-            target = s.get(Constants.ITEMS, dict())
+            target = s.get(Constants.ITEMS, {})
             pattern = target.get(Constants.PATTERN)
         if pattern is not None and target is not None:
-            pattern = pattern[1:len(pattern) - 1]
-            pattern = '^{}{})$'.format(Constants.SURROGATE_KEY, pattern)
+            pattern = pattern[1:-1]
+            pattern = f'^{Constants.SURROGATE_KEY}{pattern})$'
             target[Constants.PATTERN] = pattern
 
     def __copy_properties_block(self, authoring_schema):
-        target_data = self.schema.get(Constants.PROPERTIES, dict()).get(Constants.SYS_DATA)
+        target_data = self.schema.get(Constants.PROPERTIES, {}).get(Constants.SYS_DATA)
         if isinstance(target_data, dict):
             all_of = target_data.get(Constants.ALL_OF)
             keys = [Constants.TYPE, Constants.TITLE, Constants.DESCRIPTION, Constants.PROPERTIES]
@@ -1097,9 +1086,8 @@ class OsduSchemaComposer(object):
         ei.major_version = '1'
         ei.minor_version = '0'
         ei.patch_version = '0'
-        ei.description = 'An auto-generated placeholder schema representing {} group-type records in ' \
-                         'data loading/ingestion/creation manifests. Do not use this kind for actual ' \
-                         'records.'.format(ei.group_type)
+        ei.description = f'An auto-generated placeholder schema representing {ei.group_type} group-type records in data loading/ingestion/creation manifests. Do not use this kind for actual records.'
+
         return ei
 
     @staticmethod
@@ -1109,7 +1097,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __create_authoring_manifest_record_path(entity_info: EntityInfo) -> str:
-        f_name = '{}{}'.format(entity_info.entity_version(), Constants.JSON_EXTENSION)
+        f_name = f'{entity_info.entity_version()}{Constants.JSON_EXTENSION}'
         return os.path.join(
             Constants.SCHEMA_ROOT, *Constants.AUTHORING_FOLDER, 'manifest', f_name
         )
@@ -1170,9 +1158,9 @@ class OsduSchemaComposer(object):
             ref_value_types = n_done
             n_done = []
         if give_up >= nof_tries:
-            msg = ''.join('\n  {}'.format(' - '.join(rt)) for rt in recursive_types)
-            print('Information: There are cyclic dependencies '
-                  'for there following reference value types: {}'.format(msg))
+            msg = ''.join(f"\n  {' - '.join(rt)}" for rt in recursive_types)
+            print(f'Information: There are cyclic dependencies for there following reference value types: {msg}')
+
         for _ in range(last_count, self.__nof_schemas):
             Progress.increment_schemas()
         if Constants.REFERENCE_VALUES_REPO is None:
@@ -1258,7 +1246,7 @@ class OsduSchemaComposer(object):
         path = os.path.join(Constants.REFERENCE_VALUES_REPO, *Constants.MANIFESTS_FOLDER,
                             Constants.REFERENCE_DATA_GROUP_TYPE, 'ReferenceValueTypeDependencies.json')
         Utility.save_json(final, path)
-        print('Generated {}'.format(path))
+        print(f'Generated {path}')
 
     def __must_be_sorted_for_internal_references(self, vt: str) -> bool:
         related_ones = []
@@ -1287,7 +1275,7 @@ class OsduSchemaComposer(object):
         initial_merge = merge
         for key, recursions in initial_merge.items():
             cyc = recursions
-            for other_key, other_values in initial_merge.items():
+            for other_values in initial_merge.values():
                 if key in other_values:
                     for other in other_values:
                         if other not in cyc:
@@ -1315,7 +1303,7 @@ class OsduSchemaComposer(object):
 
     @staticmethod
     def __find_geo_json_fragments(target_path: str) -> list:
-        search = f'AbstractGeoJson.*.json'
+        search = 'AbstractGeoJson.*.json'
         files = Utility.find_files([*Constants.AUTHORING_FOLDER, Constants.ABSTRACT], Constants.SCHEMA_ROOT,
                                    search_expression=search)
         latest_versions = {}
