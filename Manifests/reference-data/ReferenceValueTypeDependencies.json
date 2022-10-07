@@ -231,7 +231,7 @@
     "SeismicAttributeType.1.0.0",
     "SeismicBinGridType.1.0.0",
     "SeismicDomainType.1.0.0",
-    "SeismicEnergySourceType.1.0.0",
+    "SeismicEnergySourceType.1.0.1",
     "SeismicFaultType.1.0.0",
     "SeismicFilteringType.1.0.0",
     "SeismicGatherType.1.0.0",
