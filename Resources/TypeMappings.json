@@ -283,6 +283,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "VerticalMeasurementType"
   },
+  "Well Depth Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VerticalMeasurementPath"
+  },
   "Well Fluid Direction": {
     "AliasName": "PPDM List Name",
     "OSDU": "WellFluidDirection"

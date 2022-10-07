@@ -801,11 +801,11 @@ class PPDMWorkbook(object):
         for record in table:
             if superseded := record.get(Constants.CHANGE_LOG, {}).get(Constants.SYS_SUPERSEDED_BY):
                 for replacement in table:
-                    if superseded == replacement.get(Constants.NAME):
+                    if superseded in [replacement.get(Constants.NAME), replacement.get(Constants.CODE)]:
                         code = replacement.get(Constants.CODE)
                         if dsc := record.get(Constants.DESCRIPTION):
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
-                                                            f'Name="{superseded}" instead. {dsc}'
+                                                                f'Name="{superseded}" instead. {dsc}'
                         break  # let's stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):
