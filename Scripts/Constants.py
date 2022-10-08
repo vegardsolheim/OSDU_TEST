@@ -181,7 +181,7 @@ class Constants(object):
                     'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
-                    'AbstractSurvey': 'Survey',
+                    'AbstractMaster': 'MasterData',
                     'AbstractDataset': 'Dataset',
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
