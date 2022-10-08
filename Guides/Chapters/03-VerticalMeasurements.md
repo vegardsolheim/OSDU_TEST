@@ -378,7 +378,7 @@ of [wellbore trajectory computation](../../Examples/WorkedExamples/WellboreTraje
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 12479.0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:ft:",
         "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
         "VerticalReferenceID": "KB-Original",

@@ -199,7 +199,7 @@ provided with this Core record fragment:
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     }
@@ -485,7 +485,7 @@ Sidewall cores have a distinctly different detailed structure. Instead of `data.
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:LOG:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Logger's Depth."
     }
@@ -685,7 +685,7 @@ and `BottomDepth` are set to the same value.
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -786,7 +786,7 @@ example record describes one (sample 22) of the 26 samples taken. Sidewall core 
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -892,7 +892,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -985,7 +985,7 @@ schema. 4 example cuttings samples are provided, representing the interval 2415-
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -1138,7 +1138,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
@@ -1225,7 +1225,7 @@ Note, that the Cuttings 2420-2425 interval, Set D went into storage in Carlisle,
     "VerticalMeasurement": {
       "VerticalReferenceID": "ZDP",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },

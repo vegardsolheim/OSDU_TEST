@@ -960,3 +960,22 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 # Snapshot 2022-09-23 (towards M15)
 
 Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
+
+1. **Reference Value Changes/Updates**
+    1. [`osdu:wks:reference-data--BitType:1.0.1`](./reference-data/BitType.1.0.1.md) 
+       schema patch to update the entity type description to
+       match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
+       instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/BitType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required.
+    2. [`osdu:wks:reference-data--SeismicEnergySourceType:1.0.1`](./reference-data/SeismicEnergySourceType.1.0.1.md)
+       schema patch to update the entity type description to match PPDM's definition and the governance mode is changed
+       to OPEN. New, refined PPDM reference values are also added, earlier OSDU values are deprecated
+       with instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required.
+   3. [`osdu:wks:reference-data--VerticalMeasurmentPath:1.0.1`](./reference-data/VerticalMeasurementPath.1.0.1.md)
+      schema patch to update the entity type description to match PPDM's definition. PPDM standard reference values are
+      added, earlier OSDU values are deprecated with instructions to replacements in the
+      respective [migration guide](../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md).
+       Migration is voluntary unless PPDM compliance is required.
