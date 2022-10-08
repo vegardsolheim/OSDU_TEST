@@ -1842,8 +1842,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--SeismicDomainType](../../E-R/reference-data/SeismicDomainType.1.0.0.md)
 <a name="Seismic-Energy-Source-Type"></a>
 * **Seismic Energy Source Type**<br>
-  (OSDU entity type **SeismicEnergySourceType** in group-type reference-data) Description: _Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--SeismicEnergySourceType](../../E-R/reference-data/SeismicEnergySourceType.1.0.0.md)
+  (OSDU entity type **SeismicEnergySourceType** in group-type reference-data) Description: _The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--SeismicEnergySourceType](../../E-R/reference-data/SeismicEnergySourceType.1.0.1.md)
 <a name="Seismic-Fault"></a>
 * **Seismic Fault**<br>
   (OSDU entity type **SeismicFault** in group-type work-product-component) Description: _A representation of a single fault picked on the basis of seismic data. The record carries information about the seismic geometry context. It can be part of an UnsealedSurfaceFramework._<br>
@@ -2288,8 +2288,8 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
     &rarr; _OSDU types/schemas:_ [reference-data--VelocityType](../../E-R/reference-data/VelocityType.1.0.0.md)
 <a name="Vertical-Measurement-Path"></a>
 * **Vertical Measurement Path**<br>
-  (OSDU entity type **VerticalMeasurementPath** in group-type reference-data) Description: _The type of vertical distance of a point in a well relative to a defined reference point._<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--VerticalMeasurementPath](../../E-R/reference-data/VerticalMeasurementPath.1.0.0.md)
+  (OSDU entity type **VerticalMeasurementPath** in group-type reference-data) Description: _The type of distance of a point relative to a defined reference point._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--VerticalMeasurementPath](../../E-R/reference-data/VerticalMeasurementPath.1.0.1.md)
 <a name="Vertical-Measurement-Source"></a>
 * **Vertical Measurement Source**<br>
   (OSDU entity type **VerticalMeasurementSource** in group-type reference-data) Description: _Used to describe the type of vertical measurement sources._<br>

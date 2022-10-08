@@ -131,7 +131,7 @@ arrays:
           {
             "VesselName": "Geco Angler",
             "ShotpointSpacing": 25.0,
-            "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
+            "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:AirGun:",
             "SourceArrayCount": 2,
             "SourceArraySpacing": 100.0,
             "Remarks": "Source configuration description"

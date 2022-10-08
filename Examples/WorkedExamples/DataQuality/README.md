@@ -170,7 +170,7 @@ rules are executed.
         "VerticalMeasurementID": "TD-Original",
         "VerticalMeasurement": 2790.0,
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Measured_From"
       },
@@ -179,7 +179,7 @@ rules are executed.
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "VerticalMeasurement": 1456,
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:PlugBackDepth:",
-        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Example VerticalReferenceID"
       },
@@ -187,7 +187,7 @@ rules are executed.
         "VerticalMeasurementID": "KB",
         "VerticalMeasurement": 2596.72,
         "VerticalMeasurementTypeID": "namespace:reference-data--VerticalMeasurementType:KellyBushing:",
-        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MD:",
+        "VerticalMeasurementPathID": "namespace:reference-data--VerticalMeasurementPath:MeasuredDepth:",
         "VerticalMeasurementUnitOfMeasureID": "namespace:reference-data--UnitOfMeasure:m:",
         "VerticalReferenceID": "Example VerticalReferenceID"
       }

@@ -9,6 +9,8 @@ The type of vertical distance of a point in a well relative to a defined referen
 * Schema status: PUBLISHED
 * Governance Authorities: PPDM
 * Reference value type, governance model: OPEN
+* **Superseded by** &rarr; [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](VerticalMeasurementPath.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--VerticalMeasurementPath:1.0.0` &rarr; `osdu:wks:reference-data--VerticalMeasurementPath:1.0.1`](../../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md)
 * Link to &rarr; [Authoring Schema VerticalMeasurementPath.1.0.0.json](../../Authoring/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Generated Schema VerticalMeasurementPath.1.0.0.json](../../Generated/reference-data/VerticalMeasurementPath.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource VerticalMeasurementPath.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//reference-data/VerticalMeasurementPath.1.0.0.json)
@@ -86,18 +88,21 @@ The type of vertical distance of a point in a well relative to a defined referen
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for VerticalMeasurementPath.1.0.0
+# Reference Values for VerticalMeasurementPath.1.0.1
 
+* **Note:** The example records refer to a newer schema version VerticalMeasurementPath.1.0.1.
 * Status: Published
 * Governance: OPEN
-* The table below shows all 3 values in the reference-values repository's manifest.
+* The table below shows all 5 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|Description|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|
-|ELEV|ELEV|Elevation|Measurement is in the positive vertical direction and therefore represents an elevation|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
-|MD|MD|Measured Depth|Measurement follows the route taken by the channel being measured and therefore represents the distance travelled|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
-|TVD|TVD|True Vertical Depth|Measurement is in the negative vertical direction and therefore represents a depth, measured from an equivalent point at the reference data directly in line vertically with the measurement location at depth.|Workbook Published/VerticalMeasurementPath.1.0.0.xlsx; commit SHA fa4e1b57.|2022-05-05T08:06:06+02:00|
+|`id` with prefix `namespace:reference-data--VerticalMeasurementPath:`|Code|Name|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|ELEV|~~ELEV~~|~~Elevation~~|~~ELEV~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~Measurement is in the positive vertical direction and therefore represents an elevation~~|~~OSDU~~|~~-~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.~~|~~2022-10-07T10:00:55+02:00~~|~~True~~|
+|MD|~~MD~~|~~Measured Depth~~|~~MD~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~DEPRECATED: Please use Code=&quot;MeasuredDepth&quot; with Name=&quot;MeasuredDepth&quot; instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.~~|~~OSDU~~|~~https://en.wikipedia.org/wiki/Depth_in_a_well~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.~~|~~2022-10-07T10:00:55+02:00~~|~~True~~|
+|MeasuredDepth|MeasuredDepth|Measured Depth|MD|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.|PPDM Members|https://en.wikipedia.org/wiki/Depth_in_a_well|Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.|2022-10-07T10:00:55+02:00|-|
+|TrueVerticalDepth|TrueVerticalDepth|True Vertical Depth|TVD|AliasNameType:Abbreviation:|StandardsOrganisation:PPDM:|True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.|PPDM Members|https://en.wikipedia.org/wiki/Depth_in_a_well|Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.|2022-10-07T10:00:55+02:00|-|
+|TVD|~~TVD~~|~~True Vertical Depth~~|~~TVD~~|~~AliasNameType:Abbreviation:~~|~~StandardsOrganisation:PPDM:~~|~~DEPRECATED: Please use Code=&quot;TrueVerticalDepth&quot; with Name=&quot;TrueVerticalDepth&quot; instead. True vertical depth is the distance in the vertical plane from the horizontal plane of the reference datum to a point within a wellbore. TVD is not reported for wells that are deemed to be vertical and/or have no wellbore directional survey.~~|~~OSDU~~|~~https://en.wikipedia.org/wiki/Depth_in_a_well~~|~~Workbook Published/VerticalMeasurementPath.1.0.1.xlsx; commit SHA 802adfca.~~|~~2022-10-07T10:00:55+02:00~~|~~True~~|
 
 
  
