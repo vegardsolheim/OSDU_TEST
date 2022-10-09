@@ -184,11 +184,30 @@ Targets (in the geometrical point of view) for a drilling plan
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeometricTargetSet
+
+
+## Outgoing Relationships for GeometricTargetSet
+
+![GeometricTargetSet](../_diagrams/master-data/GeometricTargetSet.1.0.0.png)
+
  
-![GeometricTargetSet.1.0.0](../_diagrams/master-data/GeometricTargetSet.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeometricTargetSet Referenced by other Entities
+
+![GeometricTargetSet](../_diagrams/master-data/GeometricTargetSet.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

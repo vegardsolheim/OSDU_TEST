@@ -137,11 +137,30 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreTrajectoryType
+
+
+## Outgoing Relationships for WellboreTrajectoryType
+
+![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
+
  
-![WellboreTrajectoryType.1.0.0](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreTrajectoryType Referenced by other Entities
+
+![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

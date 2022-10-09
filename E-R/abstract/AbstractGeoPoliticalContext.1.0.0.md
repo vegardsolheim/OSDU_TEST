@@ -32,11 +32,30 @@ A single, typed geo-political entity reference, which is 'abstracted' to Abstrac
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoPoliticalContext
+
+
+## Outgoing Relationships for AbstractGeoPoliticalContext
+
+![AbstractGeoPoliticalContext](../_diagrams/abstract/AbstractGeoPoliticalContext.1.0.0.png)
+
  
-![AbstractGeoPoliticalContext.1.0.0](../_diagrams/abstract/AbstractGeoPoliticalContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoPoliticalContext Referenced by other Entities
+
+![AbstractGeoPoliticalContext](../_diagrams/abstract/AbstractGeoPoliticalContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

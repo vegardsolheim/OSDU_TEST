@@ -137,11 +137,30 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellInterestType
+
+
+## Outgoing Relationships for WellInterestType
+
+![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.png)
+
  
-![WellInterestType.1.0.0](../_diagrams/reference-data/WellInterestType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellInterestType Referenced by other Entities
+
+![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

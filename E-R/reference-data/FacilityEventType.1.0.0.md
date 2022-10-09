@@ -138,11 +138,30 @@ Used to describe the type of facility events.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FacilityEventType
+
+
+## Outgoing Relationships for FacilityEventType
+
+![FacilityEventType](../_diagrams/reference-data/FacilityEventType.1.0.0.png)
+
  
-![FacilityEventType.1.0.0](../_diagrams/reference-data/FacilityEventType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FacilityEventType Referenced by other Entities
+
+![FacilityEventType](../_diagrams/reference-data/FacilityEventType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

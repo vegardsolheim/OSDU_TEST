@@ -114,11 +114,30 @@ This reference table describes the type of liner used in the borehole. For examp
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LinerType
+
+
+## Outgoing Relationships for LinerType
+
+![LinerType](../_diagrams/reference-data/LinerType.1.0.0.png)
+
  
-![LinerType.1.0.0](../_diagrams/reference-data/LinerType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LinerType Referenced by other Entities
+
+![LinerType](../_diagrams/reference-data/LinerType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

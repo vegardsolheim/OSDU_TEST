@@ -37,11 +37,30 @@ One step/interval in an Activity's or ProjectActivity's state.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractActivityState
+
+
+## Outgoing Relationships for AbstractActivityState
+
+![AbstractActivityState](../_diagrams/abstract/AbstractActivityState.1.0.0.png)
+
  
-![AbstractActivityState.1.0.0](../_diagrams/abstract/AbstractActivityState.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractActivityState Referenced by other Entities
+
+![AbstractActivityState](../_diagrams/abstract/AbstractActivityState.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

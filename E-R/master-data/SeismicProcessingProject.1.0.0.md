@@ -182,11 +182,30 @@ A seismic processing project is a type of business project which manages the cre
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicProcessingProject
+
+
+## Outgoing Relationships for SeismicProcessingProject
+
+![SeismicProcessingProject](../_diagrams/master-data/SeismicProcessingProject.1.0.0.png)
+
  
-![SeismicProcessingProject.1.0.0](../_diagrams/master-data/SeismicProcessingProject.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicProcessingProject Referenced by other Entities
+
+![SeismicProcessingProject](../_diagrams/master-data/SeismicProcessingProject.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -159,6 +159,33 @@ Generic reference object quality rule
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram QualityDataRule
+
+
+## Outgoing Relationships for QualityDataRule
+
+![QualityDataRule](../_diagrams/reference-data/QualityDataRule.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## QualityDataRule Referenced by other Entities
+
+![QualityDataRule](../_diagrams/reference-data/QualityDataRule.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

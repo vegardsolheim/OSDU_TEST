@@ -129,11 +129,30 @@ A qualification of a mapping between catalog items. Mappings can be between 'ide
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CatalogMapStateType
+
+
+## Outgoing Relationships for CatalogMapStateType
+
+![CatalogMapStateType](../_diagrams/reference-data/CatalogMapStateType.1.0.0.png)
+
  
-![CatalogMapStateType.1.0.0](../_diagrams/reference-data/CatalogMapStateType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CatalogMapStateType Referenced by other Entities
+
+![CatalogMapStateType](../_diagrams/reference-data/CatalogMapStateType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

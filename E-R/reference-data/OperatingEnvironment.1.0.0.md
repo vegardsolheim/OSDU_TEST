@@ -126,11 +126,30 @@ The geographic environment in which operations occur or data is collected.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OperatingEnvironment
+
+
+## Outgoing Relationships for OperatingEnvironment
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
+
  
-![OperatingEnvironment.1.0.0](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OperatingEnvironment Referenced by other Entities
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

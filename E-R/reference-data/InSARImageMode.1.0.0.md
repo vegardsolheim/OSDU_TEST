@@ -124,11 +124,30 @@ The reference value type defining the radar imaging mode utilised for image acqu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram InSARImageMode
+
+
+## Outgoing Relationships for InSARImageMode
+
+![InSARImageMode](../_diagrams/reference-data/InSARImageMode.1.0.0.png)
+
  
-![InSARImageMode.1.0.0](../_diagrams/reference-data/InSARImageMode.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## InSARImageMode Referenced by other Entities
+
+![InSARImageMode](../_diagrams/reference-data/InSARImageMode.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

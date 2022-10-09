@@ -132,11 +132,30 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicRoleType
+
+
+## Outgoing Relationships for StratigraphicRoleType
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
+
  
-![StratigraphicRoleType.1.0.0](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicRoleType Referenced by other Entities
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

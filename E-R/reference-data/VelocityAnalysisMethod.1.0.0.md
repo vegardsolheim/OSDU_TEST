@@ -114,11 +114,30 @@ Type of algorithm used to derive velocities such as Stacking NMO, Tomography.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VelocityAnalysisMethod
+
+
+## Outgoing Relationships for VelocityAnalysisMethod
+
+![VelocityAnalysisMethod](../_diagrams/reference-data/VelocityAnalysisMethod.1.0.0.png)
+
  
-![VelocityAnalysisMethod.1.0.0](../_diagrams/reference-data/VelocityAnalysisMethod.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VelocityAnalysisMethod Referenced by other Entities
+
+![VelocityAnalysisMethod](../_diagrams/reference-data/VelocityAnalysisMethod.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

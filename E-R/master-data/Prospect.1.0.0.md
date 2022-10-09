@@ -141,11 +141,30 @@ A named area or location, likely containing commercial deposits of a mineral, th
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Prospect
+
+
+## Outgoing Relationships for Prospect
+
+![Prospect](../_diagrams/master-data/Prospect.1.0.0.png)
+
  
-![Prospect.1.0.0](../_diagrams/master-data/Prospect.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Prospect Referenced by other Entities
+
+![Prospect](../_diagrams/master-data/Prospect.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

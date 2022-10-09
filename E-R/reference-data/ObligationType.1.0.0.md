@@ -131,11 +131,30 @@ An article or clause [OSDU calls this Obligation Type] that introduces a conditi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ObligationType
+
+
+## Outgoing Relationships for ObligationType
+
+![ObligationType](../_diagrams/reference-data/ObligationType.1.0.0.png)
+
  
-![ObligationType.1.0.0](../_diagrams/reference-data/ObligationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ObligationType Referenced by other Entities
+
+![ObligationType](../_diagrams/reference-data/ObligationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

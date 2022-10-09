@@ -131,11 +131,30 @@ An interface between two geological objects, such as horizons and faults. It is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BoundaryFeature
+
+
+## Outgoing Relationships for BoundaryFeature
+
+![BoundaryFeature](../_diagrams/master-data/BoundaryFeature.1.0.0.png)
+
  
-![BoundaryFeature.1.0.0](../_diagrams/master-data/BoundaryFeature.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BoundaryFeature Referenced by other Entities
+
+![BoundaryFeature](../_diagrams/master-data/BoundaryFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -130,11 +130,30 @@ Type of gas readings associated with an operations report
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GasReadingType
+
+
+## Outgoing Relationships for GasReadingType
+
+![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.png)
+
  
-![GasReadingType.1.0.0](../_diagrams/reference-data/GasReadingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GasReadingType Referenced by other Entities
+
+![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

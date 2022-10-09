@@ -121,11 +121,30 @@ The type of vertical distance of a point in a well relative to a defined referen
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VerticalMeasurementPath
+
+
+## Outgoing Relationships for VerticalMeasurementPath
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.png)
+
  
-![VerticalMeasurementPath.1.0.0](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VerticalMeasurementPath Referenced by other Entities
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -117,11 +117,30 @@ Reflects the lithological unit a PPFG curve is representing
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveLithoType
+
+
+## Outgoing Relationships for PPFGCurveLithoType
+
+![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.png)
+
  
-![PPFGCurveLithoType.1.0.0](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveLithoType Referenced by other Entities
+
+![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

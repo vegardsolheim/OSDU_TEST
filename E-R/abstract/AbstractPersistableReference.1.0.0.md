@@ -195,11 +195,30 @@ So-called persistable reference strings carry a serialized JSON structure simply
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Persistable Reference
+
+
+## Outgoing Relationships for Persistable Reference
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
+
  
-![AbstractPersistableReference.1.0.0](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Persistable Reference Referenced by other Entities
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -137,11 +137,30 @@ A specification of the role, which the representation in context plays. For exam
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RepresentationRole
+
+
+## Outgoing Relationships for RepresentationRole
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
+
  
-![RepresentationRole.1.0.0](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RepresentationRole Referenced by other Entities
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

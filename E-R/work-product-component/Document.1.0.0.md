@@ -190,11 +190,30 @@ A document can be any document that is required to be stored in an electronic fo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Document
+
+
+## Outgoing Relationships for Document
+
+![Document](../_diagrams/work-product-component/Document.1.0.0.png)
+
  
-![Document.1.0.0](../_diagrams/work-product-component/Document.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Document Referenced by other Entities
+
+![Document](../_diagrams/work-product-component/Document.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

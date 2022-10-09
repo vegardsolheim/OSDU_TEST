@@ -224,11 +224,30 @@ Standardized Type of survey tool used. The content is generally derived from the
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SurveyToolType
+
+
+## Outgoing Relationships for SurveyToolType
+
+![SurveyToolType](../_diagrams/reference-data/SurveyToolType.1.0.0.png)
+
  
-![SurveyToolType.1.0.0](../_diagrams/reference-data/SurveyToolType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SurveyToolType Referenced by other Entities
+
+![SurveyToolType](../_diagrams/reference-data/SurveyToolType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -167,11 +167,30 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TrajectoryStationPropertyType
+
+
+## Outgoing Relationships for TrajectoryStationPropertyType
+
+![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.png)
+
  
-![TrajectoryStationPropertyType.1.0.0](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TrajectoryStationPropertyType Referenced by other Entities
+
+![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -129,6 +129,33 @@ Equipment type used to run perforation equipment downhole.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationConveyedMethod
+
+
+## Outgoing Relationships for PerforationConveyedMethod
+
+![PerforationConveyedMethod](../_diagrams/reference-data/PerforationConveyedMethod.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationConveyedMethod Referenced by other Entities
+
+![PerforationConveyedMethod](../_diagrams/reference-data/PerforationConveyedMethod.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

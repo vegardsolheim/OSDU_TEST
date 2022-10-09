@@ -227,11 +227,30 @@ Instance of a given activity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Activity
+
+
+## Outgoing Relationships for Activity
+
+![Activity](../_diagrams/work-product-component/Activity.1.1.0.png)
+
  
-![Activity.1.1.0](../_diagrams/work-product-component/Activity.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Activity Referenced by other Entities
+
+![Activity](../_diagrams/work-product-component/Activity.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

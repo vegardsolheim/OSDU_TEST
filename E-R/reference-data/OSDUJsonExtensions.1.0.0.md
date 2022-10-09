@@ -129,11 +129,30 @@ These records build the catalog of OSDU JSON extensions tags, which are known to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OSDUJsonExtensions
+
+
+## Outgoing Relationships for OSDUJsonExtensions
+
+![OSDUJsonExtensions](../_diagrams/reference-data/OSDUJsonExtensions.1.0.0.png)
+
  
-![OSDUJsonExtensions.1.0.0](../_diagrams/reference-data/OSDUJsonExtensions.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OSDUJsonExtensions Referenced by other Entities
+
+![OSDUJsonExtensions](../_diagrams/reference-data/OSDUJsonExtensions.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

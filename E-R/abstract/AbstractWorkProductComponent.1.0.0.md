@@ -146,11 +146,30 @@ Generic reference object containing the universal properties of a Work Product C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractWorkProductComponent
+
+
+## Outgoing Relationships for AbstractWorkProductComponent
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
+
  
-![AbstractWorkProductComponent.1.0.0](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractWorkProductComponent Referenced by other Entities
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

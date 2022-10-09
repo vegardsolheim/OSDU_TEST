@@ -53,11 +53,30 @@ Schema fragment holding properties common for all datasets.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractDataset
+
+
+## Outgoing Relationships for AbstractDataset
+
+![AbstractDataset](../_diagrams/abstract/AbstractDataset.1.0.0.png)
+
  
-![AbstractDataset.1.0.0](../_diagrams/abstract/AbstractDataset.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractDataset Referenced by other Entities
+
+![AbstractDataset](../_diagrams/abstract/AbstractDataset.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

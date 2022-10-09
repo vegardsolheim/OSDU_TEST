@@ -140,11 +140,30 @@ A natural geographic area covering a single depositional system.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Basin
+
+
+## Outgoing Relationships for Basin
+
+![Basin](../_diagrams/master-data/Basin.1.0.0.png)
+
  
-![Basin.1.0.0](../_diagrams/master-data/Basin.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Basin Referenced by other Entities
+
+![Basin](../_diagrams/master-data/Basin.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

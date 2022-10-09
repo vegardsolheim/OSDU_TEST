@@ -154,6 +154,33 @@ The textual label of a grain size classification interval. GrainSizeClassificati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram GrainSizeClassification
+
+
+## Outgoing Relationships for GrainSizeClassification
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeClassification Referenced by other Entities
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

@@ -124,11 +124,30 @@ An enumeration of the pillar shape type based on the RESQML model, i.e., vertica
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PillarShapeType
+
+
+## Outgoing Relationships for PillarShapeType
+
+![PillarShapeType](../_diagrams/reference-data/PillarShapeType.1.0.0.png)
+
  
-![PillarShapeType.1.0.0](../_diagrams/reference-data/PillarShapeType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PillarShapeType Referenced by other Entities
+
+![PillarShapeType](../_diagrams/reference-data/PillarShapeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

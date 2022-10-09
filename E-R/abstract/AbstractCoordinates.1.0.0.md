@@ -31,11 +31,30 @@ A geographic position on the surface of the earth.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractCoordinates
+
+
+## Outgoing Relationships for AbstractCoordinates
+
+![AbstractCoordinates](../_diagrams/abstract/AbstractCoordinates.1.0.0.png)
+
  
-![AbstractCoordinates.1.0.0](../_diagrams/abstract/AbstractCoordinates.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractCoordinates Referenced by other Entities
+
+![AbstractCoordinates](../_diagrams/abstract/AbstractCoordinates.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

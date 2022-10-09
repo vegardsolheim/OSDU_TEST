@@ -98,11 +98,30 @@ Information about a single well. A well is a unique surface location from which 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellPlanningWell
+
+
+## Outgoing Relationships for WellPlanningWell
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
+
  
-![WellPlanningWell.1.0.0](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellPlanningWell Referenced by other Entities
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

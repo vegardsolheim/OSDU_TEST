@@ -183,11 +183,30 @@ Definition of a drilling rig.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Rig
+
+
+## Outgoing Relationships for Rig
+
+![Rig](../_diagrams/master-data/Rig.1.0.0.png)
+
  
-![Rig.1.0.0](../_diagrams/master-data/Rig.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Rig Referenced by other Entities
+
+![Rig](../_diagrams/master-data/Rig.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

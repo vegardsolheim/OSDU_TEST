@@ -109,11 +109,30 @@ Properties shared with all master-data schema instances.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Abstract Master
+
+
+## Outgoing Relationships for Abstract Master
+
+![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.png)
+
  
-![AbstractMaster.1.0.0](../_diagrams/abstract/AbstractMaster.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Abstract Master Referenced by other Entities
+
+![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

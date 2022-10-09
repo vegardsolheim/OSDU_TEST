@@ -191,11 +191,30 @@ A kind of document, record or other publication containing the terms of an agree
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AgreementType
+
+
+## Outgoing Relationships for AgreementType
+
+![AgreementType](../_diagrams/reference-data/AgreementType.1.0.0.png)
+
  
-![AgreementType.1.0.0](../_diagrams/reference-data/AgreementType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AgreementType Referenced by other Entities
+
+![AgreementType](../_diagrams/reference-data/AgreementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

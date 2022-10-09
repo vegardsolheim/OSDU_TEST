@@ -114,11 +114,30 @@ Activity responsible for creating node list such as Acquisition, Processing, Vel
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicBinGridType
+
+
+## Outgoing Relationships for SeismicBinGridType
+
+![SeismicBinGridType](../_diagrams/reference-data/SeismicBinGridType.1.0.0.png)
+
  
-![SeismicBinGridType.1.0.0](../_diagrams/reference-data/SeismicBinGridType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicBinGridType Referenced by other Entities
+
+![SeismicBinGridType](../_diagrams/reference-data/SeismicBinGridType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

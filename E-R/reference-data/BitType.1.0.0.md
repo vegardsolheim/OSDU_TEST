@@ -144,11 +144,30 @@ The IADC list of Bit Types
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BitType
+
+
+## Outgoing Relationships for BitType
+
+![BitType](../_diagrams/reference-data/BitType.1.0.0.png)
+
  
-![BitType.1.0.0](../_diagrams/reference-data/BitType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BitType Referenced by other Entities
+
+![BitType](../_diagrams/reference-data/BitType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

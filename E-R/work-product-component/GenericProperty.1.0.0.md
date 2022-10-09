@@ -209,11 +209,30 @@ The reservoir property representation record, derived from the RESQML AbstractPr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericProperty
+
+
+## Outgoing Relationships for GenericProperty
+
+![GenericProperty](../_diagrams/work-product-component/GenericProperty.1.0.0.png)
+
  
-![GenericProperty.1.0.0](../_diagrams/work-product-component/GenericProperty.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericProperty Referenced by other Entities
+
+![GenericProperty](../_diagrams/work-product-component/GenericProperty.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

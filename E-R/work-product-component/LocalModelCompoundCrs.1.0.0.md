@@ -179,11 +179,30 @@ This WPC intends to be a placeholder for storing metadata about the CRS in a Res
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LocalModelCompoundCrs
+
+
+## Outgoing Relationships for LocalModelCompoundCrs
+
+![LocalModelCompoundCrs](../_diagrams/work-product-component/LocalModelCompoundCrs.1.0.0.png)
+
  
-![LocalModelCompoundCrs.1.0.0](../_diagrams/work-product-component/LocalModelCompoundCrs.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LocalModelCompoundCrs Referenced by other Entities
+
+![LocalModelCompoundCrs](../_diagrams/work-product-component/LocalModelCompoundCrs.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

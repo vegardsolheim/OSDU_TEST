@@ -49,11 +49,30 @@ The group of properties shared by all different kinds of representations.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractRepresentation
+
+
+## Outgoing Relationships for AbstractRepresentation
+
+![AbstractRepresentation](../_diagrams/abstract/AbstractRepresentation.1.0.0.png)
+
  
-![AbstractRepresentation.1.0.0](../_diagrams/abstract/AbstractRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractRepresentation Referenced by other Entities
+
+![AbstractRepresentation](../_diagrams/abstract/AbstractRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

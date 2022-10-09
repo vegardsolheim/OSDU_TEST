@@ -112,11 +112,30 @@ A hole in the ground extending from a point at the earth's surface to the maximu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellPlanningWellbore
+
+
+## Outgoing Relationships for WellPlanningWellbore
+
+![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.png)
+
  
-![WellPlanningWellbore.1.0.0](../_diagrams/master-data/WellPlanningWellbore.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellPlanningWellbore Referenced by other Entities
+
+![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

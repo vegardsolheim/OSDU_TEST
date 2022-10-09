@@ -127,11 +127,30 @@ Classification of the fault throw type, e.g. reverse, normal etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FaultThrowType
+
+
+## Outgoing Relationships for FaultThrowType
+
+![FaultThrowType](../_diagrams/reference-data/FaultThrowType.1.0.0.png)
+
  
-![FaultThrowType.1.0.0](../_diagrams/reference-data/FaultThrowType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FaultThrowType Referenced by other Entities
+
+![FaultThrowType](../_diagrams/reference-data/FaultThrowType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

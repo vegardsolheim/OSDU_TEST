@@ -138,11 +138,30 @@ A piece of printed or electronic material containing communication or evidence t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DocumentType
+
+
+## Outgoing Relationships for DocumentType
+
+![DocumentType](../_diagrams/reference-data/DocumentType.1.0.0.png)
+
  
-![DocumentType.1.0.0](../_diagrams/reference-data/DocumentType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DocumentType Referenced by other Entities
+
+![DocumentType](../_diagrams/reference-data/DocumentType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -201,11 +201,30 @@ An ordering criteria indicates the reason for the order (age, apparent depth or 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeologicUnitOccurrenceInterpretation
+
+
+## Outgoing Relationships for GeologicUnitOccurrenceInterpretation
+
+![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.png)
+
  
-![GeologicUnitOccurrenceInterpretation.1.0.0](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeologicUnitOccurrenceInterpretation Referenced by other Entities
+
+![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

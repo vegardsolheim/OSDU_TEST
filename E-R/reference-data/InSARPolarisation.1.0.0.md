@@ -125,11 +125,30 @@ the reference value type defining the radar polarisation utilised for the image 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram InSARPolarisation
+
+
+## Outgoing Relationships for InSARPolarisation
+
+![InSARPolarisation](../_diagrams/reference-data/InSARPolarisation.1.0.0.png)
+
  
-![InSARPolarisation.1.0.0](../_diagrams/reference-data/InSARPolarisation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## InSARPolarisation Referenced by other Entities
+
+![InSARPolarisation](../_diagrams/reference-data/InSARPolarisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

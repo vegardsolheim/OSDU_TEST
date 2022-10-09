@@ -119,11 +119,30 @@ Name of a measured or observed property, such as Vp, Vs, epsilon, delta, eta.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PropertyNameType
+
+
+## Outgoing Relationships for PropertyNameType
+
+![PropertyNameType](../_diagrams/reference-data/PropertyNameType.1.0.0.png)
+
  
-![PropertyNameType.1.0.0](../_diagrams/reference-data/PropertyNameType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PropertyNameType Referenced by other Entities
+
+![PropertyNameType](../_diagrams/reference-data/PropertyNameType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

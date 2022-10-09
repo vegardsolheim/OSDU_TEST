@@ -125,11 +125,30 @@ A general category of an enterprise,  government or other industrial group.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OrganisationType
+
+
+## Outgoing Relationships for OrganisationType
+
+![OrganisationType](../_diagrams/reference-data/OrganisationType.1.0.0.png)
+
  
-![OrganisationType.1.0.0](../_diagrams/reference-data/OrganisationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OrganisationType Referenced by other Entities
+
+![OrganisationType](../_diagrams/reference-data/OrganisationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

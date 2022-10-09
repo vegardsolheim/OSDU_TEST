@@ -122,11 +122,30 @@ Used to describe the type of spatial geometries.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SpatialGeometryType
+
+
+## Outgoing Relationships for SpatialGeometryType
+
+![SpatialGeometryType](../_diagrams/reference-data/SpatialGeometryType.1.0.0.png)
+
  
-![SpatialGeometryType.1.0.0](../_diagrams/reference-data/SpatialGeometryType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SpatialGeometryType Referenced by other Entities
+
+![SpatialGeometryType](../_diagrams/reference-data/SpatialGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -136,11 +136,30 @@ The type of a representation, such as, for example, 'PointSet', 'Polyline', 'Pol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RepresentationType
+
+
+## Outgoing Relationships for RepresentationType
+
+![RepresentationType](../_diagrams/reference-data/RepresentationType.1.0.0.png)
+
  
-![RepresentationType.1.0.0](../_diagrams/reference-data/RepresentationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RepresentationType Referenced by other Entities
+
+![RepresentationType](../_diagrams/reference-data/RepresentationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -322,11 +322,30 @@ Generic reference object containing the universal properties of reference data, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractReferenceType
+
+
+## Outgoing Relationships for AbstractReferenceType
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
+
  
-![AbstractReferenceType.1.0.0](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractReferenceType Referenced by other Entities
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

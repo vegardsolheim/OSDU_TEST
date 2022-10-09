@@ -214,11 +214,30 @@ Specifies the types of components that can be used in a tubular string. These ar
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularComponentType
+
+
+## Outgoing Relationships for TubularComponentType
+
+![TubularComponentType](../_diagrams/reference-data/TubularComponentType.1.0.0.png)
+
  
-![TubularComponentType.1.0.0](../_diagrams/reference-data/TubularComponentType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularComponentType Referenced by other Entities
+
+![TubularComponentType](../_diagrams/reference-data/TubularComponentType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

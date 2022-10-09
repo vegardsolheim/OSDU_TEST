@@ -124,11 +124,30 @@ An enumeration for column shape types based on RESQML, i.e. triangular, quadrila
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ColumnShapeType
+
+
+## Outgoing Relationships for ColumnShapeType
+
+![ColumnShapeType](../_diagrams/reference-data/ColumnShapeType.1.0.0.png)
+
  
-![ColumnShapeType.1.0.0](../_diagrams/reference-data/ColumnShapeType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ColumnShapeType Referenced by other Entities
+
+![ColumnShapeType](../_diagrams/reference-data/ColumnShapeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

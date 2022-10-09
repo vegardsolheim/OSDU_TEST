@@ -197,11 +197,30 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractAnyCrsFeatureCollection
+
+
+## Outgoing Relationships for AbstractAnyCrsFeatureCollection
+
+![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.png)
+
  
-![AbstractAnyCrsFeatureCollection.1.1.0](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractAnyCrsFeatureCollection Referenced by other Entities
+
+![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

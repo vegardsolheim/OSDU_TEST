@@ -158,11 +158,30 @@ A measured depth range within a Wellbore that is constructed to put the Wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreOpening
+
+
+## Outgoing Relationships for WellboreOpening
+
+![WellboreOpening](../_diagrams/master-data/WellboreOpening.1.0.0.png)
+
  
-![WellboreOpening.1.0.0](../_diagrams/master-data/WellboreOpening.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreOpening Referenced by other Entities
+
+![WellboreOpening](../_diagrams/master-data/WellboreOpening.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

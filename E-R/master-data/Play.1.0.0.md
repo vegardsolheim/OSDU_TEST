@@ -141,11 +141,30 @@ A named area that likely contains a combination of certain geological factors ma
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Play
+
+
+## Outgoing Relationships for Play
+
+![Play](../_diagrams/master-data/Play.1.0.0.png)
+
  
-![Play.1.0.0](../_diagrams/master-data/Play.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Play Referenced by other Entities
+
+![Play](../_diagrams/master-data/Play.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

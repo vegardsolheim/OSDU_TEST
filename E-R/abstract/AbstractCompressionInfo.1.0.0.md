@@ -33,11 +33,30 @@ A schema fragment containing information about the compression applied. This is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractCompressionInfo
+
+
+## Outgoing Relationships for AbstractCompressionInfo
+
+![AbstractCompressionInfo](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.png)
+
  
-![AbstractCompressionInfo.1.0.0](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractCompressionInfo Referenced by other Entities
+
+![AbstractCompressionInfo](../_diagrams/abstract/AbstractCompressionInfo.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

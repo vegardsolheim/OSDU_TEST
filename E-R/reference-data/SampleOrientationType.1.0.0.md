@@ -127,11 +127,30 @@ The sample orientation direction, which describes the core sample's relationship
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SampleOrientationType
+
+
+## Outgoing Relationships for SampleOrientationType
+
+![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.png)
+
  
-![SampleOrientationType.1.0.0](../_diagrams/reference-data/SampleOrientationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SampleOrientationType Referenced by other Entities
+
+![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

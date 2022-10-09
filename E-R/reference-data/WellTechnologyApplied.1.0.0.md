@@ -127,11 +127,30 @@ Well technology benchmarking categories, e.g. Coil tubing, Hammer drilling, etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellTechnologyApplied
+
+
+## Outgoing Relationships for WellTechnologyApplied
+
+![WellTechnologyApplied](../_diagrams/reference-data/WellTechnologyApplied.1.0.0.png)
+
  
-![WellTechnologyApplied.1.0.0](../_diagrams/reference-data/WellTechnologyApplied.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellTechnologyApplied Referenced by other Entities
+
+![WellTechnologyApplied](../_diagrams/reference-data/WellTechnologyApplied.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

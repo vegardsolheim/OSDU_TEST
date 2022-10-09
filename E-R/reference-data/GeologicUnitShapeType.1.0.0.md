@@ -131,11 +131,30 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeologicUnitShapeType
+
+
+## Outgoing Relationships for GeologicUnitShapeType
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
+
  
-![GeologicUnitShapeType.1.0.0](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeologicUnitShapeType Referenced by other Entities
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

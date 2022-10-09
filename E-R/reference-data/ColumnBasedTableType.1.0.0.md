@@ -145,11 +145,30 @@ ColumnBasedTableType holds the values for the various possible and non exhaustiv
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ColumnBasedTableType
+
+
+## Outgoing Relationships for ColumnBasedTableType
+
+![ColumnBasedTableType](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.png)
+
  
-![ColumnBasedTableType.1.0.0](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ColumnBasedTableType Referenced by other Entities
+
+![ColumnBasedTableType](../_diagrams/reference-data/ColumnBasedTableType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

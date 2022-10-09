@@ -125,6 +125,33 @@ The Perforating Gun Charge Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunChargeType
+
+
+## Outgoing Relationships for PerforationGunChargeType
+
+![PerforationGunChargeType](../_diagrams/reference-data/PerforationGunChargeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunChargeType Referenced by other Entities
+
+![PerforationGunChargeType](../_diagrams/reference-data/PerforationGunChargeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

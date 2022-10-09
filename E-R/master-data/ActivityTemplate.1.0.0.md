@@ -175,11 +175,30 @@ Description of one type of activity, e.g., a work-step in a workflow.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityTemplate
+
+
+## Outgoing Relationships for ActivityTemplate
+
+![ActivityTemplate](../_diagrams/master-data/ActivityTemplate.1.0.0.png)
+
  
-![ActivityTemplate.1.0.0](../_diagrams/master-data/ActivityTemplate.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityTemplate Referenced by other Entities
+
+![ActivityTemplate](../_diagrams/master-data/ActivityTemplate.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

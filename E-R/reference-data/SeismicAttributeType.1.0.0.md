@@ -175,11 +175,30 @@ Describes the meaning of the seismic sample measurements such as amplitude, phas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicAttributeType
+
+
+## Outgoing Relationships for SeismicAttributeType
+
+![SeismicAttributeType](../_diagrams/reference-data/SeismicAttributeType.1.0.0.png)
+
  
-![SeismicAttributeType.1.0.0](../_diagrams/reference-data/SeismicAttributeType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicAttributeType Referenced by other Entities
+
+![SeismicAttributeType](../_diagrams/reference-data/SeismicAttributeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

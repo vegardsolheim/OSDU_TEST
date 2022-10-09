@@ -124,11 +124,30 @@ An image file in Tagged Image File Format (TIFF), https://en.wikipedia.org/wiki/
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.Image.TIFF
+
+
+## Outgoing Relationships for File.Image.TIFF
+
+![File.Image.TIFF](../_diagrams/dataset/File.Image.TIFF.1.0.0.png)
+
  
-![File.Image.TIFF.1.0.0](../_diagrams/dataset/File.Image.TIFF.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.Image.TIFF Referenced by other Entities
+
+![File.Image.TIFF](../_diagrams/dataset/File.Image.TIFF.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

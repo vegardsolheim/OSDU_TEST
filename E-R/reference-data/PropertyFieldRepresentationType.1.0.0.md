@@ -115,11 +115,30 @@ The type of topology used to represent the discrete velocity observations, such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PropertyFieldRepresentationType
+
+
+## Outgoing Relationships for PropertyFieldRepresentationType
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
+
  
-![PropertyFieldRepresentationType.1.0.0](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PropertyFieldRepresentationType Referenced by other Entities
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

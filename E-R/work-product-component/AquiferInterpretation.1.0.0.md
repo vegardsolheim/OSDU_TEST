@@ -195,11 +195,30 @@ An interpretation of a RockVolumeFeature as water-bearing rocks
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AquiferInterpretation
+
+
+## Outgoing Relationships for AquiferInterpretation
+
+![AquiferInterpretation](../_diagrams/work-product-component/AquiferInterpretation.1.0.0.png)
+
  
-![AquiferInterpretation.1.0.0](../_diagrams/work-product-component/AquiferInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AquiferInterpretation Referenced by other Entities
+
+![AquiferInterpretation](../_diagrams/work-product-component/AquiferInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

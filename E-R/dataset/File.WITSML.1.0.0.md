@@ -124,11 +124,30 @@ Schema describing a WITSML file resource.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.WITSML
+
+
+## Outgoing Relationships for File.WITSML
+
+![File.WITSML](../_diagrams/dataset/File.WITSML.1.0.0.png)
+
  
-![File.WITSML.1.0.0](../_diagrams/dataset/File.WITSML.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.WITSML Referenced by other Entities
+
+![File.WITSML](../_diagrams/dataset/File.WITSML.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

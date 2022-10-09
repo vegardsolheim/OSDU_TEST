@@ -127,11 +127,30 @@ The type of drilling activity classes
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DrillingActivityClassType
+
+
+## Outgoing Relationships for DrillingActivityClassType
+
+![DrillingActivityClassType](../_diagrams/reference-data/DrillingActivityClassType.1.0.0.png)
+
  
-![DrillingActivityClassType.1.0.0](../_diagrams/reference-data/DrillingActivityClassType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DrillingActivityClassType Referenced by other Entities
+
+![DrillingActivityClassType](../_diagrams/reference-data/DrillingActivityClassType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

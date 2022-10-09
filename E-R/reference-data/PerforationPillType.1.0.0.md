@@ -124,6 +124,33 @@ Liquid pill pumped to optimise perforation job, e.g., debris prevention.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationPillType
+
+
+## Outgoing Relationships for PerforationPillType
+
+![PerforationPillType](../_diagrams/reference-data/PerforationPillType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationPillType Referenced by other Entities
+
+![PerforationPillType](../_diagrams/reference-data/PerforationPillType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

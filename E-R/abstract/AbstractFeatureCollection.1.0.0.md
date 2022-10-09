@@ -195,11 +195,30 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeoJSON FeatureCollection
+
+
+## Outgoing Relationships for GeoJSON FeatureCollection
+
+![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
+
  
-![AbstractFeatureCollection.1.0.0](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeoJSON FeatureCollection Referenced by other Entities
+
+![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

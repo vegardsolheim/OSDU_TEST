@@ -237,11 +237,30 @@ A unit of measure description belonging to an external system, which is intended
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ExternalUnitOfMeasure
+
+
+## Outgoing Relationships for ExternalUnitOfMeasure
+
+![ExternalUnitOfMeasure](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.png)
+
  
-![ExternalUnitOfMeasure.1.0.0](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ExternalUnitOfMeasure Referenced by other Entities
+
+![ExternalUnitOfMeasure](../_diagrams/reference-data/ExternalUnitOfMeasure.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

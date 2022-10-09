@@ -126,6 +126,33 @@ A set of activities in a workflow for processing seismic data in preparation for
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram SeismicProcessingStageType
+
+
+## Outgoing Relationships for SeismicProcessingStageType
+
+![SeismicProcessingStageType](../_diagrams/reference-data/SeismicProcessingStageType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicProcessingStageType Referenced by other Entities
+
+![SeismicProcessingStageType](../_diagrams/reference-data/SeismicProcessingStageType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

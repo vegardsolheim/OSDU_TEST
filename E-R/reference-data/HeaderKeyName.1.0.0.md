@@ -135,11 +135,30 @@ Reference data for header names of standard fields used in storage file formats,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram HeaderKeyName
+
+
+## Outgoing Relationships for HeaderKeyName
+
+![HeaderKeyName](../_diagrams/reference-data/HeaderKeyName.1.0.0.png)
+
  
-![HeaderKeyName.1.0.0](../_diagrams/reference-data/HeaderKeyName.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## HeaderKeyName Referenced by other Entities
+
+![HeaderKeyName](../_diagrams/reference-data/HeaderKeyName.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

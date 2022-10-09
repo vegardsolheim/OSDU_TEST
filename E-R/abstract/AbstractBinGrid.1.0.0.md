@@ -62,11 +62,30 @@ The shared properties for a bin grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractBinGrid
+
+
+## Outgoing Relationships for AbstractBinGrid
+
+![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.png)
+
  
-![AbstractBinGrid.1.0.0](../_diagrams/abstract/AbstractBinGrid.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractBinGrid Referenced by other Entities
+
+![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

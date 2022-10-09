@@ -184,11 +184,30 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Seismic3DInterpretationSet
+
+
+## Outgoing Relationships for Seismic3DInterpretationSet
+
+![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.0.0.png)
+
  
-![Seismic3DInterpretationSet.1.0.0](../_diagrams/master-data/Seismic3DInterpretationSet.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Seismic3DInterpretationSet Referenced by other Entities
+
+![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

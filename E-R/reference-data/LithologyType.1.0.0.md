@@ -225,11 +225,30 @@ Geological description for the type of lithology
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LithologyType
+
+
+## Outgoing Relationships for LithologyType
+
+![LithologyType](../_diagrams/reference-data/LithologyType.1.0.0.png)
+
  
-![LithologyType.1.0.0](../_diagrams/reference-data/LithologyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LithologyType Referenced by other Entities
+
+![LithologyType](../_diagrams/reference-data/LithologyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

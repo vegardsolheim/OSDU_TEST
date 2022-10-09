@@ -201,11 +201,30 @@ A legal or administrative body, institution, or company, or any of its divisions
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Organisation
+
+
+## Outgoing Relationships for Organisation
+
+![Organisation](../_diagrams/master-data/Organisation.1.0.0.png)
+
  
-![Organisation.1.0.0](../_diagrams/master-data/Organisation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Organisation Referenced by other Entities
+
+![Organisation](../_diagrams/master-data/Organisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

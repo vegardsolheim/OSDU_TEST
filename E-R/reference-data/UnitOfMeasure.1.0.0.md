@@ -331,11 +331,30 @@ Used to describe the unit of measures.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram UnitOfMeasure
+
+
+## Outgoing Relationships for UnitOfMeasure
+
+![UnitOfMeasure](../_diagrams/reference-data/UnitOfMeasure.1.0.0.png)
+
  
-![UnitOfMeasure.1.0.0](../_diagrams/reference-data/UnitOfMeasure.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## UnitOfMeasure Referenced by other Entities
+
+![UnitOfMeasure](../_diagrams/reference-data/UnitOfMeasure.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

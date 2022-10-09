@@ -49,11 +49,30 @@ The group of properties shared by different kinds of interpretations
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractInterpretation
+
+
+## Outgoing Relationships for AbstractInterpretation
+
+![AbstractInterpretation](../_diagrams/abstract/AbstractInterpretation.1.0.0.png)
+
  
-![AbstractInterpretation.1.0.0](../_diagrams/abstract/AbstractInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractInterpretation Referenced by other Entities
+
+![AbstractInterpretation](../_diagrams/abstract/AbstractInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

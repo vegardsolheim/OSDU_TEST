@@ -214,11 +214,30 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularComponentGrade
+
+
+## Outgoing Relationships for TubularComponentGrade
+
+![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.png)
+
  
-![TubularComponentGrade.1.0.0](../_diagrams/reference-data/TubularComponentGrade.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularComponentGrade Referenced by other Entities
+
+![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

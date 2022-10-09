@@ -128,11 +128,30 @@ Picking method used for horizons, faults, and other feature types, such as Prima
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicPickingType
+
+
+## Outgoing Relationships for SeismicPickingType
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.0.png)
+
  
-![SeismicPickingType.1.0.0](../_diagrams/reference-data/SeismicPickingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicPickingType Referenced by other Entities
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

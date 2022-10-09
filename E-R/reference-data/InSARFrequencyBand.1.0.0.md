@@ -132,11 +132,30 @@ The reference value type defining the frequency band of the radar used for the i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram InSARFrequencyBand
+
+
+## Outgoing Relationships for InSARFrequencyBand
+
+![InSARFrequencyBand](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.png)
+
  
-![InSARFrequencyBand.1.0.0](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## InSARFrequencyBand Referenced by other Entities
+
+![InSARFrequencyBand](../_diagrams/reference-data/InSARFrequencyBand.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

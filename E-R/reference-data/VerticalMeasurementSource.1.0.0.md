@@ -115,11 +115,30 @@ Used to describe the type of vertical measurement sources.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VerticalMeasurementSource
+
+
+## Outgoing Relationships for VerticalMeasurementSource
+
+![VerticalMeasurementSource](../_diagrams/reference-data/VerticalMeasurementSource.1.0.0.png)
+
  
-![VerticalMeasurementSource.1.0.0](../_diagrams/reference-data/VerticalMeasurementSource.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VerticalMeasurementSource Referenced by other Entities
+
+![VerticalMeasurementSource](../_diagrams/reference-data/VerticalMeasurementSource.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

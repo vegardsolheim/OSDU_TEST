@@ -136,11 +136,30 @@ A ModelFeature is an explicit description of the relationships between geologic 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ModelFeature
+
+
+## Outgoing Relationships for ModelFeature
+
+![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.png)
+
  
-![ModelFeature.1.0.0](../_diagrams/master-data/ModelFeature.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ModelFeature Referenced by other Entities
+
+![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -188,11 +188,30 @@ A persisted collection of objects ingested in the data platform. The collection 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PersistedCollection
+
+
+## Outgoing Relationships for PersistedCollection
+
+![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.png)
+
  
-![PersistedCollection.1.0.0](../_diagrams/work-product-component/PersistedCollection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PersistedCollection Referenced by other Entities
+
+![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

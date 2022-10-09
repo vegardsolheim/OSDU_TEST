@@ -125,11 +125,30 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DepositionGeometryType
+
+
+## Outgoing Relationships for DepositionGeometryType
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
+
  
-![DepositionGeometryType.1.0.0](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DepositionGeometryType Referenced by other Entities
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

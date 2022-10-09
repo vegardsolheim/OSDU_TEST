@@ -124,6 +124,33 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationCentralizationMethodType
+
+
+## Outgoing Relationships for PerforationCentralizationMethodType
+
+![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationCentralizationMethodType Referenced by other Entities
+
+![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

@@ -58,11 +58,30 @@ An auto-generated placeholder schema representing master-data group-type records
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericMasterData
+
+
+## Outgoing Relationships for GenericMasterData
+
+![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.png)
+
  
-![GenericMasterData.1.0.0](../_diagrams/manifest/GenericMasterData.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericMasterData Referenced by other Entities
+
+![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

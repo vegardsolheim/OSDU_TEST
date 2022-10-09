@@ -130,11 +130,30 @@ Generic reference object containing the universal group-type properties of a Wor
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractWPCGroupType
+
+
+## Outgoing Relationships for AbstractWPCGroupType
+
+![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.png)
+
  
-![AbstractWPCGroupType.1.0.0](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractWPCGroupType Referenced by other Entities
+
+![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

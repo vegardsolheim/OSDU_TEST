@@ -213,11 +213,30 @@ Information about a series of planned activities.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityPlan
+
+
+## Outgoing Relationships for ActivityPlan
+
+![ActivityPlan](../_diagrams/master-data/ActivityPlan.1.1.0.png)
+
  
-![ActivityPlan.1.1.0](../_diagrams/master-data/ActivityPlan.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityPlan Referenced by other Entities
+
+![ActivityPlan](../_diagrams/master-data/ActivityPlan.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

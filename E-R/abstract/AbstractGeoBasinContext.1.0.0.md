@@ -32,11 +32,30 @@ A single, typed basin entity reference, which is 'abstracted' to AbstractGeoCont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoBasinContext
+
+
+## Outgoing Relationships for AbstractGeoBasinContext
+
+![AbstractGeoBasinContext](../_diagrams/abstract/AbstractGeoBasinContext.1.0.0.png)
+
  
-![AbstractGeoBasinContext.1.0.0](../_diagrams/abstract/AbstractGeoBasinContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoBasinContext Referenced by other Entities
+
+![AbstractGeoBasinContext](../_diagrams/abstract/AbstractGeoBasinContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

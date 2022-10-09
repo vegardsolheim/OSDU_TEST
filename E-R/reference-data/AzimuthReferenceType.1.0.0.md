@@ -125,11 +125,30 @@ The definition of north in a spatial reference survey. A reference table identif
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AzimuthReferenceType
+
+
+## Outgoing Relationships for AzimuthReferenceType
+
+![AzimuthReferenceType](../_diagrams/reference-data/AzimuthReferenceType.1.0.0.png)
+
  
-![AzimuthReferenceType.1.0.0](../_diagrams/reference-data/AzimuthReferenceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AzimuthReferenceType Referenced by other Entities
+
+![AzimuthReferenceType](../_diagrams/reference-data/AzimuthReferenceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

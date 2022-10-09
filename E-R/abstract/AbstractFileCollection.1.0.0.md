@@ -50,11 +50,30 @@ The schema fragment representing file collections.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFileCollection
+
+
+## Outgoing Relationships for AbstractFileCollection
+
+![AbstractFileCollection](../_diagrams/abstract/AbstractFileCollection.1.0.0.png)
+
  
-![AbstractFileCollection.1.0.0](../_diagrams/abstract/AbstractFileCollection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFileCollection Referenced by other Entities
+
+![AbstractFileCollection](../_diagrams/abstract/AbstractFileCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -129,11 +129,30 @@ Describes what main process or workflow manipulated the data before arriving at 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram InSARProcessingType
+
+
+## Outgoing Relationships for InSARProcessingType
+
+![InSARProcessingType](../_diagrams/reference-data/InSARProcessingType.1.0.0.png)
+
  
-![InSARProcessingType.1.0.0](../_diagrams/reference-data/InSARProcessingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## InSARProcessingType Referenced by other Entities
+
+![InSARProcessingType](../_diagrams/reference-data/InSARProcessingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

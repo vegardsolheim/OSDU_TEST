@@ -117,11 +117,30 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AnisotropyType
+
+
+## Outgoing Relationships for AnisotropyType
+
+![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.png)
+
  
-![AnisotropyType.1.0.0](../_diagrams/reference-data/AnisotropyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AnisotropyType Referenced by other Entities
+
+![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -193,11 +193,30 @@ Describes the non-contextual content of an OSDU Survey Program object.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SurveyProgram
+
+
+## Outgoing Relationships for SurveyProgram
+
+![SurveyProgram](../_diagrams/master-data/SurveyProgram.1.0.0.png)
+
  
-![SurveyProgram.1.0.0](../_diagrams/master-data/SurveyProgram.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SurveyProgram Referenced by other Entities
+
+![SurveyProgram](../_diagrams/master-data/SurveyProgram.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

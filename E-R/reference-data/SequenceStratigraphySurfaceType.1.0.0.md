@@ -130,11 +130,30 @@ Describes the horizon sequence stratigraphic information (flooding, ravinement, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SequenceStratigraphySurfaceType
+
+
+## Outgoing Relationships for SequenceStratigraphySurfaceType
+
+![SequenceStratigraphySurfaceType](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.png)
+
  
-![SequenceStratigraphySurfaceType.1.0.0](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SequenceStratigraphySurfaceType Referenced by other Entities
+
+![SequenceStratigraphySurfaceType](../_diagrams/reference-data/SequenceStratigraphySurfaceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

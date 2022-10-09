@@ -301,11 +301,30 @@ Used to describe a coordinate operation between two geodetic CRSs. The type is i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CoordinateTransformation
+
+
+## Outgoing Relationships for CoordinateTransformation
+
+![CoordinateTransformation](../_diagrams/reference-data/CoordinateTransformation.1.1.0.png)
+
  
-![CoordinateTransformation.1.1.0](../_diagrams/reference-data/CoordinateTransformation.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CoordinateTransformation Referenced by other Entities
+
+![CoordinateTransformation](../_diagrams/reference-data/CoordinateTransformation.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

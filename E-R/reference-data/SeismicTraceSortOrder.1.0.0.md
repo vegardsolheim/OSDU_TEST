@@ -134,11 +134,30 @@ The types of sorting orders for pre-stack seismic datasets. It describes the tra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicTraceSortOrder
+
+
+## Outgoing Relationships for SeismicTraceSortOrder
+
+![SeismicTraceSortOrder](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.png)
+
  
-![SeismicTraceSortOrder.1.0.0](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicTraceSortOrder Referenced by other Entities
+
+![SeismicTraceSortOrder](../_diagrams/reference-data/SeismicTraceSortOrder.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

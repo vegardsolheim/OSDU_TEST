@@ -119,11 +119,30 @@ The Project life cycle state from planning to completion.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ProjectStateType
+
+
+## Outgoing Relationships for ProjectStateType
+
+![ProjectStateType](../_diagrams/reference-data/ProjectStateType.1.0.0.png)
+
  
-![ProjectStateType.1.0.0](../_diagrams/reference-data/ProjectStateType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ProjectStateType Referenced by other Entities
+
+![ProjectStateType](../_diagrams/reference-data/ProjectStateType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

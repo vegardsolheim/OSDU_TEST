@@ -124,11 +124,30 @@ The vertical domain type of models, interpretations and representations.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DomainType
+
+
+## Outgoing Relationships for DomainType
+
+![DomainType](../_diagrams/reference-data/DomainType.1.0.0.png)
+
  
-![DomainType.1.0.0](../_diagrams/reference-data/DomainType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DomainType Referenced by other Entities
+
+![DomainType](../_diagrams/reference-data/DomainType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

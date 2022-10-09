@@ -65,11 +65,30 @@ The activity abstraction included by projects (master-data) and work-product-com
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractWPCActivity
+
+
+## Outgoing Relationships for AbstractWPCActivity
+
+![AbstractWPCActivity](../_diagrams/abstract/AbstractWPCActivity.1.1.0.png)
+
  
-![AbstractWPCActivity.1.1.0](../_diagrams/abstract/AbstractWPCActivity.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractWPCActivity Referenced by other Entities
+
+![AbstractWPCActivity](../_diagrams/abstract/AbstractWPCActivity.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -129,11 +129,30 @@ Condition [Well Condition] is the operational state of a well component relative
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellCondition
+
+
+## Outgoing Relationships for WellCondition
+
+![WellCondition](../_diagrams/reference-data/WellCondition.1.0.0.png)
+
  
-![WellCondition.1.0.0](../_diagrams/reference-data/WellCondition.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellCondition Referenced by other Entities
+
+![WellCondition](../_diagrams/reference-data/WellCondition.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

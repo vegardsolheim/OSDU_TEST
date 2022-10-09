@@ -132,11 +132,30 @@ A dataset representing a shapefile format, i.e. a collection of files with speci
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FileCollection.Esri.Shape
+
+
+## Outgoing Relationships for FileCollection.Esri.Shape
+
+![FileCollection.Esri.Shape](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.0.png)
+
  
-![FileCollection.Esri.Shape.1.0.0](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FileCollection.Esri.Shape Referenced by other Entities
+
+![FileCollection.Esri.Shape](../_diagrams/dataset/FileCollection.Esri.Shape.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

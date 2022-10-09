@@ -232,11 +232,30 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Load Manifest Schema
+
+
+## Outgoing Relationships for Load Manifest Schema
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.png)
+
  
-![Manifest.1.0.0](../_diagrams/manifest/Manifest.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Load Manifest Schema Referenced by other Entities
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

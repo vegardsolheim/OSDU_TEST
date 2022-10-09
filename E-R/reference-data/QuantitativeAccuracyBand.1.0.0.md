@@ -134,11 +134,30 @@ A number to express the proximity of a measurement to the true value.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram QuantitativeAccuracyBand
+
+
+## Outgoing Relationships for QuantitativeAccuracyBand
+
+![QuantitativeAccuracyBand](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.png)
+
  
-![QuantitativeAccuracyBand.1.0.0](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## QuantitativeAccuracyBand Referenced by other Entities
+
+![QuantitativeAccuracyBand](../_diagrams/reference-data/QuantitativeAccuracyBand.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

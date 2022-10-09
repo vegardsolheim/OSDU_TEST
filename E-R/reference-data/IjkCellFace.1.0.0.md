@@ -127,11 +127,30 @@ An enumeration of the face of a cell in an IJK grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram IjkCellFace
+
+
+## Outgoing Relationships for IjkCellFace
+
+![IjkCellFace](../_diagrams/reference-data/IjkCellFace.1.0.0.png)
+
  
-![IjkCellFace.1.0.0](../_diagrams/reference-data/IjkCellFace.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## IjkCellFace Referenced by other Entities
+
+![IjkCellFace](../_diagrams/reference-data/IjkCellFace.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

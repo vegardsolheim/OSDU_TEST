@@ -106,11 +106,30 @@ The dataset linked to a connected source.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ConnectedSource.Generic
+
+
+## Outgoing Relationships for ConnectedSource.Generic
+
+![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
+
  
-![ConnectedSource.Generic.1.0.0](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ConnectedSource.Generic Referenced by other Entities
+
+![ConnectedSource.Generic](../_diagrams/dataset/ConnectedSource.Generic.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

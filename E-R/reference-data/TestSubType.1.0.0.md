@@ -169,11 +169,30 @@ Well Barrier Element test sub-types for the barrier component being tested such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TestSubType
+
+
+## Outgoing Relationships for TestSubType
+
+![TestSubType](../_diagrams/reference-data/TestSubType.1.0.0.png)
+
  
-![TestSubType.1.0.0](../_diagrams/reference-data/TestSubType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TestSubType Referenced by other Entities
+
+![TestSubType](../_diagrams/reference-data/TestSubType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

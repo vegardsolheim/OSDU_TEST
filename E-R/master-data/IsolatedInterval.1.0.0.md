@@ -199,11 +199,30 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram IsolatedInterval
+
+
+## Outgoing Relationships for IsolatedInterval
+
+![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
+
  
-![IsolatedInterval.1.0.0](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## IsolatedInterval Referenced by other Entities
+
+![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

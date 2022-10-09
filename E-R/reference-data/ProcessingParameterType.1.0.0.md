@@ -133,11 +133,30 @@ A variable that can be changed independently and often arbitrarily between calcu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ProcessingParameterType
+
+
+## Outgoing Relationships for ProcessingParameterType
+
+![ProcessingParameterType](../_diagrams/reference-data/ProcessingParameterType.1.0.0.png)
+
  
-![ProcessingParameterType.1.0.0](../_diagrams/reference-data/ProcessingParameterType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ProcessingParameterType Referenced by other Entities
+
+![ProcessingParameterType](../_diagrams/reference-data/ProcessingParameterType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

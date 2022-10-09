@@ -125,11 +125,30 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PermeabilityMeasurementType
+
+
+## Outgoing Relationships for PermeabilityMeasurementType
+
+![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.png)
+
  
-![PermeabilityMeasurementType.1.0.0](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PermeabilityMeasurementType Referenced by other Entities
+
+![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

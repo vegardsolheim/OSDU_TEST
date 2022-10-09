@@ -41,11 +41,30 @@ An object with properties that describe a specific person or other point-of-cont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Abstract Contact
+
+
+## Outgoing Relationships for Abstract Contact
+
+![Abstract Contact](../_diagrams/abstract/AbstractContact.1.0.0.png)
+
  
-![AbstractContact.1.0.0](../_diagrams/abstract/AbstractContact.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Abstract Contact Referenced by other Entities
+
+![Abstract Contact](../_diagrams/abstract/AbstractContact.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -125,11 +125,30 @@ Seismic polarity describes the appearance of the seismic response to an isolated
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicPolarity
+
+
+## Outgoing Relationships for SeismicPolarity
+
+![SeismicPolarity](../_diagrams/reference-data/SeismicPolarity.1.0.0.png)
+
  
-![SeismicPolarity.1.0.0](../_diagrams/reference-data/SeismicPolarity.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicPolarity Referenced by other Entities
+
+![SeismicPolarity](../_diagrams/reference-data/SeismicPolarity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

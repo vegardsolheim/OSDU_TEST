@@ -43,11 +43,30 @@ Common resources to be injected at root 'data' level for every entity, which is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OSDU Common Resources
+
+
+## Outgoing Relationships for OSDU Common Resources
+
+![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.png)
+
  
-![AbstractCommonResources.1.0.0](../_diagrams/abstract/AbstractCommonResources.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OSDU Common Resources Referenced by other Entities
+
+![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

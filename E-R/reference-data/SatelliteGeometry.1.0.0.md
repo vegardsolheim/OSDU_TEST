@@ -124,11 +124,30 @@ the reference value type defining the orbit or flight direction of the satellite
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SatelliteGeometry
+
+
+## Outgoing Relationships for SatelliteGeometry
+
+![SatelliteGeometry](../_diagrams/reference-data/SatelliteGeometry.1.0.0.png)
+
  
-![SatelliteGeometry.1.0.0](../_diagrams/reference-data/SatelliteGeometry.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SatelliteGeometry Referenced by other Entities
+
+![SatelliteGeometry](../_diagrams/reference-data/SatelliteGeometry.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

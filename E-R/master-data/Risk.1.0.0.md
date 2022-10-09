@@ -197,11 +197,30 @@ Possible risk potentially encountered during the run of a drilling program or a 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Risk
+
+
+## Outgoing Relationships for Risk
+
+![Risk](../_diagrams/master-data/Risk.1.0.0.png)
+
  
-![Risk.1.0.0](../_diagrams/master-data/Risk.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Risk Referenced by other Entities
+
+![Risk](../_diagrams/master-data/Risk.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

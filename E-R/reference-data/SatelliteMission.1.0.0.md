@@ -135,11 +135,30 @@ The reference value type defining the satellite mission and the operational peri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SatelliteMission
+
+
+## Outgoing Relationships for SatelliteMission
+
+![SatelliteMission](../_diagrams/reference-data/SatelliteMission.1.0.0.png)
+
  
-![SatelliteMission.1.0.0](../_diagrams/reference-data/SatelliteMission.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SatelliteMission Referenced by other Entities
+
+![SatelliteMission](../_diagrams/reference-data/SatelliteMission.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

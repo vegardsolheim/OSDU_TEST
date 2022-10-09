@@ -163,11 +163,30 @@ The general or specific description of the material used to make tubular goods (
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularMaterialType
+
+
+## Outgoing Relationships for TubularMaterialType
+
+![TubularMaterialType](../_diagrams/reference-data/TubularMaterialType.1.0.0.png)
+
  
-![TubularMaterialType.1.0.0](../_diagrams/reference-data/TubularMaterialType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularMaterialType Referenced by other Entities
+
+![TubularMaterialType](../_diagrams/reference-data/TubularMaterialType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

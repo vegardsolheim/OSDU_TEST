@@ -146,11 +146,30 @@ The classification of rock samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RockSampleType
+
+
+## Outgoing Relationships for RockSampleType
+
+![RockSampleType](../_diagrams/reference-data/RockSampleType.1.0.0.png)
+
  
-![RockSampleType.1.0.0](../_diagrams/reference-data/RockSampleType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RockSampleType Referenced by other Entities
+
+![RockSampleType](../_diagrams/reference-data/RockSampleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

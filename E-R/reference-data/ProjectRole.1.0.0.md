@@ -115,11 +115,30 @@ The role of an individual supporting a Project, such as Project Manager, Party C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ProjectRole
+
+
+## Outgoing Relationships for ProjectRole
+
+![ProjectRole](../_diagrams/reference-data/ProjectRole.1.0.0.png)
+
  
-![ProjectRole.1.0.0](../_diagrams/reference-data/ProjectRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ProjectRole Referenced by other Entities
+
+![ProjectRole](../_diagrams/reference-data/ProjectRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

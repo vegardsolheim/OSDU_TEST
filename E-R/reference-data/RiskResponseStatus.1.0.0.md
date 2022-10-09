@@ -128,11 +128,30 @@ Describes the status of the action such as In progress, done, cancelled…
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RiskResponseStatus
+
+
+## Outgoing Relationships for RiskResponseStatus
+
+![RiskResponseStatus](../_diagrams/reference-data/RiskResponseStatus.1.0.0.png)
+
  
-![RiskResponseStatus.1.0.0](../_diagrams/reference-data/RiskResponseStatus.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RiskResponseStatus Referenced by other Entities
+
+![RiskResponseStatus](../_diagrams/reference-data/RiskResponseStatus.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

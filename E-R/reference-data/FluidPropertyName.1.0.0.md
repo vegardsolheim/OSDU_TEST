@@ -142,11 +142,30 @@ Fluid properties such as Ph, Pv, Yp, Oil/Water Ratio
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidPropertyName
+
+
+## Outgoing Relationships for FluidPropertyName
+
+![FluidPropertyName](../_diagrams/reference-data/FluidPropertyName.1.0.0.png)
+
  
-![FluidPropertyName.1.0.0](../_diagrams/reference-data/FluidPropertyName.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidPropertyName Referenced by other Entities
+
+![FluidPropertyName](../_diagrams/reference-data/FluidPropertyName.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

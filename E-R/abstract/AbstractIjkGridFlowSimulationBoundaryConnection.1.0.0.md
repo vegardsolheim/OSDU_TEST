@@ -39,11 +39,30 @@ This structure intends to define the reservoir boundary connection in an IJK gri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractIjkGridFlowSimulationBoundaryConnection
+
+
+## Outgoing Relationships for AbstractIjkGridFlowSimulationBoundaryConnection
+
+![AbstractIjkGridFlowSimulationBoundaryConnection](../_diagrams/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.png)
+
  
-![AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0](../_diagrams/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractIjkGridFlowSimulationBoundaryConnection Referenced by other Entities
+
+![AbstractIjkGridFlowSimulationBoundaryConnection](../_diagrams/abstract/AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

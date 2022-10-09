@@ -128,11 +128,30 @@ Business Intention [Well Business Intention] is the general purpose for which re
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellBusinessIntention
+
+
+## Outgoing Relationships for WellBusinessIntention
+
+![WellBusinessIntention](../_diagrams/reference-data/WellBusinessIntention.1.0.0.png)
+
  
-![WellBusinessIntention.1.0.0](../_diagrams/reference-data/WellBusinessIntention.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellBusinessIntention Referenced by other Entities
+
+![WellBusinessIntention](../_diagrams/reference-data/WellBusinessIntention.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

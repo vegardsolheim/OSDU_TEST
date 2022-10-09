@@ -125,11 +125,30 @@ Describes the workflows that the technical assurance value is valid or not valid
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WorkflowUsageType
+
+
+## Outgoing Relationships for WorkflowUsageType
+
+![WorkflowUsageType](../_diagrams/reference-data/WorkflowUsageType.1.0.0.png)
+
  
-![WorkflowUsageType.1.0.0](../_diagrams/reference-data/WorkflowUsageType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WorkflowUsageType Referenced by other Entities
+
+![WorkflowUsageType](../_diagrams/reference-data/WorkflowUsageType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

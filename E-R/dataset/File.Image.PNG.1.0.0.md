@@ -124,11 +124,30 @@ An image file in Portable Network Graphics (PNG) format, https://en.wikipedia.or
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.Image.PNG
+
+
+## Outgoing Relationships for File.Image.PNG
+
+![File.Image.PNG](../_diagrams/dataset/File.Image.PNG.1.0.0.png)
+
  
-![File.Image.PNG.1.0.0](../_diagrams/dataset/File.Image.PNG.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.Image.PNG Referenced by other Entities
+
+![File.Image.PNG](../_diagrams/dataset/File.Image.PNG.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

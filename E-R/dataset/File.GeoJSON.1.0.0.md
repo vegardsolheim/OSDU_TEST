@@ -125,11 +125,30 @@ GeoJSON is an open standard format designed for representing simple geographical
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.GeoJSON
+
+
+## Outgoing Relationships for File.GeoJSON
+
+![File.GeoJSON](../_diagrams/dataset/File.GeoJSON.1.0.0.png)
+
  
-![File.GeoJSON.1.0.0](../_diagrams/dataset/File.GeoJSON.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.GeoJSON Referenced by other Entities
+
+![File.GeoJSON](../_diagrams/dataset/File.GeoJSON.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

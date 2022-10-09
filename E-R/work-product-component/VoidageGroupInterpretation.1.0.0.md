@@ -197,11 +197,30 @@ A group of several reservoir compartments which can be associated to RockFluidOr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VoidageGroupInterpretation
+
+
+## Outgoing Relationships for VoidageGroupInterpretation
+
+![VoidageGroupInterpretation](../_diagrams/work-product-component/VoidageGroupInterpretation.1.0.0.png)
+
  
-![VoidageGroupInterpretation.1.0.0](../_diagrams/work-product-component/VoidageGroupInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VoidageGroupInterpretation Referenced by other Entities
+
+![VoidageGroupInterpretation](../_diagrams/work-product-component/VoidageGroupInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

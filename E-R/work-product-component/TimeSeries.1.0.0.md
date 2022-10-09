@@ -185,11 +185,30 @@ Stores an ordered list of times, for example used for time-dependent properties 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TimeSeries
+
+
+## Outgoing Relationships for TimeSeries
+
+![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.png)
+
  
-![TimeSeries.1.0.0](../_diagrams/work-product-component/TimeSeries.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TimeSeries Referenced by other Entities
+
+![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

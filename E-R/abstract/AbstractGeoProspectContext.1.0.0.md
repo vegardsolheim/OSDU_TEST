@@ -32,11 +32,30 @@ A single, typed Prospect entity reference, which is 'abstracted' to AbstractGeoC
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoProspectContext
+
+
+## Outgoing Relationships for AbstractGeoProspectContext
+
+![AbstractGeoProspectContext](../_diagrams/abstract/AbstractGeoProspectContext.1.0.0.png)
+
  
-![AbstractGeoProspectContext.1.0.0](../_diagrams/abstract/AbstractGeoProspectContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoProspectContext Referenced by other Entities
+
+![AbstractGeoProspectContext](../_diagrams/abstract/AbstractGeoProspectContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

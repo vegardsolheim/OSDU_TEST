@@ -207,11 +207,30 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicColumnRankInterpretation
+
+
+## Outgoing Relationships for StratigraphicColumnRankInterpretation
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.png)
+
  
-![StratigraphicColumnRankInterpretation.1.0.0](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicColumnRankInterpretation Referenced by other Entities
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

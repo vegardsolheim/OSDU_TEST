@@ -227,11 +227,30 @@ PropertyType is part of Energistics PWLS 3, which defines a detailed hierarchy o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PropertyType
+
+
+## Outgoing Relationships for PropertyType
+
+![PropertyType](../_diagrams/reference-data/PropertyType.1.0.0.png)
+
  
-![PropertyType.1.0.0](../_diagrams/reference-data/PropertyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PropertyType Referenced by other Entities
+
+![PropertyType](../_diagrams/reference-data/PropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

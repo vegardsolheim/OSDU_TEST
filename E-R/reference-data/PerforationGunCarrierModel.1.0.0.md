@@ -197,6 +197,33 @@ The Perforating Gun Carrier Model used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunCarrierModel
+
+
+## Outgoing Relationships for PerforationGunCarrierModel
+
+![PerforationGunCarrierModel](../_diagrams/reference-data/PerforationGunCarrierModel.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunCarrierModel Referenced by other Entities
+
+![PerforationGunCarrierModel](../_diagrams/reference-data/PerforationGunCarrierModel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

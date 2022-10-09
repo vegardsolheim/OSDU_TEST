@@ -119,11 +119,30 @@ Used to describe the resource security classifications.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ResourceSecurityClassification
+
+
+## Outgoing Relationships for ResourceSecurityClassification
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
+
  
-![ResourceSecurityClassification.1.0.0](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ResourceSecurityClassification Referenced by other Entities
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

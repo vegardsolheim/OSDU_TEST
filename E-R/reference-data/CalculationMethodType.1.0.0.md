@@ -135,11 +135,30 @@ The method to calculate a wellbore path from the discrete station measurements o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CalculationMethodType
+
+
+## Outgoing Relationships for CalculationMethodType
+
+![CalculationMethodType](../_diagrams/reference-data/CalculationMethodType.1.0.0.png)
+
  
-![CalculationMethodType.1.0.0](../_diagrams/reference-data/CalculationMethodType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CalculationMethodType Referenced by other Entities
+
+![CalculationMethodType](../_diagrams/reference-data/CalculationMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

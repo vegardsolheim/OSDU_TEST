@@ -31,11 +31,30 @@ A single, typed field entity reference, which is 'abstracted' to AbstractGeoCont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoFieldContext
+
+
+## Outgoing Relationships for AbstractGeoFieldContext
+
+![AbstractGeoFieldContext](../_diagrams/abstract/AbstractGeoFieldContext.1.0.0.png)
+
  
-![AbstractGeoFieldContext.1.0.0](../_diagrams/abstract/AbstractGeoFieldContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoFieldContext Referenced by other Entities
+
+![AbstractGeoFieldContext](../_diagrams/abstract/AbstractGeoFieldContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

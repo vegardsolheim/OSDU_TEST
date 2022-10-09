@@ -220,11 +220,30 @@ One of potentially many boundary interpretations as a single consistent descript
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicUnitInterpretation
+
+
+## Outgoing Relationships for StratigraphicUnitInterpretation
+
+![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.png)
+
  
-![StratigraphicUnitInterpretation.1.0.0](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicUnitInterpretation Referenced by other Entities
+
+![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

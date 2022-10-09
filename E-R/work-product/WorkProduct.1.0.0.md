@@ -124,11 +124,30 @@ A collection of work product components such as might be produced by a business 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WorkProduct
+
+
+## Outgoing Relationships for WorkProduct
+
+![WorkProduct](../_diagrams/work-product/WorkProduct.1.0.0.png)
+
  
-![WorkProduct.1.0.0](../_diagrams/work-product/WorkProduct.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WorkProduct Referenced by other Entities
+
+![WorkProduct](../_diagrams/work-product/WorkProduct.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

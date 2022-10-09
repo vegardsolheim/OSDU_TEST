@@ -119,11 +119,30 @@ ExistenceKind describes at which stage the instance is in the cradle-to-grave sp
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ExistenceKind
+
+
+## Outgoing Relationships for ExistenceKind
+
+![ExistenceKind](../_diagrams/reference-data/ExistenceKind.1.0.0.png)
+
  
-![ExistenceKind.1.0.0](../_diagrams/reference-data/ExistenceKind.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ExistenceKind Referenced by other Entities
+
+![ExistenceKind](../_diagrams/reference-data/ExistenceKind.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

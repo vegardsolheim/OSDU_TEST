@@ -127,11 +127,30 @@ The name given to a body of rock having a consistent set of physical (litho-stra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeologicalFormation
+
+
+## Outgoing Relationships for GeologicalFormation
+
+![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.png)
+
  
-![GeologicalFormation.1.0.0](../_diagrams/reference-data/GeologicalFormation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeologicalFormation Referenced by other Entities
+
+![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

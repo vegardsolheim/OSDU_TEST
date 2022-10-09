@@ -139,11 +139,30 @@ The method of introducing seismic energy  into the earth. This list is about typ
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicEnergySourceType
+
+
+## Outgoing Relationships for SeismicEnergySourceType
+
+![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.png)
+
  
-![SeismicEnergySourceType.1.0.1](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicEnergySourceType Referenced by other Entities
+
+![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

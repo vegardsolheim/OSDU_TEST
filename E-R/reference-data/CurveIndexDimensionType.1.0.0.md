@@ -114,11 +114,30 @@ DEPRECATED: (not used anywhere) Describes the physical dimension a curve index i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CurveIndexDimensionType
+
+
+## Outgoing Relationships for CurveIndexDimensionType
+
+![CurveIndexDimensionType](../_diagrams/reference-data/CurveIndexDimensionType.1.0.0.png)
+
  
-![CurveIndexDimensionType.1.0.0](../_diagrams/reference-data/CurveIndexDimensionType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CurveIndexDimensionType Referenced by other Entities
+
+![CurveIndexDimensionType](../_diagrams/reference-data/CurveIndexDimensionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -174,11 +174,30 @@ System-level object containing business and technical metadata for an external O
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ConnectedSourceRegistryEntry
+
+
+## Outgoing Relationships for ConnectedSourceRegistryEntry
+
+![ConnectedSourceRegistryEntry](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.1.0.png)
+
  
-![ConnectedSourceRegistryEntry.1.1.0](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ConnectedSourceRegistryEntry Referenced by other Entities
+
+![ConnectedSourceRegistryEntry](../_diagrams/master-data/ConnectedSourceRegistryEntry.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

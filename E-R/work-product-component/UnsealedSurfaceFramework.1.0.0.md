@@ -203,11 +203,30 @@ Unsealed structural model representations associated to geometric elements such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram UnsealedSurfaceFramework
+
+
+## Outgoing Relationships for UnsealedSurfaceFramework
+
+![UnsealedSurfaceFramework](../_diagrams/work-product-component/UnsealedSurfaceFramework.1.0.0.png)
+
  
-![UnsealedSurfaceFramework.1.0.0](../_diagrams/work-product-component/UnsealedSurfaceFramework.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## UnsealedSurfaceFramework Referenced by other Entities
+
+![UnsealedSurfaceFramework](../_diagrams/work-product-component/UnsealedSurfaceFramework.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

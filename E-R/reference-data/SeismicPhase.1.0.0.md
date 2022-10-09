@@ -124,11 +124,30 @@ Seismic phase describes the phase of the seismic wavelet.  The seismic wavelet c
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicPhase
+
+
+## Outgoing Relationships for SeismicPhase
+
+![SeismicPhase](../_diagrams/reference-data/SeismicPhase.1.0.0.png)
+
  
-![SeismicPhase.1.0.0](../_diagrams/reference-data/SeismicPhase.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicPhase Referenced by other Entities
+
+![SeismicPhase](../_diagrams/reference-data/SeismicPhase.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

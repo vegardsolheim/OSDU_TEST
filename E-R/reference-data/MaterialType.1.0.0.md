@@ -163,11 +163,30 @@ DEPRECATED: Used to describe the type of materials. This catalog contains a mixt
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram MaterialType
+
+
+## Outgoing Relationships for MaterialType
+
+![MaterialType](../_diagrams/reference-data/MaterialType.1.0.0.png)
+
  
-![MaterialType.1.0.0](../_diagrams/reference-data/MaterialType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## MaterialType Referenced by other Entities
+
+![MaterialType](../_diagrams/reference-data/MaterialType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

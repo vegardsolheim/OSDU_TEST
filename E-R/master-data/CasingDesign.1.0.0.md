@@ -134,11 +134,30 @@ The design of the Casing in a wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CasingDesign
+
+
+## Outgoing Relationships for CasingDesign
+
+![CasingDesign](../_diagrams/master-data/CasingDesign.1.0.0.png)
+
  
-![CasingDesign.1.0.0](../_diagrams/master-data/CasingDesign.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CasingDesign Referenced by other Entities
+
+![CasingDesign](../_diagrams/master-data/CasingDesign.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -124,11 +124,30 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram IsolatedIntervalType
+
+
+## Outgoing Relationships for IsolatedIntervalType
+
+![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.png)
+
  
-![IsolatedIntervalType.1.0.0](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## IsolatedIntervalType Referenced by other Entities
+
+![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -113,11 +113,30 @@ Used to describe the type of tubular umbilical.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularUmbilicalType
+
+
+## Outgoing Relationships for TubularUmbilicalType
+
+![TubularUmbilicalType](../_diagrams/reference-data/TubularUmbilicalType.1.0.0.png)
+
  
-![TubularUmbilicalType.1.0.0](../_diagrams/reference-data/TubularUmbilicalType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularUmbilicalType Referenced by other Entities
+
+![TubularUmbilicalType](../_diagrams/reference-data/TubularUmbilicalType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

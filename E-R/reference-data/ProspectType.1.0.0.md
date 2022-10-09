@@ -135,11 +135,30 @@ A kind of potential trap that must be evaluated by drilling to determine whether
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ProspectType
+
+
+## Outgoing Relationships for ProspectType
+
+![ProspectType](../_diagrams/reference-data/ProspectType.1.0.0.png)
+
  
-![ProspectType.1.0.0](../_diagrams/reference-data/ProspectType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ProspectType Referenced by other Entities
+
+![ProspectType](../_diagrams/reference-data/ProspectType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

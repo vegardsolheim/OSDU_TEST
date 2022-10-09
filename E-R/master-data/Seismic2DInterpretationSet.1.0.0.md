@@ -187,11 +187,30 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Seismic2DInterpretationSet
+
+
+## Outgoing Relationships for Seismic2DInterpretationSet
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.0.0.png)
+
  
-![Seismic2DInterpretationSet.1.0.0](../_diagrams/master-data/Seismic2DInterpretationSet.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Seismic2DInterpretationSet Referenced by other Entities
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

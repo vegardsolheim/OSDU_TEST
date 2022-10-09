@@ -114,11 +114,30 @@ Used to describe the resource curation statuses.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ResourceCurationStatus
+
+
+## Outgoing Relationships for ResourceCurationStatus
+
+![ResourceCurationStatus](../_diagrams/reference-data/ResourceCurationStatus.1.0.0.png)
+
  
-![ResourceCurationStatus.1.0.0](../_diagrams/reference-data/ResourceCurationStatus.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ResourceCurationStatus Referenced by other Entities
+
+![ResourceCurationStatus](../_diagrams/reference-data/ResourceCurationStatus.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -121,11 +121,30 @@ Name describing the statistic represented by the velocity model such as RMS, Ave
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VelocityType
+
+
+## Outgoing Relationships for VelocityType
+
+![VelocityType](../_diagrams/reference-data/VelocityType.1.0.0.png)
+
  
-![VelocityType.1.0.0](../_diagrams/reference-data/VelocityType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VelocityType Referenced by other Entities
+
+![VelocityType](../_diagrams/reference-data/VelocityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -211,11 +211,30 @@ An earth model describing seismic velocities.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VelocityModeling
+
+
+## Outgoing Relationships for VelocityModeling
+
+![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.png)
+
  
-![VelocityModeling.1.1.0](../_diagrams/work-product-component/VelocityModeling.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VelocityModeling Referenced by other Entities
+
+![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

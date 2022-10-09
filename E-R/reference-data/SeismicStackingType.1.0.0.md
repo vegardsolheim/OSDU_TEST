@@ -122,11 +122,30 @@ Class of trace stacking state - the dimension stacked along, like partial (offse
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicStackingType
+
+
+## Outgoing Relationships for SeismicStackingType
+
+![SeismicStackingType](../_diagrams/reference-data/SeismicStackingType.1.0.0.png)
+
  
-![SeismicStackingType.1.0.0](../_diagrams/reference-data/SeismicStackingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicStackingType Referenced by other Entities
+
+![SeismicStackingType](../_diagrams/reference-data/SeismicStackingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

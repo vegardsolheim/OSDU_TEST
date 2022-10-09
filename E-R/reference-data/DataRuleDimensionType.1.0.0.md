@@ -131,6 +131,33 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram DataRuleDimensionType
+
+
+## Outgoing Relationships for DataRuleDimensionType
+
+![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DataRuleDimensionType Referenced by other Entities
+
+![DataRuleDimensionType](../_diagrams/reference-data/DataRuleDimensionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

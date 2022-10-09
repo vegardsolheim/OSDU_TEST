@@ -214,11 +214,30 @@ Geologic information associated to fault-related objects  (marker, fault sticks,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FaultInterpretation
+
+
+## Outgoing Relationships for FaultInterpretation
+
+![FaultInterpretation](../_diagrams/work-product-component/FaultInterpretation.1.0.0.png)
+
  
-![FaultInterpretation.1.0.0](../_diagrams/work-product-component/FaultInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FaultInterpretation Referenced by other Entities
+
+![FaultInterpretation](../_diagrams/work-product-component/FaultInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

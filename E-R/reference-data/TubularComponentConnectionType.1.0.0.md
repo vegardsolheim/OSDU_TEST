@@ -124,11 +124,30 @@ Used to describe the type of tubular component connections.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularComponentConnectionType
+
+
+## Outgoing Relationships for TubularComponentConnectionType
+
+![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.png)
+
  
-![TubularComponentConnectionType.1.0.0](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularComponentConnectionType Referenced by other Entities
+
+![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

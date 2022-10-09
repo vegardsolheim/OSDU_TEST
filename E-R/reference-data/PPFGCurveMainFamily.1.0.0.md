@@ -132,11 +132,30 @@ Reflects the Geological Physical Quantity measured within the PPFG Curve - can b
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveMainFamily
+
+
+## Outgoing Relationships for PPFGCurveMainFamily
+
+![PPFGCurveMainFamily](../_diagrams/reference-data/PPFGCurveMainFamily.1.0.0.png)
+
  
-![PPFGCurveMainFamily.1.0.0](../_diagrams/reference-data/PPFGCurveMainFamily.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveMainFamily Referenced by other Entities
+
+![PPFGCurveMainFamily](../_diagrams/reference-data/PPFGCurveMainFamily.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

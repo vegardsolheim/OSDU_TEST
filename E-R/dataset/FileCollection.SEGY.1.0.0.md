@@ -146,11 +146,30 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FileCollection.SEGY
+
+
+## Outgoing Relationships for FileCollection.SEGY
+
+![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.png)
+
  
-![FileCollection.SEGY.1.0.0](../_diagrams/dataset/FileCollection.SEGY.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FileCollection.SEGY Referenced by other Entities
+
+![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -128,11 +128,30 @@ The dataset representation for optimized seismic access using the OpenVDS (Open 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FileCollection.Bluware.OpenVDS
+
+
+## Outgoing Relationships for FileCollection.Bluware.OpenVDS
+
+![FileCollection.Bluware.OpenVDS](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.0.0.png)
+
  
-![FileCollection.Bluware.OpenVDS.1.0.0](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FileCollection.Bluware.OpenVDS Referenced by other Entities
+
+![FileCollection.Bluware.OpenVDS](../_diagrams/dataset/FileCollection.Bluware.OpenVDS.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

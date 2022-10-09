@@ -133,11 +133,30 @@ Proposed reference values: L1, L2, L3, L4, L5, L6
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityLevel
+
+
+## Outgoing Relationships for ActivityLevel
+
+![ActivityLevel](../_diagrams/reference-data/ActivityLevel.1.0.0.png)
+
  
-![ActivityLevel.1.0.0](../_diagrams/reference-data/ActivityLevel.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityLevel Referenced by other Entities
+
+![ActivityLevel](../_diagrams/reference-data/ActivityLevel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

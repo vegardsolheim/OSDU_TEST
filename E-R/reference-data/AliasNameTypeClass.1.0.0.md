@@ -116,11 +116,30 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AliasNameTypeClass
+
+
+## Outgoing Relationships for AliasNameTypeClass
+
+![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.png)
+
  
-![AliasNameTypeClass.1.0.0](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AliasNameTypeClass Referenced by other Entities
+
+![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

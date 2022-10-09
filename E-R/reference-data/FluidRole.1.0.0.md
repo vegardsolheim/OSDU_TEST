@@ -132,11 +132,30 @@ Purpose the fluid will play in the wellbore, such as Cement Displacement, Hole C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidRole
+
+
+## Outgoing Relationships for FluidRole
+
+![FluidRole](../_diagrams/reference-data/FluidRole.1.0.0.png)
+
  
-![FluidRole.1.0.0](../_diagrams/reference-data/FluidRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidRole Referenced by other Entities
+
+![FluidRole](../_diagrams/reference-data/FluidRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

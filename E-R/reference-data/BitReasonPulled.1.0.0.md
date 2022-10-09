@@ -143,11 +143,30 @@ The IADC list of reasons why a bit might have been pulled
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BitReasonPulled
+
+
+## Outgoing Relationships for BitReasonPulled
+
+![BitReasonPulled](../_diagrams/reference-data/BitReasonPulled.1.0.0.png)
+
  
-![BitReasonPulled.1.0.0](../_diagrams/reference-data/BitReasonPulled.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BitReasonPulled Referenced by other Entities
+
+![BitReasonPulled](../_diagrams/reference-data/BitReasonPulled.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

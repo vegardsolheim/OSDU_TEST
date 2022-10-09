@@ -140,11 +140,30 @@ Well Barrier Element test types
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TestType
+
+
+## Outgoing Relationships for TestType
+
+![TestType](../_diagrams/reference-data/TestType.1.0.0.png)
+
  
-![TestType.1.0.0](../_diagrams/reference-data/TestType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TestType Referenced by other Entities
+
+![TestType](../_diagrams/reference-data/TestType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -368,11 +368,30 @@ Used to describe any kind of coordinate reference system. The type is identified
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CoordinateReferenceSystem
+
+
+## Outgoing Relationships for CoordinateReferenceSystem
+
+![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.png)
+
  
-![CoordinateReferenceSystem.1.1.0](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CoordinateReferenceSystem Referenced by other Entities
+
+![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

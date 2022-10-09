@@ -39,11 +39,30 @@ Array of objects which define the meaning and format of a tabular structure used
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractVectorHeaderMapping
+
+
+## Outgoing Relationships for AbstractVectorHeaderMapping
+
+![AbstractVectorHeaderMapping](../_diagrams/abstract/AbstractVectorHeaderMapping.1.0.0.png)
+
  
-![AbstractVectorHeaderMapping.1.0.0](../_diagrams/abstract/AbstractVectorHeaderMapping.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractVectorHeaderMapping Referenced by other Entities
+
+![AbstractVectorHeaderMapping](../_diagrams/abstract/AbstractVectorHeaderMapping.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

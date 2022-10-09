@@ -127,11 +127,30 @@ Standard values for the general geometrical layout of the seismic acquisition su
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicGeometryType
+
+
+## Outgoing Relationships for SeismicGeometryType
+
+![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
+
  
-![SeismicGeometryType.1.0.0](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicGeometryType Referenced by other Entities
+
+![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

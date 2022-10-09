@@ -133,11 +133,30 @@ The core preservation classification type, such as Wax-sealed, Resin-coated, Cli
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CorePreservationType
+
+
+## Outgoing Relationships for CorePreservationType
+
+![CorePreservationType](../_diagrams/reference-data/CorePreservationType.1.0.0.png)
+
  
-![CorePreservationType.1.0.0](../_diagrams/reference-data/CorePreservationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CorePreservationType Referenced by other Entities
+
+![CorePreservationType](../_diagrams/reference-data/CorePreservationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

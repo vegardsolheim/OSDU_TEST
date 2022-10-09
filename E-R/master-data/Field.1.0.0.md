@@ -139,11 +139,30 @@ A mineral deposit that has been exploited for commercial purposes.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Field
+
+
+## Outgoing Relationships for Field
+
+![Field](../_diagrams/master-data/Field.1.0.0.png)
+
  
-![Field.1.0.0](../_diagrams/master-data/Field.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Field Referenced by other Entities
+
+![Field](../_diagrams/master-data/Field.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

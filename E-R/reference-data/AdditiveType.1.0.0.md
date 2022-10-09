@@ -169,11 +169,30 @@ Items added to cement slurry or cement spacers, washes and fluids
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AdditiveType
+
+
+## Outgoing Relationships for AdditiveType
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.0.png)
+
  
-![AdditiveType.1.0.0](../_diagrams/reference-data/AdditiveType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AdditiveType Referenced by other Entities
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

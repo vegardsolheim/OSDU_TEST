@@ -273,11 +273,30 @@ A single logical dataset containing seismic samples.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicTraceData
+
+
+## Outgoing Relationships for SeismicTraceData
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.2.0.png)
+
  
-![SeismicTraceData.1.2.0](../_diagrams/work-product-component/SeismicTraceData.1.2.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicTraceData Referenced by other Entities
+
+![SeismicTraceData](../_diagrams/work-product-component/SeismicTraceData.1.2.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

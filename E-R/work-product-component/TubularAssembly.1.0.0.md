@@ -219,11 +219,30 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularAssembly
+
+
+## Outgoing Relationships for TubularAssembly
+
+![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.png)
+
  
-![TubularAssembly.1.0.0](../_diagrams/work-product-component/TubularAssembly.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularAssembly Referenced by other Entities
+
+![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

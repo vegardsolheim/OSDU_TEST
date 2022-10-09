@@ -241,11 +241,30 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Coring
+
+
+## Outgoing Relationships for Coring
+
+![Coring](../_diagrams/master-data/Coring.1.0.0.png)
+
  
-![Coring.1.0.0](../_diagrams/master-data/Coring.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Coring Referenced by other Entities
+
+![Coring](../_diagrams/master-data/Coring.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

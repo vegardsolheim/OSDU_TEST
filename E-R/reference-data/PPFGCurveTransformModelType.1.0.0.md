@@ -119,11 +119,30 @@ Name of the empirical calibrated model used for pressure calculation from a petr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveTransformModelType
+
+
+## Outgoing Relationships for PPFGCurveTransformModelType
+
+![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.png)
+
  
-![PPFGCurveTransformModelType.1.0.0](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveTransformModelType Referenced by other Entities
+
+![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

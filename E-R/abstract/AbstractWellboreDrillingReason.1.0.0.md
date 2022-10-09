@@ -34,11 +34,30 @@ Purpose for drilling a wellbore, which often is an indication of the level of ri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractWellboreDrillingReason
+
+
+## Outgoing Relationships for AbstractWellboreDrillingReason
+
+![AbstractWellboreDrillingReason](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.png)
+
  
-![AbstractWellboreDrillingReason.1.0.0](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractWellboreDrillingReason Referenced by other Entities
+
+![AbstractWellboreDrillingReason](../_diagrams/abstract/AbstractWellboreDrillingReason.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

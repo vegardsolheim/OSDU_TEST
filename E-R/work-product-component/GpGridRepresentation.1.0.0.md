@@ -279,11 +279,30 @@ General Purpose Grid. This Grid is the only one to be able to mix different grid
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GpGridRepresentation
+
+
+## Outgoing Relationships for GpGridRepresentation
+
+![GpGridRepresentation](../_diagrams/work-product-component/GpGridRepresentation.1.0.0.png)
+
  
-![GpGridRepresentation.1.0.0](../_diagrams/work-product-component/GpGridRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GpGridRepresentation Referenced by other Entities
+
+![GpGridRepresentation](../_diagrams/work-product-component/GpGridRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

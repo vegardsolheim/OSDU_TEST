@@ -225,11 +225,30 @@ Wellbore Markers identify the depth in a wellbore, measured below a reference el
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreMarkerSet
+
+
+## Outgoing Relationships for WellboreMarkerSet
+
+![WellboreMarkerSet](../_diagrams/work-product-component/WellboreMarkerSet.1.2.1.png)
+
  
-![WellboreMarkerSet.1.2.1](../_diagrams/work-product-component/WellboreMarkerSet.1.2.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreMarkerSet Referenced by other Entities
+
+![WellboreMarkerSet](../_diagrams/work-product-component/WellboreMarkerSet.1.2.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

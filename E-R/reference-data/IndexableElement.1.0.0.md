@@ -152,11 +152,30 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram IndexableElement
+
+
+## Outgoing Relationships for IndexableElement
+
+![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.png)
+
  
-![IndexableElement.1.0.0](../_diagrams/reference-data/IndexableElement.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## IndexableElement Referenced by other Entities
+
+![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

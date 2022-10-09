@@ -236,11 +236,30 @@ A well log is a data type that correlates a particular measurement or multiple m
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellLog
+
+
+## Outgoing Relationships for WellLog
+
+![WellLog](../_diagrams/work-product-component/WellLog.1.0.0.png)
+
  
-![WellLog.1.0.0](../_diagrams/work-product-component/WellLog.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellLog Referenced by other Entities
+
+![WellLog](../_diagrams/work-product-component/WellLog.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

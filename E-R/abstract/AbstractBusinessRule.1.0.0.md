@@ -39,11 +39,30 @@ The business rule is a collection of one or more data rule sets with their run s
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractBusinessRule
+
+
+## Outgoing Relationships for AbstractBusinessRule
+
+![AbstractBusinessRule](../_diagrams/abstract/AbstractBusinessRule.1.0.0.png)
+
  
-![AbstractBusinessRule.1.0.0](../_diagrams/abstract/AbstractBusinessRule.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractBusinessRule Referenced by other Entities
+
+![AbstractBusinessRule](../_diagrams/abstract/AbstractBusinessRule.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
