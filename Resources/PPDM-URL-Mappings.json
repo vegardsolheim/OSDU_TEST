@@ -56,6 +56,9 @@
   "QuantitativeAccuracyBand.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quantitative Accuracy Band"
   ],
+  "SeismicEnergySourceType.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Energy_Source_Type"
+  ],
   "SeismicMigrationType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Seismic_Migration_Method"
   ],
@@ -71,8 +74,8 @@
   "TubularMaterialType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
   ],
-  "VerticalMeasurementPath.1.0.0": [
-    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well Depth Measurement Path"
+  "VerticalMeasurementPath.1.0.1": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Depth_Measurement_Type"
   ],
   "VerticalMeasurementType.1.0.1": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Well_Datum_Type"

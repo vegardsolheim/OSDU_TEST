@@ -9383,10 +9383,10 @@
       },
       "data": {
         "Name": "SeismicEnergySourceType",
-        "Description": "Seismic energy source, such as Airgun, Vibroseis,  Dynamite, Watergun.",
+        "Description": "The method of introducing seismic energy  into the earth. This list is about types of sources, not about types of seismic energy.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicEnergySourceType.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/SeismicEnergySourceType.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
@@ -9396,7 +9396,7 @@
           "data.Code",
           "data.Name"
         ],
-        "GovernanceModel": "LOCAL"
+        "GovernanceModel": "OPEN"
       }
     },
     {
@@ -11233,10 +11233,10 @@
       },
       "data": {
         "Name": "VerticalMeasurementPath",
-        "Description": "The type of vertical distance of a point in a well relative to a defined reference point.",
+        "Description": "The type of distance of a point relative to a defined reference point.",
         "Schema": "http://json-schema.org/draft-07/schema#",
-        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementPath.1.0.0.json",
-        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0",
+        "SchemaID": "https://schema.osdu.opengroup.org/json/reference-data/VerticalMeasurementPath.1.0.1.json",
+        "SchemaKind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1",
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [

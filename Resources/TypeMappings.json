@@ -171,6 +171,10 @@
     "AliasName": "PPDM Table Name",
     "OSDU": "DataRuleDimensionType"
   },
+  "R_SEIS_ENERGY_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "SeismicEnergySourceType"
+  },
   "R_SEIS_PICK_METHOD": {
     "AliasName": "PPDM Table Name",
     "OSDU": "SeismicPickingType"
@@ -214,6 +218,10 @@
   "Sedimentary basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
+  },
+  "Seismic Energy Source Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "SeismicEnergySourceType"
   },
   "Seismic Migration Method": {
     "AliasName": "PPDM List Name",
@@ -282,6 +290,10 @@
   "Well Datum Type": {
     "AliasName": "PPDM List Name",
     "OSDU": "VerticalMeasurementType"
+  },
+  "Well Depth Measurement Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "VerticalMeasurementPath"
   },
   "Well Fluid Direction": {
     "AliasName": "PPDM List Name",
