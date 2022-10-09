@@ -1,0 +1,102 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ContactRoleType Referenced-by View" <<rectangle>>
+{
+class "<size:16>ContactRoleType</size>" as ContactRoleType <<reference-data>>
+left to right direction
+class "ContactRoleType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractContact" <<abstract>> {
+Activity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+DataQuality  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Document  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+EarthModelInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FaultInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GpGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+GridConnectionSetRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+HorizonInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+IjkGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+LocalModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+LocalRockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID
+NotionalSeismicLine  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+OperationsReport  →  JobContact[].RoleTypeID
+PPFGDataset  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Risk  →  Mitigations[].Responsibles[].RoleTypeID
+Risk  →  Preventions[].Responsibles[].RoleTypeID
+Risk  →  RiskResponsibles[].RoleTypeID
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicBinGrid  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicFault  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicHorizon  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicLineGeometry  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SeismicTraceData  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+StratigraphicColumn  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+SubRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TimeSeries  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularAssembly  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+TubularUmbilical  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+UnsealedSurfaceFramework  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+UnstructuredGridRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+VelocityModeling  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+VoidageGroupInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellLog  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellboreIntervalSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellboreMarkerSet  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+WellboreTrajectory  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+}
+}
+"Abstract" -->  "ContactRoleType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ContactRoleType" -right-|>  "AbstractReferenceType"
+}
+@enduml

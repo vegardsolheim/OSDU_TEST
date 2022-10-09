@@ -1,0 +1,157 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WorkflowUsageType Referenced-by View" <<rectangle>>
+{
+class "<size:16>WorkflowUsageType</size>" as WorkflowUsageType <<reference-data>>
+left to right direction
+class "WorkflowUsageType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractTechnicalAssurance" <<abstract>> {
+Activity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+Activity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+AquiferInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ColumnBasedTable  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ColumnBasedTable  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+DataQuality  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+DataQuality  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+Document  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+Document  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+EarthModelInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+EarthModelInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FaultInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FaultInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+FaultSystem  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+FaultSystem  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeobodyInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeobodyInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GpGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GpGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+GridConnectionSetRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GridConnectionSetRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+HorizonInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+HorizonInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+IjkGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+IjkGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+LocalBoundaryFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+LocalBoundaryFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+LocalModelCompoundCrs  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+LocalModelCompoundCrs  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+LocalModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+LocalModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+LocalRockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+LocalRockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+NotionalSeismicLine  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+NotionalSeismicLine  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+PPFGDataset  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+PPFGDataset  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+PersistedCollection  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+PersistedCollection  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+PlannedLithology  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+PlannedLithology  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ProcessedInSAR  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ProcessedInSAR  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+RockFluidUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+RockFluidUnitInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+RockSampleAnalysis  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+RockSampleAnalysis  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SeismicBinGrid  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SeismicBinGrid  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SeismicFault  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SeismicFault  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SeismicHorizon  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SeismicHorizon  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SeismicLineGeometry  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SeismicLineGeometry  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SeismicTraceData  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SeismicTraceData  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+StratigraphicColumn  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+StratigraphicColumn  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+SubRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+SubRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+TimeSeries  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+TimeSeries  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+TubularAssembly  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+TubularAssembly  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+TubularComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+TubularComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+TubularUmbilical  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+TubularUmbilical  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+UnsealedSurfaceFramework  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+UnsealedSurfaceFramework  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+UnstructuredGridRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+UnstructuredGridRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+VelocityModeling  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+VelocityModeling  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+VoidageGroupInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+VoidageGroupInterpretation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellLog  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellLog  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellboreIntervalSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellboreIntervalSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellboreMarkerSet  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellboreMarkerSet  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+WellboreTrajectory  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+WellboreTrajectory  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+}
+}
+"Abstract" -->  "WorkflowUsageType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"WorkflowUsageType" -right-|>  "AbstractReferenceType"
+}
+@enduml

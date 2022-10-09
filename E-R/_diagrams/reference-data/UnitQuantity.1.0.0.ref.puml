@@ -1,0 +1,88 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "UnitQuantity Referenced-by View" <<rectangle>>
+{
+class "<size:36>UnitQuantity</size>" as UnitQuantity <<reference-data>>
+left to right direction
+class "UnitQuantity" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractReferencePropertyType" <<abstract>> {
+MarkerPropertyType  →  UnitQuantityID
+TrajectoryStationPropertyType  →  UnitQuantityID
+}
+abstract "AbstractReferencePropertyType" <<abstract>> {
+ColumnBasedTable  →  Columns[].UnitQuantityID
+ColumnBasedTable  →  KeyColumns[].UnitQuantityID
+ColumnBasedTableType  →  Columns[].UnitQuantityID
+ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
+GenericProperty  →  UnitQuantityID
+WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "ActivityTemplate" <<master-data>> {
+Parameters[].UnitQuantityID
+}
+class "FluidsProgram" <<master-data>> {
+FluidIntervals[].FluidsSystem.FluidProperties[].FluidFacets[].MeasuredPropertyID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "ExternalUnitOfMeasure" <<reference-data>> {
+UnitQuantityID
+}
+class "ExternalUnitQuantity" <<reference-data>> {
+UnitQuantityID
+}
+class "LogCurveFamily" <<reference-data>> {
+UnitQuantityID
+}
+class "LogCurveType" <<reference-data>> {
+UnitQuantityID
+}
+class "ParameterType" <<reference-data>> {
+QuantityTypeID
+}
+class "PropertyType" <<reference-data>> {
+UnitQuantityID
+}
+class "UnitOfMeasure" <<reference-data>> {
+UnitQuantityID
+}
+class "UnitOfMeasureConfiguration" <<reference-data>> {
+Configurations[].UnitQuantityID
+}
+}
+"Abstract" -->  "UnitQuantity" 
+"MasterData" -->  "UnitQuantity" 
+"ReferenceData" -->  "UnitQuantity" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"UnitQuantity" -right-|>  "AbstractReferenceType"
+}
+@enduml

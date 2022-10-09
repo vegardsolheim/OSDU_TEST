@@ -1,0 +1,154 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "GeoPoliticalEntity Referenced-by View" <<rectangle>>
+{
+class "<size:16>GeoPoliticalEntity</size>" as GeoPoliticalEntity <<master-data>>
+left to right direction
+class "GeoPoliticalEntity" <<master-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGeoPoliticalContext" <<abstract>> {
+Activity  →  GeoContexts[].GeoPoliticalEntityID
+ActivityPlan  →  GeoContexts[].GeoPoliticalEntityID
+ActivityTemplate  →  GeoContexts[].GeoPoliticalEntityID
+ActivityTemplateArc  →  GeoContexts[].GeoPoliticalEntityID
+Agreement  →  GeoContexts[].GeoPoliticalEntityID
+AquiferInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+BHARun  →  GeoContexts[].GeoPoliticalEntityID
+Basin  →  GeoContexts[].GeoPoliticalEntityID
+BoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
+CasingDesign  →  GeoContexts[].GeoPoliticalEntityID
+ColumnBasedTable  →  GeoContexts[].GeoPoliticalEntityID
+ConnectedSourceDataJob  →  GeoContexts[].GeoPoliticalEntityID
+ConnectedSourceRegistryEntry  →  GeoContexts[].GeoPoliticalEntityID
+Coring  →  GeoContexts[].GeoPoliticalEntityID
+DataQuality  →  GeoContexts[].GeoPoliticalEntityID
+Document  →  GeoContexts[].GeoPoliticalEntityID
+EarthModelInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+EvaluationPlan  →  GeoContexts[].GeoPoliticalEntityID
+FaultInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+FaultSystem  →  GeoContexts[].GeoPoliticalEntityID
+Field  →  GeoContexts[].GeoPoliticalEntityID
+FluidsProgram  →  GeoContexts[].GeoPoliticalEntityID
+FluidsReport  →  GeoContexts[].GeoPoliticalEntityID
+GenericImage  →  GeoContexts[].GeoPoliticalEntityID
+GenericProperty  →  GeoContexts[].GeoPoliticalEntityID
+GenericRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+GeoPoliticalEntity  →  GeoContexts[].GeoPoliticalEntityID
+GeoReferencedImage  →  GeoContexts[].GeoPoliticalEntityID
+GeobodyBoundaryInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+GeobodyInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+GeologicUnitOccurrenceInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+GeometricTargetSet  →  GeoContexts[].GeoPoliticalEntityID
+GpGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+GridConnectionSetRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+HoleSection  →  GeoContexts[].GeoPoliticalEntityID
+HorizonInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+IjkGridNumericalAquiferRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+IjkGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+IsolatedInterval  →  GeoContexts[].GeoPoliticalEntityID
+LocalBoundaryFeature  →  GeoContexts[].GeoPoliticalEntityID
+LocalModelCompoundCrs  →  GeoContexts[].GeoPoliticalEntityID
+LocalModelFeature  →  GeoContexts[].GeoPoliticalEntityID
+LocalRockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
+ModelFeature  →  GeoContexts[].GeoPoliticalEntityID
+NotionalSeismicLine  →  GeoContexts[].GeoPoliticalEntityID
+OperationsReport  →  GeoContexts[].GeoPoliticalEntityID
+Organisation  →  GeoContexts[].GeoPoliticalEntityID
+PPFGDataset  →  GeoContexts[].GeoPoliticalEntityID
+PerforationInterval  →  GeoContexts[].GeoPoliticalEntityID
+PerforationJob  →  GeoContexts[].GeoPoliticalEntityID
+PersistedCollection  →  GeoContexts[].GeoPoliticalEntityID
+PlannedCementJob  →  GeoContexts[].GeoPoliticalEntityID
+PlannedLithology  →  GeoContexts[].GeoPoliticalEntityID
+Play  →  GeoContexts[].GeoPoliticalEntityID
+ProcessedInSAR  →  GeoContexts[].GeoPoliticalEntityID
+Prospect  →  GeoContexts[].GeoPoliticalEntityID
+ReferenceLevel  →  GeoContexts[].GeoPoliticalEntityID
+Reservoir  →  GeoContexts[].GeoPoliticalEntityID
+ReservoirCompartmentInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+ReservoirSegment  →  GeoContexts[].GeoPoliticalEntityID
+Rig  →  GeoContexts[].GeoPoliticalEntityID
+RigUtilization  →  GeoContexts[].GeoPoliticalEntityID
+Risk  →  GeoContexts[].GeoPoliticalEntityID
+RockFluidOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+RockFluidUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+RockSample  →  GeoContexts[].GeoPoliticalEntityID
+RockSampleAnalysis  →  GeoContexts[].GeoPoliticalEntityID
+RockVolumeFeature  →  GeoContexts[].GeoPoliticalEntityID
+SealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
+Seismic2DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
+Seismic3DInterpretationSet  →  GeoContexts[].GeoPoliticalEntityID
+SeismicAcquisitionSurvey  →  GeoContexts[].GeoPoliticalEntityID
+SeismicBinGrid  →  GeoContexts[].GeoPoliticalEntityID
+SeismicFault  →  GeoContexts[].GeoPoliticalEntityID
+SeismicHorizon  →  GeoContexts[].GeoPoliticalEntityID
+SeismicLineGeometry  →  GeoContexts[].GeoPoliticalEntityID
+SeismicProcessingProject  →  GeoContexts[].GeoPoliticalEntityID
+SeismicTraceData  →  GeoContexts[].GeoPoliticalEntityID
+StorageFacility  →  GeoContexts[].GeoPoliticalEntityID
+StratigraphicColumn  →  GeoContexts[].GeoPoliticalEntityID
+StratigraphicColumnRankInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+StratigraphicUnitInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+StructuralOrganizationInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+SubRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+SurveyProgram  →  GeoContexts[].GeoPoliticalEntityID
+TimeSeries  →  GeoContexts[].GeoPoliticalEntityID
+TubularAssembly  →  GeoContexts[].GeoPoliticalEntityID
+TubularComponent  →  GeoContexts[].GeoPoliticalEntityID
+TubularUmbilical  →  GeoContexts[].GeoPoliticalEntityID
+UnsealedSurfaceFramework  →  GeoContexts[].GeoPoliticalEntityID
+UnstructuredColumnLayerGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+UnstructuredGridRepresentation  →  GeoContexts[].GeoPoliticalEntityID
+VelocityModeling  →  GeoContexts[].GeoPoliticalEntityID
+VoidageGroupInterpretation  →  GeoContexts[].GeoPoliticalEntityID
+Well  →  GeoContexts[].GeoPoliticalEntityID
+WellActivity  →  GeoContexts[].GeoPoliticalEntityID
+WellActivityProgram  →  GeoContexts[].GeoPoliticalEntityID
+WellBarrierElementTest  →  GeoContexts[].GeoPoliticalEntityID
+WellLog  →  GeoContexts[].GeoPoliticalEntityID
+Wellbore  →  GeoContexts[].GeoPoliticalEntityID
+WellboreArchitecture  →  GeoContexts[].GeoPoliticalEntityID
+WellboreIntervalSet  →  GeoContexts[].GeoPoliticalEntityID
+WellboreMarkerSet  →  GeoContexts[].GeoPoliticalEntityID
+WellboreOpening  →  GeoContexts[].GeoPoliticalEntityID
+WellboreTrajectory  →  GeoContexts[].GeoPoliticalEntityID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "GeoPoliticalEntity" <<master-data>> {
+ParentGeoPoliticalEntityID
+}
+class "WellPlanningWell" <<master-data>> {
+BlockID
+}
+}
+"Abstract" -->  "GeoPoliticalEntity" 
+"MasterData" -->  "GeoPoliticalEntity" 
+abstract "AbstractMaster" <<Abstraction>>
+"GeoPoliticalEntity" -right-|>  "AbstractMaster"
+}
+@enduml

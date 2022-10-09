@@ -1,0 +1,528 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "CoordinateReferenceSystem Referenced-by View" <<rectangle>>
+{
+class "<size:36>CoordinateReferenceSystem</size>" as CoordinateReferenceSystem <<reference-data>>
+left to right direction
+class "CoordinateReferenceSystem" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractAnyCrsFeatureCollection" <<abstract>> {
+Activity  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Activity  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Activity  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ActivityTemplate  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ActivityTemplate  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ActivityTemplateArc  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ActivityTemplateArc  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Agreement  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Agreement  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+AquiferInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+AquiferInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+BHARun  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+BHARun  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Basin  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Basin  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+BoundaryFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+CasingDesign  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+CasingDesign  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ColumnBasedTable  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ColumnBasedTable  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Document  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Document  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Document  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Document  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+EarthModelInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+EarthModelInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+EvaluationPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Field  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Field  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+FluidsProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FluidsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+FluidsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericImage  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericImage  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericImage  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericImage  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericProperty  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericProperty  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericProperty  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericProperty  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProduct  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProduct  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GenericWorkProduct  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GenericWorkProduct  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoPoliticalEntity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoReferencedImage  →  EmbeddedBinGrid.ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoReferencedImage  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeoReferencedImage  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeobodyBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeobodyBoundaryInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeobodyBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeobodyBoundaryInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeobodyInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeobodyInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeobodyInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeobodyInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeologicUnitOccurrenceInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeologicUnitOccurrenceInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeologicUnitOccurrenceInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeologicUnitOccurrenceInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeometricTargetSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Geometry.GeometrySections[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Location.AsIngestedCoordinates.CoordinateReferenceSystemID
+GeometricTargetSet  →  Targets[].Location.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GpGridRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GpGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GpGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GpGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GridConnectionSetRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+GridConnectionSetRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+GridConnectionSetRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+GridConnectionSetRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+HoleSection  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+HoleSection  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+HorizonInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+HorizonInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+HorizonInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+HorizonInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+IjkGridNumericalAquiferRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+IjkGridNumericalAquiferRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+IjkGridNumericalAquiferRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+IjkGridNumericalAquiferRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+IjkGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+IjkGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalBoundaryFeature  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalBoundaryFeature  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalBoundaryFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalModelCompoundCrs  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalModelCompoundCrs  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalModelCompoundCrs  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalModelCompoundCrs  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalModelFeature  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalModelFeature  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalModelFeature  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalModelFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalRockVolumeFeature  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalRockVolumeFeature  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+LocalRockVolumeFeature  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+LocalRockVolumeFeature  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  WorkProduct.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  WorkProduct.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Manifest  →  WorkProduct.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Manifest  →  WorkProduct.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ModelFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ModelFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+NotionalSeismicLine  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+NotionalSeismicLine  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+NotionalSeismicLine  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+NotionalSeismicLine  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Organisation  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Organisation  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PPFGDataset  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+PPFGDataset  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PPFGDataset  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+PPFGDataset  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PersistedCollection  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+PersistedCollection  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PersistedCollection  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+PersistedCollection  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PlannedCementJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+PlannedCementJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PlannedLithology  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+PlannedLithology  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PlannedLithology  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+PlannedLithology  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Play  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Play  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Prospect  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Prospect  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReferenceLevel  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReferenceLevel  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirCompartmentInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirCompartmentInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Rig  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Rig  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RigUtilization  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+RigUtilization  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Risk  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Risk  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockFluidOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockFluidOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockFluidOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockFluidUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockFluidUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockFluidUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockVolumeFeature  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Seismic2DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Seismic3DInterpretationSet  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicBinGrid  →  ABCDBinGridSpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicBinGrid  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicBinGrid  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFault  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFault  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicFault  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicFault  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicHorizon  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicHorizon  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicHorizon  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicHorizon  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  FirstLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  LastLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicLineGeometry  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicLineGeometry  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StorageFacility  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+StorageFacility  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicColumn  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicColumn  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicColumn  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicColumn  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicColumnRankInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicColumnRankInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicColumnRankInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicColumnRankInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicUnitInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StratigraphicUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+StratigraphicUnitInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StructuralOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+StructuralOrganizationInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+StructuralOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+StructuralOrganizationInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SubRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SubRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SubRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SubRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SurveyProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TimeSeries  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TimeSeries  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TimeSeries  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TimeSeries  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularAssembly  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularAssembly  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularAssembly  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularComponent  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularComponent  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularComponent  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularComponent  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularUmbilical  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+TubularUmbilical  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnsealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnsealedSurfaceFramework  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnsealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnsealedSurfaceFramework  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnstructuredColumnLayerGridRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnstructuredColumnLayerGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnstructuredColumnLayerGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnstructuredColumnLayerGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnstructuredGridRepresentation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnstructuredGridRepresentation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+UnstructuredGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+UnstructuredGridRepresentation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VoidageGroupInterpretation  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+VoidageGroupInterpretation  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VoidageGroupInterpretation  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+VoidageGroupInterpretation  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Well  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Well  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellActivityProgram  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellBarrierElementTest  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLog  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLog  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellLog  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellLog  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreArchitecture  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreArchitecture  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreIntervalSet  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreIntervalSet  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreIntervalSet  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreTrajectory  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreTrajectory  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreTrajectory  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreTrajectory  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WorkProduct  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WorkProduct  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WorkProduct  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WorkProduct  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractAnyCrsFeatureCollection" <<abstract>> {
+Activity  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+Activity  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Activity  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Coring  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+PerforationJob  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Reservoir  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockSample  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Well  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Well  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellActivity  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID
+WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+Coring  →  VerticalMeasurement.VerticalCRSID
+IsolatedInterval  →  VerticalMeasurement.VerticalCRSID
+PPFGDataset  →  VerticalMeasurement.VerticalCRSID
+PerforationInterval  →  VerticalMeasurement.VerticalCRSID
+PerforationJob  →  VerticalMeasurement.VerticalCRSID
+RockSample  →  VerticalMeasurement.VerticalCRSID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalCRSID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalCRSID
+Well  →  VerticalMeasurements[].VerticalCRSID
+WellLog  →  SeismicReferenceElevation.VerticalCRSID
+WellLog  →  VerticalMeasurement.VerticalCRSID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalCRSID
+Wellbore  →  VerticalMeasurements[].VerticalCRSID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalCRSID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalCRSID
+WellboreOpening  →  VerticalMeasurement.VerticalCRSID
+WellboreTrajectory  →  VerticalMeasurement.VerticalCRSID
+}
+abstract "AbstractMetaItem" <<abstract>> {
+GenericDataset  →  meta[].coordinateReferenceSystemID
+GenericMasterData  →  meta[].coordinateReferenceSystemID
+GenericReferenceData  →  meta[].coordinateReferenceSystemID
+GenericWorkProduct  →  meta[].coordinateReferenceSystemID
+GenericWorkProductComponent  →  meta[].coordinateReferenceSystemID
+Manifest  →  Datasets[].meta[].coordinateReferenceSystemID
+Manifest  →  MasterData[].meta[].coordinateReferenceSystemID
+Manifest  →  ReferenceData[].meta[].coordinateReferenceSystemID
+Manifest  →  WorkProduct.meta[].coordinateReferenceSystemID
+Manifest  →  WorkProductComponents[].meta[].coordinateReferenceSystemID
+}
+abstract "AbstractReferenceLevel" <<abstract>> {
+GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalCoordinateReferenceSystemID
+ReferenceLevel  →  VerticalCoordinateReferenceSystemID
+}
+abstract "AbstractSpatialReference" <<abstract>> {
+File.Image.WorldFile  →  SpatialReference.CoordinateReferenceSystemID
+File.Image.WorldFile  →  SpatialReference.VerticalCoordinateReferenceSystemID
+FileCollection.Esri.Shape  →  SpatialReference.CoordinateReferenceSystemID
+FileCollection.Esri.Shape  →  SpatialReference.VerticalCoordinateReferenceSystemID
+}
+}
+package "dataset Entities" as Dataset <<frame>>
+{
+class "File·OGC·GeoTIFF" <<dataset>> {
+CoordinateReferenceSystemID
+VerticalCoordinateReferenceSystemID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Well" <<master-data>> {
+DefaultVerticalCRSID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "CoordinateReferenceSystem" <<reference-data>> {
+BaseCRSID
+HorizontalCRSID
+SourceCRSID
+TargetCRSID
+VerticalCRSID
+}
+class "CoordinateTransformation" <<reference-data>> {
+SourceCRSID
+TargetCRSID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultSystem" <<work-product-component>> {
+HorizontalCRSID
+}
+class "SeismicLineGeometry" <<work-product-component>> {
+HorizontalCRSID
+}
+class "SeismicTraceData" <<work-product-component>> {
+HorizontalCRSID
+}
+class "VelocityModeling" <<work-product-component>> {
+HorizontalCRSID
+}
+class "WellboreTrajectory" <<work-product-component>> {
+GeographicCRSID
+ProjectedCRSID
+}
+}
+"Abstract" -->  "CoordinateReferenceSystem" 
+"Dataset" -->  "CoordinateReferenceSystem" 
+"MasterData" -->  "CoordinateReferenceSystem" 
+"ReferenceData" -->  "CoordinateReferenceSystem" 
+"WorkProductComponent" -->  "CoordinateReferenceSystem" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"CoordinateReferenceSystem" -right-|>  "AbstractReferenceType"
+}
+@enduml

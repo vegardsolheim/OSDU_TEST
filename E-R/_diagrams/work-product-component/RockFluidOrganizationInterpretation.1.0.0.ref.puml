@@ -1,0 +1,66 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "RockFluidOrganizationInterpretation Referenced-by View" <<rectangle>>
+{
+class "<size:24>RockFluidOrganizationInterpretation</size>" as RockFluidOrganizationInterpretation <<work-product-component>>
+left to right direction
+class "RockFluidOrganizationInterpretation" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
+IjkGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
+UnstructuredColumnLayerGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
+UnstructuredGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
+}
+abstract "AbstractRepresentation" <<abstract>> {
+GenericRepresentation  →  InterpretationID
+GridConnectionSetRepresentation  →  InterpretationID
+IjkGridNumericalAquiferRepresentation  →  InterpretationID
+SealedSurfaceFramework  →  InterpretationID
+SeismicFault  →  InterpretationID
+SeismicHorizon  →  InterpretationID
+SubRepresentation  →  InterpretationID
+UnsealedSurfaceFramework  →  InterpretationID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "EarthModelInterpretation" <<work-product-component>> {
+RockFluidOrganizationInterpretationIDs[]
+}
+class "GridConnectionSetRepresentation" <<work-product-component>> {
+InterpretationIDs[]
+}
+class "VoidageGroupInterpretation" <<work-product-component>> {
+RockFluidOrganizationInterpretationIDs[]
+}
+}
+"Abstract" -->  "RockFluidOrganizationInterpretation" 
+"WorkProductComponent" -->  "RockFluidOrganizationInterpretation" 
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"RockFluidOrganizationInterpretation" -right-|>  "AbstractWPCGroupType"
+}
+@enduml

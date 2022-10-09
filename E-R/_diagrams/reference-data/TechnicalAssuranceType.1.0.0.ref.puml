@@ -1,0 +1,168 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "TechnicalAssuranceType Referenced-by View" <<rectangle>>
+{
+class "<size:16>TechnicalAssuranceType</size>" as TechnicalAssuranceType <<reference-data>>
+left to right direction
+class "TechnicalAssuranceType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractCommonResources" <<abstract>> {
+GenericDataset  →  TechnicalAssuranceID
+GenericMasterData  →  TechnicalAssuranceID
+GenericReferenceData  →  TechnicalAssuranceID
+GenericWorkProduct  →  TechnicalAssuranceID
+GenericWorkProductComponent  →  TechnicalAssuranceID
+Manifest  →  Datasets[].TechnicalAssuranceID
+Manifest  →  MasterData[].TechnicalAssuranceID
+Manifest  →  ReferenceData[].TechnicalAssuranceID
+Manifest  →  WorkProduct.TechnicalAssuranceID
+Manifest  →  WorkProductComponents[].TechnicalAssuranceID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  TechnicalAssuranceTypeID
+ActivityTemplate  →  TechnicalAssuranceTypeID
+ActivityTemplateArc  →  TechnicalAssuranceTypeID
+Agreement  →  TechnicalAssuranceTypeID
+BHARun  →  TechnicalAssuranceTypeID
+Basin  →  TechnicalAssuranceTypeID
+BoundaryFeature  →  TechnicalAssuranceTypeID
+CasingDesign  →  TechnicalAssuranceTypeID
+EvaluationPlan  →  TechnicalAssuranceTypeID
+Field  →  TechnicalAssuranceTypeID
+FluidsProgram  →  TechnicalAssuranceTypeID
+FluidsReport  →  TechnicalAssuranceTypeID
+GeoPoliticalEntity  →  TechnicalAssuranceTypeID
+GeometricTargetSet  →  TechnicalAssuranceTypeID
+HoleSection  →  TechnicalAssuranceTypeID
+ModelFeature  →  TechnicalAssuranceTypeID
+OperationsReport  →  TechnicalAssuranceTypeID
+Organisation  →  TechnicalAssuranceTypeID
+PlannedCementJob  →  TechnicalAssuranceTypeID
+Play  →  TechnicalAssuranceTypeID
+Prospect  →  TechnicalAssuranceTypeID
+ReferenceLevel  →  TechnicalAssuranceTypeID
+Rig  →  TechnicalAssuranceTypeID
+RigUtilization  →  TechnicalAssuranceTypeID
+Risk  →  TechnicalAssuranceTypeID
+RockVolumeFeature  →  TechnicalAssuranceTypeID
+Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID
+Seismic3DInterpretationSet  →  TechnicalAssuranceTypeID
+SeismicAcquisitionSurvey  →  TechnicalAssuranceTypeID
+SeismicProcessingProject  →  TechnicalAssuranceTypeID
+StorageFacility  →  TechnicalAssuranceTypeID
+SurveyProgram  →  TechnicalAssuranceTypeID
+Well  →  TechnicalAssuranceTypeID
+WellActivityProgram  →  TechnicalAssuranceTypeID
+WellBarrierElementTest  →  TechnicalAssuranceTypeID
+Wellbore  →  TechnicalAssuranceTypeID
+WellboreArchitecture  →  TechnicalAssuranceTypeID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  TechnicalAssuranceTypeID
+ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
+ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
+Coring  →  TechnicalAssuranceTypeID
+IsolatedInterval  →  TechnicalAssuranceTypeID
+OperationsReport  →  TechnicalAssuranceTypeID
+PerforationInterval  →  TechnicalAssuranceTypeID
+PerforationJob  →  TechnicalAssuranceTypeID
+Reservoir  →  TechnicalAssuranceTypeID
+ReservoirSegment  →  TechnicalAssuranceTypeID
+RockSample  →  TechnicalAssuranceTypeID
+SeismicAcquisitionSurvey  →  TechnicalAssuranceTypeID
+SeismicProcessingProject  →  TechnicalAssuranceTypeID
+Well  →  TechnicalAssuranceTypeID
+WellActivity  →  TechnicalAssuranceTypeID
+Wellbore  →  TechnicalAssuranceTypeID
+WellboreOpening  →  TechnicalAssuranceTypeID
+}
+abstract "AbstractTechnicalAssurance" <<abstract>> {
+Activity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+AquiferInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+DataQuality  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+Document  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+EarthModelInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FaultInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GenericWorkProductComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GeologicUnitOccurrenceInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GpGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+GridConnectionSetRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+HorizonInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+IjkGridNumericalAquiferRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+IjkGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+LocalBoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+LocalModelCompoundCrs  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+LocalModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+LocalRockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID
+NotionalSeismicLine  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+PPFGDataset  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+PlannedLithology  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ProcessedInSAR  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+ReservoirCompartmentInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+RockFluidOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+RockFluidUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+RockSampleAnalysis  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicBinGrid  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicFault  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicHorizon  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicLineGeometry  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SeismicTraceData  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+StratigraphicColumn  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+StratigraphicColumnRankInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+StratigraphicUnitInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+StructuralOrganizationInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+SubRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TimeSeries  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularAssembly  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+TubularUmbilical  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+UnsealedSurfaceFramework  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+UnstructuredColumnLayerGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+UnstructuredGridRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+VelocityModeling  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+VoidageGroupInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellLog  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellboreIntervalSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellboreMarkerSet  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+WellboreTrajectory  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+}
+}
+"Abstract" -->  "TechnicalAssuranceType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"TechnicalAssuranceType" -right-|>  "AbstractReferenceType"
+}
+@enduml

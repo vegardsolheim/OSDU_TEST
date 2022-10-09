@@ -1,0 +1,70 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "StratigraphicUnitInterpretation Referenced-by View" <<rectangle>>
+{
+class "<size:24>StratigraphicUnitInterpretation</size>" as StratigraphicUnitInterpretation <<work-product-component>>
+left to right direction
+class "StratigraphicUnitInterpretation" <<work-product-component>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractRepresentation" <<abstract>> {
+GenericRepresentation  →  InterpretationID
+GpGridRepresentation  →  InterpretationID
+GridConnectionSetRepresentation  →  InterpretationID
+IjkGridNumericalAquiferRepresentation  →  InterpretationID
+IjkGridRepresentation  →  InterpretationID
+SealedSurfaceFramework  →  InterpretationID
+SeismicFault  →  InterpretationID
+SeismicHorizon  →  InterpretationID
+SubRepresentation  →  InterpretationID
+UnsealedSurfaceFramework  →  InterpretationID
+UnstructuredColumnLayerGridRepresentation  →  InterpretationID
+UnstructuredGridRepresentation  →  InterpretationID
+}
+}
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "GeologicUnitOccurrenceInterpretation" <<work-product-component>> {
+GeologicUnitInterpretationIDs[]
+}
+class "GridConnectionSetRepresentation" <<work-product-component>> {
+InterpretationIDs[]
+}
+class "ReservoirCompartmentInterpretation" <<work-product-component>> {
+ReservoirCompartmentUnits[].GeologicUnitID
+}
+class "StratigraphicColumnRankInterpretation" <<work-product-component>> {
+StratigraphicUnitInterpretationSet[]
+}
+class "WellboreIntervalSet" <<work-product-component>> {
+Intervals[].GeologicUnitInterpretationIDs[]
+}
+}
+"Abstract" -->  "StratigraphicUnitInterpretation" 
+"WorkProductComponent" -->  "StratigraphicUnitInterpretation" 
+abstract "AbstractWPCGroupType" <<Abstraction>>
+"StratigraphicUnitInterpretation" -right-|>  "AbstractWPCGroupType"
+}
+@enduml
