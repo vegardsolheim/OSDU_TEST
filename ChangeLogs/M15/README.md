@@ -69,6 +69,27 @@ governance is now changed to OPEN.
 
 ---
 
+## SEGY-HeaderMappingTemplate:1.0.0
+
+A new reference-value list: _The template for SEG-Y trace header mappings to facilitate SEG-Y trace header parsing and trace header value extraction, for, e.g., navigation._
+
+The governance is LOCAL, the values shipped by OSDU are only expected to serve as examples. The following examples are provided as suggestions:
+
+| `id`                                                                         | Name                    | Description                                                                                                |
+|------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:Corrected3DMetric    | Corrected 3D Metric     | A SEG-Y template to read from corrected header positions since the original values were found incorrect.   |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:MetricUTM3D          | Metric UTM 3D           | A SEG-Y Template for metric UTM coordinates and 100 scaling, developed for Volve.                          |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:PetrelLegacy3DFeet   | Petrel Legacy 3D Feet   | A SEG-Y template using an (incorrect) non-standard start time location for international feet coordinates. |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:PetrelLegacy3DMetric | Petrel Legacy 3D Metric | A SEG-Y template using an (incorrect) non-standard start time location for metric coordinates.             |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:PetrelLegacy3DUSFeet | Petrel Legacy 3D USFeet | A SEG-Y template using an (incorrect) non-standard start time location for US-feet coordinates.            |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:Popular3DFeet        | Popular 3D Feet         | A popular SEG-Y header position template for international feet coordinates.                               |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:Popular3DMetric      | Popular 3D Metric       | A popular SEG-Y header position template for metric coordinates.                                           |
+| partition-id:reference-data--SEGY-HeaderMappingTemplate:Popular3DUSFeet      | Popular 3D US-Feet      | A popular SEG-Y header position template for US feet coordinates.                                          |
+
+[Back to TOC](#TOC)
+
+---
+
 ## VerticalMeasurementPath:1.0.1
 
 The schema was patched to version 1.0.1 to align with PPDM's type description.
