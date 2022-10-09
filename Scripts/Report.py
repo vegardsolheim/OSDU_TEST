@@ -20,6 +20,7 @@ from Scripts.SupportedFormatsReport import SupportedFormatsReport
 from Scripts.ProposalInventory import ProposalInventory
 from Scripts.MigrationGuideInventory import MigrationGuideInventory
 from Scripts.SchemaInfo import SchemaInfo
+from Scripts.ErDiagram import SimpleErDiagram
 
 
 class Report(object):
@@ -124,13 +125,8 @@ class Report(object):
 
         self.__reference_values(lines)
         self.__used_by_table(lines)
-        png = Report.__get_e_r_png(path, md_path)
+        self.__add_diagrams(title, path, md_path, lines)
         self.__back_to_overview(lines)
-        if png:
-            lines.append(' ')
-            lines.extend((f'# E-R Diagram {title}', ' '))
-            lines.extend((f'![{entity}]({png})', ' '))
-            self.__back_to_overview(lines)
         self.__report_notes(lines)
         self.__back_to_overview(lines)
         lines.append('# Copyright Notice')
@@ -138,6 +134,12 @@ class Report(object):
         lines.append(f'_**{license_text[0].strip()}**_ <br/>')
         lines.append(f'_{license_text[-1].strip()}_')
         Utility.save_md(lines, md_path)
+
+    def __add_diagrams(self, title: str, generated_json_path: str, md_path: str, lines: list):
+        sections = SimpleErDiagram.get_image_references(title, generated_json_path, md_path)
+        for section in sections:
+            self.__back_to_overview(lines)
+            lines.extend(section)
 
     @staticmethod
     def __count_number_of_headers(all_properties: list) -> Tuple[str, int]:
@@ -737,9 +739,7 @@ class Report(object):
                         dependencies.append(dep['targetEntity'])
                         md_files.append(pathlib.Path(
                             Utility.get_relative_path(md_file, os.path.dirname(self.md_path))).as_posix())
-        if not md_files:
-            return None, None
-        return dependencies, md_files
+        return (dependencies, md_files) if md_files else (None, None)
 
     def __find_relations_by_pattern(self, pattern: str):
         ets = self.__extract_entity_types_from_pattern(pattern)
@@ -762,11 +762,11 @@ class Report(object):
             return parts[-1].replace(Constants.JSON_EXTENSION, '')
 
     def __get_referenced_schema(self, ref: str):
-        file = ref.split('/')[-1]
+        path = ref.split('/')[-1]
         schema = None
         if ref.startswith(Constants.HASH_DEFINITIONS):
-            schema = self.definitions.get(file)
-        elif path := Utility.get_generated_path(file):
+            schema = self.definitions.get(path)
+        elif path := Utility.get_generated_path(path):
             schema = Utility.load_json(path)
         return schema
 
@@ -778,14 +778,6 @@ class Report(object):
     def __camel_case_split(text):
         words = re.sub(r'((?<=[a-z])[A-Z]|(?<!\A)[A-Z](?=[a-z]))', r' \1', text)
         return words.title()
-
-    @staticmethod
-    def __get_e_r_png(path, md_path):
-        path = Utility.get_target_path(path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
-        path = path.replace(Constants.JSON_EXTENSION, '.png')
-        if os.path.isfile(path):
-            return pathlib.Path(os.path.relpath(path, os.path.dirname(md_path))).as_posix()
-        return None
 
     @staticmethod
     def __get_authoring_schema(path, md_path):
@@ -887,10 +879,10 @@ class Report(object):
 
     @staticmethod
     def __get_description(entity: str) -> str:
-        file = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
-        if file is None:
+        path = Report.ENTITY_TYPE_TO_MD.entity_json.get(entity)
+        if path is None:
             return ''
-        schema = Utility.load_json(file)
+        schema = Utility.load_json(path)
         description = schema.get(Constants.DESCRIPTION)
         if description is None:
             return ''

@@ -1,10 +1,12 @@
 import os
 import re
+import pathlib
 import subprocess
 from typing import Tuple, Union
 
-from Logger import FatalOsduComposerException
+from Scripts.Logger import FatalOsduComposerException
 from Scripts.Constants import Constants
+from Scripts.Utility import Utility
 from Scripts.EntityDependencies import EntityDependencies
 
 
@@ -22,7 +24,7 @@ class PumlHelper(object):
                  '    BackgroundColor<<reference-data>> Turquoise',
                  '    BackgroundColor<<Abstraction>> LightSkyBlue',
                  '    BackgroundColor<<error>> Red']
-        for abstraction in Constants.ABSTRACTIONS.values():
+        for abstraction in Constants.doc_abstractions().values():
             if abstraction == Constants.DATASET_DATA_GROUP_TYPE.title():  # this overrides the dataset colour
                 continue
             line = f'    BackgroundColor<<{abstraction}>> LightSkyBlue'
@@ -70,15 +72,19 @@ class PumlHelper(object):
     def create_legend():
         records = PumlHelper.puml_prelude(PumlHelper.__LEGEND)
         records.extend(PumlHelper.post_lude(True))
-        path = os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER, 'Legend.puml')
+        path = PumlHelper.legend_png_path()
         PumlHelper.save_and_generate_png(path, records)
+
+    @staticmethod
+    def legend_png_path() -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER, 'Legend.puml')
 
     @staticmethod
     def class_definition_from_kind(kind: str, main=False, size=0) -> Tuple[str, str]:
         parts = kind.split(':')
         entity = parts[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
         if entity.startswith(Constants.ABSTRACT.title()):
-            stereotype = 'Abstraction' if entity in Constants.ABSTRACTIONS.keys() else 'abstract'
+            stereotype = 'Abstraction' if entity in Constants.doc_abstractions().keys() else 'abstract'
             c_type = Constants.ABSTRACT
         else:
             stereotype = parts[2].split(Constants.SEPARATOR_UNESCAPED)[0]
@@ -354,9 +360,9 @@ class ErDefinition(object):
             if kind := inheritance.get(Constants.SYS_KIND):
                 self.__abstractions[kind] = inheritance.get(Constants.NAME, kind)
         for dependency in self.__main_entity_dep.get('dependencies', []):
-            if kind := self.__all_entity_dependencies.get(dependency,{}).get(Constants.SYS_KIND):
+            if kind := self.__all_entity_dependencies.get(dependency, {}).get(Constants.SYS_KIND):
                 name = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
-                if abstraction := Constants.ABSTRACTIONS.get(name):
+                if abstraction := Constants.doc_abstractions().get(name):
                     self.__abstractions[kind] = abstraction
 
     def build_outgoing_relationships(self):
@@ -510,6 +516,8 @@ class ErDefinition(object):
 
 
 class SimpleErDiagram(object):
+    __DIAGRAMS = {'Outgoing Relationships for {}': '',
+                  '{} Referenced by other Entities': '.ref'}
 
     def __init__(self, data_domain: str, title: str,
                  e_r: ErDefinition, configuration: DiagramConfiguration):
@@ -544,10 +552,30 @@ class SimpleErDiagram(object):
 
     @staticmethod
     def __puml_file_path(e_r, configuration):
-        base_file_name = f'{e_r.base_file_name}.rel' if configuration.show_outgoing else \
+        base_file_name = f'{e_r.base_file_name}' if configuration.show_outgoing else \
             f'{e_r.base_file_name}.ref'
         return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER,
                             e_r.main_group_type, base_file_name)
+
+    @staticmethod
+    def get_image_references(title: str, generated_json_path: str, md_path: str) -> list:
+        lines = []
+        path = Utility.get_target_path(generated_json_path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
+        for title_fmt, ext in SimpleErDiagram.__DIAGRAMS.items():
+            png_path = path.replace(Constants.JSON_EXTENSION, f'{ext}.png')
+            if os.path.exists(png_path):
+                rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
+                hdr = title_fmt.format(title)
+                lines.append(['', f'## {hdr}', '', f'![{title}]({rel_path})', ''])
+        if lines:
+            png_path = PumlHelper.legend_png_path().replace('.puml', '.png')
+            if not os.path.exists(png_path):
+                PumlHelper.create_legend()
+            if os.path.exists(png_path):
+                rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
+                lines.append(['', '## Legend', '',  f'![Legend]({rel_path})', ''])
+            lines[0] = ['', f'# E-R Diagram {title}', '', *lines[0]]
+        return lines
 
     def __puml_diagram_prelude(self):
         data_domain = f'Data Domain {self.data_domain} - ' if self.data_domain else ''

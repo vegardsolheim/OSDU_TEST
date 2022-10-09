@@ -232,6 +232,19 @@ class EntityDependencies(object):
         return False
 
     @staticmethod
+    def __find_latest_version_for_name(entity_name: str) -> Union[str, None]:
+        if not EntityDependencies.ENTITY_DEPENDENCIES:
+            EntityDependencies()
+        candidates = [name_version for name_version in EntityDependencies.ENTITY_DEPENDENCIES.keys()
+                      if name_version.startswith(entity_name)]
+        for candidate in candidates:
+            if Constants.SUPERSEDED_BY_LATEST not in EntityDependencies.ENTITY_DEPENDENCIES[candidate]:
+                return EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
+            superseded = EntityDependencies.ENTITY_DEPENDENCIES[candidate][Constants.SUPERSEDED_BY_LATEST]
+            return EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND)
+        return None
+
+    @staticmethod
     def __check_description(js: dict) -> Union[str, None]:
         missing = 'entirely missing'
         description = js.get(Constants.DESCRIPTION, missing)
@@ -273,6 +286,17 @@ class EntityDependencies(object):
             if result:
                 report[kind] = result
         print(json.dumps(report, indent=2))
+
+    @staticmethod
+    def determine_kind_from_json_record(record: dict) -> Union[str, None]:
+        if kind := record.get(Constants.SYS_KIND):
+            return kind
+        if r_type := record.get(Constants.TYPE):
+            if r_type == 'FeatureCollection':
+                return EntityDependencies.__find_latest_version_for_name(Constants.GEO_JSON_OSDU_PROPERTIES)
+            elif r_type == 'AnyCrsFeatureCollection':
+                return EntityDependencies.__find_latest_version_for_name(Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES)
+        return None
 
 
 class DomainAssociation(object):
@@ -380,30 +404,6 @@ class DomainAssociation(object):
     def __get_name_without_version(self, name: str) -> str:
         key = '.'.join(name.split('.')[:-3]) if name.count('.') >= 3 else name
         return self.lut.get(key)
-
-    @staticmethod
-    def __find_latest_version_for_name(entity_name: str) -> Union[str, None]:
-        if not EntityDependencies.ENTITY_DEPENDENCIES:
-            EntityDependencies()
-        candidates = [name_version for name_version in EntityDependencies.ENTITY_DEPENDENCIES.keys()
-                      if name_version.startswith(entity_name)]
-        for candidate in candidates:
-            if Constants.SUPERSEDED_BY_LATEST not in EntityDependencies.ENTITY_DEPENDENCIES[candidate]:
-                return EntityDependencies.ENTITY_DEPENDENCIES[candidate].get(Constants.SYS_KIND)
-            superseded = EntityDependencies.ENTITY_DEPENDENCIES[candidate][Constants.SUPERSEDED_BY_LATEST]
-            return EntityDependencies.ENTITY_DEPENDENCIES[superseded].get(Constants.SYS_KIND)
-        return None
-
-    @staticmethod
-    def determine_kind_from_json_record(record: dict) -> Union[str, None]:
-        if kind := record.get(Constants.SYS_KIND):
-            return kind
-        if r_type := record.get(Constants.TYPE):
-            if r_type == 'FeatureCollection':
-                return DomainAssociation.__find_latest_version_for_name(Constants.GEO_JSON_OSDU_PROPERTIES)
-            elif r_type == 'AnyCrsFeatureCollection':
-                return DomainAssociation.__find_latest_version_for_name(Constants.ANY_CRS_GEO_JSON_OSDU_PROPERTIES)
-        return None
 
 
 if __name__ == '__main__':
