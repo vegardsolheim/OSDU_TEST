@@ -35,10 +35,7 @@ class JoltConfiguration(object):
             self.__jolt_operations = jolt_operations
         else:
             self.__set_default_jolt_operations()
-        if expected_results:
-            self.__expected_results = expected_results
-        else:
-            self.__expected_results = {Constants.SYS_KIND: self.__target_kind}
+        self.__expected_results = expected_results or {Constants.SYS_KIND: self.__target_kind}
 
     @classmethod
     def from_dict(cls, resource_as_dict: dict, file: str):
@@ -239,14 +236,19 @@ class ReferenceValueUsage(object):
         reference_data_types = self.__find_reference_data_types()
         reference_data_types_usage = self.__scan_usage(reference_data_types)
         Utility.save_json(reference_data_types_usage, path, sort_keys=True)
+        if Constants.REFERENCE_VALUES_REPO:
+            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU', 'ReferenceDataUsage',
+                                  'SchemaAndValueUpgrade', os.path.basename(path))
+            os.makedirs(os.path.dirname(r_path), exist_ok=True)
+            Utility.save_json(reference_data_types_usage, r_path, sort_keys=True)
 
     def __find_reference_data_types(self) -> list:
         result = []
         for entity_version, dep in self.__dependencies.items():
             if et := dep.get(EntityDependencies.ENTITY_NAME):
-                if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE:
-                    if et not in result:
-                        result.append(et)
+                if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
+                        et not in result:
+                    result.append(et)
         return result
 
     def __scan_usage(self, reference_data_types: list) -> dict:
@@ -280,7 +282,7 @@ class ReferenceValueUsage(object):
                     all_references[kind] = usages
                 elif typ == 'composition':
                     n_prefix = prefix if (
-                                name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
+                            name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
                         else f'{prefix}.{name}'
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix, relation,
                                                             all_references)
@@ -319,8 +321,8 @@ class SchemaUpgradeReferenceCatalog(object):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC)
         resource_files = Utility.find_files([], SchemaUpgradeConfiguration.RESOURCE_PATH)
         for file in sorted(resource_files):
-            if file == SchemaUpgradeConfiguration.CONFIGURATION_FILE or \
-                    file.startswith(SchemaUpgradeConfiguration.TEMP_PATH):
+            if file in [SchemaUpgradeConfiguration.CONFIGURATION_FILE, SchemaUpgradeConfiguration.REF_USAGE_FILE] \
+                    or file.startswith(SchemaUpgradeConfiguration.TEMP_PATH):
                 continue
             resource = JoltConfiguration.from_dict(Utility.load_json(file), file)
             if isinstance(resource, JoltConfiguration):
@@ -338,11 +340,9 @@ class SchemaUpgradeReferenceCatalog(object):
     def __process_upgrade_chain_resources(self):
         self.__reference_records = self.__get_manifest_file(self.__UPGRADE_SPEC_CHAIN)
         resource = Utility.load_json(SchemaUpgradeConfiguration.CONFIGURATION_FILE)
-        result = {}
-        for target_kind, old_kinds in resource.items():
-            result[target_kind] = {
-                self.__SOURCE_KINDS: old_kinds,
-                self.__UPGRADE_SPEC_IDS: []}
+        result = {target_kind: {self.__SOURCE_KINDS: old_kinds, self.__UPGRADE_SPEC_IDS: []}
+                  for target_kind, old_kinds in resource.items()}
+
         for target_kind, old_kinds in resource.items():
             upgrade_id = self.__relationship_to(target_kind)
             for kind in old_kinds:
@@ -395,5 +395,5 @@ class SchemaUpgradeReferenceCatalog(object):
 
 
 if __name__ == '__main__':
+    SchemaUpgradeReferenceCatalog()
     SchemaUpgradeConfiguration().save()
-    # SchemaUpgradeReferenceCatalog()

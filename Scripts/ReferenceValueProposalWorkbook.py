@@ -38,10 +38,10 @@ class ReferenceValueProposalWorkbook(object):
                 if os.path.isfile(try_path):
                     self.xls_path = try_path
             if os.path.isfile(self.xls_path) and not overwrite:
-                print('Existing   {}'.format(self.xls_path))
+                print(f'Existing   {self.xls_path}')
                 return
             else:
-                print('Generating {}'.format(self.xls_path))
+                print(f'Generating {self.xls_path}')
             self.wb = openpyxl.Workbook()
             active = self.wb.sheetnames[0]
             self.ws = self.wb.create_sheet(entity_name, 0)
@@ -88,8 +88,7 @@ class ReferenceValueProposalWorkbook(object):
             try:
                 self.wb.save(self.xls_path)
             except PermissionError:
-                Logger.log_error_or_warning(
-                    'Error: no permission to write {} - file opened in Excel?'.format(self.xls_path))
+                Logger.log_error_or_warning(f'Error: no permission to write {self.xls_path} - file opened in Excel?')
 
     def add_record(self, code: str, name: str, description: str, data_block: dict):
         if self.wb is not None:

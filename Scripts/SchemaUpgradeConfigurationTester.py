@@ -29,9 +29,8 @@ class SchemaUpgradeConfigurationTester(object):
             if configuration := Utility.load_json(spec_files[0]):
                 jolt_configuration = JoltConfiguration.from_dict(configuration, spec_files[0])
                 source_entity_version = Constants.entity_version_from_kind(jolt_configuration.source_kind)
-                records = Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
-                                             source_entity_version + Constants.JSON_EXTENSION)
-                if records:
+                if records := Utility.find_files(Constants.EXAMPLES_FOLDER, Constants.SCHEMA_ROOT,
+                                                 source_entity_version + Constants.JSON_EXTENSION):
                     record_path = records[0]
                     self.__validate_one(entity_version, jolt_configuration, record_path)
 
@@ -58,8 +57,7 @@ class SchemaUpgradeConfigurationTester(object):
         if errors:
             raise FatalOsduComposerException(f'Schema upgrade failed.\n{errors}')
         try:
-            record = json.loads(response)
-            return record
+            return json.loads(response)
         except json.decoder.JSONDecodeError as err:
             Logger.log_error_or_warning(f'Error org.osdu.Migrate response is not a JSON record: {str(err)}')
         return {}

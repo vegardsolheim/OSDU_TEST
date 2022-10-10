@@ -67,6 +67,9 @@
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
     "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0"
   ],
+  "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
+    "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0"
+  ],
   "osdu:wks:work-product-component--SeismicHorizon:1.1.0": [
     "osdu:wks:work-product-component--SeismicHorizon:1.0.0"
   ],
@@ -112,6 +115,9 @@
   ],
   "osdu:wks:work-product-component--VelocityModeling:1.1.0": [
     "osdu:wks:work-product-component--VelocityModeling:1.0.0"
+  ],
+  "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
+    "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0"
   ],
   "osdu:wks:reference-data--VerticalMeasurementType:1.0.1": [
     "osdu:wks:reference-data--VerticalMeasurementType:1.0.0"

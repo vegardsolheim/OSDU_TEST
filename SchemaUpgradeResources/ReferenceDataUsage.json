@@ -794,6 +794,9 @@
     "osdu:wks:reference-data--ReasonTripType:1.0.0": [
       "data.NameAlias[].AliasNameTypeID"
     ],
+    "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
+      "data.NameAlias[].AliasNameTypeID"
+    ],
     "osdu:wks:reference-data--RepresentationRole:1.0.0": [
       "data.NameAlias[].AliasNameTypeID"
     ],
@@ -882,6 +885,9 @@
       "data.NameAlias[].AliasNameTypeID"
     ],
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0": [
+      "data.NameAlias[].AliasNameTypeID"
+    ],
+    "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
       "data.NameAlias[].AliasNameTypeID"
     ],
     "osdu:wks:reference-data--SeismicFaultType:1.0.0": [
@@ -1044,6 +1050,9 @@
       "data.NameAlias[].AliasNameTypeID"
     ],
     "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0": [
+      "data.NameAlias[].AliasNameTypeID"
+    ],
+    "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
       "data.NameAlias[].AliasNameTypeID"
     ],
     "osdu:wks:reference-data--VerticalMeasurementSource:1.0.0": [
@@ -7123,6 +7132,7 @@
       "data.TripReasonID"
     ]
   },
+  "ReferenceValueUpgradeLookUp": {},
   "RepresentationRole": {
     "osdu:wks:work-product-component--FaultSystem:1.1.0": [
       "data.Faults[].Role"
@@ -9458,6 +9468,9 @@
     "osdu:wks:reference-data--ReasonTripType:1.0.0": [
       "data.NameAlias[].DefinitionOrganisationID"
     ],
+    "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0": [
+      "data.NameAlias[].DefinitionOrganisationID"
+    ],
     "osdu:wks:reference-data--RepresentationRole:1.0.0": [
       "data.NameAlias[].DefinitionOrganisationID"
     ],
@@ -9546,6 +9559,9 @@
       "data.NameAlias[].DefinitionOrganisationID"
     ],
     "osdu:wks:reference-data--SeismicEnergySourceType:1.0.0": [
+      "data.NameAlias[].DefinitionOrganisationID"
+    ],
+    "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1": [
       "data.NameAlias[].DefinitionOrganisationID"
     ],
     "osdu:wks:reference-data--SeismicFaultType:1.0.0": [
@@ -9708,6 +9724,9 @@
       "data.NameAlias[].DefinitionOrganisationID"
     ],
     "osdu:wks:reference-data--VerticalMeasurementPath:1.0.0": [
+      "data.NameAlias[].DefinitionOrganisationID"
+    ],
+    "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1": [
       "data.NameAlias[].DefinitionOrganisationID"
     ],
     "osdu:wks:reference-data--VerticalMeasurementSource:1.0.0": [
