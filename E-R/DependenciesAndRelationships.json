@@ -2790,6 +2790,7 @@
     ]
   },
   "ActualIndicatorType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -4744,6 +4745,7 @@
     ]
   },
   "CurveIndexDimensionType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -9558,6 +9560,7 @@
     ]
   },
   "MaterialType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
