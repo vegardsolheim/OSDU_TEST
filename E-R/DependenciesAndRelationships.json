@@ -2790,7 +2790,6 @@
     ]
   },
   "ActualIndicatorType.1.0.0": {
-    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -4745,7 +4744,6 @@
     ]
   },
   "CurveIndexDimensionType.1.0.0": {
-    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -9560,7 +9558,6 @@
     ]
   },
   "MaterialType.1.0.0": {
-    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -14615,7 +14612,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "SeismicEnergySourceType.1.0.1",
+    "superseded_by_latest": "SeismicEnergySourceType.1.0.1"
+  },
+  "SeismicEnergySourceType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "SeismicEnergySourceType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--SeismicEnergySourceType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "SeismicEnergySourceType.1.0.1"
   },
   "SeismicFault.1.0.0": {
     "dependencies": [
@@ -18778,7 +18801,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "VerticalMeasurementPath.1.0.1",
+    "superseded_by_latest": "VerticalMeasurementPath.1.0.1"
+  },
+  "VerticalMeasurementPath.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "VerticalMeasurementPath",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--VerticalMeasurementPath:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "VerticalMeasurementPath.1.0.1"
   },
   "VerticalMeasurementSource.1.0.0": {
     "dependencies": [

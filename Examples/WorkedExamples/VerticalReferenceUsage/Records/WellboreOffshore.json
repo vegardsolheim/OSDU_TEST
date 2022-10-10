@@ -27,7 +27,7 @@
         "VerticalMeasurement": 76.5,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:MeanSeaLevel::",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -36,7 +36,7 @@
         "VerticalMeasurement": 1300.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "MSL EPSG:5714"
       },
@@ -45,7 +45,7 @@
         "VerticalMeasurement": 1325.0,
         "VerticalMeasurementUnitOfMeasureID": "partition-id:reference-data--UnitOfMeasure:m:",
         "VerticalMeasurementTypeID": "partition-id:reference-data--VerticalMeasurementType:TotalDepth:",
-        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TVD:",
+        "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:TrueVerticalDepth:",
         "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:WellboreOffshore-1:",
         "VerticalReferenceID": "DF 25 m"
       }

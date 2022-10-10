@@ -54,7 +54,7 @@
                 "SeismicGeometryTypeID": "osdu:reference-data--SeismicGeometryType:3D:",
                 "AcquisitionTypeID": "namespace:reference-data--SeismicAcquisitionType:4D:",
                 "OperatingEnvironmentID": "osdu:reference-data--OperatingEnvironment:Offshore:",
-                "EnergySourceTypeID": "osdu:reference-data--SeismicEnergySourceType:Airgun:",
+                "EnergySourceTypeID": "osdu:reference-data--SeismicEnergySourceType:AirGun:",
                 "SampleInterval": 4.0,
                 "RecordLength": 10.2,
                 "CableCount": 4,
@@ -65,7 +65,7 @@
                     {
                       "VesselName": "Geco Angler",
                       "ShotpointSpacing": 25.0,
-                      "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:Airgun:",
+                      "EnergySourceTypeID": "namespace:reference-data--SeismicEnergySourceType:AirGun:",
                       "SourceArrayCount": 2,
                       "SourceArraySpacing": 100.0,
                       "Remarks": "Source configuration description"

@@ -64,7 +64,7 @@
       "VerticalReferenceID": "ZDP",
       "VerticalReferenceEntityID": "partition-id:master-data--Wellbore:KKS1:",
       "VerticalMeasurement": 0.0,
-      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MD:",
+      "VerticalMeasurementPathID": "partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth:",
       "VerticalMeasurementSourceID": "partition-id:reference-data--VerticalMeasurementSource:DRL:",
       "VerticalMeasurementDescription": "Same vertical reference as wellbore ZDP, Measured Depth, Drillers Depth."
     },
