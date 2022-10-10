@@ -816,7 +816,7 @@ class PPDMWorkbook(object):
                         code = replacement.get(Constants.CODE)
                         if dsc := record.get(Constants.DESCRIPTION):
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
-                                                                f'Name="{superseded}" instead. {dsc}'
+                                                            f'Name="{superseded}" instead. {dsc}'
                         break  # let's stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):
@@ -1038,12 +1038,13 @@ class ChangesSince(object):
 
 
 class MigrationResources(object):
-    MIGRATION_RESOURCES = 'MigrationResources'
+    UPGRADE_FOLDER = 'SchemaAndValueUpgrade'
+    UPGRADE_RESOURCES = 'ValueUpgradeResources'
     CONFIGURATIONS = 'Configurations'
     DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead. ([^\]]+)\|')
     PARTITION_ID = Constants.SRN_NAMESPACE_PREFIX  # use the same variable as in the rest of the system.
-    RESOURCES_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES)
-    CONFIGURATION_PATH = os.path.join(Constants.ROOT, MIGRATION_RESOURCES, CONFIGURATIONS)
+    RESOURCES_PATH = os.path.join(Constants.ROOT, Constants.RESOURCES, 'OSDU', UPGRADE_FOLDER, UPGRADE_RESOURCES)
+    CONFIGURATION_PATH = os.path.join(RESOURCES_PATH, CONFIGURATIONS)
 
     def __init__(self):
         self.__migration_resources = {}
@@ -1057,7 +1058,7 @@ class MigrationResources(object):
     def __scan(self, lines: list):
         for line in lines:
             if _ := self.DEPRECATED_RE.findall(line):
-                try:
+                with contextlib.suppress(IndexError):
                     columns = line.split('|')
                     deprecated = columns[1].strip()
                     superseded = columns[2].strip()
@@ -1066,8 +1067,6 @@ class MigrationResources(object):
                     deprecated = self.__handle_partition(deprecated)
                     superseded = self.__handle_partition(superseded)
                     self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
-                except IndexError:
-                    pass
 
     def __add_one_mapping(self, source_kind: str, target_kind: str, deprecated: str, superseded: str) -> None:
         source_kind_config = self.__migration_resources.get(source_kind, {})
@@ -2186,4 +2185,5 @@ class GitScanner(object):
 
 
 if __name__ == '__main__':
+    # MigrationResources()
     ManifestGenerator()

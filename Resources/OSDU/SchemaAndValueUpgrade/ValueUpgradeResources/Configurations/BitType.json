@@ -1,4 +1,7 @@
 {
+  "{{NAMESPACE}}:reference-data--BitType:PDC%20core:": {
+    "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:PDC:"
+  },
   "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
     "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
   },
