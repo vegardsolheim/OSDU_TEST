@@ -53,7 +53,10 @@
           "CableLength": "data.ReceiverConfigurations[0].CableLength",
           "CableSpacingDistance": "data.ReceiverConfigurations[0].CableSpacing",
           "VesselNames": {
-            "0": "data.SourceConfigurations[0].VesselName"
+            "0": [
+              "data.ReceiverConfigurations[0].VesselName",
+              "data.SourceConfigurations[0].VesselName"
+            ]
           }
         },
         "ancestry": "ancestry",
