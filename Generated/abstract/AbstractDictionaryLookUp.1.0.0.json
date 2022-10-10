@@ -42,16 +42,17 @@
           "description": "Key is the old relationship value (record id relationship with trailing colon), value is the superseded value  (record id relationship with trailing colon).",
           "additionalProperties": false,
           "properties": {
-            "ReferenceDataKind": {
+            "MigrateToKind": {
               "type": "string",
-              "title": "Reference Data Kind",
-              "description": "Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated.",
-              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$"
+              "title": "Migrate to Kind",
+              "description": "Optional: Usually the mapping occurs in the same reference-data kind - then this property is absent. In exceptional cases, the different target kind is identified here. The UsingKinds of the target reference-data kind lists the respective property names, which should be populated. The kind gan be given without or with partial semantic version numbers.",
+              "example": "osdu:wks:reference-data--BitType:",
+              "pattern": "^[\\w\\-\\.]+:[\\w\\-\\.]+:reference-data--[\\w\\-\\.]+:([0-9]+)?(.[0-9]+)?(.[0-9]+)?$"
             },
             "SupersededBy": {
               "type": "string",
               "title": "Superseded By",
-              "description": "The value (as reference-data relationship), which should be used instead.",
+              "description": "Mandatory: The value (as reference-data relationship), which should be used instead.",
               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-[\\w\\-\\.]+:[\\w\\-\\.\\:\\%]+:[0-9]*$",
               "x-osdu-relationship": [
                 {
@@ -71,7 +72,7 @@
       "example": {
         "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
           "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:",
-          "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
+          "MigrateToKind": "osdu:wks:reference-data--BitType:1"
         },
         "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
           "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"

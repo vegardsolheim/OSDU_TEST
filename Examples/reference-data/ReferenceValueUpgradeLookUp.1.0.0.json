@@ -69,7 +69,7 @@
     "LookUp": {
       "namespace:reference-data--BitType:diamond%20core:": {
         "SupersededBy": "namespace:reference-data--BitType:Core:",
-        "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
+        "MigrateToKind": "osdu:wks:reference-data--BitType:1"
       },
       "namespace:reference-data--BitType:insert%20roller%20cone:": {
         "SupersededBy": "namespace:reference-data--BitType:RollerCone:"

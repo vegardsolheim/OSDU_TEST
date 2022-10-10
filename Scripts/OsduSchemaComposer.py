@@ -848,7 +848,8 @@ class OsduSchemaComposer(object):
                     'PLANNED', 'ACTUAL', 'TOPDOWN', 'BOTTOMUP', 'OPENHOLE', 'CASEDHOLE', 'CEMENTEDHOLE', 'REGULAR',
                     'DISCRETE', 'SOURCE', 'some.body@organisation.net', 'XX', 'compliant', 'XXX',
                     '2476492310478788247734784', '24764923104787x8824773474',
-                    'osdu:wks:reference-data--SomeType:1.0.0'
+                    'osdu:wks:reference-data--SomeType:1.0.0',
+                    'osdu:wks:reference-data--SomeType:'
                     ]
 
         all_files = Utility.find_files(Constants.AUTHORING_FOLDER, Constants.SCHEMA_ROOT)

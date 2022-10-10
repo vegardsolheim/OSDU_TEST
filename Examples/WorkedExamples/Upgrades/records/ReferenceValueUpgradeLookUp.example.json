@@ -54,7 +54,7 @@
     "LookUp": {
       "partition-id:reference-data--BitType:diamond%20core:": {
         "SupersededBy": "partition-id:reference-data--BitType:Core:",
-        "ReferenceDataKind": "osdu:wks:reference-data--BitType:1.0.1"
+        "MigrateToKind": "osdu:wks:reference-data--BitType:"
       },
       "partition-id:reference-data--BitType:insert%20roller%20cone:": {
         "SupersededBy": "partition-id:reference-data--BitType:RollerCone:"
