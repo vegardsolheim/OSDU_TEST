@@ -952,6 +952,5 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
       2. [`osdu:wks:reference-data--WellheadConnection:1.0.0`](./reference-data/WellheadConnection.1.0.0.md)
       3. [`osdu:wks:reference-data--WellTechnologyApplied:1.0.0`](./reference-data/WellTechnologyApplied.1.0.0.md)
 8. **Patch Changes in Well Domain** 
-   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent.
+   1. **WellboreMarkerSet** patch: [`osdu:wks:work-product-component--WellboreMarkerSet:1.2.1`](./work-product-component/WellboreMarkerSet.1.2.1.md) was patched with description string (`data.Markers[].Missing`), which was previously absent. In M14 v0.17.0 this schema contained breaking changes, which have been fixed in v0.17.1.
    2. **Wellbore** patch: the duplicate `data.WellboreTrajectoryTypeID` is deprecated in [`osdu:wks:master-data--Wellbore:1.1.1`](./master-data/Wellbore.1.1.1.md). Only the original `data.TrajectoryTypeID` (now with the PPDM description) should be used.
-
