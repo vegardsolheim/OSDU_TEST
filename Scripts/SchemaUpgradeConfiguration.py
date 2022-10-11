@@ -237,8 +237,8 @@ class ReferenceValueUsage(object):
         reference_data_types_usage = self.__scan_usage(reference_data_types)
         Utility.save_json(reference_data_types_usage, path, sort_keys=True)
         if Constants.REFERENCE_VALUES_REPO:
-            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU', 'ReferenceDataUsage',
-                                  'SchemaAndValueUpgrade', os.path.basename(path))
+            r_path = os.path.join(Constants.REFERENCE_VALUES_REPO, 'Resources', 'OSDU',
+                                  'SchemaAndValueUpgrade', 'ReferenceDataUsage', os.path.basename(path))
             os.makedirs(os.path.dirname(r_path), exist_ok=True)
             Utility.save_json(reference_data_types_usage, r_path, sort_keys=True)
 
