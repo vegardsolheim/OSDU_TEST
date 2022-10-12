@@ -67,7 +67,6 @@
       }
     },
     "IsComplexUpgrade": false,
-    "HasUpgradeMappings": true,
     "ExtensionProperties": {}
   }
 }

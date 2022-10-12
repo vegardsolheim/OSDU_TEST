@@ -101,13 +101,7 @@
         },
         {
           "type": "object",
-          "properties": {
-            "HasUpgradeMappings": {
-              "type": "boolean",
-              "title": "Has Upgrade Mappings",
-              "description": "Indicator whether the record contains any mappings, which means there is potential for an upgrade. If false or absent, there is no need for further upgrade action."
-            }
-          },
+          "properties": {},
           "title": "IndividualProperties"
         },
         {

@@ -89,7 +89,7 @@
       "type": "boolean",
       "title": "Is Complex Upgrade",
       "description": "Indicator whether the LookUp mappings are complex, i.e., require moving values to different properties with references to different reference-data types. If false or absent, the LookUp table refers only to a single reference-data type list, i.e., the values are simply swapped out in-place.",
-      "example": false
+      "example": true
     }
   },
   "x-osdu-inheriting-from-kind": []

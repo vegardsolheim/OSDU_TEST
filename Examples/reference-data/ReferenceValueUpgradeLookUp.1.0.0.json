@@ -81,8 +81,7 @@
         "SupersededBy": "namespace:reference-data--BitType:Unknown:"
       }
     },
-    "IsComplexUpgrade": false,
-    "HasUpgradeMappings": true,
+    "IsComplexUpgrade": true,
     "ExtensionProperties": {}
   }
 }
