@@ -185,20 +185,20 @@ The ReferenceValueUpgradeLookUp for BitType (and other reference value types) co
 {
   "data": {
     "LookUp": {
-      "{{NAMESPACE}}:reference-data--BitType:PDC%20core:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:PDC:"
+      "partition-id:reference-data--BitType:PDC%20core:": {
+        "SupersededBy": "partition-id:reference-data--BitType:PDC:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
+      "partition-id:reference-data--BitType:diamond%20core:": {
+        "SupersededBy": "partition-id:reference-data--BitType:Core:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "partition-id:reference-data--BitType:insert%20roller%20cone:": {
+        "SupersededBy": "partition-id:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      "partition-id:reference-data--BitType:roller%20cone:": {
+        "SupersededBy": "partition-id:reference-data--BitType:RollerCone:"
       },
-      "{{NAMESPACE}}:reference-data--BitType:unknown:": {
-        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+      "partition-id:reference-data--BitType:unknown:": {
+        "SupersededBy": "partition-id:reference-data--BitType:Unknown:"
       }
     }
   }
