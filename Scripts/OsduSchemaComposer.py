@@ -54,6 +54,7 @@ class OsduSchemaComposer(object):
         if arguments is None:
             arguments = self.arguments()
         self.recursion_level = 0
+        self.__current_ref_type = None
         # create schema properties independent of review state?
         Constants.PROPOSAL_SPECULATIVE_PROPERTY_CREATION = arguments.speculative
         self.spell = OsduSpellChecker()
@@ -72,6 +73,7 @@ class OsduSchemaComposer(object):
         self.schema = {}
         self.type_repo = {}
         self.type_manifests = []
+        self.depend_on_all_reference_data = []
         self.template_schema = Utility.load_json(Utility.get_template_path(Constants.TEMPLATE, True))
         self.resources = Utility.load_json(Utility.get_authoring_path(Constants.RESOURCES, True))
         self.__set_license_text()
@@ -1145,6 +1147,9 @@ class OsduSchemaComposer(object):
                     last_count = int(cumulative)
                     Progress.increment_schemas()
                 related_types = self.__get_reference_value_relations(key)
+                if key in self.depend_on_all_reference_data:
+                    if key not in n_done:
+                        continue  # we add this later at the end
                 for dep in related_types:
                     if (
                             dep not in ref_value_types[:i]
@@ -1162,6 +1167,8 @@ class OsduSchemaComposer(object):
             msg = ''.join(f"\n  {' - '.join(rt)}" for rt in recursive_types)
             print(f'Information: There are cyclic dependencies for there following reference value types: {msg}')
 
+        if self.depend_on_all_reference_data:
+            ref_value_types.extend(self.depend_on_all_reference_data)
         for _ in range(last_count, self.__nof_schemas):
             Progress.increment_schemas()
         if Constants.REFERENCE_VALUES_REPO is None:
@@ -1169,9 +1176,11 @@ class OsduSchemaComposer(object):
         self.__save_reference_value_sequence(ref_value_types, recursive_types)
 
     def __get_reference_value_relations(self, key: str) -> list:
+        self.__current_ref_type = key
         rel_info = self.entity_dependencies.get(key).get('relations', [])
         related_types = []
         self.__related_types(rel_info, related_types, [])
+        self.__current_ref_type = None
         return related_types
 
     def __related_types(self, rel_info: list, related_types: list, visited: list):
@@ -1194,6 +1203,10 @@ class OsduSchemaComposer(object):
                 return
             self.__related_types(dep, related_ones, visited)
         else:
+            if target == Constants.ANY_OBJECT:
+                if self.__current_ref_type not in self.depend_on_all_reference_data:
+                    self.depend_on_all_reference_data.append(self.__current_ref_type)
+                    return
             for fn, dep in self.entity_dependencies.items():
                 en = Constants.entity_name_from_entity_version(fn)
                 if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
