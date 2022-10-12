@@ -455,7 +455,10 @@
                 "CableLength": "data.ReceiverConfigurations[0].CableLength",
                 "CableSpacingDistance": "data.ReceiverConfigurations[0].CableSpacing",
                 "VesselNames": {
-                  "0": "data.SourceConfigurations[0].VesselName"
+                  "0": [
+                    "data.ReceiverConfigurations[0].VesselName",
+                    "data.SourceConfigurations[0].VesselName"
+                  ]
                 }
               },
               "ancestry": "ancestry",
@@ -478,8 +481,8 @@
         ],
         "SourceKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0",
         "TargetKind": "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0",
-        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA af61903e.",
-        "CommitDate": "2022-09-25T17:28:43+02:00"
+        "Source": "Workbook Authoring/SchemaUpgradeSpecification.1.0.0.xlsx; commit SHA 91ef01e9.",
+        "CommitDate": "2022-10-10T12:47:10+02:00"
       }
     },
     {

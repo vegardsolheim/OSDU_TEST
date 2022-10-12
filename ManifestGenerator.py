@@ -120,6 +120,8 @@ class Constants(object):
     SYS_LAST_UPDATED = 'LastUpdated'
     SYS_UPDATE_MESSAGE = 'UpdateMessage'
     SYS_SUPERSEDED_BY = 'SupersededBy'
+    SYS_MIGRATE_TO = 'MigrateToKind'
+    REGENERATE = 'Regenerate'
     CHANGES_SINCE = 'Changes since:'
     PPDM_URL_NOTE = 'PPDM Association URL<br>_(Requires a PPDM member or guest account)_'
 
@@ -542,6 +544,17 @@ class TypeCatalog(object):
                                 'EntityDescription': data.get('Description', '')}
                 un_versioned_kind = ':'.join(kind.split(':')[:-1])
                 result[un_versioned_kind] = result[kind]
+        return result
+
+    @property
+    def reference_types(self) -> list[str]:
+        return list(self.__types.keys())
+
+    @property
+    def reference_type_names(self) -> list[str]:
+        result = []
+        for kind in self.__types.keys():
+            result.append(kind.split(':')[0].split(Constants.GROUP_TYPE_SEPARATOR)[-1])
         return result
 
     def governance_model(self, kind: str) -> str:
@@ -1041,38 +1054,65 @@ class MigrationResources(object):
     UPGRADE_FOLDER = 'SchemaAndValueUpgrade'
     UPGRADE_RESOURCES = 'ValueUpgradeResources'
     CONFIGURATIONS = 'Configurations'
-    DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead. ([^\]]+)\|')
+    DEPRECATED_RE = re.compile('DEPRECATED: Please use Code=\"([^\]]+)\" with Name=\"([^\]]+)\" instead.')
     PARTITION_ID = Constants.SRN_NAMESPACE_PREFIX  # use the same variable as in the rest of the system.
     RESOURCES_PATH = os.path.join(Constants.ROOT, Constants.RESOURCES, 'OSDU', UPGRADE_FOLDER, UPGRADE_RESOURCES)
     CONFIGURATION_PATH = os.path.join(RESOURCES_PATH, CONFIGURATIONS)
 
     def __init__(self):
+        self.__regenerate = MigrationConfigurationsChanged()
+        self.__type_inventory = TypeCatalog().reference_type_names
         self.__migration_resources = {}
-        files = ReferenceCatalogs.find_files([Constants.CHANGE_LOGS], Constants.ROOT,
-                                             search_expression='*.md')
-        for file in files:
-            lines = Constants.read_md(file)
-            self.__scan(lines)
+        for folder in ['FIXED', 'OPEN', 'LOCAL']:
+            files = ReferenceCatalogs.find_files([Constants.MANIFESTS, Constants.REF_DATA, folder], Constants.ROOT,
+                                                 search_expression='*.json')
+            for file in files:
+                manifest = Constants.load_json(file)
+                for record in manifest.get(Constants.REFERENCE_DATA, []):
+                    self.__scan(record)
         self.__save()
+        self.__regenerate.save()
 
-    def __scan(self, lines: list):
-        for line in lines:
-            if _ := self.DEPRECATED_RE.findall(line):
+    def __scan(self, record: dict):
+        rid = record.get(Constants.SYS_ID)
+        description = record.get(Constants.SYS_DATA, {}).get(Constants.DESCRIPTION)
+        if rid and description:
+            if result := self.DEPRECATED_RE.findall(description):
+                code, name = result[0]
+                target_type, code = self.__fish_target_type_from_superseded_code(code)
                 with contextlib.suppress(IndexError):
-                    columns = line.split('|')
-                    deprecated = columns[1].strip()
-                    superseded = columns[2].strip()
+                    parts = rid.split(':')
+                    parts[-1] = code
+                    if target_type:
+                        parts[-2] = target_type
+                    deprecated = rid
+                    superseded = ':'.join(parts)
                     source_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{deprecated.split(":")[1]}'
-                    target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}'
+                    target_kind = f'{Constants.SCHEMA_AUTHORITY_SOURCE}:{superseded.split(":")[1]}:' \
+                        if target_type else None
                     deprecated = self.__handle_partition(deprecated)
                     superseded = self.__handle_partition(superseded)
                     self.__add_one_mapping(source_kind, target_kind, deprecated, superseded)
 
-    def __add_one_mapping(self, source_kind: str, target_kind: str, deprecated: str, superseded: str) -> None:
+    def __fish_target_type_from_superseded_code(self, code: str) -> Tuple[Union[str, None], str]:
+        code_out = code
+        target_type = None
+        if ':' in code:
+            target_type = code.split(':')[0]
+            if target_type in self.__type_inventory:
+                target_type = f'{Constants.REF_DATA}{Constants.GROUP_TYPE_SEPARATOR}{target_type}'
+                code_out = code.split(':', 1)[-1]
+            else:
+                target_type = None
+        return target_type, code_out
+
+    def __add_one_mapping(self, source_kind: str, target_kind: Union[str, None], deprecated: str, superseded: str):
         source_kind_config = self.__migration_resources.get(source_kind, {})
         if deprecated in source_kind_config:
             Logger.log_error_or_warning(f'Warning: duplicate deprecation for {deprecated}')
         source_kind_config[deprecated] = {Constants.SYS_SUPERSEDED_BY: superseded}
+        if target_kind:
+            source_kind_config[deprecated][Constants.SYS_MIGRATE_TO] = target_kind
         self.__migration_resources[source_kind] = source_kind_config
 
     def __save(self):
@@ -1082,7 +1122,7 @@ class MigrationResources(object):
             file_name = f'{source_kind.split(Constants.GROUP_TYPE_SEPARATOR)[1]}{Constants.JSON}'
             path = os.path.join(self.CONFIGURATION_PATH, file_name)
             rel_path = Constants.get_relative_path(path, os.path.dirname(md_path))
-            Constants.save_json(path, configuration, sort_keys=True)
+            self.__check_for_changes_and_save(path, configuration)
             lines.append(f'| [{source_kind}]({rel_path}) | {len(configuration)} |')
         lines = sorted(lines, key=str.casefold)
         lines = ['# Reference Value Migration Resources', '',
@@ -1093,11 +1133,51 @@ class MigrationResources(object):
                  *lines]
         Constants.save_md(lines, md_path)
 
+    def __check_for_changes_and_save(self, path: str, configuration: dict):
+        if not self.__regenerate.must_regenerate:
+            old_configuration = Constants.load_json(path) if os.path.exists(path) else {}
+            different = False
+            for k, v in configuration.items():
+                ov = old_configuration.get(k)
+                if not ov:
+                    different = True
+                    break
+                different = len(v) != len(ov)
+                if different:
+                    break
+                for kk, vv in v.items():
+                    different = ov.get(kk) != vv
+                    if different:
+                        break
+            if different:
+                self.__regenerate.set_regenerate(different)
+        Constants.save_json(path, configuration, sort_keys=True)
+
     @staticmethod
     def __handle_partition(record_id: str) -> str:
         parts = record_id.split(':')
         parts[0] = MigrationResources.PARTITION_ID
         return ':'.join(parts) + ':'
+
+
+class MigrationConfigurationsChanged(object):
+    __INDICATOR_FILE = os.path.join(MigrationResources.RESOURCES_PATH, 'Regenerate.json' )
+
+    def __init__(self):
+        if os.path.exists(MigrationConfigurationsChanged.__INDICATOR_FILE):
+            self.__regenerate = Constants.load_json(MigrationConfigurationsChanged.__INDICATOR_FILE)
+        else:
+            self.__regenerate = { Constants.REGENERATE: True}
+
+    @property
+    def must_regenerate(self) -> bool:
+        return self.__regenerate.get(Constants.REGENERATE, True)
+
+    def set_regenerate(self, must_regenerate: bool):
+        self.__regenerate[Constants.REGENERATE] = must_regenerate
+
+    def save(self):
+        Constants.save_json(MigrationConfigurationsChanged.__INDICATOR_FILE, self.__regenerate)
 
 
 class IntegrityTest(object):
