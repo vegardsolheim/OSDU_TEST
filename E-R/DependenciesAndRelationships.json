@@ -2774,6 +2774,7 @@
     ]
   },
   "ActualIndicatorType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -4728,6 +4729,7 @@
     ]
   },
   "CurveIndexDimensionType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -9542,6 +9544,7 @@
     ]
   },
   "MaterialType.1.0.0": {
+    "DEPRECATED": true,
     "dependencies": [
       "AbstractReferenceType.1.0.0"
     ],
@@ -21150,7 +21153,7 @@
   "WellboreMarkerSet.1.2.1": {
     "dependencies": [
       "AbstractWPCGroupType.1.0.0",
-      "AbstractWorkProductComponent.1.1.0",
+      "AbstractWorkProductComponent.1.0.0",
       "AbstractFacilityVerticalMeasurement.1.0.0"
     ],
     "entity_name": "WellboreMarkerSet",
@@ -21173,7 +21176,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractWorkProductComponent.1.1.0",
+        "targetEntity": "AbstractWorkProductComponent.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
