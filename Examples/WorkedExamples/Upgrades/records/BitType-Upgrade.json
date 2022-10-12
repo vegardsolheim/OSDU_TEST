@@ -1,0 +1,52 @@
+{
+  "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:BitType",
+  "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+  "acl": {
+    "owners": [
+      "{{DATA_OWNERS_GROUP}}"
+    ],
+    "viewers": [
+      "{{DATA_VIEWERS_GROUP}}"
+    ]
+  },
+  "legal": {
+    "legaltags": [
+      "{{LEGAL_TAG}}"
+    ],
+    "otherRelevantDataCountries": [
+      "{{ISO_3166_ALPHA_2_CODE}}"
+    ]
+  },
+  "data": {
+    "Name": "BitType",
+    "Description": "Reference value upgrade look-up table and usage references for BitType.",
+    "Code": "BitType",
+    "LookUp": {
+      "{{NAMESPACE}}:reference-data--BitType:PDC%20core:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:PDC:"
+      },
+      "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:"
+      },
+      "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      },
+      "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+      },
+      "{{NAMESPACE}}:reference-data--BitType:unknown:": {
+        "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+      }
+    },
+    "UsingKinds": {
+      "osdu:wks:master-data--OperationsReport:1.0.0": [
+        "data.BitRecord[].TypeBit"
+      ],
+      "osdu:wks:master-data--OperationsReport:1.1.0": [
+        "data.BitRecord[].TypeBit"
+      ]
+    },
+    "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
+    "CommitDate": "2022-10-12T16:28:28+02:00"
+  }
+}
