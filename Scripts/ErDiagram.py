@@ -382,12 +382,12 @@ class ErDefinition(object):
                         continue
                     self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, 'data')
 
-    def __chase_abstract(self, prefix: Union[str, None],  key: str, r_def: dict, abstract_entities: list):
+    def __chase_abstract(self, prefix: Union[str, None], key: str, r_def: dict, abstract_entities: list):
         for rel in r_def.get(EntityDependencies.RELATIONS, []):
             if rel.get(EntityDependencies.IS_DEPRECATED, False):
                 continue
             name = rel.get(EntityDependencies.NAME)
-            c_name = name if prefix is None else f'{prefix}.{name}'
+            c_name = name if prefix in ['allOf', 'anyOf', 'oneOf', None] else f'{prefix}.{name}'
             c_name = self.__remove_all_one_any_of(c_name)
             if rel.get(EntityDependencies.TARGET_GROUP, '') == self.__main_group_type and \
                     rel.get(EntityDependencies.TARGET_ENTITY, '') == self.__main_entity_type:
@@ -584,7 +584,7 @@ class SimpleErDiagram(object):
                 PumlHelper.create_legend()
             if os.path.exists(png_path):
                 rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
-                lines.append(['', '## Legend', '',  f'![Legend]({rel_path})', ''])
+                lines.append(['', '## Legend', '', f'![Legend]({rel_path})', ''])
             lines[0] = ['', f'# E-R Diagram {title}', '', *lines[0]]
         return lines
 
@@ -707,7 +707,7 @@ class SimpleErDiagram(object):
 
 
 if __name__ == '__main__':
-    SimpleErDiagram.referencing_entities('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0').save_puml()
+    SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0').save_puml()
     # SimpleErDiagram.related_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
     # PumlHelper.create_legend()
     # SimpleErDiagram.related_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
