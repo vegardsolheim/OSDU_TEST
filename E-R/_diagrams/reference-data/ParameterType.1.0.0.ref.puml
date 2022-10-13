@@ -29,7 +29,7 @@ left to right direction
 class "ParameterType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractFacilitySpecification" <<abstract>> {
+abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  FacilitySpecifications[].ParameterTypeID
 Rig  →  FacilitySpecifications[].ParameterTypeID
 StorageFacility  →  FacilitySpecifications[].ParameterTypeID

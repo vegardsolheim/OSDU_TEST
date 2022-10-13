@@ -58,9 +58,11 @@ NotionalSeismicLine  →  LineageAssertions[].LineageRelationshipType
 PPFGDataset  →  LineageAssertions[].LineageRelationshipType
 PersistedCollection  →  LineageAssertions[].LineageRelationshipType
 PlannedLithology  →  LineageAssertions[].LineageRelationshipType
+ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
 ReservoirCompartmentInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidOrganizationInterpretation  →  LineageAssertions[].LineageRelationshipType
 RockFluidUnitInterpretation  →  LineageAssertions[].LineageRelationshipType
+RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
 SealedSurfaceFramework  →  LineageAssertions[].LineageRelationshipType
 SeismicBinGrid  →  LineageAssertions[].LineageRelationshipType
 SeismicFault  →  LineageAssertions[].LineageRelationshipType
@@ -85,16 +87,6 @@ WellLog  →  LineageAssertions[].LineageRelationshipType
 WellboreIntervalSet  →  LineageAssertions[].LineageRelationshipType
 WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType
 WellboreTrajectory  →  LineageAssertions[].LineageRelationshipType
-}
-abstract "AbstractWorkProductComponent" <<abstract>> {
-Activity  →  LineageAssertions[].LineageRelationshipType
-DataQuality  →  LineageAssertions[].LineageRelationshipType
-FaultSystem  →  LineageAssertions[].LineageRelationshipType
-ProcessedInSAR  →  LineageAssertions[].LineageRelationshipType
-RockSampleAnalysis  →  LineageAssertions[].LineageRelationshipType
-SeismicTraceData  →  LineageAssertions[].LineageRelationshipType
-VelocityModeling  →  LineageAssertions[].LineageRelationshipType
-WellboreMarkerSet  →  LineageAssertions[].LineageRelationshipType
 }
 }
 package "Manifest Entities" as Manifest <<frame>>

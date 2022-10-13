@@ -29,20 +29,24 @@ left to right direction
 class "PropertyType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractColumnBasedTable" <<abstract>> {
+WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID
+}
 abstract "AbstractPropertyType" <<abstract>> {
 ActivityTemplate  →  Parameters[].PropertyType.PropertyTypeID
+LogCurveFamily  →  PropertyType.PropertyTypeID
+LogCurveType  →  PropertyType.PropertyTypeID
+UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
+}
+abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTable  →  KeyColumns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  Columns[].PropertyType.PropertyTypeID
 ColumnBasedTableType  →  KeyColumns[].PropertyType.PropertyTypeID
 GenericProperty  →  PropertyType.PropertyTypeID
-LogCurveFamily  →  PropertyType.PropertyTypeID
-LogCurveType  →  PropertyType.PropertyTypeID
 MarkerPropertyType  →  PropertyType.PropertyTypeID
 TrajectoryStationPropertyType  →  PropertyType.PropertyTypeID
-UnitOfMeasureConfiguration  →  Configurations[].PropertyType.PropertyTypeID
-WellboreIntervalSet  →  IntervalProperties.Columns[].PropertyType.PropertyTypeID
-WellboreIntervalSet  →  IntervalProperties.KeyColumns[].PropertyType.PropertyTypeID
 }
 }
 package "reference-data Entities" as ReferenceData <<frame>>

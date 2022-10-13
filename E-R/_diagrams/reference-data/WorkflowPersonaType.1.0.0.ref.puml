@@ -30,6 +30,12 @@ class "WorkflowPersonaType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractTechnicalAssurance" <<abstract>> {
+GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
@@ -52,8 +58,6 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
@@ -80,8 +84,6 @@ LocalModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 LocalModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 LocalRockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 LocalRockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 NotionalSeismicLine  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona
 NotionalSeismicLine  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowPersona
 PPFGDataset  →  TechnicalAssurances[].AcceptableUsage[].WorkflowPersona

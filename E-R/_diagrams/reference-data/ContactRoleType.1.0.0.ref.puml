@@ -30,6 +30,16 @@ class "ContactRoleType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractContact" <<abstract>> {
+OperationsReport  →  JobContact[].RoleTypeID
+Risk  →  Mitigations[].Responsibles[].RoleTypeID
+Risk  →  Preventions[].Responsibles[].RoleTypeID
+Risk  →  RiskResponsibles[].RoleTypeID
+}
+abstract "AbstractTechnicalAssurance" <<abstract>> {
+GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 AquiferInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ColumnBasedTable  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -41,7 +51,6 @@ FaultSystem  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericProperty  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GenericRepresentation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-GenericWorkProductComponent  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeoReferencedImage  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
@@ -55,17 +64,12 @@ LocalBoundaryFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalModelFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 LocalRockVolumeFeature  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].Reviewers[].RoleTypeID
 NotionalSeismicLine  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-OperationsReport  →  JobContact[].RoleTypeID
 PPFGDataset  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PersistedCollection  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 PlannedLithology  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ProcessedInSAR  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 ReservoirCompartmentInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
-Risk  →  Mitigations[].Responsibles[].RoleTypeID
-Risk  →  Preventions[].Responsibles[].RoleTypeID
-Risk  →  RiskResponsibles[].RoleTypeID
 RockFluidOrganizationInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockFluidUnitInterpretation  →  TechnicalAssurances[].Reviewers[].RoleTypeID
 RockSampleAnalysis  →  TechnicalAssurances[].Reviewers[].RoleTypeID

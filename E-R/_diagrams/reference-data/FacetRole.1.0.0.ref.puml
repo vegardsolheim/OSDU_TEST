@@ -29,14 +29,16 @@ left to right direction
 class "FacetRole" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractFacet" <<abstract>> {
+abstract "AbstractColumnBasedTable" <<abstract>> {
+WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetRoleID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID
+}
+abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].FacetIDs[].FacetRoleID
 ColumnBasedTable  →  KeyColumns[].FacetIDs[].FacetRoleID
 ColumnBasedTableType  →  Columns[].FacetIDs[].FacetRoleID
 ColumnBasedTableType  →  KeyColumns[].FacetIDs[].FacetRoleID
 GenericProperty  →  FacetIDs[].FacetRoleID
-WellboreIntervalSet  →  IntervalProperties.Columns[].FacetIDs[].FacetRoleID
-WellboreIntervalSet  →  IntervalProperties.KeyColumns[].FacetIDs[].FacetRoleID
 }
 }
 "Abstract" -->  "FacetRole" 

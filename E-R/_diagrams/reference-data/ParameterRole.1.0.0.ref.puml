@@ -30,15 +30,19 @@ class "ParameterRole" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractActivityParameter" <<abstract>> {
-Activity  →  Parameters[].ParameterRoleID
 ActivityTemplate  →  Parameters[].DefaultValue.ParameterRoleID
+}
+abstract "AbstractProjectActivity" <<Abstraction>> {
 Coring  →  Parameters[].ParameterRoleID
-RockSampleAnalysis  →  Parameters[].ParameterRoleID
 Seismic2DInterpretationSet  →  Parameters[].ParameterRoleID
 Seismic3DInterpretationSet  →  Parameters[].ParameterRoleID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterRoleID
 SeismicProcessingProject  →  Parameters[].ParameterRoleID
 WellActivity  →  Parameters[].ParameterRoleID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].ParameterRoleID
+RockSampleAnalysis  →  Parameters[].ParameterRoleID
 }
 }
 "Abstract" -->  "ParameterRole" 

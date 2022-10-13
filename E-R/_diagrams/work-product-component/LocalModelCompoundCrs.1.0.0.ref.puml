@@ -29,19 +29,21 @@ left to right direction
 class "LocalModelCompoundCrs" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  allOf.LocalModelCompoundCrsID
+IjkGridRepresentation  →  allOf.LocalModelCompoundCrsID
+UnstructuredColumnLayerGridRepresentation  →  allOf.LocalModelCompoundCrsID
+UnstructuredGridRepresentation  →  allOf.LocalModelCompoundCrsID
+}
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  LocalModelCompoundCrsID
-GpGridRepresentation  →  LocalModelCompoundCrsID
 GridConnectionSetRepresentation  →  LocalModelCompoundCrsID
 IjkGridNumericalAquiferRepresentation  →  LocalModelCompoundCrsID
-IjkGridRepresentation  →  LocalModelCompoundCrsID
 SealedSurfaceFramework  →  LocalModelCompoundCrsID
 SeismicFault  →  LocalModelCompoundCrsID
 SeismicHorizon  →  LocalModelCompoundCrsID
 SubRepresentation  →  LocalModelCompoundCrsID
 UnsealedSurfaceFramework  →  LocalModelCompoundCrsID
-UnstructuredColumnLayerGridRepresentation  →  LocalModelCompoundCrsID
-UnstructuredGridRepresentation  →  LocalModelCompoundCrsID
 }
 }
 "Abstract" -->  "LocalModelCompoundCrs" 

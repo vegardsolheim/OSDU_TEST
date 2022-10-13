@@ -30,55 +30,9 @@ class "UnitOfMeasure" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractActivityParameter" <<abstract>> {
-Activity  →  Parameters[].DataQuantityParameterUOMID
 ActivityTemplate  →  Parameters[].DefaultValue.DataQuantityParameterUOMID
-Coring  →  Parameters[].DataQuantityParameterUOMID
-RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
-Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
-Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
-SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
-SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
-WellActivity  →  Parameters[].DataQuantityParameterUOMID
 }
-abstract "AbstractAnyCrsFeatureCollection" <<abstract>> {
-Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
-SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
-Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
-Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-WellboreMarkerSet  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
-WellboreMarkerSet  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
-WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
-}
-abstract "AbstractFacilitySpecification" <<abstract>> {
+abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  FacilitySpecifications[].UnitOfMeasureID
 Rig  →  FacilitySpecifications[].UnitOfMeasureID
 StorageFacility  →  FacilitySpecifications[].UnitOfMeasureID
@@ -103,6 +57,25 @@ WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellboreOpening  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
 WellboreTrajectory  →  VerticalMeasurement.VerticalMeasurementUnitOfMeasureID
+}
+abstract "AbstractMaster" <<Abstraction>> {
+ActivityPlan  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ConnectedSourceDataJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ConnectedSourceRegistryEntry  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Coring  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicAcquisitionSurvey  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+SeismicProcessingProject  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Well  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellActivity  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+WellboreOpening  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 }
 abstract "AbstractMetaItem" <<abstract>> {
 GenericDataset  →  meta[].unitOfMeasureID
@@ -130,9 +103,42 @@ WellActivity  →  ProjectSpecifications[].UnitOfMeasureID
 WellActivityProgram  →  ProjectSpecifications[].UnitOfMeasureID
 WellBarrierElementTest  →  ProjectSpecifications[].UnitOfMeasureID
 }
+abstract "AbstractProjectActivity" <<Abstraction>> {
+Coring  →  Parameters[].DataQuantityParameterUOMID
+Seismic2DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
+Seismic3DInterpretationSet  →  Parameters[].DataQuantityParameterUOMID
+SeismicAcquisitionSurvey  →  Parameters[].DataQuantityParameterUOMID
+SeismicProcessingProject  →  Parameters[].DataQuantityParameterUOMID
+WellActivity  →  Parameters[].DataQuantityParameterUOMID
+}
+abstract "AbstractSpatialLocation" <<abstract>> {
+SeismicTraceData  →  LiveTraceOutline.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
+Wellbore  →  ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID
+}
 abstract "AbstractVectorHeaderMapping" <<abstract>> {
 File.CompressedVectorHeaders  →  VectorHeaderMapping[].UoM
 FileCollection.SEGY  →  VectorHeaderMapping[].UoM
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].DataQuantityParameterUOMID
+RockSampleAnalysis  →  Parameters[].DataQuantityParameterUOMID
+}
+abstract "AbstractWorkProductComponent" <<abstract>> {
+Activity  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+Activity  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+DataQuality  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+DataQuality  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+FaultSystem  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+FaultSystem  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+ProcessedInSAR  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+ProcessedInSAR  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+RockSampleAnalysis  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+RockSampleAnalysis  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceData  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+SeismicTraceData  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
+VelocityModeling  →  SpatialArea.AsIngestedCoordinates.VerticalUnitID
+VelocityModeling  →  SpatialPoint.AsIngestedCoordinates.VerticalUnitID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

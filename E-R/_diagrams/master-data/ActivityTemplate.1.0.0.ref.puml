@@ -35,16 +35,11 @@ Seismic2DInterpretationSet  →  ActivityTemplateID
 Seismic3DInterpretationSet  →  ActivityTemplateID
 SeismicAcquisitionSurvey  →  ActivityTemplateID
 SeismicProcessingProject  →  ActivityTemplateID
-}
-abstract "AbstractProjectActivity" <<Abstraction>> {
 WellActivity  →  ActivityTemplateID
 }
 abstract "AbstractWPCActivity" <<Abstraction>> {
 Activity  →  ActivityTemplateID
 RockSampleAnalysis  →  ActivityTemplateID
-}
-abstract "AbstractWPCActivity" <<Abstraction>> {
-Activity  →  ActivityTemplateID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

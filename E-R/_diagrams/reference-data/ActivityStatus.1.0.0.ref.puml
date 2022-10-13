@@ -29,11 +29,13 @@ left to right direction
 class "ActivityStatus" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractActivityState" <<abstract>> {
-Activity  →  ActivityStates[].ActivityStatusID
-Activity  →  LastActivityState.ActivityStatusID
+abstract "AbstractProjectActivity" <<Abstraction>> {
 WellActivity  →  ActivityStates[].ActivityStatusID
 WellActivity  →  LastActivityState.ActivityStatusID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  ActivityStates[].ActivityStatusID
+Activity  →  LastActivityState.ActivityStatusID
 }
 }
 "Abstract" -->  "ActivityStatus" 

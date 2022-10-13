@@ -29,11 +29,13 @@ left to right direction
 class "PillarShapeType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractColumnLayerGridPatch" <<abstract>> {
-GpGridRepresentation  →  IjkGridPatches[].PillarShapeID
-GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].PillarShapeID
-IjkGridRepresentation  →  PillarShapeID
-UnstructuredColumnLayerGridRepresentation  →  PillarShapeID
+abstract "AbstractIjkGridPatch" <<abstract>> {
+GpGridRepresentation  →  IjkGridPatches[].allOf.PillarShapeID
+IjkGridRepresentation  →  allOf.PillarShapeID
+}
+abstract "AbstractUnstructuredColumnLayerGridPatch" <<abstract>> {
+GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].allOf.PillarShapeID
+UnstructuredColumnLayerGridRepresentation  →  allOf.PillarShapeID
 }
 }
 "Abstract" -->  "PillarShapeType" 

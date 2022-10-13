@@ -29,19 +29,21 @@ left to right direction
 class "IndexableElement" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  allOf.IndexableElementCount[].IndexableElementID
+IjkGridRepresentation  →  allOf.IndexableElementCount[].IndexableElementID
+UnstructuredColumnLayerGridRepresentation  →  allOf.IndexableElementCount[].IndexableElementID
+UnstructuredGridRepresentation  →  allOf.IndexableElementCount[].IndexableElementID
+}
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  IndexableElementCount[].IndexableElementID
-GpGridRepresentation  →  IndexableElementCount[].IndexableElementID
 GridConnectionSetRepresentation  →  IndexableElementCount[].IndexableElementID
 IjkGridNumericalAquiferRepresentation  →  IndexableElementCount[].IndexableElementID
-IjkGridRepresentation  →  IndexableElementCount[].IndexableElementID
 SealedSurfaceFramework  →  IndexableElementCount[].IndexableElementID
 SeismicFault  →  IndexableElementCount[].IndexableElementID
 SeismicHorizon  →  IndexableElementCount[].IndexableElementID
 SubRepresentation  →  IndexableElementCount[].IndexableElementID
 UnsealedSurfaceFramework  →  IndexableElementCount[].IndexableElementID
-UnstructuredColumnLayerGridRepresentation  →  IndexableElementCount[].IndexableElementID
-UnstructuredGridRepresentation  →  IndexableElementCount[].IndexableElementID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

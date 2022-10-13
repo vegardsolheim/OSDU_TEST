@@ -24,7 +24,7 @@ skinparam class {
 }
 package "EncodingFormatType Referenced-by View" <<rectangle>>
 {
-class "<size:16>EncodingFormatType</size>" as EncodingFormatType <<reference-data>>
+class "<size:24>EncodingFormatType</size>" as EncodingFormatType <<reference-data>>
 left to right direction
 class "EncodingFormatType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
@@ -47,7 +47,7 @@ FileCollection.Generic  →  EncodingFormatTypeID
 FileCollection.SEGY  →  EncodingFormatTypeID
 FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
 }
-abstract "AbstractFileSourceInfo" <<abstract>> {
+abstract "AbstractFile" <<Abstraction>> {
 File.CompressedVectorHeaders  →  FileSourceInfo.EncodingFormatTypeID
 File.Generic  →  FileSourceInfo.EncodingFormatTypeID
 File.GeoJSON  →  FileSourceInfo.EncodingFormatTypeID
@@ -57,6 +57,8 @@ File.Image.TIFF  →  FileSourceInfo.EncodingFormatTypeID
 File.Image.WorldFile  →  FileSourceInfo.EncodingFormatTypeID
 File.OGC.GeoTIFF  →  FileSourceInfo.EncodingFormatTypeID
 File.WITSML  →  FileSourceInfo.EncodingFormatTypeID
+}
+abstract "AbstractFileCollection" <<Abstraction>> {
 FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
 FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID

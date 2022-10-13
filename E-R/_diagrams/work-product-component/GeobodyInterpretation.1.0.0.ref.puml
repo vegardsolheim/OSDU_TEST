@@ -24,24 +24,26 @@ skinparam class {
 }
 package "GeobodyInterpretation Referenced-by View" <<rectangle>>
 {
-class "<size:16>GeobodyInterpretation</size>" as GeobodyInterpretation <<work-product-component>>
+class "<size:24>GeobodyInterpretation</size>" as GeobodyInterpretation <<work-product-component>>
 left to right direction
 class "GeobodyInterpretation" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  allOf.InterpretationID
+IjkGridRepresentation  →  allOf.InterpretationID
+UnstructuredColumnLayerGridRepresentation  →  allOf.InterpretationID
+UnstructuredGridRepresentation  →  allOf.InterpretationID
+}
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  InterpretationID
-GpGridRepresentation  →  InterpretationID
 GridConnectionSetRepresentation  →  InterpretationID
 IjkGridNumericalAquiferRepresentation  →  InterpretationID
-IjkGridRepresentation  →  InterpretationID
 SealedSurfaceFramework  →  InterpretationID
 SeismicFault  →  InterpretationID
 SeismicHorizon  →  InterpretationID
 SubRepresentation  →  InterpretationID
 UnsealedSurfaceFramework  →  InterpretationID
-UnstructuredColumnLayerGridRepresentation  →  InterpretationID
-UnstructuredGridRepresentation  →  InterpretationID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

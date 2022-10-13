@@ -30,6 +30,12 @@ class "WorkflowUsageType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractTechnicalAssurance" <<abstract>> {
+GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 Activity  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 AquiferInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -52,8 +58,6 @@ GenericProperty  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GenericProperty  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GenericRepresentation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GenericRepresentation  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
-GenericWorkProductComponent  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
-GenericWorkProductComponent  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GeoReferencedImage  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 GeoReferencedImage  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
@@ -80,8 +84,6 @@ LocalModelFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 LocalModelFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 LocalRockVolumeFeature  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 LocalRockVolumeFeature  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 NotionalSeismicLine  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage
 NotionalSeismicLine  →  TechnicalAssurances[].UnacceptableUsage[].WorkflowUsage
 PPFGDataset  →  TechnicalAssurances[].AcceptableUsage[].WorkflowUsage

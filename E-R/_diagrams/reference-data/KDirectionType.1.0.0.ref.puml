@@ -29,11 +29,13 @@ left to right direction
 class "KDirectionType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractColumnLayerGridPatch" <<abstract>> {
-GpGridRepresentation  →  IjkGridPatches[].KDirectionID
-GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].KDirectionID
-IjkGridRepresentation  →  KDirectionID
-UnstructuredColumnLayerGridRepresentation  →  KDirectionID
+abstract "AbstractIjkGridPatch" <<abstract>> {
+GpGridRepresentation  →  IjkGridPatches[].allOf.KDirectionID
+IjkGridRepresentation  →  allOf.KDirectionID
+}
+abstract "AbstractUnstructuredColumnLayerGridPatch" <<abstract>> {
+GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].allOf.KDirectionID
+UnstructuredColumnLayerGridRepresentation  →  allOf.KDirectionID
 }
 }
 "Abstract" -->  "KDirectionType" 

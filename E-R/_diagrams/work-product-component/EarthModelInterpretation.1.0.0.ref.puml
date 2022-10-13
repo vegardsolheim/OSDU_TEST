@@ -31,9 +31,13 @@ package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGridRepresentation" <<abstract>> {
 GpGridRepresentation  →  InterpretationID
+GpGridRepresentation  →  allOf.InterpretationID
 IjkGridRepresentation  →  InterpretationID
+IjkGridRepresentation  →  allOf.InterpretationID
 UnstructuredColumnLayerGridRepresentation  →  InterpretationID
+UnstructuredColumnLayerGridRepresentation  →  allOf.InterpretationID
 UnstructuredGridRepresentation  →  InterpretationID
+UnstructuredGridRepresentation  →  allOf.InterpretationID
 }
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  InterpretationID

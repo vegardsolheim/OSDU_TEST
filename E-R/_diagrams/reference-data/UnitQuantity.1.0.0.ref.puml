@@ -29,9 +29,9 @@ left to right direction
 class "UnitQuantity" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractReferencePropertyType" <<abstract>> {
-MarkerPropertyType  →  UnitQuantityID
-TrajectoryStationPropertyType  →  UnitQuantityID
+abstract "AbstractColumnBasedTable" <<abstract>> {
+WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID
+WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
 }
 abstract "AbstractReferencePropertyType" <<abstract>> {
 ColumnBasedTable  →  Columns[].UnitQuantityID
@@ -39,8 +39,8 @@ ColumnBasedTable  →  KeyColumns[].UnitQuantityID
 ColumnBasedTableType  →  Columns[].UnitQuantityID
 ColumnBasedTableType  →  KeyColumns[].UnitQuantityID
 GenericProperty  →  UnitQuantityID
-WellboreIntervalSet  →  IntervalProperties.Columns[].UnitQuantityID
-WellboreIntervalSet  →  IntervalProperties.KeyColumns[].UnitQuantityID
+MarkerPropertyType  →  UnitQuantityID
+TrajectoryStationPropertyType  →  UnitQuantityID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

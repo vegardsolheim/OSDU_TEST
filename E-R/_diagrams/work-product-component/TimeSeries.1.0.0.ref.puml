@@ -29,19 +29,21 @@ left to right direction
 class "TimeSeries" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
+abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  allOf.TimeSeriesID
+IjkGridRepresentation  →  allOf.TimeSeriesID
+UnstructuredColumnLayerGridRepresentation  →  allOf.TimeSeriesID
+UnstructuredGridRepresentation  →  allOf.TimeSeriesID
+}
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  TimeSeriesID
-GpGridRepresentation  →  TimeSeriesID
 GridConnectionSetRepresentation  →  TimeSeriesID
 IjkGridNumericalAquiferRepresentation  →  TimeSeriesID
-IjkGridRepresentation  →  TimeSeriesID
 SealedSurfaceFramework  →  TimeSeriesID
 SeismicFault  →  TimeSeriesID
 SeismicHorizon  →  TimeSeriesID
 SubRepresentation  →  TimeSeriesID
 UnsealedSurfaceFramework  →  TimeSeriesID
-UnstructuredColumnLayerGridRepresentation  →  TimeSeriesID
-UnstructuredGridRepresentation  →  TimeSeriesID
 }
 }
 package "work-product-component Entities" as WorkProductComponent <<frame>>

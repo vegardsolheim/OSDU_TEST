@@ -30,15 +30,19 @@ class "ParameterKind" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractActivityParameter" <<abstract>> {
-Activity  →  Parameters[].ParameterKindID
 ActivityTemplate  →  Parameters[].DefaultValue.ParameterKindID
+}
+abstract "AbstractProjectActivity" <<Abstraction>> {
 Coring  →  Parameters[].ParameterKindID
-RockSampleAnalysis  →  Parameters[].ParameterKindID
 Seismic2DInterpretationSet  →  Parameters[].ParameterKindID
 Seismic3DInterpretationSet  →  Parameters[].ParameterKindID
 SeismicAcquisitionSurvey  →  Parameters[].ParameterKindID
 SeismicProcessingProject  →  Parameters[].ParameterKindID
 WellActivity  →  Parameters[].ParameterKindID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].ParameterKindID
+RockSampleAnalysis  →  Parameters[].ParameterKindID
 }
 }
 package "master-data Entities" as MasterData <<frame>>

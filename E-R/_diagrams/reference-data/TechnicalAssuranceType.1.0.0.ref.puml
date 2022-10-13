@@ -50,6 +50,9 @@ BHARun  →  TechnicalAssuranceTypeID
 Basin  →  TechnicalAssuranceTypeID
 BoundaryFeature  →  TechnicalAssuranceTypeID
 CasingDesign  →  TechnicalAssuranceTypeID
+ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
+ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
+Coring  →  TechnicalAssuranceTypeID
 EvaluationPlan  →  TechnicalAssuranceTypeID
 Field  →  TechnicalAssuranceTypeID
 FluidsProgram  →  TechnicalAssuranceTypeID
@@ -57,16 +60,22 @@ FluidsReport  →  TechnicalAssuranceTypeID
 GeoPoliticalEntity  →  TechnicalAssuranceTypeID
 GeometricTargetSet  →  TechnicalAssuranceTypeID
 HoleSection  →  TechnicalAssuranceTypeID
+IsolatedInterval  →  TechnicalAssuranceTypeID
 ModelFeature  →  TechnicalAssuranceTypeID
 OperationsReport  →  TechnicalAssuranceTypeID
 Organisation  →  TechnicalAssuranceTypeID
+PerforationInterval  →  TechnicalAssuranceTypeID
+PerforationJob  →  TechnicalAssuranceTypeID
 PlannedCementJob  →  TechnicalAssuranceTypeID
 Play  →  TechnicalAssuranceTypeID
 Prospect  →  TechnicalAssuranceTypeID
 ReferenceLevel  →  TechnicalAssuranceTypeID
+Reservoir  →  TechnicalAssuranceTypeID
+ReservoirSegment  →  TechnicalAssuranceTypeID
 Rig  →  TechnicalAssuranceTypeID
 RigUtilization  →  TechnicalAssuranceTypeID
 Risk  →  TechnicalAssuranceTypeID
+RockSample  →  TechnicalAssuranceTypeID
 RockVolumeFeature  →  TechnicalAssuranceTypeID
 Seismic2DInterpretationSet  →  TechnicalAssuranceTypeID
 Seismic3DInterpretationSet  →  TechnicalAssuranceTypeID
@@ -75,31 +84,18 @@ SeismicProcessingProject  →  TechnicalAssuranceTypeID
 StorageFacility  →  TechnicalAssuranceTypeID
 SurveyProgram  →  TechnicalAssuranceTypeID
 Well  →  TechnicalAssuranceTypeID
+WellActivity  →  TechnicalAssuranceTypeID
 WellActivityProgram  →  TechnicalAssuranceTypeID
 WellBarrierElementTest  →  TechnicalAssuranceTypeID
 Wellbore  →  TechnicalAssuranceTypeID
 WellboreArchitecture  →  TechnicalAssuranceTypeID
-}
-abstract "AbstractMaster" <<Abstraction>> {
-ActivityPlan  →  TechnicalAssuranceTypeID
-ConnectedSourceDataJob  →  TechnicalAssuranceTypeID
-ConnectedSourceRegistryEntry  →  TechnicalAssuranceTypeID
-Coring  →  TechnicalAssuranceTypeID
-IsolatedInterval  →  TechnicalAssuranceTypeID
-OperationsReport  →  TechnicalAssuranceTypeID
-PerforationInterval  →  TechnicalAssuranceTypeID
-PerforationJob  →  TechnicalAssuranceTypeID
-Reservoir  →  TechnicalAssuranceTypeID
-ReservoirSegment  →  TechnicalAssuranceTypeID
-RockSample  →  TechnicalAssuranceTypeID
-SeismicAcquisitionSurvey  →  TechnicalAssuranceTypeID
-SeismicProcessingProject  →  TechnicalAssuranceTypeID
-Well  →  TechnicalAssuranceTypeID
-WellActivity  →  TechnicalAssuranceTypeID
-Wellbore  →  TechnicalAssuranceTypeID
 WellboreOpening  →  TechnicalAssuranceTypeID
 }
 abstract "AbstractTechnicalAssurance" <<abstract>> {
+GenericWorkProductComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
+Manifest  →  WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID
+}
+abstract "AbstractWPCGroupType" <<Abstraction>> {
 Activity  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 AquiferInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 ColumnBasedTable  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -111,7 +107,6 @@ FaultSystem  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericProperty  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GenericRepresentation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-GenericWorkProductComponent  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeoReferencedImage  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyBoundaryInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 GeobodyInterpretation  →  TechnicalAssurances[].TechnicalAssuranceTypeID
@@ -125,7 +120,6 @@ LocalBoundaryFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalModelCompoundCrs  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalModelFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 LocalRockVolumeFeature  →  TechnicalAssurances[].TechnicalAssuranceTypeID
-Manifest  →  WorkProductComponents[].TechnicalAssurances[].TechnicalAssuranceTypeID
 NotionalSeismicLine  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PPFGDataset  →  TechnicalAssurances[].TechnicalAssuranceTypeID
 PersistedCollection  →  TechnicalAssurances[].TechnicalAssuranceTypeID

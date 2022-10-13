@@ -29,7 +29,7 @@ left to right direction
 class "FacilityEventType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
-abstract "AbstractFacilityEvent" <<abstract>> {
+abstract "AbstractFacility" <<abstract>> {
 IsolatedInterval  →  FacilityEvents[].FacilityEventTypeID
 Rig  →  FacilityEvents[].FacilityEventTypeID
 StorageFacility  →  FacilityEvents[].FacilityEventTypeID
