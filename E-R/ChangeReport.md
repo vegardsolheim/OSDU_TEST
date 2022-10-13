@@ -980,3 +980,7 @@ Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-20
       added, earlier OSDU values are deprecated with instructions to replacements in the
       respective [migration guide](../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required.
+2. **External data Sources**
+    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
+       additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
+       the `kind` values for the EDS created records can be controlled.
