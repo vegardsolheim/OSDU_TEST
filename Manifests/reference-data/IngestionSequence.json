@@ -42,12 +42,6 @@
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
-    "kind": "reference-data--ActualIndicatorType:1.0.0",
-    "Key": "ActualIndicatorType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/ActualIndicatorType.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
     "kind": "reference-data--AdditiveType:1.0.0",
     "Key": "AdditiveType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/AdditiveType.1.0.0.json",
@@ -267,12 +261,6 @@
     "kind": "reference-data--Currency:1.0.0",
     "Key": "Currency.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/Currency.1.0.0.json",
-    "LastCommitDate": "2021-03-16T11:23:02+01:00"
-  },
-  {
-    "kind": "reference-data--CurveIndexDimensionType:1.0.0",
-    "Key": "CurveIndexDimensionType.1.0.0",
-    "FileName": "Manifests/reference-data/LOCAL/CurveIndexDimensionType.1.0.0.json",
     "LastCommitDate": "2021-03-16T11:23:02+01:00"
   },
   {
@@ -634,12 +622,6 @@
     "Key": "MarkerType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/MarkerType.1.0.0.json",
     "LastCommitDate": "2021-02-25T09:18:48-05:00"
-  },
-  {
-    "kind": "reference-data--MaterialType:1.0.0",
-    "Key": "MaterialType.1.0.0",
-    "FileName": "Manifests/reference-data/OPEN/MaterialType.1.0.0.json",
-    "LastCommitDate": "2021-06-22T16:46:22+00:00"
   },
   {
     "kind": "reference-data--MudClass:1.0.0",
