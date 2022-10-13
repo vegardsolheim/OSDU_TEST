@@ -30,12 +30,12 @@ class "KDirectionType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractIjkGridPatch" <<abstract>> {
-GpGridRepresentation  →  IjkGridPatches[].allOf.KDirectionID
-IjkGridRepresentation  →  allOf.KDirectionID
+GpGridRepresentation  →  IjkGridPatches[].KDirectionID
+IjkGridRepresentation  →  KDirectionID
 }
 abstract "AbstractUnstructuredColumnLayerGridPatch" <<abstract>> {
-GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].allOf.KDirectionID
-UnstructuredColumnLayerGridRepresentation  →  allOf.KDirectionID
+GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].KDirectionID
+UnstructuredColumnLayerGridRepresentation  →  KDirectionID
 }
 }
 "Abstract" -->  "KDirectionType" 

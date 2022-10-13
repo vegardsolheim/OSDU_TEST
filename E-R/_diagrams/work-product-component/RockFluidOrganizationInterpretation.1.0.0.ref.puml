@@ -30,14 +30,14 @@ class "RockFluidOrganizationInterpretation" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGridRepresentation" <<abstract>> {
+GpGridRepresentation  →  InterpretationID
 GpGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
-GpGridRepresentation  →  allOf.InterpretationID
+IjkGridRepresentation  →  InterpretationID
 IjkGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
-IjkGridRepresentation  →  allOf.InterpretationID
+UnstructuredColumnLayerGridRepresentation  →  InterpretationID
 UnstructuredColumnLayerGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
-UnstructuredColumnLayerGridRepresentation  →  allOf.InterpretationID
+UnstructuredGridRepresentation  →  InterpretationID
 UnstructuredGridRepresentation  →  RockFluidOrganizationInterpretationIDS[]
-UnstructuredGridRepresentation  →  allOf.InterpretationID
 }
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  InterpretationID

@@ -30,10 +30,10 @@ class "LocalModelCompoundCrs" <<work-product-component>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractGridRepresentation" <<abstract>> {
-GpGridRepresentation  →  allOf.LocalModelCompoundCrsID
-IjkGridRepresentation  →  allOf.LocalModelCompoundCrsID
-UnstructuredColumnLayerGridRepresentation  →  allOf.LocalModelCompoundCrsID
-UnstructuredGridRepresentation  →  allOf.LocalModelCompoundCrsID
+GpGridRepresentation  →  LocalModelCompoundCrsID
+IjkGridRepresentation  →  LocalModelCompoundCrsID
+UnstructuredColumnLayerGridRepresentation  →  LocalModelCompoundCrsID
+UnstructuredGridRepresentation  →  LocalModelCompoundCrsID
 }
 abstract "AbstractRepresentation" <<abstract>> {
 GenericRepresentation  →  LocalModelCompoundCrsID

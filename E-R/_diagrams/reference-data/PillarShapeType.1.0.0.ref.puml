@@ -30,12 +30,12 @@ class "PillarShapeType" <<reference-data>>
 package "abstract Entities" as Abstract <<frame>>
 {
 abstract "AbstractIjkGridPatch" <<abstract>> {
-GpGridRepresentation  →  IjkGridPatches[].allOf.PillarShapeID
-IjkGridRepresentation  →  allOf.PillarShapeID
+GpGridRepresentation  →  IjkGridPatches[].PillarShapeID
+IjkGridRepresentation  →  PillarShapeID
 }
 abstract "AbstractUnstructuredColumnLayerGridPatch" <<abstract>> {
-GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].allOf.PillarShapeID
-UnstructuredColumnLayerGridRepresentation  →  allOf.PillarShapeID
+GpGridRepresentation  →  UnstructuredColumnLayerGridPatches[].PillarShapeID
+UnstructuredColumnLayerGridRepresentation  →  PillarShapeID
 }
 }
 "Abstract" -->  "PillarShapeType" 
