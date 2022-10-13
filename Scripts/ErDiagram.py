@@ -373,22 +373,33 @@ class ErDefinition(object):
         abstract_entities = []
         for key, r_def in self.__all_entity_dependencies.items():
             if r_def.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
-                for rel in r_def.get(EntityDependencies.RELATIONS, []):
-                    if rel.get(EntityDependencies.IS_DEPRECATED, False):
-                        continue
-                    if rel.get(EntityDependencies.TARGET_GROUP, '') == self.__main_group_type and \
-                            rel.get(EntityDependencies.TARGET_ENTITY, '') == self.__main_entity_type:
-                        names = self.__referencing_abstracts.get(key, [])
-                        names.append(rel.get(EntityDependencies.NAME))
-                        self.__referencing_abstracts[key] = names
-                        if key not in abstract_entities:
-                            abstract_entities.append(key)
+                # first build up the abstract entities cache
+                self.__chase_abstract(None, key, r_def, abstract_entities)
         for key, r_def in self.__all_entity_dependencies.items():
             if r_def.get(EntityDependencies.ENTITY_GROUP, '') != Constants.ABSTRACT:
                 for rel in r_def.get(EntityDependencies.RELATIONS, []):
                     if rel.get(EntityDependencies.IS_DEPRECATED, False):
                         continue
                     self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, 'data')
+
+    def __chase_abstract(self, prefix: Union[str, None],  key: str, r_def: dict, abstract_entities: list):
+        for rel in r_def.get(EntityDependencies.RELATIONS, []):
+            if rel.get(EntityDependencies.IS_DEPRECATED, False):
+                continue
+            name = rel.get(EntityDependencies.NAME)
+            c_name = name if prefix is None else f'{prefix}.{name}'
+            c_name = self.__remove_all_one_any_of(c_name)
+            if rel.get(EntityDependencies.TARGET_GROUP, '') == self.__main_group_type and \
+                    rel.get(EntityDependencies.TARGET_ENTITY, '') == self.__main_entity_type:
+                names = self.__referencing_abstracts.get(key, [])
+                names.append(c_name)
+                self.__referencing_abstracts[key] = names
+                if key not in abstract_entities:
+                    abstract_entities.append(key)
+            elif rel.get(Constants.TYPE, '') == EntityDependencies.COMPOSITION:
+                if target := rel.get(EntityDependencies.TARGET_ENTITY):
+                    if o_def := self.__all_entity_dependencies.get(target):
+                        self.__chase_abstract(c_name, key, o_def, abstract_entities)
 
     def __chase_referencing_relationships_in_composition(self, referring: str, rel: dict, abstract_entities: list,
                                                          prefix: str):
@@ -645,8 +656,6 @@ class SimpleErDiagram(object):
         if packages:
             self.records.append('}')
         for package in packages:
-            # if 'Abstract' in package:
-            #     continue
             rel = PumlHelper.puml_relation(package, main_name, ' ', direction=direction)
             self.records.append(rel)
 
@@ -663,8 +672,9 @@ class SimpleErDiagram(object):
                 refs = kind_refs
             if rel_def := self.__all_entity_dependencies.get(last_v):
                 kind = rel_def.get(Constants.SYS_KIND)
+                kind_wov = ':'.join(kind.split(':')[:-1])
                 name = rel_def.get(EntityDependencies.ENTITY_NAME)
-                kcp = refs.get(kind, KindClassWithProperties(name, kind))
+                kcp = refs.get(kind_wov, KindClassWithProperties(name, kind))
                 for prp in properties:
                     if isinstance(prp, str):
                         kcp.add_property(PumlHelper.strip_data(prp))
@@ -673,7 +683,7 @@ class SimpleErDiagram(object):
                             lv = '.'.join(ErDefinition.entity_name_to_version(k).split('.')[:-3])
                             the_def = f'{lv} {arrow} {PumlHelper.strip_data(v)}'
                             kcp.add_property(the_def)
-                refs[kind] = kcp
+                refs[kind_wov] = kcp
         return abstract_refs, kind_refs
 
     # @staticmethod
@@ -697,16 +707,16 @@ class SimpleErDiagram(object):
 
 
 if __name__ == '__main__':
-    SimpleErDiagram.related_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
-    PumlHelper.create_legend()
-    SimpleErDiagram.related_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
-    SimpleErDiagram.related_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:master-data--Organisation:1.1.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
-    SimpleErDiagram.referencing_entities('osdu:wks:master-data--Field:1.0.0').save_puml()
-    SimpleErDiagram.related_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
-    SimpleErDiagram.related_entities('osdu:wks:master-data--BHARun:1.0.0').save_puml()
-    SimpleErDiagram.related_entities('osdu:wks:work-product-component--WellLog:1.2.0').save_puml()
+    SimpleErDiagram.referencing_entities('osdu:wks:reference-data--CoordinateReferenceSystem:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
+    # PumlHelper.create_legend()
+    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Organisation:1.1.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Field:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--BHARun:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--WellLog:1.2.0').save_puml()
