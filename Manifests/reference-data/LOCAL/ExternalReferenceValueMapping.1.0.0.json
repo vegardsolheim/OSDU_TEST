@@ -1,0 +1,612 @@
+{
+  "kind": "osdu:wks:Manifest:1.0.0",
+  "ReferenceData": [
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.OpsEnvironment.Onshore",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.OpsEnvironment.Onshore",
+        "NameAlias": [
+          {
+            "AliasName": "ON"
+          },
+          {
+            "AliasName": "on"
+          },
+          {
+            "AliasName": "On"
+          },
+          {
+            "AliasName": "ONSHORE"
+          },
+          {
+            "AliasName": "onshore"
+          },
+          {
+            "AliasName": "Onshore"
+          }
+        ],
+        "Code": "EDS.Global.OpsEnvironment.Onshore",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.OpsEnvironment.Offshore",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.OpsEnvironment.Offshore",
+        "NameAlias": [
+          {
+            "AliasName": "OFF"
+          },
+          {
+            "AliasName": "off"
+          },
+          {
+            "AliasName": "Off"
+          },
+          {
+            "AliasName": "OFFSHORE"
+          },
+          {
+            "AliasName": "offshore"
+          },
+          {
+            "AliasName": "Offshore"
+          }
+        ],
+        "Code": "EDS.Global.OpsEnvironment.Offshore",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.ON",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.ON",
+        "Code": "EDS.Global.ON",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.on",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.on",
+        "Code": "EDS.Global.on",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.ONSHORE",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.ONSHORE",
+        "Code": "EDS.Global.ONSHORE",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.onshore",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.onshore",
+        "Code": "EDS.Global.onshore",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Off",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Off",
+        "Code": "EDS.Global.Off",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.OFFSHORE",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.OFFSHORE",
+        "Code": "EDS.Global.OFFSHORE",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.OFF",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.OFF",
+        "Code": "EDS.Global.OFF",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Offshore",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Offshore",
+        "Code": "EDS.Global.Offshore",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.SpudDate",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.SpudDate",
+        "Code": "EDS.Global.SpudDate",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Spuddet",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Spuddet",
+        "Code": "EDS.Global.Spuddet",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.TDR",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.TDR",
+        "Code": "EDS.Global.TDR",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--FacilityEventType:TDReached:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Added",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Added",
+        "Code": "EDS.Global.Added",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Created",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Created",
+        "Code": "EDS.Global.Created",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Global.Wells",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Global.Wells",
+        "Code": "EDS.Global.Wells",
+        "NamespaceID": "EDS",
+        "HasGlobalScope": true,
+        "MapStateID": "identical",
+        "SimpleMap": {
+          "PropertyValue": "{{NAMESPACE}}:reference-data--FacilityType:Well:"
+        },
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ExternalReferenceValueMapping:EDS.Wellbore.Status.GAS-IDLE",
+      "kind": "osdu:wks:reference-data--ExternalReferenceValueMapping:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "EDS.Wellbore.Status.GAS-IDLE",
+        "Code": "EDS.Wellbore.Status.GAS-IDLE",
+        "NamespaceID": "EDS",
+        "MapStateID": "identical",
+        "ComplexMappings": [
+          {
+            "PropertyName": "data.ConditionID",
+            "PropertyValue": "{{NAMESPACE}}:reference-data--WellCondition:Inactive.Idle:",
+            "TargetKind": "osdu:wks:master-data--Wellbore:"
+          },
+          {
+            "PropertyName": "data.LifecyclePhaseID",
+            "PropertyValue": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
+            "TargetKind": "osdu:wks:master-data--Wellbore:"
+          },
+          {
+            "PropertyName": "data.FluidDirectionID",
+            "PropertyValue": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
+            "TargetKind": "osdu:wks:master-data--Wellbore:"
+          },
+          {
+            "PropertyName": "data.PrimaryProductTypeID",
+            "PropertyValue": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
+            "TargetKind": "osdu:wks:master-data--Wellbore:"
+          },
+          {
+            "PropertyName": "data.RoleID",
+            "PropertyValue": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
+            "TargetKind": "osdu:wks:master-data--Wellbore:"
+          }
+        ],
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 5c4c21eb.",
+        "CommitDate": "2022-10-14T12:06:41+02:00"
+      }
+    }
+  ]
+}
