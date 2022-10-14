@@ -13576,7 +13576,7 @@
         "Name": "BakerHughesInteq:ANI",
         "NameAlias": [
           {
-            "AliasName": "ANI\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "ANI",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -13618,7 +13618,7 @@
         "Name": "BakerHughesInteq:ANIA",
         "NameAlias": [
           {
-            "AliasName": "ANIA\u00a0\u00a0\u00a0",
+            "AliasName": "ANIA",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -13660,7 +13660,7 @@
         "Name": "BakerHughesInteq:ANISTI",
         "NameAlias": [
           {
-            "AliasName": "ANISTI\u00a0",
+            "AliasName": "ANISTI",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -25480,7 +25480,7 @@
         "Name": "BakerHughesInteq:AZSH",
         "NameAlias": [
           {
-            "AliasName": "AZSH\u00a0\u00a0\u00a0",
+            "AliasName": "AZSH",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -28483,7 +28483,7 @@
         "Name": "BakerHughesInteq:BIOTX",
         "NameAlias": [
           {
-            "AliasName": "BIOTX\u00a0\u00a0",
+            "AliasName": "BIOTX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -28525,7 +28525,7 @@
         "Name": "BakerHughesInteq:BIOTY",
         "NameAlias": [
           {
-            "AliasName": "BIOTY\u00a0\u00a0",
+            "AliasName": "BIOTY",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -29358,7 +29358,7 @@
         "Name": "BakerHughesInteq:BMODD",
         "NameAlias": [
           {
-            "AliasName": "BMODD\u00a0\u00a0",
+            "AliasName": "BMODD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -30594,7 +30594,7 @@
         "Name": "BakerHughesInteq:BRIT",
         "NameAlias": [
           {
-            "AliasName": "BRIT\u00a0\u00a0\u00a0",
+            "AliasName": "BRIT",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -32488,7 +32488,7 @@
         "Name": "BakerHughesInteq:C11",
         "NameAlias": [
           {
-            "AliasName": "C11\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C11",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -32577,7 +32577,7 @@
         "Name": "BakerHughesInteq:C12",
         "NameAlias": [
           {
-            "AliasName": "C12\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C12",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -32755,7 +32755,7 @@
         "Name": "BakerHughesInteq:C13:2",
         "NameAlias": [
           {
-            "AliasName": "C13\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C13",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33079,7 +33079,7 @@
         "Name": "BakerHughesInteq:C22",
         "NameAlias": [
           {
-            "AliasName": "C22\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C22",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33121,7 +33121,7 @@
         "Name": "BakerHughesInteq:C23",
         "NameAlias": [
           {
-            "AliasName": "C23\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C23",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33346,7 +33346,7 @@
         "Name": "BakerHughesInteq:C33",
         "NameAlias": [
           {
-            "AliasName": "C33\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C33",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33482,7 +33482,7 @@
         "Name": "BakerHughesInteq:C44",
         "NameAlias": [
           {
-            "AliasName": "C44\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C44",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33618,7 +33618,7 @@
         "Name": "BakerHughesInteq:C55",
         "NameAlias": [
           {
-            "AliasName": "C55\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C55",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -33801,7 +33801,7 @@
         "Name": "BakerHughesInteq:C66",
         "NameAlias": [
           {
-            "AliasName": "C66\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "C66",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -44041,7 +44041,7 @@
         "Name": "BakerHughesInteq:CMBCRS",
         "NameAlias": [
           {
-            "AliasName": "CMBCRS\u00a0",
+            "AliasName": "CMBCRS",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -44083,7 +44083,7 @@
         "Name": "BakerHughesInteq:CMBCX",
         "NameAlias": [
           {
-            "AliasName": "CMBCX\u00a0\u00a0",
+            "AliasName": "CMBCX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -44125,7 +44125,7 @@
         "Name": "BakerHughesInteq:CMBSRS",
         "NameAlias": [
           {
-            "AliasName": "CMBSRS\u00a0",
+            "AliasName": "CMBSRS",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -49142,7 +49142,7 @@
         "Name": "BakerHughesInteq:CPKCR",
         "NameAlias": [
           {
-            "AliasName": "CPKCR\u00a0\u00a0",
+            "AliasName": "CPKCR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -49184,7 +49184,7 @@
         "Name": "BakerHughesInteq:CPKCX",
         "NameAlias": [
           {
-            "AliasName": "CPKCX\u00a0\u00a0",
+            "AliasName": "CPKCX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -49226,7 +49226,7 @@
         "Name": "BakerHughesInteq:CPKSR",
         "NameAlias": [
           {
-            "AliasName": "CPKSR\u00a0\u00a0",
+            "AliasName": "CPKSR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -61329,7 +61329,7 @@
         "Name": "BakerHughesInteq:DEVXE:2",
         "NameAlias": [
           {
-            "AliasName": "DEVXE\u00a0\u00a0",
+            "AliasName": "DEVXE",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -67291,7 +67291,7 @@
         "Name": "BakerHughesInteq:DP",
         "NameAlias": [
           {
-            "AliasName": "DP\u00a0\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "DP",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -70341,7 +70341,7 @@
         "Name": "BakerHughesInteq:DTCR:2",
         "NameAlias": [
           {
-            "AliasName": "DTCR\u00a0\u00a0\u00a0",
+            "AliasName": "DTCR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -70509,7 +70509,7 @@
         "Name": "BakerHughesInteq:DTCX:2",
         "NameAlias": [
           {
-            "AliasName": "DTCX\u00a0\u00a0\u00a0",
+            "AliasName": "DTCX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -71498,7 +71498,7 @@
         "Name": "BakerHughesInteq:DTSF",
         "NameAlias": [
           {
-            "AliasName": "DTSF\u00a0\u00a0\u00a0",
+            "AliasName": "DTSF",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -71540,7 +71540,7 @@
         "Name": "BakerHughesInteq:DTSH",
         "NameAlias": [
           {
-            "AliasName": "DTSH\u00a0\u00a0\u00a0",
+            "AliasName": "DTSH",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -71624,7 +71624,7 @@
         "Name": "BakerHughesInteq:DTSS",
         "NameAlias": [
           {
-            "AliasName": "DTSS\u00a0\u00a0\u00a0",
+            "AliasName": "DTSS",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -71713,7 +71713,7 @@
         "Name": "BakerHughesInteq:DTST0",
         "NameAlias": [
           {
-            "AliasName": "DTST0\u00a0\u00a0",
+            "AliasName": "DTST0",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -71802,7 +71802,7 @@
         "Name": "BakerHughesInteq:DTSV",
         "NameAlias": [
           {
-            "AliasName": "DTSV\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "DTSV",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -72623,7 +72623,7 @@
         "Name": "BakerHughesInteq:DWVTR",
         "NameAlias": [
           {
-            "AliasName": "DWVTR\u00a0\u00a0",
+            "AliasName": "DWVTR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74192,7 +74192,7 @@
         "Name": "BakerHughesInteq:EMODD",
         "NameAlias": [
           {
-            "AliasName": "EMODD\u00a0\u00a0",
+            "AliasName": "EMODD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74234,7 +74234,7 @@
         "Name": "BakerHughesInteq:EMODX",
         "NameAlias": [
           {
-            "AliasName": "EMODX\u00a0\u00a0",
+            "AliasName": "EMODX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74276,7 +74276,7 @@
         "Name": "BakerHughesInteq:EMODY",
         "NameAlias": [
           {
-            "AliasName": "EMODY\u00a0\u00a0",
+            "AliasName": "EMODY",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74318,7 +74318,7 @@
         "Name": "BakerHughesInteq:EMODZ",
         "NameAlias": [
           {
-            "AliasName": "EMODZ\u00a0\u00a0",
+            "AliasName": "EMODZ",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74654,7 +74654,7 @@
         "Name": "BakerHughesInteq:EPSILX",
         "NameAlias": [
           {
-            "AliasName": "EPSILX\u00a0",
+            "AliasName": "EPSILX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -74696,7 +74696,7 @@
         "Name": "BakerHughesInteq:EPSILY",
         "NameAlias": [
           {
-            "AliasName": "EPSILY\u00a0",
+            "AliasName": "EPSILY",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -77491,7 +77491,7 @@
         "Name": "BakerHughesInteq:FACR",
         "NameAlias": [
           {
-            "AliasName": "FACR\u00a0\u00a0\u00a0",
+            "AliasName": "FACR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -101658,7 +101658,7 @@
         "Name": "BakerHughesInteq:FPG",
         "NameAlias": [
           {
-            "AliasName": "FPG\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "FPG",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -106354,7 +106354,7 @@
         "Name": "BakerHughesInteq:GMOD",
         "NameAlias": [
           {
-            "AliasName": "GMOD\u00a0\u00a0\u00a0",
+            "AliasName": "GMOD",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -106396,7 +106396,7 @@
         "Name": "BakerHughesInteq:GMODYX",
         "NameAlias": [
           {
-            "AliasName": "GMODYX\u00a0",
+            "AliasName": "GMODYX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -106438,7 +106438,7 @@
         "Name": "BakerHughesInteq:GMODZX",
         "NameAlias": [
           {
-            "AliasName": "GMODZX\u00a0",
+            "AliasName": "GMODZX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -113011,7 +113011,7 @@
         "Name": "BakerHughesInteq:HARDHX",
         "NameAlias": [
           {
-            "AliasName": "HARDHX\u00a0",
+            "AliasName": "HARDHX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -147512,7 +147512,7 @@
         "Name": "BakerHughesInteq:OBG",
         "NameAlias": [
           {
-            "AliasName": "OBG\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "OBG",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -167056,7 +167056,7 @@
         "Name": "BakerHughesInteq:PPG",
         "NameAlias": [
           {
-            "AliasName": "PPG\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "PPG",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -175478,7 +175478,7 @@
         "Name": "BakerHughesInteq:QCCR",
         "NameAlias": [
           {
-            "AliasName": "QCCR\u00a0\u00a0\u00a0",
+            "AliasName": "QCCR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -175520,7 +175520,7 @@
         "Name": "BakerHughesInteq:QCCX",
         "NameAlias": [
           {
-            "AliasName": "QCCX\u00a0\u00a0\u00a0",
+            "AliasName": "QCCX",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -177376,7 +177376,7 @@
         "Name": "BakerHughesInteq:QCSR",
         "NameAlias": [
           {
-            "AliasName": "QCSR\u00a0\u00a0\u00a0",
+            "AliasName": "QCSR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -216695,7 +216695,7 @@
         "Name": "BakerHughesInteq:SACR",
         "NameAlias": [
           {
-            "AliasName": "SACR\u00a0\u00a0\u00a0",
+            "AliasName": "SACR",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -218497,7 +218497,7 @@
         "Name": "BakerHughesInteq:SCRA",
         "NameAlias": [
           {
-            "AliasName": "SCRA \u00a0\u00a0",
+            "AliasName": "SCRA",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -226434,7 +226434,7 @@
         "Name": "BakerHughesInteq:SHXG:1",
         "NameAlias": [
           {
-            "AliasName": "SHXG\u00a0\u00a0\u00a0",
+            "AliasName": "SHXG",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -226476,7 +226476,7 @@
         "Name": "BakerHughesInteq:SHXG:2",
         "NameAlias": [
           {
-            "AliasName": "SHXG\u00a0\u00a0\u00a0",
+            "AliasName": "SHXG",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -254633,7 +254633,7 @@
         "Name": "BakerHughesInteq:TEN:2",
         "NameAlias": [
           {
-            "AliasName": "TEN\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "TEN",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -266307,7 +266307,7 @@
         "Name": "BakerHughesInteq:TSGN",
         "NameAlias": [
           {
-            "AliasName": "TSGN\u00a0\u00a0\u00a0",
+            "AliasName": "TSGN",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -266475,7 +266475,7 @@
         "Name": "BakerHughesInteq:TSST",
         "NameAlias": [
           {
-            "AliasName": "TSST\u00a0\u00a0\u00a0",
+            "AliasName": "TSST",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -266606,7 +266606,7 @@
         "Name": "BakerHughesInteq:TSWV",
         "NameAlias": [
           {
-            "AliasName": "TSWV\u00a0\u00a0\u00a0",
+            "AliasName": "TSWV",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -266648,7 +266648,7 @@
         "Name": "BakerHughesInteq:TSWVF",
         "NameAlias": [
           {
-            "AliasName": "TSWVF\u00a0\u00a0",
+            "AliasName": "TSWVF",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -268295,7 +268295,7 @@
         "Name": "BakerHughesInteq:TTST:2",
         "NameAlias": [
           {
-            "AliasName": "TTST \u00a0\u00a0",
+            "AliasName": "TTST",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -275056,7 +275056,7 @@
         "Name": "BakerHughesInteq:UCS",
         "NameAlias": [
           {
-            "AliasName": "UCS\u00a0\u00a0\u00a0\u00a0",
+            "AliasName": "UCS",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -275098,7 +275098,7 @@
         "Name": "BakerHughesInteq:UCSL1X",
         "NameAlias": [
           {
-            "AliasName": "UCSL1X\u00a0",
+            "AliasName": "UCSL1X",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -275140,7 +275140,7 @@
         "Name": "BakerHughesInteq:UCSL1Y",
         "NameAlias": [
           {
-            "AliasName": "UCSL1Y\u00a0",
+            "AliasName": "UCSL1Y",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
@@ -275182,7 +275182,7 @@
         "Name": "BakerHughesInteq:UCSL1Z",
         "NameAlias": [
           {
-            "AliasName": "UCSL1Z\u00a0",
+            "AliasName": "UCSL1Z",
             "AliasNameTypeID": "{{NAMESPACE}}:reference-data--AliasNameType:IndustryCode:",
             "DefinitionOrganisationID": "{{NAMESPACE}}:reference-data--StandardsOrganisation:BakerHughesInteq:"
           }
