@@ -45,12 +45,13 @@
         "Code": "EDS.Global.OpsEnvironment.Onshore",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global.OpsEnvironment",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -97,12 +98,13 @@
         "Code": "EDS.Global.OpsEnvironment.Offshore",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global.OpsEnvironment",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -129,12 +131,13 @@
         "Code": "EDS.Global.ON",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -161,12 +164,13 @@
         "Code": "EDS.Global.on",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -193,12 +197,13 @@
         "Code": "EDS.Global.ONSHORE",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -225,12 +230,13 @@
         "Code": "EDS.Global.onshore",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Onshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -257,12 +263,13 @@
         "Code": "EDS.Global.Off",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -289,12 +296,13 @@
         "Code": "EDS.Global.OFFSHORE",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -321,12 +329,13 @@
         "Code": "EDS.Global.OFF",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -353,12 +362,13 @@
         "Code": "EDS.Global.Offshore",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--OperatingEnvironment:Offshore:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -385,12 +395,13 @@
         "Code": "EDS.Global.SpudDate",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -417,12 +428,13 @@
         "Code": "EDS.Global.Spuddet",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:Spud:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -449,12 +461,13 @@
         "Code": "EDS.Global.TDR",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityEventType:TDReached:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -481,12 +494,13 @@
         "Code": "EDS.Global.Added",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -513,12 +527,13 @@
         "Code": "EDS.Global.Created",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--ResourceCurationStatus:CREATED:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -545,12 +560,13 @@
         "Code": "EDS.Global.Wells",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
         "HasGlobalScope": true,
+        "Scope": "Global",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "SimpleMap": {
           "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityType:Well:"
         },
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA cc92e1b8.",
+        "CommitDate": "2022-10-14T15:41:06+02:00"
       }
     },
     {
@@ -576,36 +592,37 @@
         "Name": "EDS.Wellbore.Status.GAS-IDLE",
         "Code": "EDS.Wellbore.Status.GAS-IDLE",
         "NamespaceID": "{{NAMESPACE}}:reference-data--ExternalCatalogNamespace:EDS:",
+        "Scope": "Wellbore.Status",
         "MapStateID": "{{NAMESPACE}}:reference-data--CatalogMapStateType:identical:",
         "ComplexMappings": [
           {
             "PropertyName": "data.ConditionID",
             "ReferenceValueID": "{{NAMESPACE}}:reference-data--WellCondition:Inactive.Idle:",
-            "TargetKind": "osdu:wks:master-data--Wellbore:"
+            "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           },
           {
             "PropertyName": "data.LifecyclePhaseID",
             "ReferenceValueID": "{{NAMESPACE}}:reference-data--FacilityStateType:Operating:",
-            "TargetKind": "osdu:wks:master-data--Wellbore:"
+            "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           },
           {
             "PropertyName": "data.FluidDirectionID",
             "ReferenceValueID": "{{NAMESPACE}}:reference-data--WellFluidDirection:Outflow:",
-            "TargetKind": "osdu:wks:master-data--Wellbore:"
+            "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           },
           {
             "PropertyName": "data.PrimaryProductTypeID",
             "ReferenceValueID": "{{NAMESPACE}}:reference-data--WellProductType:Gas:",
-            "TargetKind": "osdu:wks:master-data--Wellbore:"
+            "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           },
           {
             "PropertyName": "data.RoleID",
             "ReferenceValueID": "{{NAMESPACE}}:reference-data--WellRole:Produce:",
-            "TargetKind": "osdu:wks:master-data--Wellbore:"
+            "TargetKind": "osdu:wks:master-data--Wellbore:1.1."
           }
         ],
-        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA d0f57874.",
-        "CommitDate": "2022-10-14T13:53:13+02:00"
+        "Source": "Workbook Authoring/ExternalReferenceValueMapping.1.0.0.xlsx; commit SHA 31fa9aaf.",
+        "CommitDate": "2022-10-14T17:16:48+02:00"
       }
     }
   ]
