@@ -24,7 +24,7 @@
         "Name": "Biomass Estimation",
         "NameAlias": [
           {
-            "AliasName": "Biomass "
+            "AliasName": "Biomass"
           }
         ],
         "Description": "Biomass estimation",
@@ -321,7 +321,7 @@
         "Name": "Wellbore Casing Failure",
         "NameAlias": [
           {
-            "AliasName": "Wellbore-Casing "
+            "AliasName": "Wellbore-Casing"
           }
         ],
         "Description": "Wellbore Casing Failure",
