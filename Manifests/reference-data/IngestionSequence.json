@@ -342,6 +342,12 @@
     "LastCommitDate": "2022-02-05T15:50:17+01:00"
   },
   {
+    "kind": "reference-data--ExternalReferenceValueMapping:1.0.0",
+    "Key": "ExternalReferenceValueMapping.1.0.0",
+    "FileName": "Manifests/reference-data/LOCAL/ExternalReferenceValueMapping.1.0.0.json",
+    "LastCommitDate": "2022-10-14T13:53:13+02:00"
+  },
+  {
     "kind": "reference-data--ExternalUnitQuantity:1.0.0",
     "Key": "ExternalUnitQuantity.1.0.0",
     "FileName": "Manifests/reference-data/LOCAL/ExternalUnitQuantity.1.0.0.json",
