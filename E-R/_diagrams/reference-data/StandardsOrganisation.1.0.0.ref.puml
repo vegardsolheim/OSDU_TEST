@@ -151,6 +151,7 @@ DrillingReasonType  →  NameAlias[].DefinitionOrganisationID
 EncodingFormatType  →  NameAlias[].DefinitionOrganisationID
 ExistenceKind  →  NameAlias[].DefinitionOrganisationID
 ExternalCatalogNamespace  →  NameAlias[].DefinitionOrganisationID
+ExternalReferenceValueMapping  →  NameAlias[].DefinitionOrganisationID
 ExternalUnitOfMeasure  →  NameAlias[].DefinitionOrganisationID
 ExternalUnitQuantity  →  NameAlias[].DefinitionOrganisationID
 FacetRole  →  NameAlias[].DefinitionOrganisationID

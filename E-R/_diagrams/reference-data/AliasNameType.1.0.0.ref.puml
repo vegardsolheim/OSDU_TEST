@@ -151,6 +151,7 @@ DrillingReasonType  →  NameAlias[].AliasNameTypeID
 EncodingFormatType  →  NameAlias[].AliasNameTypeID
 ExistenceKind  →  NameAlias[].AliasNameTypeID
 ExternalCatalogNamespace  →  NameAlias[].AliasNameTypeID
+ExternalReferenceValueMapping  →  NameAlias[].AliasNameTypeID
 ExternalUnitOfMeasure  →  NameAlias[].AliasNameTypeID
 ExternalUnitQuantity  →  NameAlias[].AliasNameTypeID
 FacetRole  →  NameAlias[].AliasNameTypeID
