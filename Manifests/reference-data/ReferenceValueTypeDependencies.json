@@ -48,6 +48,7 @@
     "ActivityOutcomeDetail.1.0.0",
     "ActivityStatus.1.0.0",
     "ActivityType.1.0.0",
+    "AdditiveRole.1.0.0",
     "AdditiveType.1.0.1",
     "AgreementType.1.0.0",
     "AnisotropyType.1.0.0",
@@ -222,8 +223,6 @@
     "SatelliteMission.1.0.0",
     "SaturationMethodType.1.0.0",
     "SchemaFormatType.1.0.0",
-    "SchemaUpgradeSpecification.1.0.0",
-    "SchemaUpgradeChain.1.0.0",
     "SectionType.1.0.0",
     "SecuritySchemeType.1.0.0",
     "SeismicAcquisitionType.1.0.0",
@@ -298,8 +297,7 @@
     "WellheadConnection.1.0.0",
     "WordFormatType.1.0.0",
     "WorkflowPersonaType.1.0.0",
-    "WorkflowUsageType.1.0.0",
-    "ReferenceValueUpgradeLookUp.1.0.0"
+    "WorkflowUsageType.1.0.0"
   ],
   "ManifestsToBeInternallyOrdered": [
     "ANT_ANTC_SO",

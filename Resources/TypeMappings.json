@@ -1,4 +1,12 @@
 {
+  "Additive Role": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AdditiveRole"
+  },
+  "Additive Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "AdditiveType"
+  },
   "Agreement Type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "AgreementType"
@@ -134,6 +142,10 @@
   "Quality Data Rule Set": {
     "AliasName": "PPDM List Name",
     "OSDU": "DataRuleDimensionType"
+  },
+  "R_ADDITIVE_TYPE": {
+    "AliasName": "PPDM Table Name",
+    "OSDU": "AdditiveType"
   },
   "R_BA_TYPE": {
     "AliasName": "PPDM Table Name",
