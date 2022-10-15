@@ -136,6 +136,7 @@ Describes the physical structures for a borehole
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreArchitectureID | one |  |
+| Referred to by | [PlannedCementJob.1.1.0](PlannedCementJob.1.1.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreArchitectureID | many (as array) |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |  |
  

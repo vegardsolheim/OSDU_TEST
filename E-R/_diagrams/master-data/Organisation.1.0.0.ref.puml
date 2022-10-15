@@ -152,6 +152,7 @@ ActivityOutcome  →  NameAlias[].DefinitionOrganisationID
 ActivityOutcomeDetail  →  NameAlias[].DefinitionOrganisationID
 ActivityStatus  →  NameAlias[].DefinitionOrganisationID
 ActivityType  →  NameAlias[].DefinitionOrganisationID
+AdditiveRole  →  NameAlias[].DefinitionOrganisationID
 AdditiveType  →  NameAlias[].DefinitionOrganisationID
 AgreementType  →  NameAlias[].DefinitionOrganisationID
 AliasNameType  →  NameAlias[].DefinitionOrganisationID

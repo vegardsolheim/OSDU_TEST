@@ -67,6 +67,7 @@ IsolatedInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 OperationsReport  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 PerforationInterval  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 PerforationJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
+PlannedCementJob  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 Reservoir  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 ReservoirSegment  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
 RockSample  →  SpatialLocation.AsIngestedCoordinates.VerticalUnitID
