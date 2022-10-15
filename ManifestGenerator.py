@@ -820,14 +820,19 @@ class PPDMWorkbook(object):
 
     def __post_process_table(self, table: list):
         for record in table:
+            dsc = record.get(Constants.DESCRIPTION, '')
             if superseded := record.get(Constants.CHANGE_LOG, {}).get(Constants.SYS_SUPERSEDED_BY):
-                for replacement in table:
-                    if superseded in [replacement.get(Constants.NAME), replacement.get(Constants.CODE)]:
-                        code = replacement.get(Constants.CODE)
-                        if dsc := record.get(Constants.DESCRIPTION):
+                if ':' in superseded:
+                    name = superseded.split(':', maxsplit=1)[-1]
+                    record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{superseded}" with ' \
+                                                    f'Name="{name}" instead. {dsc}'
+                else:
+                    for replacement in table:
+                        if superseded in [replacement.get(Constants.NAME), replacement.get(Constants.CODE)]:
+                            code = replacement.get(Constants.CODE)
                             record[Constants.DESCRIPTION] = f'DEPRECATED: Please use Code="{code}" with ' \
                                                             f'Name="{superseded}" instead. {dsc}'
-                        break  # let's stop here, assuming that the non-deprecated values are at the top of the table
+                            break  # stop here, assuming that the non-deprecated values are at the top of the table
 
     def __add_record(self, row: tuple, table: list):
         record = {}
