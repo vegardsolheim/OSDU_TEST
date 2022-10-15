@@ -200,7 +200,7 @@ class Constants(object):
     def add_type_mapping(mapping: dict):
         path = os.path.join(Constants.ROOT, Constants.RESOURCES, Constants.TYPE_MAPPINGS_PATH)
         mappings = Constants.load_json(path) if os.path.exists(path) else {}
-        for key, value in mapping.items():
+        for key in mapping:
             if key != 'No PPDM Table':
                 Constants.__merge_one_mapping_into_mappings(mapping, mappings)
         Constants.save_json(path, mappings, sort_keys=True)
@@ -426,7 +426,7 @@ class OrderManifestForReferentialIntegrity(object):
 
     @staticmethod
     def __get_all_relationship_ids(data: dict, types_to_watch: re.Pattern, all_relationships: list):
-        for key, value in data.items():
+        for value in data.values():
             OrderManifestForReferentialIntegrity.__get_all_relationship_ids_any(value, types_to_watch,
                                                                                 all_relationships)
 
@@ -1717,13 +1717,19 @@ class ManifestGenerator(object):
     def __extract_array_elements(value: Union[str, int, float]) -> list:
         if isinstance(value, (int, float)):
             return [value]
-        if not value.startswith('[') or not value.endswith(']'):
-            return value.split(Constants.ARRAY_LIST_SEPARATOR)
-        try:
-            return json.loads(value)
-        except json.decoder.JSONDecodeError as e:
-            Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
-            return []
+        trimmed = value.strip()
+        if trimmed.startswith('[') and trimmed.endswith(']') or trimmed.startswith('{') and trimmed.endswith('}'):
+            # json array or dictionary
+            try:
+                return json.loads(value)
+            except json.decoder.JSONDecodeError as e:
+                Logger.log_error_or_warning(f'Error: JSON format error in:\n"{value}"\n{str(e)}')
+                return []
+        else:
+            parts = trimmed.split(Constants.ARRAY_LIST_SEPARATOR)
+            for i in range(len(parts)):
+                parts[i] = parts[i].strip()
+            return parts
 
     @staticmethod
     def __create_manifest_record(entity: str, identity: str, data: dict, path: str, sha: str) -> dict:
@@ -1797,24 +1803,25 @@ class ManifestGenerator(object):
         return value
 
     def report(self):
-        strike = '~~'
         url_lookup = Constants.get_url_mappings()
         tbl = '|{}|'
         print('Updating the report...')
         lcd = self.last_commit_date.astimezone(pytz.UTC).isoformat()
         r_p = self.__get_relative_path(os.path.abspath(self.ingestion_seq_path))
         lines = ['# List of Reference Value Workbooks and Manifests', '', '',
-                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. '
+                 'Please use the arrow keys on your keyboard or the scrollbar below the table to scroll horizontally. ' 
                  'Some columns may not fit on the screen.', '',
-                 'There are some interdependencies between different reference value types, which require a specific '
-                 'manifest processing/loading sequence. This sequence is published in ' +
-                 Constants.ARROW_LINK.format(Constants.INGESTION, r_p) + '.', ' ',
+                 f'There are some interdependencies between different reference value types, which require a specific '
+                 f'manifest processing/loading sequence. This sequence is published in '
+                 f'{Constants.ARROW_LINK.format(Constants.INGESTION, r_p)}.', ' ',
                  f'**Youngest commit date for all manifests: {lcd} UTC**', ' ']
+
         header = ['Reference Value Type (Schema Version)', 'Governance Model', 'Source Folder', 'Value Count',
                   'Commit SHA', 'Status', 'Workbook', 'Manifest<br>[Sequence No.]', 'Last Commit Date (UTC)']
         lines.extend((tbl.format('|'.join(header)), tbl.format('|'.join('-----' for _ in range(len(header))))))
 
         sorted_keys = sorted(self.data.keys())
+        strike = '~~'
         for key in sorted_keys:
             if key in Constants.EXCLUDED_WORKBOOKS:
                 continue
