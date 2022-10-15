@@ -552,10 +552,7 @@ class TypeCatalog(object):
 
     @property
     def reference_type_names(self) -> list[str]:
-        result = []
-        for kind in self.__types.keys():
-            result.append(kind.split(':')[0].split(Constants.GROUP_TYPE_SEPARATOR)[-1])
-        return result
+        return [kind.split(':')[0].split(Constants.GROUP_TYPE_SEPARATOR)[-1] for kind in self.__types.keys()]
 
     def governance_model(self, kind: str) -> str:
         if Constants.OSDU_CRS_CT_CATALOG_XLS.replace('.xlsx', '') in kind:
@@ -2272,5 +2269,4 @@ class GitScanner(object):
 
 
 if __name__ == '__main__':
-    # MigrationResources()
-    ManifestGenerator()
+    mg = ManifestGenerator()
