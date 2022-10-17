@@ -270,22 +270,33 @@ class ReferenceValueUsage(object):
             for relation in relations:
                 if kind == '':
                     kind = dep.get(Constants.SYS_KIND)
-                name = relation.get(Constants.NAME)
+                name = relation.get(Constants.NAME, '')
                 typ = relation.get(Constants.TYPE)
                 if typ == 'relation' and \
                         relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
                         relation.get('targetEntity', '') == reference_data_type and kind and name:
                     usages = all_references.get(kind, [])
-                    value = f'{prefix}.{name}'
+                    value = self.__composite_name(prefix, name)
                     if value not in usages:
                         usages.append(value)
                     all_references[kind] = usages
                 elif typ == 'composition':
-                    n_prefix = prefix if (
-                            name in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF] or name is None) \
-                        else f'{prefix}.{name}'
+                    n_prefix = self.__composite_name(prefix, name)
                     self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix, relation,
                                                             all_references)
+
+    @staticmethod
+    def __composite_name(prefix: str, name: str) -> str:
+        result = []
+        for part in [prefix, name]:
+            if part:
+                for one in [Constants.ALL_OF, Constants.ONE_OF, Constants.ANY_OF]:
+                    if one in part:
+                        part = part.replace(one, '').replace('..', '.')
+                        part = part[:-1] if part.endswith('.') else part
+            if part:
+                result.append(part)
+        return '.'.join(result)
 
     def __recursive_find_composition_usage(self, kind: str, reference_data_type: str, prefix: str,
                                            relation: dict, all_references: dict):

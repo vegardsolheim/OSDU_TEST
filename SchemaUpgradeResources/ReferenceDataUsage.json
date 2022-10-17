@@ -2506,13 +2506,13 @@
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
       "data.DefaultVerticalCRSID",
-      "data.VerticalMeasurements[].allOf.VerticalCRSID"
+      "data.VerticalMeasurements[].VerticalCRSID"
     ],
     "osdu:wks:master-data--Well:1.1.0": [
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
       "data.DefaultVerticalCRSID",
-      "data.VerticalMeasurements[].allOf.VerticalCRSID"
+      "data.VerticalMeasurements[].VerticalCRSID"
     ],
     "osdu:wks:master-data--WellActivity:1.0.0": [
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -2532,7 +2532,7 @@
     "osdu:wks:master-data--Wellbore:1.0.0": [
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-      "data.VerticalMeasurements[].allOf.VerticalCRSID",
+      "data.VerticalMeasurements[].VerticalCRSID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
       "data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -2541,7 +2541,7 @@
     "osdu:wks:master-data--Wellbore:1.1.0": [
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-      "data.VerticalMeasurements[].allOf.VerticalCRSID",
+      "data.VerticalMeasurements[].VerticalCRSID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
       "data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -2550,7 +2550,7 @@
     "osdu:wks:master-data--Wellbore:1.1.1": [
       "data.SpatialLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.SpatialLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
-      "data.VerticalMeasurements[].allOf.VerticalCRSID",
+      "data.VerticalMeasurements[].VerticalCRSID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID",
       "data.GeographicBottomHoleLocation.AsIngestedCoordinates.CoordinateReferenceSystemID",
@@ -10557,12 +10557,12 @@
     ],
     "osdu:wks:master-data--Well:1.0.0": [
       "data.FacilitySpecifications[].UnitOfMeasureID",
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementUnitOfMeasureID"
+      "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID"
     ],
     "osdu:wks:master-data--Well:1.1.0": [
       "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
       "data.FacilitySpecifications[].UnitOfMeasureID",
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementUnitOfMeasureID"
+      "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID"
     ],
     "osdu:wks:master-data--WellActivity:1.0.0": [
       "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
@@ -10580,19 +10580,19 @@
     ],
     "osdu:wks:master-data--Wellbore:1.0.0": [
       "data.FacilitySpecifications[].UnitOfMeasureID",
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementUnitOfMeasureID"
+      "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.0": [
       "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
       "data.FacilitySpecifications[].UnitOfMeasureID",
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementUnitOfMeasureID",
+      "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID",
       "data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.1": [
       "data.SpatialLocation.AsIngestedCoordinates.VerticalUnitID",
       "data.FacilitySpecifications[].UnitOfMeasureID",
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementUnitOfMeasureID",
+      "data.VerticalMeasurements[].VerticalMeasurementUnitOfMeasureID",
       "data.ProjectedBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID",
       "data.GeographicBottomHoleLocation.AsIngestedCoordinates.VerticalUnitID"
     ],
@@ -10761,8 +10761,6 @@
       "data.AvailableMarkerProperties[].MarkerPropertyUnitID"
     ],
     "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": [
-      "data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID",
-      "data.SpatialArea.AsIngestedCoordinates.VerticalUnitID",
       "data.VerticalMeasurement.VerticalMeasurementUnitOfMeasureID",
       "data.AvailableMarkerProperties[].MarkerPropertyUnitID"
     ],
@@ -10884,22 +10882,22 @@
       "data.VerticalMeasurement.VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--Well:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+      "data.VerticalMeasurements[].VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--Well:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+      "data.VerticalMeasurements[].VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--Wellbore:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+      "data.VerticalMeasurements[].VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+      "data.VerticalMeasurements[].VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.1": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+      "data.VerticalMeasurements[].VerticalMeasurementPathID"
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementPathID"
@@ -10972,22 +10970,22 @@
       "data.VerticalMeasurement.VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--Well:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementSourceID"
+      "data.VerticalMeasurements[].VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--Well:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementSourceID"
+      "data.VerticalMeasurements[].VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--Wellbore:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementSourceID"
+      "data.VerticalMeasurements[].VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementSourceID"
+      "data.VerticalMeasurements[].VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.1": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementSourceID"
+      "data.VerticalMeasurements[].VerticalMeasurementSourceID"
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementSourceID"
@@ -11060,22 +11058,22 @@
       "data.VerticalMeasurement.VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--Well:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+      "data.VerticalMeasurements[].VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--Well:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+      "data.VerticalMeasurements[].VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--Wellbore:1.0.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+      "data.VerticalMeasurements[].VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.0": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+      "data.VerticalMeasurements[].VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--Wellbore:1.1.1": [
-      "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+      "data.VerticalMeasurements[].VerticalMeasurementTypeID"
     ],
     "osdu:wks:master-data--WellboreOpening:1.0.0": [
       "data.VerticalMeasurement.VerticalMeasurementTypeID"
