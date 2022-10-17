@@ -55,22 +55,22 @@
             "data.VerticalMeasurement.VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--Well:1.0.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+            "data.VerticalMeasurements[].VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--Well:1.1.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+            "data.VerticalMeasurements[].VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
             "data.VerticalMeasurement.VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--Wellbore:1.0.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+            "data.VerticalMeasurements[].VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--Wellbore:1.1.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+            "data.VerticalMeasurements[].VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementPathID"
+            "data.VerticalMeasurements[].VerticalMeasurementPathID"
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             "data.VerticalMeasurement.VerticalMeasurementPathID"
@@ -120,8 +120,8 @@
             "data.VerticalMeasurement.VerticalMeasurementPathID"
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8a31df70.",
+        "CommitDate": "2022-10-17T11:42:59+02:00"
       }
     },
     {
@@ -433,22 +433,22 @@
             "data.VerticalMeasurement.VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--Well:1.0.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--Well:1.1.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
             "data.VerticalMeasurement.VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--Wellbore:1.0.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--Wellbore:1.1.0": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
-            "data.VerticalMeasurements[].allOf.VerticalMeasurementTypeID"
+            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
             "data.VerticalMeasurement.VerticalMeasurementTypeID"
@@ -534,8 +534,8 @@
             "data.VerticalMeasurement.VerticalMeasurementTypeID"
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8a31df70.",
+        "CommitDate": "2022-10-17T11:42:59+02:00"
       }
     },
     {
