@@ -51,14 +51,17 @@ class PumlHelper(object):
                   '   abstract class "Super Type" <<Abstraction>>',
                   '   class MasterDataEntity <<master-data>>',
                   '   class WorkProductComponent <<work-product-component>>',
-                  '   abstract class AbstractEntity <<abstract>>',
+                  '   abstract class AbstractEntity <<nested>>',
                   '   "Super Type" <|-- MasterDataEntity',
-                  '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
-                  '   WorkProductComponent *- "*" AbstractEntity : ' +
-                  'WorkProductComponent\\nis composed of many\\nAbstractEntities',
+                  '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\n'
+                  'AbstractEntity or nested object',
+                  '   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\n'
+                  'AbstractEntities or nested objects',
                   '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
                   '   class UnspecifiedEntity <<any-group-type>>',
                   '   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\\nto many',
+                  '   class Dataset <<dataset>>',
+                  '   WorkProductComponent --> "*" Dataset: Datasets[]\nArtefacts[]'
                   '   class ReferenceEntity << reference-data >>',
                   '   WorkProductComponent --> "1" ReferenceEntity: Named relationship\\nto one',
                   '}'] if add_legend else []
@@ -708,15 +711,3 @@ class SimpleErDiagram(object):
 
 if __name__ == '__main__':
     SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0').save_puml()
-    # SimpleErDiagram.related_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
-    # PumlHelper.create_legend()
-    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
-    # SimpleErDiagram.related_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
-    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
-    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Organisation:1.1.0').save_puml()
-    # SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
-    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
-    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Field:1.0.0').save_puml()
-    # SimpleErDiagram.related_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
-    # SimpleErDiagram.related_entities('osdu:wks:master-data--BHARun:1.0.0').save_puml()
-    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--WellLog:1.2.0').save_puml()
