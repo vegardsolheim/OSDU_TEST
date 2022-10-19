@@ -6,9 +6,9 @@ from Scripts.Utility import Utility
 
 class ReferenceValueExamples(object):
     INITIALIZED = False
-    EXAMPLE = dict()
-    UOM = dict()
-    UQ = dict()
+    EXAMPLE = {}
+    UOM = {}
+    UQ = {}
 
     def __init__(self):
         pass  # static
@@ -29,6 +29,9 @@ class ReferenceValueExamples(object):
             for item in values:
                 if item.get(Constants.SYS_DATA, {}).get('Code', '') == deterministic:
                     return ReferenceValueExamples.__treat_id(item)
+        for i, item in enumerate(values):
+            if not item.get(Constants.SYS_DATA, {}).get(Constants.INACTIVE_INDICATOR, False):
+                return ReferenceValueExamples.__treat_id(values[i])
         return ReferenceValueExamples.__treat_id(values[0])  # take the first
 
     @staticmethod
@@ -87,11 +90,11 @@ class ReferenceValueExamples(object):
     def __built_uq_references(et: str, item: dict, iid: str):
         if et == 'UnitQuantity':
             ReferenceValueExamples.EXAMPLE[et]['default'] = iid
-            dim = item.get(Constants.SYS_DATA, dict()).get('UnitDimension')
-            uqs = ReferenceValueExamples.UQ.get(dim, dict())
-            name = item.get(Constants.SYS_DATA, dict()).get('Name', 'Error')
+            dim = item.get(Constants.SYS_DATA, {}).get('UnitDimension')
+            uqs = ReferenceValueExamples.UQ.get(dim, {})
+            name = item.get(Constants.SYS_DATA, {}).get('Name', 'Error')
             if name not in uqs:
-                uqs[name] = item.get(Constants.SYS_DATA, dict()).get('BaseForConversion', 'Error')
+                uqs[name] = item.get(Constants.SYS_DATA, {}).get('BaseForConversion', 'Error')
             ReferenceValueExamples.UQ[dim] = uqs
 
     @staticmethod
@@ -100,11 +103,11 @@ class ReferenceValueExamples(object):
         for dim, uqs in ReferenceValueExamples.UQ.items():
             for uq, unit_code in uqs.items():
                 for item in items:
-                    code = item.get(Constants.SYS_DATA, dict()).get('Code')
+                    code = item.get(Constants.SYS_DATA, {}).get('Code')
                     if code == unit_code:
                         iid = item.get(Constants.SYS_ID).replace(Constants.MANIFEST_SRN_NAMESPACE,
                                                                  Constants.SRN_NAMESPACE_PREFIX)
-                        pr = item.get(Constants.SYS_DATA, dict()).get('PersistableReference')
+                        pr = item.get(Constants.SYS_DATA, {}).get('PersistableReference')
                         ReferenceValueExamples.UOM[uq] = {Constants.SYS_ID: iid,
                                                           'persistableReference': pr,
                                                           'name': code}

@@ -68,6 +68,7 @@ class Constants(object):
     SYS_DATA = 'data'
     SYS_LEGAL = 'legal'
     SYS_ACL = 'acl'
+    INACTIVE_INDICATOR = 'InactiveIndicator'
     GROUP_TYPES = [
         'master-data',
         'work-product',
