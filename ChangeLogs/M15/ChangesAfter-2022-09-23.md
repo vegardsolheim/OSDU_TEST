@@ -133,7 +133,7 @@
 |FreeWater|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:FreeWaterControl|
 |FreeWaterCtrl|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:FreeWaterControl|
 |FrictionReducing|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:FrictionReducer|
-|GasMigration|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AddditiveRole:GasMigration|
+|GasMigration|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:GasMigration|
 |GellingAgent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Gellant|
 |LightWeight|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:LightWeight|
 |LiquidExtender|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:LiquidExtender|
