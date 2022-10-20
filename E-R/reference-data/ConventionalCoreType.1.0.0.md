@@ -17,6 +17,33 @@ A reference value type for Conventional Cores.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ConventionalCoreType
+
+
+## Outgoing Relationships for ConventionalCoreType
+
+![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ConventionalCoreType Referenced by other Entities
+
+![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ConventionalCoreType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -120,33 +147,6 @@ A reference value type for Conventional Cores.
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ConventionalCoreType
-
-
-## Outgoing Relationships for ConventionalCoreType
-
-![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ConventionalCoreType Referenced by other Entities
-
-![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

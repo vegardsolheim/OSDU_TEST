@@ -14,6 +14,33 @@ An auto-generated placeholder schema representing dataset group-type records in 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericDataset
+
+
+## Outgoing Relationships for GenericDataset
+
+![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericDataset Referenced by other Entities
+
+![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GenericDataset System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -72,33 +99,6 @@ An auto-generated placeholder schema representing dataset group-type records in 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | Datasets[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GenericDataset
-
-
-## Outgoing Relationships for GenericDataset
-
-![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GenericDataset Referenced by other Entities
-
-![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

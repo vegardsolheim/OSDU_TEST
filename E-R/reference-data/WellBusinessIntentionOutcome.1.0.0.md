@@ -17,6 +17,33 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellBusinessIntentionOutcome
+
+
+## Outgoing Relationships for WellBusinessIntentionOutcome
+
+![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellBusinessIntentionOutcome Referenced by other Entities
+
+![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellBusinessIntentionOutcome System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
 | Referred to by | [Well.1.1.0](../master-data/Well.1.1.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | OutcomeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | OutcomeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellBusinessIntentionOutcome
-
-
-## Outgoing Relationships for WellBusinessIntentionOutcome
-
-![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellBusinessIntentionOutcome Referenced by other Entities
-
-![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

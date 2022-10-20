@@ -14,30 +14,8 @@ A record about the storage location of an item, e.g. a rock or fluid sample, sei
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AbstractStorageLocation Properties (Version 1.0.0)
- 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|StorageLocationDescription| |string|optional|Storage Location Description|The name of the location where the item is stored. It can be stored in more than one location over time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|StorageFacilityID &rarr; [StorageFacility](../master-data/StorageFacility.1.0.0.md)| |string|optional|Storage Facility Id|Identifies the warehouse in which the item is stored.|<code>^[\w\-\.]+:master-data\-\-StorageFacility:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StorageFacility](../master-data/StorageFacility.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|StorageOrganisationID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Storage Organisation Id|Identifies the organisation with which the item is stored.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|EffectiveDateTime| |string|optional|Effective Date Time|The date the item arrived at the storage location.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the item is  no longer stored in the given location.  If the item is still in this storage, the 'TerminationDateTime' is left absent.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|SampleIdentifier| |string|optional|Sample Identifier|The item (sample, tape)  identifier, for example a barcode, which identifies the item in the StorageFacility.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# AbstractStorageLocation.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractStorageLocation
+# E-R Diagrams AbstractStorageLocation
 
 
 ## Outgoing Relationships for AbstractStorageLocation
@@ -60,6 +38,28 @@ A record about the storage location of an item, e.g. a rock or fluid sample, sei
 
 ![Legend](../_diagrams/Legend.png)
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractStorageLocation Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|StorageLocationDescription| |string|optional|Storage Location Description|The name of the location where the item is stored. It can be stored in more than one location over time.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageFacilityID &rarr; [StorageFacility](../master-data/StorageFacility.1.0.0.md)| |string|optional|Storage Facility Id|Identifies the warehouse in which the item is stored.|<code>^[\w\-\.]+:master-data\-\-StorageFacility:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [StorageFacility](../master-data/StorageFacility.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|StorageOrganisationID &rarr; [Organisation](../master-data/Organisation.1.1.0.md)| |string|optional|Storage Organisation Id|Identifies the organisation with which the item is stored.|<code>^[\w\-\.]+:master-data\-\-Organisation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Organisation](../master-data/Organisation.1.1.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|EffectiveDateTime| |string|optional|Effective Date Time|The date the item arrived at the storage location.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|TerminationDateTime| |string|optional|Termination Date Time|The date and time at which the item is  no longer stored in the given location.  If the item is still in this storage, the 'TerminationDateTime' is left absent.|(No pattern)|date|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|SampleIdentifier| |string|optional|Sample Identifier|The item (sample, tape)  identifier, for example a barcode, which identifies the item in the StorageFacility.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractStorageLocation.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleStorageLocations[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

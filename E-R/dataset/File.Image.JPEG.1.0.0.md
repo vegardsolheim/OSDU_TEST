@@ -17,6 +17,33 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams File.Image.JPEG
+
+
+## Outgoing Relationships for File.Image.JPEG
+
+![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## File.Image.JPEG Referenced by other Entities
+
+![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of File.Image.JPEG System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | TraceRelationFileID | one | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram File.Image.JPEG
-
-
-## Outgoing Relationships for File.Image.JPEG
-
-![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## File.Image.JPEG Referenced by other Entities
-
-![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

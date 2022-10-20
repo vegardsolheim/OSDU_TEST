@@ -18,6 +18,33 @@ A namespace for a group of catalog records. This is used in conjunction with ext
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ExternalCatalogNamespace
+
+
+## Outgoing Relationships for ExternalCatalogNamespace
+
+![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ExternalCatalogNamespace Referenced by other Entities
+
+![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ExternalCatalogNamespace System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ A namespace for a group of catalog records. This is used in conjunction with ext
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ExternalCatalogNamespace
-
-
-## Outgoing Relationships for ExternalCatalogNamespace
-
-![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ExternalCatalogNamespace Referenced by other Entities
-
-![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

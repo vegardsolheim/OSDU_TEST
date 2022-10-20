@@ -18,6 +18,33 @@ The observed wave mode type in this trace data set (P, Sv, etc).
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicWaveType
+
+
+## Outgoing Relationships for SeismicWaveType
+
+![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicWaveType Referenced by other Entities
+
+![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicWaveType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -125,33 +152,6 @@ The observed wave mode type in this trace data set (P, Sv, etc).
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicWaveTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicWaveTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicWaveTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicWaveType
-
-
-## Outgoing Relationships for SeismicWaveType
-
-![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicWaveType Referenced by other Entities
-
-![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

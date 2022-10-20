@@ -16,6 +16,33 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LineageRelationshipType
+
+
+## Outgoing Relationships for LineageRelationshipType
+
+![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LineageRelationshipType Referenced by other Entities
+
+![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of LineageRelationshipType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -114,33 +141,6 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | LineageAssertions[].LineageRelationshipType | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram LineageRelationshipType
-
-
-## Outgoing Relationships for LineageRelationshipType
-
-![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## LineageRelationshipType Referenced by other Entities
-
-![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

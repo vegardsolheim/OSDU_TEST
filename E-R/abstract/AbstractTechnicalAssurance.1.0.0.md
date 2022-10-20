@@ -14,6 +14,33 @@ Describes a record's overall suitability for general business consumption based 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractTechnicalAssurance
+
+
+## Outgoing Relationships for AbstractTechnicalAssurance
+
+![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractTechnicalAssurance Referenced by other Entities
+
+![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractTechnicalAssurance Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -44,33 +71,6 @@ Describes a record's overall suitability for general business consumption based 
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractWPCGroupType.1.0.0](AbstractWPCGroupType.1.0.0.md) | TechnicalAssurances[] | many (as array) |  |
 | Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | TechnicalAssurances[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractTechnicalAssurance
-
-
-## Outgoing Relationships for AbstractTechnicalAssurance
-
-![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractTechnicalAssurance Referenced by other Entities
-
-![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

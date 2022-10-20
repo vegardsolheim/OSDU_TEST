@@ -15,6 +15,33 @@ Generic reference object containing the universal group-type properties of a Wor
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractWPCGroupType
+
+
+## Outgoing Relationships for AbstractWPCGroupType
+
+![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractWPCGroupType Referenced by other Entities
+
+![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractWPCGroupType Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -127,33 +154,6 @@ Generic reference object containing the universal group-type properties of a Wor
 | Included by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractWPCGroupType
-
-
-## Outgoing Relationships for AbstractWPCGroupType
-
-![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractWPCGroupType Referenced by other Entities
-
-![AbstractWPCGroupType](../_diagrams/abstract/AbstractWPCGroupType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

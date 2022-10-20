@@ -17,6 +17,33 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Coring
+
+
+## Outgoing Relationships for Coring
+
+![Coring](../_diagrams/master-data/Coring.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Coring Referenced by other Entities
+
+![Coring](../_diagrams/master-data/Coring.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of Coring System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -238,33 +265,6 @@ The activity of acquiring a core from within a wellbore. The two predominant typ
 | Referred to by | [RockSample.1.0.0](RockSample.1.0.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | CoringID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | CoringID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Coring
-
-
-## Outgoing Relationships for Coring
-
-![Coring](../_diagrams/master-data/Coring.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Coring Referenced by other Entities
-
-![Coring](../_diagrams/master-data/Coring.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

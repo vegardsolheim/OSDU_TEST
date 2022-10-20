@@ -16,6 +16,33 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ActivityType
+
+
+## Outgoing Relationships for ActivityType
+
+![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ActivityType Referenced by other Entities
+
+![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ActivityType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -110,33 +137,6 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ActivityTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ActivityType
-
-
-## Outgoing Relationships for ActivityType
-
-![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ActivityType Referenced by other Entities
-
-![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

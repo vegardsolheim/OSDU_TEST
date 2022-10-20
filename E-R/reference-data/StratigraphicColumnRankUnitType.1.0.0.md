@@ -18,6 +18,33 @@ The reference value type defining a column position in a stratigraphic chart, wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumnRankUnitType
+
+
+## Outgoing Relationships for StratigraphicColumnRankUnitType
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumnRankUnitType Referenced by other Entities
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicColumnRankUnitType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -138,33 +165,6 @@ The reference value type defining a column position in a stratigraphic chart, wh
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.0.0](../work-product-component/StratigraphicColumnRankInterpretation.1.0.0.md) | StratigraphicColumnRankUnitType | one |  |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | StratigraphicColumnRankUnitType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicColumnRankUnitType
-
-
-## Outgoing Relationships for StratigraphicColumnRankUnitType
-
-![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicColumnRankUnitType Referenced by other Entities
-
-![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

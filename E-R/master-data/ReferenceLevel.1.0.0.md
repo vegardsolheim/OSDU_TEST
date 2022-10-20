@@ -17,6 +17,33 @@ A reference level or horizontal reference surface, which can be re-used by many 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ReferenceLevel
+
+
+## Outgoing Relationships for ReferenceLevel
+
+![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ReferenceLevel Referenced by other Entities
+
+![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ReferenceLevel System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -148,33 +175,6 @@ A reference level or horizontal reference surface, which can be re-used by many 
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | SharedReferenceLevelID | one |  |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ReferenceLevel
-
-
-## Outgoing Relationships for ReferenceLevel
-
-![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ReferenceLevel Referenced by other Entities
-
-![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

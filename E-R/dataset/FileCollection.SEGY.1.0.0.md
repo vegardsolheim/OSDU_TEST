@@ -19,6 +19,33 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FileCollection.SEGY
+
+
+## Outgoing Relationships for FileCollection.SEGY
+
+![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FileCollection.SEGY Referenced by other Entities
+
+![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of FileCollection.SEGY System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -143,33 +170,6 @@ A generic representation for  SEGY dataset represented as set of files, e.g. rep
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | TraceRelationFileID | one | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram FileCollection.SEGY
-
-
-## Outgoing Relationships for FileCollection.SEGY
-
-![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## FileCollection.SEGY Referenced by other Entities
-
-![FileCollection.SEGY](../_diagrams/dataset/FileCollection.SEGY.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunMetallurgyType
+
+
+## Outgoing Relationships for PerforationGunMetallurgyType
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunMetallurgyType Referenced by other Entities
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationGunMetallurgyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunMetallurgyTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationGunMetallurgyType
-
-
-## Outgoing Relationships for PerforationGunMetallurgyType
-
-![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationGunMetallurgyType Referenced by other Entities
-
-![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

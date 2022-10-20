@@ -17,6 +17,33 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicAcquisitionType
+
+
+## Outgoing Relationships for SeismicAcquisitionType
+
+![SeismicAcquisitionType](../_diagrams/reference-data/SeismicAcquisitionType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicAcquisitionType Referenced by other Entities
+
+![SeismicAcquisitionType](../_diagrams/reference-data/SeismicAcquisitionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicAcquisitionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -134,33 +161,6 @@ The SeismicAcquisitionType, e.g. Conventional, Wide Azimuth, Multi Azimuth etc.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | AcquisitionTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | AcquisitionTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicAcquisitionType
-
-
-## Outgoing Relationships for SeismicAcquisitionType
-
-![SeismicAcquisitionType](../_diagrams/reference-data/SeismicAcquisitionType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicAcquisitionType Referenced by other Entities
-
-![SeismicAcquisitionType](../_diagrams/reference-data/SeismicAcquisitionType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

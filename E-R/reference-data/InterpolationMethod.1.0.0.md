@@ -16,6 +16,33 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams InterpolationMethod
+
+
+## Outgoing Relationships for InterpolationMethod
+
+![InterpolationMethod](../_diagrams/reference-data/InterpolationMethod.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## InterpolationMethod Referenced by other Entities
+
+![InterpolationMethod](../_diagrams/reference-data/InterpolationMethod.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of InterpolationMethod System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -117,33 +144,6 @@ Mathematical form of velocity interpolation between discretely sample nodes, suc
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | InterpolationMethodID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | InterpolationMethodID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram InterpolationMethod
-
-
-## Outgoing Relationships for InterpolationMethod
-
-![InterpolationMethod](../_diagrams/reference-data/InterpolationMethod.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## InterpolationMethod Referenced by other Entities
-
-![InterpolationMethod](../_diagrams/reference-data/InterpolationMethod.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

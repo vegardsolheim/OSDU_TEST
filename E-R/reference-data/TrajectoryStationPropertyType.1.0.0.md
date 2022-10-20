@@ -17,6 +17,33 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TrajectoryStationPropertyType
+
+
+## Outgoing Relationships for TrajectoryStationPropertyType
+
+![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TrajectoryStationPropertyType Referenced by other Entities
+
+![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TrajectoryStationPropertyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -164,33 +191,6 @@ The trajectory station property catalog for e.g. WellboreTrajectory AvailableTra
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | AvailableTrajectoryStationProperties[].TrajectoryStationPropertyTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TrajectoryStationPropertyType
-
-
-## Outgoing Relationships for TrajectoryStationPropertyType
-
-![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TrajectoryStationPropertyType Referenced by other Entities
-
-![TrajectoryStationPropertyType](../_diagrams/reference-data/TrajectoryStationPropertyType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

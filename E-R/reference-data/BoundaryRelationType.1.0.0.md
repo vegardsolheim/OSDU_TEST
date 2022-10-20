@@ -17,6 +17,33 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BoundaryRelationType
+
+
+## Outgoing Relationships for BoundaryRelationType
+
+![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BoundaryRelationType Referenced by other Entities
+
+![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of BoundaryRelationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -120,33 +147,6 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeobodyBoundaryInterpretation.1.0.0](../work-product-component/GeobodyBoundaryInterpretation.1.0.0.md) | BoundaryRelationTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram BoundaryRelationType
-
-
-## Outgoing Relationships for BoundaryRelationType
-
-![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## BoundaryRelationType Referenced by other Entities
-
-![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

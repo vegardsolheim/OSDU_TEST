@@ -13,30 +13,8 @@ A list of entity id:version references to record instances recorded in the data 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of Parent List Properties (Version 1.0.0)
- 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|parents[]| |string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# AbstractLegalParentList.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | ancestry | one |  |
-| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | ancestry | one |  |
-| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | ancestry | one |  |
-| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | ancestry | one |  |
-| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | ancestry | one |  |
-| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | ancestry | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Parent List
+# E-R Diagrams Parent List
 
 
 ## Outgoing Relationships for Parent List
@@ -59,6 +37,28 @@ A list of entity id:version references to record instances recorded in the data 
 
 ![Legend](../_diagrams/Legend.png)
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of Parent List Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|parents[]| |string|optional|Parents|An array of none, one or many entity references of 'direct parents' in the data platform, which mark the current record as a derivative. In contrast to other relationships, the source record version is required. During record creation or update the ancestry.parents[] relationships are used to collect the legal tags from the sources and aggregate them in the legal.legaltags[] array. As a consequence, should e.g., one or more of the legal tags of the source data expire, the access to the derivatives is also terminated. For details, see ComplianceService tutorial, 'Creating derivative Records'.|<code>^[\w\-\.]+:[\w\-\.]+:[\w\-\.\:\%]+:[0-9]+$</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|[]|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractLegalParentList.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractSystemProperties.1.0.0](AbstractSystemProperties.1.0.0.md) | ancestry | one |  |
+| Included by | [GenericDataset.1.0.0](../manifest/GenericDataset.1.0.0.md) | ancestry | one |  |
+| Included by | [GenericMasterData.1.0.0](../manifest/GenericMasterData.1.0.0.md) | ancestry | one |  |
+| Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | ancestry | one |  |
+| Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | ancestry | one |  |
+| Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | ancestry | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

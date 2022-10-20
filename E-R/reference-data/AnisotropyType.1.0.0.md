@@ -16,6 +16,33 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AnisotropyType
+
+
+## Outgoing Relationships for AnisotropyType
+
+![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AnisotropyType Referenced by other Entities
+
+![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of AnisotropyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -114,33 +141,6 @@ Describes the anisotropy model assumed and solved for such as Isotropic, VTI, HT
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | AnisotropyType | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | AnisotropyType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AnisotropyType
-
-
-## Outgoing Relationships for AnisotropyType
-
-![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AnisotropyType Referenced by other Entities
-
-![AnisotropyType](../_diagrams/reference-data/AnisotropyType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

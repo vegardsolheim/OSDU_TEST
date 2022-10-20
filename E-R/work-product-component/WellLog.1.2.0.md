@@ -22,6 +22,33 @@ A well log is a data type that correlates a particular measurement or multiple m
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellLog
+
+
+## Outgoing Relationships for WellLog
+
+![WellLog](../_diagrams/work-product-component/WellLog.1.2.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellLog Referenced by other Entities
+
+![WellLog](../_diagrams/work-product-component/WellLog.1.2.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellLog System Properties (Version 1.2.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -264,33 +291,6 @@ A well log is a data type that correlates a particular measurement or multiple m
 | Referred to by | [RockSampleAnalysis.1.1.0](RockSampleAnalysis.1.1.0.md) | DepthShiftsID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellLog
-
-
-## Outgoing Relationships for WellLog
-
-![WellLog](../_diagrams/work-product-component/WellLog.1.2.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellLog Referenced by other Entities
-
-![WellLog](../_diagrams/work-product-component/WellLog.1.2.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

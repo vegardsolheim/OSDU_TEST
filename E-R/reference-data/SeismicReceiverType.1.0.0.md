@@ -17,6 +17,33 @@ A catalog member defining a receiver type in seismic data acquisition.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicReceiverType
+
+
+## Outgoing Relationships for SeismicReceiverType
+
+![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicReceiverType Referenced by other Entities
+
+![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicReceiverType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -125,33 +152,6 @@ A catalog member defining a receiver type in seismic data acquisition.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | ReceiverConfigurations[].ReceiverTypeID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | ReceiverConfigurations[].ReceiverTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicReceiverType
-
-
-## Outgoing Relationships for SeismicReceiverType
-
-![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicReceiverType Referenced by other Entities
-
-![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

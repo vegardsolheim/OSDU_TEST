@@ -18,6 +18,33 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellInterestType
+
+
+## Outgoing Relationships for WellInterestType
+
+![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellInterestType Referenced by other Entities
+
+![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellInterestType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -134,33 +161,6 @@ Well Business Interest [Well Interest Type] describes whether a company currentl
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | InterestTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | HistoricalInterests[].InterestTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellInterestType
-
-
-## Outgoing Relationships for WellInterestType
-
-![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellInterestType Referenced by other Entities
-
-![WellInterestType](../_diagrams/reference-data/WellInterestType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

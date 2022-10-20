@@ -13,26 +13,8 @@ A single, typed field entity reference, which is 'abstracted' to AbstractGeoCont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AbstractGeoFieldContext Properties (Version 1.0.0)
- 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FieldID &rarr; [Field](../master-data/Field.1.0.0.md)| |string|optional|Field Id|Reference to Field.|<code>^[\w\-\.]+:master-data\-\-Field:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Field](../master-data/Field.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
-|GeoTypeID| |const string|optional|Geo Type Id|The fixed type 'Field' for this AbstractGeoFieldContext.|<code>Field</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Field|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# AbstractGeoFieldContext.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractGeoFieldContext
+# E-R Diagrams AbstractGeoFieldContext
 
 
 ## Outgoing Relationships for AbstractGeoFieldContext
@@ -55,6 +37,24 @@ A single, typed field entity reference, which is 'abstracted' to AbstractGeoCont
 
 ![Legend](../_diagrams/Legend.png)
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractGeoFieldContext Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|FieldID &rarr; [Field](../master-data/Field.1.0.0.md)| |string|optional|Field Id|Reference to Field.|<code>^[\w\-\.]+:master-data\-\-Field:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [Field](../master-data/Field.1.0.0.md)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|(No example)|
+|GeoTypeID| |const string|optional|Geo Type Id|The fixed type 'Field' for this AbstractGeoFieldContext.|<code>Field</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Field|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractGeoFieldContext.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [AbstractGeoContext.1.0.0](AbstractGeoContext.1.0.0.md) | oneOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

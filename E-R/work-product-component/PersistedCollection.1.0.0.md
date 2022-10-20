@@ -17,6 +17,33 @@ A persisted collection of objects ingested in the data platform. The collection 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PersistedCollection
+
+
+## Outgoing Relationships for PersistedCollection
+
+![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PersistedCollection Referenced by other Entities
+
+![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PersistedCollection System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -185,33 +212,6 @@ A persisted collection of objects ingested in the data platform. The collection 
 | Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | MarkerSetCollectionID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PersistedCollection
-
-
-## Outgoing Relationships for PersistedCollection
-
-![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PersistedCollection Referenced by other Entities
-
-![PersistedCollection](../_diagrams/work-product-component/PersistedCollection.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

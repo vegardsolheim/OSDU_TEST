@@ -16,6 +16,33 @@ Used to describe the type of features.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams FeatureType
+
+
+## Outgoing Relationships for FeatureType
+
+![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## FeatureType Referenced by other Entities
+
+![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of FeatureType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -118,33 +145,6 @@ Used to describe the type of features.
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | Markers[].FeatureTypeID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | Markers[].FeatureTypeID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | Markers[].FeatureTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram FeatureType
-
-
-## Outgoing Relationships for FeatureType
-
-![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## FeatureType Referenced by other Entities
-
-![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

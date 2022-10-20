@@ -17,6 +17,33 @@ Describes the physical structures for a borehole
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellboreArchitecture
+
+
+## Outgoing Relationships for WellboreArchitecture
+
+![WellboreArchitecture](../_diagrams/master-data/WellboreArchitecture.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellboreArchitecture Referenced by other Entities
+
+![WellboreArchitecture](../_diagrams/master-data/WellboreArchitecture.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellboreArchitecture System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -138,33 +165,6 @@ Describes the physical structures for a borehole
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreArchitectureID | one |  |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellboreArchitectureID | many (as array) |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreArchitectureID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellboreArchitecture
-
-
-## Outgoing Relationships for WellboreArchitecture
-
-![WellboreArchitecture](../_diagrams/master-data/WellboreArchitecture.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellboreArchitecture Referenced by other Entities
-
-![WellboreArchitecture](../_diagrams/master-data/WellboreArchitecture.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

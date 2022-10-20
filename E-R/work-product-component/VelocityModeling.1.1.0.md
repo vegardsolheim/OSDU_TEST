@@ -18,6 +18,33 @@ An earth model describing seismic velocities.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams VelocityModeling
+
+
+## Outgoing Relationships for VelocityModeling
+
+![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## VelocityModeling Referenced by other Entities
+
+![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of VelocityModeling System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -208,33 +235,6 @@ An earth model describing seismic velocities.
 | Referred to by | [SeismicHorizon.1.1.0](SeismicHorizon.1.1.0.md) | SeismicVelocityModelID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram VelocityModeling
-
-
-## Outgoing Relationships for VelocityModeling
-
-![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## VelocityModeling Referenced by other Entities
-
-![VelocityModeling](../_diagrams/work-product-component/VelocityModeling.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

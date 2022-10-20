@@ -18,6 +18,33 @@ Representation describing the vertical location of rock units in a particular ar
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumn
+
+
+## Outgoing Relationships for StratigraphicColumn
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumn Referenced by other Entities
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicColumn System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -185,33 +212,6 @@ Representation describing the vertical location of rock units in a particular ar
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicColumn
-
-
-## Outgoing Relationships for StratigraphicColumn
-
-![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicColumn Referenced by other Entities
-
-![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

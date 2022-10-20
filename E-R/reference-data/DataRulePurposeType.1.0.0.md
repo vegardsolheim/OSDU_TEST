@@ -17,6 +17,33 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DataRulePurposeType
+
+
+## Outgoing Relationships for DataRulePurposeType
+
+![DataRulePurposeType](../_diagrams/reference-data/DataRulePurposeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DataRulePurposeType Referenced by other Entities
+
+![DataRulePurposeType](../_diagrams/reference-data/DataRulePurposeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of DataRulePurposeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ Reference value used by QualityDataRule to indicate the purpose and expected rea
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [QualityDataRuleSet.1.0.0](QualityDataRuleSet.1.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
 | Referred to by | [QualityDataRuleSet.2.0.0](QualityDataRuleSet.2.0.0.md) | DataRules[].DataRulePurposeClass | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram DataRulePurposeType
-
-
-## Outgoing Relationships for DataRulePurposeType
-
-![DataRulePurposeType](../_diagrams/reference-data/DataRulePurposeType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## DataRulePurposeType Referenced by other Entities
-
-![DataRulePurposeType](../_diagrams/reference-data/DataRulePurposeType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

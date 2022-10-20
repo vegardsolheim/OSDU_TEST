@@ -17,6 +17,33 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams IsolatedIntervalType
+
+
+## Outgoing Relationships for IsolatedIntervalType
+
+![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## IsolatedIntervalType Referenced by other Entities
+
+![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of IsolatedIntervalType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ The classification of an IsolatedInterval (aka. Completion). Values are CasedHol
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [IsolatedInterval.1.0.0](../master-data/IsolatedInterval.1.0.0.md) | IsolatedIntervalTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram IsolatedIntervalType
-
-
-## Outgoing Relationships for IsolatedIntervalType
-
-![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## IsolatedIntervalType Referenced by other Entities
-
-![IsolatedIntervalType](../_diagrams/reference-data/IsolatedIntervalType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

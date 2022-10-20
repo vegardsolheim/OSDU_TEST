@@ -16,6 +16,33 @@ Name of the empirical calibrated model used for pressure calculation from a petr
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGCurveTransformModelType
+
+
+## Outgoing Relationships for PPFGCurveTransformModelType
+
+![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGCurveTransformModelType Referenced by other Entities
+
+![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PPFGCurveTransformModelType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -116,33 +143,6 @@ Name of the empirical calibrated model used for pressure calculation from a petr
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveTransformModelTypeID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PPFGCurveTransformModelType
-
-
-## Outgoing Relationships for PPFGCurveTransformModelType
-
-![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGCurveTransformModelType Referenced by other Entities
-
-![PPFGCurveTransformModelType](../_diagrams/reference-data/PPFGCurveTransformModelType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

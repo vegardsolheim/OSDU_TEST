@@ -17,6 +17,33 @@ A specification of the role, which the representation in context plays. For exam
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RepresentationRole
+
+
+## Outgoing Relationships for RepresentationRole
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RepresentationRole Referenced by other Entities
+
+![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of RepresentationRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -134,33 +161,6 @@ A specification of the role, which the representation in context plays. For exam
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | Role | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | Role | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram RepresentationRole
-
-
-## Outgoing Relationships for RepresentationRole
-
-![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## RepresentationRole Referenced by other Entities
-
-![RepresentationRole](../_diagrams/reference-data/RepresentationRole.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ Member where the custom stratigraphic column has been produced.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumnValidityAreaType
+
+
+## Outgoing Relationships for StratigraphicColumnValidityAreaType
+
+![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumnValidityAreaType Referenced by other Entities
+
+![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicColumnValidityAreaType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -123,33 +150,6 @@ Member where the custom stratigraphic column has been produced.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicColumn.1.0.0](../work-product-component/StratigraphicColumn.1.0.0.md) | StratigraphicColumnValidityAreaType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicColumnValidityAreaType
-
-
-## Outgoing Relationships for StratigraphicColumnValidityAreaType
-
-![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicColumnValidityAreaType Referenced by other Entities
-
-![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

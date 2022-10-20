@@ -17,6 +17,33 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RiskCategory
+
+
+## Outgoing Relationships for RiskCategory
+
+![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RiskCategory Referenced by other Entities
+
+![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of RiskCategory System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -130,33 +157,6 @@ Proposed reference values: hydraulics, mechanical, time related, wellbore stabil
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | RiskCategoryID | one |  |
 | Referred to by | [RiskSubCategory.1.0.0](RiskSubCategory.1.0.0.md) | RiskCategoryID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram RiskCategory
-
-
-## Outgoing Relationships for RiskCategory
-
-![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## RiskCategory Referenced by other Entities
-
-![RiskCategory](../_diagrams/reference-data/RiskCategory.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

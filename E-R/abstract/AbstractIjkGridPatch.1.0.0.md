@@ -14,6 +14,33 @@ Definition of a collection of hexahedra which are organized and indexable by mea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractIjkGridPatch
+
+
+## Outgoing Relationships for AbstractIjkGridPatch
+
+![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractIjkGridPatch Referenced by other Entities
+
+![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of AbstractIjkGridPatch Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -50,33 +77,6 @@ Definition of a collection of hexahedra which are organized and indexable by mea
 |-----|-----|-----|-----|-----|
 | Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | IjkGridPatches[] | many (as array) |  |
 | Included by | [IjkGridRepresentation.1.0.0](../work-product-component/IjkGridRepresentation.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractIjkGridPatch
-
-
-## Outgoing Relationships for AbstractIjkGridPatch
-
-![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractIjkGridPatch Referenced by other Entities
-
-![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

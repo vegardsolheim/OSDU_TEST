@@ -19,6 +19,33 @@ Information about a single well. A well is a unique surface location from which 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellPlanningWell
+
+
+## Outgoing Relationships for WellPlanningWell
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellPlanningWell Referenced by other Entities
+
+![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellPlanningWell System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -95,33 +122,6 @@ Information about a single well. A well is a unique surface location from which 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellID | one |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](WellPlanningWellbore.1.0.0.md) | WellPlanningWellID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellPlanningWell
-
-
-## Outgoing Relationships for WellPlanningWell
-
-![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellPlanningWell Referenced by other Entities
-
-![WellPlanningWell](../_diagrams/master-data/WellPlanningWell.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

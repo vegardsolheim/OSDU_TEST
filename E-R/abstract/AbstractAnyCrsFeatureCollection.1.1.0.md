@@ -14,6 +14,33 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractAnyCrsFeatureCollection
+
+
+## Outgoing Relationships for AbstractAnyCrsFeatureCollection
+
+![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractAnyCrsFeatureCollection Referenced by other Entities
+
+![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of AbstractAnyCrsFeatureCollection Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -194,33 +221,6 @@ A schema like GeoJSON FeatureCollection with a non-WGS 84 CRS context; based on 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractSpatialLocation.1.1.0](AbstractSpatialLocation.1.1.0.md) | AsIngestedCoordinates | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractAnyCrsFeatureCollection
-
-
-## Outgoing Relationships for AbstractAnyCrsFeatureCollection
-
-![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractAnyCrsFeatureCollection Referenced by other Entities
-
-![AbstractAnyCrsFeatureCollection](../_diagrams/abstract/AbstractAnyCrsFeatureCollection.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

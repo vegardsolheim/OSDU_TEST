@@ -16,6 +16,33 @@ Used to describe the log curve business values.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LogCurveBusinessValue
+
+
+## Outgoing Relationships for LogCurveBusinessValue
+
+![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LogCurveBusinessValue Referenced by other Entities
+
+![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of LogCurveBusinessValue System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -114,33 +141,6 @@ Used to describe the log curve business values.
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveBusinessValueID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram LogCurveBusinessValue
-
-
-## Outgoing Relationships for LogCurveBusinessValue
-
-![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## LogCurveBusinessValue Referenced by other Entities
-
-![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

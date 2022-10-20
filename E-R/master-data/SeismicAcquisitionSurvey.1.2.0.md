@@ -19,6 +19,33 @@ A seismic acquisition project is a type of business project that deploys resourc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicAcquisitionSurvey
+
+
+## Outgoing Relationships for SeismicAcquisitionSurvey
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicAcquisitionSurvey Referenced by other Entities
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicAcquisitionSurvey System Properties (Version 1.2.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -273,33 +300,6 @@ A seismic acquisition project is a type of business project that deploys resourc
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | PrincipalAcquisitionProjectID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | PrincipalAcquisitionProjectID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicAcquisitionSurvey
-
-
-## Outgoing Relationships for SeismicAcquisitionSurvey
-
-![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicAcquisitionSurvey Referenced by other Entities
-
-![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.2.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

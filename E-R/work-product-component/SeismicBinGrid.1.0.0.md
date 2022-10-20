@@ -16,6 +16,33 @@ A representation of the surface positions for each subsurface node in a set of p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicBinGrid
+
+
+## Outgoing Relationships for SeismicBinGrid
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicBinGrid Referenced by other Entities
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicBinGrid System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -223,33 +250,6 @@ A representation of the surface positions for each subsurface node in a set of p
 | Referred to by | [VelocityModeling.1.0.0](VelocityModeling.1.0.0.md) | BinGridID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | BinGridID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicBinGrid
-
-
-## Outgoing Relationships for SeismicBinGrid
-
-![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicBinGrid Referenced by other Entities
-
-![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

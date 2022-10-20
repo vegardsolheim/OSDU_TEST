@@ -17,6 +17,33 @@ Methods to rearrange seismic information elements so that reflections and diffra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicMigrationType
+
+
+## Outgoing Relationships for SeismicMigrationType
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicMigrationType Referenced by other Entities
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicMigrationType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -128,33 +155,6 @@ Methods to rearrange seismic information elements so that reflections and diffra
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicMigrationTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicMigrationTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicMigrationType
-
-
-## Outgoing Relationships for SeismicMigrationType
-
-![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicMigrationType Referenced by other Entities
-
-![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ The sample orientation direction, which describes the core sample's relationship
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SampleOrientationType
+
+
+## Outgoing Relationships for SampleOrientationType
+
+![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SampleOrientationType Referenced by other Entities
+
+![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SampleOrientationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ The sample orientation direction, which describes the core sample's relationship
 | Referred to by | [RockSample.1.0.0](../master-data/RockSample.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | SampleOrientationID | one |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | SampleOrientationID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SampleOrientationType
-
-
-## Outgoing Relationships for SampleOrientationType
-
-![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SampleOrientationType Referenced by other Entities
-
-![SampleOrientationType](../_diagrams/reference-data/SampleOrientationType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

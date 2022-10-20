@@ -17,6 +17,33 @@ The type of distance of a point relative to a defined reference point.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams VerticalMeasurementPath
+
+
+## Outgoing Relationships for VerticalMeasurementPath
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## VerticalMeasurementPath Referenced by other Entities
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of VerticalMeasurementPath System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -115,33 +142,6 @@ The type of distance of a point relative to a defined reference point.
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram VerticalMeasurementPath
-
-
-## Outgoing Relationships for VerticalMeasurementPath
-
-![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## VerticalMeasurementPath Referenced by other Entities
-
-![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

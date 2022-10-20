@@ -16,6 +16,33 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AliasNameTypeClass
+
+
+## Outgoing Relationships for AliasNameTypeClass
+
+![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AliasNameTypeClass Referenced by other Entities
+
+![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of AliasNameTypeClass System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -113,33 +140,6 @@ Used to describe the type of alias name types. AliasNameTypeClass is intended to
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AliasNameTypeClass
-
-
-## Outgoing Relationships for AliasNameTypeClass
-
-![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AliasNameTypeClass Referenced by other Entities
-
-![AliasNameTypeClass](../_diagrams/reference-data/AliasNameTypeClass.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

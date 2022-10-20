@@ -16,6 +16,33 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TectonicSettingType
+
+
+## Outgoing Relationships for TectonicSettingType
+
+![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TectonicSettingType Referenced by other Entities
+
+![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TectonicSettingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -116,33 +143,6 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | TectonicSetting | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md) | TectonicSettingTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TectonicSettingType
-
-
-## Outgoing Relationships for TectonicSettingType
-
-![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TectonicSettingType Referenced by other Entities
-
-![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

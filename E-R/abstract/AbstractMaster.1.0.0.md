@@ -16,6 +16,33 @@ Properties shared with all master-data schema instances.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Abstract Master
+
+
+## Outgoing Relationships for Abstract Master
+
+![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Abstract Master Referenced by other Entities
+
+![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of Abstract Master Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -106,33 +133,6 @@ Properties shared with all master-data schema instances.
 | Included by | [WellBarrierElementTest.1.0.0](../master-data/WellBarrierElementTest.1.0.0.md) | allOf | one |  |
 | Included by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Abstract Master
-
-
-## Outgoing Relationships for Abstract Master
-
-![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Abstract Master Referenced by other Entities
-
-![Abstract Master](../_diagrams/abstract/AbstractMaster.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

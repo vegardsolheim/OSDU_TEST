@@ -16,6 +16,33 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGCurveProbability
+
+
+## Outgoing Relationships for PPFGCurveProbability
+
+![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGCurveProbability Referenced by other Entities
+
+![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PPFGCurveProbability System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveProbabilityID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PPFGCurveProbability
-
-
-## Outgoing Relationships for PPFGCurveProbability
-
-![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGCurveProbability Referenced by other Entities
-
-![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

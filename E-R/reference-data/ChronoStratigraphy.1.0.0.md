@@ -19,6 +19,33 @@ The reference value type for Chronostratigraphic classification. The purpose of 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ChronoStratigraphy
+
+
+## Outgoing Relationships for ChronoStratigraphy
+
+![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ChronoStratigraphy Referenced by other Entities
+
+![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ChronoStratigraphy System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -229,33 +256,6 @@ The reference value type for Chronostratigraphic classification. The purpose of 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | GeologyIntervals[].ChronostratigraphicIDs[] | many (as array) |  |
 | Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | ChronoStratigraphySet[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ChronoStratigraphy
-
-
-## Outgoing Relationships for ChronoStratigraphy
-
-![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ChronoStratigraphy Referenced by other Entities
-
-![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

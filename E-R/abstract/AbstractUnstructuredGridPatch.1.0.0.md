@@ -14,28 +14,8 @@ Definition of a collection of polyhedra which are not organized in any dimension
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AbstractUnstructuredGridPatch Properties (Version 1.0.0)
- 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|FaceCount| |integer|optional|Count of faces|The count of faces in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2000|
-|NodeCount| |integer|optional|Count of nodes|The count of nodes in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6500|
-|CellShapeID &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)| |string|optional|Uniform shape of all cells|Indicates the uniform shape of all cells in this grid : tetrahedral, pyramidal, prism, hexahedral, polyhedral|<code>^[\w\-\.]+:reference-data\-\-CellShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CellShapeType:Polyhedral:|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# AbstractUnstructuredGridPatch.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredGridPatches[] | many (as array) |  |
-| Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractUnstructuredGridPatch
+# E-R Diagrams AbstractUnstructuredGridPatch
 
 
 ## Outgoing Relationships for AbstractUnstructuredGridPatch
@@ -58,6 +38,26 @@ Definition of a collection of polyhedra which are not organized in any dimension
 
 ![Legend](../_diagrams/Legend.png)
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractUnstructuredGridPatch Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|FaceCount| |integer|optional|Count of faces|The count of faces in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|2000|
+|NodeCount| |integer|optional|Count of nodes|The count of nodes in this grid|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|6500|
+|CellShapeID &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)| |string|optional|Uniform shape of all cells|Indicates the uniform shape of all cells in this grid : tetrahedral, pyramidal, prism, hexahedral, polyhedral|<code>^[\w\-\.]+:reference-data\-\-CellShapeType:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [CellShapeType](../reference-data/CellShapeType.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--CellShapeType:Polyhedral:|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractUnstructuredGridPatch.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [GpGridRepresentation.1.0.0](../work-product-component/GpGridRepresentation.1.0.0.md) | UnstructuredGridPatches[] | many (as array) |  |
+| Included by | [UnstructuredGridRepresentation.1.0.0](../work-product-component/UnstructuredGridRepresentation.1.0.0.md) | allOf | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

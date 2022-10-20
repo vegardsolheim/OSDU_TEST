@@ -15,6 +15,33 @@ So-called persistable reference strings carry a serialized JSON structure simply
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Persistable Reference
+
+
+## Outgoing Relationships for Persistable Reference
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Persistable Reference Referenced by other Entities
+
+![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of Persistable Reference Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -192,33 +219,6 @@ So-called persistable reference strings carry a serialized JSON structure simply
 |timeZone|oneOf[5] dateTime|string|optional|Time Zone|The time zone reference specification. For data in UTC or with UTC offset this is 'UTC' or the serialized Windows TimeZoneInfo.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|Antarctica/South Pole Standard Time;720;(GMT+12:00) Antarctica/South Pole;Antarctica/South Pole Standard Time;Antarctica/South Pole Daylight Time;[10:01:1989;12:31:9999;60;[0;02:00:00;10;1;0;];[0;02:00:00;3;3;0;];];|
 |type|oneOf[6] azimuthReference|enum string|required|Type of Persistable Reference|The type identifier. Fixed to 'AZR'.|<code>AZR</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|AZR|
 |code|oneOf[6] azimuthReference|string|required|Azimuth Reference Code|The azimuth reference code, e.g. TrueNorth, GridNorth, MagneticNorth. Depending on the code other properties required like projected CRS and geo-magnetic model with observation date. Only TrueNorth does not require any additional properties.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|TrueNorth|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Persistable Reference
-
-
-## Outgoing Relationships for Persistable Reference
-
-![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Persistable Reference Referenced by other Entities
-
-![Persistable Reference](../_diagrams/abstract/AbstractPersistableReference.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

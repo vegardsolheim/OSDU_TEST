@@ -17,6 +17,33 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellboreOpeningStateType
+
+
+## Outgoing Relationships for WellboreOpeningStateType
+
+![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellboreOpeningStateType Referenced by other Entities
+
+![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellboreOpeningStateType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | WellboreOpeningStates[].WellboreOpeningStateTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellboreOpeningStateType
-
-
-## Outgoing Relationships for WellboreOpeningStateType
-
-![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellboreOpeningStateType Referenced by other Entities
-
-![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

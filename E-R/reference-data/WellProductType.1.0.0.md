@@ -18,6 +18,33 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellProductType
+
+
+## Outgoing Relationships for WellProductType
+
+![WellProductType](../_diagrams/reference-data/WellProductType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellProductType Referenced by other Entities
+
+![WellProductType](../_diagrams/reference-data/WellProductType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellProductType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -173,33 +200,6 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TertiaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ShowProductTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellProductType
-
-
-## Outgoing Relationships for WellProductType
-
-![WellProductType](../_diagrams/reference-data/WellProductType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellProductType Referenced by other Entities
-
-![WellProductType](../_diagrams/reference-data/WellProductType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

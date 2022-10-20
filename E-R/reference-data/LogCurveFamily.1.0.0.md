@@ -18,6 +18,33 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LogCurveFamily
+
+
+## Outgoing Relationships for LogCurveFamily
+
+![LogCurveFamily](../_diagrams/reference-data/LogCurveFamily.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LogCurveFamily Referenced by other Entities
+
+![LogCurveFamily](../_diagrams/reference-data/LogCurveFamily.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of LogCurveFamily System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -215,33 +242,6 @@ LogCurveFamily is the detailed Geological Physical Quantity Measured - such as n
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | Curves[].LogCurveFamilyID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram LogCurveFamily
-
-
-## Outgoing Relationships for LogCurveFamily
-
-![LogCurveFamily](../_diagrams/reference-data/LogCurveFamily.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## LogCurveFamily Referenced by other Entities
-
-![LogCurveFamily](../_diagrams/reference-data/LogCurveFamily.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

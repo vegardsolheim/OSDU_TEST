@@ -17,6 +17,33 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OrderingCriteriaType
+
+
+## Outgoing Relationships for OrderingCriteriaType
+
+![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OrderingCriteriaType Referenced by other Entities
+
+![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of OrderingCriteriaType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeologicUnitOccurrenceInterpretation.1.0.0](../work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.md) | OrderingCriteriaTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram OrderingCriteriaType
-
-
-## Outgoing Relationships for OrderingCriteriaType
-
-![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## OrderingCriteriaType Referenced by other Entities
-
-![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

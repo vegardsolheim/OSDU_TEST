@@ -16,6 +16,33 @@ A ModelFeature is an explicit description of the relationships between geologic 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ModelFeature
+
+
+## Outgoing Relationships for ModelFeature
+
+![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ModelFeature Referenced by other Entities
+
+![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ModelFeature System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -133,33 +160,6 @@ A ModelFeature is an explicit description of the relationships between geologic 
 | Referred to by | [RockFluidOrganizationInterpretation.1.0.0](../work-product-component/RockFluidOrganizationInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [StructuralOrganizationInterpretation.1.0.0](../work-product-component/StructuralOrganizationInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [VoidageGroupInterpretation.1.0.0](../work-product-component/VoidageGroupInterpretation.1.0.0.md) | FeatureID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ModelFeature
-
-
-## Outgoing Relationships for ModelFeature
-
-![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ModelFeature Referenced by other Entities
-
-![ModelFeature](../_diagrams/master-data/ModelFeature.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

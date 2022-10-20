@@ -17,6 +17,33 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunChargeSize
+
+
+## Outgoing Relationships for PerforationGunChargeSize
+
+![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunChargeSize Referenced by other Entities
+
+![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationGunChargeSize System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -156,33 +183,6 @@ The Perforating Gun Charge Size used in a perforation interval. The value is a n
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | ChargeSize | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationGunChargeSize
-
-
-## Outgoing Relationships for PerforationGunChargeSize
-
-![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationGunChargeSize Referenced by other Entities
-
-![PerforationGunChargeSize](../_diagrams/reference-data/PerforationGunChargeSize.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

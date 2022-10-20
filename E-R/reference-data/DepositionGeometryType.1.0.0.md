@@ -17,6 +17,33 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DepositionGeometryType
+
+
+## Outgoing Relationships for DepositionGeometryType
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DepositionGeometryType Referenced by other Entities
+
+![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of DepositionGeometryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ The Deposition Geometry classification (corresponding to Energistics RESQML Depo
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | DepositionGeometryTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram DepositionGeometryType
-
-
-## Outgoing Relationships for DepositionGeometryType
-
-![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## DepositionGeometryType Referenced by other Entities
-
-![DepositionGeometryType](../_diagrams/reference-data/DepositionGeometryType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

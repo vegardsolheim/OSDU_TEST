@@ -21,6 +21,33 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Load Manifest Schema
+
+
+## Outgoing Relationships for Load Manifest Schema
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Load Manifest Schema Referenced by other Entities
+
+![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of Load Manifest Schema Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -229,33 +256,6 @@ Load manifest applicable for all types defined as 'kind', i.e. registered as sch
 |Data.Datasets[].data.Endian|[GenericDataset.1.0.0](GenericDataset.1.0.0.md)|enum string|optional|Endian|Endianness of binary value.  Enumeration: "BIG", "LITTLE".  If absent, applications will need to interpret from context indicators.|<code>BIG&#124;LITTLE</code>|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|BIG|
 |_Data.Datasets[].data.DatasetProperties_|_[GenericDataset.1.0.0](GenericDataset.1.0.0.md)_|_object_|_optional_|_Dataset Properties_|_Placeholder for a specialization._|_(No pattern)_|_(No format)_|_(No frame of reference)_|_(No indexing hint)_|_(Not derived)_|_(No natural key)_|_{}_|
 |Data.Datasets[].data.DatasetProperties|[GenericDataset.1.0.0](GenericDataset.1.0.0.md)|object|optional|Dataset Properties|Placeholder for a specialization.|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|{}|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Load Manifest Schema
-
-
-## Outgoing Relationships for Load Manifest Schema
-
-![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Load Manifest Schema Referenced by other Entities
-
-![Load Manifest Schema](../_diagrams/manifest/Manifest.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

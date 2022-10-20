@@ -17,6 +17,33 @@ Type of gas readings associated with an operations report
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GasReadingType
+
+
+## Outgoing Relationships for GasReadingType
+
+![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GasReadingType Referenced by other Entities
+
+![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GasReadingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -127,33 +154,6 @@ Type of gas readings associated with an operations report
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | GasReading[].ReadingType | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | GasReading[].ReadingType | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GasReadingType
-
-
-## Outgoing Relationships for GasReadingType
-
-![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GasReadingType Referenced by other Entities
-
-![GasReadingType](../_diagrams/reference-data/GasReadingType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

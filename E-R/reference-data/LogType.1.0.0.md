@@ -16,6 +16,33 @@ Used to describe the type of logs.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LogType
+
+
+## Outgoing Relationships for LogType
+
+![LogType](../_diagrams/reference-data/LogType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LogType Referenced by other Entities
+
+![LogType](../_diagrams/reference-data/LogType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of LogType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -115,33 +142,6 @@ Used to describe the type of logs.
 | Referred to by | [WellLog.1.0.0](../work-product-component/WellLog.1.0.0.md) | WellLogTypeID | one |  |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | WellLogTypeID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | WellLogTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram LogType
-
-
-## Outgoing Relationships for LogType
-
-![LogType](../_diagrams/reference-data/LogType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## LogType Referenced by other Entities
-
-![LogType](../_diagrams/reference-data/LogType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

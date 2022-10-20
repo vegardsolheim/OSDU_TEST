@@ -14,6 +14,33 @@ A schema fragment to describe file source information.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractFileSourceInfo
+
+
+## Outgoing Relationships for AbstractFileSourceInfo
+
+![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractFileSourceInfo Referenced by other Entities
+
+![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractFileSourceInfo Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -39,33 +66,6 @@ A schema fragment to describe file source information.
 |-----|-----|-----|-----|-----|
 | Included by | [AbstractFile.1.0.0](AbstractFile.1.0.0.md) | FileSourceInfo | one |  |
 | Included by | [AbstractFileCollection.1.0.0](AbstractFileCollection.1.0.0.md) | FileSourceInfos[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractFileSourceInfo
-
-
-## Outgoing Relationships for AbstractFileSourceInfo
-
-![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractFileSourceInfo Referenced by other Entities
-
-![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ The Perforating Gun Carrier Type  used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunCarrierType
+
+
+## Outgoing Relationships for PerforationGunCarrierType
+
+![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunCarrierType Referenced by other Entities
+
+![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationGunCarrierType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -120,33 +147,6 @@ The Perforating Gun Carrier Type  used in a perforation interval.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationGunCarrierType
-
-
-## Outgoing Relationships for PerforationGunCarrierType
-
-![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationGunCarrierType Referenced by other Entities
-
-![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

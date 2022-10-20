@@ -16,6 +16,33 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BinGridDefinitionMethodType
+
+
+## Outgoing Relationships for BinGridDefinitionMethodType
+
+![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BinGridDefinitionMethodType Referenced by other Entities
+
+![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of BinGridDefinitionMethodType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -110,33 +137,6 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram BinGridDefinitionMethodType
-
-
-## Outgoing Relationships for BinGridDefinitionMethodType
-
-![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## BinGridDefinitionMethodType Referenced by other Entities
-
-![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

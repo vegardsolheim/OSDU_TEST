@@ -16,6 +16,33 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicDomainType
+
+
+## Outgoing Relationships for SeismicDomainType
+
+![SeismicDomainType](../_diagrams/reference-data/SeismicDomainType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicDomainType Referenced by other Entities
+
+![SeismicDomainType](../_diagrams/reference-data/SeismicDomainType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicDomainType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ Nature of the vertical axis in the trace data set, usually Depth or Time.  Indic
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | SeismicDomainTypeID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | SeismicDomainTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicDomainType
-
-
-## Outgoing Relationships for SeismicDomainType
-
-![SeismicDomainType](../_diagrams/reference-data/SeismicDomainType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicDomainType Referenced by other Entities
-
-![SeismicDomainType](../_diagrams/reference-data/SeismicDomainType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

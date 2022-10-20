@@ -21,6 +21,33 @@ An ordering criteria indicates the reason for the order (age, apparent depth or 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeologicUnitOccurrenceInterpretation
+
+
+## Outgoing Relationships for GeologicUnitOccurrenceInterpretation
+
+![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeologicUnitOccurrenceInterpretation Referenced by other Entities
+
+![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GeologicUnitOccurrenceInterpretation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -198,33 +225,6 @@ An ordering criteria indicates the reason for the order (age, apparent depth or 
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GeologicUnitOccurrenceInterpretation
-
-
-## Outgoing Relationships for GeologicUnitOccurrenceInterpretation
-
-![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GeologicUnitOccurrenceInterpretation Referenced by other Entities
-
-![GeologicUnitOccurrenceInterpretation](../_diagrams/work-product-component/GeologicUnitOccurrenceInterpretation.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

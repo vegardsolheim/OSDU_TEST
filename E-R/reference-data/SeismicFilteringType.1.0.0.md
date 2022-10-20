@@ -16,6 +16,33 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicFilteringType
+
+
+## Outgoing Relationships for SeismicFilteringType
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicFilteringType Referenced by other Entities
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicFilteringType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | SeismicFilteringTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | SeismicFilteringTypeID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | SeismicFilteringTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicFilteringType
-
-
-## Outgoing Relationships for SeismicFilteringType
-
-![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicFilteringType Referenced by other Entities
-
-![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

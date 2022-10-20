@@ -17,6 +17,33 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationInterval
+
+
+## Outgoing Relationships for PerforationInterval
+
+![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationInterval Referenced by other Entities
+
+![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationInterval System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -190,33 +217,6 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | PerforationIntervalID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationInterval
-
-
-## Outgoing Relationships for PerforationInterval
-
-![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationInterval Referenced by other Entities
-
-![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

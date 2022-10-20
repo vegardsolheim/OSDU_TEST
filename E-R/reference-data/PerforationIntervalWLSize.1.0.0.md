@@ -17,6 +17,33 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationIntervalWLSize
+
+
+## Outgoing Relationships for PerforationIntervalWLSize
+
+![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationIntervalWLSize Referenced by other Entities
+
+![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationIntervalWLSize System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -127,33 +154,6 @@ Wireline Diameter as string value, always measured in inches  (=0.0254 m).
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | WirelineDiameterTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationIntervalWLSize
-
-
-## Outgoing Relationships for PerforationIntervalWLSize
-
-![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationIntervalWLSize Referenced by other Entities
-
-![PerforationIntervalWLSize](../_diagrams/reference-data/PerforationIntervalWLSize.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

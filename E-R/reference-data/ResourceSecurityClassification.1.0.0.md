@@ -16,6 +16,33 @@ Used to describe the resource security classifications.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ResourceSecurityClassification
+
+
+## Outgoing Relationships for ResourceSecurityClassification
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ResourceSecurityClassification Referenced by other Entities
+
+![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ResourceSecurityClassification System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -116,33 +143,6 @@ Used to describe the resource security classifications.
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ResourceSecurityClassification
-
-
-## Outgoing Relationships for ResourceSecurityClassification
-
-![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ResourceSecurityClassification Referenced by other Entities
-
-![ResourceSecurityClassification](../_diagrams/reference-data/ResourceSecurityClassification.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

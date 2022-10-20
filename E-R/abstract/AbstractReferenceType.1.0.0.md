@@ -16,6 +16,33 @@ Generic reference object containing the universal properties of reference data, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractReferenceType
+
+
+## Outgoing Relationships for AbstractReferenceType
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractReferenceType Referenced by other Entities
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractReferenceType Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -319,33 +346,6 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [WordFormatType.1.0.0](../reference-data/WordFormatType.1.0.0.md) | allOf | one |  |
 | Included by | [WorkflowPersonaType.1.0.0](../reference-data/WorkflowPersonaType.1.0.0.md) | allOf | one |  |
 | Included by | [WorkflowUsageType.1.0.0](../reference-data/WorkflowUsageType.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractReferenceType
-
-
-## Outgoing Relationships for AbstractReferenceType
-
-![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractReferenceType Referenced by other Entities
-
-![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

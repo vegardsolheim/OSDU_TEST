@@ -17,6 +17,33 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Seismic3DInterpretationSet
+
+
+## Outgoing Relationships for Seismic3DInterpretationSet
+
+![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Seismic3DInterpretationSet Referenced by other Entities
+
+![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of Seismic3DInterpretationSet System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -210,33 +237,6 @@ A seismic 3D interpretation survey is a collection of trace datasets with a comm
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred3DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred3DInterpretationSetID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Seismic3DInterpretationSet
-
-
-## Outgoing Relationships for Seismic3DInterpretationSet
-
-![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Seismic3DInterpretationSet Referenced by other Entities
-
-![Seismic3DInterpretationSet](../_diagrams/master-data/Seismic3DInterpretationSet.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

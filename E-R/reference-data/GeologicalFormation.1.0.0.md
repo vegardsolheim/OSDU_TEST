@@ -16,6 +16,33 @@ The name given to a body of rock having a consistent set of physical (litho-stra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeologicalFormation
+
+
+## Outgoing Relationships for GeologicalFormation
+
+![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeologicalFormation Referenced by other Entities
+
+![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GeologicalFormation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ The name given to a body of rock having a consistent set of physical (litho-stra
 | Referred to by | [Wellbore.1.0.0](../master-data/Wellbore.1.0.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | TargetFormation | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TargetFormation | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GeologicalFormation
-
-
-## Outgoing Relationships for GeologicalFormation
-
-![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GeologicalFormation Referenced by other Entities
-
-![GeologicalFormation](../_diagrams/reference-data/GeologicalFormation.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

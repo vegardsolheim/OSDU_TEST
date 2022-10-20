@@ -17,6 +17,33 @@ Type of product produced in context of the well site.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellSiteProductType
+
+
+## Outgoing Relationships for WellSiteProductType
+
+![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellSiteProductType Referenced by other Entities
+
+![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellSiteProductType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -125,33 +152,6 @@ Type of product produced in context of the well site.
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Cost[].ProductType | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Cost[].ProductType | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellSiteProductType
-
-
-## Outgoing Relationships for WellSiteProductType
-
-![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellSiteProductType Referenced by other Entities
-
-![WellSiteProductType](../_diagrams/reference-data/WellSiteProductType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

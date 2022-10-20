@@ -17,6 +17,33 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams File.OGC.GeoTIFF
+
+
+## Outgoing Relationships for File.OGC.GeoTIFF
+
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## File.OGC.GeoTIFF Referenced by other Entities
+
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of File.OGC.GeoTIFF System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -125,33 +152,6 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | TraceRelationFileID | one | Untyped relationship |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | TraceRelationFileID | one | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram File.OGC.GeoTIFF
-
-
-## Outgoing Relationships for File.OGC.GeoTIFF
-
-![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## File.OGC.GeoTIFF Referenced by other Entities
-
-![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

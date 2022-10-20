@@ -17,6 +17,33 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams IndexableElement
+
+
+## Outgoing Relationships for IndexableElement
+
+![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## IndexableElement Referenced by other Entities
+
+![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of IndexableElement System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -149,33 +176,6 @@ IndexableElement follows the RESQML pattern. IndexableElement is used to 1) cont
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | IndexableElementID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](../work-product-component/SubRepresentation.1.0.0.md) | NestedIndexableElementID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram IndexableElement
-
-
-## Outgoing Relationships for IndexableElement
-
-![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## IndexableElement Referenced by other Entities
-
-![IndexableElement](../_diagrams/reference-data/IndexableElement.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

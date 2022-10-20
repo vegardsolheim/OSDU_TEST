@@ -18,6 +18,33 @@ One of potentially many boundary interpretations as a single consistent descript
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicUnitInterpretation
+
+
+## Outgoing Relationships for StratigraphicUnitInterpretation
+
+![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicUnitInterpretation Referenced by other Entities
+
+![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicUnitInterpretation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -217,33 +244,6 @@ One of potentially many boundary interpretations as a single consistent descript
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreIntervalSet.1.0.0](WellboreIntervalSet.1.0.0.md) | Intervals[].GeologicUnitInterpretationIDs[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicUnitInterpretation
-
-
-## Outgoing Relationships for StratigraphicUnitInterpretation
-
-![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicUnitInterpretation Referenced by other Entities
-
-![StratigraphicUnitInterpretation](../_diagrams/work-product-component/StratigraphicUnitInterpretation.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularAssembly
+
+
+## Outgoing Relationships for TubularAssembly
+
+![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularAssembly Referenced by other Entities
+
+![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TubularAssembly System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -216,33 +243,6 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ParentAssemblyID | one |  |
 | Referred to by | [WellboreArchitecture.1.0.0](../master-data/WellboreArchitecture.1.0.0.md) | InstalledTubulars[].TubularAssemblyID | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TubularAssembly
-
-
-## Outgoing Relationships for TubularAssembly
-
-![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TubularAssembly Referenced by other Entities
-
-![TubularAssembly](../_diagrams/work-product-component/TubularAssembly.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

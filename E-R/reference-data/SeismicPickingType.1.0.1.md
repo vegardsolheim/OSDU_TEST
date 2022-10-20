@@ -17,6 +17,33 @@ The method that is used to make the seismic picks.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicPickingType
+
+
+## Outgoing Relationships for SeismicPickingType
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicPickingType Referenced by other Entities
+
+![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicPickingType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -123,33 +150,6 @@ The method that is used to make the seismic picks.
 | Referred to by | [SeismicFault.1.0.0](../work-product-component/SeismicFault.1.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | SeismicPickingTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | SeismicPickingTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicPickingType
-
-
-## Outgoing Relationships for SeismicPickingType
-
-![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicPickingType Referenced by other Entities
-
-![SeismicPickingType](../_diagrams/reference-data/SeismicPickingType.1.0.1.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

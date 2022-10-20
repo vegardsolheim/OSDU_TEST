@@ -14,6 +14,33 @@ The purpose of this schema is best understood in the context of a columnar datas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractReferencePropertyType
+
+
+## Outgoing Relationships for AbstractReferencePropertyType
+
+![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractReferencePropertyType Referenced by other Entities
+
+![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractReferencePropertyType Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -43,33 +70,6 @@ The purpose of this schema is best understood in the context of a columnar datas
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | KeyColumns[] | many (as array) |  |
 | Included by | [ColumnBasedTableType.1.0.0](../reference-data/ColumnBasedTableType.1.0.0.md) | Columns[] | many (as array) |  |
 | Included by | [GenericProperty.1.0.0](../work-product-component/GenericProperty.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractReferencePropertyType
-
-
-## Outgoing Relationships for AbstractReferencePropertyType
-
-![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractReferencePropertyType Referenced by other Entities
-
-![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

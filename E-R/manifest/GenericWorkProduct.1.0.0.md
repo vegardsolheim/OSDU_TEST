@@ -14,6 +14,33 @@ An auto-generated placeholder schema representing work-product group-type record
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericWorkProduct
+
+
+## Outgoing Relationships for GenericWorkProduct
+
+![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericWorkProduct Referenced by other Entities
+
+![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GenericWorkProduct System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -102,33 +129,6 @@ An auto-generated placeholder schema representing work-product group-type record
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProduct | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GenericWorkProduct
-
-
-## Outgoing Relationships for GenericWorkProduct
-
-![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GenericWorkProduct Referenced by other Entities
-
-![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

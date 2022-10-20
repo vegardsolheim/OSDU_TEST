@@ -17,6 +17,33 @@ The method of introducing seismic energy  into the earth. This list is about typ
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicEnergySourceType
+
+
+## Outgoing Relationships for SeismicEnergySourceType
+
+![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicEnergySourceType Referenced by other Entities
+
+![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicEnergySourceType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -136,33 +163,6 @@ The method of introducing seismic energy  into the earth. This list is about typ
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | EnergySourceTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SourceConfigurations[].EnergySourceTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicEnergySourceType
-
-
-## Outgoing Relationships for SeismicEnergySourceType
-
-![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicEnergySourceType Referenced by other Entities
-
-![SeismicEnergySourceType](../_diagrams/reference-data/SeismicEnergySourceType.1.0.1.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

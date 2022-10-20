@@ -17,6 +17,33 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Seismic2DInterpretationSet
+
+
+## Outgoing Relationships for Seismic2DInterpretationSet
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Seismic2DInterpretationSet Referenced by other Entities
+
+![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of Seismic2DInterpretationSet System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -213,33 +240,6 @@ A seismic 2D interpretation set is a collection of logical processed lines and a
 | Referred to by | [SeismicTraceData.1.1.0](../work-product-component/SeismicTraceData.1.1.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | Preferred2DInterpretationSetID | one |  |
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | Preferred2DInterpretationSetID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Seismic2DInterpretationSet
-
-
-## Outgoing Relationships for Seismic2DInterpretationSet
-
-![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Seismic2DInterpretationSet Referenced by other Entities
-
-![Seismic2DInterpretationSet](../_diagrams/master-data/Seismic2DInterpretationSet.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

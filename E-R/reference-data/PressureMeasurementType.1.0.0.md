@@ -17,6 +17,33 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PressureMeasurementType
+
+
+## Outgoing Relationships for PressureMeasurementType
+
+![PressureMeasurementType](../_diagrams/reference-data/PressureMeasurementType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PressureMeasurementType Referenced by other Entities
+
+![PressureMeasurementType](../_diagrams/reference-data/PressureMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PressureMeasurementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ The enumeration for PressureMeasurement types like Ambient or Overburden.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].Conditions.PressureMeasurementTypeID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].Conditions.PressureMeasurementTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PressureMeasurementType
-
-
-## Outgoing Relationships for PressureMeasurementType
-
-![PressureMeasurementType](../_diagrams/reference-data/PressureMeasurementType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PressureMeasurementType Referenced by other Entities
-
-![PressureMeasurementType](../_diagrams/reference-data/PressureMeasurementType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

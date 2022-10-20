@@ -17,6 +17,33 @@ Type of Organisational Role that a person can perform
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PersonnelOrganisationRole
+
+
+## Outgoing Relationships for PersonnelOrganisationRole
+
+![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PersonnelOrganisationRole Referenced by other Entities
+
+![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PersonnelOrganisationRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ Type of Organisational Role that a person can perform
 | Referred to by | [OperationsReport.1.0.0](../master-data/OperationsReport.1.0.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [OperationsReport.1.1.0](../master-data/OperationsReport.1.1.0.md) | Personnel[].OrganizationRole | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PersonnelOrganisationRole
-
-
-## Outgoing Relationships for PersonnelOrganisationRole
-
-![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PersonnelOrganisationRole Referenced by other Entities
-
-![PersonnelOrganisationRole](../_diagrams/reference-data/PersonnelOrganisationRole.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

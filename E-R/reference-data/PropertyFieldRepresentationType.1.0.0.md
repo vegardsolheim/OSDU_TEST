@@ -16,6 +16,33 @@ The type of topology used to represent the discrete velocity observations, such 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PropertyFieldRepresentationType
+
+
+## Outgoing Relationships for PropertyFieldRepresentationType
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PropertyFieldRepresentationType Referenced by other Entities
+
+![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PropertyFieldRepresentationType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -112,33 +139,6 @@ The type of topology used to represent the discrete velocity observations, such 
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | PropertyFieldRepresentationType | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | PropertyFieldRepresentationType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PropertyFieldRepresentationType
-
-
-## Outgoing Relationships for PropertyFieldRepresentationType
-
-![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PropertyFieldRepresentationType Referenced by other Entities
-
-![PropertyFieldRepresentationType](../_diagrams/reference-data/PropertyFieldRepresentationType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

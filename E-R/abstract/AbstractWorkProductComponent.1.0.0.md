@@ -16,6 +16,33 @@ Generic reference object containing the universal properties of a Work Product C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractWorkProductComponent
+
+
+## Outgoing Relationships for AbstractWorkProductComponent
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractWorkProductComponent Referenced by other Entities
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractWorkProductComponent Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -144,33 +171,6 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | allOf | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractWorkProductComponent
-
-
-## Outgoing Relationships for AbstractWorkProductComponent
-
-![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractWorkProductComponent Referenced by other Entities
-
-![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

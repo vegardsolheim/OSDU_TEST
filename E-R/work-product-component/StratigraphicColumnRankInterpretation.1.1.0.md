@@ -19,6 +19,33 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicColumnRankInterpretation
+
+
+## Outgoing Relationships for StratigraphicColumnRankInterpretation
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicColumnRankInterpretation Referenced by other Entities
+
+![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicColumnRankInterpretation System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -204,33 +231,6 @@ A global hierarchy containing an ordered list of stratigraphic unit interpretati
 | Referred to by | [WellboreMarkerSet.1.2.0](WellboreMarkerSet.1.2.0.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](WellboreMarkerSet.1.2.1.md) | StratigraphicColumnRankInterpretationID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicColumnRankInterpretation
-
-
-## Outgoing Relationships for StratigraphicColumnRankInterpretation
-
-![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicColumnRankInterpretation Referenced by other Entities
-
-![StratigraphicColumnRankInterpretation](../_diagrams/work-product-component/StratigraphicColumnRankInterpretation.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

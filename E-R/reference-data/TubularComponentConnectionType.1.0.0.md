@@ -16,6 +16,33 @@ Used to describe the type of tubular component connections.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularComponentConnectionType
+
+
+## Outgoing Relationships for TubularComponentConnectionType
+
+![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularComponentConnectionType Referenced by other Entities
+
+![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TubularComponentConnectionType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ Used to describe the type of tubular component connections.
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentBottomConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTopConnectionTypeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentBottomConnectionTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TubularComponentConnectionType
-
-
-## Outgoing Relationships for TubularComponentConnectionType
-
-![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TubularComponentConnectionType Referenced by other Entities
-
-![TubularComponentConnectionType](../_diagrams/reference-data/TubularComponentConnectionType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

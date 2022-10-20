@@ -15,6 +15,33 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractColumnBasedTable
+
+
+## Outgoing Relationships for AbstractColumnBasedTable
+
+![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractColumnBasedTable Referenced by other Entities
+
+![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractColumnBasedTable Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -58,33 +85,6 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [WellboreIntervalSet.1.0.0](../work-product-component/WellboreIntervalSet.1.0.0.md) | IntervalProperties | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractColumnBasedTable
-
-
-## Outgoing Relationships for AbstractColumnBasedTable
-
-![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractColumnBasedTable Referenced by other Entities
-
-![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

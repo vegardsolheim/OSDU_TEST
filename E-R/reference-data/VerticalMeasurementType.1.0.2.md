@@ -17,6 +17,33 @@ A horizontal plane of reference for well depth and elevation measurements.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams VerticalMeasurementType
+
+
+## Outgoing Relationships for VerticalMeasurementType
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## VerticalMeasurementType Referenced by other Entities
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of VerticalMeasurementType System Properties (Version 1.0.2)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -177,33 +204,6 @@ A horizontal plane of reference for well depth and elevation measurements.
 | Referred to by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | VerticalMeasurementTypeID | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | VerticalMeasurementTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram VerticalMeasurementType
-
-
-## Outgoing Relationships for VerticalMeasurementType
-
-![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## VerticalMeasurementType Referenced by other Entities
-
-![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.2.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

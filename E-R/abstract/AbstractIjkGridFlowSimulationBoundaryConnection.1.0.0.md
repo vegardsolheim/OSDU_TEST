@@ -14,33 +14,8 @@ This structure intends to define the reservoir boundary connection in an IJK gri
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
-## Table of AbstractIjkGridFlowSimulationBoundaryConnection Properties (Version 1.0.0)
- 
-|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
-|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-|GridID &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.0.0.md)| |string|optional|Grid ID|The grid which is in connection|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
-|LowerI| |integer|optional|Lower I index|The lower included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
-|UpperI| |integer|optional|Upper I index|The upper included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
-|LowerJ| |integer|optional|Lower J index|The lower included J index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|UpperJ| |integer|optional|Upper J index|The upper included J index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|LowerK| |integer|optional|Lower K index|The lower included K index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
-|UpperK| |integer|optional|Upper K index|The upper included K index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
-|Face &rarr; [IjkCellFace](../reference-data/IjkCellFace.1.0.0.md)| |string|optional|Face|The faces of the box of the grid which are in connection|<code>^[\w\-\.]+:reference-data\-\-IjkCellFace:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkCellFace](../reference-data/IjkCellFace.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--IjkCellFace:J_MINUS:|
-|TransmissibilityMultiplier| |number|optional|Transmissibility multiplier|The transmissibility multiplier of the connection|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|0.75|
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
 
-# AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0 Usage
-
-|Usage Kind|Target Entity|Target Property|Cardinality|Note|
-|-----|-----|-----|-----|-----|
-| Included by | [IjkGridNumericalAquiferRepresentation.1.0.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md) | ConnectionSet[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractIjkGridFlowSimulationBoundaryConnection
+# E-R Diagrams AbstractIjkGridFlowSimulationBoundaryConnection
 
 
 ## Outgoing Relationships for AbstractIjkGridFlowSimulationBoundaryConnection
@@ -63,6 +38,31 @@ This structure intends to define the reservoir boundary connection in an IJK gri
 
 ![Legend](../_diagrams/Legend.png)
 
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+## Table of AbstractIjkGridFlowSimulationBoundaryConnection Properties (Version 1.0.0)
+ 
+|Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|GridID &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.0.0.md)| |string|optional|Grid ID|The grid which is in connection|<code>^[\w\-\.]+:work-product-component\-\-IjkGridRepresentation:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkGridRepresentation](../work-product-component/IjkGridRepresentation.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:work-product-component--IjkGridRepresentation:85348741-3433-406B-9189-22B298C3E2D2:|
+|LowerI| |integer|optional|Lower I index|The lower included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|5|
+|UpperI| |integer|optional|Upper I index|The upper included I index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
+|LowerJ| |integer|optional|Lower J index|The lower included J index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|UpperJ| |integer|optional|Upper J index|The upper included J index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|LowerK| |integer|optional|Lower K index|The lower included K index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|1|
+|UpperK| |integer|optional|Upper K index|The upper included K index of the box of the grid in connection|(No pattern)|(No format)|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|10|
+|Face &rarr; [IjkCellFace](../reference-data/IjkCellFace.1.0.0.md)| |string|optional|Face|The faces of the box of the grid which are in connection|<code>^[\w\-\.]+:reference-data\-\-IjkCellFace:[\w\-\.\:\%]+:[0-9]*$</code> &rarr; [IjkCellFace](../reference-data/IjkCellFace.1.0.0.md)|uri-reference|(No frame of reference)|(No indexing hint)|(Not derived)|(No natural key)|namespace:reference-data--IjkCellFace:J_MINUS:|
+|TransmissibilityMultiplier| |number|optional|Transmissibility multiplier|The transmissibility multiplier of the connection|(No pattern)|(No format)|UOM:dimensionless|(No indexing hint)|(Not derived)|(No natural key)|0.75|
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+# AbstractIjkGridFlowSimulationBoundaryConnection.1.0.0 Usage
+
+|Usage Kind|Target Entity|Target Property|Cardinality|Note|
+|-----|-----|-----|-----|-----|
+| Included by | [IjkGridNumericalAquiferRepresentation.1.0.0](../work-product-component/IjkGridNumericalAquiferRepresentation.1.0.0.md) | ConnectionSet[] | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationCentralizationMethodType
+
+
+## Outgoing Relationships for PerforationCentralizationMethodType
+
+![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationCentralizationMethodType Referenced by other Entities
+
+![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationCentralizationMethodType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ The Perforating Gun Centralization Method Type used in a perforation interval.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationJob.1.0.0](../master-data/PerforationJob.1.0.0.md) | CentralizationMethodID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationCentralizationMethodType
-
-
-## Outgoing Relationships for PerforationCentralizationMethodType
-
-![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationCentralizationMethodType Referenced by other Entities
-
-![PerforationCentralizationMethodType](../_diagrams/reference-data/PerforationCentralizationMethodType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

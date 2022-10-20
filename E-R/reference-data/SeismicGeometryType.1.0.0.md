@@ -16,6 +16,33 @@ Standard values for the general geometrical layout of the seismic acquisition su
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicGeometryType
+
+
+## Outgoing Relationships for SeismicGeometryType
+
+![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicGeometryType Referenced by other Entities
+
+![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicGeometryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ Standard values for the general geometrical layout of the seismic acquisition su
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | SeismicGeometryTypeID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | SeismicGeometryTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicGeometryType
-
-
-## Outgoing Relationships for SeismicGeometryType
-
-![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicGeometryType Referenced by other Entities
-
-![SeismicGeometryType](../_diagrams/reference-data/SeismicGeometryType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

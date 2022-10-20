@@ -13,6 +13,33 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Legal Meta Data
+
+
+## Outgoing Relationships for Legal Meta Data
+
+![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legal Meta Data Referenced by other Entities
+
+![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of Legal Meta Data Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -36,33 +63,6 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
 | Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | legal | one |  |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | legal | one |  |
 | Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | legal | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Legal Meta Data
-
-
-## Outgoing Relationships for Legal Meta Data
-
-![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legal Meta Data Referenced by other Entities
-
-![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

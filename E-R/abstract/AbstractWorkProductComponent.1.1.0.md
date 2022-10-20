@@ -15,6 +15,33 @@ Generic reference object containing the universal properties of a Work Product C
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractWorkProductComponent
+
+
+## Outgoing Relationships for AbstractWorkProductComponent
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractWorkProductComponent Referenced by other Entities
+
+![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractWorkProductComponent Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -85,33 +112,6 @@ Generic reference object containing the universal properties of a Work Product C
 | Included by | [SeismicTraceData.1.2.0](../work-product-component/SeismicTraceData.1.2.0.md) | allOf | one |  |
 | Included by | [SeismicTraceData.1.3.0](../work-product-component/SeismicTraceData.1.3.0.md) | allOf | one |  |
 | Included by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractWorkProductComponent
-
-
-## Outgoing Relationships for AbstractWorkProductComponent
-
-![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractWorkProductComponent Referenced by other Entities
-
-![AbstractWorkProductComponent](../_diagrams/abstract/AbstractWorkProductComponent.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

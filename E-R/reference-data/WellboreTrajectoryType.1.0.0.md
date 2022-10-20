@@ -18,6 +18,33 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellboreTrajectoryType
+
+
+## Outgoing Relationships for WellboreTrajectoryType
+
+![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellboreTrajectoryType Referenced by other Entities
+
+![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellboreTrajectoryType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -134,33 +161,6 @@ Profile Type [Well Profile Type, Wellbore Trajectory Type] is the general geomet
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | WellboreTrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TrajectoryTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | WellboreTrajectoryTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellboreTrajectoryType
-
-
-## Outgoing Relationships for WellboreTrajectoryType
-
-![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellboreTrajectoryType Referenced by other Entities
-
-![WellboreTrajectoryType](../_diagrams/reference-data/WellboreTrajectoryType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

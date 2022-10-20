@@ -18,6 +18,33 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StratigraphicRoleType
+
+
+## Outgoing Relationships for StratigraphicRoleType
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StratigraphicRoleType Referenced by other Entities
+
+![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StratigraphicRoleType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -129,33 +156,6 @@ The role or type of stratigraphy, e.g., Chronostratigraphic, Lithostratigraphic,
 | Referred to by | [StratigraphicColumnRankInterpretation.1.1.0](../work-product-component/StratigraphicColumnRankInterpretation.1.1.0.md) | StratigraphicRoleType | one |  |
 | Referred to by | [StratigraphicColumnRankUnitType.1.0.0](StratigraphicColumnRankUnitType.1.0.0.md) | StratigraphicRoleTypeID | one |  |
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](../work-product-component/StratigraphicUnitInterpretation.1.0.0.md) | StratigraphicRoleTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StratigraphicRoleType
-
-
-## Outgoing Relationships for StratigraphicRoleType
-
-![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StratigraphicRoleType Referenced by other Entities
-
-![StratigraphicRoleType](../_diagrams/reference-data/StratigraphicRoleType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

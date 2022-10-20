@@ -17,6 +17,33 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams MarkerPropertyType
+
+
+## Outgoing Relationships for MarkerPropertyType
+
+![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## MarkerPropertyType Referenced by other Entities
+
+![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of MarkerPropertyType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -199,33 +226,6 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
 | Referred to by | [WellboreMarkerSet.1.1.0](../work-product-component/WellboreMarkerSet.1.1.0.md) | AvailableMarkerProperties[].MarkerPropertyTypeID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.2.0](../work-product-component/WellboreMarkerSet.1.2.0.md) | AvailableMarkerProperties[].MarkerPropertyTypeID | many (as array) |  |
 | Referred to by | [WellboreMarkerSet.1.2.1](../work-product-component/WellboreMarkerSet.1.2.1.md) | AvailableMarkerProperties[].MarkerPropertyTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram MarkerPropertyType
-
-
-## Outgoing Relationships for MarkerPropertyType
-
-![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## MarkerPropertyType Referenced by other Entities
-
-![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

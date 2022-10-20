@@ -17,6 +17,33 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams StandardsOrganisation
+
+
+## Outgoing Relationships for StandardsOrganisation
+
+![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## StandardsOrganisation Referenced by other Entities
+
+![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of StandardsOrganisation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -149,33 +176,6 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [LogCurveType.1.1.0](LogCurveType.1.1.0.md) | AcquisitionCompanyID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram StandardsOrganisation
-
-
-## Outgoing Relationships for StandardsOrganisation
-
-![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## StandardsOrganisation Referenced by other Entities
-
-![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

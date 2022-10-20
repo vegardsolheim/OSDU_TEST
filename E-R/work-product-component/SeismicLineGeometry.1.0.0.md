@@ -17,6 +17,33 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicLineGeometry
+
+
+## Outgoing Relationships for SeismicLineGeometry
+
+![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicLineGeometry Referenced by other Entities
+
+![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicLineGeometry System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -219,33 +246,6 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.1.0](VelocityModeling.1.1.0.md) | SeismicLineGeometries[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicLineGeometry
-
-
-## Outgoing Relationships for SeismicLineGeometry
-
-![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicLineGeometry Referenced by other Entities
-
-![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

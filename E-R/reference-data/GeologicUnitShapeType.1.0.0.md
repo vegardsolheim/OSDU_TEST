@@ -17,6 +17,33 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeologicUnitShapeType
+
+
+## Outgoing Relationships for GeologicUnitShapeType
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeologicUnitShapeType Referenced by other Entities
+
+![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GeologicUnitShapeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -128,33 +155,6 @@ GeologicUnitShapeType holds the values for 3D shape classifications correspondin
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GeologicUnitShapeType
-
-
-## Outgoing Relationships for GeologicUnitShapeType
-
-![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GeologicUnitShapeType Referenced by other Entities
-
-![GeologicUnitShapeType](../_diagrams/reference-data/GeologicUnitShapeType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

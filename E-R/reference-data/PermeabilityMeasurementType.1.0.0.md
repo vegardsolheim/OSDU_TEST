@@ -17,6 +17,33 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PermeabilityMeasurementType
+
+
+## Outgoing Relationships for PermeabilityMeasurementType
+
+![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PermeabilityMeasurementType Referenced by other Entities
+
+![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PermeabilityMeasurementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -122,33 +149,6 @@ The kind of permeability measurement applied in, e.g., routine core analysis.
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.0.0](../work-product-component/RockSampleAnalysis.1.0.0.md) | RCAMeasurements[].PermeabilityMeasurementTypeID | many (as array) |  |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | RCAMeasurements[].PermeabilityMeasurementTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PermeabilityMeasurementType
-
-
-## Outgoing Relationships for PermeabilityMeasurementType
-
-![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PermeabilityMeasurementType Referenced by other Entities
-
-![PermeabilityMeasurementType](../_diagrams/reference-data/PermeabilityMeasurementType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

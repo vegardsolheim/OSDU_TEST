@@ -15,6 +15,33 @@ Common resources to be injected at root 'data' level for every entity, which is 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OSDU Common Resources
+
+
+## Outgoing Relationships for OSDU Common Resources
+
+![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OSDU Common Resources Referenced by other Entities
+
+![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of OSDU Common Resources Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -40,33 +67,6 @@ Common resources to be injected at root 'data' level for every entity, which is 
 | Included by | [GenericReferenceData.1.0.0](../manifest/GenericReferenceData.1.0.0.md) | allOf | one |  |
 | Included by | [GenericWorkProduct.1.0.0](../manifest/GenericWorkProduct.1.0.0.md) | allOf | one |  |
 | Included by | [GenericWorkProductComponent.1.0.0](../manifest/GenericWorkProductComponent.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram OSDU Common Resources
-
-
-## Outgoing Relationships for OSDU Common Resources
-
-![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## OSDU Common Resources Referenced by other Entities
-
-![OSDU Common Resources](../_diagrams/abstract/AbstractCommonResources.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

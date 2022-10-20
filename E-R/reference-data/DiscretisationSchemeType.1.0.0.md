@@ -16,6 +16,33 @@ Describes geometrically where in a discretised cell representation of a velocity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams DiscretisationSchemeType
+
+
+## Outgoing Relationships for DiscretisationSchemeType
+
+![DiscretisationSchemeType](../_diagrams/reference-data/DiscretisationSchemeType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## DiscretisationSchemeType Referenced by other Entities
+
+![DiscretisationSchemeType](../_diagrams/reference-data/DiscretisationSchemeType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of DiscretisationSchemeType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -112,33 +139,6 @@ Describes geometrically where in a discretised cell representation of a velocity
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | DiscretisationSchemeType | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | DiscretisationSchemeType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram DiscretisationSchemeType
-
-
-## Outgoing Relationships for DiscretisationSchemeType
-
-![DiscretisationSchemeType](../_diagrams/reference-data/DiscretisationSchemeType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## DiscretisationSchemeType Referenced by other Entities
-
-![DiscretisationSchemeType](../_diagrams/reference-data/DiscretisationSchemeType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

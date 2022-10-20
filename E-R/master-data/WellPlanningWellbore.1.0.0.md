@@ -19,6 +19,33 @@ A hole in the ground extending from a point at the earth's surface to the maximu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellPlanningWellbore
+
+
+## Outgoing Relationships for WellPlanningWellbore
+
+![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellPlanningWellbore Referenced by other Entities
+
+![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellPlanningWellbore System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -109,33 +136,6 @@ A hole in the ground extending from a point at the earth's surface to the maximu
 | Referred to by | [PlannedCementJob.1.0.0](PlannedCementJob.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [PlannedLithology.1.0.0](../work-product-component/PlannedLithology.1.0.0.md) | WellboreID | one |  |
 | Referred to by | [WellBarrierElementTest.1.0.0](WellBarrierElementTest.1.0.0.md) | WellboreID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellPlanningWellbore
-
-
-## Outgoing Relationships for WellPlanningWellbore
-
-![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellPlanningWellbore Referenced by other Entities
-
-![WellPlanningWellbore](../_diagrams/master-data/WellPlanningWellbore.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

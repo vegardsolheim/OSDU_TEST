@@ -16,6 +16,33 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PetroleumSystemElementType
+
+
+## Outgoing Relationships for PetroleumSystemElementType
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PetroleumSystemElementType Referenced by other Entities
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PetroleumSystemElementType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -113,33 +140,6 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [SeismicHorizon.1.0.0](../work-product-component/SeismicHorizon.1.0.0.md) | PetroleumSystemElementTypeID | one |  |
 | Referred to by | [SeismicHorizon.1.1.0](../work-product-component/SeismicHorizon.1.1.0.md) | PetroleumSystemElementTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PetroleumSystemElementType
-
-
-## Outgoing Relationships for PetroleumSystemElementType
-
-![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PetroleumSystemElementType Referenced by other Entities
-
-![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

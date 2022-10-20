@@ -14,6 +14,33 @@ An auto-generated placeholder schema representing master-data group-type records
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericMasterData
+
+
+## Outgoing Relationships for GenericMasterData
+
+![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericMasterData Referenced by other Entities
+
+![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GenericMasterData System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -55,33 +82,6 @@ An auto-generated placeholder schema representing master-data group-type records
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | MasterData[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GenericMasterData
-
-
-## Outgoing Relationships for GenericMasterData
-
-![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GenericMasterData Referenced by other Entities
-
-![GenericMasterData](../_diagrams/manifest/GenericMasterData.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

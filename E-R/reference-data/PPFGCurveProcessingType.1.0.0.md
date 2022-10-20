@@ -16,6 +16,33 @@ Describes the level of processing each PPFG curve went through
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGCurveProcessingType
+
+
+## Outgoing Relationships for PPFGCurveProcessingType
+
+![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGCurveProcessingType Referenced by other Entities
+
+![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PPFGCurveProcessingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -116,33 +143,6 @@ Describes the level of processing each PPFG curve went through
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveDataProcessingTypeIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PPFGCurveProcessingType
-
-
-## Outgoing Relationships for PPFGCurveProcessingType
-
-![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGCurveProcessingType Referenced by other Entities
-
-![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

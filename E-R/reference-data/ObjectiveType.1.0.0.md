@@ -16,6 +16,33 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ObjectiveType
+
+
+## Outgoing Relationships for ObjectiveType
+
+![ObjectiveType](../_diagrams/reference-data/ObjectiveType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ObjectiveType Referenced by other Entities
+
+![ObjectiveType](../_diagrams/reference-data/ObjectiveType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ObjectiveType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -113,33 +140,6 @@ Purpose or intended use of a work product component, such as Stacking, Depth Mig
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [VelocityModeling.1.0.0](../work-product-component/VelocityModeling.1.0.0.md) | ObjectiveType | one |  |
 | Referred to by | [VelocityModeling.1.1.0](../work-product-component/VelocityModeling.1.1.0.md) | ObjectiveType | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ObjectiveType
-
-
-## Outgoing Relationships for ObjectiveType
-
-![ObjectiveType](../_diagrams/reference-data/ObjectiveType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ObjectiveType Referenced by other Entities
-
-![ObjectiveType](../_diagrams/reference-data/ObjectiveType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

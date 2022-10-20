@@ -17,6 +17,33 @@ Stores an ordered list of times, for example used for time-dependent properties 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TimeSeries
+
+
+## Outgoing Relationships for TimeSeries
+
+![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TimeSeries Referenced by other Entities
+
+![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TimeSeries System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -182,33 +209,6 @@ Stores an ordered list of times, for example used for time-dependent properties 
 | Referred to by | [SeismicTraceData.1.3.0](SeismicTraceData.1.3.0.md) | TimeSeriesID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TimeSeries
-
-
-## Outgoing Relationships for TimeSeries
-
-![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TimeSeries Referenced by other Entities
-
-![TimeSeries](../_diagrams/work-product-component/TimeSeries.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

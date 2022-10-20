@@ -14,6 +14,33 @@ An auto-generated placeholder schema representing reference-data group-type reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericReferenceData
+
+
+## Outgoing Relationships for GenericReferenceData
+
+![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericReferenceData Referenced by other Entities
+
+![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GenericReferenceData System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -55,33 +82,6 @@ An auto-generated placeholder schema representing reference-data group-type reco
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | ReferenceData[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GenericReferenceData
-
-
-## Outgoing Relationships for GenericReferenceData
-
-![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GenericReferenceData Referenced by other Entities
-
-![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -13,6 +13,33 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractGeoContext
+
+
+## Outgoing Relationships for AbstractGeoContext
+
+![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractGeoContext Referenced by other Entities
+
+![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractGeoContext Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -39,33 +66,6 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
 | Included by | [AbstractMaster.1.1.0](AbstractMaster.1.1.0.md) | GeoContexts[] | many (as array) |  |
 | Included by | [AbstractWorkProductComponent.1.0.0](AbstractWorkProductComponent.1.0.0.md) | GeoContexts[] | many (as array) |  |
 | Included by | [AbstractWorkProductComponent.1.1.0](AbstractWorkProductComponent.1.1.0.md) | GeoContexts[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractGeoContext
-
-
-## Outgoing Relationships for AbstractGeoContext
-
-![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractGeoContext Referenced by other Entities
-
-![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -16,6 +16,33 @@ Reflects the lithological unit a PPFG curve is representing
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGCurveLithoType
+
+
+## Outgoing Relationships for PPFGCurveLithoType
+
+![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGCurveLithoType Referenced by other Entities
+
+![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PPFGCurveLithoType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -114,33 +141,6 @@ Reflects the lithological unit a PPFG curve is representing
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveLithologyID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PPFGCurveLithoType
-
-
-## Outgoing Relationships for PPFGCurveLithoType
-
-![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGCurveLithoType Referenced by other Entities
-
-![PPFGCurveLithoType](../_diagrams/reference-data/PPFGCurveLithoType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

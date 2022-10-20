@@ -16,6 +16,33 @@ A named geographical area which is defined and administered by an official entit
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeoPoliticalEntity
+
+
+## Outgoing Relationships for GeoPoliticalEntity
+
+![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeoPoliticalEntity Referenced by other Entities
+
+![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GeoPoliticalEntity System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -142,33 +169,6 @@ A named geographical area which is defined and administered by an official entit
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellPlanningWell.1.0.0](WellPlanningWell.1.0.0.md) | BlockID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GeoPoliticalEntity
-
-
-## Outgoing Relationships for GeoPoliticalEntity
-
-![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GeoPoliticalEntity Referenced by other Entities
-
-![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

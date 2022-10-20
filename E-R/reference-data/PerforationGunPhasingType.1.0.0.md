@@ -17,6 +17,33 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunPhasingType
+
+
+## Outgoing Relationships for PerforationGunPhasingType
+
+![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunPhasingType Referenced by other Entities
+
+![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationGunPhasingType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -129,33 +156,6 @@ The Perforating Gun Phasing (the angle between perforations), always measured in
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunCarrierPhasing | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationGunPhasingType
-
-
-## Outgoing Relationships for PerforationGunPhasingType
-
-![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationGunPhasingType Referenced by other Entities
-
-![PerforationGunPhasingType](../_diagrams/reference-data/PerforationGunPhasingType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

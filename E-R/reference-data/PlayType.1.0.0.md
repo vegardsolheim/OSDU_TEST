@@ -18,6 +18,33 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PlayType
+
+
+## Outgoing Relationships for PlayType
+
+![PlayType](../_diagrams/reference-data/PlayType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PlayType Referenced by other Entities
+
+![PlayType](../_diagrams/reference-data/PlayType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PlayType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -135,33 +162,6 @@ Play Type [Well Play Type] is the focus or area conducive to hydrocarbon discove
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayTypeID | one |  |
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | PlayTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PlayType
-
-
-## Outgoing Relationships for PlayType
-
-![PlayType](../_diagrams/reference-data/PlayType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PlayType Referenced by other Entities
-
-![PlayType](../_diagrams/reference-data/PlayType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

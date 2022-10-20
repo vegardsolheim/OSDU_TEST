@@ -16,6 +16,33 @@ The geographic environment in which operations occur or data is collected.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams OperatingEnvironment
+
+
+## Outgoing Relationships for OperatingEnvironment
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## OperatingEnvironment Referenced by other Entities
+
+![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of OperatingEnvironment System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -123,33 +150,6 @@ The geographic environment in which operations occur or data is collected.
 | Referred to by | [SeismicAcquisitionSurvey.1.0.0](../master-data/SeismicAcquisitionSurvey.1.0.0.md) | OperatingEnvironmentID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.1.0](../master-data/SeismicAcquisitionSurvey.1.1.0.md) | OperatingEnvironmentID | one |  |
 | Referred to by | [SeismicAcquisitionSurvey.1.2.0](../master-data/SeismicAcquisitionSurvey.1.2.0.md) | OperatingEnvironmentID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram OperatingEnvironment
-
-
-## Outgoing Relationships for OperatingEnvironment
-
-![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## OperatingEnvironment Referenced by other Entities
-
-![OperatingEnvironment](../_diagrams/reference-data/OperatingEnvironment.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

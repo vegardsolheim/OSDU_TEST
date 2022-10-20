@@ -16,6 +16,33 @@ A list of cell (and optionally local face) connections in a grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GridConnectionSetRepresentation
+
+
+## Outgoing Relationships for GridConnectionSetRepresentation
+
+![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GridConnectionSetRepresentation Referenced by other Entities
+
+![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GridConnectionSetRepresentation System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -198,33 +225,6 @@ A list of cell (and optionally local face) connections in a grid.
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GridConnectionSetRepresentation
-
-
-## Outgoing Relationships for GridConnectionSetRepresentation
-
-![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GridConnectionSetRepresentation Referenced by other Entities
-
-![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

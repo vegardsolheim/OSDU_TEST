@@ -13,6 +13,33 @@ The shared properties for a bin grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractBinGrid
+
+
+## Outgoing Relationships for AbstractBinGrid
+
+![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractBinGrid Referenced by other Entities
+
+![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractBinGrid Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -59,33 +86,6 @@ The shared properties for a bin grid.
 |-----|-----|-----|-----|-----|
 | Included by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | EmbeddedBinGrid | one |  |
 | Included by | [SeismicBinGrid.1.0.0](../work-product-component/SeismicBinGrid.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractBinGrid
-
-
-## Outgoing Relationships for AbstractBinGrid
-
-![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractBinGrid Referenced by other Entities
-
-![AbstractBinGrid](../_diagrams/abstract/AbstractBinGrid.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

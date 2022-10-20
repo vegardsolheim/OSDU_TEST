@@ -21,6 +21,33 @@ Used to describe any kind of coordinate reference system. The type is identified
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams CoordinateReferenceSystem
+
+
+## Outgoing Relationships for CoordinateReferenceSystem
+
+![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## CoordinateReferenceSystem Referenced by other Entities
+
+![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of CoordinateReferenceSystem System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -365,33 +392,6 @@ Used to describe any kind of coordinate reference system. The type is identified
 | Referred to by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | GeographicCRSID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | ProjectedCRSID | one |  |
 | Referred to by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | GeographicCRSID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram CoordinateReferenceSystem
-
-
-## Outgoing Relationships for CoordinateReferenceSystem
-
-![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## CoordinateReferenceSystem Referenced by other Entities
-
-![CoordinateReferenceSystem](../_diagrams/reference-data/CoordinateReferenceSystem.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

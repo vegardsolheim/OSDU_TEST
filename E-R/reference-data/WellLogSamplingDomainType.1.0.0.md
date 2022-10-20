@@ -18,6 +18,33 @@ The reference type for the well log, e.g. the domain of the reference curve. The
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellLogSamplingDomainType
+
+
+## Outgoing Relationships for WellLogSamplingDomainType
+
+![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellLogSamplingDomainType Referenced by other Entities
+
+![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellLogSamplingDomainType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -126,33 +153,6 @@ The reference type for the well log, e.g. the domain of the reference curve. The
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellLog.1.1.0](../work-product-component/WellLog.1.1.0.md) | SamplingDomainTypeID | one |  |
 | Referred to by | [WellLog.1.2.0](../work-product-component/WellLog.1.2.0.md) | SamplingDomainTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellLogSamplingDomainType
-
-
-## Outgoing Relationships for WellLogSamplingDomainType
-
-![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellLogSamplingDomainType Referenced by other Entities
-
-![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

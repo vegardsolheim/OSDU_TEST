@@ -15,6 +15,33 @@ A geographic object which can be described by a set of points.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractSpatialLocation
+
+
+## Outgoing Relationships for AbstractSpatialLocation
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractSpatialLocation Referenced by other Entities
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractSpatialLocation Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -47,33 +74,6 @@ A geographic object which can be described by a set of points.
 | Included by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | GeographicBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ProjectedBottomHoleLocation | one |  |
 | Included by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | GeographicBottomHoleLocation | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractSpatialLocation
-
-
-## Outgoing Relationships for AbstractSpatialLocation
-
-![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractSpatialLocation Referenced by other Entities
-
-![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

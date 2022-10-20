@@ -14,6 +14,33 @@ An auto-generated placeholder schema representing work-product-component group-t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GenericWorkProductComponent
+
+
+## Outgoing Relationships for GenericWorkProductComponent
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GenericWorkProductComponent Referenced by other Entities
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GenericWorkProductComponent System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -88,33 +115,6 @@ An auto-generated placeholder schema representing work-product-component group-t
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
 | Included by | [Manifest.1.0.0](Manifest.1.0.0.md) | WorkProductComponents[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GenericWorkProductComponent
-
-
-## Outgoing Relationships for GenericWorkProductComponent
-
-![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GenericWorkProductComponent Referenced by other Entities
-
-![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

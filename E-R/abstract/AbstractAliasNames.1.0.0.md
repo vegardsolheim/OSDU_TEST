@@ -14,6 +14,33 @@ A list of alternative names for an object.  The preferred name is in a separate,
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractAliasNames
+
+
+## Outgoing Relationships for AbstractAliasNames
+
+![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractAliasNames Referenced by other Entities
+
+![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractAliasNames Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -43,33 +70,6 @@ A list of alternative names for an object.  The preferred name is in a separate,
 | Included by | [Organisation.1.1.0](../master-data/Organisation.1.1.0.md) | OrganisationNameAliases[] | many (as array) | Deprecated |
 | Included by | [Play.1.0.0](../master-data/Play.1.0.0.md) | PlayNameAliases[] | many (as array) | Deprecated |
 | Included by | [Prospect.1.0.0](../master-data/Prospect.1.0.0.md) | ProspectNameAliases[] | many (as array) | Deprecated |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractAliasNames
-
-
-## Outgoing Relationships for AbstractAliasNames
-
-![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractAliasNames Referenced by other Entities
-
-![AbstractAliasNames](../_diagrams/abstract/AbstractAliasNames.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

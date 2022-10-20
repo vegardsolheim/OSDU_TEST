@@ -17,6 +17,33 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams IsolatedInterval
+
+
+## Outgoing Relationships for IsolatedInterval
+
+![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## IsolatedInterval Referenced by other Entities
+
+![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of IsolatedInterval System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -196,33 +223,6 @@ A hydraulic/pressure isolated interval in one or more Wellbores that functions t
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellboreOpening.1.0.0](WellboreOpening.1.0.0.md) | IsolatedIntervalIDs[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram IsolatedInterval
-
-
-## Outgoing Relationships for IsolatedInterval
-
-![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## IsolatedInterval Referenced by other Entities
-
-![IsolatedInterval](../_diagrams/master-data/IsolatedInterval.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

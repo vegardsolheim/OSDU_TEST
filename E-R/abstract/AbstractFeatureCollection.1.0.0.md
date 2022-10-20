@@ -15,6 +15,33 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GeoJSON FeatureCollection
+
+
+## Outgoing Relationships for GeoJSON FeatureCollection
+
+![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GeoJSON FeatureCollection Referenced by other Entities
+
+![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GeoJSON FeatureCollection Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -192,33 +219,6 @@ GeoJSON feature collection as originally published in https://geojson.org/schema
 | Included by | [AbstractSpatialLocation.1.1.0](AbstractSpatialLocation.1.1.0.md) | Wgs84Coordinates | one |  |
 | Included by | [CoordinateReferenceSystem.1.1.0](../reference-data/CoordinateReferenceSystem.1.1.0.md) | Wgs84Coordinates | one |  |
 | Included by | [CoordinateTransformation.1.1.0](../reference-data/CoordinateTransformation.1.1.0.md) | Wgs84Coordinates | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GeoJSON FeatureCollection
-
-
-## Outgoing Relationships for GeoJSON FeatureCollection
-
-![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GeoJSON FeatureCollection Referenced by other Entities
-
-![GeoJSON FeatureCollection](../_diagrams/abstract/AbstractFeatureCollection.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

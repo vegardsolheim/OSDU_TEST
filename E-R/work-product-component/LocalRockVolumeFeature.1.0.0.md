@@ -16,6 +16,33 @@ A volume of rock that is identified based on some specific attribute, like its m
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams LocalRockVolumeFeature
+
+
+## Outgoing Relationships for LocalRockVolumeFeature
+
+![LocalRockVolumeFeature](../_diagrams/work-product-component/LocalRockVolumeFeature.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## LocalRockVolumeFeature Referenced by other Entities
+
+![LocalRockVolumeFeature](../_diagrams/work-product-component/LocalRockVolumeFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of LocalRockVolumeFeature System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -182,33 +209,6 @@ A volume of rock that is identified based on some specific attribute, like its m
 | Referred to by | [StratigraphicUnitInterpretation.1.0.0](StratigraphicUnitInterpretation.1.0.0.md) | FeatureID | one |  |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram LocalRockVolumeFeature
-
-
-## Outgoing Relationships for LocalRockVolumeFeature
-
-![LocalRockVolumeFeature](../_diagrams/work-product-component/LocalRockVolumeFeature.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## LocalRockVolumeFeature Referenced by other Entities
-
-![LocalRockVolumeFeature](../_diagrams/work-product-component/LocalRockVolumeFeature.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

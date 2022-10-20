@@ -17,6 +17,33 @@ A reference value catalog containing the names of the nested analysis objects in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RockSampleAnalysisType
+
+
+## Outgoing Relationships for RockSampleAnalysisType
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RockSampleAnalysisType Referenced by other Entities
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of RockSampleAnalysisType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -120,33 +147,6 @@ A reference value catalog containing the names of the nested analysis objects in
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | AnalysisTypeIDs[] | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram RockSampleAnalysisType
-
-
-## Outgoing Relationships for RockSampleAnalysisType
-
-![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## RockSampleAnalysisType Referenced by other Entities
-
-![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

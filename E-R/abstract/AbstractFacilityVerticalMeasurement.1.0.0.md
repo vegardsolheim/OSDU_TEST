@@ -17,6 +17,33 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractFacilityVerticalMeasurement
+
+
+## Outgoing Relationships for AbstractFacilityVerticalMeasurement
+
+![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractFacilityVerticalMeasurement Referenced by other Entities
+
+![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractFacilityVerticalMeasurement Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -69,33 +96,6 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
 | Included by | [WellboreOpening.1.0.0](../master-data/WellboreOpening.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.0.0](../work-product-component/WellboreTrajectory.1.0.0.md) | VerticalMeasurement | one |  |
 | Included by | [WellboreTrajectory.1.1.0](../work-product-component/WellboreTrajectory.1.1.0.md) | VerticalMeasurement | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractFacilityVerticalMeasurement
-
-
-## Outgoing Relationships for AbstractFacilityVerticalMeasurement
-
-![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractFacilityVerticalMeasurement Referenced by other Entities
-
-![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

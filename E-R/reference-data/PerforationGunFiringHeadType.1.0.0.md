@@ -17,6 +17,33 @@ The Perforating Gun Firing Head Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PerforationGunFiringHeadType
+
+
+## Outgoing Relationships for PerforationGunFiringHeadType
+
+![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunFiringHeadType Referenced by other Entities
+
+![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PerforationGunFiringHeadType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -121,33 +148,6 @@ The Perforating Gun Firing Head Type used in a perforation interval.
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | GunFiringHeadTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PerforationGunFiringHeadType
-
-
-## Outgoing Relationships for PerforationGunFiringHeadType
-
-![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PerforationGunFiringHeadType Referenced by other Entities
-
-![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

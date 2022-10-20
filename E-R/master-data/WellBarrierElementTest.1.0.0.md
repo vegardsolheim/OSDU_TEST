@@ -16,6 +16,33 @@ Describes a complete sequence to test for the Well Integrity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellBarrierElementTest
+
+
+## Outgoing Relationships for WellBarrierElementTest
+
+![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellBarrierElementTest Referenced by other Entities
+
+![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellBarrierElementTest System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -229,33 +256,6 @@ Describes a complete sequence to test for the Well Integrity
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | Phases[].WellBarrierElementTestID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellBarrierElementTest
-
-
-## Outgoing Relationships for WellBarrierElementTest
-
-![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellBarrierElementTest Referenced by other Entities
-
-![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -17,6 +17,33 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams WellRole
+
+
+## Outgoing Relationships for WellRole
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## WellRole Referenced by other Entities
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of WellRole System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -136,33 +163,6 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
 | Referred to by | [WellStatusSummary.1.0.0](WellStatusSummary.1.0.0.md) | RoleID | one |  |
 | Referred to by | [Wellbore.1.1.0](../master-data/Wellbore.1.1.0.md) | RoleID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | RoleID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram WellRole
-
-
-## Outgoing Relationships for WellRole
-
-![WellRole](../_diagrams/reference-data/WellRole.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## WellRole Referenced by other Entities
-
-![WellRole](../_diagrams/reference-data/WellRole.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

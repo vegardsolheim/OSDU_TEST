@@ -16,6 +16,33 @@ Describes the sequence of expected lithologic intervals for the Wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PlannedLithology
+
+
+## Outgoing Relationships for PlannedLithology
+
+![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PlannedLithology Referenced by other Entities
+
+![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PlannedLithology System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -195,33 +222,6 @@ Describes the sequence of expected lithologic intervals for the Wellbore
 | Referred to by | [WellActivityProgram.1.0.0](../master-data/WellActivityProgram.1.0.0.md) | Phases[].PlannedLithologyIDs[] | many (as array) |  |
 | Referred to by | [WellPlanningWellbore.1.0.0](../master-data/WellPlanningWellbore.1.0.0.md) | PlannedLithologyID | one |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PlannedLithology
-
-
-## Outgoing Relationships for PlannedLithology
-
-![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PlannedLithology Referenced by other Entities
-
-![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

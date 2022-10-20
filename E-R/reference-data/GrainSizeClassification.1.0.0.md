@@ -17,6 +17,33 @@ The textual label of a grain size classification interval. GrainSizeClassificati
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams GrainSizeClassification
+
+
+## Outgoing Relationships for GrainSizeClassification
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeClassification Referenced by other Entities
+
+![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of GrainSizeClassification System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -151,33 +178,6 @@ The textual label of a grain size classification interval. GrainSizeClassificati
 | Referred to by | [GrainSizeClassificationScheme.1.0.0](GrainSizeClassificationScheme.1.0.0.md) | GrainSizeClassificationIDs[] | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [RockSampleAnalysis.1.1.0](../work-product-component/RockSampleAnalysis.1.1.0.md) | MeanGrainSizeClassificationID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram GrainSizeClassification
-
-
-## Outgoing Relationships for GrainSizeClassification
-
-![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## GrainSizeClassification Referenced by other Entities
-
-![GrainSizeClassification](../_diagrams/reference-data/GrainSizeClassification.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

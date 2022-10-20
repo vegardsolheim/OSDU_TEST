@@ -16,6 +16,33 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams ArtificialLiftType
+
+
+## Outgoing Relationships for ArtificialLiftType
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## ArtificialLiftType Referenced by other Entities
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of ArtificialLiftType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -114,33 +141,6 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularAssembly.1.0.0](../work-product-component/TubularAssembly.1.0.0.md) | ArtificialLiftTypeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram ArtificialLiftType
-
-
-## Outgoing Relationships for ArtificialLiftType
-
-![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## ArtificialLiftType Referenced by other Entities
-
-![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

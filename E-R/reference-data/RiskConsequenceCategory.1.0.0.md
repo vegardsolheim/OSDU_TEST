@@ -17,6 +17,33 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams RiskConsequenceCategory
+
+
+## Outgoing Relationships for RiskConsequenceCategory
+
+![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RiskConsequenceCategory Referenced by other Entities
+
+![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of RiskConsequenceCategory System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -124,33 +151,6 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [Risk.1.0.0](../master-data/Risk.1.0.0.md) | ConsequenceCategoryID | one |  |
 | Referred to by | [RiskConsequenceSubCategory.1.0.0](RiskConsequenceSubCategory.1.0.0.md) | RiskConsequenceCategoryID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram RiskConsequenceCategory
-
-
-## Outgoing Relationships for RiskConsequenceCategory
-
-![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## RiskConsequenceCategory Referenced by other Entities
-
-![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

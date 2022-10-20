@@ -15,6 +15,33 @@ A reference level or horizontal reference surface definition, which can be used 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AbstractReferenceLevel
+
+
+## Outgoing Relationships for AbstractReferenceLevel
+
+![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractReferenceLevel Referenced by other Entities
+
+![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## Table of AbstractReferenceLevel Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -39,33 +66,6 @@ A reference level or horizontal reference surface definition, which can be used 
 |-----|-----|-----|-----|-----|
 | Included by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | EmbeddedReferenceLevel | one |  |
 | Included by | [ReferenceLevel.1.0.0](../master-data/ReferenceLevel.1.0.0.md) | allOf | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AbstractReferenceLevel
-
-
-## Outgoing Relationships for AbstractReferenceLevel
-
-![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AbstractReferenceLevel Referenced by other Entities
-
-![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

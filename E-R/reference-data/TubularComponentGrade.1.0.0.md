@@ -16,6 +16,33 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams TubularComponentGrade
+
+
+## Outgoing Relationships for TubularComponentGrade
+
+![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## TubularComponentGrade Referenced by other Entities
+
+![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of TubularComponentGrade System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -211,33 +238,6 @@ Id of tubing grade - eg. the tensile strength of the tubing material. A system o
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularComponent.1.0.0](../work-product-component/TubularComponent.1.0.0.md) | TubularComponentTubingGradeID | one |  |
 | Referred to by | [TubularComponent.1.1.0](../work-product-component/TubularComponent.1.1.0.md) | TubularComponentTubingGradeID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram TubularComponentGrade
-
-
-## Outgoing Relationships for TubularComponentGrade
-
-![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## TubularComponentGrade Referenced by other Entities
-
-![TubularComponentGrade](../_diagrams/reference-data/TubularComponentGrade.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

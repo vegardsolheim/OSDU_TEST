@@ -16,6 +16,33 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams PPFGCurveFamily
+
+
+## Outgoing Relationships for PPFGCurveFamily
+
+![PPFGCurveFamily](../_diagrams/reference-data/PPFGCurveFamily.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PPFGCurveFamily Referenced by other Entities
+
+![PPFGCurveFamily](../_diagrams/reference-data/PPFGCurveFamily.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of PPFGCurveFamily System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -205,33 +232,6 @@ The PPFG Curve Family reflects the 'Detailed' Geological Physical Quantity Measu
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PPFGDataset.1.0.0](../work-product-component/PPFGDataset.1.0.0.md) | Curves[].CurveFamilyID | many (as array) |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram PPFGCurveFamily
-
-
-## Outgoing Relationships for PPFGCurveFamily
-
-![PPFGCurveFamily](../_diagrams/reference-data/PPFGCurveFamily.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## PPFGCurveFamily Referenced by other Entities
-
-![PPFGCurveFamily](../_diagrams/reference-data/PPFGCurveFamily.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

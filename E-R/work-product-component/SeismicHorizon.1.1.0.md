@@ -18,6 +18,33 @@ A set of picks related to seismic processing geometry which define a surface.  T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams SeismicHorizon
+
+
+## Outgoing Relationships for SeismicHorizon
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## SeismicHorizon Referenced by other Entities
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of SeismicHorizon System Properties (Version 1.1.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -231,33 +258,6 @@ A set of picks related to seismic processing geometry which define a surface.  T
 | Referred to by | [UnsealedSurfaceFramework.1.0.0](UnsealedSurfaceFramework.1.0.0.md) | SeismicHorizonIDs[] | many (as array) |  |
 | Referred to by | [UnsealedSurfaceFramework.1.1.0](UnsealedSurfaceFramework.1.1.0.md) | SeismicHorizonIDs[] | many (as array) |  |
 | Referred to by | [WorkProduct.1.0.0](../work-product/WorkProduct.1.0.0.md) | Components[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram SeismicHorizon
-
-
-## Outgoing Relationships for SeismicHorizon
-
-![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## SeismicHorizon Referenced by other Entities
-
-![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

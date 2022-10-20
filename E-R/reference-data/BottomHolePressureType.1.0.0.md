@@ -17,6 +17,33 @@ The Method used to calculate or measure bottomhole pressure during perforation j
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams BottomHolePressureType
+
+
+## Outgoing Relationships for BottomHolePressureType
+
+![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BottomHolePressureType Referenced by other Entities
+
+![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of BottomHolePressureType System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -120,33 +147,6 @@ The Method used to calculate or measure bottomhole pressure during perforation j
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PerforationInterval.1.0.0](../master-data/PerforationInterval.1.0.0.md) | BHPressureTypeID | one |  |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram BottomHolePressureType
-
-
-## Outgoing Relationships for BottomHolePressureType
-
-![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## BottomHolePressureType Referenced by other Entities
-
-![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

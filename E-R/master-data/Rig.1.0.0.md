@@ -18,6 +18,33 @@ Definition of a drilling rig.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams Rig
+
+
+## Outgoing Relationships for Rig
+
+![Rig](../_diagrams/master-data/Rig.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Rig Referenced by other Entities
+
+![Rig](../_diagrams/master-data/Rig.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of Rig System Properties (Version 1.0.0)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -180,33 +207,6 @@ Definition of a drilling rig.
 | Referred to by | [WellActivityProgram.1.0.0](WellActivityProgram.1.0.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.0](Wellbore.1.1.0.md) | RigID | one |  |
 | Referred to by | [Wellbore.1.1.1](Wellbore.1.1.1.md) | RigID | one |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram Rig
-
-
-## Outgoing Relationships for Rig
-
-![Rig](../_diagrams/master-data/Rig.1.0.0.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Rig Referenced by other Entities
-
-![Rig](../_diagrams/master-data/Rig.1.0.0.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
