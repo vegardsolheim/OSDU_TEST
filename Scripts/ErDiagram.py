@@ -468,7 +468,7 @@ class ErDefinition(object):
                     pfx = self.__compose_property_name(dependency, prefix)
                     self.__chase_related_kinds(dep, pfx)
         elif kind := self.__related_kind_from_relationship(dependency):
-            pfx = self.__compose_property_name(dependency, prefix)
+            pfx = prefix if Constants.ANY_OBJECT in kind else self.__compose_property_name(dependency, prefix)
             self.__add_property_name_kinds(kind, dependency, pfx)
 
     def __related_kind_from_relationship(self, relationship: dict) -> str:
@@ -588,12 +588,12 @@ class SimpleErDiagram(object):
             if os.path.exists(png_path):
                 rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
                 lines.append(['', '## Legend', '', f'![Legend]({rel_path})', ''])
-            lines[0] = ['', f'# E-R Diagram {title}', '', *lines[0]]
+            lines[0] = ['', f'# E-R Diagrams {title}', '', *lines[0]]
         return lines
 
     def __puml_diagram_prelude(self):
         data_domain = f'Data Domain {self.data_domain} - ' if self.data_domain else ''
-        view = ' Out-going Relationships View' if self.configuration.show_outgoing else ' Referenced-by View'
+        view = ' Outgoing Relationships View' if self.configuration.show_outgoing else ' Referenced-by View'
         title = self.title or ''
         package = f'package "{data_domain}{title}{view}" <<rectangle>>'
         package = PumlHelper.swap_dots_remove_version_no(package)
@@ -710,4 +710,4 @@ class SimpleErDiagram(object):
 
 
 if __name__ == '__main__':
-    SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0').save_puml()
+    SimpleErDiagram.related_entities('osdu:wks:work-product--WorkProduct:1.0.0').save_puml()
