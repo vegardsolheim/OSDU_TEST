@@ -16,7 +16,9 @@ overview [README](../../Manifests/README.md) and can be ingested should there be
 
 ## AdditiveRole:1.0.0
 
-This is a new PPDM governed, OPEN reference value list taking over a significant portion of the previous OSDU AdditiveType values:
+This is a new PPDM governed, OPEN reference value list taking over a significant portion of the previous OSDU
+AdditiveType values (further context is provided in 
+[ChangesAfter-2022-09-23.md](./ChangesAfter-2022-09-23.md)):
 
 | `id`                                                                  | Name                           | Description                                                                                                                                                                |
 |-----------------------------------------------------------------------|--------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -111,7 +113,11 @@ This is a new PPDM governed, OPEN reference value list taking over a significant
 
 ## AdditiveType:1.0.1
 
-PPDM assumes governance of this OPEN reference value list and splits it into types and roles, where the roles are defined in a new reference value list `AdditiveRole`. A non-trivial upgrade is required; details in the following list:
+PPDM assumes governance of this OPEN reference value list and splits it into types and roles, where the roles are
+defined in a new reference value list `AdditiveRole`. Further context is provided in 
+[ChangesAfter-2022-09-23.md](./ChangesAfter-2022-09-23.md).
+
+A non-trivial upgrade is required; details in the following list:
 
 PPDM revised the description, which requires a patch version increment to
 [`osdu:wks:reference-data--AdditiveType:1.0.1`](../../Manifests/reference-data/OPEN/AdditiveType.1.0.1.json). In addition,

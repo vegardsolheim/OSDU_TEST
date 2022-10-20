@@ -45,13 +45,13 @@
     "kind": "reference-data--AdditiveRole:1.0.0",
     "Key": "AdditiveRole.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/AdditiveRole.1.0.0.json",
-    "LastCommitDate": "2022-10-15T14:21:06+02:00"
+    "LastCommitDate": "2022-10-19T17:59:07+02:00"
   },
   {
     "kind": "reference-data--AdditiveType:1.0.1",
     "Key": "AdditiveType.1.0.1",
     "FileName": "Manifests/reference-data/OPEN/AdditiveType.1.0.1.json",
-    "LastCommitDate": "2022-10-15T17:40:49+02:00"
+    "LastCommitDate": "2022-10-19T17:59:07+02:00"
   },
   {
     "kind": "reference-data--AgreementType:1.0.0",

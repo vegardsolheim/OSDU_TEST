@@ -161,7 +161,6 @@
 |HydrofluoricAcid|2022-10-11|This is a new value| |
 |LiquidCo2|2022-10-11|This is a new value| |
 |MethaneSulfonicAcid|2022-10-11|This is a new value| |
-|MutualSolvent|2022-10-11|Added definition| |
 |Polymer|2022-10-11|This is a new value| |
 |Solvent|2022-10-11|This is a new value| |
 |Anti%2520Foam|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:Antifoam|
@@ -217,6 +216,6 @@
 |Water%20sensitive|2022-10-11|This value is not to be used and is superseded|AdditiveRole:ClayStabilizer|
 |Weighting%20agent|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:WeightingAgent|
 |Anti%20Static|2022-10-11|This value is not considered an additive type. This value can be found on the reference list called additive role|AdditiveRole:AntiStatic|
-|Mutual%20Solvent|2022-10-11|Deprecated code, superseded by MutualSolvent.|MutualSolvent|
+|Mutual%20Solvent|2022-10-11|Deprecated code, superceded by MutualSolvent|MutualSolvent|
 
 [Back to TOC](#TOC)
