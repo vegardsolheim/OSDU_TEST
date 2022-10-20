@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "HoleSection Out-going Relationships View" <<rectangle>>
+package "HoleSection Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>HoleSection</size>" as HoleSection <<master-data>>
 class "Basin" <<master-data>>

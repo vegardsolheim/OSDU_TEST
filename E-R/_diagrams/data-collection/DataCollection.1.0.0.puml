@@ -22,13 +22,11 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DataCollection Out-going Relationships View" <<rectangle>>
+package "DataCollection Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DataCollection</size>" as DataCollection <<DataCollection>>
 class "AnyGroupTypeObject" <<any-group-type>>
-abstract "Resources[]" <<nested array>>
-"DataCollection" *-- "*" "Resources[]"
-"Resources[]" --> "*" "AnyGroupTypeObject" : "Resources[]"
+"DataCollection" --> "*" "AnyGroupTypeObject" : "Resources[]"
 
 class "Reference Data Relationships" <<reference-data>> {
 }

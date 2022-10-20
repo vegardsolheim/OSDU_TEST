@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "IndexableElement Out-going Relationships View" <<rectangle>>
+package "IndexableElement Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>IndexableElement</size>" as IndexableElement <<reference-data>>
 class "Organisation" <<master-data>>

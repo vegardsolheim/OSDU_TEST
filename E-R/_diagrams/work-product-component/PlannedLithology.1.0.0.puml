@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PlannedLithology Out-going Relationships View" <<rectangle>>
+package "PlannedLithology Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>PlannedLithology</size>" as PlannedLithology <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

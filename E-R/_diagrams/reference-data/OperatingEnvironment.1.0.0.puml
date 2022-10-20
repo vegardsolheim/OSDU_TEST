@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "OperatingEnvironment Out-going Relationships View" <<rectangle>>
+package "OperatingEnvironment Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>OperatingEnvironment</size>" as OperatingEnvironment <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ArtificialLiftType Out-going Relationships View" <<rectangle>>
+package "ArtificialLiftType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ArtificialLiftType</size>" as ArtificialLiftType <<reference-data>>
 class "Organisation" <<master-data>>

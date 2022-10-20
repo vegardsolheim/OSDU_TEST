@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "Type Out-going Relationships View" <<rectangle>>
+package "Type Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>Type</size>" as Type <<type>>
 

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FileCollection·Esri·Shape Out-going Relationships View" <<rectangle>>
+package "FileCollection·Esri·Shape Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FileCollection·Esri·Shape</size>" as FileCollection·Esri·Shape <<dataset>>
 

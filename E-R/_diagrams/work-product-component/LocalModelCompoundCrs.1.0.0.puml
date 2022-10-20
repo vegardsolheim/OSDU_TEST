@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "LocalModelCompoundCrs Out-going Relationships View" <<rectangle>>
+package "LocalModelCompoundCrs Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>LocalModelCompoundCrs</size>" as LocalModelCompoundCrs <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

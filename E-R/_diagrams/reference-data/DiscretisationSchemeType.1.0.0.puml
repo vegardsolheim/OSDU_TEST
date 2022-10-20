@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DiscretisationSchemeType Out-going Relationships View" <<rectangle>>
+package "DiscretisationSchemeType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DiscretisationSchemeType</size>" as DiscretisationSchemeType <<reference-data>>
 class "Organisation" <<master-data>>

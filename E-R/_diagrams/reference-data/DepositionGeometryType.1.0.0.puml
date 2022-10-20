@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DepositionGeometryType Out-going Relationships View" <<rectangle>>
+package "DepositionGeometryType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DepositionGeometryType</size>" as DepositionGeometryType <<reference-data>>
 class "Organisation" <<master-data>>

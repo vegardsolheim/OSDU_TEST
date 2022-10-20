@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GridConnectionSetRepresentation Out-going Relationships View" <<rectangle>>
+package "GridConnectionSetRepresentation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>GridConnectionSetRepresentation</size>" as GridConnectionSetRepresentation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

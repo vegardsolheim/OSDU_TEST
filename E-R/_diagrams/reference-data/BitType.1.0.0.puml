@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BitType Out-going Relationships View" <<rectangle>>
+package "BitType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>BitType</size>" as BitType <<reference-data>>
 class "Organisation" <<master-data>>

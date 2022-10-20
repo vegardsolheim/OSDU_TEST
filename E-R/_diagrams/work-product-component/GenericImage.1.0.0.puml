@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericImage Out-going Relationships View" <<rectangle>>
+package "GenericImage Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>GenericImage</size>" as GenericImage <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,9 +35,7 @@ abstract "Artefacts[]" <<nested array>>
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
 "GenericImage" --> "*" "AnyDataset" : "Datasets[]"
 class "AnyMasterData" <<master-data>>
-abstract "AssociatedObjectID" <<nested>>
-"GenericImage" *-- "1" "AssociatedObjectID"
-"AssociatedObjectID" --> "1" "AnyMasterData" : "AssociatedObjectID"
+"GenericImage" --> "1" "AnyMasterData" : "AssociatedObjectID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "GenericImage" *-- "*" "GeoContexts[]"
@@ -57,15 +55,15 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "AnyWorkProduct" <<work-product>>
-"AssociatedObjectID" --> "1" "AnyWorkProduct" : "AssociatedObjectID"
+"GenericImage" --> "1" "AnyWorkProduct" : "AssociatedObjectID"
 class "AnyWorkProductComponent" <<work-product-component>>
-"AssociatedObjectID" --> "1" "AnyWorkProductComponent" : "AssociatedObjectID"
+"GenericImage" --> "1" "AnyWorkProductComponent" : "AssociatedObjectID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==
 "data.Artefacts[].RoleID" → ArtefactRole
 ==
-"data.AssociatedObjectID.AssociatedObjectID" → AnyObject
+"data.AssociatedObjectID" → AnyObject
 ==
 "data.GeoContexts[].GeoTypeID" → BasinType
 "data.GeoContexts[].GeoTypeID" → GeoPoliticalEntityType

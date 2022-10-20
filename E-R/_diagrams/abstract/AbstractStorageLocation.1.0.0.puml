@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractStorageLocation Out-going Relationships View" <<rectangle>>
+package "AbstractStorageLocation Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractStorageLocation</size>" as AbstractStorageLocation <<abstract>>
 class "Organisation" <<master-data>>

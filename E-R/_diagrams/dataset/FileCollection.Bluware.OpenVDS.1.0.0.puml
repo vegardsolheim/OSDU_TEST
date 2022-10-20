@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FileCollection·Bluware·OpenVDS Out-going Relationships View" <<rectangle>>
+package "FileCollection·Bluware·OpenVDS Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FileCollection·Bluware·OpenVDS</size>" as FileCollection·Bluware·OpenVDS <<dataset>>
 

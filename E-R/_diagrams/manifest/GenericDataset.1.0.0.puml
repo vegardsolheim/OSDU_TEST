@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericDataset Out-going Relationships View" <<rectangle>>
+package "GenericDataset Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GenericDataset</size>" as GenericDataset <<dataset>>
 class "AnyGroupTypeObject" <<any-group-type>>

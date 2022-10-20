@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "OSDURegion Out-going Relationships View" <<rectangle>>
+package "OSDURegion Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>OSDURegion</size>" as OSDURegion <<reference-data>>
 class "Organisation" <<master-data>>

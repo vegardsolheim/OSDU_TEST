@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ExternalCatalogNamespace Out-going Relationships View" <<rectangle>>
+package "ExternalCatalogNamespace Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ExternalCatalogNamespace</size>" as ExternalCatalogNamespace <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "RockSampleAnalysis Out-going Relationships View" <<rectangle>>
+package "RockSampleAnalysis Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>RockSampleAnalysis</size>" as RockSampleAnalysis <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "File·OGC·GeoTIFF Out-going Relationships View" <<rectangle>>
+package "File·OGC·GeoTIFF Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>File·OGC·GeoTIFF</size>" as File·OGC·GeoTIFF <<dataset>>
 

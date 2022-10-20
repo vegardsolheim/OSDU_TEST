@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "RockSample Out-going Relationships View" <<rectangle>>
+package "RockSample Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>RockSample</size>" as RockSample <<master-data>>
 class "Basin" <<master-data>>

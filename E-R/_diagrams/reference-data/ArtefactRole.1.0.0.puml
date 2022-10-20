@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ArtefactRole Out-going Relationships View" <<rectangle>>
+package "ArtefactRole Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ArtefactRole</size>" as ArtefactRole <<reference-data>>
 class "Organisation" <<master-data>>

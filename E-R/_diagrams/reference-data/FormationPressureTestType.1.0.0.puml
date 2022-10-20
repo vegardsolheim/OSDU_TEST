@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FormationPressureTestType Out-going Relationships View" <<rectangle>>
+package "FormationPressureTestType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FormationPressureTestType</size>" as FormationPressureTestType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ConnectedSourceRegistryEntry Out-going Relationships View" <<rectangle>>
+package "ConnectedSourceRegistryEntry Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>ConnectedSourceRegistryEntry</size>" as ConnectedSourceRegistryEntry <<master-data>>
 class "Agreement" <<master-data>>

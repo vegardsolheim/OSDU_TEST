@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CoordinateReferenceSystem Out-going Relationships View" <<rectangle>>
+package "CoordinateReferenceSystem Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CoordinateReferenceSystem</size>" as CoordinateReferenceSystem <<reference-data>>
 class "Organisation" <<master-data>>

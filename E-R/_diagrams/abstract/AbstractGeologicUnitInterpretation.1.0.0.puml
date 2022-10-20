@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractGeologicUnitInterpretation Out-going Relationships View" <<rectangle>>
+package "AbstractGeologicUnitInterpretation Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractGeologicUnitInterpretation</size>" as AbstractGeologicUnitInterpretation <<abstract>>
 

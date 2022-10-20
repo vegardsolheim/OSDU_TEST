@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DrillingReasonType Out-going Relationships View" <<rectangle>>
+package "DrillingReasonType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DrillingReasonType</size>" as DrillingReasonType <<reference-data>>
 class "Organisation" <<master-data>>

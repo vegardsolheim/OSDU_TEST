@@ -22,18 +22,13 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractActivityParameter Out-going Relationships View" <<rectangle>>
+package "AbstractActivityParameter Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractActivityParameter</size>" as AbstractActivityParameter <<abstract>>
 class "AnyGroupTypeObject" <<any-group-type>>
-abstract "DataObjectParameter" <<nested>>
-"AbstractActivityParameter" *-- "1" "DataObjectParameter"
-"DataObjectParameter" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
+"AbstractActivityParameter" --> "1" "AnyGroupTypeObject" : "DataObjectParameter"
 abstract "Keys[]" <<nested array>>
 "AbstractActivityParameter" *-- "*" "Keys[]"
-abstract "ObjectParameterKey" <<nested>>
-"Keys[]" *-- "1" "ObjectParameterKey"
-"ObjectParameterKey" *-- "*" "Keys[]"
 "Keys[]" --> "1" "AnyGroupTypeObject" : "ObjectParameterKey"
 
 class "Reference Data Relationships" <<reference-data>> {

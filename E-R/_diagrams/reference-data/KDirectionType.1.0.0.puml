@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "KDirectionType Out-going Relationships View" <<rectangle>>
+package "KDirectionType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>KDirectionType</size>" as KDirectionType <<reference-data>>
 class "Organisation" <<master-data>>

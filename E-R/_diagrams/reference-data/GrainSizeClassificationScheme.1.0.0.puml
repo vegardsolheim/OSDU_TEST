@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GrainSizeClassificationScheme Out-going Relationships View" <<rectangle>>
+package "GrainSizeClassificationScheme Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GrainSizeClassificationScheme</size>" as GrainSizeClassificationScheme <<reference-data>>
 class "Organisation" <<master-data>>

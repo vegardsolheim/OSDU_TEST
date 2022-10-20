@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "WellboreIntervalSet Out-going Relationships View" <<rectangle>>
+package "WellboreIntervalSet Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>WellboreIntervalSet</size>" as WellboreIntervalSet <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

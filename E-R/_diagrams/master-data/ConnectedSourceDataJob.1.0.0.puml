@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ConnectedSourceDataJob Out-going Relationships View" <<rectangle>>
+package "ConnectedSourceDataJob Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>ConnectedSourceDataJob</size>" as ConnectedSourceDataJob <<master-data>>
 class "Basin" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ReferenceLevel Out-going Relationships View" <<rectangle>>
+package "ReferenceLevel Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>ReferenceLevel</size>" as ReferenceLevel <<master-data>>
 class "Basin" <<master-data>>

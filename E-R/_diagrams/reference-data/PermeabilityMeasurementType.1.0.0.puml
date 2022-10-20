@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PermeabilityMeasurementType Out-going Relationships View" <<rectangle>>
+package "PermeabilityMeasurementType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PermeabilityMeasurementType</size>" as PermeabilityMeasurementType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "IjkCellFace Out-going Relationships View" <<rectangle>>
+package "IjkCellFace Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>IjkCellFace</size>" as IjkCellFace <<reference-data>>
 class "Organisation" <<master-data>>

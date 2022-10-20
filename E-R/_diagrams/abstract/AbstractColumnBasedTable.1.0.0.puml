@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractColumnBasedTable Out-going Relationships View" <<rectangle>>
+package "AbstractColumnBasedTable Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractColumnBasedTable</size>" as AbstractColumnBasedTable <<abstract>>
 

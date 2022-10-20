@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "RockFluidUnitInterpretation Out-going Relationships View" <<rectangle>>
+package "RockFluidUnitInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>RockFluidUnitInterpretation</size>" as RockFluidUnitInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

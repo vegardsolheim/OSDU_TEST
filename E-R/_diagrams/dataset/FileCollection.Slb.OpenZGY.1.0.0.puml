@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FileCollection·Slb·OpenZGY Out-going Relationships View" <<rectangle>>
+package "FileCollection·Slb·OpenZGY Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FileCollection·Slb·OpenZGY</size>" as FileCollection·Slb·OpenZGY <<dataset>>
 

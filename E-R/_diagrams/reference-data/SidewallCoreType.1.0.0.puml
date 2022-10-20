@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SidewallCoreType Out-going Relationships View" <<rectangle>>
+package "SidewallCoreType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SidewallCoreType</size>" as SidewallCoreType <<reference-data>>
 class "Organisation" <<master-data>>

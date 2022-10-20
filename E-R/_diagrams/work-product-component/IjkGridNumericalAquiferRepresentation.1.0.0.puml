@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "IjkGridNumericalAquiferRepresentation Out-going Relationships View" <<rectangle>>
+package "IjkGridNumericalAquiferRepresentation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>IjkGridNumericalAquiferRepresentation</size>" as IjkGridNumericalAquiferRepresentation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

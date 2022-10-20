@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ReasonTripType Out-going Relationships View" <<rectangle>>
+package "ReasonTripType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ReasonTripType</size>" as ReasonTripType <<reference-data>>
 class "Organisation" <<master-data>>

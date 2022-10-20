@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ExternalUnitOfMeasure Out-going Relationships View" <<rectangle>>
+package "ExternalUnitOfMeasure Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ExternalUnitOfMeasure</size>" as ExternalUnitOfMeasure <<reference-data>>
 class "Organisation" <<master-data>>

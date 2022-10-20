@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PPFGDataset Out-going Relationships View" <<rectangle>>
+package "PPFGDataset Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>PPFGDataset</size>" as PPFGDataset <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

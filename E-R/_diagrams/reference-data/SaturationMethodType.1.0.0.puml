@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SaturationMethodType Out-going Relationships View" <<rectangle>>
+package "SaturationMethodType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SaturationMethodType</size>" as SaturationMethodType <<reference-data>>
 class "Organisation" <<master-data>>

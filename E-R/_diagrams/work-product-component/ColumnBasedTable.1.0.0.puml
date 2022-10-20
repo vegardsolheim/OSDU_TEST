@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ColumnBasedTable Out-going Relationships View" <<rectangle>>
+package "ColumnBasedTable Outgoing Relationships View" <<rectangle>>
 {
 class "<size:24>ColumnBasedTable</size>" as ColumnBasedTable <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

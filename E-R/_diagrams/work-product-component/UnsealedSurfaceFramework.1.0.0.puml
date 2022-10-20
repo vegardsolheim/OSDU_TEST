@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "UnsealedSurfaceFramework Out-going Relationships View" <<rectangle>>
+package "UnsealedSurfaceFramework Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>UnsealedSurfaceFramework</size>" as UnsealedSurfaceFramework <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

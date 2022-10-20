@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ValueChainStatusType Out-going Relationships View" <<rectangle>>
+package "ValueChainStatusType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ValueChainStatusType</size>" as ValueChainStatusType <<reference-data>>
 class "Organisation" <<master-data>>

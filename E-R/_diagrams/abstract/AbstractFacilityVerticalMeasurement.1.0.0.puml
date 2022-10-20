@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractFacilityVerticalMeasurement Out-going Relationships View" <<rectangle>>
+package "AbstractFacilityVerticalMeasurement Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:24>AbstractFacilityVerticalMeasurement</size>" as AbstractFacilityVerticalMeasurement <<abstract>>
 class "Rig" <<master-data>>

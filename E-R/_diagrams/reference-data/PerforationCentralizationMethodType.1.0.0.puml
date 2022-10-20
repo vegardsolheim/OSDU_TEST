@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PerforationCentralizationMethodType Out-going Relationships View" <<rectangle>>
+package "PerforationCentralizationMethodType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PerforationCentralizationMethodType</size>" as PerforationCentralizationMethodType <<reference-data>>
 class "Organisation" <<master-data>>

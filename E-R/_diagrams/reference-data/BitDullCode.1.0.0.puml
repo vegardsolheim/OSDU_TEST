@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BitDullCode Out-going Relationships View" <<rectangle>>
+package "BitDullCode Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>BitDullCode</size>" as BitDullCode <<reference-data>>
 class "Organisation" <<master-data>>

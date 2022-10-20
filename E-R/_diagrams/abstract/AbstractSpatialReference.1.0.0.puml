@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractSpatialReference Out-going Relationships View" <<rectangle>>
+package "AbstractSpatialReference Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractSpatialReference</size>" as AbstractSpatialReference <<abstract>>
 

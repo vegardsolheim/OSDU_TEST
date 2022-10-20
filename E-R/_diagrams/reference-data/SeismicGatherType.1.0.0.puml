@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SeismicGatherType Out-going Relationships View" <<rectangle>>
+package "SeismicGatherType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SeismicGatherType</size>" as SeismicGatherType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CollectionPurpose Out-going Relationships View" <<rectangle>>
+package "CollectionPurpose Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CollectionPurpose</size>" as CollectionPurpose <<reference-data>>
 class "Organisation" <<master-data>>

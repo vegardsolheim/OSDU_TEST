@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "HorizonInterpretation Out-going Relationships View" <<rectangle>>
+package "HorizonInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>HorizonInterpretation</size>" as HorizonInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
