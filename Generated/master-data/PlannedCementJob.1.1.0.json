@@ -558,7 +558,7 @@
                             "AdditiveTypeID": {
                               "type": "string",
                               "title": "Additive Type ID",
-                              "description": "Identifier of additive type or Function (Retarder, Viscosifier, Weighting agent).",
+                              "description": "The liquid, solid or gaseous substance used to manipulate the function or properties of a fluid.",
                               "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AdditiveType:[\\w\\-\\.\\:\\%]+:[0-9]*$",
                               "x-osdu-relationship": [
                                 {
@@ -854,7 +854,7 @@
     "legal"
   ],
   "additionalProperties": false,
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "x-osdu-virtual-properties": {
     "data.VirtualProperties.DefaultLocation": {
       "type": "object",

@@ -1,5 +1,5 @@
 {
-  "x-osdu-review-status": "Pending",
+  "x-osdu-review-status": "Accepted",
   "$id": "https://schema.osdu.opengroup.org/json/master-data/PlannedCementJob.1.1.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "PlannedCementJob",
@@ -459,7 +459,7 @@
                         "AdditiveTypeID": {
                           "type": "string",
                           "title": "Additive Type ID",
-                          "description": "Identifier of additive type or Function (Retarder, Viscosifier, Weighting agent).",
+                          "description": "The liquid, solid or gaseous substance used to manipulate the function or properties of a fluid.",
                           "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-AdditiveType:[\\w\\-\\.\\:\\%]+:[0-9]*$"
                         },
                         "AdditiveRoleID": {
