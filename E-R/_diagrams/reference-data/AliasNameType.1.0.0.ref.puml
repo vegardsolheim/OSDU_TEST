@@ -105,6 +105,7 @@ ActivityOutcome  →  NameAlias[].AliasNameTypeID
 ActivityOutcomeDetail  →  NameAlias[].AliasNameTypeID
 ActivityStatus  →  NameAlias[].AliasNameTypeID
 ActivityType  →  NameAlias[].AliasNameTypeID
+AdditiveRole  →  NameAlias[].AliasNameTypeID
 AdditiveType  →  NameAlias[].AliasNameTypeID
 AgreementType  →  NameAlias[].AliasNameTypeID
 AliasNameType  →  NameAlias[].AliasNameTypeID
