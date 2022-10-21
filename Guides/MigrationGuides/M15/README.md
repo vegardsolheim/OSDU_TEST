@@ -21,6 +21,11 @@ is presented in the individual migration pages:
 
 ---
 
+## External data Sources
+
+* One new property in `osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`, details in 
+  [this page](ConnectedSourceDataJob.1.1.0.md).
+
 # Links
 
 * [Back to Migration Guides](../README.md)

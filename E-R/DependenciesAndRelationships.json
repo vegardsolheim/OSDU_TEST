@@ -4186,7 +4186,7 @@
       }
     ],
     "superseded_by": "ConnectedSourceDataJob.1.1.0",
-    "superseded_by_latest": "ConnectedSourceDataJob.1.1.0"
+    "superseded_by_latest": "ConnectedSourceDataJob.1.2.0"
   },
   "ConnectedSourceDataJob.1.1.0": {
     "dependencies": [
@@ -4235,7 +4235,57 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "ConnectedSourceDataJob.1.1.0"
+    "superseded_by": "ConnectedSourceDataJob.1.2.0",
+    "superseded_by_latest": "ConnectedSourceDataJob.1.2.0"
+  },
+  "ConnectedSourceDataJob.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractLegalTags.1.0.0",
+      "AbstractAccessControlList.1.0.0"
+    ],
+    "entity_name": "ConnectedSourceDataJob",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConnectedSourceRegistryEntryID",
+        "targetEntity": "ConnectedSourceRegistryEntry",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionLegalTags",
+        "targetEntity": "AbstractLegalTags.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "OnIngestionAcl",
+        "targetEntity": "AbstractAccessControlList.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FailedRecords[]",
+        "targetEntity": "AnyObject",
+        "targetGroup": "any-group-type",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "ConnectedSourceDataJob.1.2.0"
   },
   "ConnectedSourceRegistryEntry.1.0.0": {
     "dependencies": [
