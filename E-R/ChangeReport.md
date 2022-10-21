@@ -997,24 +997,26 @@ Changes to entity schemas:
        in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
     5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
        the role specific values. The list is OPEN governance by PPDM.
-   6. The reference value list content of [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](./reference-data/DrillingReasonType.1.0.0.md)
-      has been deprecated. The codes are transferred to the new LaheeClass. [Upgrade information](../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md).
-   7. New [`osdu:wks:reference-data--LaheeClass:1.0.0`](./reference-data/LaheeClass.1.0.0.md): 
-      _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the 
-      operator at the time of drilling._ This list replaces DrillingReasonType.
+    6. The reference value list content
+       of [`osdu:wks:reference-data--DrillingReasonType:1.0.0`](./reference-data/DrillingReasonType.1.0.0.md)
+       has been deprecated. The codes are transferred to the new
+       LaheeClass. [Upgrade information](../Guides/MigrationGuides/M15/DrillingReasonType.1.0.0.md).
+    7. New [`osdu:wks:reference-data--LaheeClass:1.0.0`](./reference-data/LaheeClass.1.0.0.md):
+       _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the
+       operator at the time of drilling._ This list replaces DrillingReasonType.
 2. **External data Sources**
     1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
        additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
        the `kind` values for the EDS created records can be controlled.
 3. **Well Delivery**
-   1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
-      an additional `AdditiveRoleID` referring to the new 
-      [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md).
-   2. **DrillingReasons, LaheeClass** usage<br>
-      Effectively, the DrillingReasonType hs been deprecated and superseded by a new type, LaheeClass. LaheeClass has
-      the same codes as DrillingReasonType and a few new codes. As a consequence, Wellbore:1.2.0 is created, including
-      the schema fragment with the new LaheeClassID reference.
-      1. [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](./abstract/AbstractWellboreDrillingReason.1.1.0.md)
-         got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
-      2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
-         include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. 
+    1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
+       an additional `AdditiveRoleID` referring to the new
+       [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md).
+    2. **DrillingReasons, LaheeClass** usage<br>
+       Effectively, the DrillingReasonType hs been deprecated and superseded by a new type, LaheeClass. LaheeClass has
+       the same codes as DrillingReasonType and a few new codes. As a consequence, Wellbore:1.2.0 is created, including
+       the schema fragment with the new LaheeClassID reference.
+        1. [`osdu:wks:AbstractWellboreDrillingReason:1.1.0`](./abstract/AbstractWellboreDrillingReason.1.1.0.md)
+           got `DrillingReasonTypeID` deprecated and superseded by the new `LaheeClassID`. `Remarks` were also added.
+        2. [`osdu:wks:master-data--Wellbore:1.2.0`](./master-data/Wellbore.1.2.0.md) was created to
+           include `AbstractWellboreDrillingReason:1.1.0`; this makes the LaheeClassID property available. 
