@@ -131,7 +131,7 @@ The primary business application of the InSAR data set
 
 |`id` with prefix `namespace:reference-data--InSARApplication:`|Code|Name|NameAlias[].AliasName|Description|AttributionAuthority|Source|CommitDate|
 |-----|-----|-----|-----|-----|-----|-----|-----|
-|Biomass|Biomass|Biomass Estimation|Biomass |Biomass estimation|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|Biomass|Biomass|Biomass Estimation|Biomass|Biomass estimation|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |CCS|CCS|CCS Monitoring|CO2 Injection|CCS and CO2 injection monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |Geomorphology|Geomorphology|Geomorphology|Geomorphology|Geomorphology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |IceFlow|IceFlow|Ice flow|Ice flows|Ice flow|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
@@ -140,7 +140,7 @@ The primary business application of the InSAR data set
 |Tectonic|Tectonic|Tectonic|Tectonics|Tectonic|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |VegetationMonitoring|VegetationMonitoring|Vegetation Monitoring|Vegetation-Monitoring|Vegetation monitoring|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 |Volcanology|Volcanology|Volcanology|Volcanology|Volcanology|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
-|WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing |Wellbore Casing Failure|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
+|WellboreCasingFailure|WellboreCasingFailure |Wellbore Casing Failure|Wellbore-Casing|Wellbore Casing Failure|OSDU|Workbook Published/InSARApplication.1.0.0.xlsx; commit SHA c200930d.|2022-05-17T09:02:28+02:00|
 
 
  

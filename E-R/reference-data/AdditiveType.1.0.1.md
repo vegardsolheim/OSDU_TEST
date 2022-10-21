@@ -18,6 +18,33 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagrams AdditiveType
+
+
+## Outgoing Relationships for AdditiveType
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.1.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AdditiveType Referenced by other Entities
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
 ## 1. Table of AdditiveType System Properties (Version 1.0.1)
  
 |Cumulative Name|Parent Type|Value Type|Required?|Title|Description|Pattern|Format|Frame of Reference|Indexing hint|Derived|Natural key|Example|
@@ -176,33 +203,6 @@ A liquid, solid or gaseous substance used to manipulate the function or properti
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID | many (as array) |  |
 | Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID | many (as array) |  |
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-# E-R Diagram AdditiveType
-
-
-## Outgoing Relationships for AdditiveType
-
-![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.1.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## AdditiveType Referenced by other Entities
-
-![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.1.ref.png)
-
- 
-[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
- 
-
-## Legend
-
-![Legend](../_diagrams/Legend.png)
-
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

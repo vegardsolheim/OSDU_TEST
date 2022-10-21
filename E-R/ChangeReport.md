@@ -962,6 +962,15 @@ Detailed report of changes _after_ [2022-07-22](./_ChangeReports/ChangeReport-20
 
 Detailed report of changes _after_ [2022-09-23](./_ChangeReports/ChangeReport-2022-09-23.md).
 
+The E-R diagrams for all the entity reports have been revised and split into two separate views: 
+
+1. Given an entity or schema fragment, provide an **_Outgoing Relationships View_** focussing on the entities the entity
+   relates to. Reference-data relationships are grouped into a single block.
+2. Given an entity or schema fragment, provide a **_Referenced-by View_** focussing on the entities using/referencing
+   the entity/fragment in context. The using entities are organized by group-type with the property names holding the
+   references listed in the diagram.
+
+Changes to entity schemas:
 1. **Reference Value Changes/Updates**
     1. [`osdu:wks:reference-data--BitType:1.0.1`](./reference-data/BitType.1.0.1.md) 
        schema patch to update the entity type description to
