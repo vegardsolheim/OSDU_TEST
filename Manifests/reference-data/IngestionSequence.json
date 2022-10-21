@@ -327,7 +327,7 @@
     "kind": "reference-data--DrillingReasonType:1.0.0",
     "Key": "DrillingReasonType.1.0.0",
     "FileName": "Manifests/reference-data/OPEN/DrillingReasonType.1.0.0.json",
-    "LastCommitDate": "2022-10-21T08:54:15+02:00"
+    "LastCommitDate": "2022-10-21T12:23:39+02:00"
   },
   {
     "kind": "reference-data--EncodingFormatType:1.0.0",
@@ -550,6 +550,12 @@
     "Key": "KDirectionType.1.0.0",
     "FileName": "Manifests/reference-data/FIXED/KDirectionType.1.0.0.json",
     "LastCommitDate": "2022-01-06T09:31:36+01:00"
+  },
+  {
+    "kind": "reference-data--LaheeClass:1.0.0",
+    "Key": "LaheeClass.1.0.0",
+    "FileName": "Manifests/reference-data/OPEN/LaheeClass.1.0.0.json",
+    "LastCommitDate": "2022-10-21T12:23:39+02:00"
   },
   {
     "kind": "reference-data--LegalStatus:1.0.0",
