@@ -604,7 +604,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Facility"></a>
 * **Facility**<br>
   (OSDU) In current OSDU definitions Well, Wellbore and Rig are "facilities". Surface facilities like, e.g., compressors, pumps, pipelines, are currently not modelled.<br>
-    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
+    &rarr; _OSDU types/schemas:_ [AbstractFacility](../../E-R/abstract/AbstractFacility.1.0.0.md), [master-data--Rig](../../E-R/master-data/Rig.1.0.0.md), [master-data--Well](../../E-R/master-data/Well.1.1.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
 <a name="Facility-Event-Type"></a>
 * **Facility Event Type**<br>
   (OSDU entity type **FacilityEventType** in group-type reference-data) Description: _Used to describe the type of facility events._<br>
@@ -1020,6 +1020,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 
 ## L
 
+<a name="Lahee-Class"></a>
+* **Lahee Class**<br>
+  (OSDU entity type **LaheeClass** in group-type reference-data) Description: _A traditional, commonly accepted, scheme to categorize wells by the general degree of risk assumed by the operator at the time of drilling._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--LaheeClass](../../E-R/reference-data/LaheeClass.1.0.0.md)
 <a name="Late-Postorogenic-Extension-Continent-Continent"></a>
 * **Late Postorogenic Extension Continent-Continent**<br>
   (BasinType) Extensional basin formed by crustal delamination and/or crustal relaxation and thermal subsidence following collision between two continental plates. Late Postorogenic Extension Continent-Continent is represented as BasinType in OSDU.<br>
@@ -1962,7 +1966,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Side-car"></a>
 * **Side-car**<br>
   (OSDU) A OSDU design pattern to define domain specific extensions to frequently used, cross-domain relevant schemas. An example is WellPlanningWellbore extending (=being the side-car) Wellbore ('motorbike').<br>
-    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
+    &rarr; _Schema Usage Guide:_ [Appendix D.3.4 `x-osdu-side-car-type-to` Side-Car Relationship](93-OSDU-Schemas.md#appendix-d34-x-osdu-side-car-type-to-side-car-relationship)   <br>&rarr; _OSDU types/schemas:_ [master-data--WellPlanningWellbore](../../E-R/master-data/WellPlanningWellbore.1.0.0.md), [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
 <a name="Sidewall-Core-Type"></a>
 * **Sidewall Core Type**<br>
   (OSDU entity type **SidewallCoreType** in group-type reference-data) Description: _A reference value type for Sidewall Cores._<br>
@@ -2417,7 +2421,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Wellbore"></a>
 * **Wellbore**<br>
   (OSDU entity type **Wellbore** in group-type master-data) Description: _A hole in the ground extending from a point at the earth's surface to the maximum point of penetration._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.1.1.md)
+    &rarr; _OSDU types/schemas:_ [master-data--Wellbore](../../E-R/master-data/Wellbore.1.2.0.md)
 <a name="Wellbore-Architecture"></a>
 * **Wellbore Architecture**<br>
   (OSDU entity type **WellboreArchitecture** in group-type master-data) Description: _Describes the physical structures for a borehole_<br>

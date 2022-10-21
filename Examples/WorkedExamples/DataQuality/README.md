@@ -195,10 +195,7 @@ rules are executed.
     "DefaultVerticalMeasurementID": "Measured_From",
     "DrillingReasons": [
       {
-        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:DEV-HC:"
-      },
-      {
-        "DrillingReasonTypeID": "partition-id:reference-data--DrillingReasonType:Ontwikkeling%20koolwaterstof:"
+        "LaheeClassID": "partition-id:reference-data--LaheeClass:Development:"
       }
     ],
     "TrajectoryTypeID": "partition-id:reference-data--WellboreTrajectoryType:Gedevieerd:",
