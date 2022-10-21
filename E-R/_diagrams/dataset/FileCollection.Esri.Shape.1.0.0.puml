@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,62 +15,32 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FileCollection.Esri.Shape.1.0.0 Entity" <<rectangle>>
+package "FileCollection·Esri·Shape Outgoing Relationships View" <<rectangle>>
 {
-abstract class "Abstraction of Dataset" <<Dataset>>
-"Abstraction of Dataset" <|-- "FileCollection:Esri:Shape"
-abstract class "Abstraction of FileCollection" <<FileCollection>>
-"Abstraction of FileCollection" <|-- "FileCollection:Esri:Shape"
-class "FileCollection:Esri:Shape" <<dataset>>
-   note top of "FileCollection:Esri:Shape" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractDataset" <<abstract>>
-   abstract class "AbstractFileCollection" <<abstract>>
-   abstract class "AbstractFileSourceInfo" <<abstract>>
-   "AbstractFileCollection" *-- "*" "AbstractFileSourceInfo" : "FileSourceInfos[]"
-   abstract class "AbstractSpatialReference" <<abstract>>
-   class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractSpatialReference" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   class "CoordinateTransformation" <<reference-data>>
-   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   class "UnitOfMeasure" <<reference-data>>
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "AbstractSpatialReference" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   "FileCollection:Esri:Shape" *-- "1" "AbstractDataset" : "allOf"
-   "FileCollection:Esri:Shape" *-- "1" "AbstractFileCollection" : "allOf"
-   "FileCollection:Esri:Shape" *-- "1" "AbstractSpatialReference" : "SpatialReference"
+class "<size:16>FileCollection·Esri·Shape</size>" as FileCollection·Esri·Shape <<dataset>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+==
+"data.FileSourceInfos[].EncodingFormatTypeID" → EncodingFormatType
+==
+"data.SchemaFormatTypeID" → SchemaFormatType
+==
+"data.SpatialReference.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialReference.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"FileCollection·Esri·Shape" .up.> "Reference Data Relationships"
+abstract "AbstractDataset" <<Abstraction>>
+"FileCollection·Esri·Shape" -right-|>  "AbstractDataset"
+abstract "AbstractFileCollection" <<Abstraction>>
+"FileCollection·Esri·Shape" -right-|>  "AbstractFileCollection"
 }
 @enduml

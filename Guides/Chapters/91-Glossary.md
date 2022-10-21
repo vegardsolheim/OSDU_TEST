@@ -56,10 +56,14 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Activity Type**<br>
   (OSDU entity type **ActivityType** in group-type reference-data) Description: _Used to describe the type of activity the data results - such as RunActivity, PullActivity,..._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--ActivityType](../../E-R/reference-data/ActivityType.1.0.0.md)
+<a name="Additive-Role"></a>
+* **Additive Role**<br>
+  (OSDU entity type **AdditiveRole** in group-type reference-data) Description: _The chief purpose or reason for adding a substance to a fluid used in a downhole operation._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AdditiveRole](../../E-R/reference-data/AdditiveRole.1.0.0.md)
 <a name="Additive-Type"></a>
 * **Additive Type**<br>
-  (OSDU entity type **AdditiveType** in group-type reference-data) Description: _Items added to cement slurry or cement spacers, washes and fluids_<br>
-    &rarr; _OSDU types/schemas:_ [reference-data--AdditiveType](../../E-R/reference-data/AdditiveType.1.0.0.md)
+  (OSDU entity type **AdditiveType** in group-type reference-data) Description: _A liquid, solid or gaseous substance used to manipulate the function or properties of a fluid._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--AdditiveType](../../E-R/reference-data/AdditiveType.1.0.1.md)
 <a name="Agreement"></a>
 * **Agreement**<br>
   (OSDU entity type **Agreement** in group-type master-data) Description: _A contract or other covenant between Company and counterparties which is relevant to the data universe because it includes terms governing use of data._<br>
@@ -1392,7 +1396,7 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 <a name="Planned-Cement-Job"></a>
 * **Planned Cement Job**<br>
   (OSDU entity type **PlannedCementJob** in group-type master-data) Description: _A single cement job description for the purpose of planning._<br>
-    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.0.0.md)
+    &rarr; _OSDU types/schemas:_ [master-data--PlannedCementJob](../../E-R/master-data/PlannedCementJob.1.1.0.md)
 <a name="Planned-Lithology"></a>
 * **Planned Lithology**<br>
   (OSDU entity type **PlannedLithology** in group-type work-product-component) Description: _Describes the sequence of expected lithologic intervals for the Wellbore_<br>

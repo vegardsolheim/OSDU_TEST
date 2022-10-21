@@ -1,0 +1,59 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "OSDURegion Referenced-by View" <<rectangle>>
+{
+class "<size:16>OSDURegion</size>" as OSDURegion <<reference-data>>
+left to right direction
+class "OSDURegion" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractCommonResources" <<abstract>> {
+GenericDataset  →  ResourceHomeRegionID
+GenericDataset  →  ResourceHostRegionIDs[]
+GenericMasterData  →  ResourceHomeRegionID
+GenericMasterData  →  ResourceHostRegionIDs[]
+GenericReferenceData  →  ResourceHomeRegionID
+GenericReferenceData  →  ResourceHostRegionIDs[]
+GenericWorkProduct  →  ResourceHomeRegionID
+GenericWorkProduct  →  ResourceHostRegionIDs[]
+GenericWorkProductComponent  →  ResourceHomeRegionID
+GenericWorkProductComponent  →  ResourceHostRegionIDs[]
+Manifest  →  Datasets[].ResourceHomeRegionID
+Manifest  →  Datasets[].ResourceHostRegionIDs[]
+Manifest  →  MasterData[].ResourceHomeRegionID
+Manifest  →  MasterData[].ResourceHostRegionIDs[]
+Manifest  →  ReferenceData[].ResourceHomeRegionID
+Manifest  →  ReferenceData[].ResourceHostRegionIDs[]
+Manifest  →  WorkProduct.ResourceHomeRegionID
+Manifest  →  WorkProduct.ResourceHostRegionIDs[]
+Manifest  →  WorkProductComponents[].ResourceHomeRegionID
+Manifest  →  WorkProductComponents[].ResourceHostRegionIDs[]
+}
+}
+"Abstract" -->  "OSDURegion" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"OSDURegion" -right-|>  "AbstractReferenceType"
+}
+@enduml
