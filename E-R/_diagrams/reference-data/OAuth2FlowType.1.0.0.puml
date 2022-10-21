@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "OAuth2FlowType Out-going Relationships View" <<rectangle>>
+package "OAuth2FlowType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>OAuth2FlowType</size>" as OAuth2FlowType <<reference-data>>
 class "Organisation" <<master-data>>

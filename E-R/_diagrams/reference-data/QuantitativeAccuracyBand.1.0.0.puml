@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "QuantitativeAccuracyBand Out-going Relationships View" <<rectangle>>
+package "QuantitativeAccuracyBand Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>QuantitativeAccuracyBand</size>" as QuantitativeAccuracyBand <<reference-data>>
 class "Organisation" <<master-data>>

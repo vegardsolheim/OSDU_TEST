@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "File·GeoJSON Out-going Relationships View" <<rectangle>>
+package "File·GeoJSON Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>File·GeoJSON</size>" as File·GeoJSON <<dataset>>
 

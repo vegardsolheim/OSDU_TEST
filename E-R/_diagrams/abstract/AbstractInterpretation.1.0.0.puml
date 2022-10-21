@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractInterpretation Out-going Relationships View" <<rectangle>>
+package "AbstractInterpretation Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:24>AbstractInterpretation</size>" as AbstractInterpretation <<abstract>>
 class "BoundaryFeature" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "FileCollection·Generic Out-going Relationships View" <<rectangle>>
+package "FileCollection·Generic Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>FileCollection·Generic</size>" as FileCollection·Generic <<dataset>>
 

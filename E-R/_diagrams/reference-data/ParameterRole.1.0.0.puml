@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ParameterRole Out-going Relationships View" <<rectangle>>
+package "ParameterRole Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ParameterRole</size>" as ParameterRole <<reference-data>>
 class "Organisation" <<master-data>>

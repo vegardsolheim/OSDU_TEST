@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PPFGCurveTransformModelType Out-going Relationships View" <<rectangle>>
+package "PPFGCurveTransformModelType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PPFGCurveTransformModelType</size>" as PPFGCurveTransformModelType <<reference-data>>
 class "Organisation" <<master-data>>

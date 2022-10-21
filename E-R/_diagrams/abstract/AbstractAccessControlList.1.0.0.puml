@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractAccessControlList Out-going Relationships View" <<rectangle>>
+package "AbstractAccessControlList Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractAccessControlList</size>" as AbstractAccessControlList <<abstract>>
 

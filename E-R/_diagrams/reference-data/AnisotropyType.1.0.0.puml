@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AnisotropyType Out-going Relationships View" <<rectangle>>
+package "AnisotropyType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>AnisotropyType</size>" as AnisotropyType <<reference-data>>
 class "Organisation" <<master-data>>

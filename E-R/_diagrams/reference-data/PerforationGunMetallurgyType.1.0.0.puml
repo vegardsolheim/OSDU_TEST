@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PerforationGunMetallurgyType Out-going Relationships View" <<rectangle>>
+package "PerforationGunMetallurgyType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PerforationGunMetallurgyType</size>" as PerforationGunMetallurgyType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "MudClass Out-going Relationships View" <<rectangle>>
+package "MudClass Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>MudClass</size>" as MudClass <<reference-data>>
 class "Organisation" <<master-data>>

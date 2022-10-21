@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractCommonResources Out-going Relationships View" <<rectangle>>
+package "AbstractCommonResources Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractCommonResources</size>" as AbstractCommonResources <<abstract>>
 

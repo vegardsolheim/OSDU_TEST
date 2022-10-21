@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "IsolatedIntervalType Out-going Relationships View" <<rectangle>>
+package "IsolatedIntervalType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>IsolatedIntervalType</size>" as IsolatedIntervalType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ETPDataspace Out-going Relationships View" <<rectangle>>
+package "ETPDataspace Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ETPDataspace</size>" as ETPDataspace <<dataset>>
 

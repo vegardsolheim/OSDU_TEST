@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractIjkGridFlowSimulationBoundaryConnection Out-going Relationships View" <<rectangle>>
+package "AbstractIjkGridFlowSimulationBoundaryConnection Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractIjkGridFlowSimulationBoundaryConnection</size>" as AbstractIjkGridFlowSimulationBoundaryConnection <<abstract>>
 class "IjkGridRepresentation" <<work-product-component>>

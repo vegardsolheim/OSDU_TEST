@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "WellLog Out-going Relationships View" <<rectangle>>
+package "WellLog Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>WellLog</size>" as WellLog <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractGeoPoliticalContext Out-going Relationships View" <<rectangle>>
+package "AbstractGeoPoliticalContext Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractGeoPoliticalContext</size>" as AbstractGeoPoliticalContext <<abstract>>
 class "GeoPoliticalEntity" <<master-data>>

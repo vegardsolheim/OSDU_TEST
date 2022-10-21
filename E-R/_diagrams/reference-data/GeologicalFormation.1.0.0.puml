@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GeologicalFormation Out-going Relationships View" <<rectangle>>
+package "GeologicalFormation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GeologicalFormation</size>" as GeologicalFormation <<reference-data>>
 class "Organisation" <<master-data>>

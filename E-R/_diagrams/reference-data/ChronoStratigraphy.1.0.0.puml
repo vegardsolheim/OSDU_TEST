@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "ChronoStratigraphy Out-going Relationships View" <<rectangle>>
+package "ChronoStratigraphy Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>ChronoStratigraphy</size>" as ChronoStratigraphy <<reference-data>>
 class "Organisation" <<master-data>>

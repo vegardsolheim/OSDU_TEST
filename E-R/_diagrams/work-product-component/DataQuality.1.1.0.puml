@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DataQuality Out-going Relationships View" <<rectangle>>
+package "DataQuality Outgoing Relationships View" <<rectangle>>
 {
 class "<size:36>DataQuality</size>" as DataQuality <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,9 +35,7 @@ abstract "Artefacts[]" <<nested array>>
 "Artefacts[]" --> "1" "AnyDataset" : "ResourceID"
 "DataQuality" --> "*" "AnyDataset" : "Datasets[]"
 class "AnyMasterData" <<master-data>>
-abstract "EvaluatedRecordID" <<nested>>
-"DataQuality" *-- "1" "EvaluatedRecordID"
-"EvaluatedRecordID" --> "1" "AnyMasterData" : "EvaluatedRecordID"
+"DataQuality" --> "1" "AnyMasterData" : "EvaluatedRecordID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>
 "DataQuality" *-- "*" "GeoContexts[]"
@@ -57,9 +55,9 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "AnyWorkProduct" <<work-product>>
-"EvaluatedRecordID" --> "1" "AnyWorkProduct" : "EvaluatedRecordID"
+"DataQuality" --> "1" "AnyWorkProduct" : "EvaluatedRecordID"
 class "AnyWorkProductComponent" <<work-product-component>>
-"EvaluatedRecordID" --> "1" "AnyWorkProductComponent" : "EvaluatedRecordID"
+"DataQuality" --> "1" "AnyWorkProductComponent" : "EvaluatedRecordID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

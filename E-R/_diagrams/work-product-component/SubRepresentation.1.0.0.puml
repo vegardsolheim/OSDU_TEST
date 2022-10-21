@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SubRepresentation Out-going Relationships View" <<rectangle>>
+package "SubRepresentation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>SubRepresentation</size>" as SubRepresentation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -53,9 +53,7 @@ class "Play" <<master-data>>
 class "Prospect" <<master-data>>
 "GeoContexts[]" --> "1" "Prospect" : "ProspectID"
 class "AnyWorkProductComponent" <<work-product-component>>
-abstract "SupportingRepresentationIDs[]" <<nested array>>
-"SubRepresentation" *-- "*" "SupportingRepresentationIDs[]"
-"SupportingRepresentationIDs[]" --> "*" "AnyWorkProductComponent" : "SupportingRepresentationIDs[]"
+"SubRepresentation" --> "*" "AnyWorkProductComponent" : "SupportingRepresentationIDs[]"
 class "AquiferInterpretation" <<work-product-component>>
 "SubRepresentation" --> "1" "AquiferInterpretation" : "InterpretationID"
 class "EarthModelInterpretation" <<work-product-component>>

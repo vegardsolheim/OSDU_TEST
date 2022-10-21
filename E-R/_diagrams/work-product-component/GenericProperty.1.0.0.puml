@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericProperty Out-going Relationships View" <<rectangle>>
+package "GenericProperty Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>GenericProperty</size>" as GenericProperty <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

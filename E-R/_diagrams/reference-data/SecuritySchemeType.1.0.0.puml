@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SecuritySchemeType Out-going Relationships View" <<rectangle>>
+package "SecuritySchemeType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SecuritySchemeType</size>" as SecuritySchemeType <<reference-data>>
 class "Organisation" <<master-data>>

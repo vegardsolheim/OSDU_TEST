@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "EncodingFormatType Out-going Relationships View" <<rectangle>>
+package "EncodingFormatType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>EncodingFormatType</size>" as EncodingFormatType <<reference-data>>
 class "Organisation" <<master-data>>

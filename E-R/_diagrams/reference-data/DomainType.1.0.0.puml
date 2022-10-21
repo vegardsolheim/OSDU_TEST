@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "DomainType Out-going Relationships View" <<rectangle>>
+package "DomainType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>DomainType</size>" as DomainType <<reference-data>>
 class "Organisation" <<master-data>>

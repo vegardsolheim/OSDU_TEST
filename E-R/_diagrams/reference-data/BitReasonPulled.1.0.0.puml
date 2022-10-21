@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BitReasonPulled Out-going Relationships View" <<rectangle>>
+package "BitReasonPulled Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>BitReasonPulled</size>" as BitReasonPulled <<reference-data>>
 class "Organisation" <<master-data>>

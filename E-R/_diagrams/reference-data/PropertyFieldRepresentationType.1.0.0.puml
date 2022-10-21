@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PropertyFieldRepresentationType Out-going Relationships View" <<rectangle>>
+package "PropertyFieldRepresentationType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PropertyFieldRepresentationType</size>" as PropertyFieldRepresentationType <<reference-data>>
 class "Organisation" <<master-data>>

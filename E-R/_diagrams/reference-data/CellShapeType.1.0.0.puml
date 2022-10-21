@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CellShapeType Out-going Relationships View" <<rectangle>>
+package "CellShapeType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CellShapeType</size>" as CellShapeType <<reference-data>>
 class "Organisation" <<master-data>>

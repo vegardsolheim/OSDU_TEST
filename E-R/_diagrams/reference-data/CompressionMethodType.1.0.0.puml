@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "CompressionMethodType Out-going Relationships View" <<rectangle>>
+package "CompressionMethodType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>CompressionMethodType</size>" as CompressionMethodType <<reference-data>>
 class "Organisation" <<master-data>>

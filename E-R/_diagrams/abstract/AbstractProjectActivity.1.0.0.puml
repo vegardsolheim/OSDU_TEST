@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractProjectActivity Out-going Relationships View" <<rectangle>>
+package "AbstractProjectActivity Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractProjectActivity</size>" as AbstractProjectActivity <<Abstraction>>
 class "AnyGroupTypeObject" <<any-group-type>>

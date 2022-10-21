@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractProjectActivity Out-going Relationships View" <<rectangle>>
+package "AbstractProjectActivity Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractProjectActivity</size>" as AbstractProjectActivity <<Abstraction>>
 class "AnyGroupTypeObject" <<any-group-type>>
@@ -35,9 +35,7 @@ abstract "Keys[]" <<nested array>>
 class "ActivityTemplate" <<master-data>>
 "AbstractProjectActivity" --> "1" "ActivityTemplate" : "ActivityTemplateID"
 class "AnyMasterData" <<master-data>>
-abstract "ParentProjectID" <<nested>>
-"AbstractProjectActivity" *-- "1" "ParentProjectID"
-"ParentProjectID" --> "1" "AnyMasterData" : "ParentProjectID"
+"AbstractProjectActivity" --> "1" "AnyMasterData" : "ParentProjectID"
 
 class "Reference Data Relationships" <<reference-data>> {
 ==

@@ -22,15 +22,12 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractWorkProductComponent Out-going Relationships View" <<rectangle>>
+package "AbstractWorkProductComponent Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:24>AbstractWorkProductComponent</size>" as AbstractWorkProductComponent <<abstract>>
 class "AnyGroupTypeObject" <<any-group-type>>
 abstract "LineageAssertions[]" <<nested array>>
 "AbstractWorkProductComponent" *-- "*" "LineageAssertions[]"
-abstract "ID" <<nested>>
-"LineageAssertions[]" *-- "1" "ID"
-"ID" *-- "*" "LineageAssertions[]"
 "LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
 class "Basin" <<master-data>>
 abstract "GeoContexts[]" <<nested array>>

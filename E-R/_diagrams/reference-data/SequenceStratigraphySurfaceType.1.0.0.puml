@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "SequenceStratigraphySurfaceType Out-going Relationships View" <<rectangle>>
+package "SequenceStratigraphySurfaceType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>SequenceStratigraphySurfaceType</size>" as SequenceStratigraphySurfaceType <<reference-data>>
 class "Organisation" <<master-data>>

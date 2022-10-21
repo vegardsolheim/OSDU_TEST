@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "VoidageGroupInterpretation Out-going Relationships View" <<rectangle>>
+package "VoidageGroupInterpretation Outgoing Relationships View" <<rectangle>>
 {
 class "<size:48>VoidageGroupInterpretation</size>" as VoidageGroupInterpretation <<work-product-component>>
 class "AnyGroupTypeObject" <<any-group-type>>

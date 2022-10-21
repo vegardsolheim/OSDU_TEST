@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "BoundaryRelationType Out-going Relationships View" <<rectangle>>
+package "BoundaryRelationType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>BoundaryRelationType</size>" as BoundaryRelationType <<reference-data>>
 class "Organisation" <<master-data>>

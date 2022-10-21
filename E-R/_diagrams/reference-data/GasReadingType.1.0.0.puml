@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GasReadingType Out-going Relationships View" <<rectangle>>
+package "GasReadingType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>GasReadingType</size>" as GasReadingType <<reference-data>>
 class "Organisation" <<master-data>>

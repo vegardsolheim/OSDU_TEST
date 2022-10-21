@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PPFGCurveMnemonic Out-going Relationships View" <<rectangle>>
+package "PPFGCurveMnemonic Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PPFGCurveMnemonic</size>" as PPFGCurveMnemonic <<reference-data>>
 class "Organisation" <<master-data>>

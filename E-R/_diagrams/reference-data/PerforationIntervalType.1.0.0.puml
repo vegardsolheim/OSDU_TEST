@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "PerforationIntervalType Out-going Relationships View" <<rectangle>>
+package "PerforationIntervalType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>PerforationIntervalType</size>" as PerforationIntervalType <<reference-data>>
 class "Organisation" <<master-data>>

@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "LinerType Out-going Relationships View" <<rectangle>>
+package "LinerType Outgoing Relationships View" <<rectangle>>
 {
 class "<size:16>LinerType</size>" as LinerType <<reference-data>>
 class "Organisation" <<master-data>>

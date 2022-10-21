@@ -22,7 +22,7 @@ skinparam class {
     BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractActivityState Out-going Relationships View" <<rectangle>>
+package "AbstractActivityState Outgoing Relationships View" <<rectangle>>
 {
 abstract "<size:16>AbstractActivityState</size>" as AbstractActivityState <<abstract>>
 
