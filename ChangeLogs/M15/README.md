@@ -215,6 +215,48 @@ CRS_CT.json combining CoordinateReferenceSystem:1.1.0 and CoordinateTransformati
 
 ---
 
+## DrillingReasonType:1.0.0
+
+DrillingReasonType - as a reference-data type - will be deprecated eventually. For the time being, the schema is not
+marked as deprecated, but all values are. The codes can be transferred to LaheeClass.
+
+| Deprecated `id`                                                   | Superseded by ìd`                                                            | Superseded Name   | Description                                                                                                                                                                              |
+|-------------------------------------------------------------------|------------------------------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--DrillingReasonType:DeeperPoolTest    | partition-id:reference-data--DrillingReasonType:LaheeClass:DeeperPoolTest    | DeeperPoolTest    | DEPRECATED: Please use Code="LaheeClass:DeeperPoolTest" with Name="DeeperPoolTest" instead. Exploratory well within known production but deeper than deepest test                        |
+| partition-id:reference-data--DrillingReasonType:Development       | partition-id:reference-data--DrillingReasonType:LaheeClass:Development       | Development       | DEPRECATED: Please use Code="LaheeClass:Development" with Name="Development" instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development) |
+| partition-id:reference-data--DrillingReasonType:Extension         | partition-id:reference-data--DrillingReasonType:LaheeClass:Extension         | Extension         | DEPRECATED: Please use Code="LaheeClass:Extension" with Name="Extension" instead. Well to significantly extend partly developed pool                                                     |
+| partition-id:reference-data--DrillingReasonType:NewFieldWildcat   | partition-id:reference-data--DrillingReasonType:LaheeClass:NewFieldWildcat   | NewFieldWildcat   | DEPRECATED: Please use Code="LaheeClass:NewFieldWildcat" with Name="NewFieldWildcat" instead. Exploratory well on untested structure                                                     |
+| partition-id:reference-data--DrillingReasonType:NewPoolWildcat    | partition-id:reference-data--DrillingReasonType:LaheeClass:NewFieldWildcat   | NewFieldWildcat   | DEPRECATED: Please use Code="LaheeClass:NewFieldWildcat" with Name="NewFieldWildcat" instead. Exploratory well on tested structure outside known production                              |
+| partition-id:reference-data--DrillingReasonType:Service           | partition-id:reference-data--DrillingReasonType:LaheeClass:Service           | Service           | DEPRECATED: Please use Code="LaheeClass:Service" with Name="Service" instead. Well to support production (injection, disposal, observation)                                              |
+| partition-id:reference-data--DrillingReasonType:ShallowerPoolTest | partition-id:reference-data--DrillingReasonType:LaheeClass:ShallowerPoolTest | ShallowerPoolTest | DEPRECATED: Please use Code="LaheeClass:ShallowerPoolTest" with Name="ShallowerPoolTest" instead. Exploratory well within known production but shallower than deepest test               |
+| partition-id:reference-data--DrillingReasonType:StratigraphicTest | partition-id:reference-data--DrillingReasonType:LaheeClass:StratigraphicTest | StratigraphicTest | DEPRECATED: Please use Code="LaheeClass:StratigraphicTest" with Name="StratigraphicTest" instead. Wellbore drilled to test geology.                                                      |
+
+[Back to TOC](#TOC)
+
+---
+
+## LaheeClass:1.0.0
+
+New PPDM governed reference value list superseding DrillingReasonType, see above.
+
+| `id`                                                      | Name                | Description                                                                                                                                                                                                          |
+|-----------------------------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--LaheeClass:DeeperPoolTest    | Deeper pool test    | An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at deeper stratigraphic levels.                                                                    |-|
+| partition-id:reference-data--LaheeClass:Development       | Development         | A well drilled to further exploit or expand a known pool (AER).  A wellbore drilled in a zone in an area already proved productive. (AAPG, POSC definition – Development)                                            |-|
+| partition-id:reference-data--LaheeClass:Extension         | Extension           | Well to significantly extend partly developed pool.  An exploratory well drilled to extend the limits of a known pool.                                                                                               |-|
+| partition-id:reference-data--LaheeClass:NewFieldWildcat   | New field wildcat   | An exploratory well located at a considerable distance beyond the limits of known pools, drilled to search for hydrocarbons.                                                                                         |-|
+| partition-id:reference-data--LaheeClass:NewPoolWildcat    | New pool wildcat    | An exploratory well drilled to discover new pools in an already discovered field.  Such wells usually will be less than 2 miles from the nearest productive area.                                                    |-|
+| partition-id:reference-data--LaheeClass:Other             | Other               | A well drilled with the intent other than the production of oil or gas, or stimulation of hydrocarbons. This was not in the original Lahee classification.                                                           |-|
+| partition-id:reference-data--LaheeClass:Outpost           | Outpost             | A well located and drilled with the expectation of extending for a considerable distance the productive area of a partly developed pool. It is usually 2 or more locations distant from the nearest productive site. |-|
+| partition-id:reference-data--LaheeClass:Service           | Service             | Well to support production (injection, disposal, observation)                                                                                                                                                        |-|
+| partition-id:reference-data--LaheeClass:ShallowerPoolTest | Shallower pool test | An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at shallower stratigraphic levels.                                                                 |-|
+| partition-id:reference-data--LaheeClass:StratigraphicTest | Stratigraphic test  | A well drilled with the purpose of gathering geological information on the stratigraphy of an area.                                                                                                                  |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
 ## SeismicEnergySourceType:1.0.1
 
 The content of this reference list is now governed by PPDM. The schema is patched to carry PPDM's definition of this

@@ -71,6 +71,10 @@
     "AliasName": "PPDM List Name",
     "OSDU": "BitType"
   },
+  "Drilling Reason Type": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "DrillingReasonType"
+  },
   "Environment": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "OperatingEnvironment"
@@ -86,6 +90,10 @@
   "Geological basin type": {
     "AliasName": "PPDM Alias/Alternate Name",
     "OSDU": "BasinType"
+  },
+  "Lahee Class": {
+    "AliasName": "PPDM List Name",
+    "OSDU": "LaheeClass"
   },
   "Life Cycle": {
     "AliasName": "PPDM List Name",
@@ -213,7 +221,7 @@
   },
   "R_WELL_STATUS": {
     "AliasName": "PPDM Table Name",
-    "OSDU": "WellboreTrajectoryType"
+    "OSDU": "LaheeClass"
   },
   "Reference North": {
     "AliasName": "PPDM List Name",
