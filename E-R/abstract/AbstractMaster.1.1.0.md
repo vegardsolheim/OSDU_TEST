@@ -95,6 +95,7 @@ Properties shared with all master-data schema instances.
 | Included by | [ActivityPlan.1.1.0](../master-data/ActivityPlan.1.1.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.0.0](../master-data/ConnectedSourceDataJob.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceDataJob.1.1.0](../master-data/ConnectedSourceDataJob.1.1.0.md) | allOf | one |  |
+| Included by | [ConnectedSourceDataJob.1.2.0](../master-data/ConnectedSourceDataJob.1.2.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.0.0](../master-data/ConnectedSourceRegistryEntry.1.0.0.md) | allOf | one |  |
 | Included by | [ConnectedSourceRegistryEntry.1.1.0](../master-data/ConnectedSourceRegistryEntry.1.1.0.md) | allOf | one |  |
 | Included by | [Coring.1.0.0](../master-data/Coring.1.0.0.md) | allOf | one |  |

@@ -972,7 +972,7 @@ The E-R diagrams for all the entity reports have been revised and split into two
 
 Changes to entity schemas:
 1. **Reference Value Changes/Updates**
-    1. [`osdu:wks:reference-data--BitType:1.0.1`](./reference-data/BitType.1.0.1.md) 
+    1. [`osdu:wks:reference-data--BitType:1.0.1`](./reference-data/BitType.1.0.1.md)
        schema patch to update the entity type description to
        match PPDM's definition. PPDM reference values are also added, earlier OSDU values are deprecated with
        instructions to replacements in the
@@ -984,19 +984,24 @@ Changes to entity schemas:
        with instructions to replacements in the
        respective [migration guide](../Guides/MigrationGuides/M15/SeismicEnergySourceType.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required.
-   3. [`osdu:wks:reference-data--VerticalMeasurmentPath:1.0.1`](./reference-data/VerticalMeasurementPath.1.0.1.md)
-      schema patch to update the entity type description to match PPDM's definition. PPDM standard reference values are
-      added, earlier OSDU values are deprecated with instructions to replacements in the
-      respective [migration guide](../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md).
+    3. [`osdu:wks:reference-data--VerticalMeasurmentPath:1.0.1`](./reference-data/VerticalMeasurementPath.1.0.1.md)
+       schema patch to update the entity type description to match PPDM's definition. PPDM standard reference values are
+       added, earlier OSDU values are deprecated with instructions to replacements in the
+       respective [migration guide](../Guides/MigrationGuides/M15/VerticalMeasurementPath.1.0.0.md).
        Migration is voluntary unless PPDM compliance is required.
-   4. [`osdu:wks:reference-data--AdditiveType:1.0.1`](./reference-data/AdditiveType.1.0.1.md) has been patched to take
-      the PPDM definition of the reference list as description. The list is governed by PPDM and is changed to OPEN
-      governance. The previously used reference values were considered a mixture of types and roles. As a consequence, a
-      new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
-      in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
-   5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
-      the role specific values. The list is OPEN governance by PPDM.
-2. **Well Delivery**
+    4. [`osdu:wks:reference-data--AdditiveType:1.0.1`](./reference-data/AdditiveType.1.0.1.md) has been patched to take
+       the PPDM definition of the reference list as description. The list is governed by PPDM and is changed to OPEN
+       governance. The previously used reference values were considered a mixture of types and roles. As a consequence,
+       a
+       new PPDM governed reference list AdditiveRole has been prepared. The upgrade instructions are provided
+       in [this migration guide](../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md).
+    5. New [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md) was added containing
+       the role specific values. The list is OPEN governance by PPDM.
+2. **External data Sources**
+    1. [`osdu:wks:master-data--ConnectedSourceDataJob:1.2.0`](./master-data/ConnectedSourceDataJob.1.2.0.md) has an
+       additional property compared to the previous version 1.1.0. It allows to specify the schema authority so that
+       the `kind` values for the EDS created records can be controlled.
+3. **Well Delivery**
     1. [`osdu:wks:master-data--PlannedCementJob:1.1.0`](./master-data/PlannedCementJob.1.1.0.md) has been created with
        an additional `AdditiveRoleID` referring to the new 
        [`osdu:wks:reference-data--AddditiveRole:1.0.0`](./reference-data/AdditiveRole.1.0.0.md).
