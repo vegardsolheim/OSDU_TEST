@@ -168,6 +168,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [InterpolationMethod.1.0.0](../reference-data/InterpolationMethod.1.0.0.md) | allOf | one |  |
 | Included by | [IsolatedIntervalType.1.0.0](../reference-data/IsolatedIntervalType.1.0.0.md) | allOf | one |  |
 | Included by | [KDirectionType.1.0.0](../reference-data/KDirectionType.1.0.0.md) | allOf | one |  |
+| Included by | [LaheeClass.1.0.0](../reference-data/LaheeClass.1.0.0.md) | allOf | one |  |
 | Included by | [LegalStatus.1.0.0](../reference-data/LegalStatus.1.0.0.md) | allOf | one |  |
 | Included by | [LicenseState.1.0.0](../reference-data/LicenseState.1.0.0.md) | allOf | one |  |
 | Included by | [LineageRelationshipType.1.0.0](../reference-data/LineageRelationshipType.1.0.0.md) | allOf | one |  |
