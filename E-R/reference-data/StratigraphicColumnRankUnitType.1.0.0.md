@@ -141,11 +141,30 @@ The reference value type defining a column position in a stratigraphic chart, wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicColumnRankUnitType
+
+
+## Outgoing Relationships for StratigraphicColumnRankUnitType
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
+
  
-![StratigraphicColumnRankUnitType.1.0.0](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicColumnRankUnitType Referenced by other Entities
+
+![StratigraphicColumnRankUnitType](../_diagrams/reference-data/StratigraphicColumnRankUnitType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

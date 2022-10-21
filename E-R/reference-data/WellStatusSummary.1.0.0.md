@@ -145,11 +145,30 @@ Identifies the status of a well component in a way that may combine and-or summa
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellStatusSummary
+
+
+## Outgoing Relationships for WellStatusSummary
+
+![WellStatusSummary](../_diagrams/reference-data/WellStatusSummary.1.0.0.png)
+
  
-![WellStatusSummary.1.0.0](../_diagrams/reference-data/WellStatusSummary.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellStatusSummary Referenced by other Entities
+
+![WellStatusSummary](../_diagrams/reference-data/WellStatusSummary.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

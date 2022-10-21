@@ -125,11 +125,30 @@ Possible outcomes from a drilling activity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityOutcome
+
+
+## Outgoing Relationships for ActivityOutcome
+
+![ActivityOutcome](../_diagrams/reference-data/ActivityOutcome.1.0.0.png)
+
  
-![ActivityOutcome.1.0.0](../_diagrams/reference-data/ActivityOutcome.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityOutcome Referenced by other Entities
+
+![ActivityOutcome](../_diagrams/reference-data/ActivityOutcome.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

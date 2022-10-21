@@ -127,11 +127,30 @@ Flows, or grants, supported within the OAuth 2.0 authorization framework.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OAuth2FlowType
+
+
+## Outgoing Relationships for OAuth2FlowType
+
+![OAuth2FlowType](../_diagrams/reference-data/OAuth2FlowType.1.0.0.png)
+
  
-![OAuth2FlowType.1.0.0](../_diagrams/reference-data/OAuth2FlowType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OAuth2FlowType Referenced by other Entities
+
+![OAuth2FlowType](../_diagrams/reference-data/OAuth2FlowType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

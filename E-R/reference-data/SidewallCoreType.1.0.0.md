@@ -123,11 +123,30 @@ A reference value type for Sidewall Cores.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SidewallCoreType
+
+
+## Outgoing Relationships for SidewallCoreType
+
+![SidewallCoreType](../_diagrams/reference-data/SidewallCoreType.1.0.0.png)
+
  
-![SidewallCoreType.1.0.0](../_diagrams/reference-data/SidewallCoreType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SidewallCoreType Referenced by other Entities
+
+![SidewallCoreType](../_diagrams/reference-data/SidewallCoreType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

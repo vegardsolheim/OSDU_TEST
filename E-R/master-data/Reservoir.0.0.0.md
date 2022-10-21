@@ -132,11 +132,30 @@ Preliminary placeholder for the Reservoir schema.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Reservoir
+
+
+## Outgoing Relationships for Reservoir
+
+![Reservoir](../_diagrams/master-data/Reservoir.0.0.0.png)
+
  
-![Reservoir.0.0.0](../_diagrams/master-data/Reservoir.0.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Reservoir Referenced by other Entities
+
+![Reservoir](../_diagrams/master-data/Reservoir.0.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

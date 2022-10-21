@@ -202,11 +202,30 @@ Interferometric Synthetic Aperture Radar (InSAR) is a representation of surface 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ProcessedInSAR
+
+
+## Outgoing Relationships for ProcessedInSAR
+
+![ProcessedInSAR](../_diagrams/work-product-component/ProcessedInSAR.1.0.0.png)
+
  
-![ProcessedInSAR.1.0.0](../_diagrams/work-product-component/ProcessedInSAR.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ProcessedInSAR Referenced by other Entities
+
+![ProcessedInSAR](../_diagrams/work-product-component/ProcessedInSAR.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

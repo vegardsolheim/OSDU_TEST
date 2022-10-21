@@ -61,11 +61,30 @@ The group of elements contained by all different kind of grids
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGridRepresentation
+
+
+## Outgoing Relationships for AbstractGridRepresentation
+
+![AbstractGridRepresentation](../_diagrams/abstract/AbstractGridRepresentation.1.0.0.png)
+
  
-![AbstractGridRepresentation.1.0.0](../_diagrams/abstract/AbstractGridRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGridRepresentation Referenced by other Entities
+
+![AbstractGridRepresentation](../_diagrams/abstract/AbstractGridRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

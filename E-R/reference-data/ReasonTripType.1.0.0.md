@@ -141,11 +141,30 @@ BHA trip reason such as Change Bottomhole Assembly, Downhole Motor Failure, Dril
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ReasonTripType
+
+
+## Outgoing Relationships for ReasonTripType
+
+![ReasonTripType](../_diagrams/reference-data/ReasonTripType.1.0.0.png)
+
  
-![ReasonTripType.1.0.0](../_diagrams/reference-data/ReasonTripType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ReasonTripType Referenced by other Entities
+
+![ReasonTripType](../_diagrams/reference-data/ReasonTripType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

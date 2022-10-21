@@ -126,11 +126,30 @@ The kind of elastic wave resulting from a seismic energy impulse.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicWaveType
+
+
+## Outgoing Relationships for SeismicWaveType
+
+![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.1.png)
+
  
-![SeismicWaveType.1.0.1](../_diagrams/reference-data/SeismicWaveType.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicWaveType Referenced by other Entities
+
+![SeismicWaveType](../_diagrams/reference-data/SeismicWaveType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -134,11 +134,30 @@ Class of imaging algorithm used, such as Kirchhoff, Full Wave Inversion, Reverse
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicMigrationType
+
+
+## Outgoing Relationships for SeismicMigrationType
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.0.png)
+
  
-![SeismicMigrationType.1.0.0](../_diagrams/reference-data/SeismicMigrationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicMigrationType Referenced by other Entities
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

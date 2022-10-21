@@ -114,11 +114,30 @@ Direction or orientation associated with the velocity model such as vertical, di
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VelocityDirectionType
+
+
+## Outgoing Relationships for VelocityDirectionType
+
+![VelocityDirectionType](../_diagrams/reference-data/VelocityDirectionType.1.0.0.png)
+
  
-![VelocityDirectionType.1.0.0](../_diagrams/reference-data/VelocityDirectionType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VelocityDirectionType Referenced by other Entities
+
+![VelocityDirectionType](../_diagrams/reference-data/VelocityDirectionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

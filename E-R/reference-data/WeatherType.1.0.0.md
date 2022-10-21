@@ -138,11 +138,30 @@ Type of weather observed during the operations reporting period
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WeatherType
+
+
+## Outgoing Relationships for WeatherType
+
+![WeatherType](../_diagrams/reference-data/WeatherType.1.0.0.png)
+
  
-![WeatherType.1.0.0](../_diagrams/reference-data/WeatherType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WeatherType Referenced by other Entities
+
+![WeatherType](../_diagrams/reference-data/WeatherType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

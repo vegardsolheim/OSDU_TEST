@@ -129,11 +129,30 @@ The reference type for the well log, e.g. the domain of the reference curve. The
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellLogSamplingDomainType
+
+
+## Outgoing Relationships for WellLogSamplingDomainType
+
+![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.png)
+
  
-![WellLogSamplingDomainType.1.0.0](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellLogSamplingDomainType Referenced by other Entities
+
+![WellLogSamplingDomainType](../_diagrams/reference-data/WellLogSamplingDomainType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

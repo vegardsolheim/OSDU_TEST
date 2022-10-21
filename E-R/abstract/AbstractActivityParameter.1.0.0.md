@@ -52,11 +52,30 @@ General parameter value used in one instance of activity.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractActivityParameter
+
+
+## Outgoing Relationships for AbstractActivityParameter
+
+![AbstractActivityParameter](../_diagrams/abstract/AbstractActivityParameter.1.0.0.png)
+
  
-![AbstractActivityParameter.1.0.0](../_diagrams/abstract/AbstractActivityParameter.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractActivityParameter Referenced by other Entities
+
+![AbstractActivityParameter](../_diagrams/abstract/AbstractActivityParameter.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

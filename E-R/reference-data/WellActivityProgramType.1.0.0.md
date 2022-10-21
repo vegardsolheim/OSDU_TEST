@@ -123,11 +123,30 @@ Type of well activity program. Can be "Primary" or "Contingency"
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellActivityProgramType
+
+
+## Outgoing Relationships for WellActivityProgramType
+
+![WellActivityProgramType](../_diagrams/reference-data/WellActivityProgramType.1.0.0.png)
+
  
-![WellActivityProgramType.1.0.0](../_diagrams/reference-data/WellActivityProgramType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellActivityProgramType Referenced by other Entities
+
+![WellActivityProgramType](../_diagrams/reference-data/WellActivityProgramType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

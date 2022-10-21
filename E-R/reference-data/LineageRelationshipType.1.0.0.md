@@ -117,11 +117,30 @@ Used by LineageAssertion to describe the nature of the line of descent of a work
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LineageRelationshipType
+
+
+## Outgoing Relationships for LineageRelationshipType
+
+![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
+
  
-![LineageRelationshipType.1.0.0](../_diagrams/reference-data/LineageRelationshipType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LineageRelationshipType Referenced by other Entities
+
+![LineageRelationshipType](../_diagrams/reference-data/LineageRelationshipType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -234,11 +234,30 @@ A set of picks related to seismic processing geometry which define a surface.  T
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicHorizon
+
+
+## Outgoing Relationships for SeismicHorizon
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
+
  
-![SeismicHorizon.1.1.0](../_diagrams/work-product-component/SeismicHorizon.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicHorizon Referenced by other Entities
+
+![SeismicHorizon](../_diagrams/work-product-component/SeismicHorizon.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

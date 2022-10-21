@@ -128,11 +128,30 @@ The status of the fluid liquid. Proposed reference values: water based, oil base
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram MudClass
+
+
+## Outgoing Relationships for MudClass
+
+![MudClass](../_diagrams/reference-data/MudClass.1.0.0.png)
+
  
-![MudClass.1.0.0](../_diagrams/reference-data/MudClass.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## MudClass Referenced by other Entities
+
+![MudClass](../_diagrams/reference-data/MudClass.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

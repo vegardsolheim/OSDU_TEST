@@ -42,11 +42,30 @@ A reference level or horizontal reference surface definition, which can be used 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractReferenceLevel
+
+
+## Outgoing Relationships for AbstractReferenceLevel
+
+![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.png)
+
  
-![AbstractReferenceLevel.1.0.0](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractReferenceLevel Referenced by other Entities
+
+![AbstractReferenceLevel](../_diagrams/abstract/AbstractReferenceLevel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

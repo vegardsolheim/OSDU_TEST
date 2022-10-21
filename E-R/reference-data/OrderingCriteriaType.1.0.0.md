@@ -124,11 +124,30 @@ Enumeration used to specify the order of  GeologicalUnitOccurrenceInterpretation
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OrderingCriteriaType
+
+
+## Outgoing Relationships for OrderingCriteriaType
+
+![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.png)
+
  
-![OrderingCriteriaType.1.0.0](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OrderingCriteriaType Referenced by other Entities
+
+![OrderingCriteriaType](../_diagrams/reference-data/OrderingCriteriaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -121,11 +121,30 @@ Used to describe the type of features.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FeatureType
+
+
+## Outgoing Relationships for FeatureType
+
+![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.png)
+
  
-![FeatureType.1.0.0](../_diagrams/reference-data/FeatureType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FeatureType Referenced by other Entities
+
+![FeatureType](../_diagrams/reference-data/FeatureType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

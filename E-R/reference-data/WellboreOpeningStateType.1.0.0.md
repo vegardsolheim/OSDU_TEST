@@ -124,11 +124,30 @@ Wellbore Opening State Type describes the physical state history of the Wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreOpeningStateType
+
+
+## Outgoing Relationships for WellboreOpeningStateType
+
+![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.png)
+
  
-![WellboreOpeningStateType.1.0.0](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreOpeningStateType Referenced by other Entities
+
+![WellboreOpeningStateType](../_diagrams/reference-data/WellboreOpeningStateType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

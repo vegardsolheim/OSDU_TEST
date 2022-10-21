@@ -35,11 +35,30 @@ Common properties for entities describing an opinion of a volume-based geologic 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeologicUnitInterpretation
+
+
+## Outgoing Relationships for AbstractGeologicUnitInterpretation
+
+![AbstractGeologicUnitInterpretation](../_diagrams/abstract/AbstractGeologicUnitInterpretation.1.0.0.png)
+
  
-![AbstractGeologicUnitInterpretation.1.0.0](../_diagrams/abstract/AbstractGeologicUnitInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeologicUnitInterpretation Referenced by other Entities
+
+![AbstractGeologicUnitInterpretation](../_diagrams/abstract/AbstractGeologicUnitInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

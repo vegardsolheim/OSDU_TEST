@@ -132,11 +132,30 @@ Preliminary placeholder for the ReservoirSegment schema.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ReservoirSegment
+
+
+## Outgoing Relationships for ReservoirSegment
+
+![ReservoirSegment](../_diagrams/master-data/ReservoirSegment.0.0.0.png)
+
  
-![ReservoirSegment.0.0.0](../_diagrams/master-data/ReservoirSegment.0.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ReservoirSegment Referenced by other Entities
+
+![ReservoirSegment](../_diagrams/master-data/ReservoirSegment.0.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

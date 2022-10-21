@@ -127,6 +127,33 @@ GrainSizeClassificationScheme contains a table of particle size to GrainSizeClas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram GrainSizeClassificationScheme
+
+
+## Outgoing Relationships for GrainSizeClassificationScheme
+
+![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeClassificationScheme Referenced by other Entities
+
+![GrainSizeClassificationScheme](../_diagrams/reference-data/GrainSizeClassificationScheme.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

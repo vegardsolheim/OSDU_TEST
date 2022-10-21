@@ -117,11 +117,30 @@ Position on waveform where horizon is picked such as Peak (pk), Trough (tr), Plu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicHorizonType
+
+
+## Outgoing Relationships for SeismicHorizonType
+
+![SeismicHorizonType](../_diagrams/reference-data/SeismicHorizonType.1.0.0.png)
+
  
-![SeismicHorizonType.1.0.0](../_diagrams/reference-data/SeismicHorizonType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicHorizonType Referenced by other Entities
+
+![SeismicHorizonType](../_diagrams/reference-data/SeismicHorizonType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

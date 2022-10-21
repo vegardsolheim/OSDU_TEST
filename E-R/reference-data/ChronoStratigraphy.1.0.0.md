@@ -232,11 +232,30 @@ The reference value type for Chronostratigraphic classification. The purpose of 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ChronoStratigraphy
+
+
+## Outgoing Relationships for ChronoStratigraphy
+
+![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.png)
+
  
-![ChronoStratigraphy.1.0.0](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ChronoStratigraphy Referenced by other Entities
+
+![ChronoStratigraphy](../_diagrams/reference-data/ChronoStratigraphy.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

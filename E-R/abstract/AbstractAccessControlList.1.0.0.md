@@ -38,11 +38,30 @@ The access control tags associated with this entity. This structure is included 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Access Control List
+
+
+## Outgoing Relationships for Access Control List
+
+![Access Control List](../_diagrams/abstract/AbstractAccessControlList.1.0.0.png)
+
  
-![AbstractAccessControlList.1.0.0](../_diagrams/abstract/AbstractAccessControlList.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Access Control List Referenced by other Entities
+
+![Access Control List](../_diagrams/abstract/AbstractAccessControlList.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

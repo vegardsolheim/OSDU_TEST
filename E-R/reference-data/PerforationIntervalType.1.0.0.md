@@ -128,6 +128,33 @@ The method type used during the perforation of an interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationIntervalType
+
+
+## Outgoing Relationships for PerforationIntervalType
+
+![PerforationIntervalType](../_diagrams/reference-data/PerforationIntervalType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationIntervalType Referenced by other Entities
+
+![PerforationIntervalType](../_diagrams/reference-data/PerforationIntervalType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

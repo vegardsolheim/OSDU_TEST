@@ -9,6 +9,8 @@ Items added to cement slurry or cement spacers, washes and fluids
 * Schema status: PUBLISHED
 * Governance Authorities: osdu
 * Reference value type, governance model: FIXED
+* **Superseded by** &rarr; [`osdu:wks:reference-data--AdditiveType:1.0.1`](AdditiveType.1.0.1.md)
+* **Migration Guide** [`osdu:wks:reference-data--AdditiveType:1.0.0` &rarr; `osdu:wks:reference-data--AdditiveType:1.0.1`](../../Guides/MigrationGuides/M15/AdditiveType.1.0.0.md)
 * Link to &rarr; [Proposal workbook AdditiveType.1.0.0.xlsx](../../Proposals/reference-data/AdditiveType.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
 * Link to &rarr; [Authoring Schema AdditiveType.1.0.0.json](../../Authoring/reference-data/AdditiveType.1.0.0.json)
 * Link to &rarr; [Generated Schema AdditiveType.1.0.0.json](../../Generated/reference-data/AdditiveType.1.0.0.json)
@@ -95,63 +97,72 @@ Items added to cement slurry or cement spacers, washes and fluids
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
 
-# Reference Values for AdditiveType.1.0.0
+# Reference Values for AdditiveType.1.0.1
 
+* **Note:** The example records refer to a newer schema version AdditiveType.1.0.1.
 * Status: Published
-* Governance: FIXED
-* The table below shows all 48 values in the reference-values repository's manifest.
+* Governance: OPEN
+* The table below shows all 56 values in the reference-values repository's manifest.
 
 
-|`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Description|AttributionAuthority|ID|Source|CommitDate|
-|-----|-----|-----|-----|-----|-----|-----|-----|
-|Accelerator|Accelerator|Accelerator|Accelerator|SLB|Accelerator|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Anti%20Foam|Anti Foam|Anti Foam|Anti Foam|Shell|Anti%20Foam|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Anti%20Gelation|Anti Gelation|Anti Gelation|Anti Gelation|Shell|Anti%20Gelation|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Anti%20Settling|Anti Settling|Anti Settling|Anti Settling|Shell|Anti%20Settling|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Anti%20Static|Anti Static|Anti Static|Anti Static|Shell|Anti%20Static|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Antifoam|Antifoam |Antifoam |Antifoam |SLB|Antifoam|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Bactericide|Bactericide|Bactericide|Bactericide|Shell|Bactericide|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Bond%20Accelerator|Bond Accelerator|Bond Accelerator|Bond Accelerator|Shell|Bond%20Accelerator|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Bonding%20Agent|Bonding Agent|Bonding Agent|Bonding Agent|Shell|Bonding%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Cement|Cement|Cement|Cement|Shell|Cement|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Corrosion%20Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Corrosion Inhibitor|Shell|Corrosion%20Inhibitor|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Defoamer|Defoamer|Defoamer|Defoamer|Shell|Defoamer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Dispenser|Dispenser|Dispenser|Dispenser|Shell|Dispenser|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Dispersant|Dispersant|Dispersant|Dispersant|SLB|Dispersant|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Dye|Dye|Dye|Dye|Shell|Dye|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Emulsifier|Emulsifier|Emulsifier|Emulsifier|Shell|Emulsifier|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Expansion|Expansion|Expansion|Expansion|Shell|Expansion|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Extender|Extender|Extender|Extender|SLB|Extender|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fe%20sequestering|Fe sequestering|Fe sequestering|Fe sequestering|Shell|Fe%20sequestering|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fiber|Fiber|Fiber|Fiber|Shell|Fiber|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Flow%20Enhancer|Flow Enhancer|Flow Enhancer|Flow Enhancer|Shell|Flow%20Enhancer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Fluid%20Loss|Fluid Loss|Fluid Loss|Fluid Loss|SLB|Fluid%20Loss|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Foaming%20Agent|Foaming Agent|Foaming Agent|Foaming Agent|Shell|Foaming%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Formation%20Sealer|Formation Sealer|Formation Sealer|Formation Sealer|Shell|Formation%20Sealer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Free%20Water%20Ctrl|Free Water Ctrl|Free Water Ctrl|Free Water Ctrl|Shell|Free%20Water%20Ctrl|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Free%20Water|Free Water|Free Water|Free Water|Shell|Free%20Water|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Friction%20Reducing|Friction Reducing |Friction Reducing |Friction Reducing |SLB|Friction%20Reducing|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Gas%20Migration|Gas Migration|Gas Migration|Gas Migration|Shell|Gas%20Migration|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Gelling%20Agent|Gelling Agent|Gelling Agent|Gelling Agent|Shell|Gelling%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Light%20Weight|Light Weight|Light Weight|Light Weight|Shell|Light%20Weight|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Liquid%20Extender|Liquid Extender|Liquid Extender|Liquid Extender|Shell|Liquid%20Extender|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Lost%20circulation|Lost circulation|Lost circulation|Lost circulation|SLB|Lost%20circulation|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Mixing%20Fluid|Mixing Fluid|Mixing Fluid|Mixing Fluid|Shell|Mixing%20Fluid|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Mutual%20Solvent|Mutual Solvent|Mutual Solvent|Mutual Solvent|Shell|Mutual%20Solvent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Preflush|Preflush|Preflush|Preflush|Shell|Preflush|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Retarder%20Acc|Retarder Acc|Retarder Acc|Retarder Acc|Shell|Retarder%20Acc|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Retarder|Retarder|Retarder|Retarder|SLB|Retarder|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Scale%20Inhibitor|Scale Inhibitor|Scale Inhibitor|Scale Inhibitor|Shell|Scale%20Inhibitor|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Solvent|Solvent|Solvent|Solvent|Shell|Solvent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Spacer|Spacer|Spacer|Spacer|Shell|Spacer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Stabilizer|Stabilizer|Stabilizer|Stabilizer|Shell|Stabilizer|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Strength|Strength|Strength|Strength|Shell|Strength|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Surfactant|Surfactant|Surfactant|Surfactant|Shell|Surfactant|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Suspending%20Agent|Suspending Agent|Suspending Agent|Suspending Agent|Shell|Suspending%20Agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Thixotropic|Thixotropic|Thixotropic|Thixotropic|Shell|Thixotropic|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Viscosifier|Viscosifier|Viscosifier|Viscosifier|SLB|Viscosifier|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Water%20sensitive|Water sensitive|Water sensitive|Water sensitive|Shell|Water%20sensitive|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
-|Weighting%20agent|Weighting agent|Weighting agent|Weighting agent|SLB|Weighting%20agent|Workbook Published/AdditiveType.1.0.0.xlsx; commit SHA 951f2a10.|2021-12-06T11:34:44+01:00|
+|`id` with prefix `namespace:reference-data--AdditiveType:`|Code|Name|Description|AttributionAuthority|AttributionPublication|Source|CommitDate|InactiveIndicator|NameAlias[].AliasName|NameAlias[].AliasNameTypeID|NameAlias[].DefinitionOrganisationID|
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+|Accelerator|~~Accelerator~~|~~Accelerator~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Accelerator&quot; with Name=&quot;Accelerator&quot; instead. A chemical that speeds up the rate of a reaction, especially in cement.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Acid|Acid|Acid|A reactive liquid with a low pH.|PPDM Members|https://ihsmarkit.com/products/oil-gas-reference-materials.html|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Alcohol|Alcohol|Alcohol|A type of organic compound with at least one hydroxyl functional group (−OH) bound to a saturated carbon atom.|PPDM Members|https://ihsmarkit.com/products/oil-gas-reference-materials.html|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Anti%20Foam|~~Anti Foam~~|~~Anti Foam~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Antifoam&quot; with Name=&quot;Antifoam&quot; instead. A material that destabilizes a foam.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Anti%20Gelation|~~Anti Gelation~~|~~Anti gelation~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:AntiGelation&quot; with Name=&quot;AntiGelation&quot; instead. A substance that prevents or retards the formation of a gel.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Anti%20Settling|~~Anti Settling~~|~~Anti settling~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Anti-Settling&quot; with Name=&quot;Anti-Settling&quot; instead. A substance that prevents or retards the gravity separation of a solid from a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Anti%20Static|~~Anti Static~~|~~Anti static~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:AntiStatic&quot; with Name=&quot;AntiStatic&quot; instead. A substance that reduces or eliminates the buildup of static electricity.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Antifoam|~~Antifoam~~|~~Antifoam~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Antifoam&quot; with Name=&quot;Antifoam&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Bactericide|~~Bactericide~~|~~Bactericide~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Biocide&quot; with Name=&quot;Biocide&quot; instead. A product that kills bacteria in the water or on the surface of the pipe.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Bond%20Accelerator|~~Bond Accelerator~~|~~Bond accelerator~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:BondAccelerator&quot; with Name=&quot;BondAccelerator&quot; instead. A substance that reduces the reaction time for materials to bond together, especially in cement.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Bonding%20Agent|~~Bonding Agent~~|~~Bonding agent~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:BondingAgent&quot; with Name=&quot;BondingAgent&quot; instead. A substance that induces materials to bond together, especially in cement.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Cement|Cement|Cement|A manufactured substance used to form a solid binder and sealer.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Corrosion%20Inhibitor|~~Corrosion Inhibitor~~|~~Corrosion inhibitor~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:CorrosionInhibitor&quot; with Name=&quot;CorrosionInhibitor&quot; instead. A substance to prevent or slow down the reaction of a metal with a fluid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Defoamer|~~Defoamer~~|~~Defoamer~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Defoamer&quot; with Name=&quot;Defoamer&quot; instead. A chemical that reduces the stability of the bubble skin in a foam and cause the foam to break.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Detergent|Detergent|Detergent|A surfactant with cleansing properties.|PPDM Members|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Dispenser|~~Dispenser~~|~~Dispenser~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Dispersant&quot; with Name=&quot;Dispersant&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Dispersant|~~Dispersant~~|~~Dispersant~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Dispersant&quot; with Name=&quot;Dispersant&quot; instead. A substance that aids in breaking up a mass of particles, bubbles or droplets.~~|~~OSDU~~|~~https://petrowiki.spe.org/Glossary:Dispersant~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Dye|Dye|Dye|A colored substance that chemically bonds to the substrate to which it is applied.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Emulsifier|~~Emulsifier~~|~~Emulsifier~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Emulsifier&quot; with Name=&quot;Emulsifier&quot; instead. A substance that creates or stabilizes an emulsion.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Expansion|~~Expansion~~|~~Expansion~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:ExpansiveAdditive&quot; with Name=&quot;ExpansiveAdditive&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Extender|~~Extender~~|~~Extender~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Extender&quot; with Name=&quot;Extender&quot; instead. A substance that decreasing the density of a cement slurry.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Fe%20sequestering|~~Fe sequestering~~|~~Fe sequestering~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Chelant&quot; with Name=&quot;Chelant&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Fiber|Fiber|Fiber|A natural or manufactured substance that is significantly longer than it is wide.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Flow%20Enhancer|~~Flow Enhancer~~|~~Flow enhancer~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FlowEnhancer&quot; with Name=&quot;FlowEnhancer&quot; instead. A substance that improves the rate of flow of a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Fluid%20Loss|~~Fluid Loss~~|~~Fluid loss~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FluidLoss&quot; with Name=&quot;FluidLoss&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Foaming%20Agent|~~Foaming Agent~~|~~Foaming agent~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FoamingAgent&quot; with Name=&quot;FoamingAgent&quot; instead. A substance that encourages an emulsion, being the suspension of a gas in a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Formation%20Sealer|~~Formation Sealer~~|~~Formation sealer~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FormationSealer&quot; with Name=&quot;FormationSealer&quot; instead. A substance that improves the ability of a fluid to close a formation zone, thereby preventing lost circulation or improving zone abandonment.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Free%20Water%20Ctrl|~~Free Water Ctrl~~|~~Free water ctrl~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FreeWaterControl&quot; with Name=&quot;FreeWaterControl&quot; instead. An additive to the cement slurry to address the potential problem of particle sedimentation.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Free%20Water|~~Free Water~~|~~Free water~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FreeWaterControl&quot; with Name=&quot;FreeWaterControl&quot; instead. Water that is not in an emulsion or not chemically bonded.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Friction%20Reducing|~~Friction Reducing~~|~~Friction reducing~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:FrictionReducer&quot; with Name=&quot;FrictionReducer&quot; instead. A material, usually a polymer that reduces the friction of flowing fluid in a conduit~~|~~OSDU~~|~~https://petrowiki.spe.org/Glossary:Friction_reducer~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Gas%20Migration|~~Gas Migration~~|~~Gas migration~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:GasMigration&quot; with Name=&quot;GasMigration&quot; instead. Primarily used as an additive in a cement slurry~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Gelling%20Agent|~~Gelling Agent~~|~~Gelling agent~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Gellant&quot; with Name=&quot;Gellant&quot; instead. A substance that increases the viscosity of a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|HydrofluoricAcid|HydrofluoricAcid|Hydrofluoric acid|A mixture of hydrogen fluoride and water. It reacts with clays.|PPDM Members|https://ihsmarkit.com/products/oil-gas-reference-materials.html|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Light%20Weight|~~Light Weight~~|~~Light weight~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:LightWeight&quot; with Name=&quot;LightWeight&quot; instead. A substance that decreasing the density of a cement slurry.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Liquid%20Extender|~~Liquid Extender~~|~~Liquid extender~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:LiquidExtender&quot; with Name=&quot;LiquidExtender&quot; instead. A substance that decreasing the density of a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|LiquidCo2|LiquidCo2|Liquid CO2|Carbon dioxide under pressure in the liquid phase.|PPDM Members|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Lost%20circulation|~~Lost circulation~~|~~Lost circulation~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:LostCirculation&quot; with Name=&quot;LostCirculation&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|MethaneSulfonicAcid|MethaneSulfonicAcid|Methane sulfonic acid|An acid for treating the matrix of carbonate reservoirs.|PPDM Members|https://ihsmarkit.com/products/oil-gas-reference-materials.html|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Mixing%20Fluid|~~Mixing Fluid~~|~~Mixing fluid~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:MixingFluid&quot; with Name=&quot;MixingFluid&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Mutual%20Solvent|~~Mutual Solvent~~|~~Mutual solvent~~|~~DEPRECATED: Please use Code=&quot;MutualSolvent&quot; with Name=&quot;MutualSolvent&quot; instead. A chemical that have some common solvency for both water and oil materials.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|MutualSolvent|MutualSolvent|Mutual solvent|A chemical that have some common solvency for both water and oil materials.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Polymer|Polymer|Polymer|A synthetic gelling agent.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Preflush|~~Preflush~~|~~Preflush~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Preflush&quot; with Name=&quot;Preflush&quot; instead. A substance to dissolve carbonate or to displace and isolate incompatible formation fluids.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Retarder%20Acc|~~Retarder Acc~~|~~Retarder acc~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Retarder&quot; with Name=&quot;Retarder&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Retarder|~~Retarder~~|~~Retarder~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Retarder&quot; with Name=&quot;Retarder&quot; instead. A chemical that slows a reaction, such as the set time of cement.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Scale%20Inhibitor|~~Scale Inhibitor~~|~~Scale inhibitor~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:ScaleInhibitor&quot; with Name=&quot;ScaleInhibitor&quot; instead. A substance that prevents the formation of iron scale.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Solvent|Solvent|Solvent|A substance that will dissolve a solid.|OSDU|-|Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.|2022-10-19T17:59:07+02:00|-|None|None|None|
+|Spacer|~~Spacer~~|~~Spacer~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Spacer&quot; with Name=&quot;Spacer&quot; instead. In the context of pumping, a spacer is a fluid used between two fluids to prevent contamination.~~|~~OSDU~~|~~https://petrowiki.spe.org/Glossary:Spacer~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Stabilizer|~~Stabilizer~~|~~Stabilizer~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Stabilizer&quot; with Name=&quot;Stabilizer&quot; instead. A chemical or physical effect that prevents separation of two or more, normally immiscible phases.~~|~~OSDU~~|~~https://petrowiki.spe.org/Glossary:Emulsion_stabilizer~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Strength|~~Strength~~|~~Strength~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Strength&quot; with Name=&quot;Strength&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Surfactant|~~Surfactant~~|~~Surfactant~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Surfactant&quot; with Name=&quot;Surfactant&quot; instead. A chemical that modifies the surface tension of a liquid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~Foaming Agent~~|~~AliasNameType:IndustryName:~~|~~StandardsOrganisation:PPDM:~~|
+|Suspending%20Agent|~~Suspending Agent~~|~~Suspending agent~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:SuspendingAgent&quot; with Name=&quot;SuspendingAgent&quot; instead. A surfactant used in acid-treating solutions and fracturing fluids to suspend insoluble fines.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Thixotropic|~~Thixotropic~~|~~Thixotropic~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Thixotropic&quot; with Name=&quot;Thixotropic&quot; instead. A substance that changes the thixotropic property of a fluid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Viscosifier|~~Viscosifier~~|~~Viscosifier~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:Viscosifier&quot; with Name=&quot;Viscosifier&quot; instead. A substance that increases the viscosity of a fluid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Water%20sensitive|~~Water sensitive~~|~~Water sensitive~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:ClayStabilizer&quot; with Name=&quot;ClayStabilizer&quot; instead. ~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
+|Weighting%20agent|~~Weighting agent~~|~~Weighting agent~~|~~DEPRECATED: Please use Code=&quot;AdditiveRole:WeightingAgent&quot; with Name=&quot;WeightingAgent&quot; instead. A substance that increases the density of a fluid.~~|~~OSDU~~|~~-~~|~~Workbook Published/AdditiveType.1.0.1.xlsx; commit SHA b7b9b912.~~|~~2022-10-19T17:59:07+02:00~~|~~True~~|~~None~~|~~None~~|~~None~~|
 
 
  
@@ -166,14 +177,34 @@ Items added to cement slurry or cement spacers, washes and fluids
 | Referred to by | [GeoReferencedImage.1.0.0](../work-product-component/GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](../work-product-component/PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID | many (as array) |  |
+| Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID | many (as array) |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AdditiveType
+
+
+## Outgoing Relationships for AdditiveType
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.0.png)
+
  
-![AdditiveType.1.0.0](../_diagrams/reference-data/AdditiveType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AdditiveType Referenced by other Entities
+
+![AdditiveType](../_diagrams/reference-data/AdditiveType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

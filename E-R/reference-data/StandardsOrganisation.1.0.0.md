@@ -152,11 +152,30 @@ The reference-data type holding a StandardsOrganisation, e.g. ISO, IOGP, Energis
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StandardsOrganisation
+
+
+## Outgoing Relationships for StandardsOrganisation
+
+![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.png)
+
  
-![StandardsOrganisation.1.0.0](../_diagrams/reference-data/StandardsOrganisation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StandardsOrganisation Referenced by other Entities
+
+![StandardsOrganisation](../_diagrams/reference-data/StandardsOrganisation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

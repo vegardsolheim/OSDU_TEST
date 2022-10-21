@@ -1,0 +1,50 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "WellCondition Referenced-by View" <<rectangle>>
+{
+class "<size:16>WellCondition</size>" as WellCondition <<reference-data>>
+left to right direction
+class "WellCondition" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Well" <<master-data>> {
+ConditionID
+}
+class "Wellbore" <<master-data>> {
+ConditionID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "WellStatusSummary" <<reference-data>> {
+ConditionID
+}
+}
+"MasterData" -->  "WellCondition" 
+"ReferenceData" -->  "WellCondition" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"WellCondition" -right-|>  "AbstractReferenceType"
+}
+@enduml

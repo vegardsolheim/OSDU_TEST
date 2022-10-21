@@ -162,11 +162,30 @@ Used to describe the type of geopolitical entities.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeoPoliticalEntityType
+
+
+## Outgoing Relationships for GeoPoliticalEntityType
+
+![GeoPoliticalEntityType](../_diagrams/reference-data/GeoPoliticalEntityType.1.0.0.png)
+
  
-![GeoPoliticalEntityType.1.0.0](../_diagrams/reference-data/GeoPoliticalEntityType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeoPoliticalEntityType Referenced by other Entities
+
+![GeoPoliticalEntityType](../_diagrams/reference-data/GeoPoliticalEntityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

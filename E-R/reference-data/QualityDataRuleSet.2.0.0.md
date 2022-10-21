@@ -114,6 +114,33 @@ A set of data quality rules to assess a specific aspect in the trustworthiness o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram QualityDataRuleSet
+
+
+## Outgoing Relationships for QualityDataRuleSet
+
+![QualityDataRuleSet](../_diagrams/reference-data/QualityDataRuleSet.2.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## QualityDataRuleSet Referenced by other Entities
+
+![QualityDataRuleSet](../_diagrams/reference-data/QualityDataRuleSet.2.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

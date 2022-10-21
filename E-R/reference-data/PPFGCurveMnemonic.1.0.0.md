@@ -208,11 +208,30 @@ The mnemonic of the PPFG Curve is the value as received either from Raw Provider
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveMnemonic
+
+
+## Outgoing Relationships for PPFGCurveMnemonic
+
+![PPFGCurveMnemonic](../_diagrams/reference-data/PPFGCurveMnemonic.1.0.0.png)
+
  
-![PPFGCurveMnemonic.1.0.0](../_diagrams/reference-data/PPFGCurveMnemonic.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveMnemonic Referenced by other Entities
+
+![PPFGCurveMnemonic](../_diagrams/reference-data/PPFGCurveMnemonic.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

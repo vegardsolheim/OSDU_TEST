@@ -228,11 +228,30 @@ ActivityCode for Well Construction and Intervention (for L1), Construct well (fo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityCode
+
+
+## Outgoing Relationships for ActivityCode
+
+![ActivityCode](../_diagrams/reference-data/ActivityCode.1.0.0.png)
+
  
-![ActivityCode.1.0.0](../_diagrams/reference-data/ActivityCode.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityCode Referenced by other Entities
+
+![ActivityCode](../_diagrams/reference-data/ActivityCode.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

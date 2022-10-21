@@ -228,11 +228,30 @@ An image representation which contains a coordinate reference system or relates 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeoReferencedImage
+
+
+## Outgoing Relationships for GeoReferencedImage
+
+![GeoReferencedImage](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.png)
+
  
-![GeoReferencedImage.1.0.0](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeoReferencedImage Referenced by other Entities
+
+![GeoReferencedImage](../_diagrams/work-product-component/GeoReferencedImage.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -118,11 +118,30 @@ Used to describe the type of logs.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LogType
+
+
+## Outgoing Relationships for LogType
+
+![LogType](../_diagrams/reference-data/LogType.1.0.0.png)
+
  
-![LogType.1.0.0](../_diagrams/reference-data/LogType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LogType Referenced by other Entities
+
+![LogType](../_diagrams/reference-data/LogType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -116,11 +116,30 @@ Used to describe the type of spatial parameters.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SpatialParameterType
+
+
+## Outgoing Relationships for SpatialParameterType
+
+![SpatialParameterType](../_diagrams/reference-data/SpatialParameterType.1.0.0.png)
+
  
-![SpatialParameterType.1.0.0](../_diagrams/reference-data/SpatialParameterType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SpatialParameterType Referenced by other Entities
+
+![SpatialParameterType](../_diagrams/reference-data/SpatialParameterType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

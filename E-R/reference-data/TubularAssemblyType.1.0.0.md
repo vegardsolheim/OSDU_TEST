@@ -169,11 +169,30 @@ Used to describe the type of tubular assemblies.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularAssemblyType
+
+
+## Outgoing Relationships for TubularAssemblyType
+
+![TubularAssemblyType](../_diagrams/reference-data/TubularAssemblyType.1.0.0.png)
+
  
-![TubularAssemblyType.1.0.0](../_diagrams/reference-data/TubularAssemblyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularAssemblyType Referenced by other Entities
+
+![TubularAssemblyType](../_diagrams/reference-data/TubularAssemblyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,41 +15,22 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractFacilitySpecification.1.0.0 Entity" <<rectangle>>
+package "AbstractFacilitySpecification Out-going Relationships View" <<rectangle>>
 {
-abstract class "AbstractFacilitySpecification" <<abstract>>
-   note top of "AbstractFacilitySpecification" : Class evaluated\nin this E-R diagram
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractFacilitySpecification" --> "1" "UnitOfMeasure" : "UnitOfMeasureID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "UnitOfMeasure" *-- "1" "AbstractReferenceType" : "allOf"
-   abstract class "AbstractAliasNames" <<abstract>>
-   "AbstractReferenceType" *-- "*" "AbstractAliasNames" : "NameAlias[]"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   "UnitQuantity" *-- "1" "AbstractReferenceType" : "allOf"
-   class "ParameterType" <<reference-data>>
-   "AbstractFacilitySpecification" --> "1" "ParameterType" : "ParameterTypeID"
-   "ParameterType" *-- "1" "AbstractReferenceType" : "allOf"
+abstract "<size:16>AbstractFacilitySpecification</size>" as AbstractFacilitySpecification <<abstract>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ParameterTypeID" → ParameterType
+"data.UnitOfMeasureID" → UnitOfMeasure
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"AbstractFacilitySpecification" .up.> "Reference Data Relationships"
 }
 @enduml

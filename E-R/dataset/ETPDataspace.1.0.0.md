@@ -104,11 +104,30 @@ Describes the location and attributes of a Dataspace accessible through ETP (Ene
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ETPDataspace
+
+
+## Outgoing Relationships for ETPDataspace
+
+![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.png)
+
  
-![ETPDataspace.1.0.0](../_diagrams/dataset/ETPDataspace.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ETPDataspace Referenced by other Entities
+
+![ETPDataspace](../_diagrams/dataset/ETPDataspace.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

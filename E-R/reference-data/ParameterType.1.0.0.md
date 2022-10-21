@@ -138,11 +138,30 @@ Used to describe the type of parameters.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ParameterType
+
+
+## Outgoing Relationships for ParameterType
+
+![ParameterType](../_diagrams/reference-data/ParameterType.1.0.0.png)
+
  
-![ParameterType.1.0.0](../_diagrams/reference-data/ParameterType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ParameterType Referenced by other Entities
+
+![ParameterType](../_diagrams/reference-data/ParameterType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

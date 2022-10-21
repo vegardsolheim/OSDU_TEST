@@ -105,11 +105,30 @@ An auto-generated placeholder schema representing work-product group-type record
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericWorkProduct
+
+
+## Outgoing Relationships for GenericWorkProduct
+
+![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.png)
+
  
-![GenericWorkProduct.1.0.0](../_diagrams/manifest/GenericWorkProduct.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericWorkProduct Referenced by other Entities
+
+![GenericWorkProduct](../_diagrams/manifest/GenericWorkProduct.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

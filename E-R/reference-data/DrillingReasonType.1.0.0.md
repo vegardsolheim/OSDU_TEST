@@ -119,11 +119,30 @@ Used to describe the type of drilling reasons.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DrillingReasonType
+
+
+## Outgoing Relationships for DrillingReasonType
+
+![DrillingReasonType](../_diagrams/reference-data/DrillingReasonType.1.0.0.png)
+
  
-![DrillingReasonType.1.0.0](../_diagrams/reference-data/DrillingReasonType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DrillingReasonType Referenced by other Entities
+
+![DrillingReasonType](../_diagrams/reference-data/DrillingReasonType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

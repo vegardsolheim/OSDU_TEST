@@ -282,6 +282,33 @@ The meta-data about a rock sample analysis related to core or outcrop rock sampl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram RockSampleAnalysis
+
+
+## Outgoing Relationships for RockSampleAnalysis
+
+![RockSampleAnalysis](../_diagrams/work-product-component/RockSampleAnalysis.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RockSampleAnalysis Referenced by other Entities
+
+![RockSampleAnalysis](../_diagrams/work-product-component/RockSampleAnalysis.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

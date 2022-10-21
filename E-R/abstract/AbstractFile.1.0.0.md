@@ -52,11 +52,30 @@ The schema fragment representing single files
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFile
+
+
+## Outgoing Relationships for AbstractFile
+
+![AbstractFile](../_diagrams/abstract/AbstractFile.1.0.0.png)
+
  
-![AbstractFile.1.0.0](../_diagrams/abstract/AbstractFile.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFile Referenced by other Entities
+
+![AbstractFile](../_diagrams/abstract/AbstractFile.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -119,11 +119,30 @@ Reflects the context of the PPFG acquired data (may be Pre-Drill/Post-Drill...)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGContextType
+
+
+## Outgoing Relationships for PPFGContextType
+
+![PPFGContextType](../_diagrams/reference-data/PPFGContextType.1.0.0.png)
+
  
-![PPFGContextType.1.0.0](../_diagrams/reference-data/PPFGContextType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGContextType Referenced by other Entities
+
+![PPFGContextType](../_diagrams/reference-data/PPFGContextType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

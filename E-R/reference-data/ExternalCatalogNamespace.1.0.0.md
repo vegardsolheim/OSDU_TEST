@@ -125,11 +125,30 @@ A namespace for a group of catalog records. This is used in conjunction with ext
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ExternalCatalogNamespace
+
+
+## Outgoing Relationships for ExternalCatalogNamespace
+
+![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.png)
+
  
-![ExternalCatalogNamespace.1.0.0](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ExternalCatalogNamespace Referenced by other Entities
+
+![ExternalCatalogNamespace](../_diagrams/reference-data/ExternalCatalogNamespace.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -39,11 +39,30 @@ Legal meta data like legal tags, relevant other countries, legal status. This st
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Legal Meta Data
+
+
+## Outgoing Relationships for Legal Meta Data
+
+![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
+
  
-![AbstractLegalTags.1.0.0](../_diagrams/abstract/AbstractLegalTags.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Legal Meta Data Referenced by other Entities
+
+![Legal Meta Data](../_diagrams/abstract/AbstractLegalTags.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

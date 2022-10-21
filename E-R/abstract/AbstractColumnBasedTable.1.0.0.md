@@ -61,11 +61,30 @@ The ColumnBasedTable is a set of columns, which have equal length (data.ColumnSi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractColumnBasedTable
+
+
+## Outgoing Relationships for AbstractColumnBasedTable
+
+![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.png)
+
  
-![AbstractColumnBasedTable.1.0.0](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractColumnBasedTable Referenced by other Entities
+
+![AbstractColumnBasedTable](../_diagrams/abstract/AbstractColumnBasedTable.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

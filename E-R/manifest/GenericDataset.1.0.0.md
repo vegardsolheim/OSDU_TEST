@@ -75,11 +75,30 @@ An auto-generated placeholder schema representing dataset group-type records in 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericDataset
+
+
+## Outgoing Relationships for GenericDataset
+
+![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.png)
+
  
-![GenericDataset.1.0.0](../_diagrams/manifest/GenericDataset.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericDataset Referenced by other Entities
+
+![GenericDataset](../_diagrams/manifest/GenericDataset.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -41,13 +41,6 @@
     "inherited_from": [],
     "relations": []
   },
-  "*Survey*": {
-    "dependencies": [],
-    "entity_name": "Survey",
-    "group": "abstract",
-    "inherited_from": [],
-    "relations": []
-  },
   "*WorkProductComponent*": {
     "dependencies": [],
     "entity_name": "WorkProductComponent",
@@ -2798,6 +2791,29 @@
       }
     ]
   },
+  "AdditiveRole.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AdditiveRole",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AdditiveRole:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
   "AdditiveType.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0"
@@ -2819,7 +2835,33 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AdditiveType.1.0.1",
+    "superseded_by_latest": "AdditiveType.1.0.1"
+  },
+  "AdditiveType.1.0.1": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "AdditiveType",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--AdditiveType:1.0.1",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "AdditiveType.1.0.1"
   },
   "Agreement.1.0.0": {
     "dependencies": [
@@ -11683,7 +11725,105 @@
         "targetGroup": "work-product-component",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "PlannedCementJob.1.1.0",
+    "superseded_by_latest": "PlannedCementJob.1.1.0"
+  },
+  "PlannedCementJob.1.1.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0"
+    ],
+    "entity_name": "PlannedCementJob",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--PlannedCementJob:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreID",
+        "targetEntity": "WellPlanningWellbore",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "JobTypeID",
+        "targetEntity": "CementJobType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WorkStringID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ContractorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "CementStages[].CementingFluid.FluidRheologicalModelID",
+        "targetEntity": "FluidRheologicalModelType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+        "targetEntity": "AdditiveType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+        "targetEntity": "AdditiveRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "PlugTypeID",
+        "targetEntity": "PlugType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "TubularAssemblyID",
+        "targetEntity": "TubularAssembly",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "WellboreArchitectureID",
+        "targetEntity": "WellboreArchitecture",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CementToolTubularComponentID",
+        "targetEntity": "TubularComponent",
+        "targetGroup": "work-product-component",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "PlannedCementJob.1.1.0"
   },
   "PlannedLithology.1.0.0": {
     "dependencies": [

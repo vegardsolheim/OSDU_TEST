@@ -121,11 +121,30 @@ Used to describe the service the umbilical is designed for (such as "Standard", 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularUmbilicalServiceType
+
+
+## Outgoing Relationships for TubularUmbilicalServiceType
+
+![TubularUmbilicalServiceType](../_diagrams/reference-data/TubularUmbilicalServiceType.1.0.0.png)
+
  
-![TubularUmbilicalServiceType.1.0.0](../_diagrams/reference-data/TubularUmbilicalServiceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularUmbilicalServiceType Referenced by other Entities
+
+![TubularUmbilicalServiceType](../_diagrams/reference-data/TubularUmbilicalServiceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

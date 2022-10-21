@@ -241,11 +241,30 @@ Define the geologic unit (including stratigraphic units) or fluid intervals alon
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreIntervalSet
+
+
+## Outgoing Relationships for WellboreIntervalSet
+
+![WellboreIntervalSet](../_diagrams/work-product-component/WellboreIntervalSet.1.0.0.png)
+
  
-![WellboreIntervalSet.1.0.0](../_diagrams/work-product-component/WellboreIntervalSet.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreIntervalSet Referenced by other Entities
+
+![WellboreIntervalSet](../_diagrams/work-product-component/WellboreIntervalSet.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

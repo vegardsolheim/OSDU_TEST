@@ -31,11 +31,30 @@ Transient collection of object references used e.g. to exchange context between 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DataCollection
+
+
+## Outgoing Relationships for DataCollection
+
+![DataCollection](../_diagrams/data-collection/DataCollection.1.0.0.png)
+
  
-![DataCollection.1.0.0](../_diagrams/data-collection/DataCollection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DataCollection Referenced by other Entities
+
+![DataCollection](../_diagrams/data-collection/DataCollection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

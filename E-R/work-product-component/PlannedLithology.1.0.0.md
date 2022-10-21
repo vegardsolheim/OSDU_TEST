@@ -198,11 +198,30 @@ Describes the sequence of expected lithologic intervals for the Wellbore
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PlannedLithology
+
+
+## Outgoing Relationships for PlannedLithology
+
+![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.png)
+
  
-![PlannedLithology.1.0.0](../_diagrams/work-product-component/PlannedLithology.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PlannedLithology Referenced by other Entities
+
+![PlannedLithology](../_diagrams/work-product-component/PlannedLithology.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

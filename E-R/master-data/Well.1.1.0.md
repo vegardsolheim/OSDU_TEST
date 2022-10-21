@@ -223,11 +223,30 @@ The origin of a set of wellbores.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Well
+
+
+## Outgoing Relationships for Well
+
+![Well](../_diagrams/master-data/Well.1.1.0.png)
+
  
-![Well.1.1.0](../_diagrams/master-data/Well.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Well Referenced by other Entities
+
+![Well](../_diagrams/master-data/Well.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -142,11 +142,30 @@ The general type of drilling bit used to create a wellbore interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BitType
+
+
+## Outgoing Relationships for BitType
+
+![BitType](../_diagrams/reference-data/BitType.1.0.1.png)
+
  
-![BitType.1.0.1](../_diagrams/reference-data/BitType.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BitType Referenced by other Entities
+
+![BitType](../_diagrams/reference-data/BitType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -151,11 +151,30 @@ A reference level or horizontal reference surface, which can be re-used by many 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ReferenceLevel
+
+
+## Outgoing Relationships for ReferenceLevel
+
+![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.png)
+
  
-![ReferenceLevel.1.0.0](../_diagrams/master-data/ReferenceLevel.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ReferenceLevel Referenced by other Entities
+
+![ReferenceLevel](../_diagrams/master-data/ReferenceLevel.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

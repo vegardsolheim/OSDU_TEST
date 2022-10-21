@@ -440,11 +440,30 @@ A single bottom hole assembly run. This represents the period beginning when the
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BHARun
+
+
+## Outgoing Relationships for BHARun
+
+![BHARun](../_diagrams/master-data/BHARun.1.0.0.png)
+
  
-![BHARun.1.0.0](../_diagrams/master-data/BHARun.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BHARun Referenced by other Entities
+
+![BHARun](../_diagrams/master-data/BHARun.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

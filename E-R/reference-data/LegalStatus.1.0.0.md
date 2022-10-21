@@ -112,11 +112,30 @@ The status of a legal status evaluation. Typical values are "compliant" and "inc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LegalStatus
+
+
+## Outgoing Relationships for LegalStatus
+
+![LegalStatus](../_diagrams/reference-data/LegalStatus.1.0.0.png)
+
  
-![LegalStatus.1.0.0](../_diagrams/reference-data/LegalStatus.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LegalStatus Referenced by other Entities
+
+![LegalStatus](../_diagrams/reference-data/LegalStatus.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

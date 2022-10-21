@@ -181,6 +181,33 @@ A Perforation Job describes an activity performed on a well for the purpose of f
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationJob
+
+
+## Outgoing Relationships for PerforationJob
+
+![PerforationJob](../_diagrams/master-data/PerforationJob.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationJob Referenced by other Entities
+
+![PerforationJob](../_diagrams/master-data/PerforationJob.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

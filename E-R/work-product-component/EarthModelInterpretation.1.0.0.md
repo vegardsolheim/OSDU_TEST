@@ -201,11 +201,30 @@ A single, consistent interpretation of an entire earth model.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram EarthModelInterpretation
+
+
+## Outgoing Relationships for EarthModelInterpretation
+
+![EarthModelInterpretation](../_diagrams/work-product-component/EarthModelInterpretation.1.0.0.png)
+
  
-![EarthModelInterpretation.1.0.0](../_diagrams/work-product-component/EarthModelInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## EarthModelInterpretation Referenced by other Entities
+
+![EarthModelInterpretation](../_diagrams/work-product-component/EarthModelInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

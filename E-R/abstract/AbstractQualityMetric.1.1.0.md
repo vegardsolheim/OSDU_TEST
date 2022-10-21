@@ -44,6 +44,33 @@ Generic quality metric schema fragment containing the universal properties for d
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram AbstractQualityMetric
+
+
+## Outgoing Relationships for AbstractQualityMetric
+
+![AbstractQualityMetric](../_diagrams/abstract/AbstractQualityMetric.1.1.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## AbstractQualityMetric Referenced by other Entities
+
+![AbstractQualityMetric](../_diagrams/abstract/AbstractQualityMetric.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

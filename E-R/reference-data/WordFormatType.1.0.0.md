@@ -128,11 +128,30 @@ Reference data for primitive data format types which describe the computer inter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WordFormatType
+
+
+## Outgoing Relationships for WordFormatType
+
+![WordFormatType](../_diagrams/reference-data/WordFormatType.1.0.0.png)
+
  
-![WordFormatType.1.0.0](../_diagrams/reference-data/WordFormatType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WordFormatType Referenced by other Entities
+
+![WordFormatType](../_diagrams/reference-data/WordFormatType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -131,11 +131,30 @@ The primary business application of the InSAR data set
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram InSARApplication
+
+
+## Outgoing Relationships for InSARApplication
+
+![InSARApplication](../_diagrams/reference-data/InSARApplication.1.0.0.png)
+
  
-![InSARApplication.1.0.0](../_diagrams/reference-data/InSARApplication.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## InSARApplication Referenced by other Entities
+
+![InSARApplication](../_diagrams/reference-data/InSARApplication.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -128,6 +128,33 @@ Reason why the perforation interval was constructed.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationIntervalReason
+
+
+## Outgoing Relationships for PerforationIntervalReason
+
+![PerforationIntervalReason](../_diagrams/reference-data/PerforationIntervalReason.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationIntervalReason Referenced by other Entities
+
+![PerforationIntervalReason](../_diagrams/reference-data/PerforationIntervalReason.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

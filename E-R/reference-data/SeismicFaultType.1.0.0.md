@@ -118,11 +118,30 @@ Geological type of fault geometry, such as Thrust (thr), Reverse (rev), Normal(n
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicFaultType
+
+
+## Outgoing Relationships for SeismicFaultType
+
+![SeismicFaultType](../_diagrams/reference-data/SeismicFaultType.1.0.0.png)
+
  
-![SeismicFaultType.1.0.0](../_diagrams/reference-data/SeismicFaultType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicFaultType Referenced by other Entities
+
+![SeismicFaultType](../_diagrams/reference-data/SeismicFaultType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

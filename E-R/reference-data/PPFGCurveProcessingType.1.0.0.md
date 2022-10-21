@@ -119,11 +119,30 @@ Describes the level of processing each PPFG curve went through
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveProcessingType
+
+
+## Outgoing Relationships for PPFGCurveProcessingType
+
+![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.png)
+
  
-![PPFGCurveProcessingType.1.0.0](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveProcessingType Referenced by other Entities
+
+![PPFGCurveProcessingType](../_diagrams/reference-data/PPFGCurveProcessingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

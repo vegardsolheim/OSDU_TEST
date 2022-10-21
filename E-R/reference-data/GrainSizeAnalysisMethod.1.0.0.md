@@ -123,6 +123,33 @@ A reference-value record describing a GrainSizeAnalysis method.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram GrainSizeAnalysisMethod
+
+
+## Outgoing Relationships for GrainSizeAnalysisMethod
+
+![GrainSizeAnalysisMethod](../_diagrams/reference-data/GrainSizeAnalysisMethod.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## GrainSizeAnalysisMethod Referenced by other Entities
+
+![GrainSizeAnalysisMethod](../_diagrams/reference-data/GrainSizeAnalysisMethod.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

@@ -58,11 +58,30 @@ An auto-generated placeholder schema representing reference-data group-type reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericReferenceData
+
+
+## Outgoing Relationships for GenericReferenceData
+
+![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.png)
+
  
-![GenericReferenceData.1.0.0](../_diagrams/manifest/GenericReferenceData.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericReferenceData Referenced by other Entities
+
+![GenericReferenceData](../_diagrams/manifest/GenericReferenceData.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

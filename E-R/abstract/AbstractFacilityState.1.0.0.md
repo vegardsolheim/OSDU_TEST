@@ -33,11 +33,30 @@ The life cycle status of a facility at some point in time.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacilityState
+
+
+## Outgoing Relationships for AbstractFacilityState
+
+![AbstractFacilityState](../_diagrams/abstract/AbstractFacilityState.1.0.0.png)
+
  
-![AbstractFacilityState.1.0.0](../_diagrams/abstract/AbstractFacilityState.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacilityState Referenced by other Entities
+
+![AbstractFacilityState](../_diagrams/abstract/AbstractFacilityState.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

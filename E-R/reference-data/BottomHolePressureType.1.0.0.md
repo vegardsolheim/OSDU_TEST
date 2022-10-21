@@ -123,6 +123,33 @@ The Method used to calculate or measure bottomhole pressure during perforation j
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram BottomHolePressureType
+
+
+## Outgoing Relationships for BottomHolePressureType
+
+![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## BottomHolePressureType Referenced by other Entities
+
+![BottomHolePressureType](../_diagrams/reference-data/BottomHolePressureType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

@@ -125,6 +125,33 @@ The Perforating Gun Metallurgy Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunMetallurgyType
+
+
+## Outgoing Relationships for PerforationGunMetallurgyType
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunMetallurgyType Referenced by other Entities
+
+![PerforationGunMetallurgyType](../_diagrams/reference-data/PerforationGunMetallurgyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

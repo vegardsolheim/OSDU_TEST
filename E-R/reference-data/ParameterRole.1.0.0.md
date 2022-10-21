@@ -131,11 +131,30 @@ Reference value type describing how an activity  parameter was used by an activi
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ParameterRole
+
+
+## Outgoing Relationships for ParameterRole
+
+![ParameterRole](../_diagrams/reference-data/ParameterRole.1.0.0.png)
+
  
-![ParameterRole.1.0.0](../_diagrams/reference-data/ParameterRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ParameterRole Referenced by other Entities
+
+![ParameterRole](../_diagrams/reference-data/ParameterRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -271,11 +271,30 @@ Definition of a collection of hexahedra which are organized and indexable by mea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram IjkGridRepresentation
+
+
+## Outgoing Relationships for IjkGridRepresentation
+
+![IjkGridRepresentation](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.png)
+
  
-![IjkGridRepresentation.1.0.0](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## IjkGridRepresentation Referenced by other Entities
+
+![IjkGridRepresentation](../_diagrams/work-product-component/IjkGridRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -72,11 +72,30 @@ A location along a wellbore, _usually_ associated with some aspect of the drilli
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacilityVerticalMeasurement
+
+
+## Outgoing Relationships for AbstractFacilityVerticalMeasurement
+
+![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.png)
+
  
-![AbstractFacilityVerticalMeasurement.1.0.0](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacilityVerticalMeasurement Referenced by other Entities
+
+![AbstractFacilityVerticalMeasurement](../_diagrams/abstract/AbstractFacilityVerticalMeasurement.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

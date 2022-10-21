@@ -127,11 +127,30 @@ Class of final applied filters, for ex. high cut, low cut, spiking deconvolution
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicFilteringType
+
+
+## Outgoing Relationships for SeismicFilteringType
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
+
  
-![SeismicFilteringType.1.0.0](../_diagrams/reference-data/SeismicFilteringType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicFilteringType Referenced by other Entities
+
+![SeismicFilteringType](../_diagrams/reference-data/SeismicFilteringType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

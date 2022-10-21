@@ -115,11 +115,30 @@ Used to describe the resource lifecycle statuses, where the resource is in the p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ResourceLifecycleStatus
+
+
+## Outgoing Relationships for ResourceLifecycleStatus
+
+![ResourceLifecycleStatus](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.png)
+
  
-![ResourceLifecycleStatus.1.0.0](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ResourceLifecycleStatus Referenced by other Entities
+
+![ResourceLifecycleStatus](../_diagrams/reference-data/ResourceLifecycleStatus.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

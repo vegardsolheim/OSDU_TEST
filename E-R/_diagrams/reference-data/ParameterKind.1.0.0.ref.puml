@@ -1,0 +1,59 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ParameterKind Referenced-by View" <<rectangle>>
+{
+class "<size:16>ParameterKind</size>" as ParameterKind <<reference-data>>
+left to right direction
+class "ParameterKind" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractActivityParameter" <<abstract>> {
+ActivityTemplate  →  Parameters[].DefaultValue.ParameterKindID
+}
+abstract "AbstractProjectActivity" <<Abstraction>> {
+Coring  →  Parameters[].ParameterKindID
+Seismic2DInterpretationSet  →  Parameters[].ParameterKindID
+Seismic3DInterpretationSet  →  Parameters[].ParameterKindID
+SeismicAcquisitionSurvey  →  Parameters[].ParameterKindID
+SeismicProcessingProject  →  Parameters[].ParameterKindID
+WellActivity  →  Parameters[].ParameterKindID
+}
+abstract "AbstractWPCActivity" <<Abstraction>> {
+Activity  →  Parameters[].ParameterKindID
+RockSampleAnalysis  →  Parameters[].ParameterKindID
+}
+}
+package "master-data Entities" as MasterData <<frame>>
+{
+class "ActivityTemplate" <<master-data>> {
+Parameters[].AllowedParameterKind
+}
+}
+"Abstract" -->  "ParameterKind" 
+"MasterData" -->  "ParameterKind" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ParameterKind" -right-|>  "AbstractReferenceType"
+}
+@enduml

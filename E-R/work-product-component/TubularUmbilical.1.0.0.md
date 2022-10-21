@@ -188,11 +188,30 @@ An umbilical is any control, power or sensor cable or tube run through an outlet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularUmbilical
+
+
+## Outgoing Relationships for TubularUmbilical
+
+![TubularUmbilical](../_diagrams/work-product-component/TubularUmbilical.1.0.0.png)
+
  
-![TubularUmbilical.1.0.0](../_diagrams/work-product-component/TubularUmbilical.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularUmbilical Referenced by other Entities
+
+![TubularUmbilical](../_diagrams/work-product-component/TubularUmbilical.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

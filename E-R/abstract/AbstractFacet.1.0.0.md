@@ -36,11 +36,30 @@ FacetRole: Additional context about the nature of a property type. The purpose o
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacet
+
+
+## Outgoing Relationships for AbstractFacet
+
+![AbstractFacet](../_diagrams/abstract/AbstractFacet.1.0.0.png)
+
  
-![AbstractFacet.1.0.0](../_diagrams/abstract/AbstractFacet.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacet Referenced by other Entities
+
+![AbstractFacet](../_diagrams/abstract/AbstractFacet.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -126,11 +126,30 @@ Member where the custom stratigraphic column has been produced.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicColumnValidityAreaType
+
+
+## Outgoing Relationships for StratigraphicColumnValidityAreaType
+
+![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.png)
+
  
-![StratigraphicColumnValidityAreaType.1.0.0](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicColumnValidityAreaType Referenced by other Entities
+
+![StratigraphicColumnValidityAreaType](../_diagrams/reference-data/StratigraphicColumnValidityAreaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

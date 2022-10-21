@@ -229,11 +229,30 @@ Used to capture an analysis of the drilling mud.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidsReport
+
+
+## Outgoing Relationships for FluidsReport
+
+![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.png)
+
  
-![FluidsReport.1.0.0](../_diagrams/master-data/FluidsReport.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidsReport Referenced by other Entities
+
+![FluidsReport](../_diagrams/master-data/FluidsReport.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -50,7 +50,9 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [ActivityStatus.1.0.0](../reference-data/ActivityStatus.1.0.0.md) | allOf | one |  |
 | Included by | [ActivityType.1.0.0](../reference-data/ActivityType.1.0.0.md) | allOf | one |  |
 | Included by | [ActualIndicatorType.1.0.0](../reference-data/ActualIndicatorType.1.0.0.md) | allOf | one | Deprecated |
+| Included by | [AdditiveRole.1.0.0](../reference-data/AdditiveRole.1.0.0.md) | allOf | one |  |
 | Included by | [AdditiveType.1.0.0](../reference-data/AdditiveType.1.0.0.md) | allOf | one |  |
+| Included by | [AdditiveType.1.0.1](../reference-data/AdditiveType.1.0.1.md) | allOf | one |  |
 | Included by | [AgreementType.1.0.0](../reference-data/AgreementType.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameType.1.0.0](../reference-data/AliasNameType.1.0.0.md) | allOf | one |  |
 | Included by | [AliasNameTypeClass.1.0.0](../reference-data/AliasNameTypeClass.1.0.0.md) | allOf | one |  |
@@ -322,11 +324,30 @@ Generic reference object containing the universal properties of reference data, 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractReferenceType
+
+
+## Outgoing Relationships for AbstractReferenceType
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
+
  
-![AbstractReferenceType.1.0.0](../_diagrams/abstract/AbstractReferenceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractReferenceType Referenced by other Entities
+
+![AbstractReferenceType](../_diagrams/abstract/AbstractReferenceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

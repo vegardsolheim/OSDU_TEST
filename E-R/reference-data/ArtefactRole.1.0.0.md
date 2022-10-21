@@ -128,11 +128,30 @@ A representation of some or all of an original product adapted to a purpose.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ArtefactRole
+
+
+## Outgoing Relationships for ArtefactRole
+
+![ArtefactRole](../_diagrams/reference-data/ArtefactRole.1.0.0.png)
+
  
-![ArtefactRole.1.0.0](../_diagrams/reference-data/ArtefactRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ArtefactRole Referenced by other Entities
+
+![ArtefactRole](../_diagrams/reference-data/ArtefactRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

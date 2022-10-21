@@ -126,11 +126,30 @@ Reference list of facet names, includes items such as such as  Minimum, Maximum 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidPropertyFacetName
+
+
+## Outgoing Relationships for FluidPropertyFacetName
+
+![FluidPropertyFacetName](../_diagrams/reference-data/FluidPropertyFacetName.1.0.0.png)
+
  
-![FluidPropertyFacetName.1.0.0](../_diagrams/reference-data/FluidPropertyFacetName.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidPropertyFacetName Referenced by other Entities
+
+![FluidPropertyFacetName](../_diagrams/reference-data/FluidPropertyFacetName.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

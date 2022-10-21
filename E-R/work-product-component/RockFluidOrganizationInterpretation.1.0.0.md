@@ -200,11 +200,30 @@ A collection of RockFluid unit interpretations which are part of a same organiza
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RockFluidOrganizationInterpretation
+
+
+## Outgoing Relationships for RockFluidOrganizationInterpretation
+
+![RockFluidOrganizationInterpretation](../_diagrams/work-product-component/RockFluidOrganizationInterpretation.1.0.0.png)
+
  
-![RockFluidOrganizationInterpretation.1.0.0](../_diagrams/work-product-component/RockFluidOrganizationInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RockFluidOrganizationInterpretation Referenced by other Entities
+
+![RockFluidOrganizationInterpretation](../_diagrams/work-product-component/RockFluidOrganizationInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

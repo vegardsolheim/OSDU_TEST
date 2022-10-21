@@ -127,11 +127,30 @@ The dataset representation for optimized seismic access to the OpenZGY framework
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FileCollection.Slb.OpenZGY
+
+
+## Outgoing Relationships for FileCollection.Slb.OpenZGY
+
+![FileCollection.Slb.OpenZGY](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.0.0.png)
+
  
-![FileCollection.Slb.OpenZGY.1.0.0](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FileCollection.Slb.OpenZGY Referenced by other Entities
+
+![FileCollection.Slb.OpenZGY](../_diagrams/dataset/FileCollection.Slb.OpenZGY.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

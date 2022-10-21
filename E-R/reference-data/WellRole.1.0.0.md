@@ -139,11 +139,30 @@ Role [Well Role] is the current purpose, whether planned or actual. If there are
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellRole
+
+
+## Outgoing Relationships for WellRole
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.png)
+
  
-![WellRole.1.0.0](../_diagrams/reference-data/WellRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellRole Referenced by other Entities
+
+![WellRole](../_diagrams/reference-data/WellRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

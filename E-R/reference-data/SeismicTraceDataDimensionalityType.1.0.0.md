@@ -118,11 +118,30 @@ The dimensionality of trace data sets (not as acquired but as in the dataset), s
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicTraceDataDimensionalityType
+
+
+## Outgoing Relationships for SeismicTraceDataDimensionalityType
+
+![SeismicTraceDataDimensionalityType](../_diagrams/reference-data/SeismicTraceDataDimensionalityType.1.0.0.png)
+
  
-![SeismicTraceDataDimensionalityType.1.0.0](../_diagrams/reference-data/SeismicTraceDataDimensionalityType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicTraceDataDimensionalityType Referenced by other Entities
+
+![SeismicTraceDataDimensionalityType](../_diagrams/reference-data/SeismicTraceDataDimensionalityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

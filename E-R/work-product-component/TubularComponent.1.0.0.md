@@ -204,6 +204,7 @@ Well Tubular data contains information on the tubular assemblies and their compo
 | Referred to by | [GeoReferencedImage.1.0.0](GeoReferencedImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |
 | Referred to by | [PersistedCollection.1.0.0](PersistedCollection.1.0.0.md) | MemberIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [PlannedCementJob.1.0.0](../master-data/PlannedCementJob.1.0.0.md) | CementToolTubularComponentID | one |  |
+| Referred to by | [PlannedCementJob.1.1.0](../master-data/PlannedCementJob.1.1.0.md) | CementToolTubularComponentID | one |  |
 | Referred to by | [ProcessedInSAR.1.0.0](ProcessedInSAR.1.0.0.md) | RawInSARID | one | Untyped relationship |
 | Referred to by | [SubRepresentation.1.0.0](SubRepresentation.1.0.0.md) | SupportingRepresentationIDs[] | many (as array) | Untyped relationship |
 | Referred to by | [TubularUmbilical.1.0.0](TubularUmbilical.1.0.0.md) | ConnectedTubularComponentID | one |  |
@@ -211,11 +212,30 @@ Well Tubular data contains information on the tubular assemblies and their compo
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularComponent
+
+
+## Outgoing Relationships for TubularComponent
+
+![TubularComponent](../_diagrams/work-product-component/TubularComponent.1.0.0.png)
+
  
-![TubularComponent.1.0.0](../_diagrams/work-product-component/TubularComponent.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularComponent Referenced by other Entities
+
+![TubularComponent](../_diagrams/work-product-component/TubularComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

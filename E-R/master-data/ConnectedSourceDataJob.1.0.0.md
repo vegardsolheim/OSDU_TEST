@@ -156,11 +156,30 @@ Scheduling, data fetch, and ingestion configuration for automated jobs against a
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ConnectedSourceDataJob
+
+
+## Outgoing Relationships for ConnectedSourceDataJob
+
+![ConnectedSourceDataJob](../_diagrams/master-data/ConnectedSourceDataJob.1.0.0.png)
+
  
-![ConnectedSourceDataJob.1.0.0](../_diagrams/master-data/ConnectedSourceDataJob.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ConnectedSourceDataJob Referenced by other Entities
+
+![ConnectedSourceDataJob](../_diagrams/master-data/ConnectedSourceDataJob.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

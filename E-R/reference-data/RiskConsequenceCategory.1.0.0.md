@@ -127,11 +127,30 @@ Consequence category of the risk for possible effects on Asset, Business & Reput
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RiskConsequenceCategory
+
+
+## Outgoing Relationships for RiskConsequenceCategory
+
+![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.png)
+
  
-![RiskConsequenceCategory.1.0.0](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RiskConsequenceCategory Referenced by other Entities
+
+![RiskConsequenceCategory](../_diagrams/reference-data/RiskConsequenceCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -127,11 +127,30 @@ Enumerations of the type of qualifier that applies to a property type to provide
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FacetType
+
+
+## Outgoing Relationships for FacetType
+
+![FacetType](../_diagrams/reference-data/FacetType.1.0.0.png)
+
  
-![FacetType.1.0.0](../_diagrams/reference-data/FacetType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FacetType Referenced by other Entities
+
+![FacetType](../_diagrams/reference-data/FacetType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

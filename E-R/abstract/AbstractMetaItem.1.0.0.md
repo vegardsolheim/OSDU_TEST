@@ -86,11 +86,30 @@ A meta data item, which allows the association of named properties or property v
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Frame of Reference Meta Data Item
+
+
+## Outgoing Relationships for Frame of Reference Meta Data Item
+
+![Frame of Reference Meta Data Item](../_diagrams/abstract/AbstractMetaItem.1.0.0.png)
+
  
-![AbstractMetaItem.1.0.0](../_diagrams/abstract/AbstractMetaItem.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Frame of Reference Meta Data Item Referenced by other Entities
+
+![Frame of Reference Meta Data Item](../_diagrams/abstract/AbstractMetaItem.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

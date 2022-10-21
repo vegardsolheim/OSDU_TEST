@@ -32,11 +32,30 @@ A significant occurrence in the life of a facility, which often changes its stat
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacilityEvent
+
+
+## Outgoing Relationships for AbstractFacilityEvent
+
+![AbstractFacilityEvent](../_diagrams/abstract/AbstractFacilityEvent.1.0.0.png)
+
  
-![AbstractFacilityEvent.1.0.0](../_diagrams/abstract/AbstractFacilityEvent.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacilityEvent Referenced by other Entities
+
+![AbstractFacilityEvent](../_diagrams/abstract/AbstractFacilityEvent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

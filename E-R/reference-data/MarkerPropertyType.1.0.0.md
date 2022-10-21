@@ -202,11 +202,30 @@ The wellbore marker property catalog for e.g. WellboreMarkerSet data.AvailableMa
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram MarkerPropertyType
+
+
+## Outgoing Relationships for MarkerPropertyType
+
+![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.png)
+
  
-![MarkerPropertyType.1.0.0](../_diagrams/reference-data/MarkerPropertyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## MarkerPropertyType Referenced by other Entities
+
+![MarkerPropertyType](../_diagrams/reference-data/MarkerPropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

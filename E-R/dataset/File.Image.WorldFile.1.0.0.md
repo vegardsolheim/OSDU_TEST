@@ -130,11 +130,30 @@ A file accompanying a File.Image.JPEG, File.Image.PNG or File.Image.TIFF contain
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.Image.WorldFile
+
+
+## Outgoing Relationships for File.Image.WorldFile
+
+![File.Image.WorldFile](../_diagrams/dataset/File.Image.WorldFile.1.0.0.png)
+
  
-![File.Image.WorldFile.1.0.0](../_diagrams/dataset/File.Image.WorldFile.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.Image.WorldFile Referenced by other Entities
+
+![File.Image.WorldFile](../_diagrams/dataset/File.Image.WorldFile.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -125,11 +125,30 @@ Name of the role or personas that the record is technical assurance value is val
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WorkflowPersonaType
+
+
+## Outgoing Relationships for WorkflowPersonaType
+
+![WorkflowPersonaType](../_diagrams/reference-data/WorkflowPersonaType.1.0.0.png)
+
  
-![WorkflowPersonaType.1.0.0](../_diagrams/reference-data/WorkflowPersonaType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WorkflowPersonaType Referenced by other Entities
+
+![WorkflowPersonaType](../_diagrams/reference-data/WorkflowPersonaType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

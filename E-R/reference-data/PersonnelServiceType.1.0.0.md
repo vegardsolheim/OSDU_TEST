@@ -135,11 +135,30 @@ Type of drilling service that a person can perform
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PersonnelServiceType
+
+
+## Outgoing Relationships for PersonnelServiceType
+
+![PersonnelServiceType](../_diagrams/reference-data/PersonnelServiceType.1.0.0.png)
+
  
-![PersonnelServiceType.1.0.0](../_diagrams/reference-data/PersonnelServiceType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PersonnelServiceType Referenced by other Entities
+
+![PersonnelServiceType](../_diagrams/reference-data/PersonnelServiceType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -201,11 +201,30 @@ A list of cell (and optionally local face) connections in a grid.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GridConnectionSetRepresentation
+
+
+## Outgoing Relationships for GridConnectionSetRepresentation
+
+![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.png)
+
  
-![GridConnectionSetRepresentation.1.0.0](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GridConnectionSetRepresentation Referenced by other Entities
+
+![GridConnectionSetRepresentation](../_diagrams/work-product-component/GridConnectionSetRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

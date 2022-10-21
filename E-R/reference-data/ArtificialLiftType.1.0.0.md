@@ -117,11 +117,30 @@ Used to reflect the type of Artificial Lift the data went out - 'Surface Pump', 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ArtificialLiftType
+
+
+## Outgoing Relationships for ArtificialLiftType
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
+
  
-![ArtificialLiftType.1.0.0](../_diagrams/reference-data/ArtificialLiftType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ArtificialLiftType Referenced by other Entities
+
+![ArtificialLiftType](../_diagrams/reference-data/ArtificialLiftType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

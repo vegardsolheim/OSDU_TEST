@@ -211,11 +211,30 @@ One of potentially many geobody interpretations as a single consistent descripti
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeobodyInterpretation
+
+
+## Outgoing Relationships for GeobodyInterpretation
+
+![GeobodyInterpretation](../_diagrams/work-product-component/GeobodyInterpretation.1.0.0.png)
+
  
-![GeobodyInterpretation.1.0.0](../_diagrams/work-product-component/GeobodyInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeobodyInterpretation Referenced by other Entities
+
+![GeobodyInterpretation](../_diagrams/work-product-component/GeobodyInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

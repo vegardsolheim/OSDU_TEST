@@ -124,11 +124,30 @@ An image file in JPEG format, https://en.wikipedia.org/wiki/JPEG.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.Image.JPEG
+
+
+## Outgoing Relationships for File.Image.JPEG
+
+![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.png)
+
  
-![File.Image.JPEG.1.0.0](../_diagrams/dataset/File.Image.JPEG.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.Image.JPEG Referenced by other Entities
+
+![File.Image.JPEG](../_diagrams/dataset/File.Image.JPEG.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -226,11 +226,30 @@ A representation of the surface positions for each subsurface node in a set of p
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicBinGrid
+
+
+## Outgoing Relationships for SeismicBinGrid
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
+
  
-![SeismicBinGrid.1.0.0](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicBinGrid Referenced by other Entities
+
+![SeismicBinGrid](../_diagrams/work-product-component/SeismicBinGrid.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

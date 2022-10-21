@@ -232,11 +232,30 @@ Describes a complete sequence to test for the Well Integrity
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellBarrierElementTest
+
+
+## Outgoing Relationships for WellBarrierElementTest
+
+![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.png)
+
  
-![WellBarrierElementTest.1.0.0](../_diagrams/master-data/WellBarrierElementTest.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellBarrierElementTest Referenced by other Entities
+
+![WellBarrierElementTest](../_diagrams/master-data/WellBarrierElementTest.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

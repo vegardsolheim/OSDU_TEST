@@ -128,11 +128,30 @@ File.OGC.GeoTIFF represents a standard, tagged image file format defined by the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.OGC.GeoTIFF
+
+
+## Outgoing Relationships for File.OGC.GeoTIFF
+
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.png)
+
  
-![File.OGC.GeoTIFF.1.0.0](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.OGC.GeoTIFF Referenced by other Entities
+
+![File.OGC.GeoTIFF](../_diagrams/dataset/File.OGC.GeoTIFF.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

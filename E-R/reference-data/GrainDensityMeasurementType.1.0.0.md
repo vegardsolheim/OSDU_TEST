@@ -124,11 +124,30 @@ The kind of grain density measurement, which is applied in, e.g. routine core an
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GrainDensityMeasurementType
+
+
+## Outgoing Relationships for GrainDensityMeasurementType
+
+![GrainDensityMeasurementType](../_diagrams/reference-data/GrainDensityMeasurementType.1.0.0.png)
+
  
-![GrainDensityMeasurementType.1.0.0](../_diagrams/reference-data/GrainDensityMeasurementType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GrainDensityMeasurementType Referenced by other Entities
+
+![GrainDensityMeasurementType](../_diagrams/reference-data/GrainDensityMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

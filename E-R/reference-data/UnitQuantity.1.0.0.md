@@ -240,11 +240,30 @@ A single unit quantity class representing a superclass of mutually comparable qu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram UnitQuantity
+
+
+## Outgoing Relationships for UnitQuantity
+
+![UnitQuantity](../_diagrams/reference-data/UnitQuantity.1.0.0.png)
+
  
-![UnitQuantity.1.0.0](../_diagrams/reference-data/UnitQuantity.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## UnitQuantity Referenced by other Entities
+
+![UnitQuantity](../_diagrams/reference-data/UnitQuantity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

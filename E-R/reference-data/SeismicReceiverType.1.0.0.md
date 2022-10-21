@@ -128,11 +128,30 @@ A catalog member defining a receiver type in seismic data acquisition.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicReceiverType
+
+
+## Outgoing Relationships for SeismicReceiverType
+
+![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.png)
+
  
-![SeismicReceiverType.1.0.0](../_diagrams/reference-data/SeismicReceiverType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicReceiverType Referenced by other Entities
+
+![SeismicReceiverType](../_diagrams/reference-data/SeismicReceiverType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

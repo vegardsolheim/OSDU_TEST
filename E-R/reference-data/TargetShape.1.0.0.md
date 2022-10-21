@@ -126,11 +126,30 @@ Target shape such as point, rectangular etc.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TargetShape
+
+
+## Outgoing Relationships for TargetShape
+
+![TargetShape](../_diagrams/reference-data/TargetShape.1.0.0.png)
+
  
-![TargetShape.1.0.0](../_diagrams/reference-data/TargetShape.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TargetShape Referenced by other Entities
+
+![TargetShape](../_diagrams/reference-data/TargetShape.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

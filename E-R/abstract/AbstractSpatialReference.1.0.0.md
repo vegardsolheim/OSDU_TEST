@@ -37,11 +37,30 @@ A schema fragment providing a spatial reference context, i.e. relationship(s) to
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractSpatialReference
+
+
+## Outgoing Relationships for AbstractSpatialReference
+
+![AbstractSpatialReference](../_diagrams/abstract/AbstractSpatialReference.1.0.0.png)
+
  
-![AbstractSpatialReference.1.0.0](../_diagrams/abstract/AbstractSpatialReference.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractSpatialReference Referenced by other Entities
+
+![AbstractSpatialReference](../_diagrams/abstract/AbstractSpatialReference.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

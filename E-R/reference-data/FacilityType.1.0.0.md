@@ -127,11 +127,30 @@ Used to identify and describe the type of facility. A facility is a grouping of 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FacilityType
+
+
+## Outgoing Relationships for FacilityType
+
+![FacilityType](../_diagrams/reference-data/FacilityType.1.0.0.png)
+
  
-![FacilityType.1.0.0](../_diagrams/reference-data/FacilityType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FacilityType Referenced by other Entities
+
+![FacilityType](../_diagrams/reference-data/FacilityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

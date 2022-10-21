@@ -117,11 +117,30 @@ The level of confidence that the spatial feature is correctly located.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram QualitativeSpatialAccuracyType
+
+
+## Outgoing Relationships for QualitativeSpatialAccuracyType
+
+![QualitativeSpatialAccuracyType](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.png)
+
  
-![QualitativeSpatialAccuracyType.1.0.0](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## QualitativeSpatialAccuracyType Referenced by other Entities
+
+![QualitativeSpatialAccuracyType](../_diagrams/reference-data/QualitativeSpatialAccuracyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

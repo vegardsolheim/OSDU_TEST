@@ -123,6 +123,33 @@ The Perforating Gun Carrier Type  used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunCarrierType
+
+
+## Outgoing Relationships for PerforationGunCarrierType
+
+![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunCarrierType Referenced by other Entities
+
+![PerforationGunCarrierType](../_diagrams/reference-data/PerforationGunCarrierType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

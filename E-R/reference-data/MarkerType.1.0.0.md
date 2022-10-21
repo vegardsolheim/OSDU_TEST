@@ -121,11 +121,30 @@ Used to describe the type of markers.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram MarkerType
+
+
+## Outgoing Relationships for MarkerType
+
+![MarkerType](../_diagrams/reference-data/MarkerType.1.0.0.png)
+
  
-![MarkerType.1.0.0](../_diagrams/reference-data/MarkerType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## MarkerType Referenced by other Entities
+
+![MarkerType](../_diagrams/reference-data/MarkerType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

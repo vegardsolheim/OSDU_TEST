@@ -184,11 +184,30 @@ The horizontal plane of reference for well depth and elevation measurements, whe
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VerticalMeasurementType
+
+
+## Outgoing Relationships for VerticalMeasurementType
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.1.png)
+
  
-![VerticalMeasurementType.1.0.1](../_diagrams/reference-data/VerticalMeasurementType.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VerticalMeasurementType Referenced by other Entities
+
+![VerticalMeasurementType](../_diagrams/reference-data/VerticalMeasurementType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

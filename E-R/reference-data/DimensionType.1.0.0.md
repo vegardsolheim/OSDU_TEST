@@ -118,11 +118,30 @@ Geometry along which a velocity model is defined, such as line (could be checksh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram DimensionType
+
+
+## Outgoing Relationships for DimensionType
+
+![DimensionType](../_diagrams/reference-data/DimensionType.1.0.0.png)
+
  
-![DimensionType.1.0.0](../_diagrams/reference-data/DimensionType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## DimensionType Referenced by other Entities
+
+![DimensionType](../_diagrams/reference-data/DimensionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

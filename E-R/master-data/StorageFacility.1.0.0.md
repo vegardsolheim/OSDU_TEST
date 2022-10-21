@@ -175,11 +175,30 @@ A generic storage facility for e.g., core and rock or fluid samples, seismic tap
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StorageFacility
+
+
+## Outgoing Relationships for StorageFacility
+
+![StorageFacility](../_diagrams/master-data/StorageFacility.1.0.0.png)
+
  
-![StorageFacility.1.0.0](../_diagrams/master-data/StorageFacility.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StorageFacility Referenced by other Entities
+
+![StorageFacility](../_diagrams/master-data/StorageFacility.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -42,11 +42,30 @@ A schema fragment to describe file source information.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFileSourceInfo
+
+
+## Outgoing Relationships for AbstractFileSourceInfo
+
+![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.png)
+
  
-![AbstractFileSourceInfo.1.0.0](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFileSourceInfo Referenced by other Entities
+
+![AbstractFileSourceInfo](../_diagrams/abstract/AbstractFileSourceInfo.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

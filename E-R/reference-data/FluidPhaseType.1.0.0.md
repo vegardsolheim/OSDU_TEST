@@ -125,11 +125,30 @@ The fluid phase present in a geological unit's pore space. Examples: aquifer, ga
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidPhaseType
+
+
+## Outgoing Relationships for FluidPhaseType
+
+![FluidPhaseType](../_diagrams/reference-data/FluidPhaseType.1.0.0.png)
+
  
-![FluidPhaseType.1.0.0](../_diagrams/reference-data/FluidPhaseType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidPhaseType Referenced by other Entities
+
+![FluidPhaseType](../_diagrams/reference-data/FluidPhaseType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

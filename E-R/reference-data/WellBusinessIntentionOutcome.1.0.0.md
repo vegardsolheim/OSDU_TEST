@@ -125,11 +125,30 @@ Outcome [Well Business Intention Outcome] is the result of attempting to accompl
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellBusinessIntentionOutcome
+
+
+## Outgoing Relationships for WellBusinessIntentionOutcome
+
+![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.png)
+
  
-![WellBusinessIntentionOutcome.1.0.0](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellBusinessIntentionOutcome Referenced by other Entities
+
+![WellBusinessIntentionOutcome](../_diagrams/reference-data/WellBusinessIntentionOutcome.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -142,11 +142,30 @@ A geologic region where an accumulation of deposited sediments has depressed or 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BasinType
+
+
+## Outgoing Relationships for BasinType
+
+![BasinType](../_diagrams/reference-data/BasinType.1.0.0.png)
+
  
-![BasinType.1.0.0](../_diagrams/reference-data/BasinType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BasinType Referenced by other Entities
+
+![BasinType](../_diagrams/reference-data/BasinType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

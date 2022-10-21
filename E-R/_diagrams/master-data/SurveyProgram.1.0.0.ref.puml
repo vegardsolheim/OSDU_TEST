@@ -1,0 +1,42 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SurveyProgram Referenced-by View" <<rectangle>>
+{
+class "<size:16>SurveyProgram</size>" as SurveyProgram <<master-data>>
+left to right direction
+class "SurveyProgram" <<master-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "WellPlanningWellbore" <<master-data>> {
+SurveyProgramIDs[]
+}
+}
+"MasterData" -->  "SurveyProgram" 
+abstract "AbstractMaster" <<Abstraction>>
+"SurveyProgram" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"SurveyProgram" -right-|>  "AbstractProject"
+}
+@enduml

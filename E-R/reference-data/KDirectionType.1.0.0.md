@@ -124,11 +124,30 @@ An enumeration for the K-Direction based on the RESQML model, i.e. up, down, not
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram KDirectionType
+
+
+## Outgoing Relationships for KDirectionType
+
+![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.png)
+
  
-![KDirectionType.1.0.0](../_diagrams/reference-data/KDirectionType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## KDirectionType Referenced by other Entities
+
+![KDirectionType](../_diagrams/reference-data/KDirectionType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

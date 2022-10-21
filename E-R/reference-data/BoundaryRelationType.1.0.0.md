@@ -123,11 +123,30 @@ Describes the boundary relation of a body with surrounding stratigraphic units: 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BoundaryRelationType
+
+
+## Outgoing Relationships for BoundaryRelationType
+
+![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.png)
+
  
-![BoundaryRelationType.1.0.0](../_diagrams/reference-data/BoundaryRelationType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BoundaryRelationType Referenced by other Entities
+
+![BoundaryRelationType](../_diagrams/reference-data/BoundaryRelationType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

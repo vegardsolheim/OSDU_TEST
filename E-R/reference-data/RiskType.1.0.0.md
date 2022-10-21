@@ -126,11 +126,30 @@ Proposed reference values: risk, event, near miss, best practice, lessons learne
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RiskType
+
+
+## Outgoing Relationships for RiskType
+
+![RiskType](../_diagrams/reference-data/RiskType.1.0.0.png)
+
  
-![RiskType.1.0.0](../_diagrams/reference-data/RiskType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RiskType Referenced by other Entities
+
+![RiskType](../_diagrams/reference-data/RiskType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -128,11 +128,30 @@ ParameterKind describes the value type of the parameter. Known values are intege
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ParameterKind
+
+
+## Outgoing Relationships for ParameterKind
+
+![ParameterKind](../_diagrams/reference-data/ParameterKind.1.0.0.png)
+
  
-![ParameterKind.1.0.0](../_diagrams/reference-data/ParameterKind.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ParameterKind Referenced by other Entities
+
+![ParameterKind](../_diagrams/reference-data/ParameterKind.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

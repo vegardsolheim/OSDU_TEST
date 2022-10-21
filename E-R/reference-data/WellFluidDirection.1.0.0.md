@@ -127,11 +127,30 @@ Fluid Direction [Well Fluid Direction] is the flow direction of the wellhead str
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellFluidDirection
+
+
+## Outgoing Relationships for WellFluidDirection
+
+![WellFluidDirection](../_diagrams/reference-data/WellFluidDirection.1.0.0.png)
+
  
-![WellFluidDirection.1.0.0](../_diagrams/reference-data/WellFluidDirection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellFluidDirection Referenced by other Entities
+
+![WellFluidDirection](../_diagrams/reference-data/WellFluidDirection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

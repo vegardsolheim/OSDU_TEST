@@ -180,11 +180,30 @@ The set of geometries comprising a full seismic transect (referenced through par
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram NotionalSeismicLine
+
+
+## Outgoing Relationships for NotionalSeismicLine
+
+![NotionalSeismicLine](../_diagrams/work-product-component/NotionalSeismicLine.1.0.0.png)
+
  
-![NotionalSeismicLine.1.0.0](../_diagrams/work-product-component/NotionalSeismicLine.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## NotionalSeismicLine Referenced by other Entities
+
+![NotionalSeismicLine](../_diagrams/work-product-component/NotionalSeismicLine.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

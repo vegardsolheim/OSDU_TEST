@@ -33,11 +33,30 @@ The organisation that was responsible for a facility at some point in time.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacilityOperator
+
+
+## Outgoing Relationships for AbstractFacilityOperator
+
+![AbstractFacilityOperator](../_diagrams/abstract/AbstractFacilityOperator.1.0.0.png)
+
  
-![AbstractFacilityOperator.1.0.0](../_diagrams/abstract/AbstractFacilityOperator.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacilityOperator Referenced by other Entities
+
+![AbstractFacilityOperator](../_diagrams/abstract/AbstractFacilityOperator.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

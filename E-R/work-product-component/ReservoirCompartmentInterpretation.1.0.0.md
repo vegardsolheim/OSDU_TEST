@@ -201,11 +201,30 @@ A portion of a reservoir rock which is differentiated laterally from other porti
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ReservoirCompartmentInterpretation
+
+
+## Outgoing Relationships for ReservoirCompartmentInterpretation
+
+![ReservoirCompartmentInterpretation](../_diagrams/work-product-component/ReservoirCompartmentInterpretation.1.0.0.png)
+
  
-![ReservoirCompartmentInterpretation.1.0.0](../_diagrams/work-product-component/ReservoirCompartmentInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ReservoirCompartmentInterpretation Referenced by other Entities
+
+![ReservoirCompartmentInterpretation](../_diagrams/work-product-component/ReservoirCompartmentInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

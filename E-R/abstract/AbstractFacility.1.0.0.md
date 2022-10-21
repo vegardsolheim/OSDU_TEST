@@ -73,11 +73,30 @@ The schema fragment included by facilities. A facility is a grouping of equipmen
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacility
+
+
+## Outgoing Relationships for AbstractFacility
+
+![AbstractFacility](../_diagrams/abstract/AbstractFacility.1.0.0.png)
+
  
-![AbstractFacility.1.0.0](../_diagrams/abstract/AbstractFacility.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacility Referenced by other Entities
+
+![AbstractFacility](../_diagrams/abstract/AbstractFacility.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

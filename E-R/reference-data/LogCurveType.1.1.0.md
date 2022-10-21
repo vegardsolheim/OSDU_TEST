@@ -231,11 +231,30 @@ LogCurveType is the standard mnemonic chosen by the company - OSDU provides an i
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LogCurveType
+
+
+## Outgoing Relationships for LogCurveType
+
+![LogCurveType](../_diagrams/reference-data/LogCurveType.1.1.0.png)
+
  
-![LogCurveType.1.1.0](../_diagrams/reference-data/LogCurveType.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LogCurveType Referenced by other Entities
+
+![LogCurveType](../_diagrams/reference-data/LogCurveType.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

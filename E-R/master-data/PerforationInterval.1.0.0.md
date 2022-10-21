@@ -193,6 +193,33 @@ A Perforation Interval is associated to a Perforation Job. An interval is the To
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationInterval
+
+
+## Outgoing Relationships for PerforationInterval
+
+![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationInterval Referenced by other Entities
+
+![PerforationInterval](../_diagrams/master-data/PerforationInterval.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

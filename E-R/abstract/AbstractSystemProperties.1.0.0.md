@@ -41,11 +41,30 @@ System properties to be injected at root level by the OsduSchemaComposer script.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram OSDU System Properties
+
+
+## Outgoing Relationships for OSDU System Properties
+
+![OSDU System Properties](../_diagrams/abstract/AbstractSystemProperties.1.0.0.png)
+
  
-![AbstractSystemProperties.1.0.0](../_diagrams/abstract/AbstractSystemProperties.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## OSDU System Properties Referenced by other Entities
+
+![OSDU System Properties](../_diagrams/abstract/AbstractSystemProperties.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

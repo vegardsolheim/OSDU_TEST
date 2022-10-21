@@ -124,6 +124,33 @@ The Perforating Gun Firing Head Type used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunFiringHeadType
+
+
+## Outgoing Relationships for PerforationGunFiringHeadType
+
+![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunFiringHeadType Referenced by other Entities
+
+![PerforationGunFiringHeadType](../_diagrams/reference-data/PerforationGunFiringHeadType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

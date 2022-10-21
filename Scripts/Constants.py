@@ -177,12 +177,12 @@ class Constants(object):
     X_SUPPORTED_FORMATS = 'x-osdu-supported-file-formats'
     X_SIDE_CAR = 'x-osdu-side-car-type-to'
     ABSTRACT_SPATIAL_LOCATION = 'AbstractSpatialLocation'
+    # ABSTRACTIONS is for schema generation; only add new abstractions (not existing ones)
     ABSTRACTIONS = {'AbstractWPCActivity': 'Activity',
                     'AbstractProjectActivity': 'Activity',
                     'AbstractReferenceType': 'ReferenceType',
                     'AbstractWPCGroupType': 'WorkProductComponent',
                     'AbstractProject': 'Project',
-                    'AbstractSurvey': 'Survey',
                     'AbstractDataset': 'Dataset',
                     'AbstractFile': 'File',
                     'AbstractFileCollection': 'FileCollection'}  # they don't necessarily exist as type
@@ -455,4 +455,10 @@ class Constants(object):
         if kind == Constants.SYSTEM_PROPERTIES_KIND:
             return '1'
         return kind.split(':')[-1].split('.')[0]
+
+    @staticmethod
+    def doc_abstractions() -> dict:
+        abstractions = copy.deepcopy(Constants.ABSTRACTIONS)
+        abstractions['AbstractMaster'] = 'MasterData'
+        return abstractions
 

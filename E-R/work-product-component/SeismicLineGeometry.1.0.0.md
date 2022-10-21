@@ -222,11 +222,30 @@ The 2D processing geometry of a 2D seismic line.  This is not the navigation (ac
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicLineGeometry
+
+
+## Outgoing Relationships for SeismicLineGeometry
+
+![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.png)
+
  
-![SeismicLineGeometry.1.0.0](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicLineGeometry Referenced by other Entities
+
+![SeismicLineGeometry](../_diagrams/work-product-component/SeismicLineGeometry.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

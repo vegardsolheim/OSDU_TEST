@@ -201,11 +201,30 @@ An ordered list of indexable elements and/or indexable element pairs of existing
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SubRepresentation
+
+
+## Outgoing Relationships for SubRepresentation
+
+![SubRepresentation](../_diagrams/work-product-component/SubRepresentation.1.0.0.png)
+
  
-![SubRepresentation.1.0.0](../_diagrams/work-product-component/SubRepresentation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SubRepresentation Referenced by other Entities
+
+![SubRepresentation](../_diagrams/work-product-component/SubRepresentation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

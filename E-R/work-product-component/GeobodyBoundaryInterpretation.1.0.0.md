@@ -202,11 +202,30 @@ Geologic information associated to geobody boundary-related objects  (marker, se
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeobodyBoundaryInterpretation
+
+
+## Outgoing Relationships for GeobodyBoundaryInterpretation
+
+![GeobodyBoundaryInterpretation](../_diagrams/work-product-component/GeobodyBoundaryInterpretation.1.0.0.png)
+
  
-![GeobodyBoundaryInterpretation.1.0.0](../_diagrams/work-product-component/GeobodyBoundaryInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeobodyBoundaryInterpretation Referenced by other Entities
+
+![GeobodyBoundaryInterpretation](../_diagrams/work-product-component/GeobodyBoundaryInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

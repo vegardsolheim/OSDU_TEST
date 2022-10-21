@@ -124,6 +124,33 @@ The Perforating Gun Category used in a perforation interval.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram PerforationGunCarrierCategory
+
+
+## Outgoing Relationships for PerforationGunCarrierCategory
+
+![PerforationGunCarrierCategory](../_diagrams/reference-data/PerforationGunCarrierCategory.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## PerforationGunCarrierCategory Referenced by other Entities
+
+![PerforationGunCarrierCategory](../_diagrams/reference-data/PerforationGunCarrierCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

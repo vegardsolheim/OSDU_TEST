@@ -188,11 +188,30 @@ Representation describing the vertical location of rock units in a particular ar
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram StratigraphicColumn
+
+
+## Outgoing Relationships for StratigraphicColumn
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
+
  
-![StratigraphicColumn.1.0.0](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## StratigraphicColumn Referenced by other Entities
+
+![StratigraphicColumn](../_diagrams/work-product-component/StratigraphicColumn.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

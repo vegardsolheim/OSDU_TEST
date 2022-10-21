@@ -113,11 +113,30 @@ Mathematical model describing generation of nodes for a regular grid.  Either 4 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram BinGridDefinitionMethodType
+
+
+## Outgoing Relationships for BinGridDefinitionMethodType
+
+![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.png)
+
  
-![BinGridDefinitionMethodType.1.0.0](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## BinGridDefinitionMethodType Referenced by other Entities
+
+![BinGridDefinitionMethodType](../_diagrams/reference-data/BinGridDefinitionMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

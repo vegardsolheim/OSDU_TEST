@@ -225,11 +225,30 @@ Work Product Component describing an individual instance of a wellbore trajector
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellboreTrajectory
+
+
+## Outgoing Relationships for WellboreTrajectory
+
+![WellboreTrajectory](../_diagrams/work-product-component/WellboreTrajectory.1.1.0.png)
+
  
-![WellboreTrajectory.1.1.0](../_diagrams/work-product-component/WellboreTrajectory.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellboreTrajectory Referenced by other Entities
+
+![WellboreTrajectory](../_diagrams/work-product-component/WellboreTrajectory.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

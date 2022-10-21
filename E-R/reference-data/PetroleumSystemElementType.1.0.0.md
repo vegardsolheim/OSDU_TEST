@@ -116,11 +116,30 @@ Petroleum system risk element such as Reservoir, Source, Seal, Structure (geomet
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PetroleumSystemElementType
+
+
+## Outgoing Relationships for PetroleumSystemElementType
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
+
  
-![PetroleumSystemElementType.1.0.0](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PetroleumSystemElementType Referenced by other Entities
+
+![PetroleumSystemElementType](../_diagrams/reference-data/PetroleumSystemElementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

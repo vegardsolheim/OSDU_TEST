@@ -142,11 +142,30 @@ A section of a wellbore of a constant diameter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram HoleSection
+
+
+## Outgoing Relationships for HoleSection
+
+![HoleSection](../_diagrams/master-data/HoleSection.1.0.0.png)
+
  
-![HoleSection.1.0.0](../_diagrams/master-data/HoleSection.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## HoleSection Referenced by other Entities
+
+![HoleSection](../_diagrams/master-data/HoleSection.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -117,11 +117,30 @@ Used to describe the log curve business values.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LogCurveBusinessValue
+
+
+## Outgoing Relationships for LogCurveBusinessValue
+
+![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.png)
+
  
-![LogCurveBusinessValue.1.0.0](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LogCurveBusinessValue Referenced by other Entities
+
+![LogCurveBusinessValue](../_diagrams/reference-data/LogCurveBusinessValue.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -124,11 +124,30 @@ The kind of porosity measurement applied in, e.g., routine core analysis.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PorosityMeasurementType
+
+
+## Outgoing Relationships for PorosityMeasurementType
+
+![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.png)
+
  
-![PorosityMeasurementType.1.0.0](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PorosityMeasurementType Referenced by other Entities
+
+![PorosityMeasurementType](../_diagrams/reference-data/PorosityMeasurementType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

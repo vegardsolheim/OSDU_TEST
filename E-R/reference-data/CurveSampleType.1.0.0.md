@@ -127,11 +127,30 @@ The value type of well log curve samples, e.g. Float, double, string.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CurveSampleType
+
+
+## Outgoing Relationships for CurveSampleType
+
+![CurveSampleType](../_diagrams/reference-data/CurveSampleType.1.0.0.png)
+
  
-![CurveSampleType.1.0.0](../_diagrams/reference-data/CurveSampleType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CurveSampleType Referenced by other Entities
+
+![CurveSampleType](../_diagrams/reference-data/CurveSampleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

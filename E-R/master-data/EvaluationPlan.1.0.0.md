@@ -216,11 +216,30 @@ A planned evaluation on a drilling operation
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram EvaluationPlan
+
+
+## Outgoing Relationships for EvaluationPlan
+
+![EvaluationPlan](../_diagrams/master-data/EvaluationPlan.1.0.0.png)
+
  
-![EvaluationPlan.1.0.0](../_diagrams/master-data/EvaluationPlan.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## EvaluationPlan Referenced by other Entities
+
+![EvaluationPlan](../_diagrams/master-data/EvaluationPlan.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

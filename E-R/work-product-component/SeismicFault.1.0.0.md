@@ -219,11 +219,30 @@ A representation of a single fault picked on the basis of seismic data. The reco
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicFault
+
+
+## Outgoing Relationships for SeismicFault
+
+![SeismicFault](../_diagrams/work-product-component/SeismicFault.1.0.0.png)
+
  
-![SeismicFault.1.0.0](../_diagrams/work-product-component/SeismicFault.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicFault Referenced by other Entities
+
+![SeismicFault](../_diagrams/work-product-component/SeismicFault.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

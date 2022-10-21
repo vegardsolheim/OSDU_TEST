@@ -32,11 +32,30 @@ A single, typed Play entity reference, which is 'abstracted' to AbstractGeoConte
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoPlayContext
+
+
+## Outgoing Relationships for AbstractGeoPlayContext
+
+![AbstractGeoPlayContext](../_diagrams/abstract/AbstractGeoPlayContext.1.0.0.png)
+
  
-![AbstractGeoPlayContext.1.0.0](../_diagrams/abstract/AbstractGeoPlayContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoPlayContext Referenced by other Entities
+
+![AbstractGeoPlayContext](../_diagrams/abstract/AbstractGeoPlayContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

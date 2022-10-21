@@ -37,11 +37,30 @@ A property, characteristic, or attribute about a facility that is not described 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractFacilitySpecification
+
+
+## Outgoing Relationships for AbstractFacilitySpecification
+
+![AbstractFacilitySpecification](../_diagrams/abstract/AbstractFacilitySpecification.1.0.0.png)
+
  
-![AbstractFacilitySpecification.1.0.0](../_diagrams/abstract/AbstractFacilitySpecification.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractFacilitySpecification Referenced by other Entities
+
+![AbstractFacilitySpecification](../_diagrams/abstract/AbstractFacilitySpecification.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

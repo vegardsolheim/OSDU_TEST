@@ -113,11 +113,30 @@ Used to describe the type of activity the data results - such as RunActivity, Pu
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityType
+
+
+## Outgoing Relationships for ActivityType
+
+![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.png)
+
  
-![ActivityType.1.0.0](../_diagrams/reference-data/ActivityType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityType Referenced by other Entities
+
+![ActivityType](../_diagrams/reference-data/ActivityType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

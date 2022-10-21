@@ -209,11 +209,30 @@ A ColumnBasedTable is a set of columns, which have equal length (data.ColumnSize
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ColumnBasedTable
+
+
+## Outgoing Relationships for ColumnBasedTable
+
+![ColumnBasedTable](../_diagrams/work-product-component/ColumnBasedTable.1.0.0.png)
+
  
-![ColumnBasedTable.1.0.0](../_diagrams/work-product-component/ColumnBasedTable.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ColumnBasedTable Referenced by other Entities
+
+![ColumnBasedTable](../_diagrams/work-product-component/ColumnBasedTable.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

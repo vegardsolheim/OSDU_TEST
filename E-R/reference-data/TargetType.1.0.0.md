@@ -126,11 +126,30 @@ Target Category such as geological target or driller target
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TargetType
+
+
+## Outgoing Relationships for TargetType
+
+![TargetType](../_diagrams/reference-data/TargetType.1.0.0.png)
+
  
-![TargetType.1.0.0](../_diagrams/reference-data/TargetType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TargetType Referenced by other Entities
+
+![TargetType](../_diagrams/reference-data/TargetType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

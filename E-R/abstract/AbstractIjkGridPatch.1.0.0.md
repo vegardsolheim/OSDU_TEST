@@ -53,11 +53,30 @@ Definition of a collection of hexahedra which are organized and indexable by mea
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractIjkGridPatch
+
+
+## Outgoing Relationships for AbstractIjkGridPatch
+
+![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.png)
+
  
-![AbstractIjkGridPatch.1.0.0](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractIjkGridPatch Referenced by other Entities
+
+![AbstractIjkGridPatch](../_diagrams/abstract/AbstractIjkGridPatch.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

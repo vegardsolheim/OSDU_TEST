@@ -207,11 +207,30 @@ Geologic information associated to horizon-related object types (marker, seismic
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram HorizonInterpretation
+
+
+## Outgoing Relationships for HorizonInterpretation
+
+![HorizonInterpretation](../_diagrams/work-product-component/HorizonInterpretation.1.0.0.png)
+
  
-![HorizonInterpretation.1.0.0](../_diagrams/work-product-component/HorizonInterpretation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## HorizonInterpretation Referenced by other Entities
+
+![HorizonInterpretation](../_diagrams/work-product-component/HorizonInterpretation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

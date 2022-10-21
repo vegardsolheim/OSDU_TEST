@@ -1,0 +1,722 @@
+import os
+import re
+import pathlib
+import subprocess
+from typing import Tuple, Union
+
+from Scripts.Logger import FatalOsduComposerException
+from Scripts.Constants import Constants
+from Scripts.Utility import Utility
+from Scripts.EntityDependencies import EntityDependencies
+
+
+class PumlHelper(object):
+    __LEGEND = 'Legend'
+
+    @staticmethod
+    def colors() -> list:
+        lines = ['    ArrowColor Black',
+                 '    BorderColor Black',
+                 '    BackgroundColor<<master-data>> LightSalmon',
+                 '    BackgroundColor<<work-product-component>> Gold',
+                 '    BackgroundColor<<abstract>> LightSteelBlue',
+                 '    BackgroundColor<<dataset>> Ivory',
+                 '    BackgroundColor<<reference-data>> Turquoise',
+                 '    BackgroundColor<<Abstraction>> LightSkyBlue',
+                 '    BackgroundColor<<error>> Red']
+        for abstraction in Constants.doc_abstractions().values():
+            if abstraction == Constants.DATASET_DATA_GROUP_TYPE.title():  # this overrides the dataset colour
+                continue
+            line = f'    BackgroundColor<<{abstraction}>> LightSkyBlue'
+            if line not in lines:
+                lines.append(line)
+        lines.extend(['    BackgroundColor<<nested array>> WhiteSmoke', '    BackgroundColor<<nested>> WhiteSmoke'])
+        return lines
+
+    @staticmethod
+    def puml_prelude(package: str) -> list:
+        lines = ['@startuml',
+                 'hide methods', 'skinparam groupInheritance 2',
+                 'skinparam class {',
+                 *PumlHelper.colors(),
+                 '    packageStyle rectangle',
+                 ]
+        if package != PumlHelper.__LEGEND:
+            lines.extend(['}', package, '{'])
+        return lines
+
+    @staticmethod
+    def post_lude(add_legend=True) -> list:
+        legend = ['package "Legend"  <<rectangle>> #EEEEEE {',
+                  '   abstract class "Super Type" <<Abstraction>>',
+                  '   class MasterDataEntity <<master-data>>',
+                  '   class WorkProductComponent <<work-product-component>>',
+                  '   abstract class AbstractEntity <<abstract>>',
+                  '   "Super Type" <|-- MasterDataEntity',
+                  '   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\\nis composed of one\\nAbstractEntity',
+                  '   WorkProductComponent *- "*" AbstractEntity : ' +
+                  'WorkProductComponent\\nis composed of many\\nAbstractEntities',
+                  '   MasterDataEntity "1" <-- WorkProductComponent : Relationship\\nto one',
+                  '   class UnspecifiedEntity <<any-group-type>>',
+                  '   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\\nto many',
+                  '   class ReferenceEntity << reference-data >>',
+                  '   WorkProductComponent --> "1" ReferenceEntity: Named relationship\\nto one',
+                  '}'] if add_legend else []
+        return [
+            '}',
+            *legend,
+            '@enduml'
+        ]
+
+    @staticmethod
+    def create_legend():
+        records = PumlHelper.puml_prelude(PumlHelper.__LEGEND)
+        records.extend(PumlHelper.post_lude(True))
+        path = PumlHelper.legend_png_path()
+        PumlHelper.save_and_generate_png(path, records)
+
+    @staticmethod
+    def legend_png_path() -> str:
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER, 'Legend.puml')
+
+    @staticmethod
+    def class_definition_from_kind(kind: str, main=False, size=0) -> Tuple[str, str]:
+        parts = kind.split(':')
+        entity = parts[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        if entity.startswith(Constants.ABSTRACT.title()):
+            stereotype = 'Abstraction' if entity in Constants.doc_abstractions().keys() else 'abstract'
+            c_type = Constants.ABSTRACT
+        else:
+            stereotype = parts[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            c_type = 'class'
+            gt = parts[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+            if entity == Constants.ANY_OBJECT:
+                name = ''.join(part.title() for part in gt.split('-'))
+                entity = f'{name}Object' if name.startswith('Any') else f'Any{name}'
+        entity = PumlHelper.swap_dots_remove_version_no(entity)
+        if main:
+            if size < 5:
+                ts = '16'
+            elif size < 10:
+                ts = '24'
+            elif size < 15:
+                ts = '36'
+            else:
+                ts = '48'
+            text = f'<size:{ts}>{entity}</size>' if main else entity
+            return f'{c_type} "{text}" as {entity} <<{stereotype}>>', entity
+        return f'{c_type} "{entity}" <<{stereotype}>>', entity
+
+    @staticmethod
+    def create_reference_relationship_list(property_to_kind: dict) -> list:
+        arrow = ' → '
+        lines = []
+        for name in sorted(property_to_kind.keys()):
+            lines.extend(f'{name}{arrow}{kind}' for kind in sorted(property_to_kind[name]))
+        lines = sorted(lines)
+        previous = ''
+        result = []
+        for line in lines:
+            parts = line.split(arrow)
+            prp = parts[0]
+            et = parts[1].split(':')[2].replace(
+                f'{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}', '')
+            prefix = '.'.join(prp.split('.')[:-1]) if '.' in prp else ''
+            if prefix != previous:
+                result.append('==')
+                previous = prefix
+            result.append(f'"{prp}"{arrow}{et}')
+        return result
+
+    @staticmethod
+    def strip_data(prp_name: str) -> str:
+        return prp_name[5:] if prp_name.startswith('data.') else prp_name
+
+    @staticmethod
+    def swap_dots_remove_version_no(name: str) -> str:
+        parts = name.split('.')
+        return '·'.join(parts[:len(parts) - 3]) if len(parts) >= 4 else '·'.join(parts)
+
+    @staticmethod
+    def puml_relation(entity, relation, name, cardinality=None, rel_type=None, direction='') -> str:
+        arrow = f'*-{direction}-' if rel_type is not None and rel_type == 'composition' else f'-{direction}->'
+        if '.' in relation:
+            relation = relation.split('.')[0]
+        cardinality = '*' if '[]' in name else cardinality
+        crd = f'"{cardinality}"' if cardinality is not None else ''
+        entity = PumlHelper.swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
+        name = PumlHelper.strip_data(name)
+        named_rel = name if f' : "{name}"' != ' ' else ''
+        return f'"{entity}" {arrow} {crd} "{relation}"{named_rel}'
+
+    @staticmethod
+    def abstractions(main_entity: str, target_kind: str, name: str, puml_body: list):
+        _, target_name = PumlHelper.class_definition_from_kind(target_kind)
+        arrow = '-right-|>'
+        entity = PumlHelper.swap_dots_remove_version_no(main_entity)  # swap . with : to prevent hiccups in puml
+        relationship = f'"{entity}" {arrow}  "{target_name}"'
+        if relationship not in puml_body:
+            PumlHelper.__stack_relationships(relationship, puml_body)
+
+    @staticmethod
+    def relationships_from_properties(main_entity: str, target_kind: str, properties: list, puml_body: list):
+        for property_name_path in properties:
+            property_name = PumlHelper.strip_data(property_name_path)
+            _, target_name = PumlHelper.class_definition_from_kind(target_kind)
+            structures = property_name.split('.')
+            from_e = main_entity
+            for i in range(len(structures) - 1):
+                structure = structures[i]
+                crs = '"*"' if structure.endswith('[]') else '"1"'
+                stereotype = '<<nested array>>' if '[]' in structure else '<<nested>>'
+                struct_def = f'abstract "{structure}" {stereotype}'
+                if struct_def not in puml_body:
+                    puml_body.append(struct_def)
+                relationship = f'"{from_e}" *-- {crs} "{structure}"'
+                if relationship not in puml_body:
+                    PumlHelper.__stack_relationships(relationship, puml_body)
+                from_e = structure
+            name = structures[-1]
+            entity = from_e
+            crd = '*' if name.endswith('[]') else '1'
+            crd = f'"{crd}"' if crd != '' else ''
+            arrow = '-->'
+            entity = PumlHelper.swap_dots_remove_version_no(entity)  # swap . with : to prevent hiccups in puml
+            relationship = f'"{entity}" {arrow} {crd} "{target_name}" : "{name}"'
+            if relationship not in puml_body:
+                PumlHelper.__stack_relationships(relationship, puml_body)
+
+    @staticmethod
+    def __stack_relationships(relationship: str, puml_body: list):
+        in_rel_def, n_targets = PumlHelper.__rel_splitter(relationship)
+        if in_rel_def is not None or n_targets is not None:
+            sgl_target = n_targets[0]
+            separator = ' : '
+            for i, record in enumerate(puml_body):
+                rel_def, targets = PumlHelper.__rel_splitter(record)
+                if rel_def and targets and rel_def == in_rel_def:
+                    if sgl_target in targets:
+                        continue  # already covered.
+                    targets.append(sgl_target)
+                    trg_list = '\\n'.join(sorted(targets))
+                    puml_body[i] = f'{rel_def}{separator}"{trg_list}"'
+                    return
+        puml_body.append(relationship)
+
+    @staticmethod
+    def __rel_splitter(relation_def: str) -> Tuple[Union[str, None], Union[list, None]]:
+        separator = ' : '
+        if separator not in relation_def:
+            return None, None
+        in_rels = relation_def.split(separator)
+        in_rel_def = in_rels[0]
+        trg = in_rels[1][1:-1]  # remove the quotes
+        return in_rel_def, trg.split('\\n')
+
+    @staticmethod
+    def save_and_generate_png(path: str, records: list):
+        old_records = []
+        if os.path.exists(path):
+            with open(path, "r", encoding='utf-8') as text_file:
+                old_records = text_file.readlines()
+        do_image = False
+        if PumlHelper.__is_content_different(records, old_records):
+            with open(path, "w", encoding='utf-8') as text_file:
+                text_file.write('\n'.join(records))
+            do_image = True
+        do_image = do_image or not os.path.exists(PumlHelper.__puml_to_png_path(path))
+        if do_image:
+            PumlHelper.__process_one_puml(path)
+
+    @staticmethod
+    def __puml_to_png_path(path: str) -> str:
+        return f'{path[:-5]}.png'
+
+    @staticmethod
+    def __is_content_different(records: list, old_records: list) -> bool:
+        if len(records) != len(old_records):
+            return True
+        return any(record.strip() != records[i].strip() for i, record in enumerate(old_records))
+
+    @staticmethod
+    def __process_one_puml(path: str):
+        j_path = os.path.join('_jar', 'plantuml.jar')
+        command = f'java -jar "{j_path}" -DPLANTUML_LIMIT_SIZE=8192 "{path}"'
+        print(f'Creating image file with command {command}')
+        process = subprocess.Popen(command, cwd=Constants.SCHEMA_ROOT, shell=True,
+                                   stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
+        response, errors = process.communicate()
+        if errors:
+            path = PumlHelper.__puml_to_png_path(path)
+            os.remove(path)
+            raise FatalOsduComposerException(f'E-R image creation failed, image removed.\n{errors}')
+
+
+class KindClassWithProperties(object):
+    def __init__(self, name: str, kind: str):
+        self.__name = name
+        self.__properties = []
+        self.__kind = kind
+        self.__group_type = Constants.ABSTRACT if name.startswith(Constants.ABSTRACT.title()) \
+            else kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+
+    @property
+    def name(self):
+        return self.__name
+
+    @property
+    def kind(self):
+        return self.__kind
+
+    @property
+    def group_type(self):
+        return self.__group_type
+
+    @property
+    def properties(self) -> list:
+        return sorted(self.__properties)
+
+    def add_property(self, property_def: str):
+        if property_def not in self.__properties:
+            self.__properties.append(property_def)
+
+
+class DiagramConfiguration(object):
+    def __init__(self, add_generalisations: bool, show_outgoing: bool, show_referred_by: bool):
+        self.__add_generalisations = add_generalisations
+        self.__show_outgoing = show_outgoing
+        self.__show_referred_by = show_referred_by
+
+    @property
+    def add_generalisations(self) -> bool:
+        return self.__add_generalisations
+
+    @property
+    def show_outgoing(self) -> bool:
+        return self.__show_outgoing
+
+    @property
+    def show_referred_by(self) -> bool:
+        return self.__show_referred_by
+
+
+class ErDefinition(object):
+    PROPERTY_NAME = 'propertyName'
+    __ER_NAME_2_VERSION = None
+    __REF_DATA = f':{Constants.REFERENCE_DATA_GROUP_TYPE}{Constants.SEPARATOR_UNESCAPED}'
+
+    def __init__(self, kind: str):
+        if not ErDefinition.__ER_NAME_2_VERSION:
+            ErDefinition.__ER_NAME_2_VERSION = self.__build_entity_name_to_version()
+        self.__kind = kind
+        self.__all_entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        self.__name = ''
+        self.__main_entity_dep = None
+        self.__main_entity_kind = None
+        self.__main_entity_type = None
+        self.__main_group_type = None
+        self.__file_name = None
+        for entity, dep in self.__all_entity_dependencies.items():
+            if e_kind := dep.get(Constants.SYS_KIND):
+                if e_kind == kind:
+                    self.__main_entity_dep = dep
+                    self.__main_entity_kind = kind
+                    self.__name = dep.get(EntityDependencies.ENTITY_NAME)
+                    self.__main_group_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_GROUP)
+                    self.__main_entity_type = self.__main_entity_dep.get(EntityDependencies.ENTITY_NAME)
+                    self.__file_name = entity
+                    break
+        self.__abstractions = {}
+        self.__out_going_kinds = {}
+        self.__referencing_abstracts = {}
+        self.__referencing_kinds = {}
+
+    @staticmethod
+    def reset():
+        ErDefinition.__ER_NAME_2_VERSION = None
+
+    @property
+    def base_file_name(self) -> Union[str, None]:
+        return self.__file_name
+
+    @property
+    def name(self) -> Union[str, None]:
+        return self.__name
+
+    @property
+    def kind(self) -> Union[str, None]:
+        return self.__kind
+
+    @property
+    def main_entity_kind(self) -> Union[str, None]:
+        return self.__main_entity_kind
+
+    @property
+    def main_group_type(self) -> Union[str, None]:
+        return self.__main_group_type
+
+    def build_abstractions(self):
+        for inheritance in self.__main_entity_dep.get('inherited_from', []):
+            if kind := inheritance.get(Constants.SYS_KIND):
+                self.__abstractions[kind] = inheritance.get(Constants.NAME, kind)
+        for dependency in self.__main_entity_dep.get('dependencies', []):
+            if kind := self.__all_entity_dependencies.get(dependency, {}).get(Constants.SYS_KIND):
+                name = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+                if abstraction := Constants.doc_abstractions().get(name):
+                    self.__abstractions[kind] = abstraction
+
+    def build_outgoing_relationships(self):
+        for dep in self.__main_entity_dep.get(EntityDependencies.RELATIONS, []):
+            self.__chase_related_kinds(dep, 'data')
+
+    def build_referencing_relationships(self):
+        abstract_entities = []
+        for key, r_def in self.__all_entity_dependencies.items():
+            if r_def.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
+                # first build up the abstract entities cache
+                self.__chase_abstract(None, key, r_def, abstract_entities)
+        for key, r_def in self.__all_entity_dependencies.items():
+            if r_def.get(EntityDependencies.ENTITY_GROUP, '') != Constants.ABSTRACT:
+                for rel in r_def.get(EntityDependencies.RELATIONS, []):
+                    if rel.get(EntityDependencies.IS_DEPRECATED, False):
+                        continue
+                    self.__chase_referencing_relationships_in_composition(key, rel, abstract_entities, 'data')
+
+    def __chase_abstract(self, prefix: Union[str, None], key: str, r_def: dict, abstract_entities: list):
+        for rel in r_def.get(EntityDependencies.RELATIONS, []):
+            if rel.get(EntityDependencies.IS_DEPRECATED, False):
+                continue
+            name = rel.get(EntityDependencies.NAME)
+            c_name = name if prefix in ['allOf', 'anyOf', 'oneOf', None] else f'{prefix}.{name}'
+            c_name = self.__remove_all_one_any_of(c_name)
+            if rel.get(EntityDependencies.TARGET_GROUP, '') == self.__main_group_type and \
+                    rel.get(EntityDependencies.TARGET_ENTITY, '') == self.__main_entity_type:
+                names = self.__referencing_abstracts.get(key, [])
+                names.append(c_name)
+                self.__referencing_abstracts[key] = names
+                if key not in abstract_entities:
+                    abstract_entities.append(key)
+            elif rel.get(Constants.TYPE, '') == EntityDependencies.COMPOSITION:
+                if target := rel.get(EntityDependencies.TARGET_ENTITY):
+                    if o_def := self.__all_entity_dependencies.get(target):
+                        self.__chase_abstract(c_name, key, o_def, abstract_entities)
+
+    def __chase_referencing_relationships_in_composition(self, referring: str, rel: dict, abstract_entities: list,
+                                                         prefix: str):
+        f_group = rel.get(EntityDependencies.TARGET_GROUP, '')
+        f_entity = rel.get(EntityDependencies.TARGET_ENTITY, '')
+        cumulative_name = f'{prefix}.{rel.get(EntityDependencies.NAME, "-")}'
+        cumulative_name = self.__remove_all_one_any_of(cumulative_name)
+        if f_group == self.__main_group_type and f_entity == self.__main_entity_type:
+            names = self.__referencing_kinds.get(referring, [])
+            names.append(cumulative_name)
+            self.__referencing_kinds[referring] = names
+        elif f_group == Constants.ABSTRACT and f_entity in abstract_entities:
+            names = self.__referencing_kinds.get(f_entity, [])
+            for a_entity in self.__referencing_abstracts.get(f_entity):
+                names.append({referring: f'{cumulative_name}.{a_entity}'})
+            self.__referencing_kinds[f_entity] = names
+        elif rel.get(Constants.TYPE, '') == EntityDependencies.COMPOSITION:
+            if o_rel_def := self.__all_entity_dependencies.get(f_entity):
+                for o_rel in o_rel_def.get(EntityDependencies.RELATIONS, []):
+                    if rel.get(EntityDependencies.IS_DEPRECATED, False):
+                        continue
+                    self.__chase_referencing_relationships_in_composition(referring, o_rel, abstract_entities,
+                                                                          cumulative_name)
+
+    def get_referring_relationships(self):
+        return self.__referencing_kinds
+
+    def get_outgoing_relationships(self) -> dict:
+        keys = sorted(self.__out_going_kinds.keys())
+        return {key: sorted(self.__out_going_kinds[key]) for key in keys if self.__REF_DATA not in key}
+
+    def get_abstractions(self) -> dict:
+        keys = sorted(self.__abstractions.keys())
+        return {key: sorted(self.__abstractions[key]) for key in keys}
+
+    def get_outgoing_reference_data_relationships_by_property_path(self) -> dict:
+        inverted = {}
+        for kind, properties in self.__out_going_kinds.items():
+            if self.__REF_DATA in kind:
+                for property_path in properties:
+                    kinds = inverted.get(property_path, [])
+                    if kind not in kinds:
+                        kinds.append(kind)
+                    inverted[property_path] = kinds
+        return inverted
+
+    def __chase_related_kinds(self, dependency: dict, prefix: str):
+        target = dependency.get(EntityDependencies.TARGET_ENTITY)
+        target = ErDefinition.__ER_NAME_2_VERSION.get(target, target)
+        group = dependency.get(EntityDependencies.TARGET_GROUP)
+        if group not in Constants.NO_SYSTEM_PROPERTIES_GROUP_TYPES:
+            if kind := EntityDependencies.ENTITY_DEPENDENCIES.get(target, {}).get(Constants.SYS_KIND):
+                self.__add_property_name_kinds(kind, dependency, prefix)
+                if dependency.get(Constants.TYPE, '') == EntityDependencies.RELATION:
+                    return  # we registered an outbound relationship
+        if target_dep := EntityDependencies.ENTITY_DEPENDENCIES.get(target):
+            for dep in target_dep.get(EntityDependencies.RELATIONS, []):
+                if dep.get(Constants.TYPE, '') == EntityDependencies.RELATION:
+                    if kind := self.__related_kind_from_relationship(dep):
+                        pfx = self.__compose_property_name(dependency, prefix)
+                        self.__add_property_name_kinds(kind, dep, pfx)
+                elif not dep.get(EntityDependencies.IS_DEPRECATED, False):
+                    pfx = self.__compose_property_name(dependency, prefix)
+                    self.__chase_related_kinds(dep, pfx)
+        elif kind := self.__related_kind_from_relationship(dependency):
+            pfx = self.__compose_property_name(dependency, prefix)
+            self.__add_property_name_kinds(kind, dependency, pfx)
+
+    def __related_kind_from_relationship(self, relationship: dict) -> str:
+        target_rel = relationship.get(EntityDependencies.TARGET_ENTITY)
+        target_grp = relationship.get(EntityDependencies.TARGET_GROUP)
+        if target_rel == Constants.ANY_OBJECT or target_grp == Constants.ANY_GROUP:
+            return f'{Constants.DEFAULT_KIND_AUTHORITY}:{Constants.WKS}:' \
+                   f'{target_grp}{Constants.SEPARATOR_UNESCAPED}{target_rel}:0.0.0'
+        target_rel = ErDefinition.__ER_NAME_2_VERSION.get(target_rel, target_rel)
+        return EntityDependencies.ENTITY_DEPENDENCIES.get(target_rel, {}).get(Constants.SYS_KIND)
+
+    def number_of_entities(self) -> int:
+        names = []
+        if self.__referencing_kinds or self.__referencing_abstracts:
+            for key in self.__referencing_kinds.keys():
+                name = '.'.join(key.split('.')[:-3])
+                if name not in names:
+                    names.append(name)
+        if self.__out_going_kinds:
+            for kind in self.__out_going_kinds.keys():
+                gt = kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[0]
+                if gt == Constants.REFERENCE_DATA_GROUP_TYPE and gt not in names:
+                    names.append(gt)
+                if gt != Constants.REFERENCE_DATA_GROUP_TYPE and kind not in names:
+                    names.append(kind)
+        return len(names)
+
+    def __add_property_name_kinds(self, kind: str, dependency: dict, prefix: str):
+        pfx = self.__compose_property_name(dependency, prefix)
+        names = self.__out_going_kinds.get(kind, [])
+        names.append(pfx)
+        self.__out_going_kinds[kind] = names
+
+    @staticmethod
+    def __compose_property_name(rel_def: dict, prefix: str) -> str:
+        name = rel_def.get(Constants.NAME, '').split('.all')[0]
+        return prefix if name in [Constants.ONE_OF, Constants.ALL_OF, 'anyOf'] else f'{prefix}.{name}'
+
+    @staticmethod
+    def __build_entity_name_to_version() -> dict:
+        result = {}
+        for key, rel_def in EntityDependencies().ENTITY_DEPENDENCIES.items():
+            superseded = rel_def.get(Constants.SUPERSEDED_BY_LATEST)
+            result[key] = superseded if superseded is not None else key
+            name = rel_def.get(EntityDependencies.ENTITY_NAME)
+            if name is not None:
+                result[name] = result[key]
+        return result
+
+    @staticmethod
+    def entity_name_to_version(name: str) -> str:
+        if not ErDefinition.__ER_NAME_2_VERSION:
+            ErDefinition.__ER_NAME_2_VERSION = ErDefinition.__build_entity_name_to_version()
+        return ErDefinition.__ER_NAME_2_VERSION.get(name, name)
+
+    @staticmethod
+    def __remove_all_one_any_of(property_name: str) -> str:
+        return re.sub('.allOf|.anyOf|.oneOf', '', property_name)
+
+
+class SimpleErDiagram(object):
+    __DIAGRAMS = {'Outgoing Relationships for {}': '',
+                  '{} Referenced by other Entities': '.ref'}
+
+    def __init__(self, data_domain: str, title: str,
+                 e_r: ErDefinition, configuration: DiagramConfiguration):
+        self.__all_entity_dependencies = EntityDependencies().ENTITY_DEPENDENCIES
+        self.__configuration = configuration
+        self.data_domain = data_domain
+        self.title = title
+        self.file_name = SimpleErDiagram.__puml_file_path(e_r, configuration)
+        self.current_class = None
+        self.records = []
+        self.__puml_diagram_prelude()
+        self.__puml_body_new(e_r)
+        self.records.extend(PumlHelper.post_lude(False))
+
+    @classmethod
+    def related_entities(cls, kind: str):
+        configuration = DiagramConfiguration(add_generalisations=True, show_outgoing=True, show_referred_by=False)
+        e_r = ErDefinition(kind)
+        e_r.build_outgoing_relationships()
+        if configuration.add_generalisations:
+            e_r.build_abstractions()
+        return cls('', e_r.name, e_r, configuration)
+
+    @classmethod
+    def referencing_entities(cls, kind: str):
+        configuration = DiagramConfiguration(add_generalisations=True, show_outgoing=False, show_referred_by=True)
+        e_r = ErDefinition(kind)
+        e_r.build_referencing_relationships()
+        if configuration.add_generalisations:
+            e_r.build_abstractions()
+        return cls('', e_r.name, e_r, configuration)
+
+    @staticmethod
+    def __puml_file_path(e_r, configuration):
+        base_file_name = f'{e_r.base_file_name}' if configuration.show_outgoing else \
+            f'{e_r.base_file_name}.ref'
+        return os.path.join(Constants.SCHEMA_ROOT, *Constants.ER_FOLDER, Constants.DIAGRAMS_FOLDER,
+                            e_r.main_group_type, base_file_name)
+
+    @staticmethod
+    def get_image_references(title: str, generated_json_path: str, md_path: str) -> list:
+        lines = []
+        path = Utility.get_target_path(generated_json_path, Constants.ER_FOLDER[0], Constants.DIAGRAMS_FOLDER)
+        for title_fmt, ext in SimpleErDiagram.__DIAGRAMS.items():
+            png_path = path.replace(Constants.JSON_EXTENSION, f'{ext}.png')
+            if os.path.exists(png_path):
+                rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
+                hdr = title_fmt.format(title)
+                lines.append(['', f'## {hdr}', '', f'![{title}]({rel_path})', ''])
+        if lines:
+            png_path = PumlHelper.legend_png_path().replace('.puml', '.png')
+            if not os.path.exists(png_path):
+                PumlHelper.create_legend()
+            if os.path.exists(png_path):
+                rel_path = pathlib.Path(os.path.relpath(png_path, os.path.dirname(md_path))).as_posix()
+                lines.append(['', '## Legend', '', f'![Legend]({rel_path})', ''])
+            lines[0] = ['', f'# E-R Diagram {title}', '', *lines[0]]
+        return lines
+
+    def __puml_diagram_prelude(self):
+        data_domain = f'Data Domain {self.data_domain} - ' if self.data_domain else ''
+        view = ' Out-going Relationships View' if self.configuration.show_outgoing else ' Referenced-by View'
+        title = self.title or ''
+        package = f'package "{data_domain}{title}{view}" <<rectangle>>'
+        package = PumlHelper.swap_dots_remove_version_no(package)
+        self.records.extend(PumlHelper.puml_prelude(package))
+
+    def __puml_body_new(self, e_r: ErDefinition):
+        n = e_r.number_of_entities()
+        class_def, main_name = PumlHelper.class_definition_from_kind(e_r.main_entity_kind, True, n)
+        if class_def not in self.records:
+            self.records.append(class_def)
+        if self.configuration.show_outgoing:
+            self.__outgoing_relationships(main_name, e_r)
+        if self.configuration.show_referred_by:
+            self.records.append('left to right direction')
+            self.__referencing_relationships(main_name, e_r)
+        if self.configuration.add_generalisations:
+            self.__abstractions(main_name, e_r)
+
+    def __abstractions(self, main_name: str, e_r: ErDefinition):
+        for kind, name in e_r.get_abstractions().items():
+            class_def, name = PumlHelper.class_definition_from_kind(kind)
+            if class_def not in self.records:
+                self.records.append(class_def)
+            PumlHelper.abstractions(main_name, kind, name, self.records)
+
+    def __outgoing_relationships(self, main_name: str, e_r: ErDefinition):
+        for kind, properties in e_r.get_outgoing_relationships().items():
+            class_def, name = PumlHelper.class_definition_from_kind(kind)
+            if class_def not in self.records:
+                self.records.append(class_def)
+            PumlHelper.relationships_from_properties(main_name, kind, properties, self.records)
+
+        self.records.extend(['', 'class "Reference Data Relationships" <<reference-data>> {'])
+        ref_data = PumlHelper.create_reference_relationship_list(
+            e_r.get_outgoing_reference_data_relationships_by_property_path())
+        self.records.extend(ref_data)
+        et = e_r.main_entity_kind.split(':')[2].split(Constants.SEPARATOR_UNESCAPED)[-1]
+        et = PumlHelper.swap_dots_remove_version_no(et)
+        self.records.extend(['}', f'"{et}" .up.> "Reference Data Relationships"'])
+
+    def __referencing_relationships(self, main_name: str, e_r: ErDefinition):
+        class_def, name = PumlHelper.class_definition_from_kind(e_r.kind)
+        if class_def not in self.records:
+            self.records.append(class_def)
+        abstract_refs, kind_refs = self.__consolidate_referencing_relationships(e_r)
+        last_group = ''
+        packages = []
+        for a_ref in [abstract_refs, kind_refs]:
+            direction = 'up' if a_ref == abstract_refs else ''
+            for kind in sorted(a_ref.keys()):
+                kcp = a_ref[kind]
+                if last_group != kcp.group_type:
+                    if last_group:
+                        self.records.append('}')
+                    last_group = kcp.group_type
+                    package_code = ''.join(part.title() for part in last_group.split('-'))
+                    packages.append(package_code)
+                    self.records.extend([f'package "{last_group} Entities" as {package_code} <<frame>>', '{'])
+                class_def, name = PumlHelper.class_definition_from_kind(kind)
+                self.records.append(class_def + ' {')
+                self.records.extend(kcp.properties)
+                self.records.append('}')
+        if packages:
+            self.records.append('}')
+        for package in packages:
+            rel = PumlHelper.puml_relation(package, main_name, ' ', direction=direction)
+            self.records.append(rel)
+
+    def __consolidate_referencing_relationships(self, e_r: ErDefinition) -> Tuple[dict, dict]:
+        abstract_refs = {}
+        kind_refs = {}
+        arrow = ' → '
+        for e_v, properties in e_r.get_referring_relationships().items():
+            if e_v.startswith(Constants.ABSTRACT.title()):
+                last_v = e_v
+                refs = abstract_refs
+            else:
+                last_v = ErDefinition.entity_name_to_version(e_v)
+                refs = kind_refs
+            if rel_def := self.__all_entity_dependencies.get(last_v):
+                kind = rel_def.get(Constants.SYS_KIND)
+                kind_wov = ':'.join(kind.split(':')[:-1])
+                name = rel_def.get(EntityDependencies.ENTITY_NAME)
+                kcp = refs.get(kind_wov, KindClassWithProperties(name, kind))
+                for prp in properties:
+                    if isinstance(prp, str):
+                        kcp.add_property(PumlHelper.strip_data(prp))
+                    elif isinstance(prp, dict):
+                        for k, v in prp.items():
+                            lv = '.'.join(ErDefinition.entity_name_to_version(k).split('.')[:-3])
+                            the_def = f'{lv} {arrow} {PumlHelper.strip_data(v)}'
+                            kcp.add_property(the_def)
+                refs[kind_wov] = kcp
+        return abstract_refs, kind_refs
+
+    # @staticmethod
+    def puml_path(self) -> str:
+        return self.__file_path('puml')
+
+    def png_path(self) -> str:
+        return self.__file_path('png')
+
+    def __file_path(self, extension: str) -> str:
+        return f'{self.file_name}.{extension}'
+
+    def save_puml(self):
+        path = self.puml_path()
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        PumlHelper.save_and_generate_png(path, self.records)
+
+    @property
+    def configuration(self) -> DiagramConfiguration:
+        return self.__configuration
+
+
+if __name__ == '__main__':
+    SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--LocalModelCompoundCrs:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:dataset--FileCollection.SEGY:1.0.0').save_puml()
+    # PumlHelper.create_legend()
+    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Organisation:1.1.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:work-product-component--SeismicTraceData:1.2.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
+    # SimpleErDiagram.referencing_entities('osdu:wks:master-data--Field:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--Wellbore:1.1.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:master-data--BHARun:1.0.0').save_puml()
+    # SimpleErDiagram.related_entities('osdu:wks:work-product-component--WellLog:1.2.0').save_puml()

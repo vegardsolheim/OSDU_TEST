@@ -185,11 +185,30 @@ A LocalModelFeature is an explicit description of the relationships between geol
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LocalModelFeature
+
+
+## Outgoing Relationships for LocalModelFeature
+
+![LocalModelFeature](../_diagrams/work-product-component/LocalModelFeature.1.0.0.png)
+
  
-![LocalModelFeature.1.0.0](../_diagrams/work-product-component/LocalModelFeature.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LocalModelFeature Referenced by other Entities
+
+![LocalModelFeature](../_diagrams/work-product-component/LocalModelFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

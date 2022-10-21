@@ -59,11 +59,30 @@ A geographic object which can be described by a set of points.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractSpatialLocation
+
+
+## Outgoing Relationships for AbstractSpatialLocation
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
+
  
-![AbstractSpatialLocation.1.0.0](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractSpatialLocation Referenced by other Entities
+
+![AbstractSpatialLocation](../_diagrams/abstract/AbstractSpatialLocation.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

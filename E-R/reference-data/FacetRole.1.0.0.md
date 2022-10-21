@@ -155,11 +155,30 @@ The role of a facet, e.g. maximum threshold, cumulative, surface condition, rese
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FacetRole
+
+
+## Outgoing Relationships for FacetRole
+
+![FacetRole](../_diagrams/reference-data/FacetRole.1.0.0.png)
+
  
-![FacetRole.1.0.0](../_diagrams/reference-data/FacetRole.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FacetRole Referenced by other Entities
+
+![FacetRole](../_diagrams/reference-data/FacetRole.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

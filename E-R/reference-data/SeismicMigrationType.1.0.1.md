@@ -131,11 +131,30 @@ Methods to rearrange seismic information elements so that reflections and diffra
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicMigrationType
+
+
+## Outgoing Relationships for SeismicMigrationType
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.png)
+
  
-![SeismicMigrationType.1.0.1](../_diagrams/reference-data/SeismicMigrationType.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicMigrationType Referenced by other Entities
+
+![SeismicMigrationType](../_diagrams/reference-data/SeismicMigrationType.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -140,11 +140,30 @@ A scheme for packing data into a smaller digital space.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram CompressionMethodType
+
+
+## Outgoing Relationships for CompressionMethodType
+
+![CompressionMethodType](../_diagrams/reference-data/CompressionMethodType.1.0.0.png)
+
  
-![CompressionMethodType.1.0.0](../_diagrams/reference-data/CompressionMethodType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## CompressionMethodType Referenced by other Entities
+
+![CompressionMethodType](../_diagrams/reference-data/CompressionMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

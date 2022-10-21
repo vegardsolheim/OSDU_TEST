@@ -123,6 +123,33 @@ A reference value catalog containing the names of the nested analysis objects in
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+# E-R Diagram RockSampleAnalysisType
+
+
+## Outgoing Relationships for RockSampleAnalysisType
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## RockSampleAnalysisType Referenced by other Entities
+
+![RockSampleAnalysisType](../_diagrams/reference-data/RockSampleAnalysisType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
  
 # About the Report
  

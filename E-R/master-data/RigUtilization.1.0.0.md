@@ -197,11 +197,30 @@ The utilization of a rig during the drilling phase of a section
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RigUtilization
+
+
+## Outgoing Relationships for RigUtilization
+
+![RigUtilization](../_diagrams/master-data/RigUtilization.1.0.0.png)
+
  
-![RigUtilization.1.0.0](../_diagrams/master-data/RigUtilization.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RigUtilization Referenced by other Entities
+
+![RigUtilization](../_diagrams/master-data/RigUtilization.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

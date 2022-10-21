@@ -140,11 +140,30 @@ An 'arc' establishing a link between ActivityTemplate output and input parameter
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ActivityTemplateArc
+
+
+## Outgoing Relationships for ActivityTemplateArc
+
+![ActivityTemplateArc](../_diagrams/master-data/ActivityTemplateArc.1.0.0.png)
+
  
-![ActivityTemplateArc.1.0.0](../_diagrams/master-data/ActivityTemplateArc.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ActivityTemplateArc Referenced by other Entities
+
+![ActivityTemplateArc](../_diagrams/master-data/ActivityTemplateArc.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

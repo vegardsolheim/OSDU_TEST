@@ -180,11 +180,30 @@ An interface between two geological objects, such as horizons and faults in the 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram LocalBoundaryFeature
+
+
+## Outgoing Relationships for LocalBoundaryFeature
+
+![LocalBoundaryFeature](../_diagrams/work-product-component/LocalBoundaryFeature.1.0.0.png)
+
  
-![LocalBoundaryFeature.1.0.0](../_diagrams/work-product-component/LocalBoundaryFeature.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## LocalBoundaryFeature Referenced by other Entities
+
+![LocalBoundaryFeature](../_diagrams/work-product-component/LocalBoundaryFeature.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

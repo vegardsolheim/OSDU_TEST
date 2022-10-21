@@ -151,11 +151,30 @@ Type of drilling or completions fluid
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidType
+
+
+## Outgoing Relationships for FluidType
+
+![FluidType](../_diagrams/reference-data/FluidType.1.0.0.png)
+
  
-![FluidType.1.0.0](../_diagrams/reference-data/FluidType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidType Referenced by other Entities
+
+![FluidType](../_diagrams/reference-data/FluidType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -164,11 +164,30 @@ Description of the fluids program design
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FluidsProgram
+
+
+## Outgoing Relationships for FluidsProgram
+
+![FluidsProgram](../_diagrams/master-data/FluidsProgram.1.0.0.png)
+
  
-![FluidsProgram.1.0.0](../_diagrams/master-data/FluidsProgram.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FluidsProgram Referenced by other Entities
+
+![FluidsProgram](../_diagrams/master-data/FluidsProgram.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

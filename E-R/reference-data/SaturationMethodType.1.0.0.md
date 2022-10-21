@@ -125,11 +125,30 @@ The method used to obtain the saturation measurement values, e.g., Dean Stark, R
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SaturationMethodType
+
+
+## Outgoing Relationships for SaturationMethodType
+
+![SaturationMethodType](../_diagrams/reference-data/SaturationMethodType.1.0.0.png)
+
  
-![SaturationMethodType.1.0.0](../_diagrams/reference-data/SaturationMethodType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SaturationMethodType Referenced by other Entities
+
+![SaturationMethodType](../_diagrams/reference-data/SaturationMethodType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

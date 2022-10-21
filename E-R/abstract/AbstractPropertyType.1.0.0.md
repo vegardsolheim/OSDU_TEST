@@ -37,11 +37,30 @@ A nested object holding the relationship to a PropertyType by id (uuid) and a de
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractPropertyType
+
+
+## Outgoing Relationships for AbstractPropertyType
+
+![AbstractPropertyType](../_diagrams/abstract/AbstractPropertyType.1.0.0.png)
+
  
-![AbstractPropertyType.1.0.0](../_diagrams/abstract/AbstractPropertyType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractPropertyType Referenced by other Entities
+
+![AbstractPropertyType](../_diagrams/abstract/AbstractPropertyType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

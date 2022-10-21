@@ -152,11 +152,30 @@ A File type carrying compression and vector header mapping information.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram File.CompressedVectorHeaders
+
+
+## Outgoing Relationships for File.CompressedVectorHeaders
+
+![File.CompressedVectorHeaders](../_diagrams/dataset/File.CompressedVectorHeaders.1.0.0.png)
+
  
-![File.CompressedVectorHeaders.1.0.0](../_diagrams/dataset/File.CompressedVectorHeaders.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## File.CompressedVectorHeaders Referenced by other Entities
+
+![File.CompressedVectorHeaders](../_diagrams/dataset/File.CompressedVectorHeaders.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

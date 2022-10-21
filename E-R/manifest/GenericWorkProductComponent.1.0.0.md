@@ -91,11 +91,30 @@ An auto-generated placeholder schema representing work-product-component group-t
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericWorkProductComponent
+
+
+## Outgoing Relationships for GenericWorkProductComponent
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
+
  
-![GenericWorkProductComponent.1.0.0](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericWorkProductComponent Referenced by other Entities
+
+![GenericWorkProductComponent](../_diagrams/manifest/GenericWorkProductComponent.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

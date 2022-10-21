@@ -128,11 +128,30 @@ Role of the contact within the associated organisation, such as Account owner, S
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ContactRoleType
+
+
+## Outgoing Relationships for ContactRoleType
+
+![ContactRoleType](../_diagrams/reference-data/ContactRoleType.1.0.0.png)
+
  
-![ContactRoleType.1.0.0](../_diagrams/reference-data/ContactRoleType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ContactRoleType Referenced by other Entities
+
+![ContactRoleType](../_diagrams/reference-data/ContactRoleType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

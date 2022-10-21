@@ -116,11 +116,30 @@ The type of collar used to couple the tubular with another tubing string.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TubularComponentPinBoxType
+
+
+## Outgoing Relationships for TubularComponentPinBoxType
+
+![TubularComponentPinBoxType](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.png)
+
  
-![TubularComponentPinBoxType.1.0.0](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TubularComponentPinBoxType Referenced by other Entities
+
+![TubularComponentPinBoxType](../_diagrams/reference-data/TubularComponentPinBoxType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

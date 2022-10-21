@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,85 +15,62 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "GenericWorkProduct.1.0.0 Entity" <<rectangle>>
+package "GenericWorkProduct Out-going Relationships View" <<rectangle>>
 {
-class "GenericWorkProduct" <<manifest>>
-   note top of "GenericWorkProduct" : Class evaluated\nin this E-R diagram
-   abstract class "AbstractAccessControlList" <<abstract>>
-   abstract class "AbstractLegalTags" <<abstract>>
-   abstract class "AbstractLegalParentList" <<abstract>>
-   class "any-group-type/AnyObject" <<any-group-type>>
-   "AbstractLegalParentList" --> "*" "any-group-type/AnyObject" : "parents[]"
-   abstract class "AbstractMetaItem" <<abstract>>
-   class "UnitOfMeasure" <<reference-data>>
-   "AbstractMetaItem" --> "1" "UnitOfMeasure" : "unitOfMeasureID"
-   class "UnitQuantity" <<reference-data>>
-   "UnitOfMeasure" --> "1" "UnitQuantity" : "UnitQuantityID"
-   class "CoordinateReferenceSystem" <<reference-data>>
-   "AbstractMetaItem" --> "1" "CoordinateReferenceSystem" : "coordinateReferenceSystemID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "HorizontalCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "VerticalCRSID"
-   class "CoordinateTransformation" <<reference-data>>
-   "CoordinateReferenceSystem" --> "1" "CoordinateTransformation" : "TransformationID"
-   "CoordinateTransformation" --> "*" "CoordinateTransformation" : "ConcatenatedTransformations[].TransformationID"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "BaseCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "SourceCRSID"
-   "CoordinateReferenceSystem" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "HorizontalAxisUnitID"
-   "CoordinateReferenceSystem" --> "1" "UnitOfMeasure" : "VerticalAxisUnitID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   "CoordinateReferenceSystem" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "CoordinateTransformation" --> "1" "CoordinateReferenceSystem" : "TargetCRSID"
-   "CoordinateTransformation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   abstract class "AbstractCommonResources" <<abstract>>
-   class "OSDURegion" <<reference-data>>
-   "AbstractCommonResources" --> "1" "OSDURegion" : "ResourceHomeRegionID"
-   "AbstractCommonResources" --> "*" "OSDURegion" : "ResourceHostRegionIDs[]"
-   class "ResourceCurationStatus" <<reference-data>>
-   "AbstractCommonResources" --> "1" "ResourceCurationStatus" : "ResourceCurationStatus"
-   class "ResourceLifecycleStatus" <<reference-data>>
-   "AbstractCommonResources" --> "1" "ResourceLifecycleStatus" : "ResourceLifecycleStatus"
-   class "ResourceSecurityClassification" <<reference-data>>
-   "AbstractCommonResources" --> "1" "ResourceSecurityClassification" : "ResourceSecurityClassification"
-   class "ExistenceKind" <<reference-data>>
-   "AbstractCommonResources" --> "1" "ExistenceKind" : "ExistenceKind"
-   abstract class "AbstractSpatialLocation" <<abstract>>
-   abstract class "AbstractAnyCrsFeatureCollection" <<abstract>>
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "CoordinateReferenceSystemID"
-   "AbstractAnyCrsFeatureCollection" --> "1" "CoordinateReferenceSystem" : "VerticalCoordinateReferenceSystemID"
-   abstract class "AbstractFeatureCollection" <<abstract>>
-   class "QuantitativeAccuracyBand" <<reference-data>>
-   "AbstractSpatialLocation" --> "1" "QuantitativeAccuracyBand" : "QuantitativeAccuracyBandID"
-   "AbstractSpatialLocation" *-- "1" "AbstractAnyCrsFeatureCollection" : "AsIngestedCoordinates"
-   "AbstractSpatialLocation" *-- "1" "AbstractFeatureCollection" : "Wgs84Coordinates"
-   "GenericWorkProduct" *-- "1" "AbstractAccessControlList" : "acl"
-   "GenericWorkProduct" *-- "1" "AbstractLegalTags" : "legal"
-   "GenericWorkProduct" *-- "1" "AbstractLegalParentList" : "ancestry"
-   "GenericWorkProduct" *-- "*" "AbstractMetaItem" : "meta[]"
-   "GenericWorkProduct" *-- "1" "AbstractCommonResources" : "allOf"
-   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialPoint"
-   "GenericWorkProduct" *-- "1" "AbstractSpatialLocation" : "SpatialArea"
-   "GenericWorkProduct" --> "*" "any-group-type/AnyObject" : "LineageAssertions[].ID"
+class "<size:16>GenericWorkProduct</size>" as GenericWorkProduct <<work-product>>
+class "AnyGroupTypeObject" <<any-group-type>>
+abstract "LineageAssertions[]" <<nested array>>
+"GenericWorkProduct" *-- "*" "LineageAssertions[]"
+abstract "ID" <<nested>>
+"LineageAssertions[]" *-- "1" "ID"
+"ID" *-- "*" "LineageAssertions[]"
+"LineageAssertions[]" --> "1" "AnyGroupTypeObject" : "ID"
+abstract "ancestry" <<nested>>
+"GenericWorkProduct" *-- "1" "ancestry"
+"ancestry" --> "*" "AnyGroupTypeObject" : "parents[]"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.ExistenceKind" → ExistenceKind
+==
+"data.LineageAssertions[].LineageRelationshipType" → LineageRelationshipType
+==
+"data.ResourceCurationStatus" → ResourceCurationStatus
+"data.ResourceHomeRegionID" → OSDURegion
+"data.ResourceHostRegionIDs[]" → OSDURegion
+"data.ResourceLifecycleStatus" → ResourceLifecycleStatus
+"data.ResourceSecurityClassification" → ResourceSecurityClassification
+==
+"data.SpatialArea.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialArea.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialArea.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialArea.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialArea.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialArea.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.SpatialPoint.AsIngestedCoordinates.CoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalCoordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.SpatialPoint.AsIngestedCoordinates.VerticalUnitID" → UnitOfMeasure
+==
+"data.SpatialPoint.QualitativeSpatialAccuracyTypeID" → QualitativeSpatialAccuracyType
+"data.SpatialPoint.QuantitativeAccuracyBandID" → QuantitativeAccuracyBand
+"data.SpatialPoint.SpatialGeometryTypeID" → SpatialGeometryType
+"data.SpatialPoint.SpatialParameterTypeID" → SpatialParameterType
+==
+"data.TechnicalAssuranceID" → TechnicalAssuranceType
+==
+"data.meta[].coordinateReferenceSystemID" → CoordinateReferenceSystem
+"data.meta[].unitOfMeasureID" → UnitOfMeasure
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"GenericWorkProduct" .up.> "Reference Data Relationships"
 }
 @enduml

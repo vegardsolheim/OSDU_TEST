@@ -238,11 +238,30 @@ A Well Activity is a operation performed on a well to accomplish a predetermined
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram WellActivity
+
+
+## Outgoing Relationships for WellActivity
+
+![WellActivity](../_diagrams/master-data/WellActivity.1.0.0.png)
+
  
-![WellActivity.1.0.0](../_diagrams/master-data/WellActivity.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## WellActivity Referenced by other Entities
+
+![WellActivity](../_diagrams/master-data/WellActivity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

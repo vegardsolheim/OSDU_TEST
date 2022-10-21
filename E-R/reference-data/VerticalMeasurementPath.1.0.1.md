@@ -118,11 +118,30 @@ The type of distance of a point relative to a defined reference point.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram VerticalMeasurementPath
+
+
+## Outgoing Relationships for VerticalMeasurementPath
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.png)
+
  
-![VerticalMeasurementPath.1.0.1](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## VerticalMeasurementPath Referenced by other Entities
+
+![VerticalMeasurementPath](../_diagrams/reference-data/VerticalMeasurementPath.1.0.1.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -145,11 +145,30 @@ A named geographical area which is defined and administered by an official entit
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GeoPoliticalEntity
+
+
+## Outgoing Relationships for GeoPoliticalEntity
+
+![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.png)
+
  
-![GeoPoliticalEntity.1.0.0](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GeoPoliticalEntity Referenced by other Entities
+
+![GeoPoliticalEntity](../_diagrams/master-data/GeoPoliticalEntity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

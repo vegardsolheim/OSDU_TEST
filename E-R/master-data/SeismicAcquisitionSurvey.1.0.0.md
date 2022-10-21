@@ -202,11 +202,30 @@ A seismic acquisition project is a type of business project that deploys resourc
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SeismicAcquisitionSurvey
+
+
+## Outgoing Relationships for SeismicAcquisitionSurvey
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.0.0.png)
+
  
-![SeismicAcquisitionSurvey.1.0.0](../_diagrams/master-data/SeismicAcquisitionSurvey.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SeismicAcquisitionSurvey Referenced by other Entities
+
+![SeismicAcquisitionSurvey](../_diagrams/master-data/SeismicAcquisitionSurvey.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -46,11 +46,30 @@ The purpose of this schema is best understood in the context of a columnar datas
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractReferencePropertyType
+
+
+## Outgoing Relationships for AbstractReferencePropertyType
+
+![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.png)
+
  
-![AbstractReferencePropertyType.1.1.0](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractReferencePropertyType Referenced by other Entities
+
+![AbstractReferencePropertyType](../_diagrams/abstract/AbstractReferencePropertyType.1.1.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

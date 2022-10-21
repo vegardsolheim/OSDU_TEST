@@ -123,11 +123,30 @@ A reference value type for Conventional Cores.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ConventionalCoreType
+
+
+## Outgoing Relationships for ConventionalCoreType
+
+![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.png)
+
  
-![ConventionalCoreType.1.0.0](../_diagrams/reference-data/ConventionalCoreType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ConventionalCoreType Referenced by other Entities
+
+![ConventionalCoreType](../_diagrams/reference-data/ConventionalCoreType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

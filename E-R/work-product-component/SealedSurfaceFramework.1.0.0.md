@@ -199,11 +199,30 @@ Sealed structural model representations associated to geometric elements such as
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram SealedSurfaceFramework
+
+
+## Outgoing Relationships for SealedSurfaceFramework
+
+![SealedSurfaceFramework](../_diagrams/work-product-component/SealedSurfaceFramework.1.0.0.png)
+
  
-![SealedSurfaceFramework.1.0.0](../_diagrams/work-product-component/SealedSurfaceFramework.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## SealedSurfaceFramework Referenced by other Entities
+
+![SealedSurfaceFramework](../_diagrams/work-product-component/SealedSurfaceFramework.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

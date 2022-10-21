@@ -42,11 +42,30 @@ A geographic context to an entity. It can be either a reference to a GeoPolitica
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractGeoContext
+
+
+## Outgoing Relationships for AbstractGeoContext
+
+![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.png)
+
  
-![AbstractGeoContext.1.0.0](../_diagrams/abstract/AbstractGeoContext.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractGeoContext Referenced by other Entities
+
+![AbstractGeoContext](../_diagrams/abstract/AbstractGeoContext.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

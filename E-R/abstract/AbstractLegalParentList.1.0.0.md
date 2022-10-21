@@ -35,11 +35,30 @@ A list of entity id:version references to record instances recorded in the data 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Parent List
+
+
+## Outgoing Relationships for Parent List
+
+![Parent List](../_diagrams/abstract/AbstractLegalParentList.1.0.0.png)
+
  
-![AbstractLegalParentList.1.0.0](../_diagrams/abstract/AbstractLegalParentList.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Parent List Referenced by other Entities
+
+![Parent List](../_diagrams/abstract/AbstractLegalParentList.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

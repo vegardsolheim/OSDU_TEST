@@ -47,11 +47,30 @@ Describes a record's overall suitability for general business consumption based 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram AbstractTechnicalAssurance
+
+
+## Outgoing Relationships for AbstractTechnicalAssurance
+
+![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.png)
+
  
-![AbstractTechnicalAssurance.1.0.0](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## AbstractTechnicalAssurance Referenced by other Entities
+
+![AbstractTechnicalAssurance](../_diagrams/abstract/AbstractTechnicalAssurance.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

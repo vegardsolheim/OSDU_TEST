@@ -119,11 +119,30 @@ Reference object to offer a list of values to describe the Tectonic Setting - wh
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram TectonicSettingType
+
+
+## Outgoing Relationships for TectonicSettingType
+
+![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.png)
+
  
-![TectonicSettingType.1.0.0](../_diagrams/reference-data/TectonicSettingType.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## TectonicSettingType Referenced by other Entities
+
+![TectonicSettingType](../_diagrams/reference-data/TectonicSettingType.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -178,11 +178,30 @@ A generic image work-product-component, which associates an image dataset, typic
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram GenericImage
+
+
+## Outgoing Relationships for GenericImage
+
+![GenericImage](../_diagrams/work-product-component/GenericImage.1.0.0.png)
+
  
-![GenericImage.1.0.0](../_diagrams/work-product-component/GenericImage.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## GenericImage Referenced by other Entities
+
+![GenericImage](../_diagrams/work-product-component/GenericImage.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

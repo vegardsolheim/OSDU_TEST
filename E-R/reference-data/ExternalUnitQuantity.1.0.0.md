@@ -231,11 +231,30 @@ An external unit quantity definition to map to a platform standard UnitQuantity 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram ExternalUnitQuantity
+
+
+## Outgoing Relationships for ExternalUnitQuantity
+
+![ExternalUnitQuantity](../_diagrams/reference-data/ExternalUnitQuantity.1.0.0.png)
+
  
-![ExternalUnitQuantity.1.0.0](../_diagrams/reference-data/ExternalUnitQuantity.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## ExternalUnitQuantity Referenced by other Entities
+
+![ExternalUnitQuantity](../_diagrams/reference-data/ExternalUnitQuantity.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

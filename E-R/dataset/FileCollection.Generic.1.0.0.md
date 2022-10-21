@@ -125,11 +125,30 @@ The generic file collection template.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram FileCollection.Generic
+
+
+## Outgoing Relationships for FileCollection.Generic
+
+![FileCollection.Generic](../_diagrams/dataset/FileCollection.Generic.1.0.0.png)
+
  
-![FileCollection.Generic.1.0.0](../_diagrams/dataset/FileCollection.Generic.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## FileCollection.Generic Referenced by other Entities
+
+![FileCollection.Generic](../_diagrams/dataset/FileCollection.Generic.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

@@ -127,11 +127,30 @@ The PPFG Curve Family reflects the level of probability associated to the Curve 
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram PPFGCurveProbability
+
+
+## Outgoing Relationships for PPFGCurveProbability
+
+![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.png)
+
  
-![PPFGCurveProbability.1.0.0](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## PPFGCurveProbability Referenced by other Entities
+
+![PPFGCurveProbability](../_diagrams/reference-data/PPFGCurveProbability.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

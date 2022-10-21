@@ -77,11 +77,30 @@ The generic type entity.
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram Type
+
+
+## Outgoing Relationships for Type
+
+![Type](../_diagrams/type/Type.1.0.0.png)
+
  
-![Type.1.0.0](../_diagrams/type/Type.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## Type Referenced by other Entities
+
+![Type](../_diagrams/type/Type.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

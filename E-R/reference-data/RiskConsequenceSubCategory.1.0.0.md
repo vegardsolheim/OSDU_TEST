@@ -160,11 +160,30 @@ References the consequence sub-category of the risk. Possible effects arising we
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
- 
+
 # E-R Diagram RiskConsequenceSubCategory
+
+
+## Outgoing Relationships for RiskConsequenceSubCategory
+
+![RiskConsequenceSubCategory](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.png)
+
  
-![RiskConsequenceSubCategory.1.0.0](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.png)
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
+
+## RiskConsequenceSubCategory Referenced by other Entities
+
+![RiskConsequenceSubCategory](../_diagrams/reference-data/RiskConsequenceSubCategory.1.0.0.ref.png)
+
+ 
+[Back to Overview README](../README.md) --- [Back to TOC](#TOC)
+ 
+
+## Legend
+
+![Legend](../_diagrams/Legend.png)
+
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  
