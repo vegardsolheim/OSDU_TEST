@@ -170,7 +170,11 @@ A legal or administrative body, institution, or company, or any of its divisions
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | InitialOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | CurrentOperatorID | one |  |
 | Referred to by | [AbstractFacility.1.0.0](../abstract/AbstractFacility.1.0.0.md) | DataSourceOrganisationID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | InitialOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | CurrentOperatorID | one |  |
+| Referred to by | [AbstractFacility.1.1.0](../abstract/AbstractFacility.1.1.0.md) | DataSourceOrganisationID | one |  |
 | Referred to by | [AbstractFacilityOperator.1.0.0](../abstract/AbstractFacilityOperator.1.0.0.md) | FacilityOperatorOrganisationID | one |  |
+| Referred to by | [AbstractFacilityOperator.1.1.0](../abstract/AbstractFacilityOperator.1.1.0.md) | FacilityOperatorOrganisationID | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Operator | one |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Contractors[].ContractorOrganisationID | many (as array) |  |
 | Referred to by | [AbstractProject.1.0.0](../abstract/AbstractProject.1.0.0.md) | Personnel[].CompanyOrganisationID | many (as array) |  |

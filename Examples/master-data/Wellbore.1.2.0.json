@@ -165,7 +165,8 @@
         "FacilityOperatorID": "Example Facility Operator ID",
         "FacilityOperatorOrganisationID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "Remark": "Example Remark"
       }
     ],
     "InitialOperatorID": "namespace:master-data--Organisation:SomeUniqueOrganisationID:",
@@ -177,14 +178,16 @@
       {
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
         "TerminationDateTime": "2020-02-13T09:13:15.55Z",
-        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Closed:"
+        "FacilityStateTypeID": "namespace:reference-data--FacilityStateType:Closed:",
+        "Remark": "Example Remark"
       }
     ],
     "FacilityEvents": [
       {
         "FacilityEventTypeID": "namespace:reference-data--FacilityEventType:Abandon:",
         "EffectiveDateTime": "2020-02-13T09:13:15.55Z",
-        "TerminationDateTime": "2020-02-13T09:13:15.55Z"
+        "TerminationDateTime": "2020-02-13T09:13:15.55Z",
+        "Remark": "Example Remark"
       }
     ],
     "FacilitySpecifications": [

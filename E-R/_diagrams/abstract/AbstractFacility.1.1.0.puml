@@ -1,0 +1,54 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "AbstractFacility Outgoing Relationships View" <<rectangle>>
+{
+abstract "<size:16>AbstractFacility</size>" as AbstractFacility <<abstract>>
+class "Organisation" <<master-data>>
+"AbstractFacility" --> "1" "Organisation" : "CurrentOperatorID\nDataSourceOrganisationID\nInitialOperatorID"
+abstract "FacilityNameAliases[]" <<nested array>>
+"AbstractFacility" *-- "*" "FacilityNameAliases[]"
+"FacilityNameAliases[]" --> "1" "Organisation" : "DefinitionOrganisationID"
+abstract "FacilityOperators[]" <<nested array>>
+"AbstractFacility" *-- "*" "FacilityOperators[]"
+"FacilityOperators[]" --> "1" "Organisation" : "FacilityOperatorOrganisationID"
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.FacilityEvents[].FacilityEventTypeID" → FacilityEventType
+==
+"data.FacilityNameAliases[].AliasNameTypeID" → AliasNameType
+"data.FacilityNameAliases[].DefinitionOrganisationID" → StandardsOrganisation
+==
+"data.FacilitySpecifications[].ParameterTypeID" → ParameterType
+"data.FacilitySpecifications[].UnitOfMeasureID" → UnitOfMeasure
+==
+"data.FacilityStates[].FacilityStateTypeID" → FacilityStateType
+==
+"data.FacilityTypeID" → FacilityType
+"data.OperatingEnvironmentID" → OperatingEnvironment
+}
+"AbstractFacility" .up.> "Reference Data Relationships"
+}
+@enduml

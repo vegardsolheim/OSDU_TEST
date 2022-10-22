@@ -555,7 +555,96 @@
         "targetGroup": "abstract",
         "type": "composition"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacility.1.1.0",
+    "superseded_by_latest": "AbstractFacility.1.1.0"
+  },
+  "AbstractFacility.1.1.0": {
+    "dependencies": [
+      "AbstractFacilityOperator.1.1.0",
+      "AbstractAliasNames.1.0.0",
+      "AbstractFacilityState.1.1.0",
+      "AbstractFacilityEvent.1.1.0",
+      "AbstractFacilitySpecification.1.0.0"
+    ],
+    "entity_name": "AbstractFacility",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacility:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FacilityTypeID",
+        "targetEntity": "FacilityType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacilityOperators[]",
+        "targetEntity": "AbstractFacilityOperator.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InitialOperatorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "CurrentOperatorID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "DataSourceOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OperatingEnvironmentID",
+        "targetEntity": "OperatingEnvironment",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "isDeprecated": true,
+        "name": "FacilityNameAliases[]",
+        "targetEntity": "AbstractAliasNames.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacilityStates[]",
+        "targetEntity": "AbstractFacilityState.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacilityEvents[]",
+        "targetEntity": "AbstractFacilityEvent.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "*",
+        "name": "FacilitySpecifications[]",
+        "targetEntity": "AbstractFacilitySpecification.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ],
+    "superseded_by_latest": "AbstractFacility.1.1.0"
   },
   "AbstractFacilityEvent.1.0.0": {
     "dependencies": [],
@@ -571,7 +660,26 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacilityEvent.1.1.0",
+    "superseded_by_latest": "AbstractFacilityEvent.1.1.0"
+  },
+  "AbstractFacilityEvent.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFacilityEvent",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacilityEvent:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FacilityEventTypeID",
+        "targetEntity": "FacilityEventType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "AbstractFacilityEvent.1.1.0"
   },
   "AbstractFacilityOperator.1.0.0": {
     "dependencies": [],
@@ -587,7 +695,26 @@
         "targetGroup": "master-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacilityOperator.1.1.0",
+    "superseded_by_latest": "AbstractFacilityOperator.1.1.0"
+  },
+  "AbstractFacilityOperator.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFacilityOperator",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacilityOperator:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FacilityOperatorOrganisationID",
+        "targetEntity": "Organisation",
+        "targetGroup": "master-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "AbstractFacilityOperator.1.1.0"
   },
   "AbstractFacilitySpecification.1.0.0": {
     "dependencies": [],
@@ -626,7 +753,26 @@
         "targetGroup": "reference-data",
         "type": "relation"
       }
-    ]
+    ],
+    "superseded_by": "AbstractFacilityState.1.1.0",
+    "superseded_by_latest": "AbstractFacilityState.1.1.0"
+  },
+  "AbstractFacilityState.1.1.0": {
+    "dependencies": [],
+    "entity_name": "AbstractFacilityState",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractFacilityState:1.1.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "FacilityStateTypeID",
+        "targetEntity": "FacilityStateType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "AbstractFacilityState.1.1.0"
   },
   "AbstractFacilityVerticalMeasurement.1.0.0": {
     "dependencies": [],
@@ -19213,7 +19359,7 @@
       }
     ],
     "superseded_by": "Well.1.1.0",
-    "superseded_by_latest": "Well.1.1.0"
+    "superseded_by_latest": "Well.1.2.0"
   },
   "Well.1.1.0": {
     "dependencies": [
@@ -19311,7 +19457,106 @@
         "type": "relation"
       }
     ],
-    "superseded_by_latest": "Well.1.1.0"
+    "superseded_by": "Well.1.2.0",
+    "superseded_by_latest": "Well.1.2.0"
+  },
+  "Well.1.2.0": {
+    "dependencies": [
+      "AbstractMaster.1.1.0",
+      "AbstractFacility.1.1.0",
+      "AbstractFacilityVerticalMeasurement.1.0.0"
+    ],
+    "entity_name": "Well",
+    "group": "master-data",
+    "inherited_from": [],
+    "kind": "osdu:wks:master-data--Well:1.2.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractMaster.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractFacility.1.1.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "DefaultVerticalCRSID",
+        "targetEntity": "CoordinateReferenceSystem",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RigID",
+        "targetEntity": "Rig",
+        "targetGroup": "master-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "VerticalMeasurements[].allOf",
+        "targetEntity": "AbstractFacilityVerticalMeasurement.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      },
+      {
+        "cardinality": "1",
+        "name": "InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "BusinessIntentionID",
+        "targetEntity": "WellBusinessIntention",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "RoleID",
+        "targetEntity": "WellRole",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "*",
+        "name": "HistoricalInterests[].InterestTypeID",
+        "targetEntity": "WellInterestType",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "ConditionID",
+        "targetEntity": "WellCondition",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "OutcomeID",
+        "targetEntity": "WellBusinessIntentionOutcome",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "StatusSummaryID",
+        "targetEntity": "WellStatusSummary",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      }
+    ],
+    "superseded_by_latest": "Well.1.2.0"
   },
   "WellActivity.1.0.0": {
     "dependencies": [
@@ -20960,7 +21205,7 @@
   "Wellbore.1.2.0": {
     "dependencies": [
       "AbstractMaster.1.1.0",
-      "AbstractFacility.1.0.0",
+      "AbstractFacility.1.1.0",
       "AbstractFacilityVerticalMeasurement.1.0.0",
       "AbstractWellboreDrillingReason.1.1.0",
       "AbstractSpatialLocation.1.1.0"
@@ -20980,7 +21225,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractFacility.1.0.0",
+        "targetEntity": "AbstractFacility.1.1.0",
         "targetGroup": "abstract",
         "type": "composition"
       },
