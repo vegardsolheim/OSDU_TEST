@@ -34,94 +34,184 @@
         },
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--IsolatedInterval:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--PerforationInterval:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--PerforationJob:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--ReferenceLevel:1.0.0": [
-            "data.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--RockSample:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--Well:1.0.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Well:1.1.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.0.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.1.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
-            "data.VerticalMeasurements[].VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
-            "data.EmbeddedReferenceLevel.VerticalMeasurementPathID"
+            {
+              "Path": "data.EmbeddedReferenceLevel.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID",
-            "data.SeismicReferenceElevation.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID",
-            "data.SeismicReferenceElevation.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementPathID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementPathID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8a31df70.",
-        "CommitDate": "2022-10-17T11:42:59+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -160,29 +250,56 @@
         },
         "UsingKinds": {
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
-            "data.SeismicPickingTypeID",
-            "data.Faults[].SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.Faults[].SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:work-product-component--FaultSystem:1.1.0": [
-            "data.SeismicPickingTypeID",
-            "data.Faults[].SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.Faults[].SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:work-product-component--FaultSystem:1.2.0": [
-            "data.SeismicPickingTypeID",
-            "data.Faults[].SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.Faults[].SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicFault:1.0.0": [
-            "data.SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
-            "data.SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicHorizon:1.1.0": [
-            "data.SeismicPickingTypeID"
+            {
+              "Path": "data.SeismicPickingTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -236,20 +353,251 @@
         },
         "UsingKinds": {
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0": [
-            "data.SeismicMigrationTypeID"
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0": [
-            "data.SeismicMigrationTypeID"
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.2.0": [
-            "data.SeismicMigrationTypeID"
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.3.0": [
-            "data.SeismicMigrationTypeID"
+            {
+              "Path": "data.SeismicMigrationTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AdditiveType",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AdditiveType",
+        "Description": "Reference value upgrade look-up table and usage references for AdditiveType.",
+        "Code": "AdditiveType",
+        "IsComplexUpgrade": true,
+        "LookUp": {
+          "{{NAMESPACE}}:reference-data--AdditiveType:Accelerator:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Accelerator:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Foam:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antifoam:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Gelation:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiGelation:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Settling:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Anti-Settling:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Anti%20Static:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:AntiStatic:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Antifoam:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Antifoam:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Bactericide:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Biocide:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Bond%20Accelerator:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:BondAccelerator:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Bonding%20Agent:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:BondingAgent:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Corrosion%20Inhibitor:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:CorrosionInhibitor:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Defoamer:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Defoamer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Dispenser:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Dispersant:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Dispersant:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Dispersant:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Emulsifier:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Emulsifier:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Expansion:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ExpansiveAdditive:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Extender:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Extender:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Fe%20sequestering:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Chelant:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Flow%20Enhancer:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FlowEnhancer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Fluid%20Loss:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FluidLoss:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Foaming%20Agent:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FoamingAgent:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Formation%20Sealer:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FormationSealer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water%20Ctrl:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FreeWaterControl:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Free%20Water:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FreeWaterControl:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Friction%20Reducing:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:FrictionReducer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Gas%20Migration:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:GasMigration:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Gelling%20Agent:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Gellant:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Light%20Weight:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LightWeight:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Liquid%20Extender:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LiquidExtender:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Lost%20circulation:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:LostCirculation:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Mixing%20Fluid:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:MixingFluid:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Mutual%20Solvent:": {
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveType:MutualSolvent:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Preflush:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Preflush:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Retarder%20Acc:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Retarder:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Retarder:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Retarder:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Scale%20Inhibitor:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ScaleInhibitor:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Spacer:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Spacer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Stabilizer:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Stabilizer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Strength:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Strength:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Surfactant:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Surfactant:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Suspending%20Agent:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:SuspendingAgent:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Thixotropic:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Thixotropic:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Viscosifier:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:Viscosifier:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Water%20sensitive:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:ClayStabilizer:"
+          },
+          "{{NAMESPACE}}:reference-data--AdditiveType:Weighting%20agent:": {
+            "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+            "SupersededBy": "{{NAMESPACE}}:reference-data--AdditiveRole:WeightingAgent:"
+          }
+        },
+        "UsingKinds": {
+          "osdu:wks:master-data--PlannedCementJob:1.0.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ],
+          "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -294,20 +642,32 @@
         },
         "UsingKinds": {
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0": [
-            "data.SeismicWaveTypeID"
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0": [
-            "data.SeismicWaveTypeID"
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.2.0": [
-            "data.SeismicWaveTypeID"
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.3.0": [
-            "data.SeismicWaveTypeID"
+            {
+              "Path": "data.SeismicWaveTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -412,130 +772,256 @@
         },
         "UsingKinds": {
           "osdu:wks:master-data--Coring:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--IsolatedInterval:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--PerforationInterval:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--PerforationJob:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--ReferenceLevel:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--RockSample:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--Well:1.0.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Well:1.1.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--WellPlanningWellbore:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.0.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.1.0": [
-            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--Wellbore:1.1.1": [
-            "data.VerticalMeasurements[].VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurements[].VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--WellboreOpening:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--FaultSystem:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--FaultSystem:1.1.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--FaultSystem:1.2.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--GeoReferencedImage:1.0.0": [
-            "data.EmbeddedReferenceLevel.VerticalMeasurementTypeID"
+            {
+              "Path": "data.EmbeddedReferenceLevel.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--PPFGDataset:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--RockSampleAnalysis:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--RockSampleAnalysis:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicFault:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicHorizon:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicHorizon:1.1.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.1.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.2.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--SeismicTraceData:1.3.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--VelocityModeling:1.0.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--VelocityModeling:1.1.0": [
-            "data.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID",
-            "data.SeismicReferenceElevation.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellLog:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID",
-            "data.SeismicReferenceElevation.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SeismicReferenceElevation.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreIntervalSet:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.2.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreMarkerSet:1.2.1": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.0.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:work-product-component--WellboreTrajectory:1.1.0": [
-            "data.VerticalMeasurement.VerticalMeasurementTypeID"
+            {
+              "Path": "data.VerticalMeasurement.VerticalMeasurementTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 8a31df70.",
-        "CommitDate": "2022-10-17T11:42:59+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -577,19 +1063,34 @@
         },
         "UsingKinds": {
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.0.0": [
-            "data.EnergySourceTypeID"
+            {
+              "Path": "data.EnergySourceTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            }
           ],
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.1.0": [
-            "data.EnergySourceTypeID",
-            "data.SourceConfigurations[].EnergySourceTypeID"
+            {
+              "Path": "data.EnergySourceTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SourceConfigurations[].EnergySourceTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ],
           "osdu:wks:master-data--SeismicAcquisitionSurvey:1.2.0": [
-            "data.EnergySourceTypeID",
-            "data.SourceConfigurations[].EnergySourceTypeID"
+            {
+              "Path": "data.EnergySourceTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:"
+            },
+            {
+              "Path": "data.SourceConfigurations[].EnergySourceTypeID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
       }
     },
     {
@@ -634,14 +1135,55 @@
         },
         "UsingKinds": {
           "osdu:wks:master-data--OperationsReport:1.0.0": [
-            "data.BitRecord[].TypeBit"
+            {
+              "Path": "data.BitRecord[].TypeBit",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ],
           "osdu:wks:master-data--OperationsReport:1.1.0": [
-            "data.BitRecord[].TypeBit"
+            {
+              "Path": "data.BitRecord[].TypeBit",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
           ]
         },
-        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-        "CommitDate": "2022-10-12T16:28:28+02:00"
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+        "CommitDate": "2022-10-23T14:16:16+02:00"
+      }
+    },
+    {
+      "id": "{{NAMESPACE}}:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole",
+      "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
+      "acl": {
+        "owners": [
+          "{{DATA_OWNERS_GROUP}}"
+        ],
+        "viewers": [
+          "{{DATA_VIEWERS_GROUP}}"
+        ]
+      },
+      "legal": {
+        "legaltags": [
+          "{{LEGAL_TAG}}"
+        ],
+        "otherRelevantDataCountries": [
+          "{{ISO_3166_ALPHA_2_CODE}}"
+        ]
+      },
+      "data": {
+        "Name": "AdditiveRole",
+        "Description": "Reference value upgrade look-up table and usage references for AdditiveRole.",
+        "Code": "AdditiveRole",
+        "UsingKinds": {
+          "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+            {
+              "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+              "SearchModeID": "{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:"
+            }
+          ]
+        },
+        "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 09b61b0f.",
+        "CommitDate": "2022-10-23T15:33:59+02:00"
       }
     }
   ]
