@@ -1,0 +1,49 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "RepresentationRole Referenced-by View" <<rectangle>>
+{
+class "<size:16>RepresentationRole</size>" as RepresentationRole <<reference-data>>
+left to right direction
+class "RepresentationRole" <<reference-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "FaultSystem" <<work-product-component>> {
+Faults[].Role
+}
+class "GenericRepresentation" <<work-product-component>> {
+Role
+}
+class "SeismicFault" <<work-product-component>> {
+Role
+}
+class "SeismicHorizon" <<work-product-component>> {
+Role
+}
+}
+"WorkProductComponent" -->  "RepresentationRole" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"RepresentationRole" -right-|>  "AbstractReferenceType"
+}
+@enduml

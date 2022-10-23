@@ -1,0 +1,60 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "VerticalMeasurementSource Referenced-by View" <<rectangle>>
+{
+class "<size:16>VerticalMeasurementSource</size>" as VerticalMeasurementSource <<reference-data>>
+left to right direction
+class "VerticalMeasurementSource" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractFacilityVerticalMeasurement" <<abstract>> {
+Coring  →  VerticalMeasurement.VerticalMeasurementSourceID
+IsolatedInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
+PPFGDataset  →  VerticalMeasurement.VerticalMeasurementSourceID
+PerforationInterval  →  VerticalMeasurement.VerticalMeasurementSourceID
+PerforationJob  →  VerticalMeasurement.VerticalMeasurementSourceID
+RockSample  →  VerticalMeasurement.VerticalMeasurementSourceID
+RockSampleAnalysis  →  VerticalMeasurement.VerticalMeasurementSourceID
+SeismicAcquisitionSurvey  →  VerticalMeasurement.VerticalMeasurementSourceID
+Well  →  VerticalMeasurements[].VerticalMeasurementSourceID
+WellLog  →  SeismicReferenceElevation.VerticalMeasurementSourceID
+WellLog  →  VerticalMeasurement.VerticalMeasurementSourceID
+WellPlanningWellbore  →  VerticalMeasurement.VerticalMeasurementSourceID
+Wellbore  →  VerticalMeasurements[].VerticalMeasurementSourceID
+WellboreIntervalSet  →  VerticalMeasurement.VerticalMeasurementSourceID
+WellboreMarkerSet  →  VerticalMeasurement.VerticalMeasurementSourceID
+WellboreOpening  →  VerticalMeasurement.VerticalMeasurementSourceID
+WellboreTrajectory  →  VerticalMeasurement.VerticalMeasurementSourceID
+}
+abstract "AbstractReferenceLevel" <<abstract>> {
+GeoReferencedImage  →  EmbeddedReferenceLevel.VerticalMeasurementSourceID
+ReferenceLevel  →  VerticalMeasurementSourceID
+}
+}
+"Abstract" -->  "VerticalMeasurementSource" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"VerticalMeasurementSource" -right-|>  "AbstractReferenceType"
+}
+@enduml

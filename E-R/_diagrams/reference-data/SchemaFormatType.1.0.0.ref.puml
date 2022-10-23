@@ -1,0 +1,69 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "SchemaFormatType Referenced-by View" <<rectangle>>
+{
+class "<size:16>SchemaFormatType</size>" as SchemaFormatType <<reference-data>>
+left to right direction
+class "SchemaFormatType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractDataset" <<Abstraction>> {
+ConnectedSource.Generic  →  SchemaFormatTypeID
+ETPDataspace  →  SchemaFormatTypeID
+File.CompressedVectorHeaders  →  SchemaFormatTypeID
+File.Generic  →  SchemaFormatTypeID
+File.GeoJSON  →  SchemaFormatTypeID
+File.Image.JPEG  →  SchemaFormatTypeID
+File.Image.PNG  →  SchemaFormatTypeID
+File.Image.TIFF  →  SchemaFormatTypeID
+File.Image.WorldFile  →  SchemaFormatTypeID
+File.OGC.GeoTIFF  →  SchemaFormatTypeID
+File.WITSML  →  SchemaFormatTypeID
+FileCollection.Bluware.OpenVDS  →  SchemaFormatTypeID
+FileCollection.Esri.Shape  →  SchemaFormatTypeID
+FileCollection.Generic  →  SchemaFormatTypeID
+FileCollection.SEGY  →  SchemaFormatTypeID
+FileCollection.Slb.OpenZGY  →  SchemaFormatTypeID
+}
+}
+package "Manifest Entities" as Manifest <<frame>>
+{
+class "Manifest" <<Manifest>> {
+Datasets[].SchemaFormatTypeID
+}
+}
+package "dataset Entities" as Dataset <<frame>>
+{
+class "GenericDataset" <<dataset>> {
+SchemaFormatTypeID
+}
+}
+"Abstract" -->  "SchemaFormatType" 
+"Manifest" -->  "SchemaFormatType" 
+"Dataset" -->  "SchemaFormatType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"SchemaFormatType" -right-|>  "AbstractReferenceType"
+}
+@enduml

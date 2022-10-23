@@ -1,8 +1,13 @@
 @startuml
+hide methods
+skinparam groupInheritance 2
 skinparam class {
+    ArrowColor Black
+    BorderColor Black
     BackgroundColor<<master-data>> LightSalmon
     BackgroundColor<<work-product-component>> Gold
     BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
     BackgroundColor<<reference-data>> Turquoise
     BackgroundColor<<Abstraction>> LightSkyBlue
     BackgroundColor<<error>> Red
@@ -10,36 +15,22 @@ skinparam class {
     BackgroundColor<<ReferenceType>> LightSkyBlue
     BackgroundColor<<WorkProductComponent>> LightSkyBlue
     BackgroundColor<<Project>> LightSkyBlue
-    BackgroundColor<<Survey>> LightSkyBlue
-    BackgroundColor<<Dataset>> LightSkyBlue
     BackgroundColor<<File>> LightSkyBlue
     BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
     packageStyle rectangle
 }
-package "AbstractDataset.1.0.0 Entity" <<rectangle>>
+package "AbstractDataset Outgoing Relationships View" <<rectangle>>
 {
-abstract class "AbstractDataset" <<abstract>>
-   note top of "AbstractDataset" : Class evaluated\nin this E-R diagram
-   class "EncodingFormatType" <<reference-data>>
-   "AbstractDataset" --> "1" "EncodingFormatType" : "EncodingFormatTypeID"
-   abstract class "AbstractReferenceType" <<abstract>>
-   "EncodingFormatType" *-- "1" "AbstractReferenceType" : "allOf"
-   class "SchemaFormatType" <<reference-data>>
-   "AbstractDataset" --> "1" "SchemaFormatType" : "SchemaFormatTypeID"
-   "SchemaFormatType" *-- "1" "AbstractReferenceType" : "allOf"
+abstract "<size:16>AbstractDataset</size>" as AbstractDataset <<Abstraction>>
+
+class "Reference Data Relationships" <<reference-data>> {
+==
+"data.EncodingFormatTypeID" → EncodingFormatType
+"data.SchemaFormatTypeID" → SchemaFormatType
 }
-package "Legend"  <<rectangle>> #EEEEEE {
-   abstract class "Super Type" <<Abstraction>>
-   class MasterDataEntity <<master-data>>
-   class WorkProductComponent <<work-product-component>>
-   abstract class AbstractEntity <<abstract>>
-   "Super Type" <|-- MasterDataEntity
-   MasterDataEntity *- "1" AbstractEntity : MasterDataEntity\nis composed of one\nAbstractEntity
-   WorkProductComponent *- "*" AbstractEntity : WorkProductComponent\nis composed of many\nAbstractEntities
-   MasterDataEntity "1" <-- WorkProductComponent : Relationship\nto one
-   class UnspecifiedEntity <<any-group-type>>
-   WorkProductComponent --> "*" UnspecifiedEntity: Named relationship\nto many
-   class ReferenceEntity << reference-data >>
-   WorkProductComponent --> "1" ReferenceEntity: Named relationship\nto one
+"AbstractDataset" .up.> "Reference Data Relationships"
 }
 @enduml

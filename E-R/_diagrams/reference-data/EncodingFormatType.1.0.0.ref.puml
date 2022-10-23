@@ -1,0 +1,87 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "EncodingFormatType Referenced-by View" <<rectangle>>
+{
+class "<size:24>EncodingFormatType</size>" as EncodingFormatType <<reference-data>>
+left to right direction
+class "EncodingFormatType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractDataset" <<Abstraction>> {
+ConnectedSource.Generic  →  EncodingFormatTypeID
+ETPDataspace  →  EncodingFormatTypeID
+File.CompressedVectorHeaders  →  EncodingFormatTypeID
+File.Generic  →  EncodingFormatTypeID
+File.GeoJSON  →  EncodingFormatTypeID
+File.Image.JPEG  →  EncodingFormatTypeID
+File.Image.PNG  →  EncodingFormatTypeID
+File.Image.TIFF  →  EncodingFormatTypeID
+File.Image.WorldFile  →  EncodingFormatTypeID
+File.OGC.GeoTIFF  →  EncodingFormatTypeID
+File.WITSML  →  EncodingFormatTypeID
+FileCollection.Bluware.OpenVDS  →  EncodingFormatTypeID
+FileCollection.Esri.Shape  →  EncodingFormatTypeID
+FileCollection.Generic  →  EncodingFormatTypeID
+FileCollection.SEGY  →  EncodingFormatTypeID
+FileCollection.Slb.OpenZGY  →  EncodingFormatTypeID
+}
+abstract "AbstractFile" <<Abstraction>> {
+File.CompressedVectorHeaders  →  FileSourceInfo.EncodingFormatTypeID
+File.Generic  →  FileSourceInfo.EncodingFormatTypeID
+File.GeoJSON  →  FileSourceInfo.EncodingFormatTypeID
+File.Image.JPEG  →  FileSourceInfo.EncodingFormatTypeID
+File.Image.PNG  →  FileSourceInfo.EncodingFormatTypeID
+File.Image.TIFF  →  FileSourceInfo.EncodingFormatTypeID
+File.Image.WorldFile  →  FileSourceInfo.EncodingFormatTypeID
+File.OGC.GeoTIFF  →  FileSourceInfo.EncodingFormatTypeID
+File.WITSML  →  FileSourceInfo.EncodingFormatTypeID
+}
+abstract "AbstractFileCollection" <<Abstraction>> {
+FileCollection.Bluware.OpenVDS  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.Esri.Shape  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.Generic  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.SEGY  →  FileSourceInfos[].EncodingFormatTypeID
+FileCollection.Slb.OpenZGY  →  FileSourceInfos[].EncodingFormatTypeID
+}
+}
+package "Manifest Entities" as Manifest <<frame>>
+{
+class "Manifest" <<Manifest>> {
+Datasets[].EncodingFormatTypeID
+}
+}
+package "dataset Entities" as Dataset <<frame>>
+{
+class "GenericDataset" <<dataset>> {
+EncodingFormatTypeID
+}
+}
+"Abstract" -->  "EncodingFormatType" 
+"Manifest" -->  "EncodingFormatType" 
+"Dataset" -->  "EncodingFormatType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"EncodingFormatType" -right-|>  "AbstractReferenceType"
+}
+@enduml

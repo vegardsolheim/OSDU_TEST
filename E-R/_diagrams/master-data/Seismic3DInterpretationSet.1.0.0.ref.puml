@@ -1,0 +1,45 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "Seismic3DInterpretationSet Referenced-by View" <<rectangle>>
+{
+class "<size:16>Seismic3DInterpretationSet</size>" as Seismic3DInterpretationSet <<master-data>>
+left to right direction
+class "Seismic3DInterpretationSet" <<master-data>>
+package "work-product-component Entities" as WorkProductComponent <<frame>>
+{
+class "SeismicHorizon" <<work-product-component>> {
+Seismic3DInterpretationSetID
+}
+class "SeismicTraceData" <<work-product-component>> {
+Preferred3DInterpretationSetID
+}
+}
+"WorkProductComponent" -->  "Seismic3DInterpretationSet" 
+abstract "AbstractMaster" <<Abstraction>>
+"Seismic3DInterpretationSet" -right-|>  "AbstractMaster"
+abstract "AbstractProject" <<Abstraction>>
+"Seismic3DInterpretationSet" -right-|>  "AbstractProject"
+}
+@enduml

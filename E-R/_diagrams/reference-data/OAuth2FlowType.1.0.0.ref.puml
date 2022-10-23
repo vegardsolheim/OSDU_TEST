@@ -1,0 +1,40 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "OAuth2FlowType Referenced-by View" <<rectangle>>
+{
+class "<size:16>OAuth2FlowType</size>" as OAuth2FlowType <<reference-data>>
+left to right direction
+class "OAuth2FlowType" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "ConnectedSourceRegistryEntry" <<master-data>> {
+SecuritySchemes[].FlowTypeID
+}
+}
+"MasterData" -->  "OAuth2FlowType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"OAuth2FlowType" -right-|>  "AbstractReferenceType"
+}
+@enduml

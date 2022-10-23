@@ -1,0 +1,51 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "ProjectStateType Referenced-by View" <<rectangle>>
+{
+class "<size:16>ProjectStateType</size>" as ProjectStateType <<reference-data>>
+left to right direction
+class "ProjectStateType" <<reference-data>>
+package "abstract Entities" as Abstract <<frame>>
+{
+abstract "AbstractProject" <<Abstraction>> {
+ActivityPlan  →  ProjectStates[].ProjectStateTypeID
+BHARun  →  ProjectStates[].ProjectStateTypeID
+EvaluationPlan  →  ProjectStates[].ProjectStateTypeID
+RigUtilization  →  ProjectStates[].ProjectStateTypeID
+Seismic2DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
+Seismic3DInterpretationSet  →  ProjectStates[].ProjectStateTypeID
+SeismicAcquisitionSurvey  →  ProjectStates[].ProjectStateTypeID
+SeismicProcessingProject  →  ProjectStates[].ProjectStateTypeID
+SurveyProgram  →  ProjectStates[].ProjectStateTypeID
+WellActivity  →  ProjectStates[].ProjectStateTypeID
+WellActivityProgram  →  ProjectStates[].ProjectStateTypeID
+WellBarrierElementTest  →  ProjectStates[].ProjectStateTypeID
+}
+}
+"Abstract" -->  "ProjectStateType" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"ProjectStateType" -right-|>  "AbstractReferenceType"
+}
+@enduml

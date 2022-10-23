@@ -1,0 +1,47 @@
+@startuml
+hide methods
+skinparam groupInheritance 2
+skinparam class {
+    ArrowColor Black
+    BorderColor Black
+    BackgroundColor<<master-data>> LightSalmon
+    BackgroundColor<<work-product-component>> Gold
+    BackgroundColor<<abstract>> LightSteelBlue
+    BackgroundColor<<dataset>> Ivory
+    BackgroundColor<<reference-data>> Turquoise
+    BackgroundColor<<Abstraction>> LightSkyBlue
+    BackgroundColor<<error>> Red
+    BackgroundColor<<Activity>> LightSkyBlue
+    BackgroundColor<<ReferenceType>> LightSkyBlue
+    BackgroundColor<<WorkProductComponent>> LightSkyBlue
+    BackgroundColor<<Project>> LightSkyBlue
+    BackgroundColor<<File>> LightSkyBlue
+    BackgroundColor<<FileCollection>> LightSkyBlue
+    BackgroundColor<<MasterData>> LightSkyBlue
+    BackgroundColor<<nested array>> WhiteSmoke
+    BackgroundColor<<nested>> WhiteSmoke
+    packageStyle rectangle
+}
+package "RiskConsequenceCategory Referenced-by View" <<rectangle>>
+{
+class "<size:16>RiskConsequenceCategory</size>" as RiskConsequenceCategory <<reference-data>>
+left to right direction
+class "RiskConsequenceCategory" <<reference-data>>
+package "master-data Entities" as MasterData <<frame>>
+{
+class "Risk" <<master-data>> {
+ConsequenceCategoryID
+}
+}
+package "reference-data Entities" as ReferenceData <<frame>>
+{
+class "RiskConsequenceSubCategory" <<reference-data>> {
+RiskConsequenceCategoryID
+}
+}
+"MasterData" -->  "RiskConsequenceCategory" 
+"ReferenceData" -->  "RiskConsequenceCategory" 
+abstract "AbstractReferenceType" <<Abstraction>>
+"RiskConsequenceCategory" -right-|>  "AbstractReferenceType"
+}
+@enduml
