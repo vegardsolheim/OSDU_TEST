@@ -5,11 +5,18 @@
   "osdu:wks:master-data--ActivityPlan:1.1.0": [
     "osdu:wks:master-data--ActivityPlan:1.0.0"
   ],
+  "osdu:wks:reference-data--AdditiveType:1.0.1": [
+    "osdu:wks:reference-data--AdditiveType:1.0.0"
+  ],
   "osdu:wks:reference-data--BitType:1.0.1": [
     "osdu:wks:reference-data--BitType:1.0.0"
   ],
   "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0": [
     "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0"
+  ],
+  "osdu:wks:master-data--ConnectedSourceDataJob:1.2.0": [
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.0.0",
+    "osdu:wks:master-data--ConnectedSourceDataJob:1.1.0"
   ],
   "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.1.0": [
     "osdu:wks:master-data--ConnectedSourceRegistryEntry:1.0.0"
@@ -44,6 +51,9 @@
   ],
   "osdu:wks:master-data--Organisation:1.1.0": [
     "osdu:wks:master-data--Organisation:1.0.0"
+  ],
+  "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+    "osdu:wks:master-data--PlannedCementJob:1.0.0"
   ],
   "osdu:wks:reference-data--QualityDataRule:1.1.0": [
     "osdu:wks:reference-data--QualityDataRule:1.0.0"
