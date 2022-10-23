@@ -124,6 +124,7 @@ Generic reference object containing the universal properties of reference data, 
 | Included by | [DataRulePurposeType.1.0.0](../reference-data/DataRulePurposeType.1.0.0.md) | allOf | one |  |
 | Included by | [DepositionGeometryType.1.0.0](../reference-data/DepositionGeometryType.1.0.0.md) | allOf | one |  |
 | Included by | [DimensionType.1.0.0](../reference-data/DimensionType.1.0.0.md) | allOf | one |  |
+| Included by | [DiscoverabilityBySearch.1.0.0](../reference-data/DiscoverabilityBySearch.1.0.0.md) | allOf | one |  |
 | Included by | [DiscretisationSchemeType.1.0.0](../reference-data/DiscretisationSchemeType.1.0.0.md) | allOf | one |  |
 | Included by | [DocumentType.1.0.0](../reference-data/DocumentType.1.0.0.md) | allOf | one |  |
 | Included by | [DomainType.1.0.0](../reference-data/DomainType.1.0.0.md) | allOf | one |  |

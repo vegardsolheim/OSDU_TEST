@@ -467,6 +467,10 @@ Quick Navigation:  [4](#4) [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#
 * **Dimension Type**<br>
   (OSDU entity type **DimensionType** in group-type reference-data) Description: _Geometry along which a velocity model is defined, such as line (could be checkshot), surface, volume, time series (for 4D/time lapse). Ex. 1D, 2D, 3D, 1D_TL, 2D_TL, and 3D_TL._<br>
     &rarr; _OSDU types/schemas:_ [reference-data--DimensionType](../../E-R/reference-data/DimensionType.1.0.0.md)
+<a name="Discoverability-By-Search"></a>
+* **Discoverability By Search**<br>
+  (OSDU entity type **DiscoverabilityBySearch** in group-type reference-data) Description: _The enumeration of different levels of query discoverability from simple queries, flattened array queries, nested array queries or no discoverability at all (no-indexed arrays of objects)._<br>
+    &rarr; _OSDU types/schemas:_ [reference-data--DiscoverabilityBySearch](../../E-R/reference-data/DiscoverabilityBySearch.1.0.0.md)
 <a name="Discretisation-Scheme-Type"></a>
 * **Discretisation Scheme Type**<br>
   (OSDU entity type **DiscretisationSchemeType** in group-type reference-data) Description: _Describes geometrically where in a discretised cell representation of a velocity number field the value applies, such as vertex, cell center, average across cell._<br>

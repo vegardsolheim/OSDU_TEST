@@ -1,9 +1,9 @@
 {
   "x-osdu-review-status": "Pending",
-  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractDictionaryLookUp.1.0.0.json",
+  "$id": "https://schema.osdu.opengroup.org/json/abstract/AbstractReferenceValueUpgrade.1.0.0.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "AbstractDictionaryLookUp",
-  "description": "Schema for reference-value migration look-up tables.",
+  "title": "AbstractReferenceValueUpgrade",
+  "description": "Schema for reference-value upgrade usages and value look-up tables.",
   "type": "object",
   "properties": {
     "UsingKinds": {
@@ -15,7 +15,22 @@
           "description": "The property name, which refers to the reference-data type in the schema kind represented by the key",
           "additionalProperties": false,
           "items": {
-            "type": "string"
+            "type": "object",
+            "title": "Using Property",
+            "description": "The a data structure pairing the full path of the property name, which is used to refer to the reference value type in question and the search specification.",
+            "properties": {
+              "Path": {
+                "type": "string",
+                "title": "Path",
+                "description": "The complete path to the property name, which refers to the reference-data type in the schema kind represented by the key of his array."
+              },
+              "SearchModeID": {
+                "type": "string",
+                "title": "Search Mode ID",
+                "description": "This property defines the discoverability of the property in the data structure, which is important for array elements. Depending on the x-osdu-indexing declaration of the array, the property may be queries nested, flattened or not at all. Properties outside of nested structures will always be searchable.",
+                "pattern": "^[\\w\\-\\.]+:reference-data\\-\\-DiscoverabilityBySearch:[\\w\\-\\.\\:\\%]+:[0-9]*$"
+              }
+            }
           }
         }
       },
@@ -24,10 +39,16 @@
       "description": "Dictionary {kind: using property name} listing comprehensive usages in OSDU schemas.",
       "example": {
         "osdu:wks:master-data--OperationsReport:1.0.0": [
-          "data.BitRecord[].TypeBit"
+          {
+            "Path": "data.BitRecord[].TypeBit",
+            "SearchModeID": "namespace:reference-data--DiscoverabilityBySearch:None:"
+          }
         ],
         "osdu:wks:master-data--OperationsReport:1.1.0": [
-          "data.BitRecord[].TypeBit"
+          {
+            "Path": "data.BitRecord[].TypeBit",
+            "SearchModeID": "namespace:reference-data--DiscoverabilityBySearch:None:"
+          }
         ]
       }
     },
@@ -63,18 +84,18 @@
       "title": "Reference Value Translation Dictionary",
       "description": "The translation dictionary key/value pairs: old reference-data value = key, superseded reference value = value.",
       "example": {
-        "{{NAMESPACE}}:reference-data--BitType:diamond%20core:": {
-          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Core:",
+        "namespace:reference-data--BitType:diamond%20core:": {
+          "SupersededBy": "namespace:reference-data--BitType:Core:",
           "MigrateToKind": "osdu:wks:reference-data--BitType:1"
         },
-        "{{NAMESPACE}}:reference-data--BitType:insert%20roller%20cone:": {
-          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        "namespace:reference-data--BitType:insert%20roller%20cone:": {
+          "SupersededBy": "namespace:reference-data--BitType:RollerCone:"
         },
-        "{{NAMESPACE}}:reference-data--BitType:roller%20cone:": {
-          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:RollerCone:"
+        "namespace:reference-data--BitType:roller%20cone:": {
+          "SupersededBy": "namespace:reference-data--BitType:RollerCone:"
         },
-        "{{NAMESPACE}}:reference-data--BitType:unknown:": {
-          "SupersededBy": "{{NAMESPACE}}:reference-data--BitType:Unknown:"
+        "namespace:reference-data--BitType:unknown:": {
+          "SupersededBy": "namespace:reference-data--BitType:Unknown:"
         }
       }
     },

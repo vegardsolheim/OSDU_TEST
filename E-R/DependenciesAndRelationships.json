@@ -448,22 +448,6 @@
       }
     ]
   },
-  "AbstractDictionaryLookUp.1.0.0": {
-    "dependencies": [],
-    "entity_name": "AbstractDictionaryLookUp",
-    "group": "abstract",
-    "inherited_from": [],
-    "kind": "osdu:wks:AbstractDictionaryLookUp:1.0.0",
-    "relations": [
-      {
-        "cardinality": "1",
-        "name": "SupersededBy",
-        "targetEntity": "AnyObject",
-        "targetGroup": "reference-data",
-        "type": "relation"
-      }
-    ]
-  },
   "AbstractFacet.1.0.0": {
     "dependencies": [],
     "entity_name": "AbstractFacet",
@@ -1596,6 +1580,29 @@
         "targetEntity": "AbstractAliasNames.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
+      }
+    ]
+  },
+  "AbstractReferenceValueUpgrade.1.0.0": {
+    "dependencies": [],
+    "entity_name": "AbstractReferenceValueUpgrade",
+    "group": "abstract",
+    "inherited_from": [],
+    "kind": "osdu:wks:AbstractReferenceValueUpgrade:1.0.0",
+    "relations": [
+      {
+        "cardinality": "*",
+        "name": "^[\\w\\-\\.]+:[\\w\\-\\.]+:[\\w\\-\\.]+:[0-9]+.[0-9]+.[0-9]+$[].SearchModeID",
+        "targetEntity": "DiscoverabilityBySearch",
+        "targetGroup": "reference-data",
+        "type": "relation"
+      },
+      {
+        "cardinality": "1",
+        "name": "SupersededBy",
+        "targetEntity": "AnyObject",
+        "targetGroup": "reference-data",
+        "type": "relation"
       }
     ]
   },
@@ -5121,6 +5128,29 @@
       }
     ],
     "kind": "osdu:wks:reference-data--DimensionType:1.0.0",
+    "relations": [
+      {
+        "cardinality": "1",
+        "name": "allOf",
+        "targetEntity": "AbstractReferenceType.1.0.0",
+        "targetGroup": "abstract",
+        "type": "composition"
+      }
+    ]
+  },
+  "DiscoverabilityBySearch.1.0.0": {
+    "dependencies": [
+      "AbstractReferenceType.1.0.0"
+    ],
+    "entity_name": "DiscoverabilityBySearch",
+    "group": "reference-data",
+    "inherited_from": [
+      {
+        "kind": "osdu:wks:AbstractReferenceType:1.0.0",
+        "name": "ReferenceType"
+      }
+    ],
+    "kind": "osdu:wks:reference-data--DiscoverabilityBySearch:1.0.0",
     "relations": [
       {
         "cardinality": "1",
@@ -12640,7 +12670,7 @@
   "ReferenceValueUpgradeLookUp.1.0.0": {
     "dependencies": [
       "AbstractReferenceType.1.0.0",
-      "AbstractDictionaryLookUp.1.0.0"
+      "AbstractReferenceValueUpgrade.1.0.0"
     ],
     "entity_name": "ReferenceValueUpgradeLookUp",
     "group": "reference-data",
@@ -12662,7 +12692,7 @@
       {
         "cardinality": "1",
         "name": "allOf",
-        "targetEntity": "AbstractDictionaryLookUp.1.0.0",
+        "targetEntity": "AbstractReferenceValueUpgrade.1.0.0",
         "targetGroup": "abstract",
         "type": "composition"
       }
