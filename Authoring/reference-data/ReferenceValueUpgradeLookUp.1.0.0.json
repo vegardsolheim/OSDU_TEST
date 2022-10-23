@@ -24,7 +24,7 @@
       "$ref": "../abstract/AbstractReferenceType.1.0.0.json"
     },
     {
-      "$ref": "../abstract/AbstractDictionaryLookUp.1.0.0.json"
+      "$ref": "../abstract/AbstractReferenceValueUpgrade.1.0.0.json"
     },
     {
       "type": "object",

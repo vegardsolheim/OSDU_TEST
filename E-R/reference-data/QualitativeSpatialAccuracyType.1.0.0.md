@@ -109,7 +109,7 @@ The level of confidence that the spatial feature is correctly located.
 
 |Usage Kind|Target Entity|Target Property|Cardinality|Note|
 |-----|-----|-----|-----|-----|
-| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractDictionaryLookUp.1.0.0.md) | SupersededBy | one | Untyped relationship |
+| Referred to by | [AbstractDictionaryLookUp.1.0.0](../abstract/AbstractReferenceValueUpgrade.1.0.0.md) | SupersededBy | one | Untyped relationship |
 | Referred to by | [AbstractSpatialLocation.1.0.0](../abstract/AbstractSpatialLocation.1.0.0.md) | QualitativeSpatialAccuracyTypeID | one |  |
 | Referred to by | [AbstractSpatialLocation.1.1.0](../abstract/AbstractSpatialLocation.1.1.0.md) | QualitativeSpatialAccuracyTypeID | one |  |
 | Referred to by | [GenericImage.1.0.0](../work-product-component/GenericImage.1.0.0.md) | AssociatedObjectID | one | Untyped relationship |

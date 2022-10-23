@@ -7,9 +7,9 @@
 Schema for reference-value migration look-up tables.
 * Source `kind` (`x-osdu-schema-source`): `osdu:wks:AbstractDictionaryLookUp:1.0.0`
 * Schema status: DEVELOPMENT
-* Link to &rarr; [Proposal workbook AbstractDictionaryLookUp.1.0.0.xlsx](../../Proposals/abstract/AbstractDictionaryLookUp.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
-* Link to &rarr; [Authoring Schema AbstractDictionaryLookUp.1.0.0.json](../../Authoring/abstract/AbstractDictionaryLookUp.1.0.0.json)
-* Link to &rarr; [Generated Schema AbstractDictionaryLookUp.1.0.0.json](../../Generated/abstract/AbstractDictionaryLookUp.1.0.0.json)
+* Link to &rarr; [Proposal workbook AbstractDictionaryLookUp.1.0.0.xlsx](../../Proposals/abstract/AbstractReferenceValueUpgrade.1.0.0.xlsx) — (the link is only navigable in the Member GitLab)
+* Link to &rarr; [Authoring Schema AbstractDictionaryLookUp.1.0.0.json](../../Authoring/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
+* Link to &rarr; [Generated Schema AbstractDictionaryLookUp.1.0.0.json](../../Generated/abstract/AbstractReferenceValueUpgrade.1.0.0.json)
 * Link to &rarr; [Community Schema Registration Resource AbstractDictionaryLookUp.1.0.0.json](https://community.opengroup.org/osdu/data/data-definitions/-/tree/master/SchemaRegistrationResources/shared-schemas/osdu//abstract/AbstractDictionaryLookUp.1.0.0.json)
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
