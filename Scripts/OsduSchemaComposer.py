@@ -1147,9 +1147,8 @@ class OsduSchemaComposer(object):
                     last_count = int(cumulative)
                     Progress.increment_schemas()
                 related_types = self.__get_reference_value_relations(key)
-                if key in self.depend_on_all_reference_data:
-                    if key not in n_done:
-                        continue  # we add this later at the end
+                if key in self.depend_on_all_reference_data and key not in n_done:
+                    continue  # we add this later at the end
                 for dep in related_types:
                     if (
                             dep not in ref_value_types[:i]
@@ -1203,14 +1202,13 @@ class OsduSchemaComposer(object):
                 return
             self.__related_types(dep, related_ones, visited)
         else:
-            if target == Constants.ANY_OBJECT:
-                if self.__current_ref_type not in self.depend_on_all_reference_data:
-                    self.depend_on_all_reference_data.append(self.__current_ref_type)
-                    return
+            if target == Constants.ANY_OBJECT and self.__current_ref_type not in self.depend_on_all_reference_data:
+                self.depend_on_all_reference_data.append(self.__current_ref_type)
+                return
             for fn, dep in self.entity_dependencies.items():
                 en = Constants.entity_name_from_entity_version(fn)
                 if en == target and dep.get('group', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
-                        dep.get('superseded_by', fn) == fn:  # only use the latest semantic version
+                            dep.get('superseded_by', fn) == fn:  # only use the latest semantic version
                     if fn not in related_ones:
                         related_ones.insert(0, fn)
                     else:

@@ -9,6 +9,7 @@ from Scripts.Logger import FatalOsduComposerException
 from Scripts.SemanticVersionComparison import SemanticVersionComparison
 from Scripts.ReferenceValueProposalWorkbook import ReferenceValueProposalWorkbook
 from Scripts.ReferenceValueRepoScanner import ReferenceValueRepoScanner
+from Scripts.IndexerHintsReport import IndexerHintsReport
 
 
 class VersionComparator(object):
@@ -231,6 +232,13 @@ class SchemaUpgradeConfiguration(object):
 
 
 class ReferenceValueUsage(object):
+    __MODES = {'simple': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QuerySimple:',
+               'nested': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryNested:',
+               'flattened': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:QueryFlattened:',
+               'object': '{{NAMESPACE}}:reference-data--DiscoverabilityBySearch:None:'}
+    PATH = 'Path'
+    MODE = 'SearchModeID'
+
     def __init__(self, path: str):
         self.__dependencies = EntityDependencies().ENTITY_DEPENDENCIES
         reference_data_types = self.__find_reference_data_types()
@@ -255,10 +263,10 @@ class ReferenceValueUsage(object):
         result = {}
         for reference_data_type in reference_data_types:
             all_references = {}
-            result[reference_data_type] = self.__find_all_usages(reference_data_type, all_references, 'data')
+            result[reference_data_type] = self.__find_all_usages(reference_data_type, 'data', all_references)
         return result
 
-    def __find_all_usages(self, reference_data_type: str, all_references: dict, prefix: str) -> dict:
+    def __find_all_usages(self, reference_data_type: str, prefix: str, all_references: dict) -> dict:
         for entity_version, dep in self.__dependencies.items():
             if dep.get(EntityDependencies.ENTITY_GROUP, '') == Constants.ABSTRACT:
                 continue
@@ -275,15 +283,24 @@ class ReferenceValueUsage(object):
                 if typ == 'relation' and \
                         relation.get('targetGroup', '') == Constants.REFERENCE_DATA_GROUP_TYPE and \
                         relation.get('targetEntity', '') == reference_data_type and kind and name:
-                    usages = all_references.get(kind, [])
-                    value = self.__composite_name(prefix, name)
-                    if value not in usages:
-                        usages.append(value)
-                    all_references[kind] = usages
+                    self.__augment_usages(kind, name, prefix, all_references)
                 elif typ == 'composition':
                     n_prefix = self.__composite_name(prefix, name)
-                    self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix, relation,
-                                                            all_references)
+                    self.__recursive_find_composition_usage(kind, reference_data_type, n_prefix,
+                                                            relation, all_references)
+
+    def __augment_usages(self, kind: str, name: str, prefix: str, all_references: dict):
+        value = self.__composite_name(prefix, name)
+        mode = self.__MODES.get(IndexerHintsReport.get_indexing_mode(kind, value), self.__MODES['object'])
+        usages = all_references.get(kind, [])
+        found = False
+        for usage in usages:
+            found = usage.get(self.PATH) == value and usage.get(self.MODE) == mode
+            if found:
+                break
+        if not found:
+            usages.append({self.PATH: value, self.MODE: mode})
+        all_references[kind] = usages
 
     @staticmethod
     def __composite_name(prefix: str, name: str) -> str:
@@ -406,5 +423,6 @@ class SchemaUpgradeReferenceCatalog(object):
 
 
 if __name__ == '__main__':
+    ReferenceValueUsage(SchemaUpgradeConfiguration.REF_USAGE_FILE)
     SchemaUpgradeReferenceCatalog()
     SchemaUpgradeConfiguration().save()
