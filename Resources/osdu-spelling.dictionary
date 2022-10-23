@@ -509,6 +509,8 @@ antennna
 anticline
 antifoam
 antillean
+antisludging
+antistatic
 antu
 aoa
 aob
@@ -1236,6 +1238,7 @@ bimodal
 binning
 binset
 biochronozone
+biocide
 biostrat
 biostratigraphic
 biostratigraphy
@@ -1575,6 +1578,7 @@ castpulsewidth
 castt
 castv
 caswgt
+cationic
 cations
 catn
 catr
@@ -1977,6 +1981,7 @@ chcu
 chdp
 checkshot
 checksum
+chelant
 chemostratigraphic
 chert
 chf
@@ -2523,6 +2528,7 @@ crossconveyed
 crosscorrelation
 crossflow
 crossline
+crosslinker
 crossplot
 crossvariance
 crpm
@@ -3070,6 +3076,7 @@ demobilisation
 demobilise
 demobilising
 demodulation
+demulsifier
 demultiple
 demultiplex
 demx
@@ -4141,6 +4148,7 @@ emwt
 enar
 enc
 enca
+encap
 encr
 energistics
 energyml
@@ -5405,6 +5413,7 @@ gdts
 gdv
 gelasian
 gelation
+gellant
 genv
 geobiology
 geobody
@@ -6509,6 +6518,7 @@ igt
 igun
 ihpg
 ihs
+ihsmarkit
 iht
 ihv
 ihy
@@ -6586,6 +6596,7 @@ imlm
 imln
 imls
 imlx
+immiscible
 imon
 imotor
 impedence
@@ -8836,8 +8847,11 @@ noiser
 noiz
 nolte
 nomthk
+nonemulsified
+nonemulsifier
 nonhydrocarbon
 noninvaded
+nonionic
 nonmagnetic
 nonwell
 norbutane
@@ -9061,6 +9075,7 @@ odensity
 odfw
 odmdlcol
 odmdlmeth
+odorizer
 odrat
 odri
 odrpm
@@ -11325,6 +11340,7 @@ recx
 recy
 redeposition
 reducehyd
+reducers
 refc
 refcd
 refcu
@@ -13023,6 +13039,7 @@ slsu
 slt
 slti
 sltm
+slurries
 slv
 slwrate
 sm
@@ -13677,6 +13694,7 @@ subtended
 subtends
 sueb
 suiw
+sulfonic
 sumrecsrc
 supercompress
 supercompressibility
@@ -16078,4 +16096,5 @@ zł
 ₸
 ₹
 ∆p
+−oh
 ﷼
