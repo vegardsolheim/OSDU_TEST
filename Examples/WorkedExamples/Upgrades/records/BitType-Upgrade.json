@@ -3,19 +3,20 @@
   "kind": "osdu:wks:reference-data--ReferenceValueUpgradeLookUp:1.0.0",
   "acl": {
     "owners": [
-      "{{DATA_OWNERS_GROUP}}"
+      "someone@company.com"
     ],
     "viewers": [
-      "{{DATA_VIEWERS_GROUP}}"
+      "someone@company.com"
     ]
   },
   "legal": {
     "legaltags": [
-      "{{LEGAL_TAG}}"
+      "Example legaltags"
     ],
     "otherRelevantDataCountries": [
-      "{{ISO_3166_ALPHA_2_CODE}}"
-    ]
+      "US"
+    ],
+    "status": "compliant"
   },
   "data": {
     "Name": "BitType",
@@ -40,13 +41,19 @@
     },
     "UsingKinds": {
       "osdu:wks:master-data--OperationsReport:1.0.0": [
-        "data.BitRecord[].TypeBit"
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
       ],
       "osdu:wks:master-data--OperationsReport:1.1.0": [
-        "data.BitRecord[].TypeBit"
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
       ]
     },
-    "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 158b70ae.",
-    "CommitDate": "2022-10-12T16:28:28+02:00"
+    "Source": "Workbook Authoring/ReferenceValueUpgradeLookUp.1.0.0.xlsx; commit SHA 1c5eb8a5.",
+    "CommitDate": "2022-10-23T14:16:16+02:00"
   }
 }

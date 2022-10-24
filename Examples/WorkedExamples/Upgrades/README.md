@@ -235,10 +235,16 @@ indicates usage in arrays.
   "data": {
     "UsingKinds": {
       "osdu:wks:master-data--OperationsReport:1.0.0": [
-        "data.BitRecord[].TypeBit"
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
       ],
       "osdu:wks:master-data--OperationsReport:1.1.0": [
-        "data.BitRecord[].TypeBit"
+        {
+          "Path": "data.BitRecord[].TypeBit",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
       ]
     }
   }
@@ -257,4 +263,175 @@ of potential usages. In this case the usage is limited to one single entity, `Op
 
 ### Complex Reference Value Upgrade
 
-Waiting for the AdditiveType/AdditiveRole split by PPDM.
+A complex reference value update is required when, for example, a reference value list is normalized and split into
+multiple lists or deprecated and renamed to another reference value list. Such cases carry a flag
+`"IsComplexUpgrade": true`. Both cases are exercised by PPDM revisions:
+1. Reference list normalization: AdditiveType reworked to AdditiveType and AdditiveRole
+2. Deprecation of DrillingReasonType to LaheeClass.
+
+The following section uses the use case 1 as example. The second use case works exactly the same way.
+
+Here is the sequence of actions given a request to update/translate the reference values for AdditiveType:
+
+#### 1. Search ReferenceValueUpgradeLookUp
+
+Search for a ReferenceValueUpgradeLookUp record containing the upgrade instructions for AdditiveType. Such a record
+will have the `"id": "partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveType"`.
+
+[Back to TOC](#TOC)
+
+---
+
+#### 2. Inspect `UsingKinds`
+
+The record is then checked for the `UsingKinds`. This section identifies the potential locations where value
+designated for upgrade are found.
+
+<details>
+
+<summary>Reference Value Usage of <code>AdditiveType</code> in <code>data.UsingKinds</code>.</summary>
+
+<OsduImportJSON>[Reference Value Usage, AdditiveType](./records/AdditiveType-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.0.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ],
+      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+`UsingKinds` is a dictionary (key: value pairs) where the kinds containing AdditiveType references are listed as keys,
+the values identify the cumulative `Path` to the property holding the AdditiveType value and a `SearchModeID`. In the
+example, the using kinds are two versions of `PlannedCementJob`. The `Path` is the same for both because the property
+was part of the initial schema definition. The `[]` symbol denotes usage in arrays. In such cases it becomes critical 
+to inspect the `SearchModeID`. There are four different possible values:
+
+| `id`                                                                | Name            | Description                                                                                                                                                                                                                               |
+|---------------------------------------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--DiscoverabilityBySearch:None           | None            | The property in context is located in an object inside an array, which is not indexed, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#default-1.                   |
+| partition-id:reference-data--DiscoverabilityBySearch:QueryFlattened | Query Flattened | The property in context is located in an object inside an array, which is indexed as flattened', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#flattened-queries. |
+| partition-id:reference-data--DiscoverabilityBySearch:QueryNested    | Query Nested    | The property in context is located in an object inside an array, which is indexed as 'nested', see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/ArrayOfObjects.md#nested-queries.      |
+| partition-id:reference-data--DiscoverabilityBySearch:QuerySimple    | Query Simple    | The property in context is not part of an array of objects and is discoverable via simple queries, see https://community.opengroup.org/osdu/platform/system/search-service/-/blob/master/docs/tutorial/SearchService.md#text-queries.     |
+
+In the AdditiveType example, `SearchModeID` is set to `partition-id:reference-data--DiscoverabilityBySearch:None:`,
+which means the values to be treated cannot be found via Search at all. The upgrade must crawl through all records of
+kind `osdu:wks:master-data--PlannedCementJob:1.0.0` and `osdu:wks:master-data--PlannedCementJob:1.1.0` and check whether
+a value in the cumulative path and nested arrays
+of `data.CementStages[].CementingFluid.CementAdditives[].AdditiveTypeID` exists.
+
+Any upgrade specifications with `DiscoverabilityBySearch` not equal `None` will allow for direct queries instead of
+crawling though all records.
+
+[Back to TOC](#TOC)
+
+---
+
+#### 3. What to Change
+
+The `data.LookUp` dictionary describes what needs to be upgraded. The AdditiveType example has example for simple value
+swap and complex replacements. The entire LookUp dictionary has to be iterated through, key by key, in order to check
+whether any of the values needs to be replaced anr transformed.
+
+##### 3.1 Simple Swap
+
+<details>
+
+<summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, simple swap.</summary>
+
+<OsduImportJSON>[Reference Value LookUp, AdditiveType, simple swap, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Mutual%20Solvent:)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LookUp": {
+      "partition-id:reference-data--AdditiveType:Mutual%20Solvent:": {
+        "SupersededBy": "partition-id:reference-data--AdditiveType:MutualSolvent:"
+      }
+    }
+  }
+}
+```
+</details>
+
+##### 3.2 Complex Reassignment
+
+<details>
+
+<summary>Reference Value LookUp of <code>AdditiveType</code> in <code>data.LookUp</code>, Complex Reassignment.</summary>
+
+<OsduImportJSON>[Reference Value LookUp, AdditiveType, complex reassignment, full record](./records/AdditiveType-Upgrade.json#only.data.LookUp.partition-id:reference-data--AdditiveType:Corrosion%20Inhibitor:)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "LookUp": {
+      "partition-id:reference-data--AdditiveType:Corrosion%20Inhibitor:": {
+        "MigrateToKind": "osdu:wks:reference-data--AdditiveRole:",
+        "SupersededBy": "partition-id:reference-data--AdditiveRole:CorrosionInhibitor:"
+      }
+    }
+  }
+}
+```
+</details>
+
+In this case `MigrateToKind` marks the reference-data kind, wto which this value needs to be transformed.
+The `SupersededBy` denotes the value the `AdditiveType:Corrosion%20Inhibitor` needs to be transformed.
+
+[Back to TOC](#TOC)
+
+---
+
+##### 3.3 Target Property Discovery
+
+In complex upgrades the values are **_not_** swapped out in place. Instead, it is necessary to find the exact property 
+to place the `SupersededBy` value. This is done by looking up the ReferenceValueUpgradeLookUp record with id 
+`partition-id:reference-data--ReferenceValueUpgradeLookUp:AdditiveRole` — AdditiveRole was given in `MigrateToKind`.
+
+<details>
+
+<summary>Reference Property LookUp of <code>AdditiveRole</code> in <code>data.UsingKinds</code>, Complex Reassignment.</summary>
+
+<OsduImportJSON>[Reference Property LookUp, AdditiveRole, complex reassignment, full record](./records/AdditiveRole-Upgrade.json#only.data.UsingKinds)</OsduImportJSON>
+
+```json
+{
+  "data": {
+    "UsingKinds": {
+      "osdu:wks:master-data--PlannedCementJob:1.1.0": [
+        {
+          "Path": "data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID",
+          "SearchModeID": "partition-id:reference-data--DiscoverabilityBySearch:None:"
+        }
+      ]
+    }
+  }
+}
+```
+</details>
+
+This time there is only one version of PlannedCementJob listed because the AdditiveRoleID was only introduced with
+version 1.1.0. The cumulative property path to which the new value 
+`partition-id:reference-data--AdditiveRole:CorrosionInhibitor` is to be assigned is then 
+`data.CementStages[].CementingFluid.CementAdditives[].AdditiveRoleID`. 
+
+This concludes the upgrade of `AdditiveType` for this particular record. The upgrade can proceed to the next record.
+
+[Back to TOC](#TOC)
+
+---
