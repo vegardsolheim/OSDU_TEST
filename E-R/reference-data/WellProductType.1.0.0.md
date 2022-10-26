@@ -203,6 +203,10 @@ Product Type [Well Product Type] is the physical product(s) that can be attribut
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | SecondaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | TertiaryProductTypeID | one |  |
 | Referred to by | [Wellbore.1.1.1](../master-data/Wellbore.1.1.1.md) | ShowProductTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | PrimaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | SecondaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | TertiaryProductTypeID | one |  |
+| Referred to by | [Wellbore.1.2.0](../master-data/Wellbore.1.2.0.md) | ShowProductTypeID | one |  |
  
 [Back to Overview README](../README.md) --- [Back to TOC](#TOC)
  

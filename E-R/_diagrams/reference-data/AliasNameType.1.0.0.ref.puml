@@ -188,6 +188,7 @@ IndexableElement  →  NameAlias[].AliasNameTypeID
 InterpolationMethod  →  NameAlias[].AliasNameTypeID
 IsolatedIntervalType  →  NameAlias[].AliasNameTypeID
 KDirectionType  →  NameAlias[].AliasNameTypeID
+LaheeClass  →  NameAlias[].AliasNameTypeID
 LegalStatus  →  NameAlias[].AliasNameTypeID
 LicenseState  →  NameAlias[].AliasNameTypeID
 LineageRelationshipType  →  NameAlias[].AliasNameTypeID
