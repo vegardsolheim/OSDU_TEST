@@ -9020,7 +9020,7 @@
         "GroupType": "reference-data",
         "IsReferenceValueType": true,
         "GovernanceAuthorities": [
-          "SomeAuthority"
+          "None"
         ],
         "NaturalKeys": [
           "data.Code",
