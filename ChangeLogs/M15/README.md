@@ -188,7 +188,7 @@ Update of NameAlias[] for `BitType:RollerCone`:
 
 Deprecated values:
 
-| Deprecated `id`                                             | Superseded by ìd`                               | Superseded Name | Description                                                                                                                                                      |
+| Deprecated `id`                                             | Superseded by `id`                              | Superseded Name | Description                                                                                                                                                      |
 |-------------------------------------------------------------|-------------------------------------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--BitType:PDC%20core             | partition-id:reference-data--BitType:PDC        | PDC             | DEPRECATED: Please use Code="PDC" with Name="PDC" instead. polycrystalline diamond compact fixed cutter bit                                                      |
 | partition-id:reference-data--BitType:diamond%20core         | partition-id:reference-data--BitType:Core       | Core            | DEPRECATED: Please use Code="Core" with Name="Core" instead. Diamond core bit                                                                                    |
@@ -215,6 +215,48 @@ CRS_CT.json combining CoordinateReferenceSystem:1.1.0 and CoordinateTransformati
 
 ---
 
+## DrillingReasonType:1.0.0
+
+DrillingReasonType - as a reference-data type - will be deprecated eventually. For the time being, the schema is not
+marked as deprecated, but all values are. The codes can be transferred to LaheeClass.
+
+| Deprecated `id`                                                   | Superseded by `ìd` Note: **Different Type**               | Superseded Name   | Description                                                                                                                                                                              |
+|-------------------------------------------------------------------|-----------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--DrillingReasonType:DeeperPoolTest    | partition-id:reference-data--LaheeClass:DeeperPoolTest    | DeeperPoolTest    | DEPRECATED: Please use Code="LaheeClass:DeeperPoolTest" with Name="DeeperPoolTest" instead. Exploratory well within known production but deeper than deepest test                        |
+| partition-id:reference-data--DrillingReasonType:Development       | partition-id:reference-data--LaheeClass:Development       | Development       | DEPRECATED: Please use Code="LaheeClass:Development" with Name="Development" instead. A wellbore drilled in a zone in an area already proved productive. (POSC definition – Development) |
+| partition-id:reference-data--DrillingReasonType:Extension         | partition-id:reference-data--LaheeClass:Extension         | Extension         | DEPRECATED: Please use Code="LaheeClass:Extension" with Name="Extension" instead. Well to significantly extend partly developed pool                                                     |
+| partition-id:reference-data--DrillingReasonType:NewFieldWildcat   | partition-id:reference-data--LaheeClass:NewFieldWildcat   | NewFieldWildcat   | DEPRECATED: Please use Code="LaheeClass:NewFieldWildcat" with Name="NewFieldWildcat" instead. Exploratory well on untested structure                                                     |
+| partition-id:reference-data--DrillingReasonType:NewPoolWildcat    | partition-id:reference-data--LaheeClass:NewFieldWildcat   | NewFieldWildcat   | DEPRECATED: Please use Code="LaheeClass:NewFieldWildcat" with Name="NewFieldWildcat" instead. Exploratory well on tested structure outside known production                              |
+| partition-id:reference-data--DrillingReasonType:Service           | partition-id:reference-data--LaheeClass:Service           | Service           | DEPRECATED: Please use Code="LaheeClass:Service" with Name="Service" instead. Well to support production (injection, disposal, observation)                                              |
+| partition-id:reference-data--DrillingReasonType:ShallowerPoolTest | partition-id:reference-data--LaheeClass:ShallowerPoolTest | ShallowerPoolTest | DEPRECATED: Please use Code="LaheeClass:ShallowerPoolTest" with Name="ShallowerPoolTest" instead. Exploratory well within known production but shallower than deepest test               |
+| partition-id:reference-data--DrillingReasonType:StratigraphicTest | partition-id:reference-data--LaheeClass:StratigraphicTest | StratigraphicTest | DEPRECATED: Please use Code="LaheeClass:StratigraphicTest" with Name="StratigraphicTest" instead. Wellbore drilled to test geology.                                                      |
+
+[Back to TOC](#TOC)
+
+---
+
+## LaheeClass:1.0.0
+
+New PPDM governed reference value list superseding DrillingReasonType, see above.
+
+| `id`                                                      | Name                | Description                                                                                                                                                                                                          |
+|-----------------------------------------------------------|---------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| partition-id:reference-data--LaheeClass:DeeperPoolTest    | Deeper pool test    | An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at deeper stratigraphic levels.                                                                    |-|
+| partition-id:reference-data--LaheeClass:Development       | Development         | A well drilled to further exploit or expand a known pool (AER).  A wellbore drilled in a zone in an area already proved productive. (AAPG, POSC definition – Development)                                            |-|
+| partition-id:reference-data--LaheeClass:Extension         | Extension           | Well to significantly extend partly developed pool.  An exploratory well drilled to extend the limits of a known pool.                                                                                               |-|
+| partition-id:reference-data--LaheeClass:NewFieldWildcat   | New field wildcat   | An exploratory well located at a considerable distance beyond the limits of known pools, drilled to search for hydrocarbons.                                                                                         |-|
+| partition-id:reference-data--LaheeClass:NewPoolWildcat    | New pool wildcat    | An exploratory well drilled to discover new pools in an already discovered field.  Such wells usually will be less than 2 miles from the nearest productive area.                                                    |-|
+| partition-id:reference-data--LaheeClass:Other             | Other               | A well drilled with the intent other than the production of oil or gas, or stimulation of hydrocarbons. This was not in the original Lahee classification.                                                           |-|
+| partition-id:reference-data--LaheeClass:Outpost           | Outpost             | A well located and drilled with the expectation of extending for a considerable distance the productive area of a partly developed pool. It is usually 2 or more locations distant from the nearest productive site. |-|
+| partition-id:reference-data--LaheeClass:Service           | Service             | Well to support production (injection, disposal, observation)                                                                                                                                                        |-|
+| partition-id:reference-data--LaheeClass:ShallowerPoolTest | Shallower pool test | An exploratory well drilled in proximity to known pools of hydrocarbon, with the purpose of discovering new pools at shallower stratigraphic levels.                                                                 |-|
+| partition-id:reference-data--LaheeClass:StratigraphicTest | Stratigraphic test  | A well drilled with the purpose of gathering geological information on the stratigraphy of an area.                                                                                                                  |-|
+
+
+[Back to TOC](#TOC)
+
+---
+
 ## SeismicEnergySourceType:1.0.1
 
 The content of this reference list is now governed by PPDM. The schema is patched to carry PPDM's definition of this
@@ -222,7 +264,7 @@ reference value type. The major difference is a hierarchical organization of sou
 specialized types. All previous 4 values are deprecated, 19 new values are added. Due to the enhanced completeness the 
 governance is now changed to OPEN.
 
-| Deprecated `id`                                                | Superseded by ìd`                                                       | Superseded Name    | Description                                                                                                                                                                                |
+| Deprecated `id`                                                | Superseded by `id`                                                      | Superseded Name    | Description                                                                                                                                                                                |
 |----------------------------------------------------------------|-------------------------------------------------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--SeismicEnergySourceType:Airgun    | partition-id:reference-data--SeismicEnergySourceType:AirGun             | AirGun             | DEPRECATED: Please use Code="AirGun" with Name="AirGun" instead. Compressed air is released from a chamber towed by a ship. Originally developed by Bolt Technology.                       |
 | partition-id:reference-data--SeismicEnergySourceType:Dynamite  | partition-id:reference-data--SeismicEnergySourceType:Explosion.Dynamite | Explosion.Dynamite | DEPRECATED: Please use Code="Explosion.Dynamite" with Name="Explosion.Dynamite" instead. A high energy chemical explosive.                                                                 |
@@ -237,7 +279,7 @@ governance is now changed to OPEN.
 
 The schema was patched to version 1.0.1 to align with PPDM's type description.
 
-| Deprecated `id`                                           | Superseded by ìd`                                                      | Superseded Name   | Description                                                                                                                                                                                                                                                                                                                              |
+| Deprecated `id`                                           | Superseded by `id`                                                     | Superseded Name   | Description                                                                                                                                                                                                                                                                                                                              |
 |-----------------------------------------------------------|------------------------------------------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | partition-id:reference-data--VerticalMeasurementPath:ELEV | Not endorsed by PPDM                                                   | -                 | Measurement is in the positive vertical direction and therefore represents an elevation                                                                                                                                                                                                                                                  |
 | partition-id:reference-data--VerticalMeasurementPath:MD   | partition-id:reference-data--VerticalMeasurementPath:MeasuredDepth     | MeasuredDepth     | DEPRECATED: Please use Code="MeasuredDepth" with Name="MeasuredDepth" instead. Measured depth is the measured distance along a wellbore path from the reference point. Unless the wellbore is perfectly aligned to the vertical plane, measured depth is not strictly a vertical measurement.                                            |

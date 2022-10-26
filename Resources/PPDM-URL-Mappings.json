@@ -35,8 +35,16 @@
   "DataRuleDimensionType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Quality Data Rule Set"
   ],
+  "DrillingReasonType.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname="
+  ],
   "FacilityStateType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Life Cycle"
+  ],
+  "LaheeClass.1.0.0": [
+    "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Lahee_Class",
+    "https://www.searchanddiscovery.com/documents/murray/index.htm",
+    "https://www.searchanddiscovery.com/documents/murray/index.htm"
   ],
   "ObligationType.1.0.0": [
     "https://refval.ppdm.org/dist/ReferenceList.php?searchListname=Contract Provision Condition"
